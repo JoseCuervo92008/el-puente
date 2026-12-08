@@ -43,11 +43,12 @@ def sumario(dia: date | None = None) -> list[dict]:
 
 def relacionados(grupo: dict, items: list[dict], maximo: int = 5) -> list[dict]:
     """Disposiciones del BOE que comparten palabras con los titulares del grupo."""
-    clave = set().union(*(tokens(a["titulo"]) for a in grupo["articulos"]))
+    genericas = {"resoluc", "noviemb", "diciemb", "public", "2026", "2027", "convoca", "proceso", "general", "por", "ministe", "secreta", "orden", "real", "decreto"}
+    clave = set().union(*(tokens(a["titulo"]) for a in grupo["articulos"])) - genericas
     puntuados = []
     for it in items:
         comunes = len(clave & tokens(it["titulo"]))
-        if comunes >= 2:
+        if comunes >= 3:
             puntuados.append((comunes, it))
     puntuados.sort(key=lambda x: -x[0])
     return [it for _, it in puntuados[:maximo]]

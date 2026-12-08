@@ -1,852 +1,1769 @@
 {
- "actualizado": "2026-12-08T17:30:00+00:00",
- "demo": true,
+ "actualizado": "2026-12-08T19:20:49+00:00",
  "noticias": [
   {
-   "titular": "PP y Vox pactan ir juntos a la Justicia si la Junta Electoral no anula el resultado de Melilla",
-   "entradilla": "Es el primer acuerdo de los dos partidos tras el 29-N. Mientras, negocian el programa de un Gobierno que sumaría 184 escaños, 186 con UPN.",
+   "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
+   "entradilla": "Los dos partidos también estudiarán reformar la Ley Electoral si la comisión detecta irregularidades en el voto exterior (CERA) o en Melilla. El PSOE lo califica de «iniciativa de enorme gravedad».",
    "que_ha_pasado": [
-    "El 7 de diciembre PP y Vox acordaron impugnar ante la Junta Electoral Central el resultado de Melilla y promover una comisión de investigación sobre el censo.",
-    "Este martes anunciaron que, si la Junta no anula el resultado, recurrirán de forma coordinada a los tribunales.",
-    "Feijóo y Abascal se reunieron el 2 de diciembre y encargaron a equipos reducidos negociar el programa de gobierno. Vox insiste: «Primero el programa, después el Gobierno».",
-    "Las Cortes se constituyen el 23 de diciembre. La investidura de Feijóo se espera entre el 4 y el 11 de enero, sin fecha oficial."
+    "PP y Vox impulsarán «de manera coordinada» la impugnación ante la Junta Electoral Central del resultado de Melilla.",
+    "Crearán en el Congreso una comisión de investigación sobre las garantías del sistema electoral.",
+    "Según El Español, si la comisión detecta irregularidades en el voto CERA o en Melilla, plantearán cambios en la Ley Electoral.",
+    "El plazo del escrutinio general del 29-N, incluido el voto de 2.769.645 residentes en el extranjero, terminó el 7 de diciembre.",
+    "El presidente de Castilla-La Mancha, Emiliano García-Page (PSOE), cuestiona la comisión."
    ],
-   "por_que_importa": "Define quién gobernará España los próximos cuatro años y con qué programa. Impugnar un resultado electoral es un paso poco habitual que pone a prueba a la administración electoral.",
+   "por_que_importa": "Los partidos que van a gobernar ponen bajo examen el sistema con el que acaban de ganar. Cualquier cambio en la Ley Electoral afecta a cómo se reparten los escaños en todas las elecciones futuras.",
    "categoria": "politica",
    "etiquetas": [
     "pp",
     "vox",
-    "feijóo",
-    "abascal",
+    "sistema electoral",
     "melilla",
-    "junta electoral central",
-    "investidura"
-   ],
-   "impacto": 9,
-   "impacto_motivo": "Formación del Gobierno de España y cuestionamiento de un resultado electoral.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Ve en la impugnación de Melilla un intento de sembrar dudas sobre el sistema electoral y teme que el precio del pacto con Vox sea un programa de recortes de derechos. Pide que el PP aclare qué cederá.",
-    "centro": "Pedir la revisión de un resultado es legal y la Junta Electoral Central está para eso; lo relevante será si aportan pruebas concretas. Lo que importa al ciudadano es el programa pactado y su coste, que aún no se conoce.",
-    "derecha": "Defiende que revisar posibles irregularidades refuerza la limpieza electoral, más aún en una plaza con antecedentes de fraude en el voto por correo. Celebra que PP y Vox negocien primero el programa para dar estabilidad."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Defiende la impugnación como garantía de limpieza electoral y prioriza cerrar un programa que permita investir a Feijóo en enero."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Respalda la impugnación y condiciona su apoyo a pactar antes el programa de gobierno."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Probablemente la considere una maniobra para deslegitimar el resultado y criticará la dependencia del PP respecto de Vox."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Previsiblemente denuncie el acuerdo como el inicio de un gobierno con Vox y alerte sobre retrocesos sociales."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Previsiblemente lo presente como prueba de un gobierno de la extrema derecha y pida movilización social."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Resultados oficiales por circunscripción (Ministerio del Interior).",
-     "url": "https://infoelectoral.interior.gob.es"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Seguimiento de la negociación PP-Vox y calendario de investidura.",
-     "url": "https://www.politicaelectoral.com/es/espana/eventos/negociacion-pp-vox-gobierno-feijoo-2026"
-    }
-   ],
-   "registro": [
-    {
-     "id": "hito-elecciones-29n-2026",
-     "actualizacion": "PP y Vox impugnarán el resultado de Melilla y, si no prospera, irán juntos a los tribunales."
-    }
-   ],
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "PP y Vox irán de forma \"coordinada\" a la Justicia si la JEC no anula resultados en Melilla",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    },
-    {
-     "fuente": "politicaelectoral",
-     "nombre": "Política Electoral",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Negociación PP-Vox tras el 29-N: Gobierno e investidura de Feijóo",
-     "url": "https://www.politicaelectoral.com/es/espana/eventos/negociacion-pp-vox-gobierno-feijoo-2026"
-    },
-    {
-     "fuente": "estrelladigital",
-     "nombre": "Estrella Digital",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Día de la Constitución 2026: Feijóo llega como próximo presidente y Vox vuelve al Congreso tras el 29-N",
-     "url": "https://www.estrelladigital.es/espana/dia-constitucion-2026-congreso-horario-sanchez-funciones-feijoo-vox-socios/20261206054500454692.html"
-    }
-   ],
-   "aviso": "Hechos confirmados por fuentes centristas y de agencia; esta edición de muestra aún no incluye medios de izquierda ni de derecha sobre este tema.",
-   "id": "pp-vox-melilla",
-   "fecha": "2026-12-08T10:15:00+00:00",
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "El voto exterior deja el resultado del 29-N en 132 escaños del PP, 117 del PSOE y 52 de Vox",
-   "entradilla": "El escrutinio general pasó un escaño de A Coruña del BNG al PSOE. La participación provisional fue del 79,52 %.",
-   "que_ha_pasado": [
-    "PP: 132 escaños (32,5 %). PSOE: 117 (28,9 %). Vox: 52 (16,1 %), su mejor resultado.",
-    "ERC 11, Sumar/Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, Compromís 3, BNG 2, Coalición Canaria 2, UPN 2.",
-    "Se Acabó La Fiesta superó los 460.000 votos sin obtener escaño.",
-    "Pedro Sánchez dimitió como secretario general del PSOE el 30 de noviembre y sigue como presidente en funciones."
-   ],
-   "por_que_importa": "Con estos números, PP y Vox tienen mayoría absoluta (176) sin necesitar a ningún otro partido.",
-   "categoria": "politica",
-   "etiquetas": [
-    "elecciones generales",
-    "29-n",
-    "escrutinio",
-    "congreso"
+    "voto cera",
+    "comisión de investigación"
    ],
    "impacto": 8,
-   "impacto_motivo": "Fija la composición definitiva del Congreso para toda la legislatura.",
+   "impacto_motivo": "Afecta a la confianza en las elecciones y puede llevar a reformar la Ley Electoral.",
    "ambito": "nacional",
    "visiones": {
-    "izquierda": "Subraya que el PSOE resiste por encima de los 115 escaños pese al desgaste y que la suma de izquierdas cae por la división de su espacio político.",
-    "centro": "El reparto deja una mayoría clara y evita bloqueos; la duda es cuánto pesará Vox en un Gobierno que dependerá de sus 52 diputados.",
-    "derecha": "Lee el resultado como un mandato claro de cambio tras siete años de Sánchez y una mayoría que no depende de partidos independentistas."
+    "izquierda": "Ve un peligro en que los ganadores siembren dudas sobre el sistema electoral sin pruebas públicas, siguiendo el patrón de otras derechas populistas. Teme que sirva para justificar cambios a su favor.",
+    "centro": "Investigar irregularidades concretas es legítimo y el voto exterior y el de Melilla tienen problemas conocidos; lo que debe exigirse es que la comisión trabaje con datos, que no cuestione en bloque un sistema que funciona y que cualquier reforma se pacte con amplio consenso.",
+    "derecha": "Defiende que revisar el voto por correo y el voto exterior refuerza la limpieza electoral, más aún en Melilla, con antecedentes de compra de votos. Ganar las elecciones no impide corregir fallos del sistema."
    },
    "posturas": [
     {
      "partido": "pp",
      "postura": "a favor",
-     "argumento": "Reivindica la victoria y un mandato para gobernar con estabilidad."
+     "argumento": "Defiende revisar posibles irregularidades en el voto CERA y en Melilla para reforzar las garantías electorales."
     },
     {
      "partido": "vox",
      "postura": "a favor",
-     "argumento": "Destaca su mejor resultado histórico como aval para influir en el programa."
+     "argumento": "Coimpulsa la comisión y la impugnación como parte de su exigencia de un sistema electoral más vigilado."
     },
     {
      "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Acepta el resultado y se prepara para liderar la oposición tras la salida de Sánchez de la secretaría general."
+     "postura": "en contra",
+     "argumento": "Califica la iniciativa de «enorme gravedad» por poner en duda el sistema electoral."
     },
     {
      "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Reconoce la derrota del bloque progresista y probablemente abra un debate sobre la unidad de la izquierda."
+     "postura": "en contra",
+     "argumento": "Previsiblemente la vea como un intento de deslegitimar el sistema democrático."
     },
     {
      "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No hay datos publicados sobre su resultado en las fuentes consultadas."
+     "postura": "en contra",
+     "argumento": "Previsiblemente denuncie una estrategia de la derecha para cuestionar las instituciones."
     }
    ],
    "pruebas": [
     {
      "tipo": "oficial",
-     "descripcion": "Escrutinio oficial del Ministerio del Interior.",
-     "url": "https://infoelectoral.interior.gob.es"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Tabla de resultados por partido.",
-     "url": "https://www.politicaelectoral.com/es/espana/eventos/elecciones-generales-29n-2026"
+     "descripcion": "Ley Orgánica 5/1985 del Régimen Electoral General (BOE).",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
     }
    ],
    "registro": [
     {
      "id": "hito-elecciones-29n-2026",
-     "actualizacion": "Resultado tras el voto exterior: PP 132, PSOE 117, Vox 52."
+     "actualizacion": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y estudiarán reformar la Ley Electoral."
     }
    ],
+   "sugerencia_registro": {
+    "tipo": "promesa",
+    "titulo": "Comisión de investigación PP-Vox sobre el sistema electoral",
+    "motivo": "Comprobar si se constituye, qué concluye y si acaba en una reforma de la Ley Electoral."
+   },
+   "busqueda_imagen": "Congreso de los Diputados",
+   "aviso": null,
+   "id": "88c775b6b8",
+   "fecha": "2026-12-08T19:20:43+00:00",
    "fuentes": [
     {
-     "fuente": "democrata",
-     "nombre": "Demócrata",
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
      "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "El nuevo resultado del 29N tras el voto CERA: 132 escaños del PP, 117 del PSOE y 52 de Vox",
-     "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
+     "titulo": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
+     "url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html"
     },
     {
-     "fuente": "politicaelectoral",
-     "nombre": "Política Electoral",
-     "ideologia": "sin-linea",
+     "fuente": "newtral",
+     "nombre": "Newtral",
+     "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "Resultados de las elecciones generales del 29-N de 2026",
-     "url": "https://www.politicaelectoral.com/es/espana/eventos/elecciones-generales-29n-2026"
+     "titulo": "PP y Vox pactan crear una comisión de investigación sobre el sistema electoral",
+     "url": "https://www.newtral.es/comision-investigacion-sistema-electoral/20261207/"
     },
     {
-     "fuente": "mapaelectoral",
-     "nombre": "Mapa Electoral",
-     "ideologia": "sin-linea",
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "PP y Vox reformarán la Ley Electoral si la comisión de investigación detecta trampas en el voto CERA y en Melilla",
+     "url": "https://www.elespanol.com/espana/politica/20261208/pp-vox-reformaran-ley-electoral-comision-investigacion-detecta-trampas-voto-cera-melilla/1003744486628_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "Resultados elecciones generales 2026 (29N): votos y escaños",
-     "url": "https://mapaelectoral.es/elecciones/resultados-elecciones-generales-2026/"
+     "titulo": "Page cuestiona la comisión de investigación del sistema electoral que plantean el PP y Vox",
+     "url": "https://www.diariodesevilla.es/espana/page-cuestiona-comision-investigacion-sistema_0_2008680651.html"
     }
    ],
-   "aviso": null,
-   "id": "resultado-cera",
-   "fecha": "2026-12-08T09:30:00+00:00",
    "cobertura": {
-    "izquierda": 0,
+    "izquierda": 1,
     "centro": 3,
-    "derecha": 0
+    "derecha": 1
    },
-   "imagen": null,
-   "generado_por": "manual"
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-_Congreso_de_los_Diputados_01.jpg/1280px-Madrid_-_Congreso_de_los_Diputados_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Selbymay",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Congreso_de_los_Diputados_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
   },
   {
-   "titular": "Sánchez se despide del Congreso y promete un traspaso de poderes ordenado a Feijóo",
-   "entradilla": "El presidente en funciones coincidió con el líder del PP en el acto del Día de la Constitución, el primero tras las elecciones.",
+   "titular": "La AfD gobierna por primera vez un estado alemán: Ulrich Siegmund, elegido presidente de Sajonia-Anhalt",
+   "entradilla": "Es la primera vez desde 1945 que la extrema derecha llega al poder en Alemania. Cinco diputados de otros partidos le dieron su voto.",
    "que_ha_pasado": [
-    "En el acto del 6 de diciembre en el Congreso, Sánchez saludó a Feijóo: «Nos vemos uno de estos días».",
-    "Sánchez anticipó un traspaso de poderes «ejemplar» y defendió con orgullo su legado.",
-    "Vox volvió al acto institucional tras las elecciones."
+    "El Parlamento regional eligió a Ulrich Siegmund (AfD) con 44 votos, en la segunda votación.",
+    "Cinco diputados de otros partidos votaron a favor, rompiendo el cordón sanitario.",
+    "Las candidatas conservadora y de La Izquierda no lograron mayoría.",
+    "El canciller Friedrich Merz habló de un «profundo punto de inflexión» y recordó que los derechos fundamentales no dependen de mayorías parlamentarias.",
+    "Hubo incidentes durante la votación y cientos de personas protestaron."
    ],
-   "por_que_importa": "Un relevo ordenado en el Gobierno es una garantía para el funcionamiento de las instituciones.",
-   "categoria": "politica",
+   "por_que_importa": "Alemania es la mayor economía de la UE y el cordón sanitario a la extrema derecha era una de sus reglas políticas básicas desde la posguerra.",
+   "categoria": "internacional",
    "etiquetas": [
-    "sánchez",
-    "feijóo",
-    "día de la constitución",
-    "traspaso de poderes"
+    "alemania",
+    "afd",
+    "sajonia-anhalt",
+    "merz",
+    "extrema derecha"
    ],
-   "impacto": 6,
-   "impacto_motivo": "Relevo en la presidencia del Gobierno.",
-   "ambito": "nacional",
+   "impacto": 7,
+   "impacto_motivo": "Cambio histórico en la política del país más influyente de la UE.",
+   "ambito": "internacional",
    "visiones": {
-    "izquierda": "Destaca la normalidad democrática con la que Sánchez asume la derrota y reivindica los logros sociales de sus gobiernos.",
-    "centro": "Un traspaso cortés y ordenado es lo esperable en una democracia madura; conviene que el balance del mandato se haga con datos y no con eslóganes de uno u otro lado.",
-    "derecha": "Valora el gesto, pero recuerda que el legado incluye la amnistía y los casos de corrupción que han afectado a su entorno y a su partido."
+    "izquierda": "Lo considera un retroceso grave y una advertencia: cuando falla el cordón sanitario, la extrema derecha llega al poder. Lo conecta con el pacto PP-Vox en España.",
+    "centro": "Es un resultado democrático en un parlamento regional, pero preocupa que dependa de cinco votos de otros partidos que rompieron el compromiso de sus grupos; habrá que juzgarlo por lo que haga en el gobierno.",
+    "derecha": "Lo ve como el resultado de ignorar durante años las preocupaciones de muchos votantes por la inmigración y la economía. Critica que se demonice a un partido elegido en las urnas."
    },
    "posturas": [
     {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defiende el legado del Gobierno y un relevo institucional ejemplar."
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente marque distancias con la AfD, con la que no comparte grupo europeo, sin trasladarlo a su relación con Vox."
     },
     {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Agradece la colaboración institucional y anuncia una auditoría de la gestión en los primeros 100 días."
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Previsiblemente lo use como advertencia sobre los pactos con la extrema derecha y lo compare con el acuerdo PP-Vox."
     },
     {
      "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Previsiblemente reste valor al gesto y exija responsabilidades por la gestión saliente."
+     "postura": "a favor",
+     "argumento": "Previsiblemente lo celebre como fin del «cordón sanitario» contra los partidos patriotas."
     },
     {
      "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Reivindica las medidas sociales del Gobierno de coalición."
+     "postura": "en contra",
+     "argumento": "Previsiblemente lo presente como una amenaza para la democracia europea."
     },
     {
      "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "Sin base suficiente para estimar su postura."
+     "postura": "en contra",
+     "argumento": "Previsiblemente llame a la movilización antifascista."
     }
    ],
-   "registro": [
-    {
-     "id": "promesa-pp-auditoria-100-dias",
-     "actualizacion": "Arranca el traspaso de poderes; el plazo de la auditoría contará desde la toma de posesión."
-    }
-   ],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Magdeburg Landtag",
+   "aviso": null,
+   "id": "cf21b67570",
+   "fecha": "2026-12-08T19:20:44+00:00",
    "fuentes": [
     {
-     "fuente": "moncloacom",
-     "nombre": "Moncloa.com",
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+     "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
      "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "Sánchez se despide del Congreso y anticipa un traspaso de poderes «ejemplar» a Feijóo: las claves del relevo",
-     "url": "https://www.moncloa.com/2026/12/06/traspaso-poderes-sanchez-feijoo-3482055"
+     "titulo": "La ultraderecha logra el poder en un gobierno regional alemán por primera vez desde 1945",
+     "url": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+     "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html"
     },
     {
      "fuente": "eldiario",
      "nombre": "elDiario.es",
      "ideologia": "izquierda",
      "mirada": "izquierda",
-     "titulo": "Sánchez saluda a Feijóo en el Congreso: \"Nos vemos uno de estos días\"",
-     "url": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html"
+     "titulo": "La ultraderecha alemana consigue en Sajonia-Anhalt su primer gobierno regional desde la Segunda Guerra Mundial",
+     "url": "https://www.eldiario.es/internacional/ultraderecha-alemana-gobierno-regional-primera-vez-segunda-guerra-mundial_1_13722195.html"
     },
     {
-     "fuente": "elfolio",
-     "nombre": "El Folio",
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b180c57e4d4d88c618b4598.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Merz asume que la llegada al poder de la ultraderecha es «un punto de inflexión profundo»",
+     "url": "https://www.elcorreo.com/internacional/europa/merz-asume-llegada-poder-ultraderecha-punto-inflexion-20261208160741-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
      "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "Constitución: Sánchez y Feijóo se reencuentran tras el 29N",
-     "url": "https://elfolio.es/sanchez-y-feijoo-en-el-dia-de-la-constitucion-2026/"
-    }
-   ],
-   "pruebas": [],
-   "aviso": null,
-   "id": "traspaso-sanchez",
-   "fecha": "2026-12-08T08:00:00+00:00",
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "Unai Sordo (CCOO) duda de que un Gobierno con Vox lleve al BOE sus propuestas de campaña",
-   "entradilla": "El secretario general de CCOO se refirió desde Bilbao a «las marcianadas que dijo en campaña» Vox.",
-   "que_ha_pasado": [
-    "Sordo cree que las propuestas más polémicas de Vox no llegarán al Boletín Oficial del Estado si entra en el Gobierno.",
-    "Los sindicatos se preparan para negociar con un nuevo Ejecutivo de PP y Vox."
-   ],
-   "por_que_importa": "La relación entre el futuro Gobierno y los sindicatos condicionará la reforma laboral, el salario mínimo y las pensiones.",
-   "categoria": "economia",
-   "etiquetas": [
-    "ccoo",
-    "unai sordo",
-    "vox",
-    "sindicatos"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Declaración de un actor social relevante, sin efectos inmediatos.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Los sindicatos serán un contrapeso frente a posibles recortes laborales de un Gobierno con Vox.",
-    "centro": "Hasta conocer el programa pactado, cualquier pronóstico es especulativo; lo útil será comparar después lo prometido con lo publicado en el BOE.",
-    "derecha": "Recuerda que el Gobierno lo eligen las urnas y no los sindicatos, a los que acusa de haber sido complacientes con el Gobierno saliente."
-   },
-   "fuentes": [
+     "titulo": "La extrema derecha llega al poder en Alemania por primera vez desde la caída de los nazis",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/08/ultraderecha-afd-gobierna-alemania-ulrich-siegmund-sajonia-anhalt-2075488.html"
+    },
     {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "Sordo duda de que un gobierno con Vox lleve al BOE \"las marcianadas que dijo en campaña\"",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
-   "aviso": "Una sola fuente (agencia).",
-   "posturas": [],
-   "pruebas": [],
-   "registro": [],
-   "id": "sordo-vox-boe",
-   "fecha": "2026-12-08T10:51:00+00:00",
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "La DGT prevé 7,5 millones de viajes de largo recorrido en el puente de diciembre, un 6 % más que en 2025",
-   "entradilla": "La operación especial termina a las 00:00 de este martes y ya hay retenciones en la vuelta.",
-   "que_ha_pasado": [
-    "La operación especial abarca el puente de la Constitución y la Inmaculada.",
-    "Ya hay complicaciones en las carreteras en el regreso."
-   ],
-   "por_que_importa": "Afecta a millones de conductores en el regreso del puente.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "dgt",
-    "tráfico",
-    "puente de diciembre"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Efecto puntual en la movilidad.",
-   "ambito": "nacional",
-   "pruebas": [
+     "titulo": "La AfD alemana consigue el primer gobierno regional de ultraderecha desde la Segunda Guerra Mundial",
+     "url": "https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html"
+    },
     {
-     "tipo": "oficial",
-     "descripcion": "Estado del tráfico en tiempo real (DGT).",
-     "url": "https://infocar.dgt.es"
-    }
-   ],
-   "fuentes": [
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La extrema derecha gobernará en Alemania por primera vez desde 1945: AfD presidirá en Sajonia-Anhalt",
+     "url": "https://www.elespanol.com/mundo/europa/20261208/afd-no-logra-apoyos-gobernar-sajonia-anhalt-ulrich-siegmund-enfrentara-segunda-votacion-dias/1003744486801_0.html"
+    },
     {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Merz alerta de un «profundo punto de inflexión» tras la histórica victoria de AfD",
+     "url": "https://theobjective.com/internacional/2026-12-08/merz-profundo-punto-inflexion-historica-victoria-afd/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La ultraderecha alemana llega al poder regional por primera vez desde la Segunda Guerra Mundial",
+     "url": "https://www.larazon.es/internacional/ultraderecha-alemana-llega-poder-regional-primera-vez-segunda-guerra-mundial_202612086b1835e01a01822aa0b9356a.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "DGT: el puente termina a las 00:00 de este martes con 7,5 millones de desplazamientos previstos",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
+     "titulo": "La ultraderecha alemana de AfD encabeza el primer Gobierno regional desde 1945",
+     "url": "https://www.diariodesevilla.es/mundo/ultraderecha-alemana-afd-fracasa-primer_0_2008686133.html"
     }
    ],
-   "visiones": null,
-   "posturas": [],
-   "registro": [],
-   "aviso": null,
-   "id": "dgt-puente",
-   "fecha": "2026-12-08T13:22:00+00:00",
    "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 5
    },
-   "imagen": null,
-   "generado_por": "manual"
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Magdeburg%2C_Landtag_von_Sachsen-Anhalt%2CMagdeburg%2C_Domplatz.jpg/1280px-Magdeburg%2C_Landtag_von_Sachsen-Anhalt%2CMagdeburg%2C_Domplatz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Peter H. Feist",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Landtag_von_Sachsen-Anhalt,Magdeburg,_Domplatz.jpg"
+   },
+   "generado_por": "claude-suscripcion"
   },
   {
-   "titular": "Los nacimientos de madres de 50 años o más llegaron en 2025 a 311, el máximo en cinco décadas",
-   "entradilla": "El dato refleja el retraso de la maternidad y el peso de la reproducción asistida.",
+   "titular": "Prisión provisional sin fianza para Sito Miñanco tras la incautación de más de cinco toneladas de cocaína",
+   "entradilla": "La jueza de guardia de Cambados aprecia riesgo de fuga, de reiteración delictiva y de destrucción de pruebas. Los otros detenidos de la operación también van a prisión.",
    "que_ha_pasado": [
-    "En 2025 nacieron 311 bebés de madres de 50 años o más.",
-    "Es la cifra más alta en cinco décadas."
+    "José Ramón Prado Bugallo, «Sito Miñanco», de 71 años, fue detenido el domingo en un astillero de A Guarda (Pontevedra).",
+    "En la operación se intervinieron entre cinco y casi seis toneladas de cocaína, según los medios.",
+    "Está investigado por un delito contra la salud pública de extrema gravedad, contrabando y pertenencia a organización criminal.",
+    "Se acogió a su derecho a no declarar."
    ],
-   "por_que_importa": "El retraso de la maternidad está ligado a la baja natalidad, que condiciona las pensiones y el mercado laboral.",
-   "categoria": "sociedad",
+   "por_que_importa": "Es uno de los narcotraficantes más conocidos de España y su caso muestra la persistencia del narcotráfico en las rías gallegas.",
+   "categoria": "justicia",
    "etiquetas": [
-    "natalidad",
-    "maternidad",
-    "ine",
-    "demografía"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Indicador de una tendencia demográfica de fondo.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La maternidad tardía es, sobre todo, consecuencia de la precariedad laboral y del precio de la vivienda.",
-    "centro": "Hay causas económicas y también cambios de preferencias; los datos piden políticas de conciliación que funcionen sea cual sea el Gobierno.",
-    "derecha": "Refleja una crisis de natalidad que requiere apoyo decidido a las familias y bajadas de impuestos."
-   },
-   "pruebas": [
-    {
-     "tipo": "datos",
-     "descripcion": "Estadística de nacimientos (Movimiento Natural de la Población), INE.",
-     "url": "https://www.ine.es"
-    }
-   ],
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La maternidad a los 50 años alcanzó en 2025 su máximo en cinco décadas, con 311 nacimientos",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
-   "posturas": [],
-   "registro": [],
-   "aviso": null,
-   "id": "maternidad-50",
-   "fecha": "2026-12-08T13:31:00+00:00",
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "El Consejo Escolar del Estado pide un Pacto Educativo con al menos el 5 % de inversión",
-   "entradilla": "El órgano consultivo, en el que está representada toda la comunidad educativa, pide al nuevo Gobierno un acuerdo estable.",
-   "que_ha_pasado": [
-    "El Consejo Escolar del Estado reclama un Pacto Educativo.",
-    "Propone que la inversión en educación sea de al menos el 5 %."
-   ],
-   "por_que_importa": "España ha cambiado de ley educativa con casi cada cambio de Gobierno; un pacto daría estabilidad a alumnos y docentes.",
-   "categoria": "educacion",
-   "etiquetas": [
-    "educación",
-    "pacto educativo",
-    "consejo escolar del estado",
-    "inversión"
+    "sito miñanco",
+    "narcotráfico",
+    "cocaína",
+    "galicia",
+    "cambados"
    ],
    "impacto": 5,
-   "impacto_motivo": "Afecta a todo el sistema educativo si prospera.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "El 5 % es un mínimo para reforzar la escuela pública, reducir ratios y mejorar los salarios docentes.",
-    "centro": "El valor de un pacto está en que sobreviva a los cambios de Gobierno; sin acuerdo entre PP y PSOE no habrá estabilidad.",
-    "derecha": "Apoya un pacto que garantice la libertad de elección de centro, la enseñanza concertada y la evaluación con exámenes comunes."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Favorable a un pacto educativo que proteja la concertada; su programa propone conciertos de al menos 6 años y 0-3 gratuito con financiación estatal del 50 %."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defiende elevar la inversión educativa y mantener los principios de la LOMLOE."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Previsiblemente condicione cualquier pacto a recuperar competencias educativas para el Estado."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Pide blindar la inversión en la escuela pública."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Reclama más inversión pública y menos fondos para la concertada."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Informes del Consejo Escolar del Estado (Ministerio de Educación).",
-     "url": null
-    }
-   ],
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Consejo Escolar del Estado pide un Pacto Educativo con al menos un 5 % de inversión",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
-   "aviso": "Una sola fuente (agencia). Falta precisar si el 5 % se refiere al PIB.",
-   "registro": [],
-   "id": "pacto-educativo",
-   "fecha": "2026-12-08T09:00:00+00:00",
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "La UE prepara el fin de las jaulas para aves de granja, con más bienestar animal y más costes",
-   "entradilla": "El cambio afectará a productores de huevos y aves de toda Europa, también en España.",
-   "que_ha_pasado": [
-    "La Unión Europea avanza hacia la eliminación de las jaulas en la cría de aves.",
-    "El sector advierte del aumento de costes de producción."
-   ],
-   "por_que_importa": "Puede encarecer los huevos y la carne de ave y obliga a reconvertir granjas.",
-   "categoria": "medioambiente",
-   "etiquetas": [
-    "unión europea",
-    "bienestar animal",
-    "ganadería",
-    "precios"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta a un sector entero y al precio de alimentos básicos.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Es un avance ético necesario; pide ayudas para que el coste no recaiga en pequeños productores ni consumidores.",
-    "centro": "El objetivo es razonable; la clave es un calendario realista y ayudas para que las granjas europeas no pierdan frente a importaciones con normas más laxas.",
-    "derecha": "Alerta de más burocracia y costes para el campo y exige que los productos importados cumplan las mismas reglas."
-   },
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La UE se abre a una nueva era de bienestar en aves, marcada por el fin de las jaulas y más costes",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
-   "posturas": [],
-   "pruebas": [],
-   "registro": [],
-   "aviso": null,
-   "id": "ue-aves-jaulas",
-   "fecha": "2026-12-08T13:19:00+00:00",
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "Un observatorio de Albanyà (Girona) colabora con la NASA en el hallazgo de 22 exoplanetas",
-   "entradilla": "Una instalación española participa en la confirmación de planetas fuera del sistema solar.",
-   "que_ha_pasado": [
-    "El observatorio de Albanyà ha colaborado con la NASA.",
-    "La colaboración ha contribuido al descubrimiento de 22 exoplanetas."
-   ],
-   "por_que_importa": "Muestra la capacidad de la ciencia española para participar en grandes proyectos internacionales.",
-   "categoria": "tecnologia",
-   "etiquetas": [
-    "astronomía",
-    "nasa",
-    "exoplanetas",
-    "girona"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Logro científico sin efectos directos en la vida diaria.",
+   "impacto_motivo": "Golpe relevante al narcotráfico con efecto regional.",
    "ambito": "autonomico",
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Un observatorio de Girona colabora con la NASA en el descubrimiento de 22 exoplanetas",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
-   "visiones": null,
+   "visiones": {
+    "izquierda": "Pide atacar el blanqueo y el dinero del narco, no solo a los transportistas, y dar alternativas económicas a las zonas costeras.",
+    "centro": "La reincidencia de un capo condenado varias veces plantea preguntas sobre la eficacia de las penas y de la reinserción; el operativo muestra buena coordinación policial.",
+    "derecha": "Pide penas más duras para los reincidentes y más medios para Policía, Guardia Civil y Vigilancia Aduanera."
+   },
    "posturas": [],
    "pruebas": [],
    "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Ría de Arousa",
    "aviso": null,
-   "id": "exoplanetas-girona",
-   "fecha": "2026-12-08T10:06:00+00:00",
+   "id": "4745acd6dd",
+   "fecha": "2026-12-08T19:20:44+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Prisión provisional y sin fianza para Sito Miñanco, por riesgo de fuga y reiteración delictiva",
+     "url": "https://www.europapress.es/galicia/noticia-prision-provisional-fianza-sito-minanco-riesgo-fuga-reiteracion-delictiva-20261208190938.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La jueza decreta ingreso en prisión provisional, comunicada y sin fianza para Sito Miñanco",
+     "url": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión provisional y sin fianza para Sito Miñanco",
+     "url": "https://www.lavanguardia.com/sucesos/20261208/11703188/sito-minanco-13-detenidos-operacion-cambados-pasan-disposicion-judicial.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La jueza decreta el ingreso en prisión sin fianza de Sito Miñanco",
+     "url": "https://www.eldiario.es/galicia/jueza-decreta-ingreso-prision-fianza-sito-minanco_1_13722913.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La jueza decreta el ingreso en prisión sin fianza del narcotraficante Sito Miñanco por un \"delito grave contra la salud pública\"",
+     "url": "https://www.elconfidencial.com/espana/2026-12-08/prision-sin-fianza-sito-minanco-operacion-cambados-cocaina_4480263/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La juez envía a prisión sin fianza a Sito Miñanco y a los otros 12 detenidos por la descarga de casi seis toneladas de cocaína",
+     "url": "https://www.elmundo.es/galicia/2026/12/08/6b17eb42e9cf4a92358b4572.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión para Sito Miñanco por un delito «de extrema gravedad» contra la salud pública",
+     "url": "https://www.abc.es/espana/galicia/prision-minanco-delito-extrema-gravedad-salud-publica-20261208183646-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión para el narcotraficante Sito Miñanco al apreciar la jueza riesgo de fuga y reiteración delictiva",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/08/asi-ha-sido-llegada-sito-minanco-ya-se-encuentra-los-juzgados-cambados-2075467.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión provisional y sin fianza para Sito Miñanco tras su arresto en una macroperación antidroga",
+     "url": "https://www.20minutos.es/nacional/prision-provisional-sin-fianza-para-sito-minanco-tras-su-detencion-una-macrooperacion-contra-narcotrafico_7070880_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión provisional sin fianza para Sito Miñanco al considerar que existe riesgo de fuga",
+     "url": "https://www.elespanol.com/espana/tribunales/20261208/prision-provisional-sin-fianza-sito-minanco-considerar-existen-riesgos-fuga/1003744487159_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La juez decreta prisión provisional sin fianza para Sito Miñanco tras su última detención",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-08/juez-prision-provisional-sin-fianza-sito-minanco/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión sin fianza para Sito Miñanco por la última operación de cocaína",
+     "url": "https://www.larazon.es/sociedad/prision-fianza-sito-minanco-ultima-operacion-cocaina_202612086b18483a1a01822aa0b93e63.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión provisional, comunicada y sin fianza para Sito Miñanco",
+     "url": "https://www.eldebate.com/espana/galicia/20261208/prision-provisional-comunicada-fianza-sito-minanco_489633.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión sin fianza para Sito Miñanco",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-08/prision-sin-fianza-para-sito-minanco-7503074/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 7
    },
-   "imagen": null,
-   "generado_por": "manual"
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_r%C3%ADa_de_Arousa_desde_O_Carreiro_de_Agui%C3%B1o._Ribeira._Galiza_R43.jpg/1280px-A_r%C3%ADa_de_Arousa_desde_O_Carreiro_de_Agui%C3%B1o._Ribeira._Galiza_R43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:A_r%C3%ADa_de_Arousa_desde_O_Carreiro_de_Agui%C3%B1o._Ribeira._Galiza_R43.jpg"
+   },
+   "generado_por": "claude-suscripcion"
   },
   {
-   "titular": "Intervenidas en Huelva 18 armas de guerra y 118 granadas destinadas a robar droga a otros narcos",
-   "entradilla": "El arsenal estaba pensado para cometer «vuelcos», asaltos a otras bandas para quedarse con su mercancía.",
+   "titular": "Intervenidas en Huelva 18 armas de guerra y 118 granadas para asaltar a otras bandas de narcos",
+   "entradilla": "La operación «Almáciga» de la Guardia Civil terminó el 2 de diciembre con un detenido y cuatro registros en Huelva capital y Gibraleón.",
    "que_ha_pasado": [
-    "La operación se ha saldado con 18 armas de guerra y 118 granadas intervenidas.",
-    "El narcotráfico en la costa onubense usa cada vez más armamento militar."
+    "Se incautaron 18 armas de guerra, 118 granadas, pistolas, chalecos antibalas y uniformes de la Guardia Civil.",
+    "El arsenal iba destinado a «vuelcos»: robos de droga a otros grupos criminales.",
+    "Hay una persona detenida."
    ],
-   "por_que_importa": "El aumento de armas de guerra en el narcotráfico eleva el riesgo para agentes y vecinos.",
+   "por_que_importa": "El uso de armamento militar en el narcotráfico eleva el riesgo para los agentes y para los vecinos.",
    "categoria": "sucesos",
    "etiquetas": [
-    "narcotráfico",
     "huelva",
-    "armas"
+    "narcotráfico",
+    "armas",
+    "guardia civil"
    ],
    "impacto": 5,
    "impacto_motivo": "Riesgo creciente para la seguridad en una zona amplia.",
    "ambito": "autonomico",
    "visiones": {
-    "izquierda": "Pide atacar el blanqueo de capitales y dar alternativas económicas a las zonas castigadas por el narco.",
-    "centro": "La respuesta necesita más medios para Guardia Civil y Policía y coordinación con Marruecos y Portugal, gobierne quien gobierne.",
-    "derecha": "Exige declarar zona de especial singularidad y más medios y reconocimiento para los agentes."
+    "izquierda": "Pide perseguir el tráfico de armas y el dinero del narco y dar alternativas a las zonas más castigadas.",
+    "centro": "La respuesta necesita más medios y coordinación internacional gobierne quien gobierne; la incautación es una buena noticia.",
+    "derecha": "Exige que se declare la zona de especial singularidad y más medios y reconocimiento para los agentes."
    },
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Huelva: intervenidas 18 armas de guerra y 118 granadas para cometer \"vuelcos\"",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
    "posturas": [],
    "pruebas": [],
    "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Guardia Civil Huelva",
    "aviso": null,
-   "id": "huelva-armas",
-   "fecha": "2026-12-08T10:21:00+00:00",
+   "id": "26c47a366d",
+   "fecha": "2026-12-08T19:20:45+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Intervenidas en Huelva 18 armas de guerra y 118 granadas para cometer “vuelcos”",
+     "url": "https://www.lavanguardia.com/sucesos/20261208/11703163/intervenidas-huelva-18-armas-guerra-118-granadas-cometer-vuelcos.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Intervienen en Huelva 18 armas de guerra y 118 granadas que iban a usar en ataques para robar droga a otras bandas",
+     "url": "https://www.eldiario.es/andalucia/huelva/intervienen-huelva-18-armas-guerra-118-granadas-iban-ataques-robar-droga-bandas_1_13722172.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenida una persona e intervenidas 18 armas de guerra y 118 granadas destinadas a cometer 'vuelcos'",
+     "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-08/guardia-civil-incauta-armas-guerra-1tna-1tps_4480130/"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Intervenidas en Huelva 18 armas de guerra y 118 granadas para cometer 'vuelcos'",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/08/intervenidas-huelva-armas-guerra-granadas-cometer-vuelcos-2075519.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un detenido con 18 armas de guerra destinadas a cometer 'vuelcos' de droga de varias bandas de narcos",
+     "url": "https://www.20minutos.es/andalucia/huelva/un-detenido-con-18-armas-guerra-118-granadas-destinadas-cometer-vuelcos-droga-otras-bandas-narcotraficantes_7070711_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "18 armas de guerra y 118 granadas para cometer 'vuelcos': el arsenal incautado por la Guardia Civil en Huelva",
+     "url": "https://www.eldebate.com/espana/andalucia/20261208/18-armas-guerra-118-granadas-cometer-vuelcos-arsenal-incautado-guardia-civil-huelva_489499.html"
+    }
+   ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 1
    },
-   "imagen": null,
-   "generado_por": "manual"
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Guardia_Civil_Huelva%2C_Spain_Steelpike_I%2C_October_1964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Archives Branch, USMC History Division",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Guardia_Civil_Huelva,_Spain_Steelpike_I,_October_1964.jpg"
+   },
+   "generado_por": "claude-suscripcion"
   },
   {
-   "titular": "Desarticulado en Palma un grupo que organizaba fiestas en las que ofrecía droga a menores",
-   "entradilla": "La investigación sigue abierta.",
+   "titular": "Detenido en Leganés un hombre por herir con un cuchillo a su mujer y a su hijo de 9 años",
+   "entradilla": "Ambos están ingresados en el Hospital Clínico San Carlos. Un vecino alertó tras oír gritos y les dio refugio.",
    "que_ha_pasado": [
-    "Las fiestas estaban dirigidas a menores de edad.",
-    "En ellas se ofrecían sustancias estupefacientes."
+    "La agresión ocurrió hacia las 10:00 del martes en el domicilio familiar.",
+    "La mujer, de 51 años, sufrió un traumatismo craneoencefálico y heridas; el niño, heridas incisas en el tórax y en una mano.",
+    "La Policía Nacional detuvo al presunto agresor, de 52 años, e investiga los hechos."
    ],
-   "por_que_importa": "Pone el foco en la protección de menores en el ocio nocturno.",
+   "por_que_importa": "Refleja la violencia dentro de la familia y la importancia de que los vecinos alerten.",
    "categoria": "sucesos",
    "etiquetas": [
-    "palma",
-    "menores",
-    "drogas"
+    "leganés",
+    "violencia en el hogar",
+    "policía nacional"
    ],
    "impacto": 4,
-   "impacto_motivo": "Caso grave pero localizado.",
+   "impacto_motivo": "Caso grave con víctimas, de alcance local.",
    "ambito": "local",
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Palma: desarticulado un grupo que organizaba fiestas donde ofrecían droga a menores",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
    "visiones": null,
    "posturas": [],
    "pruebas": [],
    "registro": [],
-   "aviso": null,
-   "id": "palma-fiestas",
-   "fecha": "2026-12-08T10:33:00+00:00",
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "Sito Miñanco comparece en los juzgados de Cambados",
-   "entradilla": "El histórico narcotraficante gallego ha llegado este martes a los juzgados de Cambados (Pontevedra).",
-   "que_ha_pasado": [
-    "Sito Miñanco ya se encuentra en las dependencias judiciales de Cambados."
-   ],
-   "por_que_importa": "Es una de las figuras más conocidas del narcotráfico gallego.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "sito miñanco",
-    "narcotráfico",
-    "galicia"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Interés informativo alto, efecto social limitado.",
-   "ambito": "autonomico",
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Leganés",
+   "aviso": "La investigación sigue abierta; no se ha informado aún de denuncias previas.",
+   "id": "49c2edf998",
+   "fecha": "2026-12-08T19:20:45+00:00",
    "fuentes": [
     {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
+     "fuente": "europapress",
+     "nombre": "Europa Press",
      "ideologia": "sin-linea",
      "mirada": "centro",
-     "titulo": "Sito Miñanco ya se encuentra en los juzgados de Cambados (Pontevedra)",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
-   "aviso": "Una sola fuente; el motivo de la comparecencia no se ha detallado.",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [],
-   "registro": [],
-   "id": "mino-cambados",
-   "fecha": "2026-12-08T10:35:00+00:00",
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "manual"
-  },
-  {
-   "titular": "Diez gestiones para pagar menos en la Renta de 2026 que hay que hacer antes del 31 de diciembre",
-   "entradilla": "Aportaciones a planes de pensiones, donativos o deducciones por vivienda deben hacerse dentro del año fiscal.",
-   "que_ha_pasado": [
-    "Algunas deducciones del IRPF solo se aplican si el gasto se hace antes de fin de año."
-   ],
-   "por_que_importa": "Afecta a todos los contribuyentes que presentarán la declaración en primavera de 2027.",
-   "categoria": "economia",
-   "etiquetas": [
-    "irpf",
-    "renta 2026",
-    "hacienda",
-    "ahorro"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Útil para el bolsillo, sin cambios normativos.",
-   "ambito": "nacional",
-   "pruebas": [
+     "titulo": "Un hombre agrede a una mujer y a su hijo de 9 años con un arma blanca en un domicilio de Leganés",
+     "url": "https://www.europapress.es/madrid/noticia-hombre-agrede-mujer-hijo-anos-arma-blanca-domicilio-leganes-20261208122005.html"
+    },
     {
-     "tipo": "oficial",
-     "descripcion": "Manual práctico de la Renta (Agencia Tributaria).",
-     "url": "https://sede.agenciatributaria.gob.es"
-    }
-   ],
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
      "mirada": "centro",
-     "titulo": "Diez consejos para ahorrar en la factura de la renta de 2026 antes de que termine el año",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
+     "titulo": "Detenido un hombre por atacar con un cuchillo a su mujer y su hijo de 9 años en Leganés",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703223/detenido-hombre-atacar-cuchillo-mujer-hijo-9-anos-leganes.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un hombre agrede a una mujer y a su hijo de nueve años con un arma blanca en un domicilio de Leganés",
+     "url": "https://www.eldiario.es/madrid/hombre-agrede-mujer-hijo-nueve-anos-arma-blanca-domicilio-leganes_1_13722474.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido tras apuñalar a su mujer y a su hijo de nueve años en Leganés",
+     "url": "https://www.elmundo.es/madrid/2026/12/08/6b17ea52fc6c83574a8b456f.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un hombre acuchilla a su mujer e hijo de 9 años en su vivienda de Leganés",
+     "url": "https://www.abc.es/espana/madrid/hombre-acuchilla-mujer-hijo-anos-vivienda-leganes-20261208121352-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido un hombre tras apuñalar a su mujer y a su hijo de 9 años en Leganés, Madrid",
+     "url": "https://www.elcorreo.com/sociedad/hombre-agrede-mujer-hijo-anos-arma-blanca-20261208141016-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un hombre hiere a una mujer y a su hijo de 9 años con un arma blanca en una vivienda de Leganés (Madrid)",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/08/hombre-hiere-mujer-hijo-9-anos-arma-blanca-vivienda-leganes-madrid-2075521.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Una mujer y su hijo de 9 años, heridos graves tras ser apuñalados por un hombre en una vivienda de Leganés",
+     "url": "https://www.20minutos.es/madrid/una-mujer-su-hijo-9-anos-heridos-graves-tras-ser-agredidos-con-un-arma-blanca-por-un-hombre-un-piso-leganes_7070764_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido un hombre por apuñalar a su mujer y a su hijo de nueve años en Leganés",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-08/detenido-hombre-apunalar-mujer-hijo-leganes/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un hombre agrede a una mujer y a su hijo de 9 años con un cuchillo en un domicilio de Leganés",
+     "url": "https://www.larazon.es/madrid/hombre-agrede-mujer-hijo-9-anos-cuchillo-domicilio-leganes_202612086b17eabecbdd9a279d94a02a.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenido en Leganés tras agredir con un cuchillo a su mujer y a su hijo de 9 años",
+     "url": "https://www.diariodesevilla.es/sociedad/detenido-leganes-agredir-cuchillo-mujer_0_2008686436.html"
     }
    ],
-   "visiones": null,
-   "posturas": [],
-   "registro": [],
-   "aviso": null,
-   "id": "renta-consejos",
-   "fecha": "2026-12-08T09:17:00+00:00",
    "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
+    "izquierda": 1,
+    "centro": 5,
+    "derecha": 5
    },
-   "imagen": null,
-   "generado_por": "manual"
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Leganes-panoramica-040711.jpg/1280px-Leganes-panoramica-040711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Leganes-panoramica-040711.jpg"
+   },
+   "generado_por": "claude-suscripcion"
   },
   {
-   "titular": "Isabel Coixet: «Hay inquietud en el cine por lo que viene, pero hay que esperar a ver»",
-   "entradilla": "La directora habla de la incertidumbre del sector cultural ante el cambio de Gobierno.",
+   "titular": "Muere a los 69 años Frank Miller, autor de «Sin City», «300» y «Batman: el regreso del caballero oscuro»",
+   "entradilla": "El dibujante y guionista estadounidense falleció el domingo 6 de diciembre en un hospital de Nueva York.",
    "que_ha_pasado": [
-    "Entrevista con la agencia EFE en Barcelona."
+    "Según su entorno, murió por una enfermedad cardiovascular aterosclerótica.",
+    "Revolucionó el cómic de superhéroes en los años ochenta con Batman y Daredevil.",
+    "Sus obras «Sin City» y «300» se llevaron al cine; él codirigió la primera."
    ],
-   "por_que_importa": "Las ayudas públicas al cine dependen en buena parte de la política del Gobierno.",
+   "por_que_importa": "Es uno de los autores más influyentes del cómic moderno.",
    "categoria": "cultura",
    "etiquetas": [
-    "cine",
-    "isabel coixet"
+    "frank miller",
+    "cómic",
+    "batman",
+    "obituario"
    ],
-   "impacto": 2,
-   "impacto_motivo": "Opinión de una creadora relevante.",
-   "ambito": "nacional",
-   "fuentes": [
-    {
-     "fuente": "efe",
-     "nombre": "Agencia EFE (vía Infobae)",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Isabel Coixet: \"Hay inquietud en el cine por lo que viene, pero hay que esperar a ver\"",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/"
-    }
-   ],
+   "impacto": 3,
+   "impacto_motivo": "Pérdida cultural relevante sin efectos prácticos.",
+   "ambito": "internacional",
    "visiones": null,
    "posturas": [],
    "pruebas": [],
    "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Frank Miller",
    "aviso": null,
-   "id": "coixet",
-   "fecha": "2026-12-08T09:35:00+00:00",
+   "id": "9c42b5d64c",
+   "fecha": "2026-12-08T19:20:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere Frank Miller, leyenda del cómic y autor de Sin City, 300 o Batman: El regreso del caballero oscuro, a los 69 años",
+     "url": "https://www.culturaocio.com/cine/noticia-muere-frank-miller-leyenda-comic-autor-city-300-batman-regreso-caballero-oscuro-69-anos-20261208175435.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere a los 69 años el genio del cómic Frank Miller, creador de ‘Batman: el regreso del caballero oscuro’, ‘Sin City’ o ‘300’",
+     "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere a los 69 años la leyenda del cómic Frank Miller",
+     "url": "https://www.lavanguardia.com/cultura/20261208/11703319/muere-leyenda-comic-frank-miller-69-anos.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Frank Miller, el autor que revolucionó los superhéroes",
+     "url": "https://www.eldiario.es/cultura/comics/frank-miller-autor-revoluciono-superheroes_1_13722949.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 69 años Frank Miller, leyenda del cómic y creador de 'Batman: el regreso del Caballero Oscuro', 'Sin City' y '300'",
+     "url": "https://www.elmundo.es/cultura/comic/2026/12/08/6b1831c321efa0517e8b456d.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Frank Miller, genio del cómic, a los 69 años",
+     "url": "https://www.abc.es/cultura/muere-frank-miller-genio-comic-anos-20261208175828-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Frank Miller, titán del cómic moderno, creador de 'Batman: el Caballero Oscuro', 'Sin City' o '300'",
+     "url": "https://www.elcorreo.com/culturas/muere-frank-miller-genio-comic-creador-batman-20261208174551-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere el genio del cómic Frank Miller, creador de obras como 'Batman: el Caballero Oscuro regresa', 'Sin City' o '300'",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/08/muere-frank-miller-creador-obras-comic-batman-sin-city-caballero-oscuro-2075552.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Frank Miller, leyenda del cómic y creador de 'Sin City', '300' y 'Batman: el regreso del caballero oscuro'",
+     "url": "https://www.20minutos.es/cultura/muere-frank-miller-leyenda-comic-creador-sin-city-300-los-69-anos_7070863_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere la leyenda del cómic Frank Miller, autor de 'Batman, el regreso del caballero oscuro' y '300'",
+     "url": "https://www.elespanol.com/el-cultural/letras/20261208/muere-leyenda-comic-frank-miller-autor-batman-regreso-caballero-oscuro-sin-city-anos/1003744487071_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Frank Miller a los 69 años, leyenda del cómic que reinventó a Batman y creó ‘Sin City’",
+     "url": "https://theobjective.com/cultura/2026-12-08/muere-frank-miller-leyenda-comic-reinvento-batman-creo-sin-city/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Frank Miller, autor de cómics como \"300\" y \"Sin city\"",
+     "url": "https://www.larazon.es/cultura/literatura/muere-frank-miller-autor-comics-como-300-city_202612086b183ae71a01822aa0b937af.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 69 años Frank Miller, genio del cómic de Marvel y DC Comics y cineasta de éxito",
+     "url": "https://www.eldebate.com/cultura/20261208/muere-69-anos-frank-miller-genio-comic-marvel-dc-comics-cineasta-exito_489616.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere Frank, el genio del cómic que reinventó a Batman, a los 69",
+     "url": "https://www.mundodeportivo.com/elotromundo/gente/20261208/1004260630/muere-frank-miller-genio-comic-reinvento-batman-69-anos-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Frank Miller a los 69 años, leyenda del cómic y creador de ‘Sin City’ y ‘300’",
+     "url": "https://www.diariodesevilla.es/ocio/muere-frank-miller-69-anos_0_2008688440.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Ojalá un Born Again del caballero Frank Miller",
+     "url": "https://www.libertaddigital.com/cultura/2026-12-08/david-vinuesa-ojala-un-born-again-del-caballero-frank-miller-7503071/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 6,
+    "derecha": 8
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Frank_Miller._Barcelona_Internacional_Comics_Convention%2C_2016.JPG/1280px-Frank_Miller._Barcelona_Internacional_Comics_Convention%2C_2016.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ferran Cornellà",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Frank_Miller._Barcelona_Internacional_Comics_Convention,_2016.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Alexandria Ocasio-Cortez será candidata al Senado de EE. UU. en 2028 y no a la presidencia",
+   "entradilla": "La congresista por Nueva York aspira al escaño que dejará el líder demócrata en el Senado, Chuck Schumer.",
+   "que_ha_pasado": [
+    "Lo anunció en un correo y un vídeo a sus seguidores.",
+    "Descarta así competir en las primarias presidenciales demócratas de 2028."
+   ],
+   "por_que_importa": "Deja al ala izquierda del Partido Demócrata sin su candidata más conocida para la Casa Blanca.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "ocasio-cortez",
+    "estados unidos",
+    "senado",
+    "elecciones 2028"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Relevante para la política de EE. UU., efecto indirecto en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Lamenta que la izquierda demócrata pierda a su referente para 2028, aunque valora que refuerce su peso en el Senado.",
+    "centro": "Es una decisión estratégica que favorece un candidato presidencial más centrista y le da a ella una posición sólida en el Senado.",
+    "derecha": "Lo lee como señal de que el ala más izquierdista no tiene opciones reales de ganar la presidencia."
+   },
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "United States Capitol",
+   "aviso": null,
+   "id": "3734ea48f0",
+   "fecha": "2026-12-08T19:20:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la presidencia",
+     "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La progresista Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EE.UU. en el 2028",
+     "url": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU y aparca la carrera presidencial",
+     "url": "https://www.eldiario.es/internacional/alexandria-ocasio-cortez-anuncia-candidatura-senado-aparca-carrera-presidencial_1_13722685.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Alexandria Ocasio-Cortez se postula para suceder al líder demócrata en el Senado y descarta la carrera presidencial",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Ocasio-Cortez se presenta al Senado y deja huérfana a la izquierda de EE.UU. para las presidenciales",
+     "url": "https://www.abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado",
+     "url": "https://www.elcorreo.com/internacional/eeuu/alexandria-ocasiocortez-deja-huerfana-izquierda-presidenciales-2028-20261208160156-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Alexandria Ocasio-Cortez anuncia que no se presentará a la Casa Blanca y será candidata al Senado en EEUU",
+     "url": "https://www.20minutos.es/internacional/alexandra-ocasio-cortez-descarta-presentarse-casa-blanca-anuncia-su-candidatura-senado-eeuu_7070802_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ocasio-Cortez anuncia que se postulará como senadora en 2028 y renuncia a ser candidata a la presidencia de EEUU",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261208/ocasio-cortez-anuncia-postulara-senadora-renuncia-candidata-presidencia-eeuu/1003744486961_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ocasio-Cortez renuncia a la carrera por la Casa Blanca y se presentará al Senado en 2028",
+     "url": "https://theobjective.com/internacional/2026-12-08/ocasio-cortez-renuncia-casa-blanca-2028/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Alexandra Ocasio-Cortez descarta presentarse a la Casa Blanca y anuncia su candidatura al Senado de EE UU",
+     "url": "https://www.larazon.es/internacional/alexandra-ocasiocortez-descarta-presentarse-casa-blanca-anuncia-candidatura-senado_202612086b1807821a01822aa0b91e23.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 6
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Martin Falbisoner",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Bruselas da seis meses a Amazon y Microsoft para adaptar sus servicios en la nube a la ley europea de mercados digitales",
+   "entradilla": "La Comisión Europea designa a AWS y Azure como «guardianes de acceso» para evitar abusos por su dominio del mercado.",
+   "que_ha_pasado": [
+    "Es la primera intervención de la UE sobre las grandes infraestructuras digitales.",
+    "Las dos empresas tienen un plazo máximo de seis meses para cumplir las obligaciones de la Ley de Mercados Digitales (DMA)."
+   ],
+   "por_que_importa": "La mayoría de empresas y administraciones europeas, también españolas, dependen de estas nubes; las nuevas reglas buscan más competencia y menos dependencia.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "unión europea",
+    "amazon",
+    "microsoft",
+    "nube",
+    "dma",
+    "competencia"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a un mercado del que dependen empresas y administraciones.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Celebra que Europa ponga límites al poder de las grandes tecnológicas estadounidenses y reclama una nube pública europea.",
+    "centro": "La competencia en la nube es sana para precios y soberanía digital; el reto es que la regulación no frene la inversión ni acabe en un conflicto comercial con EE. UU.",
+    "derecha": "Advierte del exceso regulatorio europeo, que ahuyenta la inversión, y prefiere fomentar campeones tecnológicos propios."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Apoya la competencia en el mercado digital, con cautela ante la sobrerregulación."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Previsiblemente respalde el control europeo sobre las grandes tecnológicas."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Previsiblemente critique la burocracia de Bruselas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Previsiblemente pida ir más lejos frente al poder de las tecnológicas."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Previsiblemente reclame soberanía digital pública."
+    }
+   ],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "European Commission Berlaymont",
+   "aviso": null,
+   "id": "7dc9f6fd95",
+   "fecha": "2026-12-08T19:20:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+     "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+     "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los servicios en la nube de Amazon y Microsoft deberán cumplir con la Ley de Servicios Digitales de la Unión Europea",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/08/los-servicios-nube-amazon-microsoft-deberan-cumplir-con-ley-servicios-digitales-union-europea-2075513.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Bruselas somete a Amazon y Microsoft a las reglas europeas de competencia en la nube",
+     "url": "https://www.larazon.es/sociedad/bruselas-somete-amazon-microsoft-reglas-europeas-competencia-nube_202612086b181ea4d5ef9f61f4bc8b85.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Bruselas da a Amazon y Microsoft seis meses para adaptar sus servicios en la nube a la Ley de Mercados Digitales",
+     "url": "https://www.diariodesevilla.es/tecnologia/bruselas-amazon-microsoft-nube-ley-mercados-digitales_0_2008688707.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "EmDee",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Abofetean al empresario Vincent Bolloré a las puertas del tribunal de París que lo juzga por corrupción",
+   "entradilla": "El dueño de Vivendi es juzgado hasta el 17 de diciembre por presunta corrupción de un funcionario público extranjero en Togo.",
+   "que_ha_pasado": [
+    "El agresor fue identificado como Michel Bosio, con quien tenía un antiguo litigio.",
+    "El juicio, que comenzó el lunes, investiga la presunta financiación irregular de la campaña del presidente de Togo.",
+    "Se enfrenta a una posible condena de hasta diez años de prisión."
+   ],
+   "por_que_importa": "Bolloré controla un gran grupo de medios en Francia, con influencia en su debate político.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "vincent bolloré",
+    "francia",
+    "corrupción",
+    "togo"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Juicio relevante en Francia, efecto limitado en España.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palais de justice de Paris",
+   "aviso": null,
+   "id": "7b3abd789c",
+   "fecha": "2026-12-08T19:20:48+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vincent Bolloré, abofeteado en el recinto del tribunal de París justo antes de su juicio",
+     "url": "https://www.lavanguardia.com/internacional/20261207/11702751/vincent-bollore-abofeteado-recinto-tribunal-paris-juicio-togo.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El empresario francés Vincent Bolloré, abofeteado a las puertas de un tribunal que lo juzga por “corrupción de funcionario público extranjero”",
+     "url": "https://elpais.com/economia/2026-12-07/el-empresario-frances-vincent-bollore-abofeteado-a-las-puertas-de-un-tribunal-que-lo-juzga-por-corrupcion-de-funcionario-publico-extranjero.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El empresario ultraconservador Vincent Bolloré es abofeteado al llegar a un tribunal en París",
+     "url": "https://www.eldiario.es/internacional/empresario-ultraconservador-vincent-bollore-abofeteado-llegar-tribunal-paris_1_13721504.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Abofetean al magnate francés Vincent Bolloré antes de su juicio por corrupción en África",
+     "url": "https://www.elcorreo.com/internacional/europa/abofetean-magnate-frances-vincent-bollore-juicio-corrupcion-20261207202645-ntrc.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El momento en el que el multimillonario francés Vincent Bolloré recibe una bofetada antes de su juicio por corrupción: «¡Es usted un ladrón!»",
+     "url": "https://www.larazon.es/internacional/momento-que-multimillonario-frances-vincent-bollore-recibe-bofetada-antes-juicio-corrupcion-usted-ladron_202612086b17ca613ff32874f90edbbb.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Bofetón de escándalo al multimillonario francés Vincent Bolloré antes de un juicio por corrupción",
+     "url": "https://www.eldebate.com/internacional/20261208/bofeton-multimillonario-frances-vincent-bollore-antes-juicio-corrupcion_489587.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Palais_de_Justice_de_Paris.jpg/1280px-Palais_de_Justice_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palais_de_Justice_de_Paris.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Florentino Pérez, operado con éxito de una rotura del tendón de Aquiles",
+   "entradilla": "El presidente del Real Madrid fue intervenido el sábado y se recupera en su domicilio.",
+   "que_ha_pasado": [
+    "La lesión fue en la pierna derecha.",
+    "Deberá guardar reposo dos o tres semanas."
+   ],
+   "por_que_importa": "Afecta a la agenda del presidente del club durante su convalecencia.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "florentino pérez",
+    "real madrid"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia personal sin efectos generales.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Santiago Bernabéu",
+   "aviso": null,
+   "id": "a0e33f4927",
+   "fecha": "2026-12-08T19:20:48+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Florentino Pérez, operado de una rotura en el tendón de Aquiles",
+     "url": "https://elpais.com/deportes/2026-12-08/florentino-perez-operado-de-una-rotura-en-el-tendon-de-aquiles.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Florentino Pérez pasa por el quirófano para someterse a una operación del tendón de Aquiles",
+     "url": "https://www.lavanguardia.com/deportes/real-madrid/20261208/11703193/florentino-perez-pasa-quirofano-someterse-operacion-tendon-aquiles.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Florentino Pérez, operado tras sufrir una rotura en el tendón de Aquiles",
+     "url": "https://www.elcorreo.com/deportes/futbol/liga-primera/florentino-perez-operado-tras-sufrir-rotura-tendon-20261208120414-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Florentino Pérez, sometido a una intervención quirúrgica: \"Iniciará un periodo de convalecencia\"",
+     "url": "https://www.20minutos.es/deportes/futbol/florentino-perez-operado-una-rotura-tendon-aquiles_7070753_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Florentino Pérez, operado con éxito tras sufrir una rotura del tendón de Aquiles",
+     "url": "https://theobjective.com/deportes/2026-12-08/florentino-perez-operado-tendon-aquiles/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Florentino Pérez, operado del talón de Aquiles",
+     "url": "https://www.larazon.es/deportes/florentino-perez-operado-talon-aquiles_202612086b17e919cbdd9a279d949f13.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Florentino Pérez, operado con éxito de una rotura en el tendón de Aquiles",
+     "url": "https://www.eldebate.com/deportes/futbol/20261208/florentino-perez-operado-exito-rotura-tendon-aquiles_489530.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Florentino Pérez, operado con éxito de un percance físico",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260521/florentino-perez-operado-exito-percance-fisico.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Florentino Pérez, operado con éxito de una rotura en el tendón de Aquiles",
+     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-08/florentino-perez-operado-con-exito-de-una-rotura-en-el-tendon-de-aquiles-7503007/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Estadio_Santiago_Bernab%C3%A9u_-_01.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La familia Escotet compra a Abanca el 99,66 % del Deportivo de La Coruña por 110 millones",
+   "entradilla": "El banco obtiene una plusvalía de 49,3 millones con la venta.",
+   "que_ha_pasado": [
+    "Escotet Family Office adquiere la participación que Abanca tenía en el club.",
+    "Lo anunció este martes el empresario Juan Carlos Escotet, presidente de Abanca."
+   ],
+   "por_que_importa": "Cambia la propiedad de uno de los clubes históricos del fútbol español.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "deportivo de la coruña",
+    "abanca",
+    "escotet"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Relevante para el club y la ciudad.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio de Riazor",
+   "aviso": null,
+   "id": "b9c8372f87",
+   "fecha": "2026-12-08T19:20:49+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La familia Escotet compra el Deportivo de A Coruña a Abanca, que genera una plusvalía de 49,3 millones",
+     "url": "https://www.lavanguardia.com/deportes/20261208/11703262/familia-escotet-compra-deportivo-coruna-abanca-genera-plusvalia-49-3-millones.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La familia Escotet compra el Deportivo de A Coruña a Abanca",
+     "url": "https://elpais.com/deportes/futbol/2026-12-08/la-familia-escotet-compra-el-deportivo-de-a-coruna-a-abanca.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Abanca vende el Deportivo de La Coruña a la familia Escotet, con 49 millones de plusvalía",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/abanca-vende-deportivo-coruna-familia-escotet-2075522.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La familia Escotet se hace con el Deportivo: compran la participación accionarial de Abanca en el club",
+     "url": "https://www.20minutos.es/deportes/futbol/familia-escotet-compra-deportivo_7070794_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Escotet compra a Abanca el 99,66% del Deportivo de La Coruña por 110 millones",
+     "url": "https://theobjective.com/economia/2026-12-08/escotet-compra-abanca-deportivo-coruna-110-millones/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La familia Escotet acuerda con Abanca la compra del Deportivo",
+     "url": "https://www.mundodeportivo.com/futbol/deportivo-coruna/20261208/1004260556/familia-escotet-acuerda-abanca-compra-deportivo.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La familia Escotet compra a Abanca el Deportivo de la Coruña",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-08/la-familia-escotet-compra-a-abanca-el-deportivo-de-la-coruna-7503030/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
+    "centro": 5,
+    "derecha": 2
    },
    "imagen": null,
-   "generado_por": "manual"
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La NASA publica las primeras imágenes del telescopio espacial Nancy Grace Roman",
+   "entradilla": "El observatorio cartografiará más de mil millones de galaxias para estudiar la materia oscura y la energía oscura.",
+   "que_ha_pasado": [
+    "Las primeras imágenes muestran el centro de la Vía Láctea y una gran panorámica del universo.",
+    "Una de ellas tiene 1.300 millones de píxeles y unos 2,5 millones de estrellas.",
+    "Su gran campo de visión le permite hacer en un día lo que a otros telescopios les lleva semanas."
+   ],
+   "por_que_importa": "Ayudará a entender por qué la expansión del universo se acelera.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "nasa",
+    "telescopio roman",
+    "astronomía",
+    "universo"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Avance científico sin efectos directos en la vida diaria.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Nancy Grace Roman Space Telescope",
+   "aviso": null,
+   "id": "fc53a5b918",
+   "fecha": "2026-12-08T19:20:49+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La NASA abre una ventana a los grandes enigmas del universo: primeras imágenes del telescopio ‘Nancy Grace Roman’",
+     "url": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El telescopio espacial Nancy Grace Roman muestra sus primeras imágenes del universo",
+     "url": "https://www.lavanguardia.com/ciencia/20261207/11702948/telescopio-espacial-nancy-grace-roman-muestra-primeras-imagenes-universo.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La NASA revela las primeras imágenes del telescopio Roman: el centro de la Vía Láctea y una mayor panorámica del universo",
+     "url": "https://www.elespanol.com/ciencia/20261208/nasa-revela-primeras-imagenes-telescopio-roman-centro-via-lactea-mayor-panoramica-universo/1003744486990_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "De la Vía Láctea a las galaxias más lejanas: el nuevo telescopio de la NASA, en imágenes",
+     "url": "https://theobjective.com/galerias/internacional/2026-12-08/galaxias-telescopio-nasa-imagenes/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La NASA publica las primeras imágenes del universo captadas con su telescopio Roman",
+     "url": "https://www.eldebate.com/ciencia/20261208/nasa-publica-primeras-imagenes-universo-captadas-telescopio-roman_489502.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El telescopio Nancy Grace Roman abre el gran angular del universo: la NASA publica las primeras imágenes",
+     "url": "https://www.diariodesevilla.es/tecnologia/telescopio-nancy-grace-roman-nasa-primeras-imagenes_0_2008688294.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La NASA revela las primeras imágenes captadas por su nuevo telescopio espacial",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/ciencia/2026-12-08/la-nasa-revela-las-primeras-imagenes-captadas-por-su-nuevo-telescopio-espacial-7502978/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Banksy rinde homenaje a Michael Caine con una obra en Londres",
+   "entradilla": "El artista convierte dos cámaras de seguridad de Whitehall, cerca de Downing Street, en el rostro del actor británico, fallecido recientemente.",
+   "que_ha_pasado": [
+    "La obra lleva la inscripción «R.I.P., Michael Caine».",
+    "Banksy confirmó la autoría en sus redes sociales.",
+    "Es su primera obra en ocho meses."
+   ],
+   "por_que_importa": "Una pieza de uno de los artistas urbanos más conocidos del mundo.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "banksy",
+    "michael caine",
+    "arte urbano",
+    "londres"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia cultural sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Whitehall London",
+   "aviso": null,
+   "id": "b8bca6dfcd",
+   "fecha": "2026-12-08T19:20:49+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Banksy rinde homenaje a Michael Caine en Londres",
+     "url": "https://elpais.com/cultura/2026-12-07/banksy-rinde-homenaje-a-michael-caine-en-londres.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Banksy reaparece en Londres con una obra dedicada al actor Michael Caine tras su muerte",
+     "url": "https://www.eldiario.es/cultura/banksy-reaparece-londres-obra-dedicada-actor-michael-caine-muerte_1_13721965.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Banksy reaparece en Londres con una obra dedicada al actor Michael Caine tras su muerte",
+     "url": "https://www.elmundo.es/cultura/arte/2026/12/08/6b17a5df21efa0a9528b45ac.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El particular homenaje de Bansky a Michael Caine: un par de cámaras y dos trazos clavan al actor",
+     "url": "https://www.elcorreo.com/gente-estilo/particular-homenaje-bansky-michael-caine-muro-londres-20261208110643-nt.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Banksy reaparece en Londres para homenajear a Michael Caine tras su muerte",
+     "url": "https://www.larazon.es/cultura/banksy-reaparece-londres-homenajear-michael-caine-muerte_202612086b181a51d5ef9f61f4bc8937.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Banksy vuelve a «exponer» en Londres con un homenaje ¿genial? a Michael Caine",
+     "url": "https://www.eldebate.com/cultura/20261208/banksy-vuelve-exponer-londres-homenaje-genial-michael-caine_489508.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Banksy homenajea a Michael Caine con un grafiti en Whitehall, Londres",
+     "url": "https://www.diariodesevilla.es/sociedad/banksy-homenajea-michael-caine-grafiti_0_2008685225.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "\"Descanse en paz, Michael Caine\": Banksy reaparece con un homenaje al actor",
+     "url": "https://www.libertaddigital.com/cultura/arte/2026-12-08/descanse-en-paz-michael-caine-banksy-reaparece-con-un-homenaje-al-actor-7502924/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 5
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "«La bola negra», de Los Javis, logra siete nominaciones a los Globos de Oro y Penélope Cruz opta a mejor actriz de reparto",
+   "entradilla": "La película de Javier Calvo y Javier Ambrossi compite, entre otras categorías, a mejor película y mejor dirección.",
+   "que_ha_pasado": [
+    "Guitarricadelafuente está nominado como actor de reparto y por la canción.",
+    "Alberto Conejero aspira al premio al mejor guion.",
+    "Penélope Cruz suma su quinta candidatura, por «La invitación»."
+   ],
+   "por_que_importa": "Es un éxito internacional poco habitual para el cine español.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "globos de oro",
+    "la bola negra",
+    "los javis",
+    "penélope cruz",
+    "cine español"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Logro cultural relevante, sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Golden Globe Award",
+   "aviso": null,
+   "id": "0be272f9fc",
+   "fecha": "2026-12-08T19:20:49+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "'La bola negra' y sus siete nominaciones a los Globos de Oro",
+     "url": "https://www.lavanguardia.com/cultura/20261207/11702754/nominaciones-la-bola-negra-javis-globos-de-oro-2027.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "‘La bola negra’ hace historia en los Globos de Oro con 7 nominaciones y Penélope Cruz optará al premio por ‘La invitación’",
+     "url": "https://www.eldiario.es/cultura/cine/bola-negra-historia-globos-oro-xx-nominaciones-los-javis-penelope-cruz-optara-premio-invitacion_1_13721196.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La reacción de Penélope Cruz al conocer su nominación al Globo de Oro",
+     "url": "https://www.elcorreo.com/gente-estilo/reaccion-penelope-cruz-conocer-nominacion-globo-oro-20261208162320-nt.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "'La bola negra' consigue siete nominaciones a los Globos de Oro",
+     "url": "https://www.diariodesevilla.es/ocio/bola-negra-siete-nominaciones-globos_0_2008681490.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los Javis logran doble nominación a Mejor Película en los Globos de Oro con 'La Bola Negra'",
+     "url": "https://www.libertaddigital.com/cultura/cine/2026-12-07/los-javis-logran-doble-nominacion-a-mejor-pelicula-en-los-globos-de-oro-con-la-bola-negra-7502806/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Cindy Crawford publica una carta sobre el duelo por la muerte de su hijo",
+   "entradilla": "La modelo habla del dolor dos meses después de la muerte de Presley Gerber, a los 27 años, y pide que no le pregunten cómo está.",
+   "que_ha_pasado": [
+    "Presley Gerber, hijo de Cindy Crawford y Rande Gerber, murió el 20 de septiembre.",
+    "En la carta, Crawford explica el largo camino que tiene por delante en su duelo."
+   ],
+   "por_que_importa": "Un testimonio público sobre el duelo de una madre.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "cindy crawford",
+    "duelo"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Noticia personal.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "",
+   "aviso": "Los medios difieren sobre las circunstancias de la muerte; no las detallamos.",
+   "id": "9fc049fd6c",
+   "fecha": "2026-12-08T19:20:49+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Desgarrador comunicado de Cindy Crawford sobre la muerte de su hijo: “No me preguntes cómo estoy”",
+     "url": "https://www.lavanguardia.com/gente/20261208/11703141/desgarrador-comunicado-cindy-crawford-sobre-muerte-hijo.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El desgarrador mensaje de Cindy Crawford tras el suicidio de su hijo: «Estoy destrozada»",
+     "url": "https://www.abc.es/gente/desgarrador-mensaje-cindy-crawford-tras-suicidio-hijo-20261208164925-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La desgarradora carta de Cindy Crawford dos meses después de la muerte de su hijo: «No me preguntéis cómo estoy»",
+     "url": "https://www.elcorreo.com/gente-estilo/desgarradora-carta-cindy-crawford-dos-meses-despues-20261208084824-nt.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La desgarradora carta de Cindy Crawford dos meses después de la muerte de su hijo: \"Es brutal, me siento destrozada\"",
+     "url": "https://www.larazon.es/gente/famosos/desgarradora-carta-cindy-crawford-dos-meses-despues-muerte-hijo-brutal-siento-destrozada_202612086b17e463d5ef9f61f4bc6e01.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El desgarrador mensaje de Cindy Crawford dos meses después de perder a su hijo: «No volveré a ser la de antes»",
+     "url": "https://www.eldebate.com/gente/20261208/desgarrador-mensaje-cindy-crawford-dos-meses-despues-perder-hijo-no-volvere-antes_489498.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El dolor de Cindy Crawford: \"Sé que no volveré a ser la de antes, y eso me aterra\"",
+     "url": "https://www.mundodeportivo.com/elotromundo/gente/20261208/1004260473/dolor-cindy-crawford-se-no-volvere-me-aterra-dct.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
   }
  ]
 }

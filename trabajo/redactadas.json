@@ -1,1 +1,525 @@
-{}
+{
+ "88c775b6b8": {
+  "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
+  "entradilla": "Los dos partidos también estudiarán reformar la Ley Electoral si la comisión detecta irregularidades en el voto exterior (CERA) o en Melilla. El PSOE lo califica de «iniciativa de enorme gravedad».",
+  "que_ha_pasado": [
+   "PP y Vox impulsarán «de manera coordinada» la impugnación ante la Junta Electoral Central del resultado de Melilla.",
+   "Crearán en el Congreso una comisión de investigación sobre las garantías del sistema electoral.",
+   "Según El Español, si la comisión detecta irregularidades en el voto CERA o en Melilla, plantearán cambios en la Ley Electoral.",
+   "El plazo del escrutinio general del 29-N, incluido el voto de 2.769.645 residentes en el extranjero, terminó el 7 de diciembre.",
+   "El presidente de Castilla-La Mancha, Emiliano García-Page (PSOE), cuestiona la comisión."
+  ],
+  "por_que_importa": "Los partidos que van a gobernar ponen bajo examen el sistema con el que acaban de ganar. Cualquier cambio en la Ley Electoral afecta a cómo se reparten los escaños en todas las elecciones futuras.",
+  "categoria": "politica",
+  "etiquetas": [
+   "pp",
+   "vox",
+   "sistema electoral",
+   "melilla",
+   "voto cera",
+   "comisión de investigación"
+  ],
+  "impacto": 8,
+  "impacto_motivo": "Afecta a la confianza en las elecciones y puede llevar a reformar la Ley Electoral.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Ve un peligro en que los ganadores siembren dudas sobre el sistema electoral sin pruebas públicas, siguiendo el patrón de otras derechas populistas. Teme que sirva para justificar cambios a su favor.",
+   "centro": "Investigar irregularidades concretas es legítimo y el voto exterior y el de Melilla tienen problemas conocidos; lo que debe exigirse es que la comisión trabaje con datos, que no cuestione en bloque un sistema que funciona y que cualquier reforma se pacte con amplio consenso.",
+   "derecha": "Defiende que revisar el voto por correo y el voto exterior refuerza la limpieza electoral, más aún en Melilla, con antecedentes de compra de votos. Ganar las elecciones no impide corregir fallos del sistema."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Defiende revisar posibles irregularidades en el voto CERA y en Melilla para reforzar las garantías electorales."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Coimpulsa la comisión y la impugnación como parte de su exigencia de un sistema electoral más vigilado."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Califica la iniciativa de «enorme gravedad» por poner en duda el sistema electoral."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Previsiblemente la vea como un intento de deslegitimar el sistema democrático."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Previsiblemente denuncie una estrategia de la derecha para cuestionar las instituciones."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "oficial",
+    "descripcion": "Ley Orgánica 5/1985 del Régimen Electoral General (BOE).",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y estudiarán reformar la Ley Electoral."
+   }
+  ],
+  "sugerencia_registro": {
+   "tipo": "promesa",
+   "titulo": "Comisión de investigación PP-Vox sobre el sistema electoral",
+   "motivo": "Comprobar si se constituye, qué concluye y si acaba en una reforma de la Ley Electoral."
+  },
+  "busqueda_imagen": "Congreso de los Diputados",
+  "aviso": null
+ },
+ "cf21b67570": {
+  "titular": "La AfD gobierna por primera vez un estado alemán: Ulrich Siegmund, elegido presidente de Sajonia-Anhalt",
+  "entradilla": "Es la primera vez desde 1945 que la extrema derecha llega al poder en Alemania. Cinco diputados de otros partidos le dieron su voto.",
+  "que_ha_pasado": [
+   "El Parlamento regional eligió a Ulrich Siegmund (AfD) con 44 votos, en la segunda votación.",
+   "Cinco diputados de otros partidos votaron a favor, rompiendo el cordón sanitario.",
+   "Las candidatas conservadora y de La Izquierda no lograron mayoría.",
+   "El canciller Friedrich Merz habló de un «profundo punto de inflexión» y recordó que los derechos fundamentales no dependen de mayorías parlamentarias.",
+   "Hubo incidentes durante la votación y cientos de personas protestaron."
+  ],
+  "por_que_importa": "Alemania es la mayor economía de la UE y el cordón sanitario a la extrema derecha era una de sus reglas políticas básicas desde la posguerra.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "alemania",
+   "afd",
+   "sajonia-anhalt",
+   "merz",
+   "extrema derecha"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Cambio histórico en la política del país más influyente de la UE.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Lo considera un retroceso grave y una advertencia: cuando falla el cordón sanitario, la extrema derecha llega al poder. Lo conecta con el pacto PP-Vox en España.",
+   "centro": "Es un resultado democrático en un parlamento regional, pero preocupa que dependa de cinco votos de otros partidos que rompieron el compromiso de sus grupos; habrá que juzgarlo por lo que haga en el gobierno.",
+   "derecha": "Lo ve como el resultado de ignorar durante años las preocupaciones de muchos votantes por la inmigración y la economía. Critica que se demonice a un partido elegido en las urnas."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Previsiblemente marque distancias con la AfD, con la que no comparte grupo europeo, sin trasladarlo a su relación con Vox."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Previsiblemente lo use como advertencia sobre los pactos con la extrema derecha y lo compare con el acuerdo PP-Vox."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Previsiblemente lo celebre como fin del «cordón sanitario» contra los partidos patriotas."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Previsiblemente lo presente como una amenaza para la democracia europea."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Previsiblemente llame a la movilización antifascista."
+   }
+  ],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Magdeburg Landtag",
+  "aviso": null
+ },
+ "4745acd6dd": {
+  "titular": "Prisión provisional sin fianza para Sito Miñanco tras la incautación de más de cinco toneladas de cocaína",
+  "entradilla": "La jueza de guardia de Cambados aprecia riesgo de fuga, de reiteración delictiva y de destrucción de pruebas. Los otros detenidos de la operación también van a prisión.",
+  "que_ha_pasado": [
+   "José Ramón Prado Bugallo, «Sito Miñanco», de 71 años, fue detenido el domingo en un astillero de A Guarda (Pontevedra).",
+   "En la operación se intervinieron entre cinco y casi seis toneladas de cocaína, según los medios.",
+   "Está investigado por un delito contra la salud pública de extrema gravedad, contrabando y pertenencia a organización criminal.",
+   "Se acogió a su derecho a no declarar."
+  ],
+  "por_que_importa": "Es uno de los narcotraficantes más conocidos de España y su caso muestra la persistencia del narcotráfico en las rías gallegas.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "sito miñanco",
+   "narcotráfico",
+   "cocaína",
+   "galicia",
+   "cambados"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Golpe relevante al narcotráfico con efecto regional.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Pide atacar el blanqueo y el dinero del narco, no solo a los transportistas, y dar alternativas económicas a las zonas costeras.",
+   "centro": "La reincidencia de un capo condenado varias veces plantea preguntas sobre la eficacia de las penas y de la reinserción; el operativo muestra buena coordinación policial.",
+   "derecha": "Pide penas más duras para los reincidentes y más medios para Policía, Guardia Civil y Vigilancia Aduanera."
+  },
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Ría de Arousa",
+  "aviso": null
+ },
+ "26c47a366d": {
+  "titular": "Intervenidas en Huelva 18 armas de guerra y 118 granadas para asaltar a otras bandas de narcos",
+  "entradilla": "La operación «Almáciga» de la Guardia Civil terminó el 2 de diciembre con un detenido y cuatro registros en Huelva capital y Gibraleón.",
+  "que_ha_pasado": [
+   "Se incautaron 18 armas de guerra, 118 granadas, pistolas, chalecos antibalas y uniformes de la Guardia Civil.",
+   "El arsenal iba destinado a «vuelcos»: robos de droga a otros grupos criminales.",
+   "Hay una persona detenida."
+  ],
+  "por_que_importa": "El uso de armamento militar en el narcotráfico eleva el riesgo para los agentes y para los vecinos.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "huelva",
+   "narcotráfico",
+   "armas",
+   "guardia civil"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Riesgo creciente para la seguridad en una zona amplia.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Pide perseguir el tráfico de armas y el dinero del narco y dar alternativas a las zonas más castigadas.",
+   "centro": "La respuesta necesita más medios y coordinación internacional gobierne quien gobierne; la incautación es una buena noticia.",
+   "derecha": "Exige que se declare la zona de especial singularidad y más medios y reconocimiento para los agentes."
+  },
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Guardia Civil Huelva",
+  "aviso": null
+ },
+ "49c2edf998": {
+  "titular": "Detenido en Leganés un hombre por herir con un cuchillo a su mujer y a su hijo de 9 años",
+  "entradilla": "Ambos están ingresados en el Hospital Clínico San Carlos. Un vecino alertó tras oír gritos y les dio refugio.",
+  "que_ha_pasado": [
+   "La agresión ocurrió hacia las 10:00 del martes en el domicilio familiar.",
+   "La mujer, de 51 años, sufrió un traumatismo craneoencefálico y heridas; el niño, heridas incisas en el tórax y en una mano.",
+   "La Policía Nacional detuvo al presunto agresor, de 52 años, e investiga los hechos."
+  ],
+  "por_que_importa": "Refleja la violencia dentro de la familia y la importancia de que los vecinos alerten.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "leganés",
+   "violencia en el hogar",
+   "policía nacional"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Caso grave con víctimas, de alcance local.",
+  "ambito": "local",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Leganés",
+  "aviso": "La investigación sigue abierta; no se ha informado aún de denuncias previas."
+ },
+ "9c42b5d64c": {
+  "titular": "Muere a los 69 años Frank Miller, autor de «Sin City», «300» y «Batman: el regreso del caballero oscuro»",
+  "entradilla": "El dibujante y guionista estadounidense falleció el domingo 6 de diciembre en un hospital de Nueva York.",
+  "que_ha_pasado": [
+   "Según su entorno, murió por una enfermedad cardiovascular aterosclerótica.",
+   "Revolucionó el cómic de superhéroes en los años ochenta con Batman y Daredevil.",
+   "Sus obras «Sin City» y «300» se llevaron al cine; él codirigió la primera."
+  ],
+  "por_que_importa": "Es uno de los autores más influyentes del cómic moderno.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "frank miller",
+   "cómic",
+   "batman",
+   "obituario"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Pérdida cultural relevante sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Frank Miller",
+  "aviso": null
+ },
+ "3734ea48f0": {
+  "titular": "Alexandria Ocasio-Cortez será candidata al Senado de EE. UU. en 2028 y no a la presidencia",
+  "entradilla": "La congresista por Nueva York aspira al escaño que dejará el líder demócrata en el Senado, Chuck Schumer.",
+  "que_ha_pasado": [
+   "Lo anunció en un correo y un vídeo a sus seguidores.",
+   "Descarta así competir en las primarias presidenciales demócratas de 2028."
+  ],
+  "por_que_importa": "Deja al ala izquierda del Partido Demócrata sin su candidata más conocida para la Casa Blanca.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "ocasio-cortez",
+   "estados unidos",
+   "senado",
+   "elecciones 2028"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Relevante para la política de EE. UU., efecto indirecto en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Lamenta que la izquierda demócrata pierda a su referente para 2028, aunque valora que refuerce su peso en el Senado.",
+   "centro": "Es una decisión estratégica que favorece un candidato presidencial más centrista y le da a ella una posición sólida en el Senado.",
+   "derecha": "Lo lee como señal de que el ala más izquierdista no tiene opciones reales de ganar la presidencia."
+  },
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "United States Capitol",
+  "aviso": null
+ },
+ "7dc9f6fd95": {
+  "titular": "Bruselas da seis meses a Amazon y Microsoft para adaptar sus servicios en la nube a la ley europea de mercados digitales",
+  "entradilla": "La Comisión Europea designa a AWS y Azure como «guardianes de acceso» para evitar abusos por su dominio del mercado.",
+  "que_ha_pasado": [
+   "Es la primera intervención de la UE sobre las grandes infraestructuras digitales.",
+   "Las dos empresas tienen un plazo máximo de seis meses para cumplir las obligaciones de la Ley de Mercados Digitales (DMA)."
+  ],
+  "por_que_importa": "La mayoría de empresas y administraciones europeas, también españolas, dependen de estas nubes; las nuevas reglas buscan más competencia y menos dependencia.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "unión europea",
+   "amazon",
+   "microsoft",
+   "nube",
+   "dma",
+   "competencia"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a un mercado del que dependen empresas y administraciones.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Celebra que Europa ponga límites al poder de las grandes tecnológicas estadounidenses y reclama una nube pública europea.",
+   "centro": "La competencia en la nube es sana para precios y soberanía digital; el reto es que la regulación no frene la inversión ni acabe en un conflicto comercial con EE. UU.",
+   "derecha": "Advierte del exceso regulatorio europeo, que ahuyenta la inversión, y prefiere fomentar campeones tecnológicos propios."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Apoya la competencia en el mercado digital, con cautela ante la sobrerregulación."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Previsiblemente respalde el control europeo sobre las grandes tecnológicas."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Previsiblemente critique la burocracia de Bruselas."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Previsiblemente pida ir más lejos frente al poder de las tecnológicas."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Previsiblemente reclame soberanía digital pública."
+   }
+  ],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "European Commission Berlaymont",
+  "aviso": null
+ },
+ "7b3abd789c": {
+  "titular": "Abofetean al empresario Vincent Bolloré a las puertas del tribunal de París que lo juzga por corrupción",
+  "entradilla": "El dueño de Vivendi es juzgado hasta el 17 de diciembre por presunta corrupción de un funcionario público extranjero en Togo.",
+  "que_ha_pasado": [
+   "El agresor fue identificado como Michel Bosio, con quien tenía un antiguo litigio.",
+   "El juicio, que comenzó el lunes, investiga la presunta financiación irregular de la campaña del presidente de Togo.",
+   "Se enfrenta a una posible condena de hasta diez años de prisión."
+  ],
+  "por_que_importa": "Bolloré controla un gran grupo de medios en Francia, con influencia en su debate político.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "vincent bolloré",
+   "francia",
+   "corrupción",
+   "togo"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Juicio relevante en Francia, efecto limitado en España.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palais de justice de Paris",
+  "aviso": null
+ },
+ "a0e33f4927": {
+  "titular": "Florentino Pérez, operado con éxito de una rotura del tendón de Aquiles",
+  "entradilla": "El presidente del Real Madrid fue intervenido el sábado y se recupera en su domicilio.",
+  "que_ha_pasado": [
+   "La lesión fue en la pierna derecha.",
+   "Deberá guardar reposo dos o tres semanas."
+  ],
+  "por_que_importa": "Afecta a la agenda del presidente del club durante su convalecencia.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "florentino pérez",
+   "real madrid"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Noticia personal sin efectos generales.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Estadio Santiago Bernabéu",
+  "aviso": null
+ },
+ "b9c8372f87": {
+  "titular": "La familia Escotet compra a Abanca el 99,66 % del Deportivo de La Coruña por 110 millones",
+  "entradilla": "El banco obtiene una plusvalía de 49,3 millones con la venta.",
+  "que_ha_pasado": [
+   "Escotet Family Office adquiere la participación que Abanca tenía en el club.",
+   "Lo anunció este martes el empresario Juan Carlos Escotet, presidente de Abanca."
+  ],
+  "por_que_importa": "Cambia la propiedad de uno de los clubes históricos del fútbol español.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "deportivo de la coruña",
+   "abanca",
+   "escotet"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Relevante para el club y la ciudad.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Estadio de Riazor",
+  "aviso": null
+ },
+ "fc53a5b918": {
+  "titular": "La NASA publica las primeras imágenes del telescopio espacial Nancy Grace Roman",
+  "entradilla": "El observatorio cartografiará más de mil millones de galaxias para estudiar la materia oscura y la energía oscura.",
+  "que_ha_pasado": [
+   "Las primeras imágenes muestran el centro de la Vía Láctea y una gran panorámica del universo.",
+   "Una de ellas tiene 1.300 millones de píxeles y unos 2,5 millones de estrellas.",
+   "Su gran campo de visión le permite hacer en un día lo que a otros telescopios les lleva semanas."
+  ],
+  "por_que_importa": "Ayudará a entender por qué la expansión del universo se acelera.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "nasa",
+   "telescopio roman",
+   "astronomía",
+   "universo"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Avance científico sin efectos directos en la vida diaria.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Nancy Grace Roman Space Telescope",
+  "aviso": null
+ },
+ "b8bca6dfcd": {
+  "titular": "Banksy rinde homenaje a Michael Caine con una obra en Londres",
+  "entradilla": "El artista convierte dos cámaras de seguridad de Whitehall, cerca de Downing Street, en el rostro del actor británico, fallecido recientemente.",
+  "que_ha_pasado": [
+   "La obra lleva la inscripción «R.I.P., Michael Caine».",
+   "Banksy confirmó la autoría en sus redes sociales.",
+   "Es su primera obra en ocho meses."
+  ],
+  "por_que_importa": "Una pieza de uno de los artistas urbanos más conocidos del mundo.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "banksy",
+   "michael caine",
+   "arte urbano",
+   "londres"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Noticia cultural sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Whitehall London",
+  "aviso": null
+ },
+ "0be272f9fc": {
+  "titular": "«La bola negra», de Los Javis, logra siete nominaciones a los Globos de Oro y Penélope Cruz opta a mejor actriz de reparto",
+  "entradilla": "La película de Javier Calvo y Javier Ambrossi compite, entre otras categorías, a mejor película y mejor dirección.",
+  "que_ha_pasado": [
+   "Guitarricadelafuente está nominado como actor de reparto y por la canción.",
+   "Alberto Conejero aspira al premio al mejor guion.",
+   "Penélope Cruz suma su quinta candidatura, por «La invitación»."
+  ],
+  "por_que_importa": "Es un éxito internacional poco habitual para el cine español.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "globos de oro",
+   "la bola negra",
+   "los javis",
+   "penélope cruz",
+   "cine español"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Logro cultural relevante, sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Golden Globe Award",
+  "aviso": null
+ },
+ "9fc049fd6c": {
+  "titular": "Cindy Crawford publica una carta sobre el duelo por la muerte de su hijo",
+  "entradilla": "La modelo habla del dolor dos meses después de la muerte de Presley Gerber, a los 27 años, y pide que no le pregunten cómo está.",
+  "que_ha_pasado": [
+   "Presley Gerber, hijo de Cindy Crawford y Rande Gerber, murió el 20 de septiembre.",
+   "En la carta, Crawford explica el largo camino que tiene por delante en su duelo."
+  ],
+  "por_que_importa": "Un testimonio público sobre el duelo de una madre.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "cindy crawford",
+   "duelo"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Noticia personal.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "",
+  "aviso": "Los medios difieren sobre las circunstancias de la muerte; no las detallamos."
+ }
+}
