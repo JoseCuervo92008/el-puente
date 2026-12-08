@@ -1,122 +1,426 @@
 {
- "88c775b6b8": {
-  "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
-  "entradilla": "Los dos partidos también estudiarán reformar la Ley Electoral si la comisión detecta irregularidades en el voto exterior (CERA) o en Melilla. El PSOE lo califica de «iniciativa de enorme gravedad».",
+ "e6bbe16069": {
+  "titular": "El Barcelona recibe al Manchester City en la sexta jornada de la Champions sin Lamine Yamal ni Pedri",
+  "entradilla": "El equipo de Hansi Flick juega este martes 8 de diciembre ante el City de Maresca y Haaland con el objetivo de asegurar un puesto entre los ocho primeros de la fase liga.",
   "que_ha_pasado": [
-   "PP y Vox impulsarán «de manera coordinada» la impugnación ante la Junta Electoral Central del resultado de Melilla.",
-   "Crearán en el Congreso una comisión de investigación sobre las garantías del sistema electoral.",
-   "Según El Español, si la comisión detecta irregularidades en el voto CERA o en Melilla, plantearán cambios en la Ley Electoral.",
-   "El plazo del escrutinio general del 29-N, incluido el voto de 2.769.645 residentes en el extranjero, terminó el 7 de diciembre.",
-   "El presidente de Castilla-La Mancha, Emiliano García-Page (PSOE), cuestiona la comisión."
+   "El Barcelona llega al partido con ocho victorias seguidas, según El País.",
+   "Lamine Yamal y Pedri no juegan por baja, según elDiario.es y La Razón.",
+   "Es la sexta jornada de la fase liga de la Champions League.",
+   "El partido se juega en Barcelona y los medios lo siguen en directo."
   ],
-  "por_que_importa": "Los partidos que van a gobernar ponen bajo examen el sistema con el que acaban de ganar. Cualquier cambio en la Ley Electoral afecta a cómo se reparten los escaños en todas las elecciones futuras.",
+  "por_que_importa": "El resultado pesa en la lucha del Barcelona por terminar entre los ocho primeros de la fase liga. Afecta sobre todo a aficionados.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "fc barcelona",
+   "manchester city",
+   "champions league",
+   "hansi flick",
+   "fútbol"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Partido de fútbol sin efectos prácticos más allá de la competición.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Previa y directo en El País, 8-12-2026.",
+    "url": "https://elpais.com/deportes/futbol/2026-12-08/barcelona-manchester-city-en-directo-la-champions-league-en-vivo.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Spotify Camp Nou",
+  "aviso": "Noticia redactada antes de conocerse el resultado del partido."
+ },
+ "7deda7b2f4": {
+  "titular": "PP y Vox recurren ante la Junta Electoral el resultado del 29-N en Melilla",
+  "entradilla": "Los dos partidos presentaron este martes recursos contra la resolución de la Junta Electoral de Zona de Melilla que desestimó sus reclamaciones al escrutinio. Es el paso previo para llevar el caso a la Junta Electoral Central.",
+  "que_ha_pasado": [
+   "PP y Vox recurren la resolución de la Junta Electoral de Zona emitida el domingo, que rechazó sus reclamaciones contra el escrutinio general del viernes.",
+   "Ambos partidos alegan supuestas anomalías durante la jornada electoral del 29 de noviembre.",
+   "La Junta Electoral de Zona consideró que no había datos suficientes para deducir testimonio, según Heraldo de Aragón.",
+   "El objetivo declarado es elevar la impugnación a la Junta Electoral Central."
+  ],
+  "por_que_importa": "Pone a prueba las garantías del recuento en una de las circunscripciones del 29-N. Si la Junta Electoral Central diera la razón a los recurrentes, podría afectar al reparto de escaños de Melilla.",
   "categoria": "politica",
   "etiquetas": [
    "pp",
    "vox",
-   "sistema electoral",
    "melilla",
-   "voto cera",
-   "comisión de investigación"
+   "junta electoral",
+   "elecciones 29-n"
   ],
-  "impacto": 8,
-  "impacto_motivo": "Afecta a la confianza en las elecciones y puede llevar a reformar la Ley Electoral.",
+  "impacto": 6,
+  "impacto_motivo": "Afecta al resultado de una circunscripción y a la confianza en el proceso electoral.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Ve un peligro en que los ganadores siembren dudas sobre el sistema electoral sin pruebas públicas, siguiendo el patrón de otras derechas populistas. Teme que sirva para justificar cambios a su favor.",
-   "centro": "Investigar irregularidades concretas es legítimo y el voto exterior y el de Melilla tienen problemas conocidos; lo que debe exigirse es que la comisión trabaje con datos, que no cuestione en bloque un sistema que funciona y que cualquier reforma se pacte con amplio consenso.",
-   "derecha": "Defiende que revisar el voto por correo y el voto exterior refuerza la limpieza electoral, más aún en Melilla, con antecedentes de compra de votos. Ganar las elecciones no impide corregir fallos del sistema."
+   "izquierda": "Ve en los recursos una forma de sembrar dudas sobre un resultado ya escrutado, sin pruebas que la Junta de Zona haya considerado suficientes. Teme que desgaste la confianza en las elecciones.",
+   "centro": "Recurrir es un derecho previsto en la ley y la Junta Electoral Central es el órgano adecuado para resolverlo. Lo importante es que se decida con datos y que los partidos acaten la decisión final.",
+   "derecha": "Defiende que Melilla ha tenido casos probados de compra de votos y que revisar las anomalías protege la limpieza electoral. Usar los cauces legales es lo contrario de deslegitimar."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "a favor",
-    "argumento": "Defiende revisar posibles irregularidades en el voto CERA y en Melilla para reforzar las garantías electorales."
+    "argumento": "Defiende revisar las anomalías detectadas en Melilla por los cauces de la Junta Electoral."
    },
    {
     "partido": "vox",
     "postura": "a favor",
-    "argumento": "Coimpulsa la comisión y la impugnación como parte de su exigencia de un sistema electoral más vigilado."
+    "argumento": "Recurre junto al PP y reclama más control sobre el voto en Melilla."
    },
    {
     "partido": "psoe",
     "postura": "en contra",
-    "argumento": "Califica la iniciativa de «enorme gravedad» por poner en duda el sistema electoral."
+    "argumento": "Previsiblemente sostenga que el escrutinio es válido y que la Junta de Zona ya rechazó las reclamaciones."
    },
    {
     "partido": "sumar",
     "postura": "en contra",
-    "argumento": "Previsiblemente la vea como un intento de deslegitimar el sistema democrático."
+    "argumento": "Previsiblemente lo vea como un intento de cuestionar un resultado sin pruebas suficientes."
    },
    {
     "partido": "podemos",
     "postura": "en contra",
-    "argumento": "Previsiblemente denuncie una estrategia de la derecha para cuestionar las instituciones."
+    "argumento": "Previsiblemente denuncie una estrategia para poner en duda el sistema electoral."
    }
   ],
   "pruebas": [
    {
     "tipo": "oficial",
-    "descripcion": "Ley Orgánica 5/1985 del Régimen Electoral General (BOE).",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+    "descripcion": "Ley Orgánica 5/1985 del Régimen Electoral General, que regula los recursos ante las juntas electorales (BOE).",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 8-12-2026.",
+    "url": "https://www.lavanguardia.com/politica/20261208/11703295/pp-vox-recurren-junta-electoral-impugnar-resultado-29-n-melilla.html"
    }
   ],
   "registro": [
    {
     "id": "hito-elecciones-29n-2026",
-    "actualizacion": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y estudiarán reformar la Ley Electoral."
+    "actualizacion": "PP y Vox recurren ante la Junta Electoral el resultado de Melilla tras ser desestimadas sus reclamaciones al escrutinio."
    }
   ],
   "sugerencia_registro": {
-   "tipo": "promesa",
-   "titulo": "Comisión de investigación PP-Vox sobre el sistema electoral",
-   "motivo": "Comprobar si se constituye, qué concluye y si acaba en una reforma de la Ley Electoral."
+   "tipo": "hito",
+   "titulo": "Impugnación del resultado del 29-N en Melilla",
+   "motivo": "Seguir qué decide la Junta Electoral Central y si cambia algún escaño."
   },
-  "busqueda_imagen": "Congreso de los Diputados",
+  "busqueda_imagen": "Melilla ciudad",
   "aviso": null
  },
- "cf21b67570": {
-  "titular": "La AfD gobierna por primera vez un estado alemán: Ulrich Siegmund, elegido presidente de Sajonia-Anhalt",
-  "entradilla": "Es la primera vez desde 1945 que la extrema derecha llega al poder en Alemania. Cinco diputados de otros partidos le dieron su voto.",
+ "cb7108e942": {
+  "titular": "Renfe, Ouigo e Iryo retrasan al 17 de diciembre la venta de billetes del AVE entre Madrid y Andalucía",
+  "entradilla": "Las tres operadoras vendían viajes desde el 13 de diciembre, pero Transportes aún no ha dado fecha definitiva para reabrir la línea tras el accidente de Urda.",
   "que_ha_pasado": [
-   "El Parlamento regional eligió a Ulrich Siegmund (AfD) con 44 votos, en la segunda votación.",
-   "Cinco diputados de otros partidos votaron a favor, rompiendo el cordón sanitario.",
-   "Las candidatas conservadora y de La Izquierda no lograron mayoría.",
-   "El canciller Friedrich Merz habló de un «profundo punto de inflexión» y recordó que los derechos fundamentales no dependen de mayorías parlamentarias.",
-   "Hubo incidentes durante la votación y cientos de personas protestaron."
+   "Las operadoras solo permiten ya comprar billetes para viajar a partir del 17 de diciembre.",
+   "Habían vendido billetes para el 13 de diciembre sin confirmación de Adif, según Diario de Sevilla, y devolverán el dinero a los afectados.",
+   "El Ministerio de Transportes trabaja para reabrir el AVE Madrid-Sevilla antes de Navidad, sin fecha garantizada.",
+   "Según El Español, Sevilla lleva unos 20 días sin conexión ferroviaria de alta velocidad con Madrid."
   ],
-  "por_que_importa": "Alemania es la mayor economía de la UE y el cordón sanitario a la extrema derecha era una de sus reglas políticas básicas desde la posguerra.",
-  "categoria": "internacional",
+  "por_que_importa": "Afecta a miles de viajeros entre Madrid y Andalucía en plena campaña de Navidad. La falta de fecha complica planificar desplazamientos.",
+  "categoria": "economia",
   "etiquetas": [
-   "alemania",
-   "afd",
-   "sajonia-anhalt",
-   "merz",
-   "extrema derecha"
+   "alta velocidad",
+   "renfe",
+   "adif",
+   "andalucía",
+   "ministerio de transportes"
   ],
-  "impacto": 7,
-  "impacto_motivo": "Cambio histórico en la política del país más influyente de la UE.",
+  "impacto": 5,
+  "impacto_motivo": "Afecta a un corredor clave y a un colectivo amplio de viajeros.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Pide priorizar la seguridad tras el accidente y reforzar la inversión pública en mantenimiento ferroviario, sin precipitar la reapertura por la presión navideña.",
+   "centro": "La prudencia está justificada, pero vender billetes sin fecha confirmada perjudica a los viajeros. Hace falta un calendario claro y alternativas de transporte mientras tanto.",
+   "derecha": "Critica la falta de planificación del Ministerio y que no exista un plan alternativo para Sevilla tras casi tres semanas de corte."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 8-12-2026.",
+    "url": "https://elpais.com/economia/2026-12-08/renfe-ouigo-e-iryo-retrasan-la-venta-de-billetes-entre-andalucia-y-madrid.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla, 8-12-2026.",
+    "url": "https://www.diariodesevilla.es/sevilla/renfe-iryo-ouigo-suspenden-venta-billetes-ave-13-diciembre-madrid-sevilla_0_2008686777.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Reapertura del AVE Madrid-Andalucía tras el accidente de Urda",
+   "motivo": "Comprobar si se cumple la reapertura antes de Navidad."
+  },
+  "busqueda_imagen": "estación Santa Justa Sevilla",
+  "aviso": null
+ },
+ "d4b2550364": {
+  "titular": "EE UU acusa a tres personas, entre ellas un ejecutivo de Megaspeed, de desviar chips de Nvidia a China",
+  "entradilla": "El Departamento de Justicia de Estados Unidos acusa a Shuwei «Sam» Shao, de la empresa Megaspeed, y a otros dos ciudadanos chinos de introducir ilegalmente en China servidores con chips de inteligencia artificial.",
+  "que_ha_pasado": [
+   "La acusación apunta a una trama para llevar a China servidores con chips de Nvidia valorados en miles de millones de dólares, según El Mundo.",
+   "Megaspeed tiene sede en Singapur.",
+   "Según El Español, directivos de la compañía tuvieron contactos con la principal agencia de espionaje china.",
+   "El fiscal general adjunto afirma que los acusados burlaron presuntamente la ley para transferir tecnología sensible a China."
+  ],
+  "por_que_importa": "Muestra la dificultad de controlar las exportaciones de chips de IA, una pieza central de la rivalidad tecnológica entre EE UU y China que afecta a toda la industria.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "nvidia",
+   "megaspeed",
+   "china",
+   "estados unidos",
+   "chips"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Caso relevante para el comercio tecnológico mundial, sin efecto directo inmediato en España.",
   "ambito": "internacional",
   "visiones": {
-   "izquierda": "Lo considera un retroceso grave y una advertencia: cuando falla el cordón sanitario, la extrema derecha llega al poder. Lo conecta con el pacto PP-Vox en España.",
-   "centro": "Es un resultado democrático en un parlamento regional, pero preocupa que dependa de cinco votos de otros partidos que rompieron el compromiso de sus grupos; habrá que juzgarlo por lo que haga en el gobierno.",
-   "derecha": "Lo ve como el resultado de ignorar durante años las preocupaciones de muchos votantes por la inmigración y la economía. Critica que se demonice a un partido elegido en las urnas."
+   "izquierda": "Advierte de que la guerra tecnológica entre potencias puede derivar en proteccionismo y pide que Europa desarrolle su propia capacidad sin depender de ninguno de los dos bloques.",
+   "centro": "Las restricciones a la exportación solo sirven si se aplican; el caso muestra que los controles tienen fugas. Los acusados tienen derecho a la presunción de inocencia.",
+   "derecha": "Lo ve como prueba de que China usa empresas pantalla y espionaje para obtener tecnología crítica, y respalda controles más duros."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 8-12-2026.",
+    "url": "https://elpais.com/us/2026-12-08/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciudadanos-chinos-de-desviar-chips-de-nvidia-a-china.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Nvidia headquarters",
+  "aviso": "Los acusados no han sido juzgados; rige la presunción de inocencia."
+ },
+ "705c3973d6": {
+  "titular": "Vox prioriza pactar un programa con el PP y considera secundario entrar en el Gobierno",
+  "entradilla": "La portavoz nacional de Familia de Vox, Ainhoa García, dijo este martes en Sevilla que lo fundamental tras el 29-N es acordar un programa de gobierno con el PP.",
+  "que_ha_pasado": [
+   "PP y Vox suman en el Congreso más escaños que la mayoría absoluta tras las elecciones del 29 de noviembre.",
+   "Vox califica de «secundario» formar parte del Gobierno.",
+   "El partido no pone fechas para cerrar el acuerdo programático, según La Razón.",
+   "Vox pide un Gobierno estable que revierta las políticas del anterior Ejecutivo."
+  ],
+  "por_que_importa": "El tipo de acuerdo entre PP y Vox definirá la estabilidad y las prioridades del próximo Gobierno de España.",
+  "categoria": "politica",
+  "etiquetas": [
+   "vox",
+   "pp",
+   "investidura",
+   "gobierno",
+   "elecciones 29-n"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Afecta a la formación del Gobierno de España.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Cree que, dentro o fuera del Gobierno, Vox condicionará el programa del PP en inmigración, igualdad y memoria histórica.",
+   "centro": "Un acuerdo programático por escrito da previsibilidad, pero lo relevante es su contenido y si el PP mantiene compromisos de su propio programa. Falta saber plazos y concesiones.",
+   "derecha": "Valora que Vox ponga por delante las políticas y no los cargos, lo que facilita un Gobierno estable con mayoría absoluta."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Previsiblemente marque distancias con la AfD, con la que no comparte grupo europeo, sin trasladarlo a su relación con Vox."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Previsiblemente lo use como advertencia sobre los pactos con la extrema derecha y lo compare con el acuerdo PP-Vox."
+    "argumento": "Previsiblemente busque un acuerdo que le permita gobernar con estabilidad manteniendo el control del Ejecutivo."
    },
    {
     "partido": "vox",
     "postura": "a favor",
-    "argumento": "Previsiblemente lo celebre como fin del «cordón sanitario» contra los partidos patriotas."
+    "argumento": "Prioriza un acuerdo programático y deja en segundo plano su entrada en el Gobierno."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Previsiblemente advierta de que el programa del PP quedará condicionado por Vox."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Previsiblemente alerte sobre retrocesos en derechos sociales."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Previsiblemente lo presente como la entrada de la ultraderecha en las políticas del Estado."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press, 8-12-2026.",
+    "url": "https://www.europapress.es/andalucia/noticia-vox-sostiene-ahora-fundamental-pactar-programa-pp-secundario-si-entra-gobierno-20261208103931.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Vox prioriza un acuerdo programático con el PP antes que entrar en el Gobierno."
+   }
+  ],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Acuerdo de gobierno PP-Vox tras el 29-N",
+   "motivo": "Seguir si se firma, qué incluye y cómo se cumple."
+  },
+  "busqueda_imagen": "Congreso de los Diputados",
+  "aviso": null
+ },
+ "0ecfd7356d": {
+  "titular": "Nueve detenidos en un after ilegal en Palma donde se ofrecía droga a menores a cambio de sexo",
+  "entradilla": "La Policía Nacional desarticuló en la operación Cayena una red que organizaba fiestas ilegales en una finca de la carretera de Sóller, en Palma.",
+  "que_ha_pasado": [
+   "Cinco detenidos lo están por presunta pertenencia a grupo criminal y tráfico de drogas.",
+   "Uno de ellos está acusado además de un presunto delito de agresión sexual.",
+   "Los agentes hallaron a cuatro chicas menores entre más de 150 asistentes durante el registro, según 20minutos.",
+   "Los medios coinciden en el total de nueve hombres detenidos."
+  ],
+  "por_que_importa": "Afecta a la protección de menores frente a redes de ocio ilegal y explotación sexual en Baleares.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "palma",
+   "policía nacional",
+   "menores",
+   "tráfico de drogas",
+   "operación cayena"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Caso grave con víctimas concretas en un territorio delimitado.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 8-12-2026.",
+    "url": "https://www.lavanguardia.com/local/baleares/20261208/11703189/policia-descubre-after-ilegal-palma-ofrecia-droga-menores-cambio-sexo.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Policía Nacional España",
+  "aviso": "Los detenidos no han sido juzgados; rige la presunción de inocencia."
+ },
+ "8e5a37a0f5": {
+  "titular": "Macron anuncia la construcción de ocho reactores nucleares en Francia",
+  "entradilla": "El presidente francés lo anunció este martes tras presidir el Consejo de Política Nuclear. Se suman a seis reactores ya en marcha y pide a EDF buscar emplazamiento para otros seis.",
+  "que_ha_pasado": [
+   "Francia eleva a 14 los nuevos reactores de su programa nuclear, según El Español.",
+   "Macron calcula que se inaugurará un reactor al año entre 2038 y 2050, según 20minutos.",
+   "Bruselas ha dado un aval inicial, pero no está aclarada la financiación, según El Mundo.",
+   "La Comisión Europea investiga las ayudas públicas a seis reactores con un coste de 72.800 millones, según El Español.",
+   "Francia abandona el plan de 2017 de cerrar reactores."
+  ],
+  "por_que_importa": "Francia es el principal vecino energético de España. Su apuesta nuclear influye en el debate europeo y español sobre el cierre o la prórroga de las centrales.",
+  "categoria": "medioambiente",
+  "etiquetas": [
+   "energía nuclear",
+   "francia",
+   "emmanuel macron",
+   "edf",
+   "soberanía energética"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Decisión estructural en Francia con efectos indirectos en el mercado energético europeo.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Cuestiona el coste y los plazos de la nuclear frente a las renovables y señala el problema de los residuos. Pide que el dinero público priorice opciones más rápidas y baratas.",
+   "centro": "La nuclear aporta electricidad estable y sin emisiones, pero las cifras de coste y el retraso hasta 2038 pesan. La clave es cómo se financiará y si los plazos se cumplen.",
+   "derecha": "Lo ve como un ejemplo de soberanía energética y como argumento para que España no cierre sus centrales."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Defiende alargar la vida de las centrales españolas y ve en Francia un modelo."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Mantiene el calendario de cierre nuclear en España, aunque respeta la decisión soberana de Francia."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Apoya la energía nuclear como garantía de soberanía y precios bajos."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Prefiere invertir en renovables por coste, plazos y residuos."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Rechaza la nuclear por sus riesgos y coste público."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Cinco Días / El País, 8-12-2026.",
+    "url": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos, 8-12-2026.",
+    "url": "https://www.20minutos.es/nacional/macron-anuncia-construccion-ocho-reactores-nucleares-francia-pide-edf-buscar-emplazamiento-para-otros-seis_7070822_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "central nuclear Francia",
+  "aviso": null
+ },
+ "1fd0964674": {
+  "titular": "AfD gobernará por primera vez un estado alemán tras la elección de Ulrich Siegmund en Sajonia-Anhalt",
+  "entradilla": "El candidato de Alternativa para Alemania fue elegido este martes jefe del Gobierno regional en una votación secreta, con el apoyo de al menos cinco diputados de otros partidos.",
+  "que_ha_pasado": [
+   "Es la primera vez desde 1945 que la extrema derecha preside un Gobierno regional en Alemania.",
+   "Al menos cinco diputados de otras formaciones votaron a favor en una votación secreta, según El Mundo.",
+   "Miles de personas protestaron en Magdeburgo, capital de Sajonia-Anhalt, contra la toma de posesión.",
+   "La elección rompe el cordón sanitario que los demás partidos mantenían frente a AfD."
+  ],
+  "por_que_importa": "Cambia el equilibrio político en la principal economía de la UE y reabre el debate europeo sobre los pactos con partidos de extrema derecha.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "afd",
+   "alemania",
+   "sajonia-anhalt",
+   "ulrich siegmund",
+   "cordón sanitario"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Hito político en Alemania con repercusión en toda la UE.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Lo ve como una ruptura grave del consenso democrático alemán posterior a 1945 y responsabiliza a los diputados que lo hicieron posible en secreto.",
+   "centro": "Siegmund llega por un procedimiento parlamentario legal, pero el voto secreto impide saber quién lo apoyó. Habrá que juzgar su Gobierno por sus decisiones y por su respeto a la Constitución alemana.",
+   "derecha": "Sostiene que excluir a un partido con tanto respaldo electoral era insostenible y que la votación refleja la voluntad de los votantes de la región."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Previsiblemente evite pronunciarse sobre partidos de otros países y defienda la autonomía de cada formación."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Previsiblemente lo use como advertencia sobre los pactos con la extrema derecha."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Previsiblemente lo celebre como el fin del aislamiento de partidos afines."
    },
    {
     "partido": "sumar",
@@ -126,400 +430,91 @@
    {
     "partido": "podemos",
     "postura": "en contra",
-    "argumento": "Previsiblemente llame a la movilización antifascista."
+    "argumento": "Previsiblemente denuncie la normalización de la extrema derecha."
    }
   ],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Magdeburg Landtag",
-  "aviso": null
- },
- "4745acd6dd": {
-  "titular": "Prisión provisional sin fianza para Sito Miñanco tras la incautación de más de cinco toneladas de cocaína",
-  "entradilla": "La jueza de guardia de Cambados aprecia riesgo de fuga, de reiteración delictiva y de destrucción de pruebas. Los otros detenidos de la operación también van a prisión.",
-  "que_ha_pasado": [
-   "José Ramón Prado Bugallo, «Sito Miñanco», de 71 años, fue detenido el domingo en un astillero de A Guarda (Pontevedra).",
-   "En la operación se intervinieron entre cinco y casi seis toneladas de cocaína, según los medios.",
-   "Está investigado por un delito contra la salud pública de extrema gravedad, contrabando y pertenencia a organización criminal.",
-   "Se acogió a su derecho a no declarar."
-  ],
-  "por_que_importa": "Es uno de los narcotraficantes más conocidos de España y su caso muestra la persistencia del narcotráfico en las rías gallegas.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "sito miñanco",
-   "narcotráfico",
-   "cocaína",
-   "galicia",
-   "cambados"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Golpe relevante al narcotráfico con efecto regional.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Pide atacar el blanqueo y el dinero del narco, no solo a los transportistas, y dar alternativas económicas a las zonas costeras.",
-   "centro": "La reincidencia de un capo condenado varias veces plantea preguntas sobre la eficacia de las penas y de la reinserción; el operativo muestra buena coordinación policial.",
-   "derecha": "Pide penas más duras para los reincidentes y más medios para Policía, Guardia Civil y Vigilancia Aduanera."
-  },
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ría de Arousa",
-  "aviso": null
- },
- "26c47a366d": {
-  "titular": "Intervenidas en Huelva 18 armas de guerra y 118 granadas para asaltar a otras bandas de narcos",
-  "entradilla": "La operación «Almáciga» de la Guardia Civil terminó el 2 de diciembre con un detenido y cuatro registros en Huelva capital y Gibraleón.",
-  "que_ha_pasado": [
-   "Se incautaron 18 armas de guerra, 118 granadas, pistolas, chalecos antibalas y uniformes de la Guardia Civil.",
-   "El arsenal iba destinado a «vuelcos»: robos de droga a otros grupos criminales.",
-   "Hay una persona detenida."
-  ],
-  "por_que_importa": "El uso de armamento militar en el narcotráfico eleva el riesgo para los agentes y para los vecinos.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "huelva",
-   "narcotráfico",
-   "armas",
-   "guardia civil"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Riesgo creciente para la seguridad en una zona amplia.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Pide perseguir el tráfico de armas y el dinero del narco y dar alternativas a las zonas más castigadas.",
-   "centro": "La respuesta necesita más medios y coordinación internacional gobierne quien gobierne; la incautación es una buena noticia.",
-   "derecha": "Exige que se declare la zona de especial singularidad y más medios y reconocimiento para los agentes."
-  },
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Guardia Civil Huelva",
-  "aviso": null
- },
- "49c2edf998": {
-  "titular": "Detenido en Leganés un hombre por herir con un cuchillo a su mujer y a su hijo de 9 años",
-  "entradilla": "Ambos están ingresados en el Hospital Clínico San Carlos. Un vecino alertó tras oír gritos y les dio refugio.",
-  "que_ha_pasado": [
-   "La agresión ocurrió hacia las 10:00 del martes en el domicilio familiar.",
-   "La mujer, de 51 años, sufrió un traumatismo craneoencefálico y heridas; el niño, heridas incisas en el tórax y en una mano.",
-   "La Policía Nacional detuvo al presunto agresor, de 52 años, e investiga los hechos."
-  ],
-  "por_que_importa": "Refleja la violencia dentro de la familia y la importancia de que los vecinos alerten.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "leganés",
-   "violencia en el hogar",
-   "policía nacional"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Caso grave con víctimas, de alcance local.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Leganés",
-  "aviso": "La investigación sigue abierta; no se ha informado aún de denuncias previas."
- },
- "9c42b5d64c": {
-  "titular": "Muere a los 69 años Frank Miller, autor de «Sin City», «300» y «Batman: el regreso del caballero oscuro»",
-  "entradilla": "El dibujante y guionista estadounidense falleció el domingo 6 de diciembre en un hospital de Nueva York.",
-  "que_ha_pasado": [
-   "Según su entorno, murió por una enfermedad cardiovascular aterosclerótica.",
-   "Revolucionó el cómic de superhéroes en los años ochenta con Batman y Daredevil.",
-   "Sus obras «Sin City» y «300» se llevaron al cine; él codirigió la primera."
-  ],
-  "por_que_importa": "Es uno de los autores más influyentes del cómic moderno.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "frank miller",
-   "cómic",
-   "batman",
-   "obituario"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Pérdida cultural relevante sin efectos prácticos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Frank Miller",
-  "aviso": null
- },
- "3734ea48f0": {
-  "titular": "Alexandria Ocasio-Cortez será candidata al Senado de EE. UU. en 2028 y no a la presidencia",
-  "entradilla": "La congresista por Nueva York aspira al escaño que dejará el líder demócrata en el Senado, Chuck Schumer.",
-  "que_ha_pasado": [
-   "Lo anunció en un correo y un vídeo a sus seguidores.",
-   "Descarta así competir en las primarias presidenciales demócratas de 2028."
-  ],
-  "por_que_importa": "Deja al ala izquierda del Partido Demócrata sin su candidata más conocida para la Casa Blanca.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "ocasio-cortez",
-   "estados unidos",
-   "senado",
-   "elecciones 2028"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Relevante para la política de EE. UU., efecto indirecto en España.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Lamenta que la izquierda demócrata pierda a su referente para 2028, aunque valora que refuerce su peso en el Senado.",
-   "centro": "Es una decisión estratégica que favorece un candidato presidencial más centrista y le da a ella una posición sólida en el Senado.",
-   "derecha": "Lo lee como señal de que el ala más izquierdista no tiene opciones reales de ganar la presidencia."
-  },
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "United States Capitol",
-  "aviso": null
- },
- "7dc9f6fd95": {
-  "titular": "Bruselas da seis meses a Amazon y Microsoft para adaptar sus servicios en la nube a la ley europea de mercados digitales",
-  "entradilla": "La Comisión Europea designa a AWS y Azure como «guardianes de acceso» para evitar abusos por su dominio del mercado.",
-  "que_ha_pasado": [
-   "Es la primera intervención de la UE sobre las grandes infraestructuras digitales.",
-   "Las dos empresas tienen un plazo máximo de seis meses para cumplir las obligaciones de la Ley de Mercados Digitales (DMA)."
-  ],
-  "por_que_importa": "La mayoría de empresas y administraciones europeas, también españolas, dependen de estas nubes; las nuevas reglas buscan más competencia y menos dependencia.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "unión europea",
-   "amazon",
-   "microsoft",
-   "nube",
-   "dma",
-   "competencia"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a un mercado del que dependen empresas y administraciones.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Celebra que Europa ponga límites al poder de las grandes tecnológicas estadounidenses y reclama una nube pública europea.",
-   "centro": "La competencia en la nube es sana para precios y soberanía digital; el reto es que la regulación no frene la inversión ni acabe en un conflicto comercial con EE. UU.",
-   "derecha": "Advierte del exceso regulatorio europeo, que ahuyenta la inversión, y prefiere fomentar campeones tecnológicos propios."
-  },
-  "posturas": [
+  "pruebas": [
    {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Apoya la competencia en el mercado digital, con cautela ante la sobrerregulación."
+    "tipo": "prensa",
+    "descripcion": "El Mundo, 8-12-2026.",
+    "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html"
    },
    {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Previsiblemente respalde el control europeo sobre las grandes tecnológicas."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Previsiblemente critique la burocracia de Bruselas."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Previsiblemente pida ir más lejos frente al poder de las tecnológicas."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Previsiblemente reclame soberanía digital pública."
+    "tipo": "prensa",
+    "descripcion": "La Razón, 8-12-2026.",
+    "url": "https://www.larazon.es/internacional/ultraderechista-siegmund-elegido-jefe-gobierno-sajoniaanhalt_202612086b17ec8ccbdd9a279d94a0e6.html"
    }
   ],
-  "pruebas": [],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "European Commission Berlaymont",
+  "busqueda_imagen": "Magdeburgo parlamento Sajonia-Anhalt",
   "aviso": null
  },
- "7b3abd789c": {
-  "titular": "Abofetean al empresario Vincent Bolloré a las puertas del tribunal de París que lo juzga por corrupción",
-  "entradilla": "El dueño de Vivendi es juzgado hasta el 17 de diciembre por presunta corrupción de un funcionario público extranjero en Togo.",
+ "225f2d0cc9": {
+  "titular": "El Real Madrid gana 83-104 en A Coruña y sigue invicto en la Liga Endesa",
+  "entradilla": "El conjunto de Pedro Martínez sumó ante el Leyma Coruña su undécima victoria seguida en la liga regular de baloncesto.",
   "que_ha_pasado": [
-   "El agresor fue identificado como Michel Bosio, con quien tenía un antiguo litigio.",
-   "El juicio, que comenzó el lunes, investiga la presunta financiación irregular de la campaña del presidente de Togo.",
-   "Se enfrenta a una posible condena de hasta diez años de prisión."
+   "El Leyma Coruña resistió hasta el 27-27 y el Madrid abrió distancia antes del descanso, según Mundo Deportivo.",
+   "Campazzo, Tavares y Damian Jones lideraron al Real Madrid.",
+   "Alonzo Verge anotó 28 puntos y dio seis asistencias para el Coruña.",
+   "El Leyma Coruña solo había perdido un partido en casa esta temporada."
   ],
-  "por_que_importa": "Bolloré controla un gran grupo de medios en Francia, con influencia en su debate político.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "vincent bolloré",
-   "francia",
-   "corrupción",
-   "togo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Juicio relevante en Francia, efecto limitado en España.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Palais de justice de Paris",
-  "aviso": null
- },
- "a0e33f4927": {
-  "titular": "Florentino Pérez, operado con éxito de una rotura del tendón de Aquiles",
-  "entradilla": "El presidente del Real Madrid fue intervenido el sábado y se recupera en su domicilio.",
-  "que_ha_pasado": [
-   "La lesión fue en la pierna derecha.",
-   "Deberá guardar reposo dos o tres semanas."
-  ],
-  "por_que_importa": "Afecta a la agenda del presidente del club durante su convalecencia.",
+  "por_que_importa": "Consolida al Real Madrid como líder invicto de la ACB.",
   "categoria": "deportes",
   "etiquetas": [
-   "florentino pérez",
-   "real madrid"
+   "real madrid",
+   "baloncesto",
+   "liga endesa",
+   "leyma coruña",
+   "acb"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia personal sin efectos generales.",
+  "impacto": 1,
+  "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
-  "pruebas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo, 8-12-2026.",
+    "url": "https://www.mundodeportivo.com/baloncesto/acb/20261208/1004260656/83-104-real-madrid-intratable-gana-coruna-apenas-despeinarse.html"
+   }
+  ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio Santiago Bernabéu",
+  "busqueda_imagen": "Coliseum A Coruña",
   "aviso": null
  },
- "b9c8372f87": {
-  "titular": "La familia Escotet compra a Abanca el 99,66 % del Deportivo de La Coruña por 110 millones",
-  "entradilla": "El banco obtiene una plusvalía de 49,3 millones con la venta.",
+ "e02e6ed427": {
+  "titular": "Rigoberta Bandini anuncia el nacimiento de su segundo hijo",
+  "entradilla": "La cantante barcelonesa y su pareja, el músico Esteban Navarro, han sido padres por segunda vez. Lo anunció con una foto en Instagram.",
   "que_ha_pasado": [
-   "Escotet Family Office adquiere la participación que Abanca tenía en el club.",
-   "Lo anunció este martes el empresario Juan Carlos Escotet, presidente de Abanca."
+   "La artista mostró su embarazo en un concierto en Madrid en junio.",
+   "Compartió la primera imagen del bebé en sus redes sociales.",
+   "Aún no ha desvelado el nombre del niño, según La Vanguardia."
   ],
-  "por_que_importa": "Cambia la propiedad de uno de los clubes históricos del fútbol español.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "deportivo de la coruña",
-   "abanca",
-   "escotet"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Relevante para el club y la ciudad.",
-  "ambito": "autonomico",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio de Riazor",
-  "aviso": null
- },
- "fc53a5b918": {
-  "titular": "La NASA publica las primeras imágenes del telescopio espacial Nancy Grace Roman",
-  "entradilla": "El observatorio cartografiará más de mil millones de galaxias para estudiar la materia oscura y la energía oscura.",
-  "que_ha_pasado": [
-   "Las primeras imágenes muestran el centro de la Vía Láctea y una gran panorámica del universo.",
-   "Una de ellas tiene 1.300 millones de píxeles y unos 2,5 millones de estrellas.",
-   "Su gran campo de visión le permite hacer en un día lo que a otros telescopios les lleva semanas."
-  ],
-  "por_que_importa": "Ayudará a entender por qué la expansión del universo se acelera.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "nasa",
-   "telescopio roman",
-   "astronomía",
-   "universo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Avance científico sin efectos directos en la vida diaria.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Nancy Grace Roman Space Telescope",
-  "aviso": null
- },
- "b8bca6dfcd": {
-  "titular": "Banksy rinde homenaje a Michael Caine con una obra en Londres",
-  "entradilla": "El artista convierte dos cámaras de seguridad de Whitehall, cerca de Downing Street, en el rostro del actor británico, fallecido recientemente.",
-  "que_ha_pasado": [
-   "La obra lleva la inscripción «R.I.P., Michael Caine».",
-   "Banksy confirmó la autoría en sus redes sociales.",
-   "Es su primera obra en ocho meses."
-  ],
-  "por_que_importa": "Una pieza de uno de los artistas urbanos más conocidos del mundo.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "banksy",
-   "michael caine",
-   "arte urbano",
-   "londres"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia cultural sin efectos prácticos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Whitehall London",
-  "aviso": null
- },
- "0be272f9fc": {
-  "titular": "«La bola negra», de Los Javis, logra siete nominaciones a los Globos de Oro y Penélope Cruz opta a mejor actriz de reparto",
-  "entradilla": "La película de Javier Calvo y Javier Ambrossi compite, entre otras categorías, a mejor película y mejor dirección.",
-  "que_ha_pasado": [
-   "Guitarricadelafuente está nominado como actor de reparto y por la canción.",
-   "Alberto Conejero aspira al premio al mejor guion.",
-   "Penélope Cruz suma su quinta candidatura, por «La invitación»."
-  ],
-  "por_que_importa": "Es un éxito internacional poco habitual para el cine español.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "globos de oro",
-   "la bola negra",
-   "los javis",
-   "penélope cruz",
-   "cine español"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Logro cultural relevante, sin efectos prácticos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Golden Globe Award",
-  "aviso": null
- },
- "9fc049fd6c": {
-  "titular": "Cindy Crawford publica una carta sobre el duelo por la muerte de su hijo",
-  "entradilla": "La modelo habla del dolor dos meses después de la muerte de Presley Gerber, a los 27 años, y pide que no le pregunten cómo está.",
-  "que_ha_pasado": [
-   "Presley Gerber, hijo de Cindy Crawford y Rande Gerber, murió el 20 de septiembre.",
-   "En la carta, Crawford explica el largo camino que tiene por delante en su duelo."
-  ],
-  "por_que_importa": "Un testimonio público sobre el duelo de una madre.",
+  "por_que_importa": "Noticia personal de interés para sus seguidores.",
   "categoria": "corazon",
   "etiquetas": [
-   "cindy crawford",
-   "duelo"
+   "rigoberta bandini",
+   "esteban navarro",
+   "música"
   ],
   "impacto": 1,
-  "impacto_motivo": "Noticia personal.",
-  "ambito": "internacional",
+  "impacto_motivo": "Noticia personal sin efectos prácticos.",
+  "ambito": "nacional",
   "visiones": null,
   "posturas": [],
-  "pruebas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 8-12-2026.",
+    "url": "https://elpais.com/gente/2026-12-08/rigoberta-bandini-madre-de-su-segundo-hijo.html"
+   }
+  ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "",
-  "aviso": "Los medios difieren sobre las circunstancias de la muerte; no las detallamos."
+  "busqueda_imagen": "Rigoberta Bandini concierto",
+  "aviso": null
  }
 }
