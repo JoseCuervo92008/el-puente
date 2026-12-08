@@ -65,8 +65,8 @@ class Noticia(BaseModel):
     impacto: int = Field(description="Impacto social de 1 a 10 según la escala del sistema.")
     impacto_motivo: str
     ambito: Literal["internacional", "nacional", "autonomico", "local"]
-    visiones: Visiones
-    posturas: list[Postura]
+    visiones: Visiones | None = Field(description="Null solo si la noticia no tiene ninguna lectura política o social discutible (obituarios, cultura, deportes, sucesos sin debate público).")
+    posturas: list[Postura] = Field(description="Solo si la noticia toca política, economía, justicia o leyes; si no, lista vacía.")
     pruebas: list[Prueba]
     registro: list[EnlaceRegistro]
     sugerencia_registro: Sugerencia | None = Field(description="Si la noticia contiene una promesa, medida, juicio o hito que merezca seguimiento y no está en el registro.")
