@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Puente · Noticias sin agenda</title>
+<meta name="claude:search" content="Periódico digital español de muestra con titulares objetivos, nivel de impacto social y tres miradas (izquierda, centro y derecha) en cada noticia. El lector elige su mirada y sus temas prioritarios en la cabecera. Incluye una sección de memoria con promesas, medidas y juicios, y un directorio de periódicos con su línea editorial.">
+<meta name="description" content="El Puente: noticias de España con titulares objetivos, tres miradas (izquierda, centro y derecha) y memoria de promesas, medidas y juicios.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 38'%3E%3Cpath d='M2 30h60M8 30V18M56 30V18M2 18c10-14 50-14 60 0' fill='none' stroke='%230f5c6e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-pagina="portada">
+<div class="barra"><div class="envoltura">
+  <span id="fecha"></span>
+  <nav class="nav" aria-label="Secciones">
+    <a href="index.html" aria-current="page">Noticias</a>
+    <a href="memoria.html" >Memoria</a>
+    <a href="periodicos.html" >Periódicos</a>
+    <a href="metodologia.html" >Cómo trabajamos</a>
+  </nav>
+</div></div>
+<header class="cabecera envoltura">
+  <a class="logo" href="index.html">
+    <svg viewBox="0 0 64 38" aria-hidden="true"><path d="M2 30h60M8 30V18M56 30V18M20 30v-9M32 30v-7M44 30v-9M2 18c10-14 50-14 60 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+    <h1>El Puente</h1>
+  </a>
+  <p class="lema">Noticias sin agenda. Memoria sin olvido.</p>
+</header>
+<main class="envoltura">
+  <section class="prefs" aria-label="Personaliza tu portada">
+    <div class="recuadro">
+      <h2>Tu mirada</h2>
+      <div class="segmentos" id="mirada" role="group" aria-label="Mirada ideológica">
+        <button data-v="izquierda">Izquierda</button>
+        <button data-v="centro">Centro</button>
+        <button data-v="derecha">Derecha</button>
+        <button data-v="todas">Las tres</button>
+      </div>
+      <p class="ayuda" id="ayuda-mirada"></p>
+      <label class="interruptor"><input type="checkbox" id="ciegos"> Ver solo puntos ciegos (noticias que un lado cuenta y el otro calla)</label>
+    </div>
+    <div class="recuadro">
+      <h2>Tus prioridades</h2>
+      <div class="chips" id="categorias" aria-label="Temas: un clic prioriza, dos ocultan"></div>
+      <div class="fila-tiempo">
+        <span>¿Cuánto tiempo tienes?</span>
+        <div class="segmentos" id="tiempo" role="group" aria-label="Tiempo de lectura">
+          <button data-t="3">3 min</button><button data-t="10">10 min</button><button data-t="todo">Todo</button>
+        </div>
+        <button class="boton" id="restablecer" style="margin:0 0 0 auto;padding:4px 12px;font-size:13px">Restablecer</button>
+      </div>
+      <p class="ayuda">Un clic en un tema lo prioriza (★), otro lo oculta. Tu configuración se recuerda en este navegador sin registrarte.</p>
+    </div>
+  </section>
+  <p class="aviso-demo" id="demo" hidden>Edición de muestra: estas noticias se han redactado a mano a partir de teletipos y medios del 8 de diciembre de 2026 para enseñar el formato. Las fotos se añadirán automáticamente desde Wikimedia Commons cuando el sistema esté en marcha.</p>
+  <div class="estado-edicion"><span id="recuento"></span><span id="actualizado"></span></div>
+  <section class="rejilla" id="noticias" aria-live="polite"></section>
+  <div class="anuncio">Espacio publicitario</div>
+</main>
+<dialog class="detalle" id="detalle"><div id="detalle-contenido" style="position:relative"></div></dialog>
+<footer><div class="envoltura">
+  <div><b>El Puente</b> · Periódico digital independiente y automatizado.<br>Enlazamos siempre a los medios originales; no reproducimos sus textos ni sus fotos.</div>
+  <div><a href="metodologia.html#privacidad">Privacidad y cookies</a> · <a href="metodologia.html#ia">Uso de IA</a> · <a href="metodologia.html#contacto">Contacto y rectificaciones</a></div>
+</div></footer>
+</body>
+</html>

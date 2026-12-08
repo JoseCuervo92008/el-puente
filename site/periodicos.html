@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Periódicos de España · El Puente</title>
+<meta name="description" content="El Puente: noticias de España con titulares objetivos, tres miradas (izquierda, centro y derecha) y memoria de promesas, medidas y juicios.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 38'%3E%3Cpath d='M2 30h60M8 30V18M56 30V18M2 18c10-14 50-14 60 0' fill='none' stroke='%230f5c6e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-pagina="periodicos">
+<div class="barra"><div class="envoltura">
+  <span id="fecha"></span>
+  <nav class="nav" aria-label="Secciones">
+    <a href="index.html" >Noticias</a>
+    <a href="memoria.html" >Memoria</a>
+    <a href="periodicos.html" aria-current="page">Periódicos</a>
+    <a href="metodologia.html" >Cómo trabajamos</a>
+  </nav>
+</div></div>
+<header class="cabecera envoltura">
+  <a class="logo" href="index.html">
+    <svg viewBox="0 0 64 38" aria-hidden="true"><path d="M2 30h60M8 30V18M56 30V18M20 30v-9M32 30v-7M44 30v-9M2 18c10-14 50-14 60 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+    <h1>El Puente</h1>
+  </a>
+  <p class="lema">Noticias sin agenda. Memoria sin olvido.</p>
+</header>
+<main class="envoltura">
+  <p class="intro">Los medios que leemos, cómo los clasificamos y la nota de calidad que les damos. La línea ideológica describe su línea editorial percibida, no juzga a sus periodistas.</p>
+  <div class="selects">
+    <input id="f-busca" type="search" placeholder="Buscar medio">
+    <select id="f-ideo"><option value="">Toda línea</option><option value="izquierda">Izquierda</option><option value="centro-izquierda">Centro-izquierda</option><option value="centro">Centro</option><option value="sin-linea">Sin línea</option><option value="centro-derecha">Centro-derecha</option><option value="derecha">Derecha</option><option value="independentista">Independentista</option><option value="nacionalista">Nacionalista</option></select>
+    <select id="f-ambito"><option value="">Todo ámbito</option><option value="nacional">Nacional</option><option value="regional">Regional</option><option value="comarcal">Comarcal</option><option value="agencia">Agencia</option><option value="publico">Público</option></select>
+    <select id="f-tipo"><option value="">Todo tipo</option></select>
+  </div>
+  <p style="text-align:center;color:var(--gris);font-size:14px" id="total"></p>
+  <table class="tabla-medios">
+    <thead><tr><th data-k="nombre">Medio</th><th data-k="ideologia">Línea editorial</th><th class="oculto-movil" data-k="ambito">Ámbito</th><th class="oculto-movil">Tipo</th><th data-k="nota">Nota</th><th data-k="referencia" title="Se lee automáticamente cada pocas horas">Referencia</th></tr></thead>
+    <tbody id="medios"></tbody>
+  </table>
+  <div class="texto"><h2>Cómo ponemos la nota</h2><ul id="criterios"></ul>
+  <p>La nota inicial es una valoración orientativa que revisamos con evidencias: rectificaciones publicadas, sentencias por informaciones falsas y verificaciones de Maldita.es y Newtral. Si diriges un medio y crees que la nota es injusta, escríbenos con datos.</p></div>
+</main>
+<footer><div class="envoltura">
+  <div><b>El Puente</b> · Periódico digital independiente y automatizado.<br>Enlazamos siempre a los medios originales; no reproducimos sus textos ni sus fotos.</div>
+  <div><a href="metodologia.html#privacidad">Privacidad y cookies</a> · <a href="metodologia.html#ia">Uso de IA</a> · <a href="metodologia.html#contacto">Contacto y rectificaciones</a></div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+name: Edición automática (borrador)
+
+on:
+  schedule:
+    - cron: "0 5,8,11,14,17,20 * * *"   # 6 ediciones al día (hora UTC)
+  workflow_dispatch:
+    inputs:
+      sin_ia:
+        description: "Generar sin IA (solo titulares agrupados, gratis)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: borrador
+  cancel-in-progress: false
+
+jobs:
+  edicion:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      EP_MODELO: ${{ vars.EP_MODELO || 'claude-opus-5-5' }}
+      EP_MAX_NOTICIAS: ${{ vars.EP_MAX_NOTICIAS || '15' }}
+      SIN_IA: ${{ inputs.sin_ia && 'true' || 'false' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: ¿Hay clave de la IA?
+        id: clave
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ] && [ "$SIN_IA" != "true" ]; then
+            echo "::notice::Falta el secreto ANTHROPIC_API_KEY: no se genera edición."
+            echo "seguir=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "seguir=si" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.clave.outputs.seguir == 'si'
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        if: steps.clave.outputs.seguir == 'si'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Preparar la rama de borrador
+        if: steps.clave.outputs.seguir == 'si'
+        run: |
+          pip install -r requirements.txt
+          git config user.name "El Puente (bot)"
+          git config user.email "bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin borrador >/dev/null; then
+            git checkout -B borrador origin/borrador
+            git merge --no-edit -X theirs origin/main || true
+          else
+            git checkout -b borrador
+          fi
+      - name: Generar la edición
+        if: steps.clave.outputs.seguir == 'si'
+        run: |
+          if [ "$SIN_IA" = "true" ]; then python -m pipeline.main --sin-ia; else python -m pipeline.main; fi
+      - name: Subir el borrador y abrir o actualizar la revisión
+        if: steps.clave.outputs.seguir == 'si'
+        run: |
+          git add site/data data
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Borrador de edición $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -u origin borrador
+          N=$(python -m pipeline.borrador cuerpo /tmp/cuerpo.md)
+          TITULO="Edición para aprobar: $N noticias ($(TZ=Europe/Madrid date +'%d/%m %H:%M'))"
+          PR=$(gh api "repos/$GITHUB_REPOSITORY/pulls?head=${GITHUB_REPOSITORY_OWNER}:borrador&state=open" --jq '.[0].number // empty')
+          if [ -n "$PR" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$PR" -f title="$TITULO" -F body=@/tmp/cuerpo.md >/dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title="$TITULO" -f head=borrador -f base=main -F body=@/tmp/cuerpo.md >/dev/null
+          fi

@@ -1,0 +1,17 @@
+{
+  "categorias": [
+    {"id":"politica","nombre":"Política","peso_base":1.0,"icono":"🏛️"},
+    {"id":"economia","nombre":"Economía","peso_base":1.0,"icono":"📈"},
+    {"id":"justicia","nombre":"Justicia","peso_base":1.0,"icono":"⚖️"},
+    {"id":"sociedad","nombre":"Sociedad","peso_base":0.9,"icono":"👥"},
+    {"id":"internacional","nombre":"Internacional","peso_base":0.9,"icono":"🌍"},
+    {"id":"tecnologia","nombre":"Tecnología y ciencia","peso_base":0.85,"icono":"🔬"},
+    {"id":"salud","nombre":"Salud","peso_base":0.9,"icono":"🩺"},
+    {"id":"educacion","nombre":"Educación","peso_base":0.85,"icono":"🎓"},
+    {"id":"medioambiente","nombre":"Medio ambiente","peso_base":0.85,"icono":"🌱"},
+    {"id":"sucesos","nombre":"Sucesos","peso_base":0.7,"icono":"🚨"},
+    {"id":"cultura","nombre":"Cultura","peso_base":0.7,"icono":"🎭"},
+    {"id":"deportes","nombre":"Deportes","peso_base":0.5,"icono":"⚽"},
+    {"id":"corazon","nombre":"Corazón","peso_base":0.4,"icono":"💗"}
+  ]
+}

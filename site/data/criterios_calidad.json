@@ -1,0 +1,10 @@
+{
+  "_nota": "Criterios para la nota de calidad (1-10) de cada medio. Se ponderan y se redondean. La nota inicial es una estimación editorial que debe revisarse periódicamente con evidencias (rectificaciones, sentencias, verificaciones de Maldita/Newtral).",
+  "criterios": [
+    {"id":"rigor","nombre":"Rigor y verificación","peso":0.30,"descripcion":"Cita fuentes identificables, contrasta, distingue hechos de rumores."},
+    {"id":"rectificaciones","nombre":"Historial de rectificaciones","peso":0.20,"descripcion":"Pocas rectificaciones o condenas por informaciones falsas; rectifica con visibilidad cuando se equivoca."},
+    {"id":"separacion","nombre":"Separación información/opinión","peso":0.20,"descripcion":"Las piezas de opinión están señaladas y no se mezclan con la información."},
+    {"id":"titulares","nombre":"Titulares sin clickbait","peso":0.15,"descripcion":"El titular resume el hecho y no exagera ni esconde la información."},
+    {"id":"transparencia","nombre":"Transparencia","peso":0.15,"descripcion":"Propiedad, financiación y autoría claras; código deontológico público."}
+  ]
+}

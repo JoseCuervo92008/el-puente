@@ -1,0 +1,10 @@
+{
+  "_nota": "Partidos con sección de postura en cada noticia. Mientras no haya portavoz real, la postura se genera automáticamente y se marca como 'estimada'. Para dar paso a un portavoz real, rellena 'portavoz' y publica su texto en data/posturas_oficiales/<id_noticia>/<partido>.md. Los partidos independentistas no tienen sección por decisión editorial (ver README); para cambiarlo basta con añadirlos aquí.",
+  "partidos": [
+    {"id":"pp","nombre":"PP","nombre_largo":"Partido Popular","espectro":"centro-derecha","color":"#1d84ce","portavoz":null},
+    {"id":"psoe","nombre":"PSOE","nombre_largo":"Partido Socialista Obrero Español","espectro":"centro-izquierda","color":"#e30613","portavoz":null},
+    {"id":"vox","nombre":"Vox","nombre_largo":"Vox","espectro":"derecha","color":"#5ac035","portavoz":null},
+    {"id":"sumar","nombre":"Sumar","nombre_largo":"Sumar / Frente Amplio","espectro":"izquierda","color":"#e5007d","portavoz":null},
+    {"id":"podemos","nombre":"Podemos","nombre_largo":"Podemos","espectro":"izquierda","color":"#6b2c91","portavoz":null}
+  ]
+}

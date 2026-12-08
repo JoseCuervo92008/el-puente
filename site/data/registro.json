@@ -1,0 +1,466 @@
+{
+ "actualizado": "2026-12-08",
+ "_nota": "Registro de memoria de El Puente. Cada elemento lleva fuentes. Las entradas con 'automatico: true' las añade el motor y deben revisarse. 'verificado' indica la fecha de la última comprobación humana.",
+ "mandatos": [
+  {
+   "id": "xv-legislatura",
+   "nombre": "XV Legislatura · Gobierno de Pedro Sánchez (PSOE-Sumar)",
+   "inicio": "2023-11-16",
+   "fin": "2026-10-05",
+   "estado": "terminado",
+   "resumen": "Gobierno de coalición PSOE-Sumar investido en noviembre de 2023 con el apoyo de ERC, Junts, Bildu, PNV, BNG y CC. Terminó con la disolución de las Cortes el 5 de octubre de 2026, después de que el Congreso tumbara sus decretos de vivienda.",
+   "balance": [
+    {
+     "valoracion": "cumplido",
+     "hecho": "Aprobó la Ley de Amnistía (Ley Orgánica 1/2024), comprometida en el acuerdo de investidura con Junts y ERC. Medida muy controvertida; el Tribunal Constitucional la avaló en lo esencial.",
+     "elemento": "medida-ley-amnistia"
+    },
+    {
+     "valoracion": "incumplido",
+     "hecho": "La reducción de la jornada laboral a 37,5 horas, compromiso del acuerdo PSOE-Sumar, fue rechazada por el Congreso en septiembre de 2025.",
+     "elemento": "medida-jornada-37-5"
+    },
+    {
+     "valoracion": "incumplido",
+     "hecho": "El Congreso tumbó sus decretos de vivienda; el presidente disolvió las Cortes el 5 de octubre de 2026.",
+     "elemento": "hito-disolucion-2026"
+    },
+    {
+     "valoracion": "negativo",
+     "hecho": "Su exministro de Transportes José Luis Ábalos fue condenado por el Tribunal Supremo a 24 años de prisión por corrupción (caso Koldo).",
+     "elemento": "juicio-caso-koldo"
+    },
+    {
+     "valoracion": "negativo",
+     "hecho": "El fiscal general del Estado nombrado por el Gobierno, Álvaro García Ortiz, fue condenado por el Tribunal Supremo por revelación de datos reservados.",
+     "elemento": "juicio-fiscal-general"
+    }
+   ],
+   "pendiente": "Balance en elaboración: faltan los indicadores de empleo, precios, vivienda, deuda y presupuestos con datos oficiales (INE, Banco de España, Eurostat)."
+  },
+  {
+   "id": "xvi-legislatura",
+   "nombre": "XVI Legislatura",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "estado": "por-empezar",
+   "resumen": "Tras las elecciones del 29 de noviembre de 2026, PP (132 escaños) y Vox (52) suman mayoría absoluta y negocian un programa de gobierno. Constitución de las Cortes prevista el 23 de diciembre; investidura de Alberto Núñez Feijóo prevista para enero de 2027 (sin fecha oficial).",
+   "balance": [],
+   "pendiente": "El seguimiento de promesas empieza con la investidura."
+  }
+ ],
+ "elementos": [
+  {
+   "id": "hito-elecciones-29n-2026",
+   "tipo": "hito",
+   "titulo": "Elecciones generales del 29 de noviembre de 2026",
+   "actor": "Electorado",
+   "estado": "celebrado",
+   "fecha_inicio": "2026-11-29",
+   "resumen": "PP 132 escaños (32,5 %), PSOE 117 (28,9 %), Vox 52 (16,1 %), ERC 11, Sumar/Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, PNV 3, Compromís 3, BNG 2, CC 2, UPN 2. Participación provisional: 79,52 %.",
+   "cronologia": [
+    {
+     "fecha": "2026-10-05",
+     "hecho": "Disolución de las Cortes y convocatoria electoral.",
+     "fuente": "https://www.politicaelectoral.com/es/espana/eventos/elecciones-generales-29n-2026"
+    },
+    {
+     "fecha": "2026-11-29",
+     "hecho": "Jornada electoral.",
+     "fuente": "https://www.politicaelectoral.com/es/espana/eventos/elecciones-generales-29n-2026"
+    },
+    {
+     "fecha": "2026-11-30",
+     "hecho": "Pedro Sánchez dimite como secretario general del PSOE; sigue como presidente en funciones.",
+     "fuente": "https://www.politicaelectoral.com/es/espana/eventos/elecciones-generales-29n-2026"
+    },
+    {
+     "fecha": "2026-12-04",
+     "hecho": "El escrutinio general pasa un escaño de A Coruña del BNG al PSOE (117 escaños).",
+     "fuente": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
+    },
+    {
+     "fecha": "2026-12-07",
+     "hecho": "PP y Vox acuerdan impugnar ante la Junta Electoral Central el resultado de Melilla y promover una comisión de investigación sobre el censo.",
+     "fuente": "https://www.politicaelectoral.com/es/espana/eventos/negociacion-pp-vox-gobierno-feijoo-2026"
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Resultados oficiales del Ministerio del Interior (infoelectoral.interior.gob.es) y proclamación de la Junta Electoral Central.",
+     "url": "https://infoelectoral.interior.gob.es"
+    }
+   ],
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "hito-disolucion-2026",
+   "tipo": "hito",
+   "titulo": "Disolución de las Cortes tras la derrota de los decretos de vivienda",
+   "actor": "Gobierno de España (PSOE-Sumar)",
+   "estado": "celebrado",
+   "fecha_inicio": "2026-10-05",
+   "resumen": "Pedro Sánchez disolvió las Cortes después de que el Congreso tumbara sus decretos de vivienda, y convocó elecciones para el 29 de noviembre.",
+   "cronologia": [
+    {
+     "fecha": "2026-10-05",
+     "hecho": "Real decreto de disolución de las Cortes Generales.",
+     "fuente": "https://www.politicaelectoral.com/es/espana/eventos/elecciones-generales-29n-2026"
+    }
+   ],
+   "pruebas": [],
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "juicio-caso-koldo",
+   "tipo": "juicio",
+   "titulo": "Caso Koldo (pieza del Tribunal Supremo): Ábalos, Koldo García y Aldama",
+   "actor": "Exministro de Transportes (PSOE)",
+   "estado": "sentencia",
+   "fecha_inicio": "2024-02-20",
+   "resumen": "El Tribunal Supremo condenó en junio de 2026 a José Luis Ábalos a 24 años y 3 meses de prisión (máximo de cumplimiento efectivo de 15 años y 18 meses) por organización criminal, cohecho, tráfico de influencias y malversación; a Koldo García a 19 años y 8 meses; y a Víctor de Aldama a 4 años y medio, rebajados por su colaboración. Absueltos en los episodios de los salvoconductos y de Pilot Real State.",
+   "cronologia": [
+    {
+     "fecha": "2024-02-20",
+     "hecho": "La Guardia Civil detiene a Koldo García, exasesor de Ábalos, por presuntas comisiones en contratos de mascarillas.",
+     "fuente": "https://es.wikipedia.org/wiki/Caso_Koldo"
+    },
+    {
+     "fecha": "2025-11",
+     "hecho": "El Supremo envía a prisión provisional a Ábalos y a Koldo García.",
+     "fuente": "https://es.wikipedia.org/wiki/Caso_Koldo"
+    },
+    {
+     "fecha": "2026-06-22",
+     "hecho": "Sentencia de la Sala Segunda del Tribunal Supremo (Causa Especial 20775/2020), por unanimidad.",
+     "fuente": "https://www.moncloa.com/2026/06/22/sentencia-supremo-caso-abalos-3388217/"
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Sentencia del Tribunal Supremo, Sala de lo Penal, Causa Especial 20775/2020 (buscador CENDOJ del Poder Judicial).",
+     "url": "https://www.poderjudicial.es/search/indexAN.jsp"
+    }
+   ],
+   "pendiente": "Otras piezas del caso (Santos Cerdán, obras públicas) siguen en instrucción; comprobar su estado.",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "juicio-fiscal-general",
+   "tipo": "juicio",
+   "titulo": "Juicio al fiscal general del Estado, Álvaro García Ortiz",
+   "actor": "Fiscalía General del Estado",
+   "estado": "sentencia",
+   "fecha_inicio": "2024-10",
+   "resumen": "Condenado por el Tribunal Supremo a dos años de inhabilitación y multa de 7.200 euros por revelación de datos reservados en el caso de la pareja de Isabel Díaz Ayuso.",
+   "cronologia": [
+    {
+     "fecha": "2025-11-20",
+     "hecho": "El Tribunal Supremo condena a García Ortiz a dos años de inhabilitación y multa de 7.200 euros.",
+     "fuente": "https://noticias.juridicas.com/actualidad/noticias/20701-el-tribunal-supremo-condena-al-fiscal-general-a-dos-anos-de-inhabilitacion-por-revelacion-de-secretos/"
+    },
+    {
+     "fecha": "2025-11",
+     "hecho": "García Ortiz dimite tras la condena; el Gobierno dice que la respeta pero no la comparte.",
+     "fuente": "https://www.eldiario.es/politica/fiscal-general-dimite-despues-condenado-supremo-he-servido-fielmente-institucion_1_12791200.amp.html"
+    },
+    {
+     "fecha": "2025-12-09",
+     "hecho": "El Supremo publica la sentencia completa.",
+     "fuente": "https://maldita.es/malditobulo/20251210/condena-garcia-ortiz-fiscal-general-siguientes-pasos/"
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Sentencia de la Sala Segunda del Tribunal Supremo (CENDOJ).",
+     "url": "https://www.poderjudicial.es/search/indexAN.jsp"
+    }
+   ],
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "juicio-begona-gomez",
+   "tipo": "juicio",
+   "titulo": "Causa contra Begoña Gómez, esposa del expresidente Sánchez",
+   "actor": "Entorno del presidente del Gobierno",
+   "estado": "juicio-oral",
+   "fecha_inicio": "2024-04",
+   "resumen": "Investigación abierta en abril de 2024 tras una denuncia de Manos Limpias. La Audiencia Provincial de Madrid descartó corrupción en los negocios y apropiación indebida. El juez Peinado abrió juicio oral por tráfico de influencias y malversación; el juicio con jurado está previsto para 2027. La Fiscalía ha pedido el archivo y la absolución.",
+   "cronologia": [
+    {
+     "fecha": "2024-04",
+     "hecho": "Apertura de diligencias en el Juzgado de Instrucción n.º 41 de Madrid tras la denuncia de Manos Limpias.",
+     "fuente": "https://en.wikipedia.org/wiki/Bego%C3%B1a_G%C3%B3mez"
+    },
+    {
+     "fecha": "2026-09-21",
+     "hecho": "Auto de apertura de juicio oral.",
+     "fuente": "https://www.eldebate.com/espana/20260921/juicio-begona-gomez-certifica-fracaso-gobierno-intento-frenar-justicia_461010.html"
+    }
+   ],
+   "pruebas": [],
+   "pendiente": "Fecha del juicio con jurado.",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "juicio-david-sanchez",
+   "tipo": "juicio",
+   "titulo": "Juicio a David Sánchez, hermano del expresidente, en Badajoz",
+   "actor": "Diputación de Badajoz",
+   "estado": "sentencia-recurrible",
+   "fecha_inicio": "2024",
+   "resumen": "La Audiencia Provincial de Badajoz lo condenó en julio de 2026 a nueve años de inhabilitación por prevaricación administrativa y lo absolvió de tráfico de influencias. Otros nueve acusados recibieron la misma pena. La sentencia no es firme y la defensa anunció recurso.",
+   "cronologia": [
+    {
+     "fecha": "2026-07",
+     "hecho": "Sentencia de la Audiencia Provincial de Badajoz.",
+     "fuente": "https://es.wikipedia.org/wiki/Caso_David_S%C3%A1nchez"
+    }
+   ],
+   "pruebas": [],
+   "pendiente": "Resolución del recurso.",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "medida-ley-amnistia",
+   "tipo": "medida",
+   "titulo": "Ley de Amnistía (Ley Orgánica 1/2024)",
+   "actor": "Gobierno PSOE-Sumar y socios de investidura",
+   "estado": "en-vigor",
+   "fecha_inicio": "2023-11",
+   "resumen": "Amnistía para los delitos vinculados al proceso independentista catalán, pactada con Junts y ERC para la investidura de 2023. Publicada en el BOE en junio de 2024 y avalada en lo esencial por el Tribunal Constitucional.",
+   "cronologia": [
+    {
+     "fecha": "2024-06-11",
+     "hecho": "Publicación en el BOE de la Ley Orgánica 1/2024, de 10 de junio.",
+     "fuente": "https://www.boe.es/eli/es/lo/2024/06/10/1"
+    },
+    {
+     "fecha": "2025-06-26",
+     "hecho": "El Tribunal Constitucional avala la ley en lo esencial, con votos particulares.",
+     "fuente": "https://rtvc.es/el-constitucional-avala-la-ley-de-amnistia-26-junio-2025/"
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Texto de la Ley Orgánica 1/2024 en el BOE.",
+     "url": "https://www.boe.es/eli/es/lo/2024/06/10/1"
+    }
+   ],
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "medida-jornada-37-5",
+   "tipo": "medida",
+   "titulo": "Reducción de la jornada laboral a 37,5 horas",
+   "actor": "Gobierno PSOE-Sumar (Ministerio de Trabajo)",
+   "estado": "rechazada",
+   "fecha_inicio": "2023-10",
+   "resumen": "Compromiso del acuerdo de coalición PSOE-Sumar. El proyecto de ley fue rechazado por el Congreso con los votos de PP, Vox y Junts.",
+   "cronologia": [
+    {
+     "fecha": "2023-10",
+     "hecho": "Incluida en el acuerdo de gobierno PSOE-Sumar.",
+     "fuente": null
+    },
+    {
+     "fecha": "2025-09-10",
+     "hecho": "El Congreso aprueba las enmiendas a la totalidad de PP, Vox y Junts y tumba el proyecto. Yolanda Díaz promete volver a intentarlo.",
+     "fuente": "https://www.elsaltodiario.com/reduccion-jornada/congreso-rechaza-reduccion-jornada-laboral-diaz-promete-volver-intentarlo"
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Enmiendas a la totalidad de devolución registradas en el Congreso.",
+     "url": "https://www.congreso.es/enmiendas/comisiones/15_372_121_000058/1-3_enmiendas_totalidad_devolucion.pdf"
+    }
+   ],
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-millon-viviendas",
+   "tipo": "promesa",
+   "titulo": "Construir 1 millón de viviendas",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": "Legislatura",
+   "resumen": "Con suelo público y privado. Licencias de obra resueltas en 3 meses con silencio administrativo positivo.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Viviendas terminadas (Ministerio de Vivienda / INE)",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-iva-vivienda",
+   "tipo": "promesa",
+   "titulo": "Bajar el IVA de la primera vivienda del 10 % al 4 % para menores de 40 años",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": null,
+   "resumen": "Rebaja fiscal para compradores jóvenes de primera vivienda.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Publicación en el BOE",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-auditoria-100-dias",
+   "tipo": "promesa",
+   "titulo": "Auditoría del gasto público en los primeros 100 días",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": "100 días desde la toma de posesión",
+   "resumen": "Revisión de todo el gasto público al llegar al Gobierno.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Publicación del informe",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-nucleares",
+   "tipo": "promesa",
+   "titulo": "Tramitar la extensión de vida de las centrales nucleares en 100 días",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": "100 días desde la toma de posesión",
+   "resumen": "Almaraz, Ascó, Vandellós, Cofrentes y Trillo, condicionado al informe del Consejo de Seguridad Nuclear.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Órdenes ministeriales / BOE",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-medicos",
+   "tipo": "promesa",
+   "titulo": "Incorporar al menos 4.500 médicos a Atención Primaria",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": "Legislatura",
+   "resumen": "Además, un Plan Nacional de Salud Mental 2027-2037.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Médicos de familia en el SNS (Ministerio de Sanidad)",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-iva-alimentos",
+   "tipo": "promesa",
+   "titulo": "IVA del 0 % para carne, pescado y conservas mientras dure la inflación",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": null,
+   "resumen": "Ampliación del IVA superreducido a más alimentos básicos.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Publicación en el BOE",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-fiscal-general",
+   "tipo": "promesa",
+   "titulo": "Mandato único de 5 años para el fiscal general del Estado",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": null,
+   "resumen": "Reforma para reforzar la independencia de la Fiscalía.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Reforma del Estatuto Orgánico del Ministerio Fiscal",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-redes-menores",
+   "tipo": "promesa",
+   "titulo": "Prohibir las redes sociales a menores de 14 años",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": null,
+   "resumen": "Y autorización de los padres hasta los 16 años.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Publicación en el BOE",
+   "verificado": "2026-12-08"
+  },
+  {
+   "id": "promesa-pp-elecciones-prorroga",
+   "tipo": "promesa",
+   "titulo": "Convocar elecciones si un Gobierno encadena dos prórrogas presupuestarias",
+   "actor": "PP (programa electoral 2026)",
+   "estado": "prometida",
+   "fecha_inicio": "2026-11",
+   "plazo": null,
+   "resumen": "Compromiso institucional que también vincula al propio PP si gobierna.",
+   "cronologia": [
+    {
+     "fecha": "2026-11",
+     "hecho": "Incluida en el programa electoral.",
+     "fuente": "https://www.elplural.com/politica/espana/programa-electoral-pp-elecciones-generales-2026-vivienda-impuestos-inmigracion-principales-propuestas_804546102"
+    }
+   ],
+   "pruebas": [],
+   "indicador": "Presupuestos aprobados cada año",
+   "verificado": "2026-12-08"
+  }
+ ]
+}

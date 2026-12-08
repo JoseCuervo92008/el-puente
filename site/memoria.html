@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memoria · El Puente</title>
+<meta name="description" content="El Puente: noticias de España con titulares objetivos, tres miradas (izquierda, centro y derecha) y memoria de promesas, medidas y juicios.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 38'%3E%3Cpath d='M2 30h60M8 30V18M56 30V18M2 18c10-14 50-14 60 0' fill='none' stroke='%230f5c6e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-pagina="memoria">
+<div class="barra"><div class="envoltura">
+  <span id="fecha"></span>
+  <nav class="nav" aria-label="Secciones">
+    <a href="index.html" >Noticias</a>
+    <a href="memoria.html" aria-current="page">Memoria</a>
+    <a href="periodicos.html" >Periódicos</a>
+    <a href="metodologia.html" >Cómo trabajamos</a>
+  </nav>
+</div></div>
+<header class="cabecera envoltura">
+  <a class="logo" href="index.html">
+    <svg viewBox="0 0 64 38" aria-hidden="true"><path d="M2 30h60M8 30V18M56 30V18M20 30v-9M32 30v-7M44 30v-9M2 18c10-14 50-14 60 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+    <h1>El Puente</h1>
+  </a>
+  <p class="lema">Noticias sin agenda. Memoria sin olvido.</p>
+</header>
+<main class="envoltura">
+  <p class="intro">Lo que se promete, lo que se aprueba y lo que se juzga, con fecha y fuente. Para recordar lo bien hecho y lo mal hecho en cada mandato, sea quien sea quien gobierne.</p>
+  <div class="contadores" id="contadores"></div>
+  <h2 style="font-family:var(--serif);font-size:28px">Mandatos</h2>
+  <div id="mandatos"></div>
+  <h2 style="font-family:var(--serif);font-size:28px;margin-top:34px">Seguimiento</h2>
+  <div class="filtros" id="filtros">
+    <button data-f="todos">Todo</button><button data-f="promesa">Promesas</button><button data-f="medida">Medidas</button><button data-f="juicio">Juicios</button><button data-f="hito">Hitos</button>
+  </div>
+  <div class="elementos" id="elementos"></div>
+</main>
+<footer><div class="envoltura">
+  <div><b>El Puente</b> · Periódico digital independiente y automatizado.<br>Enlazamos siempre a los medios originales; no reproducimos sus textos ni sus fotos.</div>
+  <div><a href="metodologia.html#privacidad">Privacidad y cookies</a> · <a href="metodologia.html#ia">Uso de IA</a> · <a href="metodologia.html#contacto">Contacto y rectificaciones</a></div>
+</div></footer>
+</body>
+</html>
