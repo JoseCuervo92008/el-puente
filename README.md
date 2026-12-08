@@ -41,7 +41,7 @@ site/              La web estática (HTML, CSS y JS sin dependencias ni rastread
 
 ## Cómo funciona
 
-- **Redacción:** tres tareas programadas de Claude (8:00, 14:00 y 21:30, hora de Madrid) usan la suscripción del editor, sin API de pago. Siguen [TAREA.md](TAREA.md): `python -m pipeline.tarea preparar`, redactan, `python -m pipeline.tarea integrar` y dejan un borrador.
+- **Redacción:** tres tareas programadas de Claude (8:00, 14:00 y 21:30, hora de Madrid) usan la suscripción del editor, sin API de pago, siguiendo [TAREA.md](TAREA.md). Piden los titulares, el flujo **Preparar titulares** lee los periódicos y el BOE, Claude redacta y el flujo **Completar el borrador** añade fotos, memoria y el resumen para aprobar.
 - **Web:** GitHub Pages (gratis, repositorio público). El flujo **Publicar la web** la actualiza al aprobar cada borrador.
 - **Alternativa con API:** si algún día se añade el secreto `ANTHROPIC_API_KEY`, el flujo **Edición con API** puede lanzarse a mano.
 

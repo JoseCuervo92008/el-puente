@@ -35,10 +35,10 @@ jobs:
           git diff --cached --quiet || { git commit -m "Descartar noticias desmarcadas en la revisión"; git push; }
 
   cerrar:
-    if: github.event.action == 'closed' && github.event.pull_request.merged == false && github.event.pull_request.head.ref == 'borrador'
+    if: github.event.action == 'closed' && github.event.pull_request.head.ref == 'borrador'
     runs-on: ubuntu-latest
     steps:
-      - name: Borrar el borrador rechazado
+      - name: Borrar la rama de borrador (aprobada o descartada)
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/borrador" || true
