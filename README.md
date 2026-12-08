@@ -39,20 +39,19 @@ site/              La web estática (HTML, CSS y JS sin dependencias ni rastread
 .github/workflows/edicion.yml   Publica 6 ediciones al día gratis con GitHub Actions + Pages
 ```
 
-## Puesta en marcha (gratis salvo la IA)
+## Cómo funciona
 
-1. Repositorio **público** en GitHub (GitHub Pages es gratis en repositorios públicos) con este código.
-2. Clave de la API de Anthropic (console.anthropic.com → *API Keys*) guardada en el repositorio: *Settings → Secrets and variables → Actions → New repository secret*, con el nombre `ANTHROPIC_API_KEY`. Sin ella no se generan ediciones.
-3. Web activada: *Settings → Pages → Source: GitHub Actions*.
+- **Redacción:** tres tareas programadas de Claude (8:00, 14:00 y 21:30, hora de Madrid) usan la suscripción del editor, sin API de pago. Siguen [TAREA.md](TAREA.md): `python -m pipeline.tarea preparar`, redactan, `python -m pipeline.tarea integrar` y dejan un borrador.
+- **Web:** GitHub Pages (gratis, repositorio público). El flujo **Publicar la web** la actualiza al aprobar cada borrador.
+- **Alternativa con API:** si algún día se añade el secreto `ANTHROPIC_API_KEY`, el flujo **Edición con API** puede lanzarse a mano.
 
 ## Cómo se aprueba cada edición
 
-1. Seis veces al día, el flujo **Edición automática** genera las noticias nuevas en la rama `borrador` y abre (o actualiza) un *pull request* titulado «Edición para aprobar».
+1. En cada edición programada se generan las noticias nuevas en la rama `borrador` y se abre (o actualiza) un *pull request* titulado «Edición para aprobar».
 2. El *pull request* resume cada noticia con su casilla. Si desmarcas una, el flujo **Revisión del borrador** la quita en un minuto.
 3. Al pulsar **Merge pull request**, el flujo **Publicar la web** actualiza la web en un par de minutos.
 4. Si cierras el *pull request* sin aprobarlo, el borrador se borra y no se publica nada.
 
-Para lanzar una edición a mano: *Actions → Edición automática (borrador) → Run workflow* (con la opción «sin IA» para probar gratis).
 
 En tu ordenador puedes probarlo así:
 
@@ -66,17 +65,7 @@ cd site && python -m http.server      # y abre http://localhost:8000
 
 ## Coste
 
-Todo es gratis (GitHub Actions, GitHub Pages, RSS, BOE, Wikimedia Commons) salvo la redacción con IA, que se paga por uso. Solo se redactan las noticias nuevas; las que ya están publicadas solo suman medios.
-
-Estimación con unas 40 noticias nuevas al día (unos 3.000 tokens de entrada y 2.500 de salida por noticia):
-
-| Modelo (`EP_MODELO`) | Coste aproximado al mes |
-|---|---|
-| `claude-opus-5-5` (por defecto, máxima calidad) | ~75 $ |
-| `claude-sonnet-5-5` | ~35 $ |
-| `claude-haiku-5-5` | ~2 $ |
-
-Para cambiar de modelo o de número de noticias sin tocar código: *Settings → Secrets and variables → Actions → Variables* y crea `EP_MODELO` o `EP_MAX_NOTICIAS`. Recomendación: empieza con el modelo por defecto para fijar el listón de calidad y prueba después los más baratos comparando unas cuantas noticias.
+Cero euros: GitHub, RSS, BOE y Wikimedia Commons son gratuitos, y la redacción usa la suscripción de Claude del editor (consume parte de sus usos del plan).
 
 ## Decisiones editoriales que puedes cambiar
 

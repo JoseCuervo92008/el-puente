@@ -1,8 +1,9 @@
-name: Edición automática (borrador)
+name: Edición con API (opcional)
 
+# Alternativa con API de pago. Las ediciones normales las genera una tarea
+# programada de Claude con la suscripción (ver TAREA.md). Este flujo solo se
+# lanza a mano: Actions -> Edición con API -> Run workflow.
 on:
-  schedule:
-    - cron: "0 5,8,11,14,17,20 * * *"   # 6 ediciones al día (hora UTC)
   workflow_dispatch:
     inputs:
       sin_ia:
