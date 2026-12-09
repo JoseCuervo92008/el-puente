@@ -1,520 +1,577 @@
 {
- "e6bbe16069": {
-  "titular": "El Barcelona recibe al Manchester City en la sexta jornada de la Champions sin Lamine Yamal ni Pedri",
-  "entradilla": "El equipo de Hansi Flick juega este martes 8 de diciembre ante el City de Maresca y Haaland con el objetivo de asegurar un puesto entre los ocho primeros de la fase liga.",
-  "que_ha_pasado": [
-   "El Barcelona llega al partido con ocho victorias seguidas, según El País.",
-   "Lamine Yamal y Pedri no juegan por baja, según elDiario.es y La Razón.",
-   "Es la sexta jornada de la fase liga de la Champions League.",
-   "El partido se juega en Barcelona y los medios lo siguen en directo."
-  ],
-  "por_que_importa": "El resultado pesa en la lucha del Barcelona por terminar entre los ocho primeros de la fase liga. Afecta sobre todo a aficionados.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "fc barcelona",
-   "manchester city",
-   "champions league",
-   "hansi flick",
-   "fútbol"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Partido de fútbol sin efectos prácticos más allá de la competición.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Previa y directo en El País, 8-12-2026.",
-    "url": "https://elpais.com/deportes/futbol/2026-12-08/barcelona-manchester-city-en-directo-la-champions-league-en-vivo.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Spotify Camp Nou",
-  "aviso": "Noticia redactada antes de conocerse el resultado del partido."
- },
- "7deda7b2f4": {
-  "titular": "PP y Vox recurren ante la Junta Electoral el resultado del 29-N en Melilla",
-  "entradilla": "Los dos partidos presentaron este martes recursos contra la resolución de la Junta Electoral de Zona de Melilla que desestimó sus reclamaciones al escrutinio. Es el paso previo para llevar el caso a la Junta Electoral Central.",
-  "que_ha_pasado": [
-   "PP y Vox recurren la resolución de la Junta Electoral de Zona emitida el domingo, que rechazó sus reclamaciones contra el escrutinio general del viernes.",
-   "Ambos partidos alegan supuestas anomalías durante la jornada electoral del 29 de noviembre.",
-   "La Junta Electoral de Zona consideró que no había datos suficientes para deducir testimonio, según Heraldo de Aragón.",
-   "El objetivo declarado es elevar la impugnación a la Junta Electoral Central."
-  ],
-  "por_que_importa": "Pone a prueba las garantías del recuento en una de las circunscripciones del 29-N. Si la Junta Electoral Central diera la razón a los recurrentes, podría afectar al reparto de escaños de Melilla.",
-  "categoria": "politica",
-  "etiquetas": [
-   "pp",
-   "vox",
-   "melilla",
-   "junta electoral",
-   "elecciones 29-n"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta al resultado de una circunscripción y a la confianza en el proceso electoral.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Ve en los recursos una forma de sembrar dudas sobre un resultado ya escrutado, sin pruebas que la Junta de Zona haya considerado suficientes. Teme que desgaste la confianza en las elecciones.",
-   "centro": "Recurrir es un derecho previsto en la ley y la Junta Electoral Central es el órgano adecuado para resolverlo. Lo importante es que se decida con datos y que los partidos acaten la decisión final.",
-   "derecha": "Defiende que Melilla ha tenido casos probados de compra de votos y que revisar las anomalías protege la limpieza electoral. Usar los cauces legales es lo contrario de deslegitimar."
+  "b7a4cb5331": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Los medios difieren en algunos detalles: El Debate llama a la víctima «Riba» y Las Provincias dice que «mediaba en una pelea». Los detenidos son investigados y gozan de presunción de inocencia.",
+    "titular": "Prisión sin fianza para los tres detenidos por la muerte de un hombre que defendió a una camarera en Valencia",
+    "entradilla": "Un juzgado de Valencia envió el lunes 8 de diciembre a prisión a tres jóvenes investigados por la muerte de José Vicente, que intentó retener a los presuntos agresores sexuales de una camarera en la zona de Cánovas.",
+    "que_ha_pasado": [
+      "La víctima, José Vicente Ribas según La Vanguardia, intentó retener junto a otras personas a los presuntos agresores de una camarera hasta que llegara la policía y murió apuñalado.",
+      "Los tres detenidos tienen 18, 20 y 25 años y son de nacionalidad serbia y croata, según El Mundo; El Debate los describe como turistas.",
+      "Están investigados por homicidio o asesinato, por otros dos delitos en grado de tentativa o de lesiones y por una agresión sexual.",
+      "El juez decretó prisión provisional sin fianza."
+    ],
+    "por_que_importa": "El caso abre la fase de instrucción de un crimen con violencia sexual previa y víctimas que intervinieron para ayudar. La calificación final (homicidio o asesinato) se decidirá en el proceso.",
+    "categoria": "sucesos",
+    "etiquetas": [
+      "valencia",
+      "agresión sexual",
+      "homicidio",
+      "prisión provisional",
+      "cánovas"
+    ],
+    "impacto": 3,
+    "impacto_motivo": "Crimen grave con efectos directos sobre las personas implicadas y repercusión local.",
+    "ambito": "local",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "La Vanguardia, 8-12-2026.",
+        "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo, 8-12-2026.",
+        "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Español, 8-12-2026.",
+        "url": "https://www.elespanol.com/valencia/sucesos/20261208/prision-detenidos-muerte-jose-vicente-hombre-defendio-camarera-canovas-valencia/1003744486890_0.html"
+      }
+    ],
+    "busqueda_imagen": "Ciudad de la Justicia Valencia"
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Defiende revisar las anomalías detectadas en Melilla por los cauces de la Junta Electoral."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Recurre junto al PP y reclama más control sobre el voto en Melilla."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Previsiblemente sostenga que el escrutinio es válido y que la Junta de Zona ya rechazó las reclamaciones."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Previsiblemente lo vea como un intento de cuestionar un resultado sin pruebas suficientes."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Previsiblemente denuncie una estrategia para poner en duda el sistema electoral."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Ley Orgánica 5/1985 del Régimen Electoral General, que regula los recursos ante las juntas electorales (BOE).",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia, 8-12-2026.",
-    "url": "https://www.lavanguardia.com/politica/20261208/11703295/pp-vox-recurren-junta-electoral-impugnar-resultado-29-n-melilla.html"
-   }
-  ],
-  "registro": [
-   {
-    "id": "hito-elecciones-29n-2026",
-    "actualizacion": "PP y Vox recurren ante la Junta Electoral el resultado de Melilla tras ser desestimadas sus reclamaciones al escrutinio."
-   }
-  ],
-  "sugerencia_registro": {
-   "tipo": "hito",
-   "titulo": "Impugnación del resultado del 29-N en Melilla",
-   "motivo": "Seguir qué decide la Junta Electoral Central y si cambia algún escaño."
+  "bacecf00be": {
+    "visiones": {
+      "izquierda": "Ve confirmada la denuncia de persecución judicial (lawfare) contra un dirigente progresista y pide que Ecuador repare el daño.",
+      "centro": "El dictamen cuestiona las garantías del juicio, no declara inocente a Correa. Falta saber si Ecuador revisará la causa y con qué resultado.",
+      "derecha": "Recuerda que la condena fue confirmada por los tribunales ecuatorianos y advierte que un comité de la ONU no anula una sentencia por corrupción."
+    },
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El texto del dictamen no estaba en el material recibido; los detalles proceden de la prensa.",
+    "titular": "Un comité de la ONU da la razón a Rafael Correa y pide a Ecuador restituir sus derechos políticos",
+    "entradilla": "El comité concluyó el 8 de diciembre que Ecuador vulneró los derechos del expresidente en el «caso Sobornos» y pide revisar el proceso y restablecer su pensión vitalicia.",
+    "que_ha_pasado": [
+      "El Comité de Derechos Humanos de la ONU pone en duda la imparcialidad de los jueces del «caso Sobornos 2012-2016».",
+      "Pide a Ecuador revisar el proceso, restituir los derechos políticos de Correa y restablecer el pago de su pensión vitalicia, según El País.",
+      "Correa fue condenado a ocho años de cárcel e inhabilitación y vive como refugiado en Bélgica.",
+      "Correa celebró el dictamen y dijo que se acerca «el fin de una pesadilla», según Europa Press."
+    ],
+    "por_que_importa": "El dictamen presiona a Ecuador para revisar una condena que apartó al expresidente de la política. Ecuador decide ahora cómo responde.",
+    "categoria": "internacional",
+    "etiquetas": [
+      "rafael correa",
+      "ecuador",
+      "onu",
+      "derechos humanos",
+      "caso sobornos"
+    ],
+    "impacto": 3,
+    "impacto_motivo": "Afecta a la política de Ecuador; en España su efecto es indirecto.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El País, 8-12-2026.",
+        "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press, 8-12-2026.",
+        "url": "https://www.europapress.es/internacional/noticia-comite-ddhh-onu-falla-favor-expresidente-rafael-correa-reclama-rehabilitacion-politica-20261208205219.html"
+      }
+    ],
+    "busqueda_imagen": "Palais Wilson Ginebra"
   },
-  "busqueda_imagen": "Melilla ciudad",
-  "aviso": null
- },
- "cb7108e942": {
-  "titular": "Renfe, Ouigo e Iryo retrasan al 17 de diciembre la venta de billetes del AVE entre Madrid y Andalucía",
-  "entradilla": "Las tres operadoras vendían viajes desde el 13 de diciembre, pero Transportes aún no ha dado fecha definitiva para reabrir la línea tras el accidente de Urda.",
-  "que_ha_pasado": [
-   "Las operadoras solo permiten ya comprar billetes para viajar a partir del 17 de diciembre.",
-   "Habían vendido billetes para el 13 de diciembre sin confirmación de Adif, según Diario de Sevilla, y devolverán el dinero a los afectados.",
-   "El Ministerio de Transportes trabaja para reabrir el AVE Madrid-Sevilla antes de Navidad, sin fecha garantizada.",
-   "Según El Español, Sevilla lleva unos 20 días sin conexión ferroviaria de alta velocidad con Madrid."
-  ],
-  "por_que_importa": "Afecta a miles de viajeros entre Madrid y Andalucía en plena campaña de Navidad. La falta de fecha complica planificar desplazamientos.",
-  "categoria": "economia",
-  "etiquetas": [
-   "alta velocidad",
-   "renfe",
-   "adif",
-   "andalucía",
-   "ministerio de transportes"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a un corredor clave y a un colectivo amplio de viajeros.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Pide priorizar la seguridad tras el accidente y reforzar la inversión pública en mantenimiento ferroviario, sin precipitar la reapertura por la presión navideña.",
-   "centro": "La prudencia está justificada, pero vender billetes sin fecha confirmada perjudica a los viajeros. Hace falta un calendario claro y alternativas de transporte mientras tanto.",
-   "derecha": "Critica la falta de planificación del Ministerio y que no exista un plan alternativo para Sevilla tras casi tres semanas de corte."
+  "af2af4b370": {
+    "visiones": {
+      "izquierda": "Apoya proteger a los menores frente a plataformas que lucran con su atención, y pide que la carga recaiga en las empresas y no en las familias.",
+      "centro": "El objetivo tiene amplio apoyo; la duda es si la verificación de edad funcionará sin poner en riesgo la privacidad de todos los usuarios.",
+      "derecha": "Valora proteger a la infancia, pero parte de ella advierte de que la verificación de edad puede abrir la puerta a más control estatal sobre internet y prefiere reforzar el papel de los padres."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Su programa incluye prohibir las redes sociales a menores de 14 años, en la misma línea de protección."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "Impulsó en la anterior legislatura medidas para proteger a los menores en entornos digitales y elevar la edad de acceso."
+      },
+      {
+        "partido": "vox",
+        "postura": "con matices",
+        "argumento": "Defiende proteger a los menores, pero desconfía de sistemas de identificación que den al Estado más control sobre internet."
+      },
+      {
+        "partido": "sumar",
+        "postura": "con matices",
+        "argumento": "Apoya limitar el poder de las plataformas sobre los menores, con garantías de privacidad en la verificación de edad."
+      },
+      {
+        "partido": "podemos",
+        "postura": "sin posición clara",
+        "argumento": "No hay una posición pública conocida sobre una prohibición por edad de este alcance."
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "La Vanguardia y 20minutos hablan de una fecha de entrada en vigor; El Correo dice que la ley aún se aprobará. El texto legal no estaba en el material recibido.",
+    "titular": "Reino Unido prohibirá el acceso a redes sociales a los menores de 16 años desde el 26 de mayo",
+    "entradilla": "El Gobierno británico aplicará desde el 26 de mayo una prohibición de redes sociales para menores de 16 años que puede afectar a unas 200 plataformas.",
+    "que_ha_pasado": [
+      "La prohibición entrará en vigor el 26 de mayo, según La Vanguardia y 20minutos.",
+      "Se calcula que afectará a unas 200 plataformas, entre ellas Facebook, Instagram, TikTok, YouTube, Snapchat y Reddit.",
+      "El Correo la describe como la ley más dura de este tipo."
+    ],
+    "por_que_importa": "Afecta a millones de adolescentes británicos y sirve de precedente para el debate en España, donde el PP prometió prohibir las redes a menores de 14 años.",
+    "categoria": "tecnologia",
+    "etiquetas": [
+      "redes sociales",
+      "menores",
+      "reino unido",
+      "regulación digital",
+      "tiktok"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "Medida de otro país; en España influye en un debate abierto pero no cambia nada directamente.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "La Vanguardia, 8-12-2026.",
+        "url": "https://www.lavanguardia.com/vida/20261208/11703151/reino-unido-prohibira-menores-16-anos-acceder-redes-sociales-partir-26-mayo.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 8-12-2026.",
+        "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
+      }
+    ],
+    "busqueda_imagen": "teenager smartphone"
   },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País, 8-12-2026.",
-    "url": "https://elpais.com/economia/2026-12-08/renfe-ouigo-e-iryo-retrasan-la-venta-de-billetes-entre-andalucia-y-madrid.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla, 8-12-2026.",
-    "url": "https://www.diariodesevilla.es/sevilla/renfe-iryo-ouigo-suspenden-venta-billetes-ave-13-diciembre-madrid-sevilla_0_2008686777.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "hito",
-   "titulo": "Reapertura del AVE Madrid-Andalucía tras el accidente de Urda",
-   "motivo": "Comprobar si se cumple la reapertura antes de Navidad."
+  "f663e5cc73": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Investigación en curso: las causas de la muerte no están confirmadas.",
+    "titular": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
+    "entradilla": "La Policía Judicial investiga la muerte de una mujer cuyo cuerpo apareció con quemaduras el lunes 8 de diciembre, hacia las siete de la tarde, en una parcela de esta pedanía de Badajoz.",
+    "que_ha_pasado": [
+      "El hallazgo se produjo hacia las 19:00 del 8 de diciembre, según Heraldo de Aragón.",
+      "La investigación no descarta ninguna hipótesis.",
+      "Según El Mundo y 20minutos, no parece haber intervención de terceros y la muerte podría deberse a un accidente."
+    ],
+    "por_que_importa": "La investigación debe aclarar si fue un accidente. Por ahora no hay indicios de crimen.",
+    "categoria": "sucesos",
+    "etiquetas": [
+      "badajoz",
+      "valdebótoa",
+      "policía judicial",
+      "investigación"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Suceso local sin efectos más allá de las personas cercanas.",
+    "ambito": "local",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 9-12-2026.",
+        "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/hallan-cadaver-mujer-quemaduras-parcela-valdebotoa-badajoz-2075621.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 8-12-2026.",
+        "url": "https://www.20minutos.es/extremadura/badajoz/hallan-cadaver-una-mujer-con-quemaduras-una-parcela-badajoz_7070916_0.html"
+      }
+    ],
+    "busqueda_imagen": "Badajoz paisaje"
   },
-  "busqueda_imagen": "estación Santa Justa Sevilla",
-  "aviso": null
- },
- "d4b2550364": {
-  "titular": "EE UU acusa a tres personas, entre ellas un ejecutivo de Megaspeed, de desviar chips de Nvidia a China",
-  "entradilla": "El Departamento de Justicia de Estados Unidos acusa a Shuwei «Sam» Shao, de la empresa Megaspeed, y a otros dos ciudadanos chinos de introducir ilegalmente en China servidores con chips de inteligencia artificial.",
-  "que_ha_pasado": [
-   "La acusación apunta a una trama para llevar a China servidores con chips de Nvidia valorados en miles de millones de dólares, según El Mundo.",
-   "Megaspeed tiene sede en Singapur.",
-   "Según El Español, directivos de la compañía tuvieron contactos con la principal agencia de espionaje china.",
-   "El fiscal general adjunto afirma que los acusados burlaron presuntamente la ley para transferir tecnología sensible a China."
-  ],
-  "por_que_importa": "Muestra la dificultad de controlar las exportaciones de chips de IA, una pieza central de la rivalidad tecnológica entre EE UU y China que afecta a toda la industria.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "nvidia",
-   "megaspeed",
-   "china",
-   "estados unidos",
-   "chips"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Caso relevante para el comercio tecnológico mundial, sin efecto directo inmediato en España.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Advierte de que la guerra tecnológica entre potencias puede derivar en proteccionismo y pide que Europa desarrolle su propia capacidad sin depender de ninguno de los dos bloques.",
-   "centro": "Las restricciones a la exportación solo sirven si se aplican; el caso muestra que los controles tienen fugas. Los acusados tienen derecho a la presunción de inocencia.",
-   "derecha": "Lo ve como prueba de que China usa empresas pantalla y espionaje para obtener tecnología crítica, y respalda controles más duros."
+  "2841240bd1": {
+    "visiones": {
+      "izquierda": "Celebra el fin de una dictadura que causó una guerra devastadora, y pide vigilar los derechos de las minorías y de las mujeres en la nueva Siria.",
+      "centro": "La caída de Asad abrió una oportunidad real, pero dos años después la economía y la seguridad siguen siendo frágiles; queda por ver si llega una transición estable.",
+      "derecha": "Valora la caída de un aliado de Irán y Rusia, y vigila el peso del islamismo en el nuevo poder y su efecto sobre la seguridad europea."
+    },
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": null,
+    "titular": "Decenas de miles de sirios celebran en la calle el segundo aniversario de la caída de Asad",
+    "entradilla": "Miles de personas se concentraron el 8 de diciembre en Damasco, Alepo, Homs y Deraa para celebrar los dos años del fin del régimen de Bachar al Asad.",
+    "que_ha_pasado": [
+      "Las concentraciones se extendieron más allá de la capital, a ciudades como Alepo, Homs y Deraa, según La Razón.",
+      "El ambiente fue festivo, según La Razón.",
+      "El Correo y Heraldo señalan que la celebración convive con las penurias que sigue sufriendo la población."
+    ],
+    "por_que_importa": "Siria sigue en una transición frágil tras más de una década de guerra; su estabilidad influye en los refugiados y en la seguridad de Oriente Próximo y Europa.",
+    "categoria": "internacional",
+    "etiquetas": [
+      "siria",
+      "bachar al asad",
+      "oriente próximo",
+      "aniversario"
+    ],
+    "impacto": 3,
+    "impacto_motivo": "Hecho simbólico en otro país; sin efecto directo en España.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 8-12-2026.",
+        "url": "https://www.larazon.es/internacional/decenas-miles-sirios-salen-calles-segundo-aniversario-caida-asad_202612086b186fdf3ff32874f90f31ff.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 9-12-2026.",
+        "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-assad-2075594.html"
+      }
+    ],
+    "busqueda_imagen": "Umayyad Square Damascus"
   },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País, 8-12-2026.",
-    "url": "https://elpais.com/us/2026-12-08/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciudadanos-chinos-de-desviar-chips-de-nvidia-a-china.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Nvidia headquarters",
-  "aviso": "Los acusados no han sido juzgados; rige la presunción de inocencia."
- },
- "705c3973d6": {
-  "titular": "Vox prioriza pactar un programa con el PP y considera secundario entrar en el Gobierno",
-  "entradilla": "La portavoz nacional de Familia de Vox, Ainhoa García, dijo este martes en Sevilla que lo fundamental tras el 29-N es acordar un programa de gobierno con el PP.",
-  "que_ha_pasado": [
-   "PP y Vox suman en el Congreso más escaños que la mayoría absoluta tras las elecciones del 29 de noviembre.",
-   "Vox califica de «secundario» formar parte del Gobierno.",
-   "El partido no pone fechas para cerrar el acuerdo programático, según La Razón.",
-   "Vox pide un Gobierno estable que revierta las políticas del anterior Ejecutivo."
-  ],
-  "por_que_importa": "El tipo de acuerdo entre PP y Vox definirá la estabilidad y las prioridades del próximo Gobierno de España.",
-  "categoria": "politica",
-  "etiquetas": [
-   "vox",
-   "pp",
-   "investidura",
-   "gobierno",
-   "elecciones 29-n"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "Afecta a la formación del Gobierno de España.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Cree que, dentro o fuera del Gobierno, Vox condicionará el programa del PP en inmigración, igualdad y memoria histórica.",
-   "centro": "Un acuerdo programático por escrito da previsibilidad, pero lo relevante es su contenido y si el PP mantiene compromisos de su propio programa. Falta saber plazos y concesiones.",
-   "derecha": "Valora que Vox ponga por delante las políticas y no los cargos, lo que facilita un Gobierno estable con mayoría absoluta."
+  "363ee13c25": {
+    "visiones": {
+      "izquierda": "Critica vender suelo público para vivienda libre en plena crisis de acceso: ese suelo podría servir para alquiler social o asequible que se mantuviera público.",
+      "centro": "Poner suelo ocioso en uso ayuda a la oferta; el debate es si el destino libre o protegido sirve mejor a quien hoy no puede comprar. La cifra es modesta.",
+      "derecha": "Defiende que el problema es la falta de oferta y que liberar suelo sin uso es la vía más rápida para construir y moderar precios."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Defiende liberar suelo y aumentar la oferta como solución al precio de la vivienda."
+      },
+      {
+        "partido": "psoe",
+        "postura": "con matices",
+        "argumento": "Apoya construir más, pero prioriza que el suelo público se destine a vivienda protegida o asequible."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Defiende liberar suelo y reducir trabas para construir más viviendas."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Sostiene que el suelo público debe ampliar el parque de vivienda pública en alquiler, no venderse para vivienda libre."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Rechaza ceder suelo público al mercado libre y reclama un parque público de vivienda."
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El pliego del concurso no estaba en el material recibido; los datos proceden de la prensa.",
+    "titular": "El Ayuntamiento de Madrid saca a concurso 12 parcelas municipales para construir 240 viviendas libres",
+    "entradilla": "El Ayuntamiento de Madrid pone en el mercado cerca de 8.000 metros cuadrados de suelo municipal sin uso en diez distritos para construir 240 viviendas de renta libre.",
+    "que_ha_pasado": [
+      "Son 12 parcelas que suman 7.989 metros cuadrados, según La Razón.",
+      "Están en Arganzuela, Chamartín, Ciudad Lineal, Latina, Usera, Hortaleza, Vicálvaro, Barajas, Carabanchel y Puente de Vallecas.",
+      "Se destinarán a uso residencial libre, no a vivienda protegida, según El Mundo.",
+      "Los suelos se adjudicarán por concurso, según 20minutos."
+    ],
+    "por_que_importa": "Añade oferta de vivienda en una ciudad con precios muy altos, aunque 240 viviendas es una cifra pequeña frente a la demanda y no serán de precio limitado.",
+    "categoria": "economia",
+    "etiquetas": [
+      "vivienda",
+      "madrid",
+      "ayuntamiento de madrid",
+      "suelo público"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "Afecta al mercado de vivienda de Madrid con un volumen pequeño de viviendas.",
+    "ambito": "local",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 9-12-2026.",
+        "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-saca-concurso-12-parcelas-publicas-suelo-residencial-diez-distritos-para-construir-240-viviendas_7069776_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo, 9-12-2026.",
+        "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 9-12-2026.",
+        "url": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html"
+      }
+    ],
+    "busqueda_imagen": "Palacio de Cibeles Madrid"
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Previsiblemente busque un acuerdo que le permita gobernar con estabilidad manteniendo el control del Ejecutivo."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Prioriza un acuerdo programático y deja en segundo plano su entrada en el Gobierno."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Previsiblemente advierta de que el programa del PP quedará condicionado por Vox."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Previsiblemente alerte sobre retrocesos en derechos sociales."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Previsiblemente lo presente como la entrada de la ultraderecha en las políticas del Estado."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press, 8-12-2026.",
-    "url": "https://www.europapress.es/andalucia/noticia-vox-sostiene-ahora-fundamental-pactar-programa-pp-secundario-si-entra-gobierno-20261208103931.html"
-   }
-  ],
-  "registro": [
-   {
-    "id": "hito-elecciones-29n-2026",
-    "actualizacion": "Vox prioriza un acuerdo programático con el PP antes que entrar en el Gobierno."
-   }
-  ],
-  "sugerencia_registro": {
-   "tipo": "hito",
-   "titulo": "Acuerdo de gobierno PP-Vox tras el 29-N",
-   "motivo": "Seguir si se firma, qué incluye y cómo se cumple."
+  "f6984bc09f": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El marcador exacto no aparece en el material recibido.",
+    "titular": "El Barcelona gana al Manchester City con un gol de Raphinha y encarrila los octavos de la Champions",
+    "entradilla": "El Barcelona venció al Manchester City el martes 8 de diciembre en la fase liga con un gol de Raphinha en el último cuarto de hora.",
+    "que_ha_pasado": [
+      "Raphinha marcó el gol decisivo dentro del último cuarto de hora, según El Español.",
+      "En el minuto 92, Kushanov remató al palo para el City.",
+      "La victoria acerca al Barcelona a los ocho primeros puestos, que dan acceso directo a octavos."
+    ],
+    "por_que_importa": "Acerca al Barcelona al pase directo a octavos de final sin jugar la ronda previa. Afecta sobre todo a aficionados.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "fc barcelona",
+      "manchester city",
+      "champions league",
+      "raphinha",
+      "fútbol"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El Español, 8-12-2026.",
+        "url": "https://www.elespanol.com/deportes/futbol/20261208/barca-apura-ganar-manchester-city-encarrila-pase-octavos-final-champions-league/1003744487254_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Correo, 8-12-2026.",
+        "url": "https://www.elcorreo.com/deportes/futbol/liga-campeones/barca-encarrila-top-ante-city-20261208230230-ntrc.html"
+      }
+    ],
+    "busqueda_imagen": "Spotify Camp Nou"
   },
-  "busqueda_imagen": "Congreso de los Diputados",
-  "aviso": null
- },
- "0ecfd7356d": {
-  "titular": "Nueve detenidos en un after ilegal en Palma donde se ofrecía droga a menores a cambio de sexo",
-  "entradilla": "La Policía Nacional desarticuló en la operación Cayena una red que organizaba fiestas ilegales en una finca de la carretera de Sóller, en Palma.",
-  "que_ha_pasado": [
-   "Cinco detenidos lo están por presunta pertenencia a grupo criminal y tráfico de drogas.",
-   "Uno de ellos está acusado además de un presunto delito de agresión sexual.",
-   "Los agentes hallaron a cuatro chicas menores entre más de 150 asistentes durante el registro, según 20minutos.",
-   "Los medios coinciden en el total de nueve hombres detenidos."
-  ],
-  "por_que_importa": "Afecta a la protección de menores frente a redes de ocio ilegal y explotación sexual en Baleares.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "palma",
-   "policía nacional",
-   "menores",
-   "tráfico de drogas",
-   "operación cayena"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Caso grave con víctimas concretas en un territorio delimitado.",
-  "ambito": "autonomico",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia, 8-12-2026.",
-    "url": "https://www.lavanguardia.com/local/baleares/20261208/11703189/policia-descubre-after-ilegal-palma-ofrecia-droga-menores-cambio-sexo.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Policía Nacional España",
-  "aviso": "Los detenidos no han sido juzgados; rige la presunción de inocencia."
- },
- "8e5a37a0f5": {
-  "titular": "Macron anuncia la construcción de ocho reactores nucleares en Francia",
-  "entradilla": "El presidente francés lo anunció este martes tras presidir el Consejo de Política Nuclear. Se suman a seis reactores ya en marcha y pide a EDF buscar emplazamiento para otros seis.",
-  "que_ha_pasado": [
-   "Francia eleva a 14 los nuevos reactores de su programa nuclear, según El Español.",
-   "Macron calcula que se inaugurará un reactor al año entre 2038 y 2050, según 20minutos.",
-   "Bruselas ha dado un aval inicial, pero no está aclarada la financiación, según El Mundo.",
-   "La Comisión Europea investiga las ayudas públicas a seis reactores con un coste de 72.800 millones, según El Español.",
-   "Francia abandona el plan de 2017 de cerrar reactores."
-  ],
-  "por_que_importa": "Francia es el principal vecino energético de España. Su apuesta nuclear influye en el debate europeo y español sobre el cierre o la prórroga de las centrales.",
-  "categoria": "medioambiente",
-  "etiquetas": [
-   "energía nuclear",
-   "francia",
-   "emmanuel macron",
-   "edf",
-   "soberanía energética"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Decisión estructural en Francia con efectos indirectos en el mercado energético europeo.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Cuestiona el coste y los plazos de la nuclear frente a las renovables y señala el problema de los residuos. Pide que el dinero público priorice opciones más rápidas y baratas.",
-   "centro": "La nuclear aporta electricidad estable y sin emisiones, pero las cifras de coste y el retraso hasta 2038 pesan. La clave es cómo se financiará y si los plazos se cumplen.",
-   "derecha": "Lo ve como un ejemplo de soberanía energética y como argumento para que España no cierre sus centrales."
+  "968a6c1ba2": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "La diferencia de cifras (13,3 millones de dólares frente a «más de 12 millones») probablemente se debe a la conversión a euros, pero no está confirmado.",
+    "titular": "La chaqueta de Michael Jackson en «Thriller» se vende por 13,3 millones de dólares, récord en su categoría",
+    "entradilla": "La chaqueta roja que el cantante llevó en el videoclip de 1983 se subastó en Abu Dabi por 13,3 millones de dólares en una puja de la casa Julien's.",
+    "que_ha_pasado": [
+      "La prenda se vendió por 13,3 millones de dólares, según 20minutos y Diario de Sevilla; El Correo habla de más de 12 millones.",
+      "La subasta la organizó la casa Julien's en Abu Dabi.",
+      "Es la prenda más cara de su categoría vendida en subasta, según Diario de Sevilla."
+    ],
+    "por_que_importa": "Es una curiosidad del mercado de objetos de la cultura pop, sin efectos prácticos para el lector.",
+    "categoria": "cultura",
+    "etiquetas": [
+      "michael jackson",
+      "thriller",
+      "subasta",
+      "julien's"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Curiosidad sin efectos prácticos.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 8-12-2026.",
+        "url": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Diario de Sevilla, 8-12-2026.",
+        "url": "https://www.diariodesevilla.es/ocio/iconica-chaqueta-thriller-michael-jackson_0_2008685697.html"
+      }
+    ],
+    "busqueda_imagen": "Michael Jackson star Hollywood"
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Defiende alargar la vida de las centrales españolas y ve en Francia un modelo."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Mantiene el calendario de cierre nuclear en España, aunque respeta la decisión soberana de Francia."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Apoya la energía nuclear como garantía de soberanía y precios bajos."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Prefiere invertir en renovables por coste, plazos y residuos."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Rechaza la nuclear por sus riesgos y coste público."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Cinco Días / El País, 8-12-2026.",
-    "url": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos, 8-12-2026.",
-    "url": "https://www.20minutos.es/nacional/macron-anuncia-construccion-ocho-reactores-nucleares-francia-pide-edf-buscar-emplazamiento-para-otros-seis_7070822_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "central nuclear Francia",
-  "aviso": null
- },
- "1fd0964674": {
-  "titular": "AfD gobernará por primera vez un estado alemán tras la elección de Ulrich Siegmund en Sajonia-Anhalt",
-  "entradilla": "El candidato de Alternativa para Alemania fue elegido este martes jefe del Gobierno regional en una votación secreta, con el apoyo de al menos cinco diputados de otros partidos.",
-  "que_ha_pasado": [
-   "Es la primera vez desde 1945 que la extrema derecha preside un Gobierno regional en Alemania.",
-   "Al menos cinco diputados de otras formaciones votaron a favor en una votación secreta, según El Mundo.",
-   "Miles de personas protestaron en Magdeburgo, capital de Sajonia-Anhalt, contra la toma de posesión.",
-   "La elección rompe el cordón sanitario que los demás partidos mantenían frente a AfD."
-  ],
-  "por_que_importa": "Cambia el equilibrio político en la principal economía de la UE y reabre el debate europeo sobre los pactos con partidos de extrema derecha.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "afd",
-   "alemania",
-   "sajonia-anhalt",
-   "ulrich siegmund",
-   "cordón sanitario"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Hito político en Alemania con repercusión en toda la UE.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Lo ve como una ruptura grave del consenso democrático alemán posterior a 1945 y responsabiliza a los diputados que lo hicieron posible en secreto.",
-   "centro": "Siegmund llega por un procedimiento parlamentario legal, pero el voto secreto impide saber quién lo apoyó. Habrá que juzgar su Gobierno por sus decisiones y por su respeto a la Constitución alemana.",
-   "derecha": "Sostiene que excluir a un partido con tanto respaldo electoral era insostenible y que la votación refleja la voluntad de los votantes de la región."
+  "8cbbdae504": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": null,
+    "titular": "Muere el abogado zaragozano Bernardo Cremades, referente del arbitraje internacional en España",
+    "entradilla": "Bernardo M. Cremades, fundador de la Corte Española de Arbitraje y académico de la Real Academia de Jurisprudencia y Legislación, murió el 8 de diciembre.",
+    "que_ha_pasado": [
+      "Fundó el despacho B. Cremades y Asociados en 1969.",
+      "Fue fundador de la Corte Española de Arbitraje en 1981, según La Razón.",
+      "Era académico numerario de la Real Academia de Jurisprudencia y Legislación de España.",
+      "Recibió distinciones en Francia y Alemania, según Heraldo de Aragón."
+    ],
+    "por_que_importa": "Fue una de las figuras que impulsaron el arbitraje como vía para resolver conflictos empresariales en España.",
+    "categoria": "sociedad",
+    "etiquetas": [
+      "bernardo cremades",
+      "arbitraje",
+      "abogacía",
+      "zaragoza",
+      "obituario"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Obituario de una figura relevante en un ámbito profesional concreto.",
+    "ambito": "nacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 8-12-2026.",
+        "url": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 8-12-2026.",
+        "url": "https://www.larazon.es/espana/fallece-bernardo-cremades-padre-arbitraje-internacional-espana_202612086b183483cbdd9a279d94c618.html"
+      }
+    ],
+    "busqueda_imagen": "Real Academia de Jurisprudencia y Legislación"
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Previsiblemente evite pronunciarse sobre partidos de otros países y defienda la autonomía de cada formación."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Previsiblemente lo use como advertencia sobre los pactos con la extrema derecha."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Previsiblemente lo celebre como el fin del aislamiento de partidos afines."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Previsiblemente lo presente como una amenaza para la democracia europea."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Previsiblemente denuncie la normalización de la extrema derecha."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo, 8-12-2026.",
-    "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón, 8-12-2026.",
-    "url": "https://www.larazon.es/internacional/ultraderechista-siegmund-elegido-jefe-gobierno-sajoniaanhalt_202612086b17ec8ccbdd9a279d94a0e6.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Magdeburgo parlamento Sajonia-Anhalt",
-  "aviso": null
- },
- "225f2d0cc9": {
-  "titular": "El Real Madrid gana 83-104 en A Coruña y sigue invicto en la Liga Endesa",
-  "entradilla": "El conjunto de Pedro Martínez sumó ante el Leyma Coruña su undécima victoria seguida en la liga regular de baloncesto.",
-  "que_ha_pasado": [
-   "El Leyma Coruña resistió hasta el 27-27 y el Madrid abrió distancia antes del descanso, según Mundo Deportivo.",
-   "Campazzo, Tavares y Damian Jones lideraron al Real Madrid.",
-   "Alonzo Verge anotó 28 puntos y dio seis asistencias para el Coruña.",
-   "El Leyma Coruña solo había perdido un partido en casa esta temporada."
-  ],
-  "por_que_importa": "Consolida al Real Madrid como líder invicto de la ACB.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "real madrid",
-   "baloncesto",
-   "liga endesa",
-   "leyma coruña",
-   "acb"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo, 8-12-2026.",
-    "url": "https://www.mundodeportivo.com/baloncesto/acb/20261208/1004260656/83-104-real-madrid-intratable-gana-coruna-apenas-despeinarse.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Coliseum A Coruña",
-  "aviso": null
- },
- "e02e6ed427": {
-  "titular": "Rigoberta Bandini anuncia el nacimiento de su segundo hijo",
-  "entradilla": "La cantante barcelonesa y su pareja, el músico Esteban Navarro, han sido padres por segunda vez. Lo anunció con una foto en Instagram.",
-  "que_ha_pasado": [
-   "La artista mostró su embarazo en un concierto en Madrid en junio.",
-   "Compartió la primera imagen del bebé en sus redes sociales.",
-   "Aún no ha desvelado el nombre del niño, según La Vanguardia."
-  ],
-  "por_que_importa": "Noticia personal de interés para sus seguidores.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "rigoberta bandini",
-   "esteban navarro",
-   "música"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Noticia personal sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País, 8-12-2026.",
-    "url": "https://elpais.com/gente/2026-12-08/rigoberta-bandini-madre-de-su-segundo-hijo.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Rigoberta Bandini concierto",
-  "aviso": null
- }
+  "b8cee8bc97": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": null,
+    "titular": "El Villarreal gana 4-2 al Sabah y mantiene sus opciones en la Champions",
+    "entradilla": "El Villarreal venció 4-2 al Sabah el martes 8 de diciembre tras dejarse empatar una ventaja de dos goles; un tanto de Pape Gueye desequilibró el partido.",
+    "que_ha_pasado": [
+      "El equipo de Iñigo Pérez se puso 2-0 y el Sabah empató.",
+      "Pape Gueye marcó el gol que volvió a adelantar al Villarreal, que acabó ganando 4-2.",
+      "Con la victoria se acerca a los 24 primeros puestos de la fase liga, según Heraldo de Aragón."
+    ],
+    "por_que_importa": "Mantiene al Villarreal con opciones de seguir en la competición europea. Afecta sobre todo a aficionados.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "villarreal",
+      "sabah",
+      "champions league",
+      "pape gueye",
+      "fútbol"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 8-12-2026.",
+        "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/partido-villarreal-sabah-champions-league-2075614.html"
+      }
+    ],
+    "busqueda_imagen": "Estadio de la Cerámica"
+  },
+  "84a295a074": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El marcador y los puntos de Hugo González no aparecen en el material recibido.",
+    "titular": "Hugo González y los Celtics ganan a los Hawks y jugarán la final de la Copa NBA contra los Spurs",
+    "entradilla": "El español Hugo González firmó su segunda mejor anotación de la temporada en la victoria de los Boston Celtics ante los Atlanta Hawks, que les da el pase a la final de la Copa NBA.",
+    "que_ha_pasado": [
+      "Los Celtics vencieron a los Hawks en la semifinal de la Copa NBA.",
+      "Hugo González, exjugador del Real Madrid, logró su segunda mejor anotación del curso, según AS.",
+      "Jayson Tatum fue el jugador decisivo, según AS.",
+      "En la final se enfrentarán a los San Antonio Spurs de Victor Wembanyama."
+    ],
+    "por_que_importa": "Un jugador español disputará una final de la NBA Cup. Interesa sobre todo a aficionados al baloncesto.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "hugo gonzález",
+      "boston celtics",
+      "nba cup",
+      "baloncesto",
+      "san antonio spurs"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "AS, 9-12-2026.",
+        "url": "https://as.com/baloncesto/hugo-gonzalez-a-la-final-de-la-nba-cup-f202612-n/"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Mundo Deportivo, 9-12-2026.",
+        "url": "https://www.mundodeportivo.com/baloncesto/nba/20261209/1004260823/espectacular-hugo-gonzalez-cita-celtics-spurs-wembanyama-final-copa.html"
+      }
+    ],
+    "busqueda_imagen": "TD Garden Boston"
+  },
+  "ddc3afb24b": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Noticia redactada antes de disputarse el partido.",
+    "titular": "El Real Madrid visita al Arsenal en la Champions con pleno de victorias en la fase liga",
+    "entradilla": "El Real Madrid, líder de la fase liga con todos sus partidos ganados, juega este miércoles 9 de diciembre en el Emirates Stadium ante el Arsenal.",
+    "que_ha_pasado": [
+      "El Real Madrid ha ganado todos sus partidos de esta Champions y es líder de la tabla, según Mundo Deportivo.",
+      "Llega tras varios tropiezos en la Liga.",
+      "El Arsenal eliminó al Real Madrid en 2006 y en 2025, recuerda AS.",
+      "El técnico del Arsenal, Mikel Arteta, dijo a AS que perder la final de la Champions le dejó «muy tocado» y que ese daño «solo se resuelve ganándola»."
+    ],
+    "por_que_importa": "El partido mide al líder de la Champions ante uno de los rivales que mejor se le han dado. Afecta sobre todo a aficionados.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "real madrid",
+      "arsenal",
+      "champions league",
+      "mikel arteta",
+      "fútbol"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Partido de fútbol sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Mundo Deportivo, 9-12-2026.",
+        "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Entrevista a Mikel Arteta en AS, 9-12-2026.",
+        "url": "https://as.com/futbol/perder-la-final-de-champions-me-dejo-muy-tocado-f202612-n/"
+      }
+    ],
+    "busqueda_imagen": "Emirates Stadium London"
+  },
+  "368d38265a": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Una sola fuente, en inglés.",
+    "titular": "Elizabeth Hurley y Tish Cyrus se conocieron en la boda de Miley Cyrus, según Brandi Cyrus",
+    "entradilla": "Brandi Cyrus, hermana de Miley, contó que la actriz Elizabeth Hurley y su madre, Tish Cyrus, se conocieron en persona en la boda de la cantante.",
+    "que_ha_pasado": [
+      "Brandi Cyrus reveló que Elizabeth Hurley y Tish Cyrus se vieron por primera vez en la boda de Miley Cyrus.",
+      "Compartió detalles de la reunión familiar, según la edición estadounidense de ¡Hola!."
+    ],
+    "por_que_importa": "Es una noticia de crónica social sin efectos prácticos.",
+    "categoria": "corazon",
+    "etiquetas": [
+      "miley cyrus",
+      "elizabeth hurley",
+      "tish cyrus",
+      "boda"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Crónica social sin efectos prácticos.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "¡Hola! (edición de EE. UU.), 9-12-2026.",
+        "url": "https://www.hola.com/us/celebrities/20261208939702/brandi-cyrus-elizabeth-hurley-tish-cyrus-miley-wedding/"
+      }
+    ],
+    "busqueda_imagen": "wedding flowers"
+  }
 }
