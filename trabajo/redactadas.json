@@ -1,525 +1,577 @@
 {
- "88c775b6b8": {
-  "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
-  "entradilla": "Los dos partidos también estudiarán reformar la Ley Electoral si la comisión detecta irregularidades en el voto exterior (CERA) o en Melilla. El PSOE lo califica de «iniciativa de enorme gravedad».",
-  "que_ha_pasado": [
-   "PP y Vox impulsarán «de manera coordinada» la impugnación ante la Junta Electoral Central del resultado de Melilla.",
-   "Crearán en el Congreso una comisión de investigación sobre las garantías del sistema electoral.",
-   "Según El Español, si la comisión detecta irregularidades en el voto CERA o en Melilla, plantearán cambios en la Ley Electoral.",
-   "El plazo del escrutinio general del 29-N, incluido el voto de 2.769.645 residentes en el extranjero, terminó el 7 de diciembre.",
-   "El presidente de Castilla-La Mancha, Emiliano García-Page (PSOE), cuestiona la comisión."
-  ],
-  "por_que_importa": "Los partidos que van a gobernar ponen bajo examen el sistema con el que acaban de ganar. Cualquier cambio en la Ley Electoral afecta a cómo se reparten los escaños en todas las elecciones futuras.",
-  "categoria": "politica",
-  "etiquetas": [
-   "pp",
-   "vox",
-   "sistema electoral",
-   "melilla",
-   "voto cera",
-   "comisión de investigación"
-  ],
-  "impacto": 8,
-  "impacto_motivo": "Afecta a la confianza en las elecciones y puede llevar a reformar la Ley Electoral.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Ve un peligro en que los ganadores siembren dudas sobre el sistema electoral sin pruebas públicas, siguiendo el patrón de otras derechas populistas. Teme que sirva para justificar cambios a su favor.",
-   "centro": "Investigar irregularidades concretas es legítimo y el voto exterior y el de Melilla tienen problemas conocidos; lo que debe exigirse es que la comisión trabaje con datos, que no cuestione en bloque un sistema que funciona y que cualquier reforma se pacte con amplio consenso.",
-   "derecha": "Defiende que revisar el voto por correo y el voto exterior refuerza la limpieza electoral, más aún en Melilla, con antecedentes de compra de votos. Ganar las elecciones no impide corregir fallos del sistema."
+  "b7a4cb5331": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Los medios difieren en algunos detalles: El Debate llama a la víctima «Riba» y Las Provincias dice que «mediaba en una pelea». Los detenidos son investigados y gozan de presunción de inocencia.",
+    "titular": "Prisión sin fianza para los tres detenidos por la muerte de un hombre que defendió a una camarera en Valencia",
+    "entradilla": "Un juzgado de Valencia envió el lunes 8 de diciembre a prisión a tres jóvenes investigados por la muerte de José Vicente, que intentó retener a los presuntos agresores sexuales de una camarera en la zona de Cánovas.",
+    "que_ha_pasado": [
+      "La víctima, José Vicente Ribas según La Vanguardia, intentó retener junto a otras personas a los presuntos agresores de una camarera hasta que llegara la policía y murió apuñalado.",
+      "Los tres detenidos tienen 18, 20 y 25 años y son de nacionalidad serbia y croata, según El Mundo; El Debate los describe como turistas.",
+      "Están investigados por homicidio o asesinato, por otros dos delitos en grado de tentativa o de lesiones y por una agresión sexual.",
+      "El juez decretó prisión provisional sin fianza."
+    ],
+    "por_que_importa": "El caso abre la fase de instrucción de un crimen con violencia sexual previa y víctimas que intervinieron para ayudar. La calificación final (homicidio o asesinato) se decidirá en el proceso.",
+    "categoria": "sucesos",
+    "etiquetas": [
+      "valencia",
+      "agresión sexual",
+      "homicidio",
+      "prisión provisional",
+      "cánovas"
+    ],
+    "impacto": 3,
+    "impacto_motivo": "Crimen grave con efectos directos sobre las personas implicadas y repercusión local.",
+    "ambito": "local",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "La Vanguardia, 8-12-2026.",
+        "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo, 8-12-2026.",
+        "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Español, 8-12-2026.",
+        "url": "https://www.elespanol.com/valencia/sucesos/20261208/prision-detenidos-muerte-jose-vicente-hombre-defendio-camarera-canovas-valencia/1003744486890_0.html"
+      }
+    ],
+    "busqueda_imagen": "Ciudad de la Justicia Valencia"
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Defiende revisar posibles irregularidades en el voto CERA y en Melilla para reforzar las garantías electorales."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Coimpulsa la comisión y la impugnación como parte de su exigencia de un sistema electoral más vigilado."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Califica la iniciativa de «enorme gravedad» por poner en duda el sistema electoral."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Previsiblemente la vea como un intento de deslegitimar el sistema democrático."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Previsiblemente denuncie una estrategia de la derecha para cuestionar las instituciones."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Ley Orgánica 5/1985 del Régimen Electoral General (BOE).",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
-   }
-  ],
-  "registro": [
-   {
-    "id": "hito-elecciones-29n-2026",
-    "actualizacion": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y estudiarán reformar la Ley Electoral."
-   }
-  ],
-  "sugerencia_registro": {
-   "tipo": "promesa",
-   "titulo": "Comisión de investigación PP-Vox sobre el sistema electoral",
-   "motivo": "Comprobar si se constituye, qué concluye y si acaba en una reforma de la Ley Electoral."
+  "bacecf00be": {
+    "visiones": {
+      "izquierda": "Ve confirmada la denuncia de persecución judicial (lawfare) contra un dirigente progresista y pide que Ecuador repare el daño.",
+      "centro": "El dictamen cuestiona las garantías del juicio, no declara inocente a Correa. Falta saber si Ecuador revisará la causa y con qué resultado.",
+      "derecha": "Recuerda que la condena fue confirmada por los tribunales ecuatorianos y advierte que un comité de la ONU no anula una sentencia por corrupción."
+    },
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El texto del dictamen no estaba en el material recibido; los detalles proceden de la prensa.",
+    "titular": "Un comité de la ONU da la razón a Rafael Correa y pide a Ecuador restituir sus derechos políticos",
+    "entradilla": "El comité concluyó el 8 de diciembre que Ecuador vulneró los derechos del expresidente en el «caso Sobornos» y pide revisar el proceso y restablecer su pensión vitalicia.",
+    "que_ha_pasado": [
+      "El Comité de Derechos Humanos de la ONU pone en duda la imparcialidad de los jueces del «caso Sobornos 2012-2016».",
+      "Pide a Ecuador revisar el proceso, restituir los derechos políticos de Correa y restablecer el pago de su pensión vitalicia, según El País.",
+      "Correa fue condenado a ocho años de cárcel e inhabilitación y vive como refugiado en Bélgica.",
+      "Correa celebró el dictamen y dijo que se acerca «el fin de una pesadilla», según Europa Press."
+    ],
+    "por_que_importa": "El dictamen presiona a Ecuador para revisar una condena que apartó al expresidente de la política. Ecuador decide ahora cómo responde.",
+    "categoria": "internacional",
+    "etiquetas": [
+      "rafael correa",
+      "ecuador",
+      "onu",
+      "derechos humanos",
+      "caso sobornos"
+    ],
+    "impacto": 3,
+    "impacto_motivo": "Afecta a la política de Ecuador; en España su efecto es indirecto.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El País, 8-12-2026.",
+        "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press, 8-12-2026.",
+        "url": "https://www.europapress.es/internacional/noticia-comite-ddhh-onu-falla-favor-expresidente-rafael-correa-reclama-rehabilitacion-politica-20261208205219.html"
+      }
+    ],
+    "busqueda_imagen": "Palais Wilson Ginebra"
   },
-  "busqueda_imagen": "Congreso de los Diputados",
-  "aviso": null
- },
- "cf21b67570": {
-  "titular": "La AfD gobierna por primera vez un estado alemán: Ulrich Siegmund, elegido presidente de Sajonia-Anhalt",
-  "entradilla": "Es la primera vez desde 1945 que la extrema derecha llega al poder en Alemania. Cinco diputados de otros partidos le dieron su voto.",
-  "que_ha_pasado": [
-   "El Parlamento regional eligió a Ulrich Siegmund (AfD) con 44 votos, en la segunda votación.",
-   "Cinco diputados de otros partidos votaron a favor, rompiendo el cordón sanitario.",
-   "Las candidatas conservadora y de La Izquierda no lograron mayoría.",
-   "El canciller Friedrich Merz habló de un «profundo punto de inflexión» y recordó que los derechos fundamentales no dependen de mayorías parlamentarias.",
-   "Hubo incidentes durante la votación y cientos de personas protestaron."
-  ],
-  "por_que_importa": "Alemania es la mayor economía de la UE y el cordón sanitario a la extrema derecha era una de sus reglas políticas básicas desde la posguerra.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "alemania",
-   "afd",
-   "sajonia-anhalt",
-   "merz",
-   "extrema derecha"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "Cambio histórico en la política del país más influyente de la UE.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Lo considera un retroceso grave y una advertencia: cuando falla el cordón sanitario, la extrema derecha llega al poder. Lo conecta con el pacto PP-Vox en España.",
-   "centro": "Es un resultado democrático en un parlamento regional, pero preocupa que dependa de cinco votos de otros partidos que rompieron el compromiso de sus grupos; habrá que juzgarlo por lo que haga en el gobierno.",
-   "derecha": "Lo ve como el resultado de ignorar durante años las preocupaciones de muchos votantes por la inmigración y la economía. Critica que se demonice a un partido elegido en las urnas."
+  "af2af4b370": {
+    "visiones": {
+      "izquierda": "Apoya proteger a los menores frente a plataformas que lucran con su atención, y pide que la carga recaiga en las empresas y no en las familias.",
+      "centro": "El objetivo tiene amplio apoyo; la duda es si la verificación de edad funcionará sin poner en riesgo la privacidad de todos los usuarios.",
+      "derecha": "Valora proteger a la infancia, pero parte de ella advierte de que la verificación de edad puede abrir la puerta a más control estatal sobre internet y prefiere reforzar el papel de los padres."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Su programa incluye prohibir las redes sociales a menores de 14 años, en la misma línea de protección."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "Impulsó en la anterior legislatura medidas para proteger a los menores en entornos digitales y elevar la edad de acceso."
+      },
+      {
+        "partido": "vox",
+        "postura": "con matices",
+        "argumento": "Defiende proteger a los menores, pero desconfía de sistemas de identificación que den al Estado más control sobre internet."
+      },
+      {
+        "partido": "sumar",
+        "postura": "con matices",
+        "argumento": "Apoya limitar el poder de las plataformas sobre los menores, con garantías de privacidad en la verificación de edad."
+      },
+      {
+        "partido": "podemos",
+        "postura": "sin posición clara",
+        "argumento": "No hay una posición pública conocida sobre una prohibición por edad de este alcance."
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "La Vanguardia y 20minutos hablan de una fecha de entrada en vigor; El Correo dice que la ley aún se aprobará. El texto legal no estaba en el material recibido.",
+    "titular": "Reino Unido prohibirá el acceso a redes sociales a los menores de 16 años desde el 26 de mayo",
+    "entradilla": "El Gobierno británico aplicará desde el 26 de mayo una prohibición de redes sociales para menores de 16 años que puede afectar a unas 200 plataformas.",
+    "que_ha_pasado": [
+      "La prohibición entrará en vigor el 26 de mayo, según La Vanguardia y 20minutos.",
+      "Se calcula que afectará a unas 200 plataformas, entre ellas Facebook, Instagram, TikTok, YouTube, Snapchat y Reddit.",
+      "El Correo la describe como la ley más dura de este tipo."
+    ],
+    "por_que_importa": "Afecta a millones de adolescentes británicos y sirve de precedente para el debate en España, donde el PP prometió prohibir las redes a menores de 14 años.",
+    "categoria": "tecnologia",
+    "etiquetas": [
+      "redes sociales",
+      "menores",
+      "reino unido",
+      "regulación digital",
+      "tiktok"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "Medida de otro país; en España influye en un debate abierto pero no cambia nada directamente.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "La Vanguardia, 8-12-2026.",
+        "url": "https://www.lavanguardia.com/vida/20261208/11703151/reino-unido-prohibira-menores-16-anos-acceder-redes-sociales-partir-26-mayo.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 8-12-2026.",
+        "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
+      }
+    ],
+    "busqueda_imagen": "teenager smartphone"
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Previsiblemente marque distancias con la AfD, con la que no comparte grupo europeo, sin trasladarlo a su relación con Vox."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Previsiblemente lo use como advertencia sobre los pactos con la extrema derecha y lo compare con el acuerdo PP-Vox."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Previsiblemente lo celebre como fin del «cordón sanitario» contra los partidos patriotas."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Previsiblemente lo presente como una amenaza para la democracia europea."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Previsiblemente llame a la movilización antifascista."
-   }
-  ],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Magdeburg Landtag",
-  "aviso": null
- },
- "4745acd6dd": {
-  "titular": "Prisión provisional sin fianza para Sito Miñanco tras la incautación de más de cinco toneladas de cocaína",
-  "entradilla": "La jueza de guardia de Cambados aprecia riesgo de fuga, de reiteración delictiva y de destrucción de pruebas. Los otros detenidos de la operación también van a prisión.",
-  "que_ha_pasado": [
-   "José Ramón Prado Bugallo, «Sito Miñanco», de 71 años, fue detenido el domingo en un astillero de A Guarda (Pontevedra).",
-   "En la operación se intervinieron entre cinco y casi seis toneladas de cocaína, según los medios.",
-   "Está investigado por un delito contra la salud pública de extrema gravedad, contrabando y pertenencia a organización criminal.",
-   "Se acogió a su derecho a no declarar."
-  ],
-  "por_que_importa": "Es uno de los narcotraficantes más conocidos de España y su caso muestra la persistencia del narcotráfico en las rías gallegas.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "sito miñanco",
-   "narcotráfico",
-   "cocaína",
-   "galicia",
-   "cambados"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Golpe relevante al narcotráfico con efecto regional.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Pide atacar el blanqueo y el dinero del narco, no solo a los transportistas, y dar alternativas económicas a las zonas costeras.",
-   "centro": "La reincidencia de un capo condenado varias veces plantea preguntas sobre la eficacia de las penas y de la reinserción; el operativo muestra buena coordinación policial.",
-   "derecha": "Pide penas más duras para los reincidentes y más medios para Policía, Guardia Civil y Vigilancia Aduanera."
+  "f663e5cc73": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Investigación en curso: las causas de la muerte no están confirmadas.",
+    "titular": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
+    "entradilla": "La Policía Judicial investiga la muerte de una mujer cuyo cuerpo apareció con quemaduras el lunes 8 de diciembre, hacia las siete de la tarde, en una parcela de esta pedanía de Badajoz.",
+    "que_ha_pasado": [
+      "El hallazgo se produjo hacia las 19:00 del 8 de diciembre, según Heraldo de Aragón.",
+      "La investigación no descarta ninguna hipótesis.",
+      "Según El Mundo y 20minutos, no parece haber intervención de terceros y la muerte podría deberse a un accidente."
+    ],
+    "por_que_importa": "La investigación debe aclarar si fue un accidente. Por ahora no hay indicios de crimen.",
+    "categoria": "sucesos",
+    "etiquetas": [
+      "badajoz",
+      "valdebótoa",
+      "policía judicial",
+      "investigación"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Suceso local sin efectos más allá de las personas cercanas.",
+    "ambito": "local",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 9-12-2026.",
+        "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/hallan-cadaver-mujer-quemaduras-parcela-valdebotoa-badajoz-2075621.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 8-12-2026.",
+        "url": "https://www.20minutos.es/extremadura/badajoz/hallan-cadaver-una-mujer-con-quemaduras-una-parcela-badajoz_7070916_0.html"
+      }
+    ],
+    "busqueda_imagen": "Badajoz paisaje"
   },
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ría de Arousa",
-  "aviso": null
- },
- "26c47a366d": {
-  "titular": "Intervenidas en Huelva 18 armas de guerra y 118 granadas para asaltar a otras bandas de narcos",
-  "entradilla": "La operación «Almáciga» de la Guardia Civil terminó el 2 de diciembre con un detenido y cuatro registros en Huelva capital y Gibraleón.",
-  "que_ha_pasado": [
-   "Se incautaron 18 armas de guerra, 118 granadas, pistolas, chalecos antibalas y uniformes de la Guardia Civil.",
-   "El arsenal iba destinado a «vuelcos»: robos de droga a otros grupos criminales.",
-   "Hay una persona detenida."
-  ],
-  "por_que_importa": "El uso de armamento militar en el narcotráfico eleva el riesgo para los agentes y para los vecinos.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "huelva",
-   "narcotráfico",
-   "armas",
-   "guardia civil"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Riesgo creciente para la seguridad en una zona amplia.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Pide perseguir el tráfico de armas y el dinero del narco y dar alternativas a las zonas más castigadas.",
-   "centro": "La respuesta necesita más medios y coordinación internacional gobierne quien gobierne; la incautación es una buena noticia.",
-   "derecha": "Exige que se declare la zona de especial singularidad y más medios y reconocimiento para los agentes."
+  "2841240bd1": {
+    "visiones": {
+      "izquierda": "Celebra el fin de una dictadura que causó una guerra devastadora, y pide vigilar los derechos de las minorías y de las mujeres en la nueva Siria.",
+      "centro": "La caída de Asad abrió una oportunidad real, pero dos años después la economía y la seguridad siguen siendo frágiles; queda por ver si llega una transición estable.",
+      "derecha": "Valora la caída de un aliado de Irán y Rusia, y vigila el peso del islamismo en el nuevo poder y su efecto sobre la seguridad europea."
+    },
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": null,
+    "titular": "Decenas de miles de sirios celebran en la calle el segundo aniversario de la caída de Asad",
+    "entradilla": "Miles de personas se concentraron el 8 de diciembre en Damasco, Alepo, Homs y Deraa para celebrar los dos años del fin del régimen de Bachar al Asad.",
+    "que_ha_pasado": [
+      "Las concentraciones se extendieron más allá de la capital, a ciudades como Alepo, Homs y Deraa, según La Razón.",
+      "El ambiente fue festivo, según La Razón.",
+      "El Correo y Heraldo señalan que la celebración convive con las penurias que sigue sufriendo la población."
+    ],
+    "por_que_importa": "Siria sigue en una transición frágil tras más de una década de guerra; su estabilidad influye en los refugiados y en la seguridad de Oriente Próximo y Europa.",
+    "categoria": "internacional",
+    "etiquetas": [
+      "siria",
+      "bachar al asad",
+      "oriente próximo",
+      "aniversario"
+    ],
+    "impacto": 3,
+    "impacto_motivo": "Hecho simbólico en otro país; sin efecto directo en España.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 8-12-2026.",
+        "url": "https://www.larazon.es/internacional/decenas-miles-sirios-salen-calles-segundo-aniversario-caida-asad_202612086b186fdf3ff32874f90f31ff.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 9-12-2026.",
+        "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-assad-2075594.html"
+      }
+    ],
+    "busqueda_imagen": "Umayyad Square Damascus"
   },
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Guardia Civil Huelva",
-  "aviso": null
- },
- "49c2edf998": {
-  "titular": "Detenido en Leganés un hombre por herir con un cuchillo a su mujer y a su hijo de 9 años",
-  "entradilla": "Ambos están ingresados en el Hospital Clínico San Carlos. Un vecino alertó tras oír gritos y les dio refugio.",
-  "que_ha_pasado": [
-   "La agresión ocurrió hacia las 10:00 del martes en el domicilio familiar.",
-   "La mujer, de 51 años, sufrió un traumatismo craneoencefálico y heridas; el niño, heridas incisas en el tórax y en una mano.",
-   "La Policía Nacional detuvo al presunto agresor, de 52 años, e investiga los hechos."
-  ],
-  "por_que_importa": "Refleja la violencia dentro de la familia y la importancia de que los vecinos alerten.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "leganés",
-   "violencia en el hogar",
-   "policía nacional"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Caso grave con víctimas, de alcance local.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Leganés",
-  "aviso": "La investigación sigue abierta; no se ha informado aún de denuncias previas."
- },
- "9c42b5d64c": {
-  "titular": "Muere a los 69 años Frank Miller, autor de «Sin City», «300» y «Batman: el regreso del caballero oscuro»",
-  "entradilla": "El dibujante y guionista estadounidense falleció el domingo 6 de diciembre en un hospital de Nueva York.",
-  "que_ha_pasado": [
-   "Según su entorno, murió por una enfermedad cardiovascular aterosclerótica.",
-   "Revolucionó el cómic de superhéroes en los años ochenta con Batman y Daredevil.",
-   "Sus obras «Sin City» y «300» se llevaron al cine; él codirigió la primera."
-  ],
-  "por_que_importa": "Es uno de los autores más influyentes del cómic moderno.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "frank miller",
-   "cómic",
-   "batman",
-   "obituario"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Pérdida cultural relevante sin efectos prácticos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Frank Miller",
-  "aviso": null
- },
- "3734ea48f0": {
-  "titular": "Alexandria Ocasio-Cortez será candidata al Senado de EE. UU. en 2028 y no a la presidencia",
-  "entradilla": "La congresista por Nueva York aspira al escaño que dejará el líder demócrata en el Senado, Chuck Schumer.",
-  "que_ha_pasado": [
-   "Lo anunció en un correo y un vídeo a sus seguidores.",
-   "Descarta así competir en las primarias presidenciales demócratas de 2028."
-  ],
-  "por_que_importa": "Deja al ala izquierda del Partido Demócrata sin su candidata más conocida para la Casa Blanca.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "ocasio-cortez",
-   "estados unidos",
-   "senado",
-   "elecciones 2028"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Relevante para la política de EE. UU., efecto indirecto en España.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Lamenta que la izquierda demócrata pierda a su referente para 2028, aunque valora que refuerce su peso en el Senado.",
-   "centro": "Es una decisión estratégica que favorece un candidato presidencial más centrista y le da a ella una posición sólida en el Senado.",
-   "derecha": "Lo lee como señal de que el ala más izquierdista no tiene opciones reales de ganar la presidencia."
+  "363ee13c25": {
+    "visiones": {
+      "izquierda": "Critica vender suelo público para vivienda libre en plena crisis de acceso: ese suelo podría servir para alquiler social o asequible que se mantuviera público.",
+      "centro": "Poner suelo ocioso en uso ayuda a la oferta; el debate es si el destino libre o protegido sirve mejor a quien hoy no puede comprar. La cifra es modesta.",
+      "derecha": "Defiende que el problema es la falta de oferta y que liberar suelo sin uso es la vía más rápida para construir y moderar precios."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Defiende liberar suelo y aumentar la oferta como solución al precio de la vivienda."
+      },
+      {
+        "partido": "psoe",
+        "postura": "con matices",
+        "argumento": "Apoya construir más, pero prioriza que el suelo público se destine a vivienda protegida o asequible."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Defiende liberar suelo y reducir trabas para construir más viviendas."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Sostiene que el suelo público debe ampliar el parque de vivienda pública en alquiler, no venderse para vivienda libre."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Rechaza ceder suelo público al mercado libre y reclama un parque público de vivienda."
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El pliego del concurso no estaba en el material recibido; los datos proceden de la prensa.",
+    "titular": "El Ayuntamiento de Madrid saca a concurso 12 parcelas municipales para construir 240 viviendas libres",
+    "entradilla": "El Ayuntamiento de Madrid pone en el mercado cerca de 8.000 metros cuadrados de suelo municipal sin uso en diez distritos para construir 240 viviendas de renta libre.",
+    "que_ha_pasado": [
+      "Son 12 parcelas que suman 7.989 metros cuadrados, según La Razón.",
+      "Están en Arganzuela, Chamartín, Ciudad Lineal, Latina, Usera, Hortaleza, Vicálvaro, Barajas, Carabanchel y Puente de Vallecas.",
+      "Se destinarán a uso residencial libre, no a vivienda protegida, según El Mundo.",
+      "Los suelos se adjudicarán por concurso, según 20minutos."
+    ],
+    "por_que_importa": "Añade oferta de vivienda en una ciudad con precios muy altos, aunque 240 viviendas es una cifra pequeña frente a la demanda y no serán de precio limitado.",
+    "categoria": "economia",
+    "etiquetas": [
+      "vivienda",
+      "madrid",
+      "ayuntamiento de madrid",
+      "suelo público"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "Afecta al mercado de vivienda de Madrid con un volumen pequeño de viviendas.",
+    "ambito": "local",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 9-12-2026.",
+        "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-saca-concurso-12-parcelas-publicas-suelo-residencial-diez-distritos-para-construir-240-viviendas_7069776_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo, 9-12-2026.",
+        "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 9-12-2026.",
+        "url": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html"
+      }
+    ],
+    "busqueda_imagen": "Palacio de Cibeles Madrid"
   },
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "United States Capitol",
-  "aviso": null
- },
- "7dc9f6fd95": {
-  "titular": "Bruselas da seis meses a Amazon y Microsoft para adaptar sus servicios en la nube a la ley europea de mercados digitales",
-  "entradilla": "La Comisión Europea designa a AWS y Azure como «guardianes de acceso» para evitar abusos por su dominio del mercado.",
-  "que_ha_pasado": [
-   "Es la primera intervención de la UE sobre las grandes infraestructuras digitales.",
-   "Las dos empresas tienen un plazo máximo de seis meses para cumplir las obligaciones de la Ley de Mercados Digitales (DMA)."
-  ],
-  "por_que_importa": "La mayoría de empresas y administraciones europeas, también españolas, dependen de estas nubes; las nuevas reglas buscan más competencia y menos dependencia.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "unión europea",
-   "amazon",
-   "microsoft",
-   "nube",
-   "dma",
-   "competencia"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a un mercado del que dependen empresas y administraciones.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Celebra que Europa ponga límites al poder de las grandes tecnológicas estadounidenses y reclama una nube pública europea.",
-   "centro": "La competencia en la nube es sana para precios y soberanía digital; el reto es que la regulación no frene la inversión ni acabe en un conflicto comercial con EE. UU.",
-   "derecha": "Advierte del exceso regulatorio europeo, que ahuyenta la inversión, y prefiere fomentar campeones tecnológicos propios."
+  "f6984bc09f": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El marcador exacto no aparece en el material recibido.",
+    "titular": "El Barcelona gana al Manchester City con un gol de Raphinha y encarrila los octavos de la Champions",
+    "entradilla": "El Barcelona venció al Manchester City el martes 8 de diciembre en la fase liga con un gol de Raphinha en el último cuarto de hora.",
+    "que_ha_pasado": [
+      "Raphinha marcó el gol decisivo dentro del último cuarto de hora, según El Español.",
+      "En el minuto 92, Kushanov remató al palo para el City.",
+      "La victoria acerca al Barcelona a los ocho primeros puestos, que dan acceso directo a octavos."
+    ],
+    "por_que_importa": "Acerca al Barcelona al pase directo a octavos de final sin jugar la ronda previa. Afecta sobre todo a aficionados.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "fc barcelona",
+      "manchester city",
+      "champions league",
+      "raphinha",
+      "fútbol"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El Español, 8-12-2026.",
+        "url": "https://www.elespanol.com/deportes/futbol/20261208/barca-apura-ganar-manchester-city-encarrila-pase-octavos-final-champions-league/1003744487254_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Correo, 8-12-2026.",
+        "url": "https://www.elcorreo.com/deportes/futbol/liga-campeones/barca-encarrila-top-ante-city-20261208230230-ntrc.html"
+      }
+    ],
+    "busqueda_imagen": "Spotify Camp Nou"
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Apoya la competencia en el mercado digital, con cautela ante la sobrerregulación."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Previsiblemente respalde el control europeo sobre las grandes tecnológicas."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Previsiblemente critique la burocracia de Bruselas."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Previsiblemente pida ir más lejos frente al poder de las tecnológicas."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Previsiblemente reclame soberanía digital pública."
-   }
-  ],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "European Commission Berlaymont",
-  "aviso": null
- },
- "7b3abd789c": {
-  "titular": "Abofetean al empresario Vincent Bolloré a las puertas del tribunal de París que lo juzga por corrupción",
-  "entradilla": "El dueño de Vivendi es juzgado hasta el 17 de diciembre por presunta corrupción de un funcionario público extranjero en Togo.",
-  "que_ha_pasado": [
-   "El agresor fue identificado como Michel Bosio, con quien tenía un antiguo litigio.",
-   "El juicio, que comenzó el lunes, investiga la presunta financiación irregular de la campaña del presidente de Togo.",
-   "Se enfrenta a una posible condena de hasta diez años de prisión."
-  ],
-  "por_que_importa": "Bolloré controla un gran grupo de medios en Francia, con influencia en su debate político.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "vincent bolloré",
-   "francia",
-   "corrupción",
-   "togo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Juicio relevante en Francia, efecto limitado en España.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Palais de justice de Paris",
-  "aviso": null
- },
- "a0e33f4927": {
-  "titular": "Florentino Pérez, operado con éxito de una rotura del tendón de Aquiles",
-  "entradilla": "El presidente del Real Madrid fue intervenido el sábado y se recupera en su domicilio.",
-  "que_ha_pasado": [
-   "La lesión fue en la pierna derecha.",
-   "Deberá guardar reposo dos o tres semanas."
-  ],
-  "por_que_importa": "Afecta a la agenda del presidente del club durante su convalecencia.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "florentino pérez",
-   "real madrid"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia personal sin efectos generales.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio Santiago Bernabéu",
-  "aviso": null
- },
- "b9c8372f87": {
-  "titular": "La familia Escotet compra a Abanca el 99,66 % del Deportivo de La Coruña por 110 millones",
-  "entradilla": "El banco obtiene una plusvalía de 49,3 millones con la venta.",
-  "que_ha_pasado": [
-   "Escotet Family Office adquiere la participación que Abanca tenía en el club.",
-   "Lo anunció este martes el empresario Juan Carlos Escotet, presidente de Abanca."
-  ],
-  "por_que_importa": "Cambia la propiedad de uno de los clubes históricos del fútbol español.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "deportivo de la coruña",
-   "abanca",
-   "escotet"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Relevante para el club y la ciudad.",
-  "ambito": "autonomico",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio de Riazor",
-  "aviso": null
- },
- "fc53a5b918": {
-  "titular": "La NASA publica las primeras imágenes del telescopio espacial Nancy Grace Roman",
-  "entradilla": "El observatorio cartografiará más de mil millones de galaxias para estudiar la materia oscura y la energía oscura.",
-  "que_ha_pasado": [
-   "Las primeras imágenes muestran el centro de la Vía Láctea y una gran panorámica del universo.",
-   "Una de ellas tiene 1.300 millones de píxeles y unos 2,5 millones de estrellas.",
-   "Su gran campo de visión le permite hacer en un día lo que a otros telescopios les lleva semanas."
-  ],
-  "por_que_importa": "Ayudará a entender por qué la expansión del universo se acelera.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "nasa",
-   "telescopio roman",
-   "astronomía",
-   "universo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Avance científico sin efectos directos en la vida diaria.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Nancy Grace Roman Space Telescope",
-  "aviso": null
- },
- "b8bca6dfcd": {
-  "titular": "Banksy rinde homenaje a Michael Caine con una obra en Londres",
-  "entradilla": "El artista convierte dos cámaras de seguridad de Whitehall, cerca de Downing Street, en el rostro del actor británico, fallecido recientemente.",
-  "que_ha_pasado": [
-   "La obra lleva la inscripción «R.I.P., Michael Caine».",
-   "Banksy confirmó la autoría en sus redes sociales.",
-   "Es su primera obra en ocho meses."
-  ],
-  "por_que_importa": "Una pieza de uno de los artistas urbanos más conocidos del mundo.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "banksy",
-   "michael caine",
-   "arte urbano",
-   "londres"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia cultural sin efectos prácticos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Whitehall London",
-  "aviso": null
- },
- "0be272f9fc": {
-  "titular": "«La bola negra», de Los Javis, logra siete nominaciones a los Globos de Oro y Penélope Cruz opta a mejor actriz de reparto",
-  "entradilla": "La película de Javier Calvo y Javier Ambrossi compite, entre otras categorías, a mejor película y mejor dirección.",
-  "que_ha_pasado": [
-   "Guitarricadelafuente está nominado como actor de reparto y por la canción.",
-   "Alberto Conejero aspira al premio al mejor guion.",
-   "Penélope Cruz suma su quinta candidatura, por «La invitación»."
-  ],
-  "por_que_importa": "Es un éxito internacional poco habitual para el cine español.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "globos de oro",
-   "la bola negra",
-   "los javis",
-   "penélope cruz",
-   "cine español"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Logro cultural relevante, sin efectos prácticos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Golden Globe Award",
-  "aviso": null
- },
- "9fc049fd6c": {
-  "titular": "Cindy Crawford publica una carta sobre el duelo por la muerte de su hijo",
-  "entradilla": "La modelo habla del dolor dos meses después de la muerte de Presley Gerber, a los 27 años, y pide que no le pregunten cómo está.",
-  "que_ha_pasado": [
-   "Presley Gerber, hijo de Cindy Crawford y Rande Gerber, murió el 20 de septiembre.",
-   "En la carta, Crawford explica el largo camino que tiene por delante en su duelo."
-  ],
-  "por_que_importa": "Un testimonio público sobre el duelo de una madre.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "cindy crawford",
-   "duelo"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Noticia personal.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "",
-  "aviso": "Los medios difieren sobre las circunstancias de la muerte; no las detallamos."
- }
+  "968a6c1ba2": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "La diferencia de cifras (13,3 millones de dólares frente a «más de 12 millones») probablemente se debe a la conversión a euros, pero no está confirmado.",
+    "titular": "La chaqueta de Michael Jackson en «Thriller» se vende por 13,3 millones de dólares, récord en su categoría",
+    "entradilla": "La chaqueta roja que el cantante llevó en el videoclip de 1983 se subastó en Abu Dabi por 13,3 millones de dólares en una puja de la casa Julien's.",
+    "que_ha_pasado": [
+      "La prenda se vendió por 13,3 millones de dólares, según 20minutos y Diario de Sevilla; El Correo habla de más de 12 millones.",
+      "La subasta la organizó la casa Julien's en Abu Dabi.",
+      "Es la prenda más cara de su categoría vendida en subasta, según Diario de Sevilla."
+    ],
+    "por_que_importa": "Es una curiosidad del mercado de objetos de la cultura pop, sin efectos prácticos para el lector.",
+    "categoria": "cultura",
+    "etiquetas": [
+      "michael jackson",
+      "thriller",
+      "subasta",
+      "julien's"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Curiosidad sin efectos prácticos.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos, 8-12-2026.",
+        "url": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Diario de Sevilla, 8-12-2026.",
+        "url": "https://www.diariodesevilla.es/ocio/iconica-chaqueta-thriller-michael-jackson_0_2008685697.html"
+      }
+    ],
+    "busqueda_imagen": "Michael Jackson star Hollywood"
+  },
+  "8cbbdae504": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": null,
+    "titular": "Muere el abogado zaragozano Bernardo Cremades, referente del arbitraje internacional en España",
+    "entradilla": "Bernardo M. Cremades, fundador de la Corte Española de Arbitraje y académico de la Real Academia de Jurisprudencia y Legislación, murió el 8 de diciembre.",
+    "que_ha_pasado": [
+      "Fundó el despacho B. Cremades y Asociados en 1969.",
+      "Fue fundador de la Corte Española de Arbitraje en 1981, según La Razón.",
+      "Era académico numerario de la Real Academia de Jurisprudencia y Legislación de España.",
+      "Recibió distinciones en Francia y Alemania, según Heraldo de Aragón."
+    ],
+    "por_que_importa": "Fue una de las figuras que impulsaron el arbitraje como vía para resolver conflictos empresariales en España.",
+    "categoria": "sociedad",
+    "etiquetas": [
+      "bernardo cremades",
+      "arbitraje",
+      "abogacía",
+      "zaragoza",
+      "obituario"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Obituario de una figura relevante en un ámbito profesional concreto.",
+    "ambito": "nacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 8-12-2026.",
+        "url": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 8-12-2026.",
+        "url": "https://www.larazon.es/espana/fallece-bernardo-cremades-padre-arbitraje-internacional-espana_202612086b183483cbdd9a279d94c618.html"
+      }
+    ],
+    "busqueda_imagen": "Real Academia de Jurisprudencia y Legislación"
+  },
+  "b8cee8bc97": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": null,
+    "titular": "El Villarreal gana 4-2 al Sabah y mantiene sus opciones en la Champions",
+    "entradilla": "El Villarreal venció 4-2 al Sabah el martes 8 de diciembre tras dejarse empatar una ventaja de dos goles; un tanto de Pape Gueye desequilibró el partido.",
+    "que_ha_pasado": [
+      "El equipo de Iñigo Pérez se puso 2-0 y el Sabah empató.",
+      "Pape Gueye marcó el gol que volvió a adelantar al Villarreal, que acabó ganando 4-2.",
+      "Con la victoria se acerca a los 24 primeros puestos de la fase liga, según Heraldo de Aragón."
+    ],
+    "por_que_importa": "Mantiene al Villarreal con opciones de seguir en la competición europea. Afecta sobre todo a aficionados.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "villarreal",
+      "sabah",
+      "champions league",
+      "pape gueye",
+      "fútbol"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 8-12-2026.",
+        "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/partido-villarreal-sabah-champions-league-2075614.html"
+      }
+    ],
+    "busqueda_imagen": "Estadio de la Cerámica"
+  },
+  "84a295a074": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "El marcador y los puntos de Hugo González no aparecen en el material recibido.",
+    "titular": "Hugo González y los Celtics ganan a los Hawks y jugarán la final de la Copa NBA contra los Spurs",
+    "entradilla": "El español Hugo González firmó su segunda mejor anotación de la temporada en la victoria de los Boston Celtics ante los Atlanta Hawks, que les da el pase a la final de la Copa NBA.",
+    "que_ha_pasado": [
+      "Los Celtics vencieron a los Hawks en la semifinal de la Copa NBA.",
+      "Hugo González, exjugador del Real Madrid, logró su segunda mejor anotación del curso, según AS.",
+      "Jayson Tatum fue el jugador decisivo, según AS.",
+      "En la final se enfrentarán a los San Antonio Spurs de Victor Wembanyama."
+    ],
+    "por_que_importa": "Un jugador español disputará una final de la NBA Cup. Interesa sobre todo a aficionados al baloncesto.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "hugo gonzález",
+      "boston celtics",
+      "nba cup",
+      "baloncesto",
+      "san antonio spurs"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "AS, 9-12-2026.",
+        "url": "https://as.com/baloncesto/hugo-gonzalez-a-la-final-de-la-nba-cup-f202612-n/"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Mundo Deportivo, 9-12-2026.",
+        "url": "https://www.mundodeportivo.com/baloncesto/nba/20261209/1004260823/espectacular-hugo-gonzalez-cita-celtics-spurs-wembanyama-final-copa.html"
+      }
+    ],
+    "busqueda_imagen": "TD Garden Boston"
+  },
+  "ddc3afb24b": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Noticia redactada antes de disputarse el partido.",
+    "titular": "El Real Madrid visita al Arsenal en la Champions con pleno de victorias en la fase liga",
+    "entradilla": "El Real Madrid, líder de la fase liga con todos sus partidos ganados, juega este miércoles 9 de diciembre en el Emirates Stadium ante el Arsenal.",
+    "que_ha_pasado": [
+      "El Real Madrid ha ganado todos sus partidos de esta Champions y es líder de la tabla, según Mundo Deportivo.",
+      "Llega tras varios tropiezos en la Liga.",
+      "El Arsenal eliminó al Real Madrid en 2006 y en 2025, recuerda AS.",
+      "El técnico del Arsenal, Mikel Arteta, dijo a AS que perder la final de la Champions le dejó «muy tocado» y que ese daño «solo se resuelve ganándola»."
+    ],
+    "por_que_importa": "El partido mide al líder de la Champions ante uno de los rivales que mejor se le han dado. Afecta sobre todo a aficionados.",
+    "categoria": "deportes",
+    "etiquetas": [
+      "real madrid",
+      "arsenal",
+      "champions league",
+      "mikel arteta",
+      "fútbol"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Partido de fútbol sin efectos prácticos fuera de la competición.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Mundo Deportivo, 9-12-2026.",
+        "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Entrevista a Mikel Arteta en AS, 9-12-2026.",
+        "url": "https://as.com/futbol/perder-la-final-de-champions-me-dejo-muy-tocado-f202612-n/"
+      }
+    ],
+    "busqueda_imagen": "Emirates Stadium London"
+  },
+  "368d38265a": {
+    "visiones": null,
+    "posturas": [],
+    "registro": [],
+    "sugerencia_registro": null,
+    "aviso": "Una sola fuente, en inglés.",
+    "titular": "Elizabeth Hurley y Tish Cyrus se conocieron en la boda de Miley Cyrus, según Brandi Cyrus",
+    "entradilla": "Brandi Cyrus, hermana de Miley, contó que la actriz Elizabeth Hurley y su madre, Tish Cyrus, se conocieron en persona en la boda de la cantante.",
+    "que_ha_pasado": [
+      "Brandi Cyrus reveló que Elizabeth Hurley y Tish Cyrus se vieron por primera vez en la boda de Miley Cyrus.",
+      "Compartió detalles de la reunión familiar, según la edición estadounidense de ¡Hola!."
+    ],
+    "por_que_importa": "Es una noticia de crónica social sin efectos prácticos.",
+    "categoria": "corazon",
+    "etiquetas": [
+      "miley cyrus",
+      "elizabeth hurley",
+      "tish cyrus",
+      "boda"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Crónica social sin efectos prácticos.",
+    "ambito": "internacional",
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "¡Hola! (edición de EE. UU.), 9-12-2026.",
+        "url": "https://www.hola.com/us/celebrities/20261208939702/brandi-cyrus-elizabeth-hurley-tish-cyrus-miley-wedding/"
+      }
+    ],
+    "busqueda_imagen": "wedding flowers"
+  }
 }
