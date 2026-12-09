@@ -1,6 +1,6 @@
 # Tarea programada: edición de El Puente
 
-Instrucciones para la sesión de Claude que genera cada edición (8:00, 14:00 y 21:30, hora de Madrid). La lectura de periódicos la hace GitHub Actions; Claude solo redacta. La edición NUNCA se publica directamente: queda como borrador (pull request) para que el editor la apruebe.
+Instrucciones para la sesión de Claude que genera cada edición (8:00, 14:00 y 21:30, hora de Madrid). La lectura de periódicos la hace GitHub Actions; Claude solo redacta. La edición se publica sola: al subir la redacción, el flujo «Completar y publicar la edición» añade fotos y memoria, la fusiona en `main` y actualiza la web. No hace falta aprobación del editor.
 
 Trabaja siempre en la rama `borrador`. Usa `git -c push.negotiate=true push` para subir.
 
@@ -31,10 +31,8 @@ Para cada grupo, siguiendo al pie de la letra `instrucciones` (regla del espejo,
 
 Guarda el resultado en `trabajo/redactadas.json` como un objeto `{ "<id del grupo>": <noticia> }`. Comprueba que es JSON válido con `python -c "import json;json.load(open('trabajo/redactadas.json'))"`.
 
-## 4. Subir y abrir el borrador
+## 4. Subir
 
-Haz commit de `trabajo/redactadas.json` («Redacción DD/MM HH:MM») y súbelo a `borrador`.
+Haz commit de `trabajo/redactadas.json` («Redacción DD/MM HH:MM») y súbelo a `borrador`. No abras pull request.
 
-Si no hay un pull request abierto desde `borrador` hacia `main`, ábrelo con la API de GitHub (`gh api repos/JoseCuervo92008/el-puente/pulls -f head=borrador -f base=main -f title="Edición en preparación" -f body="Añadiendo fotos y resumen…"`). El flujo «Completar el borrador» añade las fotos, enlaza la memoria y escribe el resumen con las casillas en un par de minutos.
-
-**No hagas merge ni publiques en `main`**: eso lo decide el editor.
+El flujo «Completar y publicar la edición» añade las fotos, enlaza la memoria, fusiona `borrador` en `main` y publica la web en unos minutos. No hagas tú el merge ni subas nada directamente a `main`.

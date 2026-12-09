@@ -1,8 +1,8 @@
-name: Completar el borrador
+name: Completar y publicar la edición
 
 # Cuando Claude sube trabajo/redactadas.json, este flujo valida las noticias,
 # añade fotos libres de Wikimedia Commons, enlaza la memoria y actualiza el
-# resumen del pull request para que el editor lo apruebe.
+# resumen, y publica la edición directamente en main (sin aprobación manual).
 on:
   push:
     branches: [borrador]
@@ -11,6 +11,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: borrador
@@ -39,17 +40,20 @@ jobs:
           git add trabajo site/data data
           git commit -m "Edición integrada $(date -u +'%Y-%m-%d %H:%M') UTC" || true
           git push
-      - name: Actualizar el resumen del borrador
+      - name: Publicar la edición en main (sin aprobación manual)
         run: |
+          R="repos/$GITHUB_REPOSITORY"
           N=$(python -m pipeline.tarea cuerpo)
-          TITULO="Edición para aprobar: $N noticias ($(TZ=Europe/Madrid date +'%d/%m %H:%M'))"
-          for i in 1 2 3 4 5 6; do
-            PR=$(gh api "repos/$GITHUB_REPOSITORY/pulls?head=${GITHUB_REPOSITORY_OWNER}:borrador&state=open" --jq '.[0].number // empty')
-            [ -n "$PR" ] && break
-            sleep 20
-          done
-          if [ -n "$PR" ]; then
-            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$PR" -f title="$TITULO" -F body=@trabajo/cuerpo.md >/dev/null
-          else
-            gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title="$TITULO" -f head=borrador -f base=main -F body=@trabajo/cuerpo.md >/dev/null || echo "::warning::No se pudo abrir el pull request"
+          MSG="Edición publicada: $N noticias ($(TZ=Europe/Madrid date +'%d/%m %H:%M'))"
+          if ! gh api -X POST "$R/merges" -f base=main -f head=borrador -f commit_message="$MSG" >/dev/null; then
+            echo "::error::No se pudo fusionar borrador en main (¿conflicto?). La edición queda sin publicar."
+            exit 1
           fi
+          # Cerrar el pull request de borrador si la tarea programada abrió uno.
+          for PR in $(gh api "$R/pulls?head=${GITHUB_REPOSITORY_OWNER}:borrador&state=open" --jq '.[].number'); do
+            gh api -X PATCH "$R/pulls/$PR" -f state=closed -f body="Publicada automáticamente: $MSG" >/dev/null || true
+          done
+          # La rama se recrea desde main en la próxima edición.
+          gh api -X DELETE "$R/git/refs/heads/borrador" || true
+          # Un push hecho con GITHUB_TOKEN no lanza otros flujos: se lanza la publicación a mano.
+          gh api -X POST "$R/actions/workflows/publicar.yml/dispatches" -f ref=main
