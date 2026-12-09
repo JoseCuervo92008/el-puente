@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T16:23:39+00:00",
+ "actualizado": "2026-12-09T20:23:16+00:00",
  "noticias": [
   {
    "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
@@ -876,11 +876,19 @@
      "mirada": "centro",
      "titulo": "Muere Frank Miller, el hombre que creó a Elektra, reinventó Batman y volvió a poner de moda el cine negro y los espartanos",
      "url": "https://www.xataka.com/literatura-comics-y-juegos/muere-frank-miller-uno-dibujantes-comics-influyentes-historia"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Frank Miller, el autor que cambió dos veces la historia del cómic de superhéroes",
+     "url": "https://as.com/meristation/comics/noticias/frank-miller-el-autor-que-cambio-dos-veces-la-historia-del-comic-de-superheroes-f202612-n/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 7,
+    "centro": 8,
     "derecha": 8
    },
    "imagen": {
@@ -6389,11 +6397,19 @@
      "mirada": "derecha",
      "titulo": "El Parlamento israelí deroga una de las piezas clave de la reforma judicial de Netanyahu",
      "url": "https://www.larazon.es/internacional/parlamento-israeli-deroga-piezas-clave-reforma-judicial-netanyahu_202612096b193bc53ff32874f90f9cbb.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Eisenkot cierra un pacto con los ultraortodoxos para desbancar a Netanyahu en la votación de este jueves",
+     "url": "https://www.20minutos.es/internacional/eisenkot-cierra-un-pacto-con-los-ultraortodoxos-para-desbancar-netanyahu-israel-votacion-este-jueves_7071211_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
+    "centro": 2,
     "derecha": 1
    },
    "imagen": null,
