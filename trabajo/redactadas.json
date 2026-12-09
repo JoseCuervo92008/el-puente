@@ -1,577 +1,997 @@
 {
-  "b7a4cb5331": {
-    "visiones": null,
-    "posturas": [],
-    "registro": [],
-    "sugerencia_registro": null,
-    "aviso": "Los medios difieren en algunos detalles: El Debate llama a la víctima «Riba» y Las Provincias dice que «mediaba en una pelea». Los detenidos son investigados y gozan de presunción de inocencia.",
-    "titular": "Prisión sin fianza para los tres detenidos por la muerte de un hombre que defendió a una camarera en Valencia",
-    "entradilla": "Un juzgado de Valencia envió el lunes 8 de diciembre a prisión a tres jóvenes investigados por la muerte de José Vicente, que intentó retener a los presuntos agresores sexuales de una camarera en la zona de Cánovas.",
+  "6bf75d3814": {
+    "titular": "El Supremo confirma la absolución de Dani Alves por falta de prueba suficiente de agresión sexual",
+    "entradilla": "La Sala de lo Penal del Tribunal Supremo confirmó este miércoles, por unanimidad, la absolución del exfutbolista Dani Alves, acusado de agresión sexual a una joven en una discoteca de Barcelona en diciembre de 2022.",
     "que_ha_pasado": [
-      "La víctima, José Vicente Ribas según La Vanguardia, intentó retener junto a otras personas a los presuntos agresores de una camarera hasta que llegara la policía y murió apuñalado.",
-      "Los tres detenidos tienen 18, 20 y 25 años y son de nacionalidad serbia y croata, según El Mundo; El Debate los describe como turistas.",
-      "Están investigados por homicidio o asesinato, por otros dos delitos en grado de tentativa o de lesiones y por una agresión sexual.",
-      "El juez decretó prisión provisional sin fianza."
+      "El Supremo desestima los recursos de la Fiscalía y de la denunciante contra la sentencia del Tribunal Superior de Justicia de Cataluña (TSJC) que lo absolvió.",
+      "La Audiencia de Barcelona lo había condenado a cuatro años y medio de prisión; el TSJC revocó esa condena.",
+      "Según El Confidencial, los magistrados avalan la racionalidad de la valoración de la prueba del TSJC y subrayan que la declaración de la víctima no basta por sí sola para desvirtuar la presunción de inocencia.",
+      "Los hechos denunciados ocurrieron en la discoteca Sutton de Barcelona; Alves pasó 14 meses en prisión provisional, según 20minutos.",
+      "Con esta resolución la absolución es firme en la vía penal ordinaria."
     ],
-    "por_que_importa": "El caso abre la fase de instrucción de un crimen con violencia sexual previa y víctimas que intervinieron para ayudar. La calificación final (homicidio o asesinato) se decidirá en el proceso.",
-    "categoria": "sucesos",
+    "por_que_importa": "Cierra uno de los casos de agresión sexual con más repercusión pública de los últimos años y reaviva el debate sobre cómo se valora el testimonio de la víctima cuando es la prueba principal.",
+    "categoria": "justicia",
     "etiquetas": [
-      "valencia",
+      "dani alves",
+      "tribunal supremo",
       "agresión sexual",
-      "homicidio",
-      "prisión provisional",
-      "cánovas"
+      "presunción de inocencia",
+      "tsjc"
     ],
-    "impacto": 3,
-    "impacto_motivo": "Crimen grave con efectos directos sobre las personas implicadas y repercusión local.",
-    "ambito": "local",
-    "pruebas": [
+    "impacto": 4,
+    "impacto_motivo": "Afecta directamente a las partes, pero tiene efecto de referencia sobre cómo los tribunales valoran la prueba en delitos sexuales.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Lamenta que la absolución, pese a reconocer la persistencia de la denunciante, envíe el mensaje de que denunciar no sirve. Reclama formación con perspectiva de género en la valoración de la prueba.",
+      "centro": "El Supremo no dice que la denuncia sea falsa, sino que la prueba no alcanza para condenar. Respetar la presunción de inocencia es compatible con seguir mejorando la atención a las víctimas.",
+      "derecha": "Subraya que la presunción de inocencia es la base del Estado de derecho y que ningún juicio debe resolverse por presión mediática. Recuerda que Alves pasó 14 meses en prisión antes de ser absuelto."
+    },
+    "posturas": [
       {
-        "tipo": "prensa",
-        "descripcion": "La Vanguardia, 8-12-2026.",
-        "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html"
+        "partido": "pp",
+        "postura": "con matices",
+        "argumento": "Respeto a las decisiones judiciales y a la presunción de inocencia, sin restar apoyo a las víctimas de violencia sexual."
       },
       {
-        "tipo": "prensa",
-        "descripcion": "El Mundo, 8-12-2026.",
-        "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
+        "partido": "psoe",
+        "postura": "con matices",
+        "argumento": "Acata la sentencia, pero defiende la ley del 'solo sí es sí' y la credibilidad de las víctimas como eje de su política de igualdad."
       },
       {
-        "tipo": "prensa",
-        "descripcion": "El Español, 8-12-2026.",
-        "url": "https://www.elespanol.com/valencia/sucesos/20261208/prision-detenidos-muerte-jose-vicente-hombre-defendio-camarera-canovas-valencia/1003744486890_0.html"
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Ha criticado la legislación de violencia sexual y defiende que la presunción de inocencia no puede quedar en segundo plano."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Critica que la justicia siga sin incorporar la perspectiva de género y considera que el fallo desprotege a las víctimas."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Impulsó la ley del 'solo sí es sí' y suele denunciar lo que considera justicia patriarcal en casos de este tipo."
       }
     ],
-    "busqueda_imagen": "Ciudad de la Justicia Valencia"
-  },
-  "bacecf00be": {
-    "visiones": {
-      "izquierda": "Ve confirmada la denuncia de persecución judicial (lawfare) contra un dirigente progresista y pide que Ecuador repare el daño.",
-      "centro": "El dictamen cuestiona las garantías del juicio, no declara inocente a Correa. Falta saber si Ecuador revisará la causa y con qué resultado.",
-      "derecha": "Recuerda que la condena fue confirmada por los tribunales ecuatorianos y advierte que un comité de la ONU no anula una sentencia por corrupción."
-    },
-    "posturas": [],
+    "pruebas": [
+      {
+        "tipo": "judicial",
+        "descripcion": "Sentencia de la Sala de lo Penal del Tribunal Supremo de 9-12-2026 sobre el recurso contra la sentencia del TSJC (pendiente de publicación en CENDOJ).",
+        "url": null
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press, 9-12-2026.",
+        "url": "https://www.europapress.es/nacional/noticia-supremo-confirma-absolucion-dani-alves-falta-prueba-suficiente-agresion-sexual-20261209124502.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Confidencial, 9-12-2026.",
+        "url": "https://www.elconfidencial.com/espana/2026-12-09/el-supremo-confirma-la-absolucion-de-dani-alves-por-el-delito-de-agresion-sexual_4480627/"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "ABC, 9-12-2026.",
+        "url": "https://www.abc.es/deportes/supremo-confirma-absolucion-dani-alves-falta-prueba-20261209123313-nt.html"
+      }
+    ],
     "registro": [],
     "sugerencia_registro": null,
-    "aviso": "El texto del dictamen no estaba en el material recibido; los detalles proceden de la prensa.",
-    "titular": "Un comité de la ONU da la razón a Rafael Correa y pide a Ecuador restituir sus derechos políticos",
-    "entradilla": "El comité concluyó el 8 de diciembre que Ecuador vulneró los derechos del expresidente en el «caso Sobornos» y pide revisar el proceso y restablecer su pensión vitalicia.",
-    "que_ha_pasado": [
-      "El Comité de Derechos Humanos de la ONU pone en duda la imparcialidad de los jueces del «caso Sobornos 2012-2016».",
-      "Pide a Ecuador revisar el proceso, restituir los derechos políticos de Correa y restablecer el pago de su pensión vitalicia, según El País.",
-      "Correa fue condenado a ocho años de cárcel e inhabilitación y vive como refugiado en Bélgica.",
-      "Correa celebró el dictamen y dijo que se acerca «el fin de una pesadilla», según Europa Press."
-    ],
-    "por_que_importa": "El dictamen presiona a Ecuador para revisar una condena que apartó al expresidente de la política. Ecuador decide ahora cómo responde.",
-    "categoria": "internacional",
-    "etiquetas": [
-      "rafael correa",
-      "ecuador",
-      "onu",
-      "derechos humanos",
-      "caso sobornos"
-    ],
-    "impacto": 3,
-    "impacto_motivo": "Afecta a la política de Ecuador; en España su efecto es indirecto.",
-    "ambito": "internacional",
-    "pruebas": [
-      {
-        "tipo": "prensa",
-        "descripcion": "El País, 8-12-2026.",
-        "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
-      },
-      {
-        "tipo": "prensa",
-        "descripcion": "Europa Press, 8-12-2026.",
-        "url": "https://www.europapress.es/internacional/noticia-comite-ddhh-onu-falla-favor-expresidente-rafael-correa-reclama-rehabilitacion-politica-20261208205219.html"
-      }
-    ],
-    "busqueda_imagen": "Palais Wilson Ginebra"
+    "busqueda_imagen": "Tribunal Supremo Madrid",
+    "aviso": null
   },
-  "af2af4b370": {
+  "3d57f18fb5": {
+    "titular": "Sánchez y Feijóo se reunirán el lunes 14 de diciembre en La Moncloa para iniciar el traspaso de poderes",
+    "entradilla": "El presidente en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se reunirán el lunes 14 de diciembre a las 10.00 en La Moncloa para empezar el traspaso de poderes tras las elecciones del 29 de noviembre.",
+    "que_ha_pasado": [
+      "La reunión la han confirmado Moncloa y el PP; después habrá otra entre los equipos negociadores del Gobierno y de Génova, según El Mundo.",
+      "El PP exige al Gobierno en funciones frenar gastos, no aprobar indultos y conocer los detalles de las cuentas de 2027, según elDiario.es; su portavoz parlamentaria, Ester Muñoz, acusa al Ejecutivo de falta de elegancia.",
+      "La ministra portavoz, Elma Saiz, afirma que el traspaso respetará el marco legal y critica que el PP intente gobernar de forma anticipada.",
+      "Mientras, el PP no da detalles de sus negociaciones con Vox para formar Gobierno."
+    ],
+    "por_que_importa": "Marca el inicio formal del relevo en el Gobierno de España. Cómo se haga el traspaso (información sobre cuentas, decisiones en funciones) condiciona los primeros meses del nuevo Ejecutivo.",
+    "categoria": "politica",
+    "etiquetas": [
+      "traspaso de poderes",
+      "pedro sánchez",
+      "alberto núñez feijóo",
+      "gobierno en funciones",
+      "la moncloa"
+    ],
+    "impacto": 7,
+    "impacto_motivo": "Afecta a la dirección del Gobierno central y a todas las políticas públicas en los próximos meses.",
+    "ambito": "nacional",
     "visiones": {
-      "izquierda": "Apoya proteger a los menores frente a plataformas que lucran con su atención, y pide que la carga recaiga en las empresas y no en las familias.",
-      "centro": "El objetivo tiene amplio apoyo; la duda es si la verificación de edad funcionará sin poner en riesgo la privacidad de todos los usuarios.",
-      "derecha": "Valora proteger a la infancia, pero parte de ella advierte de que la verificación de edad puede abrir la puerta a más control estatal sobre internet y prefiere reforzar el papel de los padres."
+      "izquierda": "Insiste en que el Gobierno sigue en funciones con plenas obligaciones legales y que el PP no puede dar órdenes antes de la investidura. Pide transparencia sobre qué cede el PP a Vox.",
+      "centro": "Un traspaso ordenado y con información completa beneficia al país sea quien sea el que entra. Lo relevante es que el nuevo Gobierno reciba datos fiables y que el saliente no tome decisiones de largo alcance.",
+      "derecha": "Reclama que un Gobierno en funciones se limite a la gestión ordinaria y no comprometa gasto ni indultos. Considera que retrasar la reunión dos semanas tras las elecciones dificulta el relevo."
     },
     "posturas": [
       {
         "partido": "pp",
         "postura": "a favor",
-        "argumento": "Su programa incluye prohibir las redes sociales a menores de 14 años, en la misma línea de protección."
+        "argumento": "Quiere un traspaso rápido con acceso completo a las cuentas públicas y límites a las decisiones del Gobierno saliente."
       },
       {
         "partido": "psoe",
         "postura": "a favor",
-        "argumento": "Impulsó en la anterior legislatura medidas para proteger a los menores en entornos digitales y elevar la edad de acceso."
+        "argumento": "Defiende un traspaso conforme a la ley y que el Gobierno en funciones mantiene sus competencias hasta la investidura."
       },
       {
         "partido": "vox",
         "postura": "con matices",
-        "argumento": "Defiende proteger a los menores, pero desconfía de sistemas de identificación que den al Estado más control sobre internet."
+        "argumento": "Negocia con el PP la formación de Gobierno y ha recurrido el voto exterior; su prioridad es influir en el programa del nuevo Ejecutivo."
       },
       {
         "partido": "sumar",
         "postura": "con matices",
-        "argumento": "Apoya limitar el poder de las plataformas sobre los menores, con garantías de privacidad en la verificación de edad."
+        "argumento": "Acepta el resultado del relevo, pero advierte contra recortes de derechos en el pacto PP-Vox."
       },
       {
         "partido": "podemos",
         "postura": "sin posición clara",
-        "argumento": "No hay una posición pública conocida sobre una prohibición por edad de este alcance."
+        "argumento": "No hay base en el material para estimar una postura específica sobre la reunión."
       }
     ],
-    "registro": [],
-    "sugerencia_registro": null,
-    "aviso": "La Vanguardia y 20minutos hablan de una fecha de entrada en vigor; El Correo dice que la ley aún se aprobará. El texto legal no estaba en el material recibido.",
-    "titular": "Reino Unido prohibirá el acceso a redes sociales a los menores de 16 años desde el 26 de mayo",
-    "entradilla": "El Gobierno británico aplicará desde el 26 de mayo una prohibición de redes sociales para menores de 16 años que puede afectar a unas 200 plataformas.",
-    "que_ha_pasado": [
-      "La prohibición entrará en vigor el 26 de mayo, según La Vanguardia y 20minutos.",
-      "Se calcula que afectará a unas 200 plataformas, entre ellas Facebook, Instagram, TikTok, YouTube, Snapchat y Reddit.",
-      "El Correo la describe como la ley más dura de este tipo."
-    ],
-    "por_que_importa": "Afecta a millones de adolescentes británicos y sirve de precedente para el debate en España, donde el PP prometió prohibir las redes a menores de 14 años.",
-    "categoria": "tecnologia",
-    "etiquetas": [
-      "redes sociales",
-      "menores",
-      "reino unido",
-      "regulación digital",
-      "tiktok"
-    ],
-    "impacto": 4,
-    "impacto_motivo": "Medida de otro país; en España influye en un debate abierto pero no cambia nada directamente.",
-    "ambito": "internacional",
     "pruebas": [
       {
         "tipo": "prensa",
-        "descripcion": "La Vanguardia, 8-12-2026.",
-        "url": "https://www.lavanguardia.com/vida/20261208/11703151/reino-unido-prohibira-menores-16-anos-acceder-redes-sociales-partir-26-mayo.html"
+        "descripcion": "Europa Press, 9-12-2026.",
+        "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reuniran-lunes-14-diciembre-moncloa-empezar-trabajar-traspaso-poderes-20261209133558.html"
       },
       {
         "tipo": "prensa",
-        "descripcion": "20minutos, 8-12-2026.",
-        "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
+        "descripcion": "elDiario.es, 9-12-2026.",
+        "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo, 9-12-2026.",
+        "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html"
       }
     ],
-    "busqueda_imagen": "teenager smartphone"
-  },
-  "f663e5cc73": {
-    "visiones": null,
-    "posturas": [],
-    "registro": [],
+    "registro": [
+      {
+        "id": "hito-elecciones-29n-2026",
+        "actualizacion": "Sánchez y Feijóo fijan para el 14 de diciembre su primera reunión de traspaso de poderes."
+      }
+    ],
     "sugerencia_registro": null,
-    "aviso": "Investigación en curso: las causas de la muerte no están confirmadas.",
-    "titular": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
-    "entradilla": "La Policía Judicial investiga la muerte de una mujer cuyo cuerpo apareció con quemaduras el lunes 8 de diciembre, hacia las siete de la tarde, en una parcela de esta pedanía de Badajoz.",
-    "que_ha_pasado": [
-      "El hallazgo se produjo hacia las 19:00 del 8 de diciembre, según Heraldo de Aragón.",
-      "La investigación no descarta ninguna hipótesis.",
-      "Según El Mundo y 20minutos, no parece haber intervención de terceros y la muerte podría deberse a un accidente."
-    ],
-    "por_que_importa": "La investigación debe aclarar si fue un accidente. Por ahora no hay indicios de crimen.",
-    "categoria": "sucesos",
-    "etiquetas": [
-      "badajoz",
-      "valdebótoa",
-      "policía judicial",
-      "investigación"
-    ],
-    "impacto": 2,
-    "impacto_motivo": "Suceso local sin efectos más allá de las personas cercanas.",
-    "ambito": "local",
-    "pruebas": [
-      {
-        "tipo": "prensa",
-        "descripcion": "Heraldo de Aragón, 9-12-2026.",
-        "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/hallan-cadaver-mujer-quemaduras-parcela-valdebotoa-badajoz-2075621.html"
-      },
-      {
-        "tipo": "prensa",
-        "descripcion": "20minutos, 8-12-2026.",
-        "url": "https://www.20minutos.es/extremadura/badajoz/hallan-cadaver-una-mujer-con-quemaduras-una-parcela-badajoz_7070916_0.html"
-      }
-    ],
-    "busqueda_imagen": "Badajoz paisaje"
+    "busqueda_imagen": "Palacio de la Moncloa",
+    "aviso": "Heraldo de Aragón informó primero de que la cita sería «antes del día 17» y sin fecha; las informaciones posteriores la sitúan el lunes 14 a las 10.00."
   },
-  "2841240bd1": {
+  "10b2472090": {
+    "titular": "Madrid denuncia al delegado del Gobierno en Ceuta por prevaricación en traslados de menores migrantes",
+    "entradilla": "El Gobierno de Isabel Díaz Ayuso ha denunciado ante el Tribunal de Instancia de Ceuta al delegado del Gobierno, David de la Encina, por un presunto delito de prevaricación administrativa en el traslado a Madrid de menores migrantes.",
+    "que_ha_pasado": [
+      "La Comunidad considera arbitrarias las resoluciones para trasladar menores llegados a Ceuta los días 30 y 31 de julio mediante el mecanismo de reparto ordinario.",
+      "Según El Mundo y El Confidencial, se han dictado doce resoluciones de traslado y cuatro ya se han ejecutado.",
+      "La Comunidad pide todos los expedientes de traslado tramitados desde noviembre, según Libertad Digital.",
+      "El portavoz del Ejecutivo madrileño sostiene que el sistema de acogida de menores no acompañados está saturado, según El País.",
+      "Por otra parte, 18.793 personas han regresado a Marruecos desde Ceuta desde julio (17.853 de forma voluntaria y 332 expulsadas), según The Objective."
+    ],
+    "por_que_importa": "Abre una vía penal en el conflicto entre comunidades y Gobierno central sobre el reparto de menores migrantes, que afecta a la atención de estos menores y a los servicios de acogida autonómicos.",
+    "categoria": "politica",
+    "etiquetas": [
+      "menores migrantes",
+      "ceuta",
+      "comunidad de madrid",
+      "isabel díaz ayuso",
+      "delegación del gobierno",
+      "prevaricación"
+    ],
+    "impacto": 5,
+    "impacto_motivo": "Afecta a un colectivo vulnerable y a la relación entre una comunidad autónoma y el Estado.",
+    "ambito": "autonomico",
     "visiones": {
-      "izquierda": "Celebra el fin de una dictadura que causó una guerra devastadora, y pide vigilar los derechos de las minorías y de las mujeres en la nueva Siria.",
-      "centro": "La caída de Asad abrió una oportunidad real, pero dos años después la economía y la seguridad siguen siendo frágiles; queda por ver si llega una transición estable.",
-      "derecha": "Valora la caída de un aliado de Irán y Rusia, y vigila el peso del islamismo en el nuevo poder y su efecto sobre la seguridad europea."
-    },
-    "posturas": [],
-    "registro": [],
-    "sugerencia_registro": null,
-    "aviso": null,
-    "titular": "Decenas de miles de sirios celebran en la calle el segundo aniversario de la caída de Asad",
-    "entradilla": "Miles de personas se concentraron el 8 de diciembre en Damasco, Alepo, Homs y Deraa para celebrar los dos años del fin del régimen de Bachar al Asad.",
-    "que_ha_pasado": [
-      "Las concentraciones se extendieron más allá de la capital, a ciudades como Alepo, Homs y Deraa, según La Razón.",
-      "El ambiente fue festivo, según La Razón.",
-      "El Correo y Heraldo señalan que la celebración convive con las penurias que sigue sufriendo la población."
-    ],
-    "por_que_importa": "Siria sigue en una transición frágil tras más de una década de guerra; su estabilidad influye en los refugiados y en la seguridad de Oriente Próximo y Europa.",
-    "categoria": "internacional",
-    "etiquetas": [
-      "siria",
-      "bachar al asad",
-      "oriente próximo",
-      "aniversario"
-    ],
-    "impacto": 3,
-    "impacto_motivo": "Hecho simbólico en otro país; sin efecto directo en España.",
-    "ambito": "internacional",
-    "pruebas": [
-      {
-        "tipo": "prensa",
-        "descripcion": "La Razón, 8-12-2026.",
-        "url": "https://www.larazon.es/internacional/decenas-miles-sirios-salen-calles-segundo-aniversario-caida-asad_202612086b186fdf3ff32874f90f31ff.html"
-      },
-      {
-        "tipo": "prensa",
-        "descripcion": "Heraldo de Aragón, 9-12-2026.",
-        "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-assad-2075594.html"
-      }
-    ],
-    "busqueda_imagen": "Umayyad Square Damascus"
-  },
-  "363ee13c25": {
-    "visiones": {
-      "izquierda": "Critica vender suelo público para vivienda libre en plena crisis de acceso: ese suelo podría servir para alquiler social o asequible que se mantuviera público.",
-      "centro": "Poner suelo ocioso en uso ayuda a la oferta; el debate es si el destino libre o protegido sirve mejor a quien hoy no puede comprar. La cifra es modesta.",
-      "derecha": "Defiende que el problema es la falta de oferta y que liberar suelo sin uso es la vía más rápida para construir y moderar precios."
+      "izquierda": "Ve la denuncia como una forma de bloquear la acogida de menores y de convertir a niños en arma política. Recuerda que el reparto es una obligación legal y de solidaridad entre territorios.",
+      "centro": "El reparto necesita reglas claras, financiación y capacidad real de acogida. Que la discrepancia acabe en los juzgados indica que el mecanismo no está funcionando como debería; serán los jueces quienes digan si hubo irregularidad.",
+      "derecha": "Sostiene que el Gobierno central impone traslados sin cumplir los requisitos ni dotar de recursos, en un sistema ya saturado. Defiende que la Comunidad use las vías legales para proteger su capacidad de acogida."
     },
     "posturas": [
       {
         "partido": "pp",
         "postura": "a favor",
-        "argumento": "Defiende liberar suelo y aumentar la oferta como solución al precio de la vivienda."
+        "argumento": "Critica el reparto de menores sin financiación ni coordinación y defiende la denuncia de su Gobierno autonómico."
       },
       {
         "partido": "psoe",
-        "postura": "con matices",
-        "argumento": "Apoya construir más, pero prioriza que el suelo público se destine a vivienda protegida o asequible."
+        "postura": "en contra",
+        "argumento": "Defiende el reparto solidario de menores entre comunidades y la legalidad de las resoluciones de la Delegación del Gobierno."
       },
       {
         "partido": "vox",
         "postura": "a favor",
-        "argumento": "Defiende liberar suelo y reducir trabas para construir más viviendas."
+        "argumento": "Se opone al reparto de menores migrantes y reclama su retorno; apoya cualquier acción que frene los traslados."
       },
       {
         "partido": "sumar",
         "postura": "en contra",
-        "argumento": "Sostiene que el suelo público debe ampliar el parque de vivienda pública en alquiler, no venderse para vivienda libre."
+        "argumento": "Considera que la acogida de menores es una obligación de todas las comunidades y critica judicializarla."
       },
       {
         "partido": "podemos",
         "postura": "en contra",
-        "argumento": "Rechaza ceder suelo público al mercado libre y reclama un parque público de vivienda."
+        "argumento": "Defiende los derechos de la infancia migrante y suele acusar al PP de usarla con fines políticos."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press, 9-12-2026.",
+        "url": "https://www.europapress.es/madrid/noticia-comunidad-denuncia-delegado-gobierno-ceuta-prevaricacion-traslado-menores-migrantes-20261209113319.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Confidencial, 9-12-2026.",
+        "url": "https://www.elconfidencial.com/espana/2026-12-09/ayuso-denuncia-al-delegado-del-gobierno-en-ceuta-por-trasladar-a-madrid-a-menores-que-llegaron-en-julio_4480585/"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/espana/madrid/2026-12-09/ayuso-denuncia-al-delegado-del-gobierno-en-ceuta-por-el-traslado-de-tres-menores-a-madrid.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": {
+      "tipo": "juicio",
+      "titulo": "Denuncia de la Comunidad de Madrid contra el delegado del Gobierno en Ceuta por traslados de menores",
+      "motivo": "Hay que ver si el juzgado la admite a trámite y cómo termina."
+    },
+    "busqueda_imagen": "Ceuta puerto",
+    "aviso": "Los medios dan cifras distintas de menores ya llegados a Madrid: tres según infoLibre, cuatro según El Confidencial, El Mundo y ABC. La denuncia no implica que haya delito; lo decidirá el juzgado."
+  },
+  "78c933b5c2": {
+    "titular": "Carmen Machi presentará la gala de los Goya 2027 el 6 de febrero en Pamplona",
+    "entradilla": "La Academia de Cine ha anunciado que la actriz Carmen Machi presentará la 41.ª edición de los Premios Goya, que se celebrará el 6 de febrero de 2027 en el Navarra Arena de Pamplona.",
+    "que_ha_pasado": [
+      "Machi ya presentó la gala en 2009, hace 18 años.",
+      "El guion será del director Félix Sabroso, que la acompañará en el escenario según varios medios; la dirigirán Ángel Custodio y Tinet Rovira.",
+      "Toma el relevo de Luis Tosar y Rigoberta Bandini, presentadores de la pasada edición.",
+      "La lectura de nominados será el 15 de diciembre y optan 232 películas españolas, según Diario de Sevilla."
+    ],
+    "por_que_importa": "Interesa al sector del cine y a los espectadores; la gala es el principal escaparate anual del cine español.",
+    "categoria": "cultura",
+    "etiquetas": [
+      "premios goya",
+      "carmen machi",
+      "academia de cine",
+      "pamplona",
+      "cine español"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Noticia cultural sin efectos prácticos más allá del sector.",
+    "ambito": "nacional",
+    "visiones": null,
+    "posturas": [],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/cultura/premios-goya/2026-12-09/carmen-machi-y-felix-sabroso-presentara-la-gala-de-los-goya-2027-en-pamplona.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Diario de Sevilla, 9-12-2026.",
+        "url": "https://www.diariodesevilla.es/sociedad/carmen-machi-presentara-premios-goya_0_2008692826.html"
       }
     ],
     "registro": [],
     "sugerencia_registro": null,
-    "aviso": "El pliego del concurso no estaba en el material recibido; los datos proceden de la prensa.",
-    "titular": "El Ayuntamiento de Madrid saca a concurso 12 parcelas municipales para construir 240 viviendas libres",
-    "entradilla": "El Ayuntamiento de Madrid pone en el mercado cerca de 8.000 metros cuadrados de suelo municipal sin uso en diez distritos para construir 240 viviendas de renta libre.",
+    "busqueda_imagen": "Navarra Arena Pamplona",
+    "aviso": null
+  },
+  "ab33811ea1": {
+    "titular": "Un ataque hutí contra el rascacielos Kingdom Center de Riad deja al menos 13 heridos",
+    "entradilla": "Los rebeldes hutíes de Yemen atacaron este miércoles el Kingdom Center, un rascacielos de 302 metros en el centro financiero de Riad, la capital de Arabia Saudí; la Defensa Civil saudí cifra en al menos 13 los heridos.",
     "que_ha_pasado": [
-      "Son 12 parcelas que suman 7.989 metros cuadrados, según La Razón.",
-      "Están en Arganzuela, Chamartín, Ciudad Lineal, Latina, Usera, Hortaleza, Vicálvaro, Barajas, Carabanchel y Puente de Vallecas.",
-      "Se destinarán a uso residencial libre, no a vivienda protegida, según El Mundo.",
-      "Los suelos se adjudicarán por concurso, según 20minutos."
+      "Entre los heridos hay siete ciudadanos saudíes y seis residentes de nacionalidad siria, egipcia, india, yemení, tunecina y palestina, según la Defensa Civil.",
+      "Los hutíes habían pedido antes la evacuación del edificio, según 20minutos.",
+      "El domingo la milicia ya alcanzó con un dron otro rascacielos de la ciudad, según El País; un ataque anterior dañó un edificio de Aramco, según elDiario.es.",
+      "El Kingdom Center alberga oficinas, un hotel, viviendas y un centro comercial."
     ],
-    "por_que_importa": "Añade oferta de vivienda en una ciudad con precios muy altos, aunque 240 viviendas es una cifra pequeña frente a la demanda y no serán de precio limitado.",
-    "categoria": "economia",
+    "por_que_importa": "Muestra que el conflicto con los hutíes alcanza ya objetivos civiles y económicos en la capital saudí, con posibles efectos sobre la estabilidad regional y el mercado del petróleo.",
+    "categoria": "internacional",
     "etiquetas": [
-      "vivienda",
-      "madrid",
-      "ayuntamiento de madrid",
-      "suelo público"
+      "hutíes",
+      "arabia saudí",
+      "riad",
+      "yemen",
+      "oriente próximo"
     ],
-    "impacto": 4,
-    "impacto_motivo": "Afecta al mercado de vivienda de Madrid con un volumen pequeño de viviendas.",
-    "ambito": "local",
+    "impacto": 5,
+    "impacto_motivo": "Escalada en una región clave para la energía y la seguridad internacional; efecto indirecto en España.",
+    "ambito": "internacional",
+    "visiones": null,
+    "posturas": [],
     "pruebas": [
       {
         "tipo": "prensa",
-        "descripcion": "20minutos, 9-12-2026.",
-        "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-saca-concurso-12-parcelas-publicas-suelo-residencial-diez-distritos-para-construir-240-viviendas_7069776_0.html"
+        "descripcion": "El Mundo, 9-12-2026.",
+        "url": "https://www.elmundo.es/internacional/2026/12/09/6b18f785fc6c83ab6b8b4596.html"
       },
       {
         "tipo": "prensa",
-        "descripcion": "El Mundo, 9-12-2026.",
-        "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/internacional/2026-12-09/al-menos-13-heridos-en-un-ataque-de-los-huties-contra-la-torre-del-kingdom-center-de-riad-la-capital-de-arabia-saudi.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "elDiario.es, 9-12-2026.",
+        "url": "https://www.eldiario.es/internacional/13-heridos-riad-ataque-huti-rascacielos-iconicos_1_13723230.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Kingdom Centre Riyadh",
+    "aviso": "La Vanguardia habla de «proyectil» y El Español de «misil»; el balance de heridos es provisional."
+  },
+  "94b2e68f06": {
+    "titular": "El Congreso suspende la acreditación de los diputados electos por los recursos de Vox sobre el voto exterior",
+    "entradilla": "El Congreso ha dejado en suspenso este miércoles la acreditación de los diputados elegidos el 29 de noviembre hasta que se resuelvan los recursos de Vox contra el recuento del voto de los residentes en el extranjero (CERA).",
+    "que_ha_pasado": [
+      "La recogida de acreditaciones estaba prevista a partir de este miércoles.",
+      "Las juntas electorales provinciales deben examinar los recursos y sus resoluciones pueden recurrirse ante la Junta Electoral Central (JEC).",
+      "Según El País, la JEC dará unos días para alegaciones y se reunirá el viernes o el lunes; Vox sitúa el 12 de diciembre como fecha límite, según La Razón.",
+      "PP y Vox también impugnan el resultado en Melilla y anuncian una comisión de investigación electoral, según elDiario.es."
+    ],
+    "por_que_importa": "Retrasa la constitución de las nuevas Cortes y, con ella, la investidura del próximo presidente del Gobierno.",
+    "categoria": "politica",
+    "etiquetas": [
+      "voto cera",
+      "congreso de los diputados",
+      "junta electoral central",
+      "vox",
+      "elecciones 29n"
+    ],
+    "impacto": 7,
+    "impacto_motivo": "Afecta al calendario de la institución clave del Estado y a la formación del nuevo Gobierno.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Ve los recursos como una maniobra para sembrar dudas sobre un resultado limpio y retrasar instituciones. Recuerda que el voto exterior está sujeto a controles de la administración electoral.",
+      "centro": "Cualquier partido tiene derecho a recurrir, y la Junta Electoral debe resolver rápido y con transparencia. Si no hay pruebas concretas, el retraso tiene un coste institucional sin beneficio.",
+      "derecha": "Considera legítimo pedir que se revise un aumento del voto exterior que ve anómalo. Prefiere unos días de retraso a dejar dudas sobre la limpieza del recuento."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "con matices",
+        "argumento": "Ha impugnado junto a Vox el resultado de Melilla, pero tiene interés en que las Cortes se constituyan pronto para investir a Feijóo."
+      },
+      {
+        "partido": "psoe",
+        "postura": "en contra",
+        "argumento": "Considera que los recursos buscan deslegitimar el resultado sin pruebas y retrasar el proceso."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Defiende que el crecimiento del voto exterior al PSOE es desproporcionado y debe investigarse."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Critica que se pongan en duda las garantías del sistema electoral."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Ve en los recursos un intento de alimentar la desconfianza en el sistema democrático."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press, 9-12-2026.",
+        "url": "https://www.europapress.es/nacional/noticia-congreso-suspende-recepcion-nuevos-diputados-recursos-vox-contra-voto-cera-20261209133426.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/espana/2026-12-09/los-recursos-de-vox-sobre-el-voto-cera-paralizan-la-entrega-de-actas-de-diputados-hasta-que-la-junta-electoral-central-resuelva.html"
       },
       {
         "tipo": "prensa",
         "descripcion": "La Razón, 9-12-2026.",
-        "url": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html"
+        "url": "https://www.larazon.es/espana/ofensiva-vox-voto-cera-toda-espana-reclama-juntas-provinciales-recurre-jec-escrutinio-melilla_202612096b1936a0cbdd9a279d954ac7.html"
       }
     ],
-    "busqueda_imagen": "Palacio de Cibeles Madrid"
+    "registro": [
+      {
+        "id": "hito-elecciones-29n-2026",
+        "actualizacion": "El Congreso suspende la acreditación de diputados hasta que se resuelvan los recursos de Vox sobre el voto exterior."
+      }
+    ],
+    "sugerencia_registro": {
+      "tipo": "hito",
+      "titulo": "Recursos de Vox contra el recuento del voto exterior (CERA) del 29N",
+      "motivo": "Su resolución por la Junta Electoral Central determina cuándo se constituyen las Cortes."
+    },
+    "busqueda_imagen": "Congreso de los Diputados",
+    "aviso": null
   },
-  "f6984bc09f": {
-    "visiones": null,
-    "posturas": [],
-    "registro": [],
-    "sugerencia_registro": null,
-    "aviso": "El marcador exacto no aparece en el material recibido.",
-    "titular": "El Barcelona gana al Manchester City con un gol de Raphinha y encarrila los octavos de la Champions",
-    "entradilla": "El Barcelona venció al Manchester City el martes 8 de diciembre en la fase liga con un gol de Raphinha en el último cuarto de hora.",
+  "65820c2956": {
+    "titular": "Felipe VI pide a los jóvenes rechazar cualquier intento de legitimar el terrorismo",
+    "entradilla": "El Rey alertó este miércoles del riesgo de la desmemoria sobre el terrorismo y defendió el deber de recordar a las víctimas, en la entrega de los premios de la Fundación Víctimas del Terrorismo (FVT).",
     "que_ha_pasado": [
-      "Raphinha marcó el gol decisivo dentro del último cuarto de hora, según El Español.",
-      "En el minuto 92, Kushanov remató al palo para el City.",
-      "La victoria acerca al Barcelona a los ocho primeros puestos, que dan acceso directo a octavos."
+      "Felipe VI, acompañado por la reina Letizia, entregó los premios al escritor Fernando Aramburu, al periodista Jon Sistiaga y al Centro Memorial.",
+      "Pidió que los más jóvenes conozcan lo que fue el terrorismo y a sus víctimas, y que rechacen cualquier intento de legitimar esa violencia.",
+      "Calificó de justicia recordar las vidas truncadas por el terrorismo y se refirió al final de ETA, según La Razón."
     ],
-    "por_que_importa": "Acerca al Barcelona al pase directo a octavos de final sin jugar la ronda previa. Afecta sobre todo a aficionados.",
-    "categoria": "deportes",
+    "por_que_importa": "Refuerza el reconocimiento institucional a las víctimas del terrorismo y sitúa la memoria como herramienta para que las nuevas generaciones no normalicen la violencia política.",
+    "categoria": "sociedad",
     "etiquetas": [
-      "fc barcelona",
-      "manchester city",
-      "champions league",
-      "raphinha",
-      "fútbol"
+      "felipe vi",
+      "víctimas del terrorismo",
+      "eta",
+      "memoria",
+      "fundación víctimas del terrorismo"
     ],
-    "impacto": 2,
-    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
-    "ambito": "internacional",
+    "impacto": 3,
+    "impacto_motivo": "Acto institucional de valor simbólico sin efectos normativos.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Comparte el rechazo al terrorismo y el homenaje a las víctimas, y reclama que la memoria abarque todas las violencias políticas, incluida la de Estado.",
+      "centro": "Recordar a las víctimas del terrorismo es un consenso básico. El mensaje a los jóvenes es pertinente porque muchos no vivieron esos años.",
+      "derecha": "Valora el mensaje como respuesta a los homenajes a presos de ETA y a la normalización de sus herederos políticos."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Defiende la memoria de las víctimas del terrorismo y critica los acuerdos con EH Bildu."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "Reivindica el fin de ETA logrado por la democracia y el reconocimiento a las víctimas."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Pone la memoria de las víctimas de ETA en el centro de su discurso y rechaza los homenajes a presos."
+      },
+      {
+        "partido": "sumar",
+        "postura": "a favor",
+        "argumento": "Apoya el reconocimiento a las víctimas y una memoria democrática amplia."
+      },
+      {
+        "partido": "podemos",
+        "postura": "con matices",
+        "argumento": "Rechaza la violencia, pero defiende ampliar la memoria a otras víctimas y es crítico con la monarquía."
+      }
+    ],
     "pruebas": [
       {
         "tipo": "prensa",
-        "descripcion": "El Español, 8-12-2026.",
-        "url": "https://www.elespanol.com/deportes/futbol/20261208/barca-apura-ganar-manchester-city-encarrila-pase-octavos-final-champions-league/1003744487254_0.html"
+        "descripcion": "Europa Press, 9-12-2026.",
+        "url": "https://www.europapress.es/nacional/noticia-rey-alerta-riesgo-desmemoria-pide-jovenes-rechacen-intentos-legitimar-terrorismo-20261209120447.html"
       },
       {
         "tipo": "prensa",
-        "descripcion": "El Correo, 8-12-2026.",
-        "url": "https://www.elcorreo.com/deportes/futbol/liga-campeones/barca-encarrila-top-ante-city-20261208230230-ntrc.html"
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/espana/2026-12-09/el-rey-pide-estar-vigilantes-ante-el-riesgo-latente-de-la-desmemoria-en-la-lucha-contra-el-terrorismo.html"
       }
     ],
-    "busqueda_imagen": "Spotify Camp Nou"
-  },
-  "968a6c1ba2": {
-    "visiones": null,
-    "posturas": [],
     "registro": [],
     "sugerencia_registro": null,
-    "aviso": "La diferencia de cifras (13,3 millones de dólares frente a «más de 12 millones») probablemente se debe a la conversión a euros, pero no está confirmado.",
-    "titular": "La chaqueta de Michael Jackson en «Thriller» se vende por 13,3 millones de dólares, récord en su categoría",
-    "entradilla": "La chaqueta roja que el cantante llevó en el videoclip de 1983 se subastó en Abu Dabi por 13,3 millones de dólares en una puja de la casa Julien's.",
+    "busqueda_imagen": "Centro Memorial Víctimas del Terrorismo Vitoria",
+    "aviso": null
+  },
+  "bd3bc975a1": {
+    "titular": "Fabian Picardo dejará el cargo de ministro principal de Gibraltar el 17 de diciembre",
+    "entradilla": "El ministro principal de Gibraltar, el laborista Fabian Picardo, ha anunciado que dejará el cargo el 17 de diciembre, quince años después de asumirlo.",
     "que_ha_pasado": [
-      "La prenda se vendió por 13,3 millones de dólares, según 20minutos y Diario de Sevilla; El Correo habla de más de 12 millones.",
-      "La subasta la organizó la casa Julien's en Abu Dabi.",
-      "Es la prenda más cara de su categoría vendida en subasta, según Diario de Sevilla."
+      "Su prevista sucesora es la ministra de Salud y Empresa, Gemma Arias-Vásquez, que sería la primera mujer al frente del Gobierno gibraltareño.",
+      "La salida coincide con el inicio en Bruselas de la ratificación del acuerdo sobre el Brexit para Gibraltar, que incluye la desaparición de la Verja.",
+      "Según El Español, Feijóo pedirá a Sánchez no ratificar el tratado porque el PP rechaza consolidar la soberanía británica."
     ],
-    "por_que_importa": "Es una curiosidad del mercado de objetos de la cultura pop, sin efectos prácticos para el lector.",
-    "categoria": "cultura",
+    "por_que_importa": "Cambia el interlocutor de Gibraltar justo cuando se ratifica el tratado que regulará la frontera, del que dependen miles de trabajadores del Campo de Gibraltar.",
+    "categoria": "internacional",
     "etiquetas": [
-      "michael jackson",
-      "thriller",
-      "subasta",
-      "julien's"
+      "gibraltar",
+      "fabian picardo",
+      "brexit",
+      "gemma arias-vásquez",
+      "campo de gibraltar"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "Afecta sobre todo a Gibraltar y a los trabajadores transfronterizos andaluces.",
+    "ambito": "internacional",
+    "visiones": {
+      "izquierda": "Valora el acuerdo negociado como una solución práctica para los trabajadores y la economía de la comarca, y espera continuidad con la nueva ministra principal.",
+      "centro": "El relevo no debería alterar el tratado ya negociado, pero el cambio de Gobierno en España sí puede hacerlo. Lo importante es dar certidumbre a quienes cruzan la Verja a diario.",
+      "derecha": "Desconfía de un acuerdo que, a su juicio, consolida la soberanía británica, y ve en el relevo y el cambio de Gobierno en España una oportunidad para revisarlo."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "en contra",
+        "argumento": "Pide no ratificar el tratado sobre Gibraltar por considerar que consolida la soberanía británica."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "Defiende el acuerdo negociado por su Gobierno como beneficioso para el Campo de Gibraltar."
+      },
+      {
+        "partido": "vox",
+        "postura": "en contra",
+        "argumento": "Rechaza cualquier acuerdo que no avance en la recuperación de la soberanía española sobre Gibraltar."
+      },
+      {
+        "partido": "sumar",
+        "postura": "a favor",
+        "argumento": "Apoya un acuerdo que proteja los derechos de los trabajadores transfronterizos."
+      },
+      {
+        "partido": "podemos",
+        "postura": "sin posición clara",
+        "argumento": "No hay base en el material para estimar su postura."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/espana/2026-12-09/fabian-picardo-dejara-el-cargo-de-ministro-principal-de-gibraltar-el-17-de-diciembre.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Español, 9-12-2026.",
+        "url": "https://www.elespanol.com/mundo/europa/20261209/socialista-fabian-picardo-anuncia-abandonara-cargo-ministro-principal-gibraltar-diciembre/1003744487547_0.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": {
+      "tipo": "medida",
+      "titulo": "Ratificación del tratado UE-Reino Unido sobre Gibraltar",
+      "motivo": "Su ratificación y aplicación afectarán a la frontera y a miles de trabajadores, y el PP pide frenarla."
+    },
+    "busqueda_imagen": "Peñón de Gibraltar",
+    "aviso": null
+  },
+  "492885ce36": {
+    "titular": "El juez Pedraz divide el caso Leire Díez y investigará por separado los contratos de la SEPI",
+    "entradilla": "El juez de la Audiencia Nacional Santiago Pedraz ha separado en dos piezas el caso Leire Díez: una sobre presuntas irregularidades en contratos de la SEPI y otra sobre una supuesta trama para desestabilizar causas judiciales que afectan al PSOE.",
+    "que_ha_pasado": [
+      "La rama de la SEPI investiga presuntas irregularidades en cinco contratos de la Sociedad Estatal de Participaciones Industriales.",
+      "El juez considera que, aunque los hechos tienen conexiones, tienen autonomía suficiente para investigarse por separado, según La Razón y 20minutos.",
+      "Los principales investigados en ambas piezas son el exsecretario de Organización del PSOE Santos Cerdán y la exmilitante socialista Leire Díez, según ABC.",
+      "En la nueva pieza figuran como investigados tres mandos de la Guardia Civil y la gerente del PSOE, según El Debate."
+    ],
+    "por_que_importa": "Ordena una investigación que afecta a la contratación de una empresa pública y a presuntas maniobras contra causas judiciales; separar las piezas puede acelerar o aclarar cada línea.",
+    "categoria": "justicia",
+    "etiquetas": [
+      "caso leire díez",
+      "santiago pedraz",
+      "sepi",
+      "santos cerdán",
+      "audiencia nacional",
+      "psoe"
+    ],
+    "impacto": 5,
+    "impacto_motivo": "Afecta a la credibilidad de una empresa pública y del partido que ha gobernado; sin efectos directos para la mayoría.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Pide respetar la presunción de inocencia y recuerda que el PSOE apartó a los implicados; advierte contra juicios paralelos antes de que la instrucción concluya.",
+      "centro": "Separar las piezas es una decisión técnica habitual que puede ordenar la instrucción. Lo relevante es que la investigación avance con rapidez y que cada responsabilidad se depure en su ámbito.",
+      "derecha": "Ve la decisión como un indicio de la gravedad de lo investigado y reclama responsabilidades políticas al PSOE por las presuntas maniobras contra jueces y fiscales."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Exige responsabilidades al PSOE y ve en el caso una muestra de corrupción en el entorno del Gobierno saliente."
+      },
+      {
+        "partido": "psoe",
+        "postura": "con matices",
+        "argumento": "Defiende la presunción de inocencia, colabora con la justicia y sostiene que actuó contra quienes estaban implicados."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Usa el caso para denunciar corrupción sistémica en el PSOE y pide llegar hasta el final."
+      },
+      {
+        "partido": "sumar",
+        "postura": "con matices",
+        "argumento": "Pide que se investigue a fondo y que se depuren responsabilidades, sin entrar en el detalle procesal."
+      },
+      {
+        "partido": "podemos",
+        "postura": "con matices",
+        "argumento": "Critica las prácticas que se investigan y reclama limpieza en las instituciones."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press, 9-12-2026.",
+        "url": "https://www.europapress.es/nacional/noticia-juez-caso-leire-investigara-separado-rama-presuntos-amanos-contratos-sepi-20261209130706.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 9-12-2026.",
+        "url": "https://www.larazon.es/espana/pedraz-separa-causa-cloacas-psoe-investigacion-trama-sepi_202612096b19408ad5ef9f61f4bd2413.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Debate, 9-12-2026.",
+        "url": "https://www.eldebate.com/espana/20261209/tres-mandos-guardia-civil-gerente-psoe-investigados-nueva-pieza-cloacas_489811.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": {
+      "tipo": "juicio",
+      "titulo": "Caso Leire Díez (Audiencia Nacional): piezas SEPI y supuesta trama contra causas judiciales",
+      "motivo": "Investigación abierta que afecta al PSOE y a una empresa pública; conviene seguir su evolución."
+    },
+    "busqueda_imagen": "Audiencia Nacional Madrid",
+    "aviso": "Los investigados gozan de la presunción de inocencia. La identidad de los investigados en la nueva pieza procede de un solo medio (El Debate)."
+  },
+  "2a17a808e4": {
+    "titular": "Vox recurre el recuento del voto exterior en todas las provincias por el aumento del voto al PSOE",
+    "entradilla": "Vox ha presentado recursos ante todas las juntas electorales provinciales contra el escrutinio del voto de los españoles residentes en el extranjero (CERA) en las elecciones del 29 de noviembre.",
+    "que_ha_pasado": [
+      "Vox califica de significativo, desproporcionado e injustificado el incremento del voto exterior al PSOE.",
+      "Según La Razón, Vox afirma que el voto exterior del PSOE creció un 93,3 % frente al 39 % del PP en 40 circunscripciones.",
+      "El Español informa de que el PSOE ganó en 34 de las 42 provincias escrutadas en el voto CERA, con una subida del 96 % respecto a 2023.",
+      "Vox también tiene recurrido el escrutinio de Melilla.",
+      "Los recursos han obligado al Congreso a suspender la entrega de credenciales a los diputados electos."
+    ],
+    "por_que_importa": "Pone en cuestión el resultado de una parte del voto y retrasa la constitución de las Cortes; si no prosperan, el efecto práctico será solo el retraso.",
+    "categoria": "politica",
+    "etiquetas": [
+      "vox",
+      "voto cera",
+      "elecciones 29n",
+      "juntas electorales",
+      "psoe"
+    ],
+    "impacto": 6,
+    "impacto_motivo": "Afecta al proceso electoral nacional, aunque el voto exterior es una parte pequeña del total.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Considera que hablar de fraude sin pruebas daña la confianza en la democracia y que un aumento del voto exterior puede explicarse por mayor movilización.",
+      "centro": "Un crecimiento fuerte merece verificarse, y para eso existen las juntas electorales. Pero un aumento del voto no es por sí mismo prueba de irregularidad: la carga de la prueba la tiene quien recurre.",
+      "derecha": "Defiende que los datos del voto exterior son anómalos y que revisarlos refuerza, no debilita, la confianza en el sistema electoral."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "con matices",
+        "argumento": "Comparte con Vox la impugnación en Melilla, pero no ha secundado públicamente los recursos en todas las provincias según el material recibido."
+      },
+      {
+        "partido": "psoe",
+        "postura": "en contra",
+        "argumento": "Rechaza las sospechas de fraude y atribuye el resultado a la movilización de su electorado en el exterior."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Sostiene que el aumento del voto exterior al PSOE es injustificado y debe investigarse."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Critica que se siembren dudas sobre la limpieza de las elecciones."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Considera los recursos un ataque a la legitimidad del sistema electoral."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "ABC, 9-12-2026.",
+        "url": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Español, 9-12-2026.",
+        "url": "https://www.elespanol.com/espana/politica/20261209/vox-presenta-recursos-todas-juntas-provinciales-aumento-desproporcionado-voto-cera-favor-psoe/1003744487742_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón, 9-12-2026.",
+        "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/vox-presenta-recursos-ante-todas-las-juntas-electorales-provinciales-por-voto-exterior-2075691.html"
+      }
+    ],
+    "registro": [
+      {
+        "id": "hito-elecciones-29n-2026",
+        "actualizacion": "Vox recurre el escrutinio del voto exterior en todas las provincias."
+      }
+    ],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Junta Electoral Central",
+    "aviso": "Las cifras de crecimiento del voto exterior proceden de Vox (93,3 %) y de El Español (96 %) y no coinciden en el ámbito medido. Recurrir no implica que haya irregularidades."
+  },
+  "e9ed70d815": {
+    "titular": "Australia cumple un año de la prohibición de redes sociales a menores de 16 años con dudas sobre su eficacia",
+    "entradilla": "Un año después de prohibir las redes sociales a los menores de 16 años, Australia ha endurecido la ley mientras muchos jóvenes siguen accediendo falseando su edad.",
+    "que_ha_pasado": [
+      "La medida, pionera en el mundo, ha provocado el bloqueo de millones de cuentas, según La Razón.",
+      "La dificultad para verificar la edad permite a muchos menores seguir usando las plataformas.",
+      "El Gobierno australiano ha endurecido la legislación y prepara una ley que obligará a las tecnológicas a crear espacios seguros en internet, según El País.",
+      "Los expertos consultados coinciden en que el efecto llevará tiempo en notarse."
+    ],
+    "por_que_importa": "Es el principal precedente para España, donde el PP ha prometido prohibir las redes a menores de 14 años: muestra los logros y los límites de una prohibición por edad.",
+    "categoria": "tecnologia",
+    "etiquetas": [
+      "redes sociales",
+      "menores",
+      "australia",
+      "verificación de edad",
+      "salud mental"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "No afecta directamente a España, pero sirve de referencia para una medida prometida aquí.",
+    "ambito": "internacional",
+    "visiones": {
+      "izquierda": "Comparte la preocupación por la salud mental de los menores, pero pone el foco en obligar a las plataformas a cambiar su diseño más que en prohibir el acceso.",
+      "centro": "La experiencia australiana indica que la prohibición sin una verificación de edad fiable se queda corta. Combinar límites de edad con obligaciones a las tecnológicas parece el camino más realista.",
+      "derecha": "Ve la prohibición como una forma de proteger a los menores y reforzar la autoridad de las familias, aunque reconoce que hay que mejorar el control de edad."
+    },
+    "posturas": [],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/tecnologia/2026-12-09/australia-cumple-un-ano-con-las-redes-prohibidas-a-menores-de-16-anos-nuestra-hija-nos-conto-lo-facil-que-fue-falsear-su-edad.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 9-12-2026.",
+        "url": "https://www.larazon.es/sociedad/australia-cumple-ano-prohibicion-redes-sociales-menores-16-anos-que-cambiado-que-muchos-siguen-utilizandolas_202612096b190ecfd5ef9f61f4bcf937.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "smartphone teenager",
+    "aviso": null
+  },
+  "6f4851362e": {
+    "titular": "El Gobierno recurre al Constitucional dos convocatorias de ayudas al cine de Castilla y León",
+    "entradilla": "El Consejo de Ministros, en funciones, ha decidido impugnar ante el Tribunal Constitucional dos convocatorias de ayudas culturales de la Junta de Castilla y León por considerar que algunas cláusulas restringen la libertad ideológica, de expresión y de creación artística.",
+    "que_ha_pasado": [
+      "El Gobierno sostiene que las convocatorias podrían vulnerar hasta cuatro artículos de la Constitución.",
+      "Las cláusulas impugnadas buscan evitar lo que la Junta llama «adoctrinamiento ideológico» en las obras subvencionadas, según elDiario.es.",
+      "La Junta ha nombrado una comisión para evaluar ese aspecto de las ayudas, según elDiario.es."
+    ],
+    "por_que_importa": "Determinará hasta dónde puede una administración condicionar el contenido de las obras culturales que subvenciona; afecta al sector audiovisual de Castilla y León.",
+    "categoria": "politica",
+    "etiquetas": [
+      "tribunal constitucional",
+      "castilla y león",
+      "ayudas al cine",
+      "libertad de expresión",
+      "consejo de ministros"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "Afecta al sector cultural de una comunidad, con posible efecto de precedente.",
+    "ambito": "autonomico",
+    "visiones": {
+      "izquierda": "Considera que vetar contenidos por motivos ideológicos es censura y que el dinero público no puede condicionar la libertad creativa.",
+      "centro": "Es razonable fijar criterios para el dinero público, pero deben ser objetivos y no depender de la ideología de la obra. El Constitucional aclarará dónde está el límite.",
+      "derecha": "Defiende que la Junta tiene derecho a no financiar obras que considere propaganda y ve el recurso como una injerencia de un Gobierno en funciones en competencias autonómicas."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "en contra",
+        "argumento": "Defiende la autonomía de Castilla y León para fijar los criterios de sus ayudas."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "Sostiene que las cláusulas suponen censura ideológica y deben anularse."
+      },
+      {
+        "partido": "vox",
+        "postura": "en contra",
+        "argumento": "Apoya las cláusulas contra el adoctrinamiento y rechaza el recurso del Gobierno."
+      },
+      {
+        "partido": "sumar",
+        "postura": "a favor",
+        "argumento": "Considera las cláusulas un ataque a la libertad de creación."
+      },
+      {
+        "partido": "podemos",
+        "postura": "a favor",
+        "argumento": "Ve en las ayudas un intento de censura cultural."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "oficial",
+        "descripcion": "Acuerdo del Consejo de Ministros de 9-12-2026 de interponer recurso ante el Tribunal Constitucional (referencia de La Moncloa).",
+        "url": null
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press, 9-12-2026.",
+        "url": "https://www.europapress.es/cultura/cine-00128/noticia-gobierno-recurre-tc-ayudas-culturales-cyl-restringir-libertad-ideologica-expresion-creacion-20261209125326.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "elDiario.es, 9-12-2026.",
+        "url": "https://www.eldiario.es/castilla-y-leon/cultura/gobierno-lleva-constitucional-ayudas-cine-castilla-leon-considerar-restringen-libertad-creacion-artistica_1_13723963.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": {
+      "tipo": "juicio",
+      "titulo": "Recurso del Gobierno ante el TC contra las ayudas al cine de Castilla y León",
+      "motivo": "El fallo fijará un límite sobre las condiciones ideológicas en subvenciones culturales."
+    },
+    "busqueda_imagen": "Tribunal Constitucional España",
+    "aviso": null
+  },
+  "4982073643": {
+    "titular": "El consumo de tranquilizantes y opioides marca un récord en España mientras bajan alcohol, tabaco y cannabis",
+    "entradilla": "La encuesta EDADES 2026 del Ministerio de Sanidad registra el mayor consumo de hipnosedantes y analgésicos opioides de la serie, mientras desciende el de alcohol, tabaco, cannabis y cocaína.",
+    "que_ha_pasado": [
+      "El 13,3 % de la población ha tomado hipnosedantes y el 8,9 % analgésicos opioides en el último año, las cifras más altas registradas, según La Razón.",
+      "Baja el consumo de estos fármacos sin receta, según El Mundo.",
+      "Por primera vez hay menos fumadores de 15 a 34 años que de 35 a 64, según 20minutos.",
+      "Baja el consumo de alcohol, pero aumentan las borracheras; las mujeres consumen más fármacos para el dolor y la ansiedad.",
+      "Sanidad alerta además del uso problemático de redes sociales y del aumento del juego entre los jóvenes."
+    ],
+    "por_que_importa": "Dibuja un cambio en los hábitos: menos drogas tradicionales y más medicación para la ansiedad y el dolor, con implicaciones para la atención primaria y la salud mental.",
+    "categoria": "salud",
+    "etiquetas": [
+      "encuesta edades",
+      "ministerio de sanidad",
+      "hipnosedantes",
+      "opioides",
+      "tabaco",
+      "alcohol"
+    ],
+    "impacto": 6,
+    "impacto_motivo": "Afecta a millones de personas y orienta la política sanitaria y de prevención.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Relaciona el aumento de ansiolíticos con la precariedad y la falta de psicólogos en la sanidad pública, y pide más inversión en salud mental.",
+      "centro": "Hay buenas noticias (menos tabaco y alcohol en jóvenes) y una alerta clara en la medicación. Hace falta saber cuánto se debe a mejor diagnóstico y cuánto a sobreprescripción.",
+      "derecha": "Valora el descenso del consumo de drogas y alerta de la medicalización de problemas sociales y familiares; pide reforzar la atención primaria."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "con matices",
+        "argumento": "Reclama más recursos para atención primaria, en línea con su promesa de incorporar médicos."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "Presenta la encuesta como base de su estrategia de salud mental y prevención."
+      },
+      {
+        "partido": "vox",
+        "postura": "sin posición clara",
+        "argumento": "No hay base en el material para estimar su postura."
+      },
+      {
+        "partido": "sumar",
+        "postura": "con matices",
+        "argumento": "Pide más psicólogos en la sanidad pública para reducir la dependencia de fármacos."
+      },
+      {
+        "partido": "podemos",
+        "postura": "con matices",
+        "argumento": "Vincula el consumo de ansiolíticos a la precariedad y reclama salud mental pública."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "datos",
+        "descripcion": "Encuesta sobre Alcohol y otras Drogas en España (EDADES) 2026, Ministerio de Sanidad / Plan Nacional sobre Drogas.",
+        "url": null
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo, 9-12-2026.",
+        "url": "https://www.elmundo.es/salud/2026/12/09/6b12f09821efa049088b4592.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón, 9-12-2026.",
+        "url": "https://www.larazon.es/sociedad/consumo-somniferos-opioides-alcanza-maximos-historicos-espana_202612096b19495b3ff32874f90faa2c.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "medicamentos pastillas",
+    "aviso": null
+  },
+  "072097a54e": {
+    "titular": "El Mundial, la vivienda y las pensiones, entre lo más buscado en Google en España en 2026",
+    "entradilla": "Google ha publicado su informe anual «Año en Búsquedas», que sitúa el Mundial de fútbol como el tema más buscado por los españoles en 2026.",
+    "que_ha_pasado": [
+      "Entre los temas más buscados figuran el Mundial de la FIFA, los Juegos Olímpicos de Invierno, la vivienda, las pensiones, Ceuta, la película 'La bola negra' y la misión Artemis II.",
+      "Google publica cada año este informe sobre los asuntos que más interés suscitaron en el país.",
+      "También aparecen expresiones virales como 'six seven' y 'farmear aura', y consultas como aprender sevillanas en casa, según Diario de Sevilla."
+    ],
+    "por_que_importa": "Ofrece una foto de las preocupaciones e intereses de la población: junto al ocio aparecen la vivienda y las pensiones.",
+    "categoria": "tecnologia",
+    "etiquetas": [
+      "google",
+      "búsquedas",
+      "2026",
+      "vivienda",
+      "mundial"
     ],
     "impacto": 1,
     "impacto_motivo": "Curiosidad sin efectos prácticos.",
-    "ambito": "internacional",
-    "pruebas": [
-      {
-        "tipo": "prensa",
-        "descripcion": "20minutos, 8-12-2026.",
-        "url": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html"
-      },
-      {
-        "tipo": "prensa",
-        "descripcion": "Diario de Sevilla, 8-12-2026.",
-        "url": "https://www.diariodesevilla.es/ocio/iconica-chaqueta-thriller-michael-jackson_0_2008685697.html"
-      }
-    ],
-    "busqueda_imagen": "Michael Jackson star Hollywood"
-  },
-  "8cbbdae504": {
-    "visiones": null,
-    "posturas": [],
-    "registro": [],
-    "sugerencia_registro": null,
-    "aviso": null,
-    "titular": "Muere el abogado zaragozano Bernardo Cremades, referente del arbitraje internacional en España",
-    "entradilla": "Bernardo M. Cremades, fundador de la Corte Española de Arbitraje y académico de la Real Academia de Jurisprudencia y Legislación, murió el 8 de diciembre.",
-    "que_ha_pasado": [
-      "Fundó el despacho B. Cremades y Asociados en 1969.",
-      "Fue fundador de la Corte Española de Arbitraje en 1981, según La Razón.",
-      "Era académico numerario de la Real Academia de Jurisprudencia y Legislación de España.",
-      "Recibió distinciones en Francia y Alemania, según Heraldo de Aragón."
-    ],
-    "por_que_importa": "Fue una de las figuras que impulsaron el arbitraje como vía para resolver conflictos empresariales en España.",
-    "categoria": "sociedad",
-    "etiquetas": [
-      "bernardo cremades",
-      "arbitraje",
-      "abogacía",
-      "zaragoza",
-      "obituario"
-    ],
-    "impacto": 2,
-    "impacto_motivo": "Obituario de una figura relevante en un ámbito profesional concreto.",
     "ambito": "nacional",
+    "visiones": null,
+    "posturas": [],
     "pruebas": [
       {
         "tipo": "prensa",
-        "descripcion": "Heraldo de Aragón, 8-12-2026.",
-        "url": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html"
+        "descripcion": "20minutos, 9-12-2026.",
+        "url": "https://www.20minutos.es/tecnologia/aplicaciones/google-revela-que-han-buscado-los-espanoles-2026-ceuta-vivienda-bola-negra-por-que-francisco-es-paco_7069881_0.html"
       },
       {
         "tipo": "prensa",
-        "descripcion": "La Razón, 8-12-2026.",
-        "url": "https://www.larazon.es/espana/fallece-bernardo-cremades-padre-arbitraje-internacional-espana_202612086b183483cbdd9a279d94c618.html"
+        "descripcion": "elDiario.es, 9-12-2026.",
+        "url": "https://www.eldiario.es/spin/mundial-vivienda-bola-negra-buscado-google-espanoles-2026-pm_1_13723516.html"
       }
     ],
-    "busqueda_imagen": "Real Academia de Jurisprudencia y Legislación"
-  },
-  "b8cee8bc97": {
-    "visiones": null,
-    "posturas": [],
     "registro": [],
     "sugerencia_registro": null,
-    "aviso": null,
-    "titular": "El Villarreal gana 4-2 al Sabah y mantiene sus opciones en la Champions",
-    "entradilla": "El Villarreal venció 4-2 al Sabah el martes 8 de diciembre tras dejarse empatar una ventaja de dos goles; un tanto de Pape Gueye desequilibró el partido.",
+    "busqueda_imagen": "Google search",
+    "aviso": null
+  },
+  "905ac4a55d": {
+    "titular": "La Knéset votará el jueves la investidura de Gadi Eisenkot, que sustituiría a Netanyahu",
+    "entradilla": "El Parlamento israelí votará este jueves el Gobierno de Gadi Eisenkot, ex jefe del Estado Mayor, que jurará como primer ministro si obtiene mayoría simple; la Cámara ha derogado además una ley clave de la reforma judicial de Netanyahu.",
     "que_ha_pasado": [
-      "El equipo de Iñigo Pérez se puso 2-0 y el Sabah empató.",
-      "Pape Gueye marcó el gol que volvió a adelantar al Villarreal, que acabó ganando 4-2.",
-      "Con la victoria se acerca a los 24 primeros puestos de la fase liga, según Heraldo de Aragón."
+      "Eisenkot necesita mayoría simple en la Knéset para ser investido.",
+      "El presidente del Parlamento ha convocado una reunión para formar un «gobierno de emergencia», según La Vanguardia.",
+      "La Knéset ha derogado la ley que daba a los políticos más poder en la elección de los jueces, parte de la reforma judicial que provocó las mayores protestas de la historia del país."
     ],
-    "por_que_importa": "Mantiene al Villarreal con opciones de seguir en la competición europea. Afecta sobre todo a aficionados.",
-    "categoria": "deportes",
+    "por_que_importa": "Puede poner fin a la etapa de Netanyahu en el poder y cambiar la política de Israel en plena tensión regional.",
+    "categoria": "internacional",
     "etiquetas": [
-      "villarreal",
-      "sabah",
-      "champions league",
-      "pape gueye",
-      "fútbol"
+      "israel",
+      "gadi eisenkot",
+      "benjamin netanyahu",
+      "knéset",
+      "reforma judicial"
     ],
-    "impacto": 1,
-    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+    "impacto": 5,
+    "impacto_motivo": "Cambio de Gobierno en un país clave de un conflicto con efectos internacionales.",
     "ambito": "internacional",
+    "visiones": {
+      "izquierda": "Celebra la derogación de la reforma judicial como una victoria de la separación de poderes y de las protestas ciudadanas.",
+      "centro": "Un relevo por vía parlamentaria y la vuelta atrás de una reforma muy contestada refuerzan las instituciones. Queda por ver qué cambiaría en la política exterior y de seguridad.",
+      "derecha": "Ve en Eisenkot un perfil de seguridad con experiencia y destaca que el cambio se produce por cauces democráticos en un aliado occidental."
+    },
+    "posturas": [],
     "pruebas": [
       {
         "tipo": "prensa",
-        "descripcion": "Heraldo de Aragón, 8-12-2026.",
-        "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/partido-villarreal-sabah-champions-league-2075614.html"
-      }
-    ],
-    "busqueda_imagen": "Estadio de la Cerámica"
-  },
-  "84a295a074": {
-    "visiones": null,
-    "posturas": [],
-    "registro": [],
-    "sugerencia_registro": null,
-    "aviso": "El marcador y los puntos de Hugo González no aparecen en el material recibido.",
-    "titular": "Hugo González y los Celtics ganan a los Hawks y jugarán la final de la Copa NBA contra los Spurs",
-    "entradilla": "El español Hugo González firmó su segunda mejor anotación de la temporada en la victoria de los Boston Celtics ante los Atlanta Hawks, que les da el pase a la final de la Copa NBA.",
-    "que_ha_pasado": [
-      "Los Celtics vencieron a los Hawks en la semifinal de la Copa NBA.",
-      "Hugo González, exjugador del Real Madrid, logró su segunda mejor anotación del curso, según AS.",
-      "Jayson Tatum fue el jugador decisivo, según AS.",
-      "En la final se enfrentarán a los San Antonio Spurs de Victor Wembanyama."
-    ],
-    "por_que_importa": "Un jugador español disputará una final de la NBA Cup. Interesa sobre todo a aficionados al baloncesto.",
-    "categoria": "deportes",
-    "etiquetas": [
-      "hugo gonzález",
-      "boston celtics",
-      "nba cup",
-      "baloncesto",
-      "san antonio spurs"
-    ],
-    "impacto": 1,
-    "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
-    "ambito": "internacional",
-    "pruebas": [
-      {
-        "tipo": "prensa",
-        "descripcion": "AS, 9-12-2026.",
-        "url": "https://as.com/baloncesto/hugo-gonzalez-a-la-final-de-la-nba-cup-f202612-n/"
+        "descripcion": "El País, 9-12-2026.",
+        "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html"
       },
       {
         "tipo": "prensa",
-        "descripcion": "Mundo Deportivo, 9-12-2026.",
-        "url": "https://www.mundodeportivo.com/baloncesto/nba/20261209/1004260823/espectacular-hugo-gonzalez-cita-celtics-spurs-wembanyama-final-copa.html"
+        "descripcion": "La Razón, 9-12-2026.",
+        "url": "https://www.larazon.es/internacional/parlamento-israeli-deroga-piezas-clave-reforma-judicial-netanyahu_202612096b193bc53ff32874f90f9cbb.html"
       }
     ],
-    "busqueda_imagen": "TD Garden Boston"
-  },
-  "ddc3afb24b": {
-    "visiones": null,
-    "posturas": [],
     "registro": [],
     "sugerencia_registro": null,
-    "aviso": "Noticia redactada antes de disputarse el partido.",
-    "titular": "El Real Madrid visita al Arsenal en la Champions con pleno de victorias en la fase liga",
-    "entradilla": "El Real Madrid, líder de la fase liga con todos sus partidos ganados, juega este miércoles 9 de diciembre en el Emirates Stadium ante el Arsenal.",
-    "que_ha_pasado": [
-      "El Real Madrid ha ganado todos sus partidos de esta Champions y es líder de la tabla, según Mundo Deportivo.",
-      "Llega tras varios tropiezos en la Liga.",
-      "El Arsenal eliminó al Real Madrid en 2006 y en 2025, recuerda AS.",
-      "El técnico del Arsenal, Mikel Arteta, dijo a AS que perder la final de la Champions le dejó «muy tocado» y que ese daño «solo se resuelve ganándola»."
-    ],
-    "por_que_importa": "El partido mide al líder de la Champions ante uno de los rivales que mejor se le han dado. Afecta sobre todo a aficionados.",
-    "categoria": "deportes",
-    "etiquetas": [
-      "real madrid",
-      "arsenal",
-      "champions league",
-      "mikel arteta",
-      "fútbol"
-    ],
-    "impacto": 1,
-    "impacto_motivo": "Partido de fútbol sin efectos prácticos fuera de la competición.",
-    "ambito": "internacional",
-    "pruebas": [
-      {
-        "tipo": "prensa",
-        "descripcion": "Mundo Deportivo, 9-12-2026.",
-        "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html"
-      },
-      {
-        "tipo": "prensa",
-        "descripcion": "Entrevista a Mikel Arteta en AS, 9-12-2026.",
-        "url": "https://as.com/futbol/perder-la-final-de-champions-me-dejo-muy-tocado-f202612-n/"
-      }
-    ],
-    "busqueda_imagen": "Emirates Stadium London"
-  },
-  "368d38265a": {
-    "visiones": null,
-    "posturas": [],
-    "registro": [],
-    "sugerencia_registro": null,
-    "aviso": "Una sola fuente, en inglés.",
-    "titular": "Elizabeth Hurley y Tish Cyrus se conocieron en la boda de Miley Cyrus, según Brandi Cyrus",
-    "entradilla": "Brandi Cyrus, hermana de Miley, contó que la actriz Elizabeth Hurley y su madre, Tish Cyrus, se conocieron en persona en la boda de la cantante.",
-    "que_ha_pasado": [
-      "Brandi Cyrus reveló que Elizabeth Hurley y Tish Cyrus se vieron por primera vez en la boda de Miley Cyrus.",
-      "Compartió detalles de la reunión familiar, según la edición estadounidense de ¡Hola!."
-    ],
-    "por_que_importa": "Es una noticia de crónica social sin efectos prácticos.",
-    "categoria": "corazon",
-    "etiquetas": [
-      "miley cyrus",
-      "elizabeth hurley",
-      "tish cyrus",
-      "boda"
-    ],
-    "impacto": 1,
-    "impacto_motivo": "Crónica social sin efectos prácticos.",
-    "ambito": "internacional",
-    "pruebas": [
-      {
-        "tipo": "prensa",
-        "descripcion": "¡Hola! (edición de EE. UU.), 9-12-2026.",
-        "url": "https://www.hola.com/us/celebrities/20261208939702/brandi-cyrus-elizabeth-hurley-tish-cyrus-miley-wedding/"
-      }
-    ],
-    "busqueda_imagen": "wedding flowers"
+    "busqueda_imagen": "Knesset building Jerusalem",
+    "aviso": "Información de solo tres medios; la investidura depende de la votación del jueves."
   }
 }
