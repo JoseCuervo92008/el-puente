@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T12:56:57+00:00",
+ "actualizado": "2026-12-09T16:23:39+00:00",
  "noticias": [
   {
    "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
@@ -461,11 +461,19 @@
      "mirada": "derecha",
      "titulo": "Prisión provisional sin fianza para el detenido por el crimen en Santander",
      "url": "https://www.elcorreo.com/sociedad/prision-provisional-fianza-detenido-crimen-santander-20261208200227-ntrc.html"
+    },
+    {
+     "fuente": "newtral",
+     "nombre": "Newtral",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "No hay pruebas de que los tres detenidos acusados de matar a un hombre en Valencia sean inmigrantes",
+     "url": "https://www.newtral.es/detenidos-valencia-hombre-defendia-mujer/20261209/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 5,
+    "centro": 6,
     "derecha": 8
    },
    "imagen": {
@@ -2202,11 +2210,19 @@
      "mirada": "derecha",
      "titulo": "Los operadores retrasan al 17 de diciembre la venta de billetes entre Madrid y Andalucía",
      "url": "https://www.larazon.es/andalucia/operadores-retrasan-17-diciembre-venta-billetes-madrid-andalucia_202612096b191c341a01822aa0b9a0a4.html"
+    },
+    {
+     "fuente": "xataka",
+     "nombre": "Xataka",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Renfe, Iryo y Ouigo ya venden billetes para el AVE a Andalucía el 17 de diciembre. El problema es que nadie sabe qué día volverán los trenes",
+     "url": "https://www.xataka.com/movilidad/renfe-iryo-ouigo-venden-billetes-para-ave-a-andalucia-17-diciembre-problema-que-nadie-sabe-que-dia-volveran-trenes"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 5,
+    "centro": 6,
     "derecha": 2
    },
    "imagen": {
@@ -2768,11 +2784,35 @@
      "mirada": "derecha",
      "titulo": "El ultraderechista Ulrich Siegmund rompe el cordón sanitario en Alemania y es elegido jefe de Gobierno en Sajonia-Anhalt",
      "url": "https://www.larazon.es/internacional/ultraderechista-siegmund-elegido-jefe-gobierno-sajoniaanhalt_202612086b17ec8ccbdd9a279d94a0e6.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Qué significa que la ultraderecha alemana logre su primer gobierno regional desde la derrota del nazismo y el fin de la Segunda Guerra Mundial",
+     "url": "https://www.eldiario.es/internacional/significa-ultraderecha-alemana-logre-primer-gobierno-regional-derrota-nazismo-segunda-guerra-mundial_129_13722997.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mano dura en inmigración, recortes y un gabinete sin mujeres: los planes del primer Gobierno de AfD en Alemania",
+     "url": "https://www.20minutos.es/internacional/recortes-mano-dura-inmigracion-un-gabinete-sin-mujeres-los-planes-primer-gobierno-regional-afd-alemania_7071103_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Alemania estudia prohibir a la AfD tras lograr su primer Gobierno",
+     "url": "https://www.diariodesevilla.es/mundo/alemania-estudia-prohibir-afd-lograr_0_2008694396.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
+    "izquierda": 1,
+    "centro": 3,
     "derecha": 4
    },
    "imagen": null,
@@ -4269,12 +4309,20 @@
      "mirada": "centro",
      "titulo": "El Supremo confirma la absolución de Dani Alves",
      "url": "https://www.diariodesevilla.es/deportes/supremo-confirma-absolucion-dani-alves_0_2008693689.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Supremo confirma la absolución de Alves: \"Ella tenía gestos que pudieran confundirse con el consentimiento\"",
+     "url": "https://www.libertaddigital.com/espana/2026-12-09/el-supremo-confirma-la-absolucion-a-alves-ella-tenia-gestos-que-pudieran-confundirse-con-el-consentimiento-7503340/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 3,
     "centro": 8,
-    "derecha": 7
+    "derecha": 8
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tribunal_Supremo%2C_Madrid.jpg/1280px-Tribunal_Supremo%2C_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4462,12 +4510,44 @@
      "mirada": "centro",
      "titulo": "Sánchez y Feijóo se reunirán el 14 de diciembre para abordar el traspaso de poderes",
      "url": "https://www.diariodesevilla.es/espana/sanchez-feijoo-reuniran-14-diciembre_0_2008694100.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
+     "url": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez y Feijóo se reunirán el próximo lunes en Moncloa para abordar el traspaso de poderes",
+     "url": "https://www.elcorreo.com/politica/sanchez-feijoo-reuniran-proximo-lunes-moncloa-abordar-20261209133816-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Sánchez y Feijóo se reunirán el día 14 mientras en Moncloa se acusa al PP de realizar \"maniobras de distracción\" en su diálogo con Vox",
+     "url": "https://www.20minutos.es/nacional/sanchez-feijoo-se-veran-antes-dia-17-mientras-moncloa-acusa-pp-maniobras-distraccion-su-negociacion-con-vox_7071156_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo y Sánchez se reunirán el próximo 14 de diciembre para el traspaso de poderes",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-09/feijoo-y-sanchez-se-reunira-el-proximo-14-de-diciembre-para-el-traspaso-de-poderes-7503370/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 4,
-    "derecha": 6
+    "centro": 6,
+    "derecha": 8
    },
    "imagen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Former_Palacio_de_La_Moncloa_damaged_during_Spanish_Civil_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -4656,12 +4736,20 @@
      "mirada": "derecha",
      "titulo": "El Gobierno de Ayuso denuncia al delegado del Gobierno en Ceuta por prevaricar con el traslado de menores",
      "url": "https://www.libertaddigital.com/madrid/2026-12-09/el-gobierno-de-ayuso-denuncia-al-delegado-del-gobierno-en-ceuta-por-prevaricar-con-el-traslado-de-menores-7503249/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Madrid lleva a los tribunales el reparto de menores desde Ceuta",
+     "url": "https://www.elcorreo.com/politica/madrid-lleva-tribunales-reparto-menores-ceuta-20261209135450-ntrc.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
     "centro": 3,
-    "derecha": 7
+    "derecha": 8
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Puerto_de_Ceuta%2C_Espa%C3%B1a%2C_2015-12-10%2C_DD_62.JPG/1280px-Puerto_de_Ceuta%2C_Espa%C3%B1a%2C_2015-12-10%2C_DD_62.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4809,11 +4897,19 @@
      "mirada": "derecha",
      "titulo": "Los Goya 2027 ya tienen presentadores: Carmen Machi regresa 18 años después",
      "url": "https://www.libertaddigital.com/cultura/cine/2026-12-09/los-goya-2027-ya-tienen-presentadores-carmen-machi-regresa-18-anos-despues-7503248/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los Goya 2027 desvelan quiénes serán los presentadores de la gala: Carmen Machi regresa 18 años después de la mano de Félix Sabroso",
+     "url": "https://as.com/tikitakas/television/los-goya-2027-desvelan-quienes-seran-los-presentadores-de-la-gala-carmen-machi-regresa-18-anos-despues-de-la-mano-de-felix-sabroso-f202612-n/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 5,
+    "centro": 6,
     "derecha": 5
    },
    "imagen": {
@@ -5124,12 +5220,52 @@
      "mirada": "derecha",
      "titulo": "Ofensiva de Vox contra el CERA: recurre ante las juntas provinciales los resultados del 29N y paraliza la entrega de credenciales",
      "url": "https://www.larazon.es/espana/ofensiva-vox-voto-cera-toda-espana-reclama-juntas-provinciales-recurre-jec-escrutinio-melilla_202612096b1936a0cbdd9a279d954ac7.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los recursos de Vox sobre el voto CERA paralizan la entrega de actas a diputados",
+     "url": "https://www.elconfidencial.com/espana/2026-12-09/vox-recurre-recuento-voto-extranjero-1tps_4480676/"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Congreso suspende la entrega de actas a diputados electos ante los recursos de Vox en las juntas provinciales",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/congreso-suspende-recepcion-diputados-electos-ante-los-recursos-vox-las-juntas-provinciales-2075730.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Los recursos de Vox por el voto CERA frenan la entrega de credenciales a los diputados del Congreso",
+     "url": "https://www.infolibre.es/politica/recursos-vox-voto-cera-frenan-entrega-credenciales-diputados-congreso_1_2242204.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral resolverá entre el viernes y la próxima semana los recursos de Vox sobre el voto CERA",
+     "url": "https://www.eldebate.com/espana/20261209/junta-electoral-resolvera-entre-viernes-proxima-semana-recursos-vox-sobre-voto-cera_489871.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los recursos de Vox por el voto exterior paralizan la entrega de las actas de diputados",
+     "url": "https://www.libertaddigital.com/espana/2026-12-09/vox-atrasa-la-entrega-de-actas-por-su-recurso-ante-la-junta-electoral-de-cada-provincia-7503355/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
-    "izquierda": 2,
-    "centro": 3,
-    "derecha": 4
+    "izquierda": 3,
+    "centro": 5,
+    "derecha": 6
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-_Congreso_de_los_Diputados_01.jpg/1280px-Madrid_-_Congreso_de_los_Diputados_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6045,12 +6181,36 @@
      "mirada": "derecha",
      "titulo": "El consumo de somníferos y opioides alcanza máximos históricos en España",
      "url": "https://www.larazon.es/sociedad/consumo-somniferos-opioides-alcanza-maximos-historicos-espana_202612096b19495b3ff32874f90faa2c.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "España registra una caída en el consumo de alcohol, tabaco y cannabis, pero hipnosedantes y opioides marcan récord",
+     "url": "https://www.eldiario.es/sociedad/espana-registra-caida-consumo-alcohol-tabaco-cannabis-hipnosedantes-opioides-marcan-record_1_13724608.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El consumo de alcohol, tabaco, cannabis y cocaína desciende en España, aunque aumentan las borracheras y el uso de hipnosedantes",
+     "url": "https://www.heraldo.es/noticias/aragon/2026/12/09/consumo-alcohol-tabaco-cannabis-cocaina-desciende-espana-aunque-aumentan-las-borracheras-uso-hipnosedantes-2075707.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El consumo de alcohol, tabaco y cannabis cae en España, pero aumentan las borracheras",
+     "url": "https://www.eldebate.com/sociedad/20261209/consumo-alcohol-tabaco-cannabis-cae-espana-aumentan-borracheras_489855.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 2
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6127,12 +6287,36 @@
      "mirada": "centro",
      "titulo": "Aprender sevillanas en casa, entre lo más buscado en Google en 2026",
      "url": "https://www.diariodesevilla.es/sociedad/aprender-sevillanas-casa-buscado-google-2026_0_2008692327.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Mundial de fútbol, la crisis de la vivienda, Ceuta y 'La bola negra', entre lo más buscado en Google por los españoles en 2026",
+     "url": "https://www.elmundo.es/tecnologia/2026/12/09/6b1955f4e4d4d88b198b457b.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "'La bola negra' y el Mundial, entre lo más buscado por los españoles en Google",
+     "url": "https://www.elcorreo.com/sociedad/bola-negra-mundial-buscado-espanoles-google-20261209141254-ntrc.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Google desvela lo más buscado este año 2026 en España: del Mundial de fútbol a la preocupación por la vivienda",
+     "url": "https://www.elespanol.com/omicrono/el-androide-libre/20261209/google-desvela-buscado-ano-espana-mundial-futbol-preocupacion-vivienda/1003744487427_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 2,
-    "derecha": 1
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
