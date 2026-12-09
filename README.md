@@ -41,17 +41,13 @@ site/              La web estática (HTML, CSS y JS sin dependencias ni rastread
 
 ## Cómo funciona
 
-- **Redacción:** tres tareas programadas de Claude (8:00, 14:00 y 21:30, hora de Madrid) usan la suscripción del editor, sin API de pago, siguiendo [TAREA.md](TAREA.md). Piden los titulares, el flujo **Preparar titulares** lee los periódicos y el BOE, Claude redacta y el flujo **Completar el borrador** añade fotos, memoria y el resumen para aprobar.
-- **Web:** GitHub Pages (gratis, repositorio público). El flujo **Publicar la web** la actualiza al aprobar cada borrador.
+- **Redacción:** tres tareas programadas de Claude (8:00, 14:00 y 21:30, hora de Madrid) usan la suscripción del editor, sin API de pago, siguiendo [TAREA.md](TAREA.md). Piden los titulares, el flujo **Preparar titulares** lee los periódicos y el BOE, Claude redacta y el flujo **Completar y publicar la edición** añade fotos y memoria y la publica directamente.
+- **Web:** GitHub Pages (gratis, repositorio público). El flujo **Publicar la web** la actualiza tras cada edición.
 - **Alternativa con API:** si algún día se añade el secreto `ANTHROPIC_API_KEY`, el flujo **Edición con API** puede lanzarse a mano.
 
-## Cómo se aprueba cada edición
+## Cómo se publica cada edición
 
-1. En cada edición programada se generan las noticias nuevas en la rama `borrador` y se abre (o actualiza) un *pull request* titulado «Edición para aprobar».
-2. El *pull request* resume cada noticia con su casilla. Si desmarcas una, el flujo **Revisión del borrador** la quita en un minuto.
-3. Al pulsar **Merge pull request**, el flujo **Publicar la web** actualiza la web en un par de minutos.
-4. Si cierras el *pull request* sin aprobarlo, el borrador se borra y no se publica nada.
-
+Sin aprobación manual: en cada edición programada se generan las noticias en la rama `borrador`, el flujo **Completar y publicar la edición** las fusiona en `main` y **Publicar la web** actualiza la web en unos minutos. Para retirar una noticia ya publicada, revierte su commit en `main`.
 
 En tu ordenador puedes probarlo así:
 
