@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:53:25+00:00",
+ "actualizado": "2026-12-09T06:56:07+00:00",
  "noticias": [
   {
    "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
@@ -2901,6 +2901,1106 @@
     "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "origen": "https://commons.wikimedia.org/wiki/File:Bilbao_BBK_Live_2022_Rigoberta_Bandini_-_Alba_Ruperez.jpg"
    },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Prisión sin fianza para los tres detenidos por la muerte de un hombre que defendió a una camarera en Valencia",
+   "entradilla": "Un juzgado de Valencia envió el lunes 8 de diciembre a prisión a tres jóvenes investigados por la muerte de José Vicente, que intentó retener a los presuntos agresores sexuales de una camarera en la zona de Cánovas.",
+   "que_ha_pasado": [
+    "La víctima, José Vicente Ribas según La Vanguardia, intentó retener junto a otras personas a los presuntos agresores de una camarera hasta que llegara la policía y murió apuñalado.",
+    "Los tres detenidos tienen 18, 20 y 25 años y son de nacionalidad serbia y croata, según El Mundo; El Debate los describe como turistas.",
+    "Están investigados por homicidio o asesinato, por otros dos delitos en grado de tentativa o de lesiones y por una agresión sexual.",
+    "El juez decretó prisión provisional sin fianza."
+   ],
+   "por_que_importa": "El caso abre la fase de instrucción de un crimen con violencia sexual previa y víctimas que intervinieron para ayudar. La calificación final (homicidio o asesinato) se decidirá en el proceso.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "valencia",
+    "agresión sexual",
+    "homicidio",
+    "prisión provisional",
+    "cánovas"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Crimen grave con efectos directos sobre las personas implicadas y repercusión local.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia, 8-12-2026.",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo, 8-12-2026.",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español, 8-12-2026.",
+     "url": "https://www.elespanol.com/valencia/sucesos/20261208/prision-detenidos-muerte-jose-vicente-hombre-defendio-camarera-canovas-valencia/1003744486890_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Ciudad de la Justicia Valencia",
+   "aviso": "Los medios difieren en algunos detalles: El Debate llama a la víctima «Riba» y Las Provincias dice que «mediaba en una pelea». Los detenidos son investigados y gozan de presunción de inocencia.",
+   "id": "b7a4cb5331",
+   "fecha": "2026-12-09T06:56:02+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión para los jóvenes que asesinaron a un varón por defender a una joven de una agresión sexual",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión para el detenido por la muerte de un compañero de trabajo en Santander",
+     "url": "https://www.20minutos.es/cantabria/prision-para-detenido-por-muerte-un-companero-trabajo-santander_7070862_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "A prisión los tres detenidos por la muerte de José Vicente, el hombre que defendió a una camarera en Cánovas (Valencia)",
+     "url": "https://www.elespanol.com/valencia/sucesos/20261208/prision-detenidos-muerte-jose-vicente-hombre-defendio-camarera-canovas-valencia/1003744486890_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El detenido por la muerte de un compañero de trabajo en Cantabria ingresa en prisión",
+     "url": "https://www.larazon.es/sociedad/detenido-muerte-companero-trabajo-cantabria-ingresa-prision_202612086b18401f7de908406e547c6b.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión para los tres turistas por el asesinato de Riba, el exmilitar y empresario de Valencia que defendió a una joven de un abuso sexual",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261208/prision-tres-turistas-asesinato-riba-exmilitar-empresario-valencia-defendio-joven-abuso-sexual_489649.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión para los tres detenidos por matar a cuchilladas a un hombre cuando mediaba en una pelea en Cánovas",
+     "url": "https://www.lasprovincias.es/sucesos/prision-tres-detenidos-asesinar-cuchilladas-hombre-defendio-20261208204248-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Yaqui_musicians_2015.jpg/1280px-Yaqui_musicians_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Secretaría de Cultura de la Ciudad de México",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Yaqui_musicians_2015.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un comité de la ONU da la razón a Rafael Correa y pide a Ecuador restituir sus derechos políticos",
+   "entradilla": "El comité concluyó el 8 de diciembre que Ecuador vulneró los derechos del expresidente en el «caso Sobornos» y pide revisar el proceso y restablecer su pensión vitalicia.",
+   "que_ha_pasado": [
+    "El Comité de Derechos Humanos de la ONU pone en duda la imparcialidad de los jueces del «caso Sobornos 2012-2016».",
+    "Pide a Ecuador revisar el proceso, restituir los derechos políticos de Correa y restablecer el pago de su pensión vitalicia, según El País.",
+    "Correa fue condenado a ocho años de cárcel e inhabilitación y vive como refugiado en Bélgica.",
+    "Correa celebró el dictamen y dijo que se acerca «el fin de una pesadilla», según Europa Press."
+   ],
+   "por_que_importa": "El dictamen presiona a Ecuador para revisar una condena que apartó al expresidente de la política. Ecuador decide ahora cómo responde.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "rafael correa",
+    "ecuador",
+    "onu",
+    "derechos humanos",
+    "caso sobornos"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a la política de Ecuador; en España su efecto es indirecto.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Ve confirmada la denuncia de persecución judicial (lawfare) contra un dirigente progresista y pide que Ecuador repare el daño.",
+    "centro": "El dictamen cuestiona las garantías del juicio, no declara inocente a Correa. Falta saber si Ecuador revisará la causa y con qué resultado.",
+    "derecha": "Recuerda que la condena fue confirmada por los tribunales ecuatorianos y advierte que un comité de la ONU no anula una sentencia por corrupción."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 8-12-2026.",
+     "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, 8-12-2026.",
+     "url": "https://www.europapress.es/internacional/noticia-comite-ddhh-onu-falla-favor-expresidente-rafael-correa-reclama-rehabilitacion-politica-20261208205219.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palais Wilson Ginebra",
+   "aviso": "El texto del dictamen no estaba en el material recibido; los detalles proceden de la prensa.",
+   "id": "bacecf00be",
+   "fecha": "2026-12-09T06:56:03+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El Comité de DDHH de la ONU falla a favor del expresidente Rafael Correa y reclama su rehabilitación",
+     "url": "https://www.europapress.es/internacional/noticia-comite-ddhh-onu-falla-favor-expresidente-rafael-correa-reclama-rehabilitacion-politica-20261208205219.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La ONU falla a favor de Rafael Correa y pide la restitución de sus derechos políticos en Ecuador",
+     "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La ONU falla a favor de Rafael Correa y pide la restitución de sus derechos en Ecuador",
+     "url": "https://www.elcorreo.com/internacional/america-latina/onu-falla-favor-rafael-correa-pide-restitucion-20261208205250-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La ONU falla a favor del expresidente de Ecuador Rafael Correa, quien celebra el recuperar sus derechos",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/08/onu-falla-favor-expresidente-ecuador-rafael-correa-celebra-recuperar-derechos-2075582.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Reino Unido prohibirá el acceso a redes sociales a los menores de 16 años desde el 26 de mayo",
+   "entradilla": "El Gobierno británico aplicará desde el 26 de mayo una prohibición de redes sociales para menores de 16 años que puede afectar a unas 200 plataformas.",
+   "que_ha_pasado": [
+    "La prohibición entrará en vigor el 26 de mayo, según La Vanguardia y 20minutos.",
+    "Se calcula que afectará a unas 200 plataformas, entre ellas Facebook, Instagram, TikTok, YouTube, Snapchat y Reddit.",
+    "El Correo la describe como la ley más dura de este tipo."
+   ],
+   "por_que_importa": "Afecta a millones de adolescentes británicos y sirve de precedente para el debate en España, donde el PP prometió prohibir las redes a menores de 14 años.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "redes sociales",
+    "menores",
+    "reino unido",
+    "regulación digital",
+    "tiktok"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Medida de otro país; en España influye en un debate abierto pero no cambia nada directamente.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Apoya proteger a los menores frente a plataformas que lucran con su atención, y pide que la carga recaiga en las empresas y no en las familias.",
+    "centro": "El objetivo tiene amplio apoyo; la duda es si la verificación de edad funcionará sin poner en riesgo la privacidad de todos los usuarios.",
+    "derecha": "Valora proteger a la infancia, pero parte de ella advierte de que la verificación de edad puede abrir la puerta a más control estatal sobre internet y prefiere reforzar el papel de los padres."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Su programa incluye prohibir las redes sociales a menores de 14 años, en la misma línea de protección."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Impulsó en la anterior legislatura medidas para proteger a los menores en entornos digitales y elevar la edad de acceso."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Defiende proteger a los menores, pero desconfía de sistemas de identificación que den al Estado más control sobre internet."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Apoya limitar el poder de las plataformas sobre los menores, con garantías de privacidad en la verificación de edad."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay una posición pública conocida sobre una prohibición por edad de este alcance."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia, 8-12-2026.",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703151/reino-unido-prohibira-menores-16-anos-acceder-redes-sociales-partir-26-mayo.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 8-12-2026.",
+     "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "teenager smartphone",
+   "aviso": "La Vanguardia y 20minutos hablan de una fecha de entrada en vigor; El Correo dice que la ley aún se aprobará. El texto legal no estaba en el material recibido.",
+   "id": "af2af4b370",
+   "fecha": "2026-12-09T06:56:03+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Reino Unido prohibirá a menores de 16 años acceder a redes sociales a partir del 26 de mayo",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703151/reino-unido-prohibira-menores-16-anos-acceder-redes-sociales-partir-26-mayo.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Reino Unido aprobará la ley más dura para prohibir el acceso a redes a menores de 16",
+     "url": "https://www.elcorreo.com/sociedad/reino-unido-aprobara-ley-dura-prohibir-acceso-20261208000547-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Reino Unido prohibirá a los menores de 16 años acceder a redes desde esta fecha",
+     "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Reino Unido prohibirá a menores de 16 años acceder a redes sociales",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-08/el-reino-unido-prohibira-a-menores-de-16-anos-acceder-a-redes-sociales-7503043/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Adolescents_en_promenade_sur_la_Seudre_%281%29.JPG/1280px-Adolescents_en_promenade_sur_la_Seudre_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Jean-Pierre Bazard Jpbazard",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Adolescents_en_promenade_sur_la_Seudre_(1).JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
+   "entradilla": "La Policía Judicial investiga la muerte de una mujer cuyo cuerpo apareció con quemaduras el lunes 8 de diciembre, hacia las siete de la tarde, en una parcela de esta pedanía de Badajoz.",
+   "que_ha_pasado": [
+    "El hallazgo se produjo hacia las 19:00 del 8 de diciembre, según Heraldo de Aragón.",
+    "La investigación no descarta ninguna hipótesis.",
+    "Según El Mundo y 20minutos, no parece haber intervención de terceros y la muerte podría deberse a un accidente."
+   ],
+   "por_que_importa": "La investigación debe aclarar si fue un accidente. Por ahora no hay indicios de crimen.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "badajoz",
+    "valdebótoa",
+    "policía judicial",
+    "investigación"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Suceso local sin efectos más allá de las personas cercanas.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 9-12-2026.",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/hallan-cadaver-mujer-quemaduras-parcela-valdebotoa-badajoz-2075621.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 8-12-2026.",
+     "url": "https://www.20minutos.es/extremadura/badajoz/hallan-cadaver-una-mujer-con-quemaduras-una-parcela-badajoz_7070916_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Badajoz paisaje",
+   "aviso": "Investigación en curso: las causas de la muerte no están confirmadas.",
+   "id": "f663e5cc73",
+   "fecha": "2026-12-09T06:56:04+00:00",
+   "fuentes": [
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
+     "url": "https://www.elmundo.es/espana/2026/12/08/6b188449e85ece83258b457c.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/hallan-cadaver-mujer-quemaduras-parcela-valdebotoa-badajoz-2075621.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Hallan el cadáver de una mujer con quemaduras en una parcela de Badajoz",
+     "url": "https://www.20minutos.es/extremadura/badajoz/hallan-cadaver-una-mujer-con-quemaduras-una-parcela-badajoz_7070916_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Paisaje_de_Guillermo_Silveira_1968_firma.jpg/1280px-Paisaje_de_Guillermo_Silveira_1968_firma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Mperezreviriego",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Paisaje_de_Guillermo_Silveira_1968_firma.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Decenas de miles de sirios celebran en la calle el segundo aniversario de la caída de Asad",
+   "entradilla": "Miles de personas se concentraron el 8 de diciembre en Damasco, Alepo, Homs y Deraa para celebrar los dos años del fin del régimen de Bachar al Asad.",
+   "que_ha_pasado": [
+    "Las concentraciones se extendieron más allá de la capital, a ciudades como Alepo, Homs y Deraa, según La Razón.",
+    "El ambiente fue festivo, según La Razón.",
+    "El Correo y Heraldo señalan que la celebración convive con las penurias que sigue sufriendo la población."
+   ],
+   "por_que_importa": "Siria sigue en una transición frágil tras más de una década de guerra; su estabilidad influye en los refugiados y en la seguridad de Oriente Próximo y Europa.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "siria",
+    "bachar al asad",
+    "oriente próximo",
+    "aniversario"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Hecho simbólico en otro país; sin efecto directo en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Celebra el fin de una dictadura que causó una guerra devastadora, y pide vigilar los derechos de las minorías y de las mujeres en la nueva Siria.",
+    "centro": "La caída de Asad abrió una oportunidad real, pero dos años después la economía y la seguridad siguen siendo frágiles; queda por ver si llega una transición estable.",
+    "derecha": "Valora la caída de un aliado de Irán y Rusia, y vigila el peso del islamismo en el nuevo poder y su efecto sobre la seguridad europea."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón, 8-12-2026.",
+     "url": "https://www.larazon.es/internacional/decenas-miles-sirios-salen-calles-segundo-aniversario-caida-asad_202612086b186fdf3ff32874f90f31ff.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 9-12-2026.",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-assad-2075594.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Umayyad Square Damascus",
+   "aviso": null,
+   "id": "2841240bd1",
+   "fecha": "2026-12-09T06:56:04+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La libertad eclipsa las penurias de los sirios en el segundo aniversario de la caída de Assad",
+     "url": "https://www.elcorreo.com/internacional/oriente-proximo/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-20261208183738-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La libertad eclipsa las penurias de los sirios en el segundo aniversario de la caída de Assad",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-assad-2075594.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Decenas de miles de sirios salen a las calles en el segundo aniversario de la caída de Asad",
+     "url": "https://www.larazon.es/internacional/decenas-miles-sirios-salen-calles-segundo-aniversario-caida-asad_202612086b186fdf3ff32874f90f31ff.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Umayyad_Square%2C_Damascus.jpg/1280px-Umayyad_Square%2C_Damascus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Bernard Gagnon",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Umayyad_Square,_Damascus.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Ayuntamiento de Madrid saca a concurso 12 parcelas municipales para construir 240 viviendas libres",
+   "entradilla": "El Ayuntamiento de Madrid pone en el mercado cerca de 8.000 metros cuadrados de suelo municipal sin uso en diez distritos para construir 240 viviendas de renta libre.",
+   "que_ha_pasado": [
+    "Son 12 parcelas que suman 7.989 metros cuadrados, según La Razón.",
+    "Están en Arganzuela, Chamartín, Ciudad Lineal, Latina, Usera, Hortaleza, Vicálvaro, Barajas, Carabanchel y Puente de Vallecas.",
+    "Se destinarán a uso residencial libre, no a vivienda protegida, según El Mundo.",
+    "Los suelos se adjudicarán por concurso, según 20minutos."
+   ],
+   "por_que_importa": "Añade oferta de vivienda en una ciudad con precios muy altos, aunque 240 viviendas es una cifra pequeña frente a la demanda y no serán de precio limitado.",
+   "categoria": "economia",
+   "etiquetas": [
+    "vivienda",
+    "madrid",
+    "ayuntamiento de madrid",
+    "suelo público"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta al mercado de vivienda de Madrid con un volumen pequeño de viviendas.",
+   "ambito": "local",
+   "visiones": {
+    "izquierda": "Critica vender suelo público para vivienda libre en plena crisis de acceso: ese suelo podría servir para alquiler social o asequible que se mantuviera público.",
+    "centro": "Poner suelo ocioso en uso ayuda a la oferta; el debate es si el destino libre o protegido sirve mejor a quien hoy no puede comprar. La cifra es modesta.",
+    "derecha": "Defiende que el problema es la falta de oferta y que liberar suelo sin uso es la vía más rápida para construir y moderar precios."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defiende liberar suelo y aumentar la oferta como solución al precio de la vivienda."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Apoya construir más, pero prioriza que el suelo público se destine a vivienda protegida o asequible."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Defiende liberar suelo y reducir trabas para construir más viviendas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Sostiene que el suelo público debe ampliar el parque de vivienda pública en alquiler, no venderse para vivienda libre."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Rechaza ceder suelo público al mercado libre y reclama un parque público de vivienda."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 9-12-2026.",
+     "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-saca-concurso-12-parcelas-publicas-suelo-residencial-diez-distritos-para-construir-240-viviendas_7069776_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo, 9-12-2026.",
+     "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón, 9-12-2026.",
+     "url": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de Cibeles Madrid",
+   "aviso": "El pliego del concurso no estaba en el material recibido; los datos proceden de la prensa.",
+   "id": "363ee13c25",
+   "fecha": "2026-12-09T06:56:05+00:00",
+   "fuentes": [
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+     "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Ayuntamiento de Madrid saca a concurso 12 parcelas públicas de suelo residencial en diez distritos para construir 240 viviendas",
+     "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-saca-concurso-12-parcelas-publicas-suelo-residencial-diez-distritos-para-construir-240-viviendas_7069776_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "De Latina a Barajas: los 12 solares que Madrid ofrece para construir 240 viviendas",
+     "url": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Palacio_de_Comunicaciones%2C_Plaza_de_Cibeles%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_32-34_HDR.jpg/1280px-Palacio_de_Comunicaciones%2C_Plaza_de_Cibeles%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_32-34_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones,_Plaza_de_Cibeles,_Madrid,_Espa%C3%B1a,_2017-05-18,_DD_32-34_HDR.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Barcelona gana al Manchester City con un gol de Raphinha y encarrila los octavos de la Champions",
+   "entradilla": "El Barcelona venció al Manchester City el martes 8 de diciembre en la fase liga con un gol de Raphinha en el último cuarto de hora.",
+   "que_ha_pasado": [
+    "Raphinha marcó el gol decisivo dentro del último cuarto de hora, según El Español.",
+    "En el minuto 92, Kushanov remató al palo para el City.",
+    "La victoria acerca al Barcelona a los ocho primeros puestos, que dan acceso directo a octavos."
+   ],
+   "por_que_importa": "Acerca al Barcelona al pase directo a octavos de final sin jugar la ronda previa. Afecta sobre todo a aficionados.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "fc barcelona",
+    "manchester city",
+    "champions league",
+    "raphinha",
+    "fútbol"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español, 8-12-2026.",
+     "url": "https://www.elespanol.com/deportes/futbol/20261208/barca-apura-ganar-manchester-city-encarrila-pase-octavos-final-champions-league/1003744487254_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Correo, 8-12-2026.",
+     "url": "https://www.elcorreo.com/deportes/futbol/liga-campeones/barca-encarrila-top-ante-city-20261208230230-ntrc.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Spotify Camp Nou",
+   "aviso": "El marcador exacto no aparece en el material recibido.",
+   "id": "f6984bc09f",
+   "fecha": "2026-12-09T06:56:05+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Barça encarrila el 'top 8' ante el City",
+     "url": "https://www.elcorreo.com/deportes/futbol/liga-campeones/barca-encarrila-top-ante-city-20261208230230-ntrc.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Barça apura para ganar al Manchester City y encarrila su pase a los octavos de final de la Champions League",
+     "url": "https://www.elespanol.com/deportes/futbol/20261208/barca-apura-ganar-manchester-city-encarrila-pase-octavos-final-champions-league/1003744487254_0.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El 1x1 del Barça ante el City",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260719/1x1-barca-city.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/1280px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Paolo Costa Baldi",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La chaqueta de Michael Jackson en «Thriller» se vende por 13,3 millones de dólares, récord en su categoría",
+   "entradilla": "La chaqueta roja que el cantante llevó en el videoclip de 1983 se subastó en Abu Dabi por 13,3 millones de dólares en una puja de la casa Julien's.",
+   "que_ha_pasado": [
+    "La prenda se vendió por 13,3 millones de dólares, según 20minutos y Diario de Sevilla; El Correo habla de más de 12 millones.",
+    "La subasta la organizó la casa Julien's en Abu Dabi.",
+    "Es la prenda más cara de su categoría vendida en subasta, según Diario de Sevilla."
+   ],
+   "por_que_importa": "Es una curiosidad del mercado de objetos de la cultura pop, sin efectos prácticos para el lector.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "michael jackson",
+    "thriller",
+    "subasta",
+    "julien's"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 8-12-2026.",
+     "url": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla, 8-12-2026.",
+     "url": "https://www.diariodesevilla.es/ocio/iconica-chaqueta-thriller-michael-jackson_0_2008685697.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Michael Jackson star Hollywood",
+   "aviso": "La diferencia de cifras (13,3 millones de dólares frente a «más de 12 millones») probablemente se debe a la conversión a euros, pero no está confirmado.",
+   "id": "968a6c1ba2",
+   "fecha": "2026-12-09T06:56:05+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Pagan más de 12 millones por la icónica chaqueta que llevó Michael Jackson en 'Thriller'",
+     "url": "https://www.elcorreo.com/gente-estilo/pagan-millones-iconica-chaqueta-llevo-michael-jackson-20261208104840-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La icónica chaqueta de 'Thriller' de Michael Jackson se vende por 13,3 millones de dólares y bate récords",
+     "url": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La icónica chaqueta de 'Thriller' de Michael Jackson se vende por 13,3 millones de dólares",
+     "url": "https://www.diariodesevilla.es/ocio/iconica-chaqueta-thriller-michael-jackson_0_2008685697.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Michael_Jackson_star_%28Hollywood_Walk_of_Fame_stars%29.jpg/1280px-Michael_Jackson_star_%28Hollywood_Walk_of_Fame_stars%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Alexis Doine",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_star_(Hollywood_Walk_of_Fame_stars).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere el abogado zaragozano Bernardo Cremades, referente del arbitraje internacional en España",
+   "entradilla": "Bernardo M. Cremades, fundador de la Corte Española de Arbitraje y académico de la Real Academia de Jurisprudencia y Legislación, murió el 8 de diciembre.",
+   "que_ha_pasado": [
+    "Fundó el despacho B. Cremades y Asociados en 1969.",
+    "Fue fundador de la Corte Española de Arbitraje en 1981, según La Razón.",
+    "Era académico numerario de la Real Academia de Jurisprudencia y Legislación de España.",
+    "Recibió distinciones en Francia y Alemania, según Heraldo de Aragón."
+   ],
+   "por_que_importa": "Fue una de las figuras que impulsaron el arbitraje como vía para resolver conflictos empresariales en España.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "bernardo cremades",
+    "arbitraje",
+    "abogacía",
+    "zaragoza",
+    "obituario"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Obituario de una figura relevante en un ámbito profesional concreto.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 8-12-2026.",
+     "url": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón, 8-12-2026.",
+     "url": "https://www.larazon.es/espana/fallece-bernardo-cremades-padre-arbitraje-internacional-espana_202612086b183483cbdd9a279d94c618.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Real Academia de Jurisprudencia y Legislación",
+   "aviso": null,
+   "id": "8cbbdae504",
+   "fecha": "2026-12-09T06:56:06+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere el abogado zaragozano Bernardo Cremades, pionero en el arbitraje internacional",
+     "url": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere el abogado zaragozano Bernardo Cremades, pionero y referente del arbitraje internacional en España",
+     "url": "https://www.elespanol.com/aragon/actualidad/20261208/muere-abogado-zaragozano-bernardo-cremades-pionero-referente-arbitraje-internacional-espana/1003744487247_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Fallece Bernardo M. Cremades, el padre del arbitraje internacional en España",
+     "url": "https://www.larazon.es/espana/fallece-bernardo-cremades-padre-arbitraje-internacional-espana_202612086b183483cbdd9a279d94c618.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Real_Academia_de_Jurisprudencia_y_Legislaci%C3%B3n.jpg/1280px-Real_Academia_de_Jurisprudencia_y_Legislaci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Mentxuwiki",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Real_Academia_de_Jurisprudencia_y_Legislaci%C3%B3n.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Villarreal gana 4-2 al Sabah y mantiene sus opciones en la Champions",
+   "entradilla": "El Villarreal venció 4-2 al Sabah el martes 8 de diciembre tras dejarse empatar una ventaja de dos goles; un tanto de Pape Gueye desequilibró el partido.",
+   "que_ha_pasado": [
+    "El equipo de Iñigo Pérez se puso 2-0 y el Sabah empató.",
+    "Pape Gueye marcó el gol que volvió a adelantar al Villarreal, que acabó ganando 4-2.",
+    "Con la victoria se acerca a los 24 primeros puestos de la fase liga, según Heraldo de Aragón."
+   ],
+   "por_que_importa": "Mantiene al Villarreal con opciones de seguir en la competición europea. Afecta sobre todo a aficionados.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "villarreal",
+    "sabah",
+    "champions league",
+    "pape gueye",
+    "fútbol"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 8-12-2026.",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/partido-villarreal-sabah-champions-league-2075614.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio de la Cerámica",
+   "aviso": null,
+   "id": "b8cee8bc97",
+   "fecha": "2026-12-09T06:56:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en la Champions (4-2)",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/partido-villarreal-sabah-champions-league-2075614.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las fotos del Villarreal-Sabah",
+     "url": "https://www.diariodesevilla.es/deportes/fotos-villarreal-sabah_3_2008689570.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Villarreal despierta a tiempo ante el Sabah y se mantiene muy vivo en Europa (4-2)",
+     "url": "https://www.libertaddigital.com/deportes/champions/2026-12-08/el-villarreal-despierta-a-tiempo-ante-el-sabah-y-se-mantiene-muy-vivo-en-europa-7503106/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/City_v_Villarreal.jpg/1280px-City_v_Villarreal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Oldelpaso",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:City_v_Villarreal.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Hugo González y los Celtics ganan a los Hawks y jugarán la final de la Copa NBA contra los Spurs",
+   "entradilla": "El español Hugo González firmó su segunda mejor anotación de la temporada en la victoria de los Boston Celtics ante los Atlanta Hawks, que les da el pase a la final de la Copa NBA.",
+   "que_ha_pasado": [
+    "Los Celtics vencieron a los Hawks en la semifinal de la Copa NBA.",
+    "Hugo González, exjugador del Real Madrid, logró su segunda mejor anotación del curso, según AS.",
+    "Jayson Tatum fue el jugador decisivo, según AS.",
+    "En la final se enfrentarán a los San Antonio Spurs de Victor Wembanyama."
+   ],
+   "por_que_importa": "Un jugador español disputará una final de la NBA Cup. Interesa sobre todo a aficionados al baloncesto.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "hugo gonzález",
+    "boston celtics",
+    "nba cup",
+    "baloncesto",
+    "san antonio spurs"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS, 9-12-2026.",
+     "url": "https://as.com/baloncesto/hugo-gonzalez-a-la-final-de-la-nba-cup-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo, 9-12-2026.",
+     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261209/1004260823/espectacular-hugo-gonzalez-cita-celtics-spurs-wembanyama-final-copa.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "TD Garden Boston",
+   "aviso": "El marcador y los puntos de Hugo González no aparecen en el material recibido.",
+   "id": "84a295a074",
+   "fecha": "2026-12-09T06:56:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Hugo González, a la final de la NBA Cup",
+     "url": "https://as.com/baloncesto/hugo-gonzalez-a-la-final-de-la-nba-cup-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Un espectacular Hugo González cita a los Celtics con los Spurs de Wembanyama en la final de Copa",
+     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261209/1004260823/espectacular-hugo-gonzalez-cita-celtics-spurs-wembanyama-final-copa.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Real Madrid visita al Arsenal en la Champions con pleno de victorias en la fase liga",
+   "entradilla": "El Real Madrid, líder de la fase liga con todos sus partidos ganados, juega este miércoles 9 de diciembre en el Emirates Stadium ante el Arsenal.",
+   "que_ha_pasado": [
+    "El Real Madrid ha ganado todos sus partidos de esta Champions y es líder de la tabla, según Mundo Deportivo.",
+    "Llega tras varios tropiezos en la Liga.",
+    "El Arsenal eliminó al Real Madrid en 2006 y en 2025, recuerda AS.",
+    "El técnico del Arsenal, Mikel Arteta, dijo a AS que perder la final de la Champions le dejó «muy tocado» y que ese daño «solo se resuelve ganándola»."
+   ],
+   "por_que_importa": "El partido mide al líder de la Champions ante uno de los rivales que mejor se le han dado. Afecta sobre todo a aficionados.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "arsenal",
+    "champions league",
+    "mikel arteta",
+    "fútbol"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Partido de fútbol sin efectos prácticos fuera de la competición.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo, 9-12-2026.",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Entrevista a Mikel Arteta en AS, 9-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Emirates Stadium London",
+   "aviso": "Noticia redactada antes de disputarse el partido.",
+   "id": "ddc3afb24b",
+   "fecha": "2026-12-09T06:56:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "¿Por qué el Arsenal es la pesadilla del Real Madrid? De Henry a Rice",
+     "url": "https://as.com/videos/minuto-116/por-que-el-arsenal-es-la-pesadilla-del-real-madrid-de-henry-a-rice-f202612-v/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Arsenal - Real Madrid: Prueba de nivel en el Emirates",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Elizabeth Hurley y Tish Cyrus se conocieron en la boda de Miley Cyrus, según Brandi Cyrus",
+   "entradilla": "Brandi Cyrus, hermana de Miley, contó que la actriz Elizabeth Hurley y su madre, Tish Cyrus, se conocieron en persona en la boda de la cantante.",
+   "que_ha_pasado": [
+    "Brandi Cyrus reveló que Elizabeth Hurley y Tish Cyrus se vieron por primera vez en la boda de Miley Cyrus.",
+    "Compartió detalles de la reunión familiar, según la edición estadounidense de ¡Hola!."
+   ],
+   "por_que_importa": "Es una noticia de crónica social sin efectos prácticos.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "miley cyrus",
+    "elizabeth hurley",
+    "tish cyrus",
+    "boda"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Crónica social sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola! (edición de EE. UU.), 9-12-2026.",
+     "url": "https://www.hola.com/us/celebrities/20261208939702/brandi-cyrus-elizabeth-hurley-tish-cyrus-miley-wedding/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "wedding flowers",
+   "aviso": "Una sola fuente, en inglés.",
+   "id": "368d38265a",
+   "fecha": "2026-12-09T06:56:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Elizabeth Hurley and Tish Cyrus met for the first time at Miley Cyrus' wedding",
+     "url": "https://www.hola.com/us/celebrities/20261208939702/brandi-cyrus-elizabeth-hurley-tish-cyrus-miley-wedding/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
    "generado_por": "claude-suscripcion"
   }
  ]
