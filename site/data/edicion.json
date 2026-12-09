@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T20:25:22+00:00",
+ "actualizado": "2026-12-09T06:53:25+00:00",
  "noticias": [
   {
    "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
@@ -987,11 +987,19 @@
      "mirada": "derecha",
      "titulo": "Alexandra Ocasio-Cortez descarta presentarse a la Casa Blanca y anuncia su candidatura al Senado de EE UU",
      "url": "https://www.larazon.es/internacional/alexandra-ocasiocortez-descarta-presentarse-casa-blanca-anuncia-candidatura-senado_202612086b1807821a01822aa0b91e23.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ocasio-Cortez deja huérfana a la izquierda de EEUU para las presidenciales de 2028: se presenta al Senado",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/alexandria-ocasio-cortez-deja-huerfana-izquierda-estados-unidos-para-las-presidenciales-2028-se-presenta-senado-2075600.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 2,
+    "centro": 3,
     "derecha": 6
    },
    "imagen": {
@@ -1102,11 +1110,19 @@
      "mirada": "centro",
      "titulo": "Bruselas da a Amazon y Microsoft seis meses para adaptar sus servicios en la nube a la Ley de Mercados Digitales",
      "url": "https://www.diariodesevilla.es/tecnologia/bruselas-amazon-microsoft-nube-ley-mercados-digitales_0_2008688707.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las nubes de Amazon y Microsoft se someterán a las reglas antimonopolio más estrictas de la UE",
+     "url": "https://www.lavanguardia.com/economia/20261208/11703277/nubes-amazon-microsoft-someteran-reglas-antimonopolio-mas-estrictas-ue.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 3,
+    "centro": 4,
     "derecha": 1
    },
    "imagen": {
@@ -1763,11 +1779,19 @@
      "mirada": "centro",
      "titulo": "El dolor de Cindy Crawford: \"Sé que no volveré a ser la de antes, y eso me aterra\"",
      "url": "https://www.mundodeportivo.com/elotromundo/gente/20261208/1004260473/dolor-cindy-crawford-se-no-volvere-me-aterra-dct.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La desgarradora carta de Cindy Crawford sobre el duelo de su hijo muerto el pasado septiembre",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/09/desgarradora-carta-cindy-crawford-sobre-duelo-hijo-muerto-pasado-septiembre-2075602.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
+    "centro": 3,
     "derecha": 4
    },
    "imagen": null,
@@ -1873,11 +1897,35 @@
      "mirada": "centro",
      "titulo": "Barcelona - Manchester City, en directo: última hora de la Champions League, hoy en vivo",
      "url": "https://as.com/futbol/champions/barcelona-city-en-directo-previa-y-ultima-hora-de-la-champions-league-hoy-en-vivo-f202612-d/"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Raphinha da al Barça una victoria de gran prestigio ante el Manchester City sin Lamine Yamal y Pedri",
+     "url": "https://www.20minutos.es/deportes/futbol/barcelona-manchester-city-champions-directo-ultima-hora-goles-resultado-jornada-6-fase-liga_7070654_6.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "2-1: ¡Victoria de equipazo ante un gran City!",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260679/barca-city.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Raphinha corona una gran noche del Barça ante el City (2-1)",
+     "url": "https://www.diariodesevilla.es/deportes/raphinha-corona-gran-noche-barca-city-2-1_0_2008690004.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 3,
+    "centro": 6,
     "derecha": 3
    },
    "imagen": {
