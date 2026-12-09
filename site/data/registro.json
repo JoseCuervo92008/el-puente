@@ -125,6 +125,20 @@
      "noticia": "2a17a808e4",
      "fuente": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
      "automatico": true
+    },
+    {
+     "fecha": "2026-12-09",
+     "hecho": "Ernest Urtasun (Frente Amplio) renuncia a su escaño tras los resultados.",
+     "noticia": "3a28e5cf31",
+     "fuente": "https://www.europapress.es/nacional/noticia-urtasun-no-recogera-acta-diputado-29n-renuncia-escano-dejar-paso-otros-20261209190748.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-09",
+     "hecho": "La fundación de Vox reclama un Gobierno de coalición con el PP.",
+     "noticia": "e6d6e54534",
+     "fuente": "https://www.europapress.es/nacional/noticia-fundacion-vox-aboga-gobierno-coalicion-llama-no-anteponer-egoismo-tener-ambicion-20261209124406.html",
+     "automatico": true
     }
    ],
    "pruebas": [
@@ -284,6 +298,13 @@
      "fecha": "2025-06-26",
      "hecho": "El Tribunal Constitucional avala la ley en lo esencial, con votos particulares.",
      "fuente": "https://rtvc.es/el-constitucional-avala-la-ley-de-amnistia-26-junio-2025/"
+    },
+    {
+     "fecha": "2026-12-09",
+     "hecho": "Puigdemont celebra en Bélgica un acto de despedida antes de su anunciado regreso.",
+     "noticia": "a5ad3fcf9b",
+     "fuente": "https://www.elmundo.es/cataluna/2026/12/09/6b198ce8e4d4d895658b4570.html",
+     "automatico": true
     }
    ],
    "pruebas": [
