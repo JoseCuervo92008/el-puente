@@ -118,12 +118,16 @@ async function iniciarPortada() {
   }
 
   function pintar() {
-    let lista = edicion.noticias.map((n) => ({ n, p: puntuar(n) })).filter((x) => x.p >= 0);
+    const prioritaria = (n) => prefs.cats[n.categoria] === "prioridad";
+    let lista = edicion.noticias.map((n) => ({ n, p: puntuar(n), prio: prioritaria(n) })).filter((x) => x.p >= 0);
     if (prefs.ciegos) lista = lista.filter((x) => esCiego(x.n));
-    lista.sort((a, b) => b.p - a.p);
+    // Los temas marcados con ★ van siempre delante; dentro de cada grupo manda la puntuación.
+    lista.sort((a, b) => (b.prio - a.prio) || (b.p - a.p));
     const limite = NUM_POR_TIEMPO[prefs.tiempo] ?? 12;
     const visibles = lista.slice(0, limite).map((x) => x.n);
-    $("#recuento").textContent = `${visibles.length} de ${edicion.noticias.length} noticias · lectura aprox. ${Math.max(1, Math.round(visibles.length * 0.6))} min`;
+    const priorizados = Object.keys(prefs.cats).filter((c) => prefs.cats[c] === "prioridad").map((c) => cats[c]?.nombre || c);
+    $("#recuento").textContent = `${visibles.length} de ${edicion.noticias.length} noticias · lectura aprox. ${Math.max(1, Math.round(visibles.length * 0.6))} min` +
+      (priorizados.length ? ` · primero: ${priorizados.join(", ")}` : "");
     if (!visibles.length) {
       $("#noticias").innerHTML = `<p class="vacio">${prefs.ciegos ? "Hoy no hay puntos ciegos: izquierda y derecha están contando las mismas noticias." : "No hay noticias con estos filtros."}</p>`;
       return;
