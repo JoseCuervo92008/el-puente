@@ -47,6 +47,14 @@ function haceCuanto(iso) {
   return new Date(iso).toLocaleDateString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 }
 
+function fechaPublicacion(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (isNaN(d)) return "";
+  const txt = d.toLocaleString("es-ES", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
+  return `<time class="publicada" datetime="${esc(iso)}" title="Publicada ${haceCuanto(iso)}">${esc(txt)}</time>`;
+}
+
 /* ---------- Portada ---------- */
 async function iniciarPortada() {
   const [edicion, categorias, partidos] = await Promise.all([cargar("edicion.json"), cargar("categorias.json"), cargar("partidos.json")]);
@@ -155,6 +163,7 @@ async function iniciarPortada() {
         <h2 class="titular">${esc(n.titular)}</h2>
         <p class="entradilla">${esc(n.entradilla)}</p>
         ${v ? `<p class="vision-corta ${prefs.mirada}"><b>Visión ${NOMBRE_MIRADA[prefs.mirada].toLowerCase()}</b>${esc(v)}</p>` : ""}
+        ${fechaPublicacion(n.fecha)}
         ${barraCobertura(n.cobertura)}
         ${esCiego(n) ? `<span class="ciego">${textoCiego(n)}</span>` : ""}
         <button class="boton" data-abrir="${n.id}">Análisis completo →</button>
@@ -189,6 +198,7 @@ async function iniciarPortada() {
         ${n.registro?.length ? `<div class="seccion"><h3>En la memoria de El Puente</h3>${n.registro.map((r) => `<p>🔗 <a href="memoria.html#${esc(r.id)}">${esc(r.actualizacion)}</a></p>`).join("")}</div>` : ""}
         <div class="seccion"><h3>Cómo lo cuentan los medios (${n.fuentes.length})</h3>
           ${n.fuentes.map((f) => `<div class="fuente"><span class="punto ${f.mirada}" title="${esc(f.ideologia)}"></span><span><b>${esc(f.nombre)}:</b> <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a></span></div>`).join("")}
+          ${fechaPublicacion(n.fecha)}
           ${barraCobertura(n.cobertura)}
         </div>
         <p class="nota-ia">Redactado por ${n.generado_por === "manual" ? "la redacción" : "el sistema automático de El Puente"} el ${new Date(n.fecha).toLocaleString("es-ES")}.</p>

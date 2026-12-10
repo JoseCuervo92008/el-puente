@@ -83,6 +83,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .entradilla{margin:0;color:var(--gris);font-size:15px}
 .etiquetas{display:flex;flex-wrap:wrap;gap:6px}
 .etiquetas span{font-size:12px;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:1px 7px;color:var(--gris)}
+.publicada{display:block;font-size:11.5px;color:var(--gris);margin:0 0 -6px;font-variant-numeric:tabular-nums}
 .cobertura{font-size:12px;color:var(--gris)}
 .barra-cob{display:flex;height:6px;border-radius:3px;overflow:hidden;background:var(--linea);margin-top:4px}
 .barra-cob .i{background:var(--izq)} .barra-cob .c{background:var(--cen)} .barra-cob .d{background:var(--der)}
@@ -101,6 +102,7 @@ dialog::backdrop{background:rgba(10,10,10,.55)}
 .detalle .foto{aspect-ratio:21/9}
 .detalle .contenido{padding:22px 28px 28px}
 .detalle h2.titular{font-size:clamp(24px,3vw,32px)}
+.detalle .publicada{margin:12px 0 4px}
 .cerrar{position:absolute;top:12px;right:12px;z-index:2;border:0;background:rgba(0,0,0,.6);color:#fff;border-radius:50%;width:36px;height:36px;font-size:20px}
 .seccion{margin-top:22px}
 .seccion h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--gris);margin:0 0 8px;border-bottom:1px solid var(--linea);padding-bottom:6px}
