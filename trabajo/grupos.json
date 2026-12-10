@@ -1,135 +1,312 @@
 [
  {
-  "id": "a0cfadb050",
+  "id": "4b6bd3e416",
   "articulos": [
    {
-    "id": "c691c6eec670",
+    "id": "eceef3c89dc0",
+    "fuente": "europapress",
+    "titulo": "Inés Fernández-Ordóñez, primera mujer en dirigir la RAE en sus más de tres siglos de historia",
+    "entradilla": "La filóloga Inés Fernández-Ordóñez ha sido elegida este jueves nueva directora de la Real Academia Española (RAE), convirtiéndose así en la primera mujer en dirigir la institución en sus más de tres siglos de historia, según ha anunciado el hasta el momento director de la corporación, Santiago Muñoz Machado.",
+    "url": "https://www.europapress.es/cultura/noticia-ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia-20261210192210.html",
+    "fecha": "2026-12-10T18:22:10+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "ab02bcb0c2b5",
+    "fuente": "elpais",
+    "titulo": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
+    "entradilla": "La Academia escogía entre la filóloga, que ocupa la silla P desde febrero de 2011, y el periodista y escritor Juan Luis Cebrián",
+    "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
+    "fecha": "2026-12-10T18:21:52+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "f03c6035caf0",
+    "fuente": "lavanguardia",
+    "titulo": "Inés Fernández-Ordóñez hace historia al convertirse en la primera directora de la RAE",
+    "entradilla": "La filóloga madrileña se impone por mayoría absoluta al veterano periodista Juan Luis Cebrián",
+    "url": "https://www.lavanguardia.com/cultura/20261210/11705135/ines-fernandez-ordonez-historia-convertirse-primera-directora-rae.html",
+    "fecha": "2026-12-10T19:22:00+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "6509779759e6",
     "fuente": "eldiario",
-    "titulo": "El futbolista Santi Mina ingresa en la prisión ourensana de Pereiro de Aguiar para cumplir su condena por un delito de abuso sexual",
-    "entradilla": "El Tribunal Supremo confirmó su pena de cuatro años de prisión por un delito de abuso sexual cometido en julio de 2017 contra una mujer en una furgoneta estacionada en las proximidades de una discoteca de Mojácar (Almería) El Supremo confirma cuatro años de cárcel al futbolista Santi Mina por abusar de una mujer El futbolista Santi Mina ha ingresado en el centro penitenciario de Pereiro de Aguiar ",
-    "url": "https://www.eldiario.es/galicia/futbolista-santi-mina-ingresa-prision-ourensana-pereiro-aguiar-cumplir-condena-delito-abuso-sexual_1_13727060.html",
-    "fecha": "2026-12-10T12:03:50+00:00",
+    "titulo": "Inés Fernández-Ordóñez gana a Cebrián y se convierte en la primera mujer en dirigir la RAE",
+    "entradilla": "La filóloga, que ha vencido a Juan Luis Cebrián, devolverá el protagonismo al estudio de la lengua y la producción científica La RAE elige a su líder en el que ha sido un cónclave decisivo: más lengua o más empresa Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la Real Academia Española (RAE) en sus más de tres siglos de historia. La filóloga ha conseguido los apoyos necesarios",
+    "url": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html",
+    "fecha": "2026-12-10T18:24:56+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "fefcaa7758f3",
+    "id": "cea29817f4b8",
     "fuente": "elmundo",
-    "titulo": "Santi Mina, ex delantero del Celta, ingresa en prisión para cumplir su condena de cuatro años por abuso sexual",
-    "entradilla": "La entrada en prisión del gallego llega nueve años después de los hechos por los que fue condenado, los cuales ocurrieron en junio de 2017 en Mojácar (Almería), cuando era futbolista del Valencia Leer",
-    "url": "https://www.elmundo.es/deportes/futbol/2026/12/10/6b1a8ae6e4d4d8463c8b4573.html",
-    "fecha": "2026-12-10T12:20:08+01:00",
+    "titulo": "Inés Fernández-Ordóñez, primera directora de la RAE en tres siglos de historia: \"La Academia está haciendo bien sus deberes\"",
+    "entradilla": "La filóloga se impone a Juan Luis Cebrián y se convierte en la primera mujer al frente de la Academia. Leer",
+    "url": "https://www.elmundo.es/papel/2026/12/10/6b1a9cc1fdddff68678b459d.html",
+    "fecha": "2026-12-10T20:00:20+01:00",
     "medio": "El Mundo",
     "linea": "centro-derecha",
     "nota": 7
    },
    {
-    "id": "623ae75e283d",
+    "id": "80ae7cc73b43",
+    "fuente": "abc",
+    "titulo": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
+    "entradilla": "Casi medio siglo después de que Carmen Conde ingresara en la Real Academia Española (RAE) poniendo fin a una «injusta y vetusta discriminación literaria», y tras 313 años desde su fundación, una mujer dirigirá la institución. Inés Fernández-Ordóñez (Madrid, 1961) se impuso este jueves al periodista Juan Luis Cebrián y sucederá a Santiago Muñoz Machado al frente de la Docta Casa. «Soy consciente de",
+    "url": "https://www.abc.es/cultura/ines-fernandezordonez-convierte-primera-mujer-dirigir-rae-20261210160040-nt.html",
+    "fecha": "2026-12-10T19:48:35+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "579b58d88000",
     "fuente": "elcorreo",
-    "titulo": "Santi Mina entra en prisión",
+    "titulo": "Inés Fernández-Ordóñez, primera directora de la RAE en sus más de tres siglos de historia",
     "entradilla": "",
-    "url": "https://www.elcorreo.com/deportes/futbol/santi-mina-entra-prision-20261210085620-ntrc.html",
-    "fecha": "2026-12-10T08:57:34+01:00",
+    "url": "https://www.elcorreo.com/culturas/ines-fernandezordonez-primera-directora-rae-tres-siglos-20261210193734-ntrc.html",
+    "fecha": "2026-12-10T20:34:27+01:00",
     "medio": "El Correo",
     "linea": "centro-derecha",
     "nota": 7
    },
    {
-    "id": "daa176677517",
+    "id": "f5374a6c6bd5",
+    "fuente": "heraldo",
+    "titulo": "Inés Fernández-Ordóñez se impone a Cebrián por mayoría absoluta y será la primera directora de la historia de la RAE",
+    "entradilla": "Inés Fernández-Ordóñez, elegida directora de la RAE por mayoría absoluta en un pleno; será la primera mujer al frente de la Real Academia Española desde 1713.",
+    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/10/ines-fernandez-ordonez-directora-rae-2076174.html",
+    "fecha": "2026-12-10T19:33:00+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "556d776d67d0",
+    "fuente": "infolibre",
+    "titulo": "Inés Fernández-Ordóñez, primera mujer al frente de la RAE",
+    "entradilla": "La filóloga Inés Fernández-Ordóñez (Madrid, 1961) ha sido elegida por mayoría absoluta nueva directora de la Real Academia Española (RAE) en un pleno celebrado este jueves por la tarde en la sede de la institución. Será la primera mujer que dirija esta institución que vela por el buen uso del español en más de tres siglos de historia, desde que se fundó en 1713. Fernández-Ordóñez tomará el relevo ",
+    "url": "https://www.infolibre.es/cultura/ines-fernandez-ordonez-convierte-primera-mujer-dirigir-rae_1_2242315.html",
+    "fecha": "2026-12-10T18:37:22+00:00",
+    "medio": "infoLibre",
+    "linea": "izquierda",
+    "nota": 6
+   },
+   {
+    "id": "763efbee6aa9",
     "fuente": "20minutos",
-    "titulo": "Santi Mina entra en una cárcel de Orense para cumplir su condena de por abuso sexual a una joven",
-    "entradilla": "El exjugador del Celta de Vigo y Valencia debe cumplir condena por un delito de abuso sexual cometido en la madrugada del 16 de junio de 2017.",
-    "url": "https://www.20minutos.es/deportes/futbol/futbolista-santi-mina-ingresa-una-carcel-ourense-para-cumplir-su-condena-cuatro-anos-por-abuso-sexual_7071550_0.html",
-    "fecha": "2026-12-10T09:55:57+01:00",
+    "titulo": "Inés Fernández-Ordóñez será la primera directora de la RAE: \"La institución no ha sido sensible a los méritos de las mujeres\"",
+    "entradilla": "Filóloga, 65 años, ocupa el sillón 'P' de la Academia desde 2011. Ha ganado en su pugna con Juan Luis Cebrián.",
+    "url": "https://www.20minutos.es/cultura/ines-fernandez-ordonez-rompe-con-tradicion-sera-primera-mujer-que-dirigira-rae-313-anos-historia_7071859_0.html",
+    "fecha": "2026-12-10T19:21:45+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "93855b9a6a06",
+    "id": "16df97ed8b8e",
+    "fuente": "elespanol",
+    "titulo": "Inés Fernández-Ordóñez se convierte en la primera mujer directora de la RAE en sus 313 años de historia",
+    "entradilla": "La académica, filóloga y catedrática de 64 años se impone a Juan Luis Cebrián y sucederá a Muñoz Machado, en el cargo desde 2018. \"La RAE ha hecho muy bien los deberes\", ha dicho sobre el \"vertiginoso\" aumento de académicas en los últimos 15 años.",
+    "url": "https://www.elespanol.com/el-cultural/letras/20261210/ines-fernandez-ordonez-convierte-primera-mujer-directora-rae-anos-historia/1003744489931_0.html",
+    "fecha": "2026-12-10T19:21:48+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "383a67c56e32",
     "fuente": "theobjective",
-    "titulo": "El futbolista Santi Mina ingresa en prisión por un delito de abuso sexual",
-    "entradilla": "El futbolista Santi Mina ha ingresado en el centro penitenciario de Pereiro de Aguiar (Ourense) para cumplir la pena de cuatro años de prisión por un […]",
-    "url": "https://theobjective.com/espana/tribunales/2026-12-10/futbolista-santi-mina-ingresa-prision/",
-    "fecha": "2026-12-10T11:33:27+00:00",
+    "titulo": "Inés Fernández-Ordóñez, elegida primera mujer al frente de la Real Academia Española",
+    "entradilla": "Inés Fernández-Ordóñez se ha convertido en la nueva directora de la Real Academia Española (RAE) tras imponerse a Juan Luis Cebrián en la votación celebrada este […]",
+    "url": "https://theobjective.com/cultura/2026-12-10/ines-fernandez-ordonez-rae/",
+    "fecha": "2026-12-10T18:23:47+00:00",
     "medio": "The Objective",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "a1998fa39242",
+    "id": "ce9ef764f8d6",
     "fuente": "larazon",
-    "titulo": "El futbolista Santi Mina ingresa en prisión para cumplir su condena por abuso sexual",
-    "entradilla": "El gallego militaba en el Valencia C.F. cuando se dieron los hechos en junio de 2017 cuando estaba de vacaciones en Mojácar (Almería)",
-    "url": "https://www.larazon.es/comunidad-valenciana/futbolista-santi-mina-ingresa-prision-cumplir-condena-abuso-sexual_202612106b1a8b57ecb81f0eaee84b39.html",
-    "fecha": "2026-12-10T12:22:03+01:00",
+    "titulo": "Inés Fernández-Ordóñez se convierte en la primera directora de la RAE",
+    "entradilla": "El pleno de la Real Academia Española sienta un nuevo precedente y elige a la filóloga para suceder a Santiago Muñoz Machado al frente de la institución",
+    "url": "https://www.larazon.es/cultura/no-publicar-ines-fernandez-ordonez-se-convierte-en-la-primera-directora-de-la-rae_202612106b1a8f65a2718e0ca31ecce1.html",
+    "fecha": "2026-12-10T19:21:44+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "38dac95fe17a",
-    "fuente": "eldebate",
-    "titulo": "Santi Mina entra en prisión para cumplir la condena de cuatro años por abuso sexual impuesta por el Supremo",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/deportes/futbol/20261210/santi-mina-entra-prision-cumplir-condena-cuatro-anos-abuso-sexual-impuesta-supremo_490174.html",
-    "fecha": "2026-12-10T11:19:56+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "c1b7712bc39c",
-    "fuente": "marca",
-    "titulo": "Santi Mina ingresa en prisión",
-    "entradilla": "Tendrá que cumplir su condena a cuatro años de cárcel",
-    "url": "https://www.marca.com/futbol/2026/12/10/santi-mina-ingresa-prision-pereiro-aguiar.html",
-    "fecha": "2026-12-10T00:45:56+01:00",
-    "medio": "Marca",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "7e3e0b273f66",
-    "fuente": "as",
-    "titulo": "Santi Mina ingresa en prisión",
-    "entradilla": "El exfutbolista empieza a cumplir en el centro penitenciario de O Pereiro de Aguiar (Ourense) la condena de cuatro años de cárcel impuesta por un delito de abuso sexual cometido en 2017.",
-    "url": "https://as.com/futbol/santi-mina-ingresa-en-prision-f202612-n/",
-    "fecha": "2026-12-10T12:00:56+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "206810a9aacc",
-    "fuente": "mundodeportivo",
-    "titulo": "Santi Mina ingresa en prisión para cumplir cuatro años por abuso sexual",
-    "entradilla": "El exfutbolista del Celta de Vigo , Santi Mina , ya está en prisión, después de haber ingresado este miércoles en el centro penitenciario de Pereiro de Aguiar . El jugador tendrá que cumplir una condena de cuatro años de cárcel, por un delito por abuso sexual del que fue acusado en mayo de 2022.",
-    "url": "https://www.mundodeportivo.com/futbol/20261210/1004261359/santi-mina-ingresa-prision-cumplir-cuatro-anos-abuso-sexual.html",
-    "fecha": "2026-12-10T11:51:58+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "9f12a6ab9f11",
+    "id": "46b322c17e64",
     "fuente": "diariodesevilla",
-    "titulo": "Santi Mina ingresa en prisión para cumplir cuatro años de condena por abuso sexual",
-    "entradilla": "El exjugador del Celta y del Valencia ha entrado en el centro penitenciario de Pereiro de Aguiar, en Ourense, tras ratificar el Tribunal Supremo la sentencia por los hechos ocurridos en Mojácar en 2017",
-    "url": "https://www.diariodesevilla.es/deportes/santi-mina-ingresa-prision-cumplir_0_2008704994.html",
-    "fecha": "2026-12-10T11:17:06+01:00",
+    "titulo": "Inés Fernández-Ordóñez, primera mujer al frente de la RAE en sus más de 300 años de historia",
+    "entradilla": "La filóloga y catedrática de la Universidad Autónoma de Madrid sustituye a Santiago Muñoz Machado, que deja el cargo tras ocho años y dos mandatos Muñoz Machado se despide de la RAE con la satisfacción del trabajo cumplido",
+    "url": "https://www.diariodesevilla.es/ocio/ines-fernandez-ordonez-primera-mujer_0_2008710072.html",
+    "fecha": "2026-12-10T19:34:00+01:00",
     "medio": "Diario de Sevilla",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "0400305425f3",
+    "id": "e294d98664a0",
     "fuente": "libertaddigital",
-    "titulo": "Santi Mina ingresa en prisión para cumplir la condena por abuso sexual",
-    "entradilla": "El exfutbolista del Celta afronta cuatro años entre rejas tras la orden dictada en Almería respecto a los hechos ocurridos en Mojácar en 2017.",
-    "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-10/santi-mina-ingresa-en-prision-para-cumplir-la-condena-por-abuso-sexual-7503852/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-10T13:18:51+01:00",
+    "titulo": "Cebrián pierde la batalla por la dirección de la RAE: Inés Fernández-Ordóñez hace historia",
+    "entradilla": "La filóloga madrileña, que ocupa el sillón P desde 2011, se convierte en la primera mujer que dirige la institución en sus 313 años de historia.",
+    "url": "https://www.libertaddigital.com/cultura/2026-12-10/cebrian-pierde-la-batalla-por-la-direccion-de-la-rae-ines-fernandez-ordonez-hace-historia-7504119/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-10T19:42:32+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 3,
+   "centro": 5,
+   "derecha": 7
+  },
+  "vertical": null,
+  "relevancia": 19.33
+ },
+ {
+  "id": "6392e1872b",
+  "articulos": [
+   {
+    "id": "1334698c4429",
+    "fuente": "elpais",
+    "titulo": "El Rey recibe a Marc Márquez, que llega en una Ducati Scrambler a La Zarzuela",
+    "entradilla": "El piloto catalán es recibido por la Casa Real semanas después de anunciar su retirada de la competición en el GP de Valencia, el último de la temporada",
+    "url": "https://elpais.com/deportes/motociclismo/2026-12-10/el-rey-recibe-a-marc-marquez-que-llega-en-una-ducati-scrambler-a-la-zarzuela.html",
+    "fecha": "2026-12-10T19:33:30+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "ea4c1c3c11e9",
+    "fuente": "lavanguardia",
+    "titulo": "“¡Pensaba que os habíais perdido!”: el saludo del Rey a Marc Márquez tras su llegada en Ducati a Zarzuela",
+    "entradilla": "El campeón de motociclismo recorre a 30 kilómetros por hora los cinco kilómetros que separan la garita de seguridad del despacho del Rey",
+    "url": "https://www.lavanguardia.com/deportes/motociclismo/20261210/11705176/pensaba-habiais-perdido-saludo-rey-marc-marquez-llegada-ducati-escolta-zarzuela.html",
+    "fecha": "2026-12-10T17:10:56+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "5d2d5ddf8e80",
+    "fuente": "abc",
+    "titulo": "Marc Márquez, a todo gas en Zarzuela",
+    "entradilla": "El campeón del mundo de MotoGP Marc Márquez ha llegado este jueves al Palacio de la Zarzuela a lomos de una Ducati Scrambler para ser recibido en audiencia por Su Majestad el Rey, solo dos semanas después de ganar su décimo título mundial y de anunciar su retirada de la competición.El de Cervera llegó a la residencia de la Familia Real en la moto con la que se mueve habitualmente por Madrid y esco",
+    "url": "https://www.abc.es/deportes/motos/marc-marquez-gas-zarzuela-20261210174014-nt.html",
+    "fecha": "2026-12-10T20:34:30+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "096546671a53",
+    "fuente": "elcorreo",
+    "titulo": "El Rey recibe a Marc Márquez en la Zarzuela",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/deportes/motor/motociclismo/rey-recibe-marc-marquez-zarzuela-20261210182148-ntrc.html",
+    "fecha": "2026-12-10T18:54:37+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "1067d5260733",
+    "fuente": "heraldo",
+    "titulo": "El Rey recibe a Marc Márquez, que llega en moto hasta la puerta de la Zarzuela",
+    "entradilla": "El rey ha querido reconocer así la carrera deportiva y su trayectoria al piloto después de que anunciara su adiós a la competición de MotoGP, tras proclamarse campeón del mundo en Portugal.",
+    "url": "https://www.heraldo.es/noticias/deportes/2026/12/10/rey-recibe-marc-marquez-llega-moto-puerta-zarzuela-2076214.html",
+    "fecha": "2026-12-10T20:56:31+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "39500d4ebd8c",
+    "fuente": "20minutos",
+    "titulo": "La espectacular llegada de Marc Márquez a La Zarzuela: en moto y con un abrazo: \"Le voy a poner una multa\"",
+    "entradilla": "El ya expiloto de MotoGP visitó en el Palacio de la Zarzuela al monarca, que también ha recibido a una representación de pilotos españoles que en este 2026 se han proclamado campeones del mundo de motociclismo.",
+    "url": "https://www.20minutos.es/deportes/deportes_motor/motogp/espectacular-llegada-marc-marquez-su-audiencia-con-felipe-vi-moto-carinoso-abrazo-con-rey_7071895_0.html",
+    "fecha": "2026-12-10T18:48:13+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "d485b550c52b",
+    "fuente": "theobjective",
+    "titulo": "El rey de España recibe en Zarzuela al ‘rey de las motos’",
+    "entradilla": "",
+    "url": "https://theobjective.com/galerias/deportes/2026-12-10/felipe-vi-marc-marquez/",
+    "fecha": "2026-12-10T17:51:55+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "239ca7a54349",
+    "fuente": "larazon",
+    "titulo": "El Rey recibe a Marc Márquez en Zarzuela y el piloto aparece con su Ducati",
+    "entradilla": "El piloto de Cervera llegó al palacio en una Ducati Scrambler y escoltado por doce motoristas de la Guardia Real, la Policía Nacional y la Guardia Civil",
+    "url": "https://www.larazon.es/deportes/motociclismo/rey-recibe-marc-marquez-zarzuela-piloto-aparece-ducati_202612106b1ad8499b69b52b4e3d95ca.html",
+    "fecha": "2026-12-10T17:50:17+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "c62dfea9d0dc",
+    "fuente": "eldebate",
+    "titulo": "El Rey recibe por todo lo alto y con escolta motorizada de Seguridad y de la Guardia Real al campeón Marc Márquez",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/deportes/20261210/rey-recibe-todo-alto-escolta-motorizada-guardia-real-campeon-marc-marquez_490284.html",
+    "fecha": "2026-12-10T17:29:54+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "8a222a8bea19",
+    "fuente": "as",
+    "titulo": "El Rey recibe a Márquez",
+    "entradilla": "Felipe VI celebra el décimo título de Marc en La Zarzuela, así como el récord de 26 títulos alcanzado por el motociclismo español con otros campeones: Quiles, Herrera, Abellán...",
+    "url": "https://as.com/motor/motociclismo/el-rey-recibe-a-marquez-f202612-n/",
+    "fecha": "2026-12-10T17:10:28+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "96a195afe024",
+    "fuente": "mundodeportivo",
+    "titulo": "Abrazos y mucha complicidad: así ha sido la recepción de Felipe VI en Zarzuela a Marc Márquez",
+    "entradilla": "El campeón del mundo de MotoGP, Marc Márquez, y una representación de pilotos españoles campeones del mundo de motociclismo en 2026 han sido recibidos esta tarde por el rey Felipe VI en el Palacio de la Zarzuela.",
+    "url": "https://www.mundodeportivo.com/motor/motogp/20261210/1004261518/rey-felipe-recibe-zarzuela-marc-marquez-efusivo-abrazo.html",
+    "fecha": "2026-12-10T18:45:22+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "3a7316ba8752",
+    "fuente": "libertaddigital",
+    "titulo": "El Rey bromea con el retraso de Marc Márquez en el Palacio de la Zarzuela: \"Le voy a poner una multa\"",
+    "entradilla": "Otro momento divertido fue cuando el monarca le invitó a entrar en el palacio y el piloto le preguntó si podía dejar la moto aparcada en el exterior.",
+    "url": "https://www.libertaddigital.com/deportes/motogp/2026-12-10/el-rey-bromea-con-la-tardanza-de-marc-marquez-en-el-palacio-de-la-zarzuela-le-voy-a-poner-una-multa-7504055/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-10T18:16:43+01:00",
     "medio": "Libertad Digital",
     "linea": "derecha",
     "nota": 5
@@ -141,453 +318,453 @@
    "derecha": 6
   },
   "vertical": null,
-  "relevancia": 16.23
+  "relevancia": 16.3
  },
  {
-  "id": "5f72743337",
+  "id": "d48ce83949",
   "articulos": [
    {
-    "id": "b6cf4c2cd4e5",
-    "fuente": "europapress",
-    "titulo": "La Policía ve probable que Marruecos orquestara la entrada masiva en Ceuta pero no descarta su origen espontáneo",
-    "entradilla": "La Policía Nacional ha apuntado como hipótesis más probable que el Gobierno de Marruecos orquestara la entrada masiva de migrantes en Ceuta del pasado mes de julio, aunque no descarta totalmente que el asalto se produjera de manera espontánea a través de redes sociales.",
-    "url": "https://www.europapress.es/nacional/noticia-policia-ve-probable-marruecos-orquestara-entrada-masiva-ceuta-no-descarta-origen-espontaneo-20261210120206.html",
-    "fecha": "2026-12-10T11:02:06+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "20a40753c97a",
+    "id": "f877b699ff79",
     "fuente": "elpais",
-    "titulo": "La Policía plantea a la jueza la “hipótesis” de que parte del Gobierno de Marruecos esté detrás de la entrada masiva a Ceuta",
-    "entradilla": "Los agentes consideran esta tesis como la “menos inconsistente”, aunque admiten que la sostienen sobre “inferencias deductivas”. El CNI concluyó que no había pruebas de esa relación",
-    "url": "https://elpais.com/espana/2026-12-10/la-policia-plantea-a-la-jueza-la-hipotesis-de-que-parte-del-gobierno-de-marruecos-este-detras-de-la-entrada-masiva-a-ceuta.html",
-    "fecha": "2026-12-10T11:43:32+00:00",
+    "titulo": "Tendam compra la firma de sastrería española Silbon, su primera adquisición bajo propiedad emiratí",
+    "entradilla": "El grupo dueño de las marcas Cortefiel, Springfield y Women’secret se hace con el 65% de la compañía originaria de Córdoba. Silbon conservará su marca, su sede y su equipo directivo y superará este año los 100 millones de facturación",
+    "url": "https://cincodias.elpais.com/companias/2026-12-10/tendam-compra-la-firma-de-sastreria-espanola-silbon-su-primera-adquisicion-bajo-propiedad-emirati.html",
+    "fecha": "2026-12-10T16:29:23+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "4d6a7d5a05f8",
-    "fuente": "elmundo",
-    "titulo": "La Policía ve como hipótesis más probable que \"una parte del Gobierno marroquí\" participara en la crisis migratoria de Ceuta",
-    "entradilla": "Así consta en un informe de la Comisaría General de Información enviado a la Audiencia Nacional, que descarta la opción de que se tratara de un movimiento espontáneo o impulsado por redes de inmigración Leer",
-    "url": "https://www.elmundo.es/espana/2026/12/10/6b1a723cfc6c8323068b459f.html",
-    "fecha": "2026-12-10T11:25:32+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "c7897d45dbba",
-    "fuente": "20minutos",
-    "titulo": "Apuntan como la principal hipótesis que una \"parte del Gobierno marroquí\" generó o aprovechó la crisis ceutí",
-    "entradilla": "El informe de la Comisaría General de Información de la Policía califica de \"inconsistente\" la hipótesis que atribuye a las mafias la entrada masiva de inmigrantes en la ciudad autónoma.",
-    "url": "https://www.20minutos.es/nacional/policia-senala-como-principal-hipotesis-que-parte-gobierno-marroqui-genero-se-aprovecho-crisis-ceuta_7071694_0.html",
-    "fecha": "2026-12-10T12:39:14+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "6f6cba80eed0",
-    "fuente": "elespanol",
-    "titulo": "La Policía cree desde octubre que la tesis más viable es que \"parte del Gobierno marroquí generó la crisis de Ceuta\"",
-    "entradilla": "La CGI cifra en \"entre 75.000 y 85.000\" los inmigrantes ilegales que penetraron en Ceuta durante la invasión, dato superior al que mantiene el Gobierno central. Más información: El CENIF identifica a 62 espías y agentes marroquíes que estaban en Ceuta 24 horas antes de la entrada de 100.000 migrantes",
-    "url": "https://www.elespanol.com/espana/tribunales/20261210/policia-considero-octubre-hipotesis-viable-parte-gobierno-marroqui-genero-crisis-ceuta/1003744489036_0.html",
-    "fecha": "2026-12-10T10:49:33+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "5104fbcebe71",
-    "fuente": "theobjective",
-    "titulo": "La Policía ve por primera vez a una parte del Gobierno marroquí detrás del asalto a Ceuta",
-    "entradilla": "La Comisaría General de Información de la Policía Nacional ha remitido un nuevo informe a la juez María Tardón sobre la autoría del asalto masivo de […]",
-    "url": "https://theobjective.com/espana/tribunales/2026-12-10/policia-gobierno-marroqui-ceuta/",
-    "fecha": "2026-12-10T11:27:44+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "66a345bb7ce5",
-    "fuente": "larazon",
-    "titulo": "La Policía vincula el asalto a Ceuta con un \"proyecto de reconquista\" marroquí",
-    "entradilla": "Un informe enviado a Tardón por la Comisaría General de Información plantea como hipótesis más probable la participación \"del Gobierno marroquí o parte de él\"",
-    "url": "https://www.larazon.es/espana/policia-vincula-asalto-ceuta-proyecto-reconquista-marroqui_202612106b19a95fd5ef9f61f4bd74b1.html",
-    "fecha": "2026-12-10T02:00:16+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "cc1183104fd9",
-    "fuente": "eldebate",
-    "titulo": "La Policía apunta a que parte del Gobierno marroquí orquestó el asalto a Ceuta aunque admite que no tiene pruebas",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261210/policia-apunta-parte-gobierno-marroqui-orquesto-asalto-ceuta-aunque-admite-no-tiene-pruebas_490249.html",
-    "fecha": "2026-12-10T12:42:57+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "23fd8867de0f",
-    "fuente": "diariodesevilla",
-    "titulo": "La Policía Nacional apunta a la posible participación de parte del Gobierno marroquí en las entradas masivas a Ceuta",
-    "entradilla": "La Comisaría General de Información remite un nuevo informe a la Audiencia Nacional sobre la crisis Moncloa preguntó al ex delegado en Ceuta si Sánchez debía ir el 31-J: \"Ya está tardando\"",
-    "url": "https://www.rc.es.bbnx.pro.bitban.com/espana/policia-nacional-apunta-posible-participacion_0_2008705379.html",
-    "fecha": "2026-12-10T12:14:52+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "8ac1a44551ae",
-    "fuente": "libertaddigital",
-    "titulo": "La Policía apunta a que \"una parte del Gobierno marroquí habría provocado o aprovechado\" la invasión de Ceuta",
-    "entradilla": "De las cuatro hipótesis, la \"menos inconsistente\" señala al Gobierno de Marruecos, sumido en una lucha interna por la sucesión de Mohamed VI.",
-    "url": "https://www.libertaddigital.com/espana/2026-12-10/la-policia-apunta-a-que-una-parte-del-gobierno-marroqui-habria-provocado-o-aprovechado-la-invasion-de-ceuta-7503793/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-10T12:12:36+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 3,
-   "derecha": 6
-  },
-  "vertical": null,
-  "relevancia": 14.28
- },
- {
-  "id": "71360b8ccc",
-  "articulos": [
-   {
-    "id": "87bf95078901",
-    "fuente": "elpais",
-    "titulo": "Última hora de la actualidad política, en directo | Costa acepta aplazar el debate sobre los presupuestos europeos tras la petición de Sánchez",
-    "entradilla": "Abascal ataca al PP por sus acuerdos con los socialistas en Bruselas | Los populares derogarán la ley de amnistía y la ley de memoria democrática | Ester Muñoz apuesta a que el 23 de diciembre ya estará encarrilado el acuerdo con Vox",
-    "url": "https://elpais.com/espana/2026-12-10/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "fecha": "2026-12-10T12:45:24+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "924b26f6f5dc",
-    "fuente": "elmundo",
-    "titulo": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
-    "entradilla": "El presidente del Gobierno en funciones había solicitado el aplazamiento por carta. Costa ha hablado con Feijóo y otros dirigentes europeos Leer",
-    "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
-    "fecha": "2026-12-10T13:37:35+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "59670c9a9a96",
-    "fuente": "20minutos",
-    "titulo": "Costa aplaza el Consejo Europeo de este mes tras recibir la petición de Sánchez de dejar en manos de Feijóo la votación del Presupuesto",
-    "entradilla": "El presidente español argumenta que su Gobierno no puede votar el Presupuesto de la UE por estar en funciones.",
-    "url": "https://www.20minutos.es/nacional/sanchez-pide-posponer-consejo-europeo-este-mes-enero-cuando-previsiblemente-espana-ya-tendra-un-nuevo-gobierno_7071729_0.html",
-    "fecha": "2026-12-10T13:20:14+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "e8991caa0249",
-    "fuente": "theobjective",
-    "titulo": "Sánchez queda liberado del Consejo Europeo tras aceptar Costa su aplazamiento",
-    "entradilla": "El presidente del Consejo Europeo, António Costa, decidió este jueves posponer la negociación sobre el próximo presupuesto plurianual para 2028-2034 a una nueva cumbre de líderes […]",
-    "url": "https://theobjective.com/espana/politica/2026-12-10/sanchez-consejo-europeo-costa-aplazamiento/",
-    "fecha": "2026-12-10T12:46:33+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "718c1a27a285",
-    "fuente": "larazon",
-    "titulo": "Sánchez pide aplazar a enero el Consejo Europeo para que Feijóo negocie el futuro presupuesto de la UE",
-    "entradilla": "El presidente en funciones envía una carta a António Costa en la que advierte de que la legislación española le impide adoptar decisiones que condicionen al próximo Ejecutivo",
-    "url": "https://www.larazon.es/espana/sanchez-pide-aplazar-enero-consejo-europeo-que-feijoo-negocie-futuro-presupuesto_202612106b1a9675086add055fe85c58.html",
-    "fecha": "2026-12-10T13:09:25+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "153ca113c281",
-    "fuente": "eldebate",
-    "titulo": "Sánchez pide posponer el Consejo Europeo a enero para no tener que defender la postura de Feijóo",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261210/sanchez-pide-posponer-consejo-europeo-enero-no-tener-defender-postura-feijoo_490277.html",
-    "fecha": "2026-12-10T13:14:29+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "00c377df2c88",
-    "fuente": "diariodesevilla",
-    "titulo": "Pedro Sánchez pide aplazar el Consejo Europeo hasta que España tenga un nuevo Gobierno",
-    "entradilla": "El presidente en funciones solicita por carta a António Costa trasladar la cumbre de Bruselas a la segunda quincena de enero al considerar que el Ejecutivo actual no puede adoptar decisiones que comprometan al próximo La jueza del caso David Sánchez",
-    "url": "https://www.diariodesevilla.es/espana/pedro-sanchez-pide-aplazar-consejo-europeo_0_2008706533.html",
-    "fecha": "2026-12-10T13:35:26+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "7e2859531cb0",
-    "fuente": "libertaddigital",
-    "titulo": "Sánchez pide aplazar el Consejo Europeo para que Feijóo pueda acudir como presidente en enero",
-    "entradilla": "Hasta ahora, la intención de Moncloa era que Sánchez acudiera a la cita europea de diciembre.",
-    "url": "https://www.libertaddigital.com/espana/politica/2026-12-10/sanchez-pide-aplazar-el-consejo-europeo-para-que-feijoo-pueda-acudir-como-presidente-en-enero-7503864/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-10T13:41:22+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 5
-  },
-  "vertical": null,
-  "relevancia": 12.25
- },
- {
-  "id": "245a6d44e5",
-  "articulos": [
-   {
-    "id": "b4d0d2c7bbc5",
-    "fuente": "europapress",
-    "titulo": "Vox advierte al PP sobre los acuerdos con los socialistas en Bruselas: \"Van en línea opuesta\" a la negociación",
-    "entradilla": "La cúpula de Vox se ha mostrado este jueves \"perpleja\" y \"asombrada\" por el acuerdo alcanzado por el Partido Popular Europeo (PPE) y los Socialistas y Demócratas (S&D) en la Eurocámara para renovar una gran coalición que dé \"estabilidad proeuropea\" a la segunda mitad de la legislatura, y ha avisado al PP de que ese pacto \"va en una línea diametralmente opuesta\" a los planteamientos contenidos en l",
-    "url": "https://www.europapress.es/nacional/noticia-vox-advierte-pp-acuerdos-socialistas-bruselas-van-linea-opuesta-negociacion-20261210113945.html",
-    "fecha": "2026-12-10T10:39:45+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "afd99a0a1b10",
+    "id": "9fa2ccdd82c4",
     "fuente": "lavanguardia",
-    "titulo": "Vox enfría la entrada en el gobierno y advierte contra el pacto de populares y socialistas en Bruselas",
-    "entradilla": "El PP, optimista, mantiene la puerta abierta a llegar a un acuerdo antes del 23 de diciembre",
-    "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html",
-    "fecha": "2026-12-10T10:58:49+01:00",
+    "titulo": "Tendam (Cortefiel) compra el 65% de Silbon",
+    "entradilla": "La operación, de la que no han trascendido detalles financieros, estará cerrada a finales de 2027",
+    "url": "https://www.lavanguardia.com/dinero/20261210/11705174/tendam-cortefiel-compra-65-silbon.html",
+    "fecha": "2026-12-10T17:08:10+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "b01a5a64db92",
+    "id": "f877b699ff79",
+    "fuente": "cincodias",
+    "titulo": "Tendam compra la firma de sastrería española Silbon, su primera adquisición bajo propiedad emiratí",
+    "entradilla": "El grupo dueño de las marcas Cortefiel, Springfield y Women’secret se hace con el 65% de la compañía originaria de Córdoba. Silbon conservará su marca, su sede y su equipo directivo y superará este año los 100 millones de facturación",
+    "url": "https://cincodias.elpais.com/companias/2026-12-10/tendam-compra-la-firma-de-sastreria-espanola-silbon-su-primera-adquisicion-bajo-propiedad-emirati.html",
+    "fecha": "2026-12-10T16:29:23+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "d165eac5b2ac",
     "fuente": "eldiario",
-    "titulo": "Vox critica al PP sobre los acuerdos con los socialdemócratas en Bruselas: \"Van en línea opuesta a la negociación\"",
-    "entradilla": "La cúpula del partido se muestra \"perpleja\" y \"asombrada\" por el acuerdo alcanzado por el Partido Popular Europeo y los Socialistas y Demócratas (S&D) en la Eurocámara El PP va al choque con el Gobierno en funciones por el traspaso de poderes La cúpula de Vox se ha mostrado este jueves “perpleja” y “asombrada” por el acuerdo alcanzado por el Partido Popular Europeo (PPE) y los Socialistas y Demócr",
-    "url": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html",
-    "fecha": "2026-12-10T11:49:39+00:00",
+    "titulo": "La dueña de Cortefiel y Springfield compra el 65% de la marca cordobesa Silbon",
+    "entradilla": "La operación se completará en el primer trimestre de 2027, según prevé Tendam, que destaca de Silbon su \"marca con identidad definida y una sólida trayectoria de crecimiento\" La familia real de Abu Dabi se hace con el control de Tendam, dueña de Cortefiel, Woman'Secret y Springfield El grupo Tendam , dueño de marcas como Cortefiel, Pedro del Hierro, Springfield y Women’secret, ha alcanzado un acue",
+    "url": "https://www.eldiario.es/economia/duena-cortefiel-springfield-compra-65-marca-cordobesa-silbon_1_13728271.html",
+    "fecha": "2026-12-10T16:52:02+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "6a5104bef667",
-    "fuente": "20minutos",
-    "titulo": "Vox reúne a su cúpula y reitera su voluntad de negociar con el PP con \"prudencia\" pero critica que pacten con los socialistas en la UE",
-    "entradilla": "Los de Abascal aseguran que la postura de los populares en Bruselas va en una línea \"diametralmente opuesta\" a lo que se está negociando para la formación de gobierno en España.",
-    "url": "https://www.20minutos.es/nacional/vox-reune-su-cupula-reitera-su-voluntad-negociar-con-pp-con-prudencia-pero-critica-que-pacten-con-los-socialistas-ue_7071654_0.html",
-    "fecha": "2026-12-10T13:25:03+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "602a33ff6862",
+    "id": "27fc9b60578a",
     "fuente": "elespanol",
-    "titulo": "Primera colisión de Vox con el PP en plena negociación del Gobierno por el pacto entre populares y socialistas en la UE",
-    "entradilla": "La dirección de Abascal muestra su \"perplejidad y asombro\" por el acuerdo de Bruselas, pero mantiene la mesa con Feijóo en un marco de \"prudencia\". Más información: El PP cree que el regreso de Vox al Día de la Constitución tras 4 años facilita su negociación: \"Es una vuelta a la normalidad\"",
-    "url": "https://www.elespanol.com/espana/politica/20261210/primera-colision-vox-pp-plena-negociacion-gobierno-pacto-populares-socialistas-ue/1003744489372_0.html",
-    "fecha": "2026-12-10T13:04:08+01:00",
+    "titulo": "Tendam compra el 65% de la firma de moda andaluza Silbon",
+    "entradilla": "La empresa cuenta con 160 puntos de venta a nivel nacional e internacional. Más información: Tendam remodela su consejo para dar entrada a los cuatro representantes de Multiply Group",
+    "url": "https://www.elespanol.com/invertia/empresas/distribucion/20261210/tendam-compra-firma-moda-andaluza-silbon/1003744489732_0.html",
+    "fecha": "2026-12-10T16:48:43+01:00",
     "medio": "El Español",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "baa0c95ce0c0",
-    "fuente": "eldebate",
-    "titulo": "Abascal reúne a la plana mayor de Vox en plenas conversaciones con el PP y avisa de que los acuerdos de Bruselas van en una línea «opuesta»",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261210/abascal-reune-plana-mayor-vox-plenas-conversaciones-pp-avisa-acuerdos-bruselas-linea-opuesta_490205.html",
-    "fecha": "2026-12-10T11:49:54+01:00",
-    "medio": "El Debate",
+    "id": "963f01726afc",
+    "fuente": "theobjective",
+    "titulo": "El dueño de Cortefiel y Springfield adquiere el 65% de la firma de moda andaluza Silbon",
+    "entradilla": "Tendam Brands, que cuenta con marcas de moda como Women’secret, Cortefiel y Pedro del Hierro, entre otras, ha alcanzado un acuerdo con los accionistas de la […]",
+    "url": "https://theobjective.com/lifestyle/moda/2026-12-10/tendam-adquiere-silbon/",
+    "fecha": "2026-12-10T17:09:46+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "d7968c259da0",
+    "fuente": "larazon",
+    "titulo": "Tendam (Cortefiel y Spingfield) compra el 65% de Silbon",
+    "entradilla": "La firma cordobesa mantendrá su identidad de marca e independencia operativa, así como su equipo directivo, sede y centro logístico",
+    "url": "https://www.larazon.es/economia/tendam-cortefiel-compra-el-65-de-silbon_202612106b1ad14b086add055fe88c2f.html",
+    "fecha": "2026-12-10T17:30:04+01:00",
+    "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 3,
-   "derecha": 2
-  },
-  "vertical": null,
-  "relevancia": 10.37
- },
- {
-  "id": "d767fb6c90",
-  "articulos": [
-   {
-    "id": "44f4c702672a",
-    "fuente": "elpais",
-    "titulo": "Supersubmarina regresa solo para un concierto",
-    "entradilla": "El grupo andaluz anuncia un recital el 2 de marzo de 2027 en Movistar Arena en el que estarán acompañados de Viva Suecia, Lori Meyers, Arde Bogotá o Dani Martín",
-    "url": "https://elpais.com/cultura/2026-12-10/supersubmarina-regresa-para-un-unico-concierto.html",
-    "fecha": "2026-12-10T10:28:45+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
    },
    {
-    "id": "a970c9dab5b6",
-    "fuente": "eldiario",
-    "titulo": "Supersubmarina regresa para un único concierto tras el accidente que frenó su carrera: “Será un homenaje a nuestras canciones”",
-    "entradilla": "La banda ha presentado 'El despertar de los bichos', una cita que tendrá lugar en el Movistar Arena de Madrid el 2 de marzo y en la que participarán muchos artistas de la industria musical Paris Paloma y la importancia de la música en tiempos en los que “los jóvenes caen en las trampas de la machosfera” Supersubmarina vuelve a los escenarios. Lo hará el próximo 2 de marzo en el Movistar Arena con ",
-    "url": "https://www.eldiario.es/cultura/musica/supersubmarina-regresa-concierto-unico-accidente-sera-homenaje-canciones-banda_1_13725985.html",
-    "fecha": "2026-12-10T10:43:59+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "06592f78c217",
-    "fuente": "elmundo",
-    "titulo": "Supersubmarina vuelve a los escenarios, 10 años después del accidente que frenó su carrera, con un concierto el 2 de marzo en Madrid",
-    "entradilla": "Supersubmarina están de vuelta con un disco de versiones de Arde Bogotá, Vetusta Morla, Zahara, Dani Martín, Love of Lesbian y Rozalén, entre otros, y con un concierto el 2 de marzo en el Movistar Arena de Madrid con grupos invitados Leer",
-    "url": "https://www.elmundo.es/cultura/musica/2026/12/10/6b1a7fd0fdddff621b8b458c.html",
-    "fecha": "2026-12-10T11:46:16+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "ed4906f3f3bf",
-    "fuente": "elcorreo",
-    "titulo": "Supersubmarina vuelve a los escenarios para un único concierto diez años después de su terrible accidente",
-    "entradilla": "",
-    "url": "https://www.elcorreo.com/gente-estilo/supersubmarina-vuelve-escenarios-unico-concierto-20261210115630-nt.html",
-    "fecha": "2026-12-10T12:57:06+01:00",
-    "medio": "El Correo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "0a753154e82a",
-    "fuente": "20minutos",
-    "titulo": "Supersubmarina vuelve a los escenarios diez años después de su accidente con un concierto el próximo año",
-    "entradilla": "Será el 2 de marzo, en el Movistar Arena de Madrid, con gran parte de los amigos que han participado en el disco, 'De las canciones infinitas. Un disco homenaje colectivo'.",
-    "url": "https://www.20minutos.es/musica/supersubmarina-vuelve-los-escenarios-diez-anos-despues-su-accidente-con-un-concierto-2027-va-ser-una-locura_7071682_0.html",
-    "fecha": "2026-12-10T12:22:32+01:00",
-    "medio": "20minutos",
+    "id": "7ab7ca04a5e5",
+    "fuente": "diariodesevilla",
+    "titulo": "Tendam acuerda la compra del 65% de la firma de moda cordobesa Silbon",
+    "entradilla": "La compañía andaluza mantendrá su independencia operativa, su equipo directivo y su sede y centro logístico en Córdoba tras una operación que se prevé cerrar en el primer trimestre de 2027 Silbon acelera su internacionalización con 18 nuevos puntos d",
+    "url": "https://www.elconciso.es/empresas/tendam-silbon-acuerda-compra-moda_0_2008708085.html",
+    "fecha": "2026-12-10T17:01:26+01:00",
+    "medio": "Diario de Sevilla",
     "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "457df5b3580e",
-    "fuente": "as",
-    "titulo": "Supersubmarina volverá a los escenarios el 2 de marzo en Madrid, diez años después de su accidente",
-    "entradilla": "La banda ofrecerá un único concierto en el Movistar Arena junto con artistas como Viva Suecia, Dani Martín, Zahara, Lori Meyers o Arde Bogotá.",
-    "url": "https://as.com/tikitakas/musica/supersubmarina-volvera-a-los-escenarios-el-2-de-marzo-en-madrid-diez-anos-despues-de-su-accidente-f202612-n/",
-    "fecha": "2026-12-10T12:36:48+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
     "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 2,
-   "centro": 2,
-   "derecha": 2
+   "centro": 3,
+   "derecha": 3
   },
   "vertical": null,
-  "relevancia": 10.37
+  "relevancia": 12.38
  },
  {
-  "id": "5f85470d18",
+  "id": "4ff38a9ff0",
   "articulos": [
    {
-    "id": "88e944bb136e",
+    "id": "f25133a4d109",
+    "fuente": "elpais",
+    "titulo": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+    "entradilla": "El exjefe del Estado Mayor supera el voto de confianza en el Parlamento y gobernará en minoría",
+    "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+    "fecha": "2026-12-10T20:17:22+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "5cc11f67b1a8",
     "fuente": "lavanguardia",
-    "titulo": "El PP mantiene su compromiso de derogar la ley de Amnistía y la ley de Memoria Democrática",
-    "entradilla": "La anulación de la medida de gracia tampoco tendrá efectos porque ya ha sido aplicado a los responsables del proceso independentista",
-    "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html",
-    "fecha": "2026-12-10T12:19:21+01:00",
+    "titulo": "Gadi Eisenkot, el general que aspira a destronar a Netanyahu",
+    "entradilla": "El parlamento israelí vota este jueves la investidura del líder del bloque de la oposición, el exjefe del Ejército israelí como primer ministro de Israel",
+    "url": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html",
+    "fecha": "2026-12-10T12:48:51+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "8eaa88250a9a",
+    "id": "8418d2b055f3",
     "fuente": "elmundo",
-    "titulo": "El PP se reafirma en derogar las leyes de Amnistía y Memoria Democrática y en \"cambiar\" la 'ley de nietos'",
-    "entradilla": "Ester Muñoz asegura que son cuestiones \"morales\" y que \"hay que cambiar\" la normativa de voto de los nacionalizados Leer",
-    "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9011fdddffe94d8b4588.html",
-    "fecha": "2026-12-10T12:42:12+01:00",
+    "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
+    "entradilla": "El líder centrista promete que Israel impedirá que Irán desarrolle armas nucleares, que completará el desarme de Hamas y sanará las fracturas de la sociedad tras esta última etapa de Netanyahu Leer",
+    "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+    "fecha": "2026-12-10T21:18:30+01:00",
     "medio": "El Mundo",
     "linea": "centro-derecha",
     "nota": 7
    },
    {
-    "id": "b1ed865ca06f",
-    "fuente": "abc",
-    "titulo": "El PP derogará la Ley de Amnistía y la Ley de Memoria Democrática",
-    "entradilla": "La portavoz del Partido Popular en el Congreso, Ester Muñoz, ha anunciado este jueves que su partido derogará la Ley de Amnistía y la Ley de Memoria Democrática una vez forme Gobierno con Vox. «Los españoles no teníamos que pedir perdón a los golpistas, que es lo que significa la amnistía», ha afirmado. Una supresión, sin embargo, que no revertiría las resoluciones judiciales ni el borrado penal d",
-    "url": "https://www.abc.es/espana/pp-derogara-ley-amnistia-ley-memoria-democratica-20261210113521-nt.html",
-    "fecha": "2026-12-10T13:28:52+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "f65675e890c6",
+    "id": "706037b083a2",
     "fuente": "heraldo",
-    "titulo": "El PP derogará la Ley de Memoria Democrática y estudia cambios en el voto exterior",
-    "entradilla": "La portavoz popular ha señalado que su partido está estudiando fórmulas para cambiar el voto de los expatriados: \"El PSOE estos años ha estado haciendo ingeniería social\".",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/pp-derogara-ley-memoria-democratica-estudia-cambios-voto-exterior-2075968.html",
-    "fecha": "2026-12-10T11:19:18+01:00",
+    "titulo": "Trump cree que Eisenkot \"hará un gran trabajo\" como nuevo primer ministro de Israel",
+    "entradilla": "Trump cree que Gadi Eisenkot hará un gran trabajo como primer ministro de Israel si logra la investidura en el Parlamento, con 54 diputados de apoyo.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/10/trump-cree-que-eisenkot-hara-un-gran-trabajo-como-nuevo-primer-ministro-israel-2076103.html",
+    "fecha": "2026-12-10T17:16:22+01:00",
     "medio": "Heraldo de Aragón",
     "linea": "centro",
     "nota": 7
    },
    {
-    "id": "bef78e19d693",
+    "id": "718bb6decb7f",
+    "fuente": "20minutos",
+    "titulo": "Trump da por amortizado a Netanyahu y dice que Eisenkot \"hará un buen trabajo\" si es investido primer ministro de Israel",
+    "entradilla": "El presidente estadounidense considera que el líder israelí será \"excelente\".",
+    "url": "https://www.20minutos.es/internacional/trump-da-por-amortizado-netanyahu-dice-que-eisenkot-hara-un-buen-trabajo-si-es-investido-primer-ministro-israel_7071883_0.html",
+    "fecha": "2026-12-10T17:26:37+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "4bcc0ee26598",
+    "fuente": "elespanol",
+    "titulo": "Eisenkot destrona a Netanyahu: jura como primer ministro de Israel al conseguir el aval de los árabes y los ultraortodoxos",
+    "entradilla": "Hijo de inmigrantes marroquíes, Eisenkot se convierte en el primer jefe de Gobierno de origen mizrají desde la fundación del Estado judío. El exjefe del Estado Mayor del Ejército encabezará un Ejecutivo en minoría que dependerá del respaldo parlamentario de las dos listas árabes. Más información: Contener a Irán, paz para Gaza y reclutar a los ultraortodoxos: el equilibrio de Eisenkot para impedir",
+    "url": "https://www.elespanol.com/mundo/oriente-proximo/20261210/eisenkot-destrona-netanyahu-jura-primer-ministro-israel-conseguir-aval-arabes-ultraortodoxos/1003744489894_0.html",
+    "fecha": "2026-12-10T21:14:12+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "32d130e0be46",
     "fuente": "larazon",
-    "titulo": "El PSOE activa el «frente» contra Feijóo por la derogación de la amnistía y la Memoria Democrática: «No permitiremos retrocesos»",
-    "entradilla": "Ferraz advierte de que la reconciliación en Cataluña y los derechos de las víctimas del franquismo no pueden convertirse en «moneda de cambio» de las negociaciones entre PP y Vox para formar gobierno",
-    "url": "https://www.larazon.es/espana/psoe-activa-frente-feijoo-derogacion-amnistia-memoria-democratica-permitiremos-retrocesos_202612106b1a941d9b69b52b4e3d5e92.html",
-    "fecha": "2026-12-10T12:59:25+01:00",
+    "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
+    "entradilla": "Aboga por la creación de una comisión estatal de investigación sobre el ataque del 7 de octubre, el establecimiento del servicio militar o nacional para todos los ciudadanos, incluidos los sectores ultraortodoxos, y la población árabe y una nueva doctrina de defensa",
+    "url": "https://www.larazon.es/internacional/quien-gadi-eisenkot-nuevo-primer-ministro-israel_202612106b1b097cecb81f0eaee8a687.html",
+    "fecha": "2026-12-10T21:20:12+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 3,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 11.37
+ },
+ {
+  "id": "b58fcd51fb",
+  "articulos": [
+   {
+    "id": "c425275b0d2f",
+    "fuente": "lavanguardia",
+    "titulo": "La Junta Electoral lleva a Ester Muñoz a la Fiscalía por enseñar su voto al PP el 29-N",
+    "entradilla": "Frente Amplio denunció a la portavoz popular por publicar un mensaje en X en el que mostraba su papeleta y aseguraba : “Por fin. 29 de noviembre. Hoy empieza todo”",
+    "url": "https://www.lavanguardia.com/politica/20261210/11705164/junta-electoral-lleva-ester-munoz-fiscalia-ensenar-voto-pp-29-n.html",
+    "fecha": "2026-12-10T17:17:44+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "6c04bbbd1356",
+    "fuente": "eldiario",
+    "titulo": "La Junta Electoral acuerda llevar a Ester Muñoz a la Fiscalía para que determine si difundió propaganda electoral el 29N",
+    "entradilla": "Los populares anuncian que recurrirán la decisión, para lo cual tienen un plazo de 24 horas. Difundir propaganda electoral fuera de la campaña está castigado con penas de prisión de tres meses a un año o con multas de seis meses a dos años El PP va al choque con el Gobierno en funciones por el traspaso de poderes El Ministerio Fiscal deberá determinar si, a su juicio, la portavoz del PP en el Cong",
+    "url": "https://www.eldiario.es/castilla-y-leon/junta-electoral-acuerda-llevar-ester-munoz-fiscalia-determine-si-difundio-propaganda-electoral-29n_1_13727543.html",
+    "fecha": "2026-12-10T14:11:00+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "c6b5fb10fbc6",
+    "fuente": "elconfidencial",
+    "titulo": "La Junta Electoral lleva a Ester Muñoz a la Fiscalía por posible delito electoral al exhibir su voto al PP el 29-N",
+    "entradilla": "La resolución señala que la publicación podría vulnerar la ley al mostrar la papeleta y lanzar un mensaje político con los colegios abiertos",
+    "url": "https://www.elconfidencial.com/espana/2026-12-10/junta-electoral-denuncia-ester-munoz-1tps_4481537/",
+    "fecha": "2026-12-10T14:54:00+01:00",
+    "medio": "El Confidencial",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "cbf3f5c6edc0",
+    "fuente": "heraldo",
+    "titulo": "La Junta Electoral de León traslada a la Fiscalía el caso de Ester Muñoz por exhibir su voto",
+    "entradilla": "La Junta Electoral de León traslada a la Fiscalía la denuncia contra Ester Muñoz por posible delito electoral al mostrar su voto al PP el 29N en X.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/junta-electoral-leon-traslada-fiscalia-caso-ester-munoz-por-exhibir-su-voto-pp-2076117.html",
+    "fecha": "2026-12-10T17:37:42+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "b5005fcb8fd3",
+    "fuente": "eldebate",
+    "titulo": "La Junta Electoral lleva a Ester Muñoz a la Fiscalía por posible delito electoral al exhibir su voto al PP",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/espana/castilla-y-leon/20261210/junta-electoral-lleva-ester-munoz-fiscalia-posible-delito-electoral-exhibir-voto-pp_490328.html",
+    "fecha": "2026-12-10T15:11:09+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "bd359b8a0b5a",
+    "fuente": "mundodeportivo",
+    "titulo": "La Junta Electoral traslada a la Fiscalía un posible delito electoral de Ester Muñoz",
+    "entradilla": "La Junta Electoral de León trasladará a la Fiscalía las actuaciones relativas a la denuncia presentada por Frente Amplio contra la portavoz del Partido Popular en el Congreso y candidata por esta circunscripción, Ester Muñoz, para que determine si pudo incurrir en un delito electoral al difundir supuesta propaganda en la red social X durante la jornada de votación del pasado 29 de noviembre.",
+    "url": "https://www.mundodeportivo.com/actualidad/20261210/1004261544/ester-munoz-punto-mira-junta-electoral-traslada-fiscalia-determine-pudo-incurrir-delito-electoral-dct.html",
+    "fecha": "2026-12-10T20:04:16+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "3c257a3085c8",
+    "fuente": "libertaddigital",
+    "titulo": "La Junta Electoral lleva a Ester Muñoz a la Fiscalía por publicar una foto con su papeleta del PP el 29N",
+    "entradilla": "La Junta Electoral aprecia indicios de delito electoral en la publicación de Muñoz y traslada el caso a la Fiscalía.",
+    "url": "https://www.libertaddigital.com/espana/politica/2026-12-10/la-junta-electoral-lleva-a-ester-munoz-a-la-fiscalia-tras-publicar-una-foto-con-su-papeleta-del-pp-el-29n-7503954/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-10T15:46:39+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 4,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 11.31
+ },
+ {
+  "id": "c0ccbca3ce",
+  "articulos": [
+   {
+    "id": "f7927410b1e2",
+    "fuente": "europapress",
+    "titulo": "Dani Alves celebra que se haya \"hecho justicia\" y afirma que el proceso judicial ha sido muy duro",
+    "entradilla": "El exfutbolista Dani Alves celebra la sentencia firme del Tribunal Supremo que confirma por unanimidad su absolución del delito de agresión sexual del que fue acusado y asegura que se \"hecho justicia\" con una resolución que pone fin a un procedimiento judicial que a nivel personal y profesional, añade, ha sido muy duro.",
+    "url": "https://www.europapress.es/catalunya/noticia-dani-alves-celebra-haya-hecho-justicia-afirma-proceso-judicial-sido-muy-duro-20261210145343.html",
+    "fecha": "2026-12-10T13:53:43+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "63667aa083e1",
+    "fuente": "elcorreo",
+    "titulo": "Dani Alves celebra su absolución: «Ha sido muy duro»",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/deportes/futbol/comunicado-urgente-dani-alves-tras-absolucion-duro-20261210154400-nt.html",
+    "fecha": "2026-12-10T20:07:41+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "60b2703facee",
+    "fuente": "heraldo",
+    "titulo": "Alves celebra que se haya hecho \"justicia\" y se ponga fin a un proceso judicial \"muy duro\"",
+    "entradilla": "El Tribunal Supremo confirma la absolución del exjugador del Fútbol Club Barcelona tras ser condenado inicialmente por una agresión sexual en 2022 a una joven en una discoteca de la Ciudad Condal.",
+    "url": "https://www.heraldo.es/noticias/deportes/2026/12/10/alves-celebra-que-se-haya-hecho-justicia-se-ponga-fin-un-proceso-judicial-muy-duro-dani-alves-2076077.html",
+    "fecha": "2026-12-10T15:45:13+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "783de9ec3039",
+    "fuente": "elespanol",
+    "titulo": "Dani Alves celebra \"que se haya hecho justicia\" y recuerda que la presunción de inocencia \"es un pilar fundamental del Estado\"",
+    "entradilla": "El exjugador del FC Barcelona fue absuelto por el Tribunal Supremo del delito de agresión sexual y se manifestó en un comunicado escrito junto a su abogada. Más información: Dani Alves, absuelto en firme de la agresión sexual por la que fue encarcelado: el Supremo confirma el fallo exculpatorio",
+    "url": "https://www.elespanol.com/deportes/futbol/20261210/dani-alves-celebra-hecho-justicia-recuerda-presuncion-inocencia-pilar-fundamental/1003744489981_0.html",
+    "fecha": "2026-12-10T18:06:30+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "9562324b5fd9",
+    "fuente": "larazon",
+    "titulo": "Dani Alves rompe su silencio tras la absolución: «Ha sido muy duro»",
+    "entradilla": "El exfutbolista celebra que «se haya hecho justicia» después de que el Tribunal Supremo confirmara su absolución por falta de pruebas y reivindica la presunción de inocencia",
+    "url": "https://www.larazon.es/deportes/futbol/dani-alves-rompe-silencio-absolucion-sido-muy-duro_202612106b1adcf5ecb81f0eaee88bd7.html",
+    "fecha": "2026-12-10T18:10:13+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "a043f122bb94",
-    "fuente": "eldebate",
-    "titulo": "El PP promete derogar la ley de amnistía y la ley de memoria democrática",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261210/pp-asegura-cerrara-pacto-vox-antes-23-diciembre_490132.html",
-    "fecha": "2026-12-10T10:22:43+01:00",
-    "medio": "El Debate",
+    "id": "2344d19b18ad",
+    "fuente": "marca",
+    "titulo": "Vicky Rosell, magistrada: \"La absolución de Dani Alves es peligrosísima y desoladora\"",
+    "entradilla": "Rosell advierte de que el revés judicial es muy grave tras la sentencia definitiva del Tribunal Supremo",
+    "url": "https://www.marca.com/tiramillas/sucesos/2026/12/10/vicky-rosell-magistrada-ex-delegada-gobierno-violencia-genero-absolucion-dani-alves-peligrosisima-desoladora.html",
+    "fecha": "2026-12-10T14:12:45+01:00",
+    "medio": "Marca",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "ff82b7d1352a",
+    "fuente": "mundodeportivo",
+    "titulo": "Comunicado de última hora de Dani Alves: \"Celebrando que se haya hecho justicia\"",
+    "entradilla": "Dani Alves ha roto su silencio después de que el Tribunal Supremo confirmara definitivamente su absolución del delito de agresión sexual por el que fue condenado en primera instancia. El exfutbolista brasileño ha publicado un comunicado oficial en su cuenta de X este jueves 10 de diciembre, acompañado de un mensaje firmado junto a su abogada, Inés Guardiola.",
+    "url": "https://www.mundodeportivo.com/actualidad/20261210/1004261428/comunicado-ultima-hora-dani-alves-celebrando-haya-hecho-justicia-dct.html",
+    "fecha": "2026-12-10T14:48:04+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "f63d59c926d5",
+    "fuente": "diariodesevilla",
+    "titulo": "Joana Sanz y su “todo pasa” tras la absolución judicial de Dani Alves",
+    "entradilla": "La modelo ha compartido una fotografía del exfutbolista junto a su hija para mostrarle su apoyo públicamente después de conocerse la decisión del Tribunal Supremo Joana Sanz prepara una nueva etapa en Tenerife y vende la ropa de Dani Alves La soledad",
+    "url": "https://www.diariodesevilla.es/gente/joana-sanz-pasa-absolucion-judicial_0_2008697026.html",
+    "fecha": "2026-12-09T19:37:48+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 5,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 10.8
+ },
+ {
+  "id": "a7978ddf3e",
+  "articulos": [
+   {
+    "id": "00721023060d",
+    "fuente": "elmundo",
+    "titulo": "Guille Ponce detiene a Senegal y mete a España en la final del Mundial",
+    "entradilla": "El guardameta volvió a ser clave en la tanda de penaltis (4-2) tras un encuentro en el que los de Cubillo fueron superiores pero el gol no llegó (0-0) Leer",
+    "url": "https://www.elmundo.es/deportes/futbol/2026/12/10/6b1ac10cfc6c8319438b45cd.html",
+    "fecha": "2026-12-10T16:28:04+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "2ffb75de0cac",
+    "fuente": "20minutos",
+    "titulo": "España, a la final del Mundial sub-17 tras vencer a Senegal",
+    "entradilla": "El combinado español jugará la final el próximo 13 de diciembre en el estadio Ahmad bin Ali ante Italia, que superó a Francia.",
+    "url": "https://www.20minutos.es/deportes/futbol/espana-senegal-directo-ultima-hora-las-semifinales-mundial-sub-17_7071737_6.html",
+    "fecha": "2026-12-10T13:35:02+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "ca1577482ca3",
+    "fuente": "elespanol",
+    "titulo": "Marruecos desafía a España: quiere el centro audiovisual del Mundial 2030 en Casablanca, otra baza para llevarse la final",
+    "entradilla": "El país vecino presume de la impresión dada a los inspectores de la FIFA durante la visita a las instalaciones que esperan que albergue el IBC. Más información: La FIFA espanta a las ciudades españolas y Marruecos gana terreno: Valencia y una Vigo dividida intentan tapar el hueco",
+    "url": "https://www.elespanol.com/deportes/futbol/20261210/marruecos-desafia-espana-quiere-centro-audiovisual-mundial-casablanca-baza-llevarse-final/1003744488205_0.html",
+    "fecha": "2026-12-10T09:34:20+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "0605f6bd103e",
+    "fuente": "theobjective",
+    "titulo": "España alcanza la final del Mundial sub-17 tras ganar a Senegal en los penaltis",
+    "entradilla": "La selección española masculina Sub-17 intentará este domingo por quinta ocasión en su historia ser campeona del mundo después de clasificarse para la final del Mundial […]",
+    "url": "https://theobjective.com/deportes/futbol/2026-12-10/sub-17-espanola-final-mundial-derrotar-senegal-penaltis/",
+    "fecha": "2026-12-10T16:41:24+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "18156f427cc4",
+    "fuente": "larazon",
+    "titulo": "España, en la final del Mundial sub '17",
+    "entradilla": "Derrotó a Senegal en los penaltis (0-0) y el domingo disputará la final del único título que le falta en el universo masculino",
+    "url": "https://www.larazon.es/deportes/futbol/espana-final-mundial-sub-17_202612106b1ac5b79b69b52b4e3d8899.html",
+    "fecha": "2026-12-10T16:31:18+01:00",
+    "medio": "La Razón",
     "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "1ee4a0c62ff5",
+    "fuente": "mundodeportivo",
+    "titulo": "España se cuela en la final tras batir a Senegal en la tanda de penaltis",
+    "entradilla": "El fútbol español está de moda. No hay nadie que esté logrando la gesta de España, que se volvió a colar en otra final, esta vez la del Mundial Sub-17 por sexta vez, por lo que perseguirá su primer título. Lo hizo tras un duelo controlado pero sin goles ante Senegal (0-0), a la que tumbó en la tanda de penaltis como a Argentina (4-2), en la que estuvo impoluta y Ponce detuvo uno y el otro Albis lo",
+    "url": "https://www.mundodeportivo.com/futbol/20261210/1004261466/espana-cuela-final-batir-senegal-tanda-penaltis.html",
+    "fecha": "2026-12-10T16:29:00+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
     "nota": 6
    }
   ],
@@ -597,365 +774,365 @@
    "derecha": 4
   },
   "vertical": null,
-  "relevancia": 8.87
+  "relevancia": 8.73
  },
  {
-  "id": "6be2409aa2",
+  "id": "9da56d659b",
   "articulos": [
    {
-    "id": "beb95fddbd54",
-    "fuente": "elpais",
-    "titulo": "La justicia aplica la amnistía a Jové y Salvadó y cierra las causas contra los líderes del ‘procés’",
-    "entradilla": "El TSJC archiva la causa contra los dos dirigentes de ERC después de que el tribunal europeo rechazase las cuestiones prejudiciales solicitadas por el alto tribunal",
-    "url": "https://elpais.com/espana/catalunya/2026-12-10/el-tribunal-aplica-la-amnistia-a-jove-y-salvado-y-cierra-las-causas-contra-los-lideres-del-proces.html",
-    "fecha": "2026-12-10T12:13:52+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
+    "id": "45ef747b4ffa",
+    "fuente": "heraldo",
+    "titulo": "Dean Huijsen, olvidado por el autobús del Real Madrid tras el partido contra el Arsenal",
+    "entradilla": "El central vivió un momento viral tras el 2-4 al Arsenal en el Emirates Stadium de Champions League, aunque tenía previsto quedarse en Londres.",
+    "url": "https://www.heraldo.es/noticias/deportes/2026/12/10/dean-huijsen-olvidado-autobus-real-madrid-tras-partido-arsenal-2076067.html",
+    "fecha": "2026-12-10T16:04:51+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
    },
    {
-    "id": "c4adfe868d51",
+    "id": "a1dd349f0950",
+    "fuente": "eldebate",
+    "titulo": "El motivo por el que el autobús del Real Madrid se marchó sin Huijsen tras el partido frente al Arsenal",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/deportes/futbol/champions-league/20261210/despiste-huijsen-partido-frente-arsenal-le-hizo-olvidado-autobus-madrid_490287.html",
+    "fecha": "2026-12-10T14:01:34+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "2e78ddf927ae",
+    "fuente": "marca",
+    "titulo": "Siete partidos sin ser titular, siete victorias del Real Madrid",
+    "entradilla": "",
+    "url": "https://www.marca.com/futbol/real-madrid/2026/12/10/siete-partidos-titular-siete-victorias-real-madr-video.html",
+    "fecha": "2026-12-10T11:19:10+01:00",
+    "medio": "Marca",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "23641da3701c",
+    "fuente": "as",
+    "titulo": "Imágenes que no quizás no viste de la victoria del Real Madrid ante el Arsenal",
+    "entradilla": "Desde la entrega de un premio a Declan Rice antes del encuentro hasta la celebración final de Kylian Mbappé, repasamos algunas de las escenas más curiosas, inéditas y llamativas que dejó el triunfo del Real Madrid en el Emirates Stadium.",
+    "url": "https://as.com/futbol/fotorrelato/imagenes-que-no-quizas-no-viste-de-la-victoria-del-real-madrid-ante-el-arsenal-f202612-f/",
+    "fecha": "2026-12-10T10:39:00+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "ae86ffdb6272",
+    "fuente": "diariodesevilla",
+    "titulo": "Las mejores fotos del Arsenal-Real Madrid",
+    "entradilla": "Un Real Madrid de museo en la Champions conquista el Emirates Stadium (2-4)",
+    "url": "https://www.diariodesevilla.es/deportes/mejores-fotos-arsenal-real-madrid_3_2008704320.html",
+    "fecha": "2026-12-10T09:19:05+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "552e9a60cf58",
+    "fuente": "libertaddigital",
+    "titulo": "¿Por qué Huijsen no viajó con el resto del equipo tras el partido ante el Arsenal?",
+    "entradilla": "Las imágenes del defensa solo en el aparcamiento del Emirates cuando el autobús del Real Madrid ya se había marchado han provocado varias opiniones.",
+    "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-10/por-que-huijsen-no-viajo-con-el-resto-del-equipo-tras-el-partido-ante-el-arsenal-7503994/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-10T16:27:41+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 4,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 8.7
+ },
+ {
+  "id": "bc89fa6544",
+  "articulos": [
+   {
+    "id": "91c90ca54220",
     "fuente": "lavanguardia",
-    "titulo": "El TSJC aplica la amnistía a Jové y Salvadó tras el aval de la justicia europea",
-    "entradilla": "La Sala Civil y Penal da carpetazo definitivo a la causa contra los dos diputados de ERC, acusados de malversación por la organización del referéndum del 1-O",
-    "url": "https://www.lavanguardia.com/politica/20261210/11704981/tsjc-aplica-amnistia-organizadores-1-aval-justicia-europea.html",
-    "fecha": "2026-12-10T12:58:10+01:00",
+    "titulo": "Ayuso afea la actitud “desleal” e “inapropiada” de Vox en plenas negociaciones de Gobierno",
+    "entradilla": "Pérez Moñino exige aplicar la prioridad nacional en la región y la presidenta emplaza al partido de Abascal a demostrar “si es tan fácil hacer algo contra el sentido común o contra la Constitución”",
+    "url": "https://www.lavanguardia.com/politica/20261210/11704955/ayuso-afea-actitud-desleal-e-inapropiada-vox-plenas-negociaciones-gobierno.html",
+    "fecha": "2026-12-10T12:42:14+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "f95aa5c5f3ba",
+    "id": "e726416ace6f",
     "fuente": "eldiario",
-    "titulo": "El TSJ catalán amnistía a los últimos encausados del procés, los excargos de ERC Jové y Salvadó",
-    "entradilla": "El alto tribunal catalán archiva la causa después de que el Tribunal de Justicia de la Unión Europea rechazara sus cuestiones prejudiciales Revés del TJUE a los jueces que se resistían a amnistiar a los excargos de ERC Jové y Salvadó Fin a más de dos años de resistencia judicial a la amnistía. El Tribunal Superior de Justicia de Catalunya ha archivado la causa abierta por los preparativos del 1-O ",
-    "url": "https://www.eldiario.es/catalunya/tsj-catalan-amnistia-ultimos-encausados-proces-excargos-erc-jove-salvado_1_13726978.html",
-    "fecha": "2026-12-10T11:48:53+00:00",
+    "titulo": "El choque entre Vox y Ayuso mientras ambos partidos negocian el Gobierno: \"Su actitud es desleal e inadecuada\"",
+    "entradilla": "La portavoz del partido de extrema derecha en la Asamblea de Madrid ha vuelto a recuperar su tono bronco contra la presidenta autonómica para volver a hablar de \"prioridad nacional\", mientras Ayuso le recuerda las conversaciones de PP y Vox Ayuso dice que “hay que saber marchar a tiempo” pese a incumplir su promesa de limitar su mandato a dos legislaturas El pacto de no agresión firmado entre PP y",
+    "url": "https://www.eldiario.es/madrid/choque-vox-ayuso-partidos-negocian-gobierno-actitud-desleal-e-inadecuada_1_13726169.html",
+    "fecha": "2026-12-10T10:15:10+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "bd32571b7c27",
-    "fuente": "elmundo",
-    "titulo": "El TSJ catalán amnistía a Jové y Salvadó (ERC), los 'cerebros del procés'",
-    "entradilla": "Aplica el olvido penal a los dos dirigentes independentistas pendientes de juicio por el 1-O Leer",
-    "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1a92e4e9cf4ac23e8b4588.html",
-    "fecha": "2026-12-10T13:05:43+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   }
-  ],
-  "cobertura": {
-   "izquierda": 2,
-   "centro": 1,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 8.5
- },
- {
-  "id": "e506d77459",
-  "articulos": [
-   {
-    "id": "c17bd7766b4d",
-    "fuente": "lavanguardia",
-    "titulo": "Tres detenidos por el joven que murió en Madrid Río con 30 puñaladas",
-    "entradilla": "Tras una larga investigación desde enero, se ha procedido a las detenciones",
-    "url": "https://www.lavanguardia.com/local/madrid/20261210/11704726/tres-detenidos-joven-murio-madrid-rio-30-punaladas.html",
-    "fecha": "2026-12-10T08:58:31+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "d87dcd8c6802",
-    "fuente": "abc",
-    "titulo": "Detenidos tres miembros de la Mara 18 por matar a Armando, el hondureño degollado en Madrid Río",
-    "entradilla": "La Policía Nacional ha detenido a tres hombres por el asesinato a puñaladas de José Armando S. M. , el joven hondureño de 21 años cuyo cadáver fue localizado el pasado 26 de enero en la zona de Madrid Río donde antes se levantaba el estadio Vicente Calderón, en la margen del distrito de Arganzuela. Los arrestados, que eran amigos de la víctima y pertenecían a la banda juvenil violenta Mara 18, han",
-    "url": "https://www.abc.es/espana/madrid/detenidos-tres-miembros-mara-matar-armando-hondureno-20261210111544-nt.html",
-    "fecha": "2026-12-10T11:15:44+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "4b7ca653bc24",
-    "fuente": "heraldo",
-    "titulo": "Detenidos tres miembros de 'Mara 18' por la muerte de un joven en Madrid Río el pasado enero",
-    "entradilla": "Los investigadores concluyeron que los autores se encontraban entre su círculo de amigos, integrantes de este grupo juvenil violento.",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/detenidos-tres-miembros-mara-18-por-muerte-un-joven-madrid-rio-pasado-enero-2075935.html",
-    "fecha": "2026-12-10T09:23:47+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "0dafdcf12872",
-    "fuente": "larazon",
-    "titulo": "Tres detenidos por supuestamente apuñalar más de treinta veces a un joven en Madrid Río",
-    "entradilla": "Los investigadores de la Policía concluyeron que los autores se encontraban entre su círculo de amigos",
-    "url": "https://www.larazon.es/madrid/tres-detenidos-supuestamente-apunalar-mas-treinta-veces-joven-madrid-rio_202612106b1a5ad8086add055fe82b93.html",
-    "fecha": "2026-12-10T08:55:04+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "392b49e37167",
-    "fuente": "libertaddigital",
-    "titulo": "Detenidos tres miembros de la Mara 18 por asesinar con más de 30 puñaladas a un joven en Madrid Río",
-    "entradilla": "Los tres arrestados, de entre 25 y 27 años, pertenecen a la banda violenta Mara 18. Dos de ellos nacieron en Honduras y otro en El Salvador.",
-    "url": "https://www.libertaddigital.com/madrid/2026-12-10/detenidos-tres-miembros-de-la-mara-18-por-asesinar-con-mas-de-30-punaladas-a-un-joven-en-madrid-rio-7503758/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-10T11:23:05+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 7.82
- },
- {
-  "id": "ede31c4e50",
-  "articulos": [
-   {
-    "id": "eaafc972f442",
-    "fuente": "elpais",
-    "titulo": "BepiColombo: Europa y Japón hacen historia al desplegar dos sondas espaciales en Mercurio",
-    "entradilla": "Éxito de la misión que explorará el planeta más desconocido del interior del sistema solar con una precisión sin precedentes",
-    "url": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html",
-    "fecha": "2026-12-10T10:33:37+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "b503fae4b8f7",
-    "fuente": "lavanguardia",
-    "titulo": "BepiColombo hace historia al desplegar dos naves en órbita de Mercurio",
-    "entradilla": "La misión europea y japonesa culmina con éxito la separación de sus orbitadores tras ocho años de viaje y muestra la primera imagen del planeta captada por su principal cámara científica",
-    "url": "https://www.lavanguardia.com/ciencia/20261210/11704858/bepicolombo-historia-desplegar-dos-naves-orbita-mercurio.html",
-    "fecha": "2026-12-10T11:59:12+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "e24261a83b29",
+    "id": "8732e97e9091",
     "fuente": "elcorreo",
-    "titulo": "Desplegadas las dos sondas de la misión a Mercurio con tecnología vasca",
+    "titulo": "Vox avisa al PP por sus pactos con los socialistas en Bruselas en plenas negociaciones por el gobierno",
     "entradilla": "",
-    "url": "https://www.elcorreo.com/ciencia/espacio/mision-mercurio-tecnologia-vasca-desplega-exitos-dos-20261210125335-nt.html",
-    "fecha": "2026-12-10T12:53:36+01:00",
+    "url": "https://www.elcorreo.com/politica/vox-esgrime-peso-internacional-ante-pp-aclarar-20261210111353-ntrc.html",
+    "fecha": "2026-12-10T17:42:55+01:00",
     "medio": "El Correo",
     "linea": "centro-derecha",
     "nota": 7
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 7.53
- },
- {
-  "id": "c30e472146",
-  "articulos": [
-   {
-    "id": "06c04acdd6ac",
-    "fuente": "elpais",
-    "titulo": "Brays Efe cuenta que se inspiró en Terelu para Paquita Salas y que María Teresa Campos pensó que era real",
-    "entradilla": "El actor fue uno de los invitados de la noche en ‘La mesa’ de Cristina Pardo en Antena 3",
-    "url": "https://elpais.com/television/2026-12-10/brays-efe-cuenta-que-se-inspiro-en-terelu-para-paquita-salas-y-que-maria-teresa-campos-penso-que-era-real.html",
-    "fecha": "2026-12-10T09:39:01+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
    },
    {
-    "id": "c2b28d80da77",
-    "fuente": "20minutos",
-    "titulo": "Brays Efe y el día que María Teresa Campos creyó real a Paquita Salas: \"Lo considero un superpiropo\"",
-    "entradilla": "Fotos por sorpresa, nuevos espectadores cada día y un malentendido convertido en elogio, en 'La mesa' de Antena 3.",
-    "url": "https://www.20minutos.es/television/brays-efe-dia-que-maria-teresa-campos-creyo-real-paquita-salas-considero-un-superpiropo_7071476_0.html",
-    "fecha": "2026-12-10T07:18:14+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "b19a9695ae75",
-    "fuente": "larazon",
-    "titulo": "Brays Efe recuerda la anécdota de María Teresa Campos con 'Paquita Salas': \"Pensaba que existía de verdad\"",
-    "entradilla": "El actor visitó 'La Mesa', el programa de Cristina Pardo en Antena 3, donde habló de la importancia que ha tenido el personaje de Los Javis en su trayectoria profesional",
-    "url": "https://www.larazon.es/television/series/brays-efe-recuerda-anecdota-maria-teresa-campos-paquita-salas-pensaba-que-existia-verdad_202612106b1a7a85a2718e0ca31ebb2c.html",
-    "fecha": "2026-12-10T11:10:13+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 7.33
- },
- {
-  "id": "ad015af7b4",
-  "articulos": [
-   {
-    "id": "57469d948eb1",
-    "fuente": "elpais",
-    "titulo": "Durek Verrett, marido de Marta Luisa de Noruega, ingresado por una complicación de su trasplante de riñón: “Sentía un dolor insoportable”",
-    "entradilla": "El autoproclamado chamán está hospitalizado por un desplazamiento de los intestinos. “Todavía no estoy fuera de peligro”, asegura en Instagram dos semanas después de que la princesa tuviese que llevarlo al hospital, donde fue operado de urgencia",
-    "url": "https://elpais.com/gente/2026-12-10/durek-verrett-marido-de-marta-luisa-de-noruega-ingresado-por-una-complicacion-de-su-trasplante-de-rinon-sentia-un-dolor-insoportable.html",
-    "fecha": "2026-12-10T11:49:33+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "bcca51c5ba9a",
-    "fuente": "20minutos",
-    "titulo": "El chamán Durek Verrett, marido de Marta Luisa de Noruega, a urgencias por una grave complicación intestinal",
-    "entradilla": "El empresario, que se sometió a un trasplante de riñón hace unos meses, explica en un vídeo que fue operado durante cuatro horas y media y que sigue ingresado por una infección.",
-    "url": "https://www.20minutos.es/gente/chaman-durek-verrett-marido-marta-luisa-noruega-ingresado-urgencia-por-una-grave-complicacion-intestinal_7071505_0.html",
-    "fecha": "2026-12-10T08:54:25+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "aab2d10cc2dd",
-    "fuente": "larazon",
-    "titulo": "Durek Verrett, marido de la princesa Marta Luisa de Noruega, aún ingresado tras sufrir una grave complicación intestinal",
-    "entradilla": "El chamán estadounidense permanece hospitalizado después de someterse a una intervención quirúrgica provocada por una obstrucción intestinal. Su delicado historial médico vuelve a situar su salud en el centro de la preocupación de la familia real noruega.",
-    "url": "https://www.larazon.es/gente/casa-real/durek-verrett-marido-princesa-marta-luisa-noruega-ingresado-sufrir-grave-complicacion-intestinal_202612106b1a6a20a2718e0ca31eae01.html",
-    "fecha": "2026-12-10T10:00:16+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 7.33
- },
- {
-  "id": "c58c1ad4da",
-  "articulos": [
-   {
-    "id": "c6857fc39dbb",
-    "fuente": "europapress",
-    "titulo": "El TSJC archiva definitivamente la causa contra Jové y Salvadó por el 1-O al aplicarles la amnistía",
-    "entradilla": "El Tribunal Superior de Justicia de Catalunya (TSJC) ha archivado definitivamente la causa del 1-O contra el exsecretario de Vicepresidencia de la Generalitat, Josep Maria Jové, y el exsecretario de la Conselleria de Economía y Hacienda, Lluís Salvadó, tras aplicarles la amnistía.",
-    "url": "https://www.europapress.es/catalunya/noticia-tsjc-archiva-definitivamente-causa-contra-jove-salvado-aplicarles-amnistia-20261210130431.html",
-    "fecha": "2026-12-10T12:04:31+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "ec03d8ed7dfa",
-    "fuente": "abc",
-    "titulo": "El TSJC amnistía a Jové y Salvadó, los dos últimos cargos del Govern que seguían procesados por el 1-O",
-    "entradilla": "Los arquitectos del 'procés', amnistiados . El Tribunal Superior de Justicia de Cataluña (TSJC) ha decretado el archivo de la causa contra Josep Maria Jové y Lluís Salvadó , que fueron procesados por malversación de caudales públicos por la organización del referéndum del 1-O. Una decisión de la Sala Civil y Penal después de que el Tribunal de Justicia de la Unión Europea rechazase la cuestión pre",
-    "url": "https://www.abc.es/espana/cataluna/tsjc-amnistia-jove-salvado-20261210124917-nt.html",
-    "fecha": "2026-12-10T13:11:29+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "7ab540867ee7",
-    "fuente": "eldebate",
-    "titulo": "El TSJC amnistía a Jové y Salvadó por el 1-O y archiva definitivamente la causa",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/cataluna/20261210/tsjc-amnistia-jove-salvado-1-archiva-definitivamente-causa_490276.html",
-    "fecha": "2026-12-10T13:13:34+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "9b29804cbc73",
+    "id": "ae9d1017f2e7",
     "fuente": "libertaddigital",
-    "titulo": "Últimos amnistiados: el TSJC archiva la causa por malversación en el golpe de Estado de dos cargos de ERC",
-    "entradilla": "Josep Maria Jové y Lluís Salvadó estaban pendientes de juicio en Cataluña por la organización del referéndum ilegal.",
-    "url": "https://www.libertaddigital.com/cataluna/2026-12-10/ultimos-amnistiados-el-tsjc-archiva-la-causa-por-malversacion-en-el-golpe-de-estado-de-dos-cargos-de-erc-7503865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-10T13:39:17+01:00",
+    "titulo": "Malestar en Vox por el pacto del PPE con los socialistas europeos en plenas negociaciones de Feijóo y Abascal",
+    "entradilla": "El editorial de Disenso recoge un aviso al PP por sus acuerdos en Bruselas y cómo pueden condicionar la política española.",
+    "url": "https://www.libertaddigital.com/espana/politica/2026-12-10/malestar-en-vox-por-el-pacto-del-ppe-con-los-socialistas-europeos-en-plenas-negociaciones-de-feijoo-y-abascal-7503773/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-10T11:33:31+01:00",
     "medio": "Libertad Digital",
     "linea": "derecha",
     "nota": 5
    }
   ],
   "cobertura": {
-   "izquierda": 0,
+   "izquierda": 1,
    "centro": 1,
-   "derecha": 3
+   "derecha": 2
   },
   "vertical": null,
-  "relevancia": 6.8
+  "relevancia": 8.35
  },
  {
-  "id": "a433a3af5e",
+  "id": "9ae482d990",
   "articulos": [
    {
-    "id": "9b3a84897704",
+    "id": "0aa53ae392d5",
+    "fuente": "elpais",
+    "titulo": "Jacob Elordi, Margot Robbie, Magic Johnson y Audra McDonald son elegidos los coanfitriones de la gala del Met 2027",
+    "entradilla": "La revista ‘Vogue’ ha revelado quiénes serán las estrellas encargadas de organizar junto a Anna Wintour una de las citas más mediáticas del año. Tras la cancelación de John Galliano, la temática de la exposición y de la noche girará en torno a vestir “simplemente extraordinarios”",
+    "url": "https://elpais.com/gente/2026-12-10/jacob-elordi-margot-robbie-magic-johnson-y-audra-mcdonald-son-elegidos-los-coanfitriones-de-la-gala-del-met-2027.html",
+    "fecha": "2026-12-10T14:31:41+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "c07a36aa35a6",
+    "fuente": "lavanguardia",
+    "titulo": "De Jacob Elordi a Margot Robbie: estos son los coanfitriones de la Met Gala 2027",
+    "entradilla": "La revista Vogue confirma que el código de vestimenta de la noche será 'Simplemente Extraordinario'",
+    "url": "https://www.lavanguardia.com/gente/20261210/11705217/jacob-elordi-margot-robbie-son-coanfitriones-met-gala-2027.html",
+    "fecha": "2026-12-10T18:38:07+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "5b7de9f122e2",
+    "fuente": "larazon",
+    "titulo": "Margot Robbie y Jacob Elordi, entre los anfitriones de la MET Gala 2027: ya conocemos el código de vestimenta",
+    "entradilla": "Anna Wintour también estará acompañada por Magic Johnson y Audra McDonald en la próxima edición de la gran noche de la moda, que se celebrará el 3 de mayo en Nueva York",
+    "url": "https://www.larazon.es/lifestyle/moda/margot-robbie-jacob-elordi-anfitriones-met-gala-2027-conocemos-codigo-vestimenta_202612106b1aac20d217125ea39a985f.html",
+    "fecha": "2026-12-10T15:15:13+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 7.47
+ },
+ {
+  "id": "2bccf9d0ad",
+  "articulos": [
+   {
+    "id": "5c424a293bef",
+    "fuente": "elpais",
+    "titulo": "Un hombre, acuchillado mientras tendía la ropa en la azotea en el distrito de Chamartín (Madrid)",
+    "entradilla": "La policía busca al autor de una agresión sin testigos y los bomberos evacúan al herido con una escala",
+    "url": "https://elpais.com/espana/madrid/2026-12-10/un-hombre-acuchillado-mientras-tendia-la-ropa-en-la-azotea-en-el-distrito-de-chamartin-madrid.html",
+    "fecha": "2026-12-10T17:41:17+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "305b4df760aa",
+    "fuente": "20minutos",
+    "titulo": "Herido grave un hombre al ser apuñalado en el cuello mientras tendía en la azotea de su edificio en Madrid",
+    "entradilla": "La Policía Nacional se encuentra en plena búsqueda tanto del arma blanca como del posible autor del ataque. La víctima ha sido trasladada al hospital.",
+    "url": "https://www.20minutos.es/madrid/herido-grave-un-hombre-ser-apunalado-cuello-mientras-tendia-azotea-su-edificio-madrid_7071869_0.html",
+    "fecha": "2026-12-10T17:04:35+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "435b48b879c2",
+    "fuente": "eldebate",
+    "titulo": "Brutal agresión en Madrid: apuñalan gravemente a un hombre de 53 años mientras tendía la ropa",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/espana/madrid/20261210/herido-gravedad-hombre-53-anos-apunalado-mientras-tendia-ropa-madrid_490435.html",
+    "fecha": "2026-12-10T17:30:56+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 7.33
+ },
+ {
+  "id": "c4f93226a9",
+  "articulos": [
+   {
+    "id": "cd3a3e38bc04",
+    "fuente": "elpais",
+    "titulo": "La historia real detrás de ‘Matar a un oso’, la nueva serie de Movistar Plus: una investigación penal sin precedentes por la muerte de ‘Cachou’",
+    "entradilla": "La trama sigue un delito contra la fauna que tuvo lugar en el Valle de Arán en 2020 y está protagonizada por el actor Eduard Fernández",
+    "url": "https://elpais.com/television/series/2026-12-10/la-historia-real-detras-de-matar-a-un-oso-la-nueva-serie-de-movistar-plus-una-investigacion-penal-sin-precedentes-por-la-muerte-de-cachou.html",
+    "fecha": "2026-12-10T04:30:01+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "e9c4d6fac665",
+    "fuente": "eldebate",
+    "titulo": "La historia real que inspira 'Matar a un oso', la nueva serie de Movistar Plus en forma de thriller",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/cine-tv-series/20261210/historia-real-inspira-matar-oso-nueva-serie-movistar-plus-forma-thriller_490513.html",
+    "fecha": "2026-12-10T20:21:46+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "de0283a74ac1",
+    "fuente": "diariodesevilla",
+    "titulo": "Los creadores de la serie 'Matar a un oso' reflexionan sobre la polarización",
+    "entradilla": "Entrevista a Jorge y Alberto Sánchez-Cabezudo de su serie que hoy se incorpora a Movistar Plus El odio al otro, 'Matar a un oso', la parábola tras 'Crematorio' La violación en el matrimonio, así es la serie 'Querer'",
+    "url": "https://www.diariodesevilla.es/television/creadores-serie-matar-oso-reflexionan_0_2008705764.html",
+    "fecha": "2026-12-10T12:40:25+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 7.33
+ },
+ {
+  "id": "40c657a3ac",
+  "articulos": [
+   {
+    "id": "250edbaf3da7",
+    "fuente": "eldiario",
+    "titulo": "Dario Amodei, CEO de Anthropic, elegido persona del año por la revista Time",
+    "entradilla": "Amodei es una de las figuras más influyentes en el avance de la inteligencia artificial, de la que ha advertido en varias ocasiones los riesgos que supone para la humanidad incluso llegando a pedir frenar su desarrollo Dario Amodei, el “evangelista de la seguridad” que lleva 10 años estudiando el apocalipsis de la IA La revista estadounidense Time eligió este jueves a Dario Amodei, cofundador y co",
+    "url": "https://www.eldiario.es/economia/dario-amodei-ceo-anthropic-elegido-persona-ano-revista-time_1_13728177.html",
+    "fecha": "2026-12-10T16:49:55+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "7fe8610e4630",
+    "fuente": "elespanol",
+    "titulo": "Dario Amodei, CEO de Anthropic, elegido personaje del año por Time en medio de la incertidumbre por la IA",
+    "entradilla": "Time destaca la contradicción del ejecutivo, firme defensor del avance técnico que advierte del peligro de extinción de la humanidad. Más información: Qué es la Superinteligencia y por qué Donald Trump ha rebautizado la IA desarrollada en EEUU frente a China",
+    "url": "https://www.elespanol.com/omicrono/software/20261210/dario-amodei-ceo-anthropic-elegido-personaje-ano-time-medio-incertidumbre-ia/1003744489534_0.html",
+    "fecha": "2026-12-10T14:36:39+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "3219d9df37a1",
+    "fuente": "diariodesevilla",
+    "titulo": "Dario Amodei, CEO de Anthropic, persona del año para 'Time'",
+    "entradilla": "Entre la promesa de la superinteligencia y el vértigo del riesgo, ha consolidado a su compañía como uno de los motores (y focos de debate) más determinantes de la inteligencia artificial, desde su debut bursátil hasta las fricciones con el Pentágono",
+    "url": "https://www.diariodesevilla.es/tecnologia/dario-amodei-anthropic-persona-ano-time_0_2008710228.html",
+    "fecha": "2026-12-10T20:12:10+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 7.27
+ },
+ {
+  "id": "5a5e26152b",
+  "articulos": [
+   {
+    "id": "85f2913d7f80",
+    "fuente": "elmundo",
+    "titulo": "La Fiscalía recurre el tercer grado penitenciario de la etarra Ainhoa Múgica Goñi, acusada de varios delitos de terrorismo",
+    "entradilla": "El recurso planteado ante el Juzgado Central de Vigilancia viene motivado por tratarse de una medida \"prematura\" Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab5cce85ece55668b45be.html",
+    "fecha": "2026-12-10T15:23:11+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "972f801db4c6",
+    "fuente": "elcorreo",
+    "titulo": "La Fiscalía recurre el tercer grado a la presa de ETA Ainhoa Múgica al considerarlo prematuro",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/politica/fiscalia-recurre-tercer-grado-presa-eta-ainhoa-20261210170005-nt.html",
+    "fecha": "2026-12-10T17:00:05+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "951c8a4fb324",
     "fuente": "heraldo",
-    "titulo": "Una lancha de 1.800 caballos en A Guarda delató al histórico narcotraficante Sito Miñanco",
-    "entradilla": "Miñanco se tiró al agua al ver a los funcionarios de Vigilancia Aduanera de la Agencia Tributaria y la Policía lo tuvo que sacar.",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/una-lancha-1-800-caballos-guarda-delato-historico-narcotraficante-sito-minanco-2076031.html",
-    "fecha": "2026-12-10T13:29:15+01:00",
+    "titulo": "La Fiscalía recurre el tercer grado de la exdirigente de ETA Ainhoa Múgica al considerarlo prematuro",
+    "entradilla": "Se trata de un recurso presentado ante el Juzgado Central de Vigilancia Penitenciaria y en el que recuerda que Múgica fue condenada por diversos delitos de terrorismo.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/fiscalia-recurre-tercer-grado-exdirigente-eta-ainhoa-mugica-considerarlo-prematuro-2076201.html",
+    "fecha": "2026-12-10T20:34:53+01:00",
     "medio": "Heraldo de Aragón",
     "linea": "centro",
     "nota": 7
    },
    {
-    "id": "699a23a27417",
-    "fuente": "theobjective",
-    "titulo": "Una lancha de 1.800 caballos delató al histórico narcotraficante Sito Miñanco",
-    "entradilla": "Una lancha con cuatro motores fueraborda y una potencia conjunta de 1.800 caballos situada en La Guardia (Pontevedra) permitió delatar al histórico narcotraficante Sito Miñanco, detenido […]",
-    "url": "https://theobjective.com/sociedad/suceso/2026-12-10/lancha-1-800-caballos-delato-sito-minanco/",
-    "fecha": "2026-12-10T11:58:24+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "e5323c249d53",
-    "fuente": "larazon",
-    "titulo": "Una lancha de 1.800 caballos delató al histórico narcotraficante Sito Miñanco",
-    "entradilla": "La operación conjunta de Vigilancia Aduanera, Policía Nacional y DEA se ha saldado con 15 detenidos y ha devuelto a Sito Miñanco, de 71 años, a la primera línea de la actualidad",
-    "url": "https://www.larazon.es/sociedad/lancha-1800-caballos-delato-historico-narcotraficante-sito-minanco_202612106b1a89e5d217125ea39a7782.html",
-    "fecha": "2026-12-10T12:15:49+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "232e5aff7351",
+    "id": "2ba8a09c2bcc",
     "fuente": "diariodesevilla",
-    "titulo": "Una lancha de 1.800 caballos delató al histórico narcotraficante Sito Miñanco",
-    "entradilla": "La Policía ha explicado en La Coruña los detalles del operativo",
-    "url": "https://www.diariodesevilla.es/videos/video-lancha-1-800-caballos-delato_8_2008706635.html",
-    "fecha": "2026-12-10T13:41:12+01:00",
+    "titulo": "Ainhoa Múgica: Fiscalía recurre su tercer grado",
+    "entradilla": "La Fiscalía de la Audiencia Nacional recurre por \"prematura\" la progresión de la exdirigente de ETA concedida por el Gobierno Vasco Ainhoa Múgica logra el tercer grado y otro preso de ETA, semilibertad",
+    "url": "https://www.diariodesevilla.es/espana/ainhoa-mugica-fiscalia-recurre-tercer_0_2008708003.html",
+    "fecha": "2026-12-10T16:40:17+01:00",
     "medio": "Diario de Sevilla",
     "linea": "centro",
     "nota": 6
@@ -967,107 +1144,51 @@
    "derecha": 2
   },
   "vertical": null,
-  "relevancia": 6.75
+  "relevancia": 6.85
  },
  {
-  "id": "d1edb54504",
+  "id": "08823aa349",
   "articulos": [
    {
-    "id": "bdc17d357c6b",
-    "fuente": "20minutos",
-    "titulo": "Golpe de autoridad del Real Madrid en Champions: exhibición ante el Arsenal y primera victoria en el Emirates",
-    "entradilla": "Los blancos dominaron en el Emirates, donde consiguió su primera victoria ante los 'gunners', y se llevó los tres puntos para seguir líder en solitario de la máxima competición continental.",
-    "url": "https://www.20minutos.es/deportes/futbol/arsenal-real-madrid-champions-directo-ultima-hora-goles-resultado-jornada-6-fase-liga_7071286_6.html",
-    "fecha": "2026-12-09T16:14:19+01:00",
-    "medio": "20minutos",
+    "id": "4d8ce95910f5",
+    "fuente": "lavanguardia",
+    "titulo": "Putin dice que Rusia reforzará su presencia militar en Kaliningrado",
+    "entradilla": "El presidente de Ucrania, Volomiri Zelenski asegura que la inteligencia ucraniana habla del despliegue de 40.000 hombres en este estratégico exclave",
+    "url": "https://www.lavanguardia.com/internacional/20261210/11704853/putin-dice-que-rusia-reforzara-su-presencia-militar-en-kaliningrado.html",
+    "fecha": "2026-12-10T11:36:16+01:00",
+    "medio": "La Vanguardia",
     "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "131571a1c9b5",
+    "fuente": "elespanol",
+    "titulo": "Putin ordena reforzar la defensa militar de Kaliningrado, el enclave ruso que tensa el flanco oriental de la OTAN",
+    "entradilla": "Responde a una supuesta conversación entre Macron y Starmer sobre un posible bloqueo del enclave. Putin amplía el alcance de sus amenazas a Europa. Más información: Putin amenaza a la OTAN con \"todo su arsenal\" por la fortaleza rusa de Kaliningrado y sitúa en la diana el corredor de Suwalki",
+    "url": "https://www.elespanol.com/observatorio-defensa/20261210/putin-ordena-reforzar-defensa-militar-kaliningrado-enclave-ruso-tensa-flanco-oriental-otan/1003744489407_0.html",
+    "fecha": "2026-12-10T13:38:15+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "84a2a0692a23",
+    "id": "6044892c1ce6",
     "fuente": "larazon",
-    "titulo": "Jarro de agua fría para el Real Madrid tras su exhibición ante el Arsenal en Champions",
-    "entradilla": "La victoria en el Emirates no convence al superordenador que lo deja en el tercer lugar de podio",
-    "url": "https://www.larazon.es/deportes/futbol/jarro-agua-fria-real-madrid-exhibicion-arsenal-champions_202612106b1a8c97a2718e0ca31eca7a.html",
-    "fecha": "2026-12-10T12:27:19+01:00",
+    "titulo": "Avances en Ucrania, disuasión nuclear y mayor presencia militar en Kaliningrado: Putin hace su particular balance de 2026",
+    "entradilla": "El presidente ruso ha hecho su particular repaso a la actualidad respondiendo a preguntas de los ciudadanos durante cuatro horas en la televisión nacional",
+    "url": "https://www.larazon.es/internacional/avances-ucrania-disuasion-nuclear-mayor-presencia-militar-kaliningrado-putin-hace-particular-balance-2026_202612106b1abd4d9b69b52b4e3d835d.html",
+    "fecha": "2026-12-10T15:55:09+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "7b046f9c9d5d",
-    "fuente": "diariodesevilla",
-    "titulo": "Un Real Madrid de museo en la Champions conquista el Emirates Stadium (2-4)",
-    "entradilla": "Los blancos, con un doblete de Mbappé, vencen al Arsenal y sigue con su pleno en la Liga de Campeones",
-    "url": "https://www.diariodesevilla.es/deportes/real-madrid-museo-champions-conquista_0_2008698096.html",
-    "fecha": "2026-12-09T23:13:18+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "7296be25733e",
+    "id": "1fc29df9d671",
     "fuente": "libertaddigital",
-    "titulo": "Puñetazo en la mesa del Madrid en el Emirates",
-    "entradilla": "Los blancos, con un doblete de Mbappé, golean al Arsenal (2-4) para mantener el pleno en la Champions. Vinicius no jugó ni un minuto.",
-    "url": "https://www.libertaddigital.com/deportes/champions/2026-12-09/punetazo-en-la-mesa-del-madrid-en-el-emirates-7503660/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-09T22:56:04+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 2
-  },
-  "vertical": null,
-  "relevancia": 6.65
- },
- {
-  "id": "d34f0d6a4b",
-  "articulos": [
-   {
-    "id": "52584acc8d23",
-    "fuente": "theobjective",
-    "titulo": "La juez Biedma presenta una denuncia tras recibir amenazas de muerte e insultos",
-    "entradilla": "La juez Beatriz Biedma, que procesó a David Sánchez, hermano del presidente del Gobierno, ha presentado una denuncia en la comisaría de la Policía Nacional de […]",
-    "url": "https://theobjective.com/espana/tribunales/2026-12-10/juez-biedma-denuncia/",
-    "fecha": "2026-12-10T11:48:43+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "672e27dabf47",
-    "fuente": "eldebate",
-    "titulo": "La juez Biedma recibe una amenaza de muerte tras Interior reducirle la escolta: «Tendrían que matar a tus hijas y después a ti»",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261209/juez-biedma-recibe-amenaza-muerte-interior-reducirle-escolta-tendrian-matar-tus-hijas-despues-ti_490077.html",
-    "fecha": "2026-12-09T22:04:42+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "67702191f338",
-    "fuente": "diariodesevilla",
-    "titulo": "La jueza del caso David Sánchez denuncia amenazas de muerte días después de ser premiada por la Junta de Andalucía",
-    "entradilla": "Beatriz Biedma, distinguida con el Premio Justicia Andalucía a la trayectoria profesional, ha acudido a la Policía tras recibir un correo electrónico con insultos y amenazas La magistrada ya había denunciado presiones y maniobras para desprestigiarl",
-    "url": "https://www.diariodesevilla.es/andalucia/jueza-caso-david-sanchez-denuncia-amenazas-muerte-junta-andalucia_0_2008706089.html",
-    "fecha": "2026-12-10T13:07:17+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "6b5b38154aa0",
-    "fuente": "libertaddigital",
-    "titulo": "Amenazas de muerte a la juez Biedma después de que Marlaska le retirase la escolta: \"Qué pena que no te han matado\"",
-    "entradilla": "Según ha adelantado en primicia La Razón, el suceso se produce unos días después de que el Ministerio del Interior decidiera retirarle el dispositivo.",
-    "url": "https://www.libertaddigital.com/espana/2026-12-09/amenazas-de-muerte-a-la-juez-biedma-despues-de-que-marlaska-le-retirase-la-escolta-que-pena-que-no-te-han-matado-7503650/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-09T22:20:58+01:00",
+    "titulo": "Putin refuerza militarmente Kaliningrado y dice que sus bombas nucleares son 40 veces las de Hisoshima y Nagasaki",
+    "entradilla": "El presidente ruso vincula el despliegue en el enclave a la falsa conversación entre Macron y Burnham filtrada por medios rusos.",
+    "url": "https://www.libertaddigital.com/defensa/2026-12-10/putin-refuerza-militarmente-kaliningrado-y-dice-que-sus-bombas-nucleares-son-40-veces-las-de-hisoshima-y-nagasaki-7503890/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-10T14:11:38+01:00",
     "medio": "Libertad Digital",
     "linea": "derecha",
     "nota": 5
@@ -1079,6 +1200,6 @@
    "derecha": 3
   },
   "vertical": null,
-  "relevancia": 6.65
+  "relevancia": 6.75
  }
 ]
