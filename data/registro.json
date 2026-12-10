@@ -139,6 +139,20 @@
      "noticia": "e6d6e54534",
      "fuente": "https://www.europapress.es/nacional/noticia-fundacion-vox-aboga-gobierno-coalicion-llama-no-anteponer-egoismo-tener-ambicion-20261209124406.html",
      "automatico": true
+    },
+    {
+     "fecha": "2026-12-10",
+     "hecho": "El Gobierno en funciones salido de las elecciones pide y obtiene aplazar el Consejo Europeo hasta que haya nuevo Ejecutivo.",
+     "noticia": "71360b8ccc",
+     "fuente": "https://elpais.com/espana/2026-12-10/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-10",
+     "hecho": "Primer choque público entre Vox y el PP en la negociación de gobierno tras las elecciones.",
+     "noticia": "245a6d44e5",
+     "fuente": "https://www.europapress.es/nacional/noticia-vox-advierte-pp-acuerdos-socialistas-bruselas-van-linea-opuesta-negociacion-20261210113945.html",
+     "automatico": true
     }
    ],
    "pruebas": [
@@ -274,6 +288,13 @@
      "fecha": "2026-07",
      "hecho": "Sentencia de la Audiencia Provincial de Badajoz.",
      "fuente": "https://es.wikipedia.org/wiki/Caso_David_S%C3%A1nchez"
+    },
+    {
+     "fecha": "2026-12-10",
+     "hecho": "La jueza que procesó a David Sánchez denuncia amenazas de muerte tras la retirada de su escolta.",
+     "noticia": "d34f0d6a4b",
+     "fuente": "https://theobjective.com/espana/tribunales/2026-12-10/juez-biedma-denuncia/",
+     "automatico": true
     }
    ],
    "pruebas": [],
@@ -304,6 +325,20 @@
      "hecho": "Puigdemont celebra en Bélgica un acto de despedida antes de su anunciado regreso.",
      "noticia": "a5ad3fcf9b",
      "fuente": "https://www.elmundo.es/cataluna/2026/12/09/6b198ce8e4d4d895658b4570.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-10",
+     "hecho": "El PP confirma que derogará la ley, aunque sus efectos ya se han aplicado.",
+     "noticia": "5f85470d18",
+     "fuente": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-10",
+     "hecho": "El TSJC amnistía a Jové y Salvadó y archiva la última causa del 1-O pendiente de juicio.",
+     "noticia": "6be2409aa2",
+     "fuente": "https://elpais.com/espana/catalunya/2026-12-10/el-tribunal-aplica-la-amnistia-a-jove-y-salvado-y-cierra-las-causas-contra-los-lideres-del-proces.html",
      "automatico": true
     }
    ],

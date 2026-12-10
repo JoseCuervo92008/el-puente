@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T12:53:25+00:00",
+ "actualizado": "2026-12-10T12:56:05+00:00",
  "noticias": [
   {
    "titular": "PP y Vox pactan una comisión de investigación sobre el sistema electoral y la impugnación del resultado de Melilla",
@@ -9109,6 +9109,1670 @@
     "izquierda": 0,
     "centro": 1,
     "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Santi Mina ingresa en la prisión de Pereiro de Aguiar para cumplir cuatro años por abuso sexual",
+   "entradilla": "El exfutbolista del Celta y del Valencia entró este miércoles en el centro penitenciario ourensano tras confirmar el Tribunal Supremo su condena por un abuso sexual cometido en Mojácar (Almería) en 2017.",
+   "que_ha_pasado": [
+    "Santi Mina ha ingresado en el centro penitenciario de Pereiro de Aguiar (Ourense).",
+    "Cumplirá una pena de cuatro años de prisión por un delito de abuso sexual.",
+    "El Tribunal Supremo confirmó la condena por hechos ocurridos en 2017 en una furgoneta cerca de una discoteca de Mojácar.",
+    "Cuando ocurrieron los hechos, Mina jugaba en el Valencia; la entrada en prisión llega unos nueve años después."
+   ],
+   "por_que_importa": "Cierra un proceso judicial largo sobre un caso de violencia sexual con un deportista de élite como condenado, y muestra el tiempo que tardan estas causas en resolverse.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "santi mina",
+    "tribunal supremo",
+    "abuso sexual",
+    "prisión",
+    "fútbol"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Ejecución de una condena individual; relevancia pública por la notoriedad del condenado.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: ingreso en prisión y confirmación de la pena por el Supremo",
+     "url": "https://www.eldiario.es/galicia/futbolista-santi-mina-ingresa-prision-ourensana-pereiro-aguiar-cumplir-condena-delito-abuso-sexual_1_13727060.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: ingreso tras ratificar el Supremo la sentencia",
+     "url": "https://www.diariodesevilla.es/deportes/santi-mina-ingresa-prision-cumplir_0_2008704994.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Pereiro de Aguiar prison",
+   "aviso": "Las fuentes difieren en el mes de los hechos (junio o julio de 2017).",
+   "id": "a0cfadb050",
+   "fecha": "2026-12-10T12:55:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El futbolista Santi Mina ingresa en la prisión ourensana de Pereiro de Aguiar para cumplir su condena por un delito de abuso sexual",
+     "url": "https://www.eldiario.es/galicia/futbolista-santi-mina-ingresa-prision-ourensana-pereiro-aguiar-cumplir-condena-delito-abuso-sexual_1_13727060.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Santi Mina, ex delantero del Celta, ingresa en prisión para cumplir su condena de cuatro años por abuso sexual",
+     "url": "https://www.elmundo.es/deportes/futbol/2026/12/10/6b1a8ae6e4d4d8463c8b4573.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Santi Mina entra en prisión",
+     "url": "https://www.elcorreo.com/deportes/futbol/santi-mina-entra-prision-20261210085620-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Santi Mina entra en una cárcel de Orense para cumplir su condena de por abuso sexual a una joven",
+     "url": "https://www.20minutos.es/deportes/futbol/futbolista-santi-mina-ingresa-una-carcel-ourense-para-cumplir-su-condena-cuatro-anos-por-abuso-sexual_7071550_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El futbolista Santi Mina ingresa en prisión por un delito de abuso sexual",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-10/futbolista-santi-mina-ingresa-prision/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El futbolista Santi Mina ingresa en prisión para cumplir su condena por abuso sexual",
+     "url": "https://www.larazon.es/comunidad-valenciana/futbolista-santi-mina-ingresa-prision-cumplir-condena-abuso-sexual_202612106b1a8b57ecb81f0eaee84b39.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Santi Mina entra en prisión para cumplir la condena de cuatro años por abuso sexual impuesta por el Supremo",
+     "url": "https://www.eldebate.com/deportes/futbol/20261210/santi-mina-entra-prision-cumplir-condena-cuatro-anos-abuso-sexual-impuesta-supremo_490174.html"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Santi Mina ingresa en prisión",
+     "url": "https://www.marca.com/futbol/2026/12/10/santi-mina-ingresa-prision-pereiro-aguiar.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Santi Mina ingresa en prisión",
+     "url": "https://as.com/futbol/santi-mina-ingresa-en-prision-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Santi Mina ingresa en prisión para cumplir cuatro años por abuso sexual",
+     "url": "https://www.mundodeportivo.com/futbol/20261210/1004261359/santi-mina-ingresa-prision-cumplir-cuatro-anos-abuso-sexual.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Santi Mina ingresa en prisión para cumplir cuatro años de condena por abuso sexual",
+     "url": "https://www.diariodesevilla.es/deportes/santi-mina-ingresa-prision-cumplir_0_2008704994.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Santi Mina ingresa en prisión para cumplir la condena por abuso sexual",
+     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-10/santi-mina-ingresa-en-prision-para-cumplir-la-condena-por-abuso-sexual-7503852/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 5,
+    "derecha": 6
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un informe policial ve probable que parte del Gobierno marroquí estuviera detrás de la entrada masiva en Ceuta",
+   "entradilla": "La Comisaría General de Información de la Policía Nacional ha enviado a la jueza María Tardón, de la Audiencia Nacional, un informe que considera esa hipótesis la «menos inconsistente», aunque reconoce que se basa en «inferencias deductivas».",
+   "que_ha_pasado": [
+    "El informe analiza cuatro hipótesis sobre la entrada masiva de migrantes en Ceuta del pasado julio.",
+    "Señala como la más probable que «una parte del Gobierno marroquí» provocara o aprovechara la crisis.",
+    "Según El País, los agentes admiten que la tesis se apoya en inferencias, y el CNI concluyó que no había pruebas de esa relación.",
+    "Los medios difieren sobre si el informe descarta un origen espontáneo: Europa Press dice que no lo descarta del todo y El Mundo que sí.",
+    "El Español informa de que la Policía cifra la entrada en «entre 75.000 y 85.000» personas, más de lo que sostiene el Gobierno central."
+   ],
+   "por_que_importa": "Si se confirmara, afectaría a la relación diplomática con Marruecos y a la política de control de fronteras en Ceuta y Melilla.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "ceuta",
+    "marruecos",
+    "policía nacional",
+    "audiencia nacional",
+    "inmigración",
+    "cni"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a la seguridad de una ciudad autónoma y a las relaciones con un país vecino clave.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Pide prudencia: el propio informe admite que no tiene pruebas y el CNI no encontró ese vínculo. Advierte contra usar la hipótesis para alimentar discursos contra los migrantes, que fueron los primeros perjudicados.",
+    "centro": "Es una hipótesis policial dentro de una investigación judicial, no una conclusión. Lo relevante es que la jueza determine si hay pruebas y que se aclare la cifra real de entradas.",
+    "derecha": "Ve confirmadas sus advertencias sobre el uso de la inmigración como herramienta de presión por parte de Marruecos y reclama una respuesta firme del Gobierno y más medios en la frontera."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Exigirá explicaciones sobre la gestión de la crisis y una política exterior con Marruecos que no comprometa la seguridad de Ceuta."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Previsiblemente subrayará que el informe es una hipótesis sin pruebas y defenderá la relación de cooperación con Marruecos."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Lo presentará como prueba de que Marruecos usa la inmigración como arma y pedirá endurecer el control fronterizo."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Pedirá rigor ante una hipótesis sin pruebas y pondrá el foco en los derechos de las personas migrantes."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su postura concreta."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: contenido del informe y conclusión del CNI",
+     "url": "https://elpais.com/espana/2026-12-10/la-policia-plantea-a-la-jueza-la-hipotesis-de-que-parte-del-gobierno-de-marruecos-este-detras-de-la-entrada-masiva-a-ceuta.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: hipótesis y origen espontáneo no descartado",
+     "url": "https://www.europapress.es/nacional/noticia-policia-ve-probable-marruecos-orquestara-entrada-masiva-ceuta-no-descarta-origen-espontaneo-20261210120206.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: cifra de entradas según la Policía",
+     "url": "https://www.elespanol.com/espana/tribunales/20261210/policia-considero-octubre-hipotesis-viable-parte-gobierno-marroqui-genero-crisis-ceuta/1003744489036_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Investigación en la Audiencia Nacional sobre la entrada masiva en Ceuta",
+    "motivo": "Causa judicial abierta con implicaciones diplomáticas; conviene seguir sus conclusiones."
+   },
+   "busqueda_imagen": "Ceuta frontera Tarajal",
+   "aviso": "El informe plantea una hipótesis que, según la propia Policía, no está respaldada por pruebas directas; los medios difieren sobre si descarta el origen espontáneo.",
+   "id": "5f72743337",
+   "fecha": "2026-12-10T12:55:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Policía ve probable que Marruecos orquestara la entrada masiva en Ceuta pero no descarta su origen espontáneo",
+     "url": "https://www.europapress.es/nacional/noticia-policia-ve-probable-marruecos-orquestara-entrada-masiva-ceuta-no-descarta-origen-espontaneo-20261210120206.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Policía plantea a la jueza la “hipótesis” de que parte del Gobierno de Marruecos esté detrás de la entrada masiva a Ceuta",
+     "url": "https://elpais.com/espana/2026-12-10/la-policia-plantea-a-la-jueza-la-hipotesis-de-que-parte-del-gobierno-de-marruecos-este-detras-de-la-entrada-masiva-a-ceuta.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía ve como hipótesis más probable que \"una parte del Gobierno marroquí\" participara en la crisis migratoria de Ceuta",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a723cfc6c8323068b459f.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Apuntan como la principal hipótesis que una \"parte del Gobierno marroquí\" generó o aprovechó la crisis ceutí",
+     "url": "https://www.20minutos.es/nacional/policia-senala-como-principal-hipotesis-que-parte-gobierno-marroqui-genero-se-aprovecho-crisis-ceuta_7071694_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía cree desde octubre que la tesis más viable es que \"parte del Gobierno marroquí generó la crisis de Ceuta\"",
+     "url": "https://www.elespanol.com/espana/tribunales/20261210/policia-considero-octubre-hipotesis-viable-parte-gobierno-marroqui-genero-crisis-ceuta/1003744489036_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía ve por primera vez a una parte del Gobierno marroquí detrás del asalto a Ceuta",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-10/policia-gobierno-marroqui-ceuta/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía vincula el asalto a Ceuta con un \"proyecto de reconquista\" marroquí",
+     "url": "https://www.larazon.es/espana/policia-vincula-asalto-ceuta-proyecto-reconquista-marroqui_202612106b19a95fd5ef9f61f4bd74b1.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía apunta a que parte del Gobierno marroquí orquestó el asalto a Ceuta aunque admite que no tiene pruebas",
+     "url": "https://www.eldebate.com/espana/20261210/policia-apunta-parte-gobierno-marroqui-orquesto-asalto-ceuta-aunque-admite-no-tiene-pruebas_490249.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Policía Nacional apunta a la posible participación de parte del Gobierno marroquí en las entradas masivas a Ceuta",
+     "url": "https://www.rc.es.bbnx.pro.bitban.com/espana/policia-nacional-apunta-posible-participacion_0_2008705379.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía apunta a que \"una parte del Gobierno marroquí habría provocado o aprovechado\" la invasión de Ceuta",
+     "url": "https://www.libertaddigital.com/espana/2026-12-10/la-policia-apunta-a-que-una-parte-del-gobierno-marroqui-habria-provocado-o-aprovechado-la-invasion-de-ceuta-7503793/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 6
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "António Costa aplaza a enero el Consejo Europeo sobre el presupuesto de la UE a petición de Sánchez",
+   "entradilla": "El presidente del Consejo Europeo ha aceptado este jueves retrasar la cumbre sobre el marco financiero 2028-2034 después de que el presidente del Gobierno en funciones lo pidiera por carta para que decida el próximo Ejecutivo.",
+   "que_ha_pasado": [
+    "Pedro Sánchez pidió por carta a António Costa trasladar la cumbre a la segunda quincena de enero.",
+    "Argumentó que la legislación española impide a un Gobierno en funciones adoptar decisiones que condicionen al siguiente.",
+    "Costa aceptó el aplazamiento tras hablar con Alberto Núñez Feijóo y otros dirigentes europeos.",
+    "La cumbre negociará el presupuesto plurianual de la UE para 2028-2034.",
+    "Según Libertad Digital, hasta ahora Moncloa preveía que Sánchez acudiera a la cita de diciembre."
+   ],
+   "por_que_importa": "El presupuesto europeo fija durante siete años los fondos que recibe España, como los agrícolas y los de cohesión; el aplazamiento permite que lo negocie el Gobierno que tendrá que aplicarlo.",
+   "categoria": "politica",
+   "etiquetas": [
+    "consejo europeo",
+    "antónio costa",
+    "pedro sánchez",
+    "feijóo",
+    "presupuesto ue",
+    "gobierno en funciones"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "El marco financiero europeo condiciona fondos clave para España durante siete años.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Lo ve como un gesto de lealtad institucional: un Gobierno saliente no debe comprometer al siguiente en una negociación de siete años. Destaca que facilita la transición.",
+    "centro": "Es una decisión coherente con las limitaciones de un Gobierno en funciones y evita que España negocie con una posición que luego no se mantenga. El riesgo es llegar con menos tiempo para preparar la negociación.",
+    "derecha": "Considera que Sánchez evita defender en Bruselas una postura que no comparte y reclama que el traspaso sea ágil para que el nuevo Gobierno llegue preparado a enero."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Le permite a su previsible Gobierno negociar directamente un presupuesto que deberá ejecutar."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Lo presenta como respeto a la ley del Gobierno en funciones y a la transición ordenada."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Previsiblemente aceptará el aplazamiento pero exigirá una postura más dura frente a Bruselas en la negociación."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su postura."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su postura."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: aceptación de Costa y contacto con Feijóo",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: contenido de la carta de Sánchez",
+     "url": "https://www.larazon.es/espana/sanchez-pide-aplazar-enero-consejo-europeo-que-feijoo-negocie-futuro-presupuesto_202612106b1a9675086add055fe85c58.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: aplazamiento del presupuesto 2028-2034",
+     "url": "https://theobjective.com/espana/politica/2026-12-10/sanchez-consejo-europeo-costa-aplazamiento/"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "El Gobierno en funciones salido de las elecciones pide y obtiene aplazar el Consejo Europeo hasta que haya nuevo Ejecutivo."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "European Council building Brussels",
+   "aviso": null,
+   "id": "71360b8ccc",
+   "fecha": "2026-12-10T12:56:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Última hora de la actualidad política, en directo | Costa acepta aplazar el debate sobre los presupuestos europeos tras la petición de Sánchez",
+     "url": "https://elpais.com/espana/2026-12-10/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Costa aplaza el Consejo Europeo de este mes tras recibir la petición de Sánchez de dejar en manos de Feijóo la votación del Presupuesto",
+     "url": "https://www.20minutos.es/nacional/sanchez-pide-posponer-consejo-europeo-este-mes-enero-cuando-previsiblemente-espana-ya-tendra-un-nuevo-gobierno_7071729_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez queda liberado del Consejo Europeo tras aceptar Costa su aplazamiento",
+     "url": "https://theobjective.com/espana/politica/2026-12-10/sanchez-consejo-europeo-costa-aplazamiento/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez pide aplazar a enero el Consejo Europeo para que Feijóo negocie el futuro presupuesto de la UE",
+     "url": "https://www.larazon.es/espana/sanchez-pide-aplazar-enero-consejo-europeo-que-feijoo-negocie-futuro-presupuesto_202612106b1a9675086add055fe85c58.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez pide posponer el Consejo Europeo a enero para no tener que defender la postura de Feijóo",
+     "url": "https://www.eldebate.com/espana/20261210/sanchez-pide-posponer-consejo-europeo-enero-no-tener-defender-postura-feijoo_490277.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Pedro Sánchez pide aplazar el Consejo Europeo hasta que España tenga un nuevo Gobierno",
+     "url": "https://www.diariodesevilla.es/espana/pedro-sanchez-pide-aplazar-consejo-europeo_0_2008706533.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez pide aplazar el Consejo Europeo para que Feijóo pueda acudir como presidente en enero",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-10/sanchez-pide-aplazar-el-consejo-europeo-para-que-feijoo-pueda-acudir-como-presidente-en-enero-7503864/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Brussels_Extraordinary_European_Council%2C_21.09.2001_%28P-008403_00-2%29.jpg/1280px-Brussels_Extraordinary_European_Council%2C_21.09.2001_%28P-008403_00-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Christian Lambiotte",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Brussels_Extraordinary_European_Council,_21.09.2001_(P-008403_00-2).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Vox critica el pacto del PP con los socialistas en Bruselas pero mantiene la negociación de gobierno",
+   "entradilla": "La dirección de Vox se ha declarado este jueves «perpleja» por el acuerdo entre el Partido Popular Europeo y los socialistas en la Eurocámara, aunque mantiene con «prudencia» las conversaciones con el PP para formar gobierno en España.",
+   "que_ha_pasado": [
+    "El PPE y los Socialistas y Demócratas acordaron renovar su coalición en el Parlamento Europeo para la segunda mitad de la legislatura.",
+    "Vox afirma que ese pacto va en una línea «diametralmente opuesta» a lo que negocia con el PP en España.",
+    "Santiago Abascal reunió a la cúpula del partido en plena negociación.",
+    "La Vanguardia informa de que Vox enfría su entrada en el Gobierno, mientras el PP confía en cerrar un acuerdo antes del 23 de diciembre."
+   ],
+   "por_que_importa": "De este acuerdo depende la investidura y la composición del próximo Gobierno de España.",
+   "categoria": "politica",
+   "etiquetas": [
+    "vox",
+    "pp",
+    "negociación de gobierno",
+    "parlamento europeo",
+    "abascal"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Condiciona la formación del Gobierno de España.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve en el choque la prueba de que un Gobierno PP-Vox será inestable y que Vox arrastrará al PP hacia posiciones contrarias al consenso europeo.",
+    "centro": "El PP tiene compromisos distintos en Bruselas y en Madrid; la clave es si Vox convierte el desacuerdo europeo en una condición para la investidura o si es una presión negociadora.",
+    "derecha": "Una parte defiende que el PP debe ser coherente con el cambio que votaron sus electores y no pactar con los socialistas; otra considera razonable separar la política europea de la nacional."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defiende que el acuerdo europeo da estabilidad a la UE y no afecta a la negociación en España."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "No hay base en el material para estimar una postura concreta, más allá de su oposición a un Gobierno PP-Vox."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Considera el pacto PPE-socialistas opuesto al cambio político que negocia en España."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Previsiblemente criticará la negociación PP-Vox en su conjunto."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Previsiblemente criticará la negociación PP-Vox en su conjunto."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: declaraciones de la cúpula de Vox",
+     "url": "https://www.europapress.es/nacional/noticia-vox-advierte-pp-acuerdos-socialistas-bruselas-van-linea-opuesta-negociacion-20261210113945.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: plazo del 23 de diciembre que maneja el PP",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "Primer choque público entre Vox y el PP en la negociación de gobierno tras las elecciones."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados Madrid",
+   "aviso": null,
+   "id": "245a6d44e5",
+   "fecha": "2026-12-10T12:56:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Vox advierte al PP sobre los acuerdos con los socialistas en Bruselas: \"Van en línea opuesta\" a la negociación",
+     "url": "https://www.europapress.es/nacional/noticia-vox-advierte-pp-acuerdos-socialistas-bruselas-van-linea-opuesta-negociacion-20261210113945.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vox enfría la entrada en el gobierno y advierte contra el pacto de populares y socialistas en Bruselas",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Vox critica al PP sobre los acuerdos con los socialdemócratas en Bruselas: \"Van en línea opuesta a la negociación\"",
+     "url": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vox reúne a su cúpula y reitera su voluntad de negociar con el PP con \"prudencia\" pero critica que pacten con los socialistas en la UE",
+     "url": "https://www.20minutos.es/nacional/vox-reune-su-cupula-reitera-su-voluntad-negociar-con-pp-con-prudencia-pero-critica-que-pacten-con-los-socialistas-ue_7071654_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Primera colisión de Vox con el PP en plena negociación del Gobierno por el pacto entre populares y socialistas en la UE",
+     "url": "https://www.elespanol.com/espana/politica/20261210/primera-colision-vox-pp-plena-negociacion-gobierno-pacto-populares-socialistas-ue/1003744489372_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Abascal reúne a la plana mayor de Vox en plenas conversaciones con el PP y avisa de que los acuerdos de Bruselas van en una línea «opuesta»",
+     "url": "https://www.eldebate.com/espana/20261210/abascal-reune-plana-mayor-vox-plenas-conversaciones-pp-avisa-acuerdos-bruselas-linea-opuesta_490205.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-_Congreso_de_los_Diputados_01.jpg/1280px-Madrid_-_Congreso_de_los_Diputados_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Selbymay",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Congreso_de_los_Diputados_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Supersubmarina anuncia un único concierto el 2 de marzo en Madrid, diez años después de su accidente",
+   "entradilla": "El grupo andaluz actuará en el Movistar Arena de Madrid acompañado de artistas como Viva Suecia, Lori Meyers, Arde Bogotá o Dani Martín, y presenta un disco homenaje con versiones de sus canciones.",
+   "que_ha_pasado": [
+    "El concierto, titulado «El despertar de los bichos», será el 2 de marzo de 2027 en el Movistar Arena.",
+    "Es la primera actuación del grupo desde el accidente que frenó su carrera hace diez años.",
+    "La banda publica «De las canciones infinitas», un disco homenaje con versiones de artistas como Vetusta Morla, Zahara, Love of Lesbian o Rozalén.",
+    "El grupo lo describe como «un homenaje a nuestras canciones»."
+   ],
+   "por_que_importa": "Interesa al público del pop-rock español y a la industria musical; no tiene efectos prácticos más allá.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "supersubmarina",
+    "música",
+    "conciertos",
+    "movistar arena"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia cultural sin efectos prácticos generales.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: anuncio del concierto",
+     "url": "https://elpais.com/cultura/2026-12-10/supersubmarina-regresa-para-un-unico-concierto.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: disco de versiones",
+     "url": "https://www.elmundo.es/cultura/musica/2026/12/10/6b1a7fd0fdddff621b8b458c.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Supersubmarina concierto",
+   "aviso": null,
+   "id": "d767fb6c90",
+   "fecha": "2026-12-10T12:56:01+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Supersubmarina regresa solo para un concierto",
+     "url": "https://elpais.com/cultura/2026-12-10/supersubmarina-regresa-para-un-unico-concierto.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Supersubmarina regresa para un único concierto tras el accidente que frenó su carrera: “Será un homenaje a nuestras canciones”",
+     "url": "https://www.eldiario.es/cultura/musica/supersubmarina-regresa-concierto-unico-accidente-sera-homenaje-canciones-banda_1_13725985.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Supersubmarina vuelve a los escenarios, 10 años después del accidente que frenó su carrera, con un concierto el 2 de marzo en Madrid",
+     "url": "https://www.elmundo.es/cultura/musica/2026/12/10/6b1a7fd0fdddff621b8b458c.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Supersubmarina vuelve a los escenarios para un único concierto diez años después de su terrible accidente",
+     "url": "https://www.elcorreo.com/gente-estilo/supersubmarina-vuelve-escenarios-unico-concierto-20261210115630-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Supersubmarina vuelve a los escenarios diez años después de su accidente con un concierto el próximo año",
+     "url": "https://www.20minutos.es/musica/supersubmarina-vuelve-los-escenarios-diez-anos-despues-su-accidente-con-un-concierto-2027-va-ser-una-locura_7071682_0.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Supersubmarina volverá a los escenarios el 2 de marzo en Madrid, diez años después de su accidente",
+     "url": "https://as.com/tikitakas/musica/supersubmarina-volvera-a-los-escenarios-el-2-de-marzo-en-madrid-diez-anos-despues-de-su-accidente-f202612-n/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Supersubmarina_Sonorama_2013.JPG/1280px-Supersubmarina_Sonorama_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Pravdaverita",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Supersubmarina_Sonorama_2013.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El PP reitera que derogará la ley de amnistía y la ley de memoria democrática si gobierna",
+   "entradilla": "La portavoz del PP en el Congreso, Ester Muñoz, ha confirmado este jueves que su partido derogará ambas leyes una vez forme Gobierno y que estudia cambiar el voto exterior y la llamada «ley de nietos».",
+   "que_ha_pasado": [
+    "Ester Muñoz anunció que el PP derogará la Ley de Amnistía y la Ley de Memoria Democrática.",
+    "Calificó ambas cuestiones de «morales».",
+    "La Vanguardia y ABC señalan que derogar la amnistía no revertiría sus efectos, porque ya se ha aplicado a los responsables del procés.",
+    "El PP también estudia cambiar el voto de los españoles en el exterior y de los nacionalizados por la «ley de nietos».",
+    "El PSOE ha respondido que «no permitirá retrocesos» y que estas leyes no pueden ser «moneda de cambio» en la negociación PP-Vox."
+   ],
+   "por_que_importa": "Afecta a la política de memoria y a las víctimas del franquismo, y reabre el debate sobre la amnistía, aunque sus efectos penales ya no se pueden deshacer.",
+   "categoria": "politica",
+   "etiquetas": [
+    "pp",
+    "ley de amnistía",
+    "memoria democrática",
+    "ester muñoz",
+    "psoe",
+    "voto exterior"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Afecta a dos leyes de alcance estatal y a la negociación del próximo Gobierno.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve la derogación de la memoria democrática como un retroceso para las víctimas del franquismo y la de la amnistía como una ruptura de la reconciliación en Cataluña. Desconfía de los cambios en el voto exterior.",
+    "centro": "Derogar la amnistía es sobre todo simbólico, porque sus efectos ya se han producido. En memoria democrática, el debate útil es qué partes concretas se mantienen, como la búsqueda de desaparecidos, y cuáles se cambian.",
+    "derecha": "Considera la amnistía una cesión inaceptable para sostener un Gobierno y la ley de memoria una norma ideológica; derogarlas cumple lo prometido a sus votantes."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Lo presenta como cumplimiento de su programa y una cuestión de principios."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Defiende que ambas leyes sirven a la reconciliación y a los derechos de las víctimas."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Lleva tiempo exigiendo derogar ambas leyes."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Defiende la memoria democrática como política de derechos humanos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Rechaza cualquier retroceso en memoria democrática."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: declaraciones de Ester Muñoz",
+     "url": "https://www.abc.es/espana/pp-derogara-ley-amnistia-ley-memoria-democratica-20261210113521-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: efectos de la derogación",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: cambios en la ley de nietos",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9011fdddffe94d8b4588.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: respuesta del PSOE",
+     "url": "https://www.larazon.es/espana/psoe-activa-frente-feijoo-derogacion-amnistia-memoria-democratica-permitiremos-retrocesos_202612106b1a941d9b69b52b4e3d5e92.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "medida-ley-amnistia",
+     "actualizacion": "El PP confirma que derogará la ley, aunque sus efectos ya se han aplicado."
+    }
+   ],
+   "sugerencia_registro": {
+    "tipo": "promesa",
+    "titulo": "Derogar la Ley de Memoria Democrática",
+    "motivo": "Compromiso reiterado del PP para su próximo Gobierno; conviene seguir si se cumple."
+   },
+   "busqueda_imagen": "Congreso de los Diputados hemiciclo",
+   "aviso": null,
+   "id": "5f85470d18",
+   "fecha": "2026-12-10T12:56:01+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El PP mantiene su compromiso de derogar la ley de Amnistía y la ley de Memoria Democrática",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El PP se reafirma en derogar las leyes de Amnistía y Memoria Democrática y en \"cambiar\" la 'ley de nietos'",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9011fdddffe94d8b4588.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El PP derogará la Ley de Amnistía y la Ley de Memoria Democrática",
+     "url": "https://www.abc.es/espana/pp-derogara-ley-amnistia-ley-memoria-democratica-20261210113521-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El PP derogará la Ley de Memoria Democrática y estudia cambios en el voto exterior",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/pp-derogara-ley-memoria-democratica-estudia-cambios-voto-exterior-2075968.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El PSOE activa el «frente» contra Feijóo por la derogación de la amnistía y la Memoria Democrática: «No permitiremos retrocesos»",
+     "url": "https://www.larazon.es/espana/psoe-activa-frente-feijoo-derogacion-amnistia-memoria-democratica-permitiremos-retrocesos_202612106b1a941d9b69b52b4e3d5e92.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El PP promete derogar la ley de amnistía y la ley de memoria democrática",
+     "url": "https://www.eldebate.com/espana/20261210/pp-asegura-cerrara-pacto-vox-antes-23-diciembre_490132.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Hpa654",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El TSJ de Cataluña aplica la amnistía a Jové y Salvadó y archiva la última causa del 1-O",
+   "entradilla": "El Tribunal Superior de Justicia de Cataluña ha archivado definitivamente la causa por malversación contra los dirigentes de ERC Josep Maria Jové y Lluís Salvadó después de que la justicia europea rechazara las cuestiones prejudiciales.",
+   "que_ha_pasado": [
+    "La Sala Civil y Penal del TSJC aplica la amnistía a Jové y Salvadó, exsecretarios de Vicepresidencia y de Economía de la Generalitat.",
+    "Estaban procesados por malversación por la organización del referéndum del 1 de octubre de 2017.",
+    "La decisión llega después de que el Tribunal de Justicia de la UE rechazara las cuestiones prejudiciales planteadas por el tribunal catalán.",
+    "Con este archivo se cierran las causas contra los dirigentes del procés pendientes de juicio."
+   ],
+   "por_que_importa": "Completa la aplicación judicial de la amnistía al núcleo del procés, justo cuando el PP anuncia que derogará la ley.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "amnistía",
+    "tsjc",
+    "procés",
+    "erc",
+    "josep maria jové",
+    "lluís salvadó"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Cierra la vía penal del 1-O y afecta al debate institucional sobre la amnistía.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Lo ve como el final de una larga resistencia judicial a aplicar una ley aprobada por el Parlamento y avalada en Europa, y como un paso hacia la normalización en Cataluña.",
+    "centro": "Los tribunales aplican la ley vigente tras el aval europeo; quien discrepe debe cambiar la ley, no los jueces. El debate político sobre si la amnistía fue justa sigue abierto.",
+    "derecha": "Considera que se consuma la impunidad por la malversación de fondos públicos en el 1-O, fruto de un pacto político para sostener un Gobierno."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Mantiene que la amnistía fue una cesión política inaceptable y promete derogarla."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende la amnistía como herramienta de reconciliación en Cataluña."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza frontalmente la amnistía y la considera impunidad."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoyó la ley y celebra que se aplique."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Apoyó la ley y critica la resistencia judicial a aplicarla."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: archivo de la causa por el TSJC",
+     "url": "https://elpais.com/espana/catalunya/2026-12-10/el-tribunal-aplica-la-amnistia-a-jove-y-salvado-y-cierra-las-causas-contra-los-lideres-del-proces.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: archivo de la causa por el TSJC",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: archivo de la causa por el TSJC",
+     "url": null
+    }
+   ],
+   "registro": [
+    {
+     "id": "medida-ley-amnistia",
+     "actualizacion": "El TSJC amnistía a Jové y Salvadó y archiva la última causa del 1-O pendiente de juicio."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tribunal Superior de Justicia de Cataluña",
+   "aviso": null,
+   "id": "6be2409aa2",
+   "fecha": "2026-12-10T12:56:02+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La justicia aplica la amnistía a Jové y Salvadó y cierra las causas contra los líderes del ‘procés’",
+     "url": "https://elpais.com/espana/catalunya/2026-12-10/el-tribunal-aplica-la-amnistia-a-jove-y-salvado-y-cierra-las-causas-contra-los-lideres-del-proces.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El TSJC aplica la amnistía a Jové y Salvadó tras el aval de la justicia europea",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704981/tsjc-aplica-amnistia-organizadores-1-aval-justicia-europea.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El TSJ catalán amnistía a los últimos encausados del procés, los excargos de ERC Jové y Salvadó",
+     "url": "https://www.eldiario.es/catalunya/tsj-catalan-amnistia-ultimos-encausados-proces-excargos-erc-jove-salvado_1_13726978.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El TSJ catalán amnistía a Jové y Salvadó (ERC), los 'cerebros del procés'",
+     "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1a92e4e9cf4ac23e8b4588.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Palau_de_Just%C3%ADcia.jpg/1280px-Palau_de_Just%C3%ADcia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Pere López",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palau_de_Just%C3%ADcia.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Detenidos tres hombres por el asesinato de un joven hondureño en Madrid Río en enero",
+   "entradilla": "La Policía Nacional ha detenido a tres miembros de la banda Mara 18, amigos de la víctima, por la muerte a puñaladas de José Armando S. M., de 21 años, hallado muerto el 26 de enero en Madrid Río.",
+   "que_ha_pasado": [
+    "La víctima, un joven hondureño de 21 años, apareció muerto el 26 de enero en Madrid Río, en el distrito de Arganzuela.",
+    "Recibió más de 30 puñaladas.",
+    "Los tres detenidos, de entre 25 y 27 años, pertenecen al grupo juvenil violento Mara 18, según la Policía.",
+    "Los investigadores concluyeron que los autores estaban en el círculo de amigos de la víctima."
+   ],
+   "por_que_importa": "Resuelve un crimen de enero y señala la actividad de bandas juveniles violentas en Madrid.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "madrid",
+    "policía nacional",
+    "mara 18",
+    "bandas juveniles"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Suceso local con relevancia para la seguridad en Madrid.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: detenciones",
+     "url": "https://www.lavanguardia.com/local/madrid/20261210/11704726/tres-detenidos-joven-murio-madrid-rio-30-punaladas.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: detenciones",
+     "url": "https://www.abc.es/espana/madrid/detenidos-tres-miembros-mara-matar-armando-hondureno-20261210111544-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: detenciones",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/detenidos-tres-miembros-mara-18-por-muerte-un-joven-madrid-rio-pasado-enero-2075935.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Madrid Río Arganzuela",
+   "aviso": "Los detenidos no han sido juzgados y se presume su inocencia.",
+   "id": "e506d77459",
+   "fecha": "2026-12-10T12:56:03+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Tres detenidos por el joven que murió en Madrid Río con 30 puñaladas",
+     "url": "https://www.lavanguardia.com/local/madrid/20261210/11704726/tres-detenidos-joven-murio-madrid-rio-30-punaladas.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Detenidos tres miembros de la Mara 18 por matar a Armando, el hondureño degollado en Madrid Río",
+     "url": "https://www.abc.es/espana/madrid/detenidos-tres-miembros-mara-matar-armando-hondureno-20261210111544-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenidos tres miembros de 'Mara 18' por la muerte de un joven en Madrid Río el pasado enero",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/detenidos-tres-miembros-mara-18-por-muerte-un-joven-madrid-rio-pasado-enero-2075935.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Tres detenidos por supuestamente apuñalar más de treinta veces a un joven en Madrid Río",
+     "url": "https://www.larazon.es/madrid/tres-detenidos-supuestamente-apunalar-mas-treinta-veces-joven-madrid-rio_202612106b1a5ad8086add055fe82b93.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Detenidos tres miembros de la Mara 18 por asesinar con más de 30 puñaladas a un joven en Madrid Río",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-10/detenidos-tres-miembros-de-la-mara-18-por-asesinar-con-mas-de-30-punaladas-a-un-joven-en-madrid-rio-7503758/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Esqueleto_-_Arganzuela_-_Madrid_R%C3%ADo_-_02.JPG/1280px-Esqueleto_-_Arganzuela_-_Madrid_R%C3%ADo_-_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Tamorlan",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Esqueleto_-_Arganzuela_-_Madrid_R%C3%ADo_-_02.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La misión europea y japonesa BepiColombo despliega con éxito sus dos sondas en órbita de Mercurio",
+   "entradilla": "Tras ocho años de viaje, la misión de la Agencia Espacial Europea y la japonesa JAXA ha separado sus dos orbitadores alrededor de Mercurio y ha mostrado la primera imagen de su cámara científica principal.",
+   "que_ha_pasado": [
+    "BepiColombo ha culminado la separación de sus dos orbitadores en órbita de Mercurio.",
+    "La nave llevaba ocho años de viaje.",
+    "La misión ha difundido la primera imagen del planeta tomada por su principal cámara científica.",
+    "La misión incorpora tecnología desarrollada en el País Vasco, según El Correo."
+   ],
+   "por_que_importa": "Permitirá estudiar con una precisión sin precedentes el planeta menos conocido del sistema solar interior, con participación de la industria española.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "bepicolombo",
+    "mercurio",
+    "esa",
+    "jaxa",
+    "espacio"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Avance científico relevante sin efectos prácticos inmediatos para los ciudadanos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: despliegue de las sondas",
+     "url": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: despliegue de las sondas",
+     "url": "https://www.lavanguardia.com/ciencia/20261210/11704858/bepicolombo-historia-desplegar-dos-naves-orbita-mercurio.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Correo: despliegue de las sondas",
+     "url": "https://www.elcorreo.com/ciencia/espacio/mision-mercurio-tecnologia-vasca-desplega-exitos-dos-20261210125335-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "BepiColombo spacecraft",
+   "aviso": null,
+   "id": "ede31c4e50",
+   "fecha": "2026-12-10T12:56:03+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "BepiColombo: Europa y Japón hacen historia al desplegar dos sondas espaciales en Mercurio",
+     "url": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "BepiColombo hace historia al desplegar dos naves en órbita de Mercurio",
+     "url": "https://www.lavanguardia.com/ciencia/20261210/11704858/bepicolombo-historia-desplegar-dos-naves-orbita-mercurio.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Desplegadas las dos sondas de la misión a Mercurio con tecnología vasca",
+     "url": "https://www.elcorreo.com/ciencia/espacio/mision-mercurio-tecnologia-vasca-desplega-exitos-dos-20261210125335-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BepiColombo_spacecraft_model.png/1280px-BepiColombo_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "National Aeronautics and Space Administration (NASA)",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Brays Efe cuenta que María Teresa Campos creyó real a Paquita Salas, personaje inspirado en Terelu",
+   "entradilla": "El actor lo relató en el programa «La mesa» de Antena 3, donde habló del peso del personaje creado por Los Javis en su carrera.",
+   "que_ha_pasado": [
+    "Brays Efe fue invitado al programa de Cristina Pardo en Antena 3.",
+    "Contó que se inspiró en Terelu Campos para crear a Paquita Salas.",
+    "Relató que María Teresa Campos pensó que el personaje existía de verdad, algo que él considera «un superpiropo»."
+   ],
+   "por_que_importa": "Anécdota de interés para el público televisivo, sin efectos prácticos.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "brays efe",
+    "paquita salas",
+    "maría teresa campos",
+    "televisión"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: entrevista en La mesa",
+     "url": "https://elpais.com/television/2026-12-10/brays-efe-cuenta-que-se-inspiro-en-terelu-para-paquita-salas-y-que-maria-teresa-campos-penso-que-era-real.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: entrevista en La mesa",
+     "url": "https://www.20minutos.es/television/brays-efe-dia-que-maria-teresa-campos-creyo-real-paquita-salas-considero-un-superpiropo_7071476_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Brays Efe",
+   "aviso": null,
+   "id": "c30e472146",
+   "fecha": "2026-12-10T12:56:03+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Brays Efe cuenta que se inspiró en Terelu para Paquita Salas y que María Teresa Campos pensó que era real",
+     "url": "https://elpais.com/television/2026-12-10/brays-efe-cuenta-que-se-inspiro-en-terelu-para-paquita-salas-y-que-maria-teresa-campos-penso-que-era-real.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Brays Efe y el día que María Teresa Campos creyó real a Paquita Salas: \"Lo considero un superpiropo\"",
+     "url": "https://www.20minutos.es/television/brays-efe-dia-que-maria-teresa-campos-creyo-real-paquita-salas-considero-un-superpiropo_7071476_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Brays Efe recuerda la anécdota de María Teresa Campos con 'Paquita Salas': \"Pensaba que existía de verdad\"",
+     "url": "https://www.larazon.es/television/series/brays-efe-recuerda-anecdota-maria-teresa-campos-paquita-salas-pensaba-que-existia-verdad_202612106b1a7a85a2718e0ca31ebb2c.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Brays_Efe_at_Premios_Goya_2017.jpg/1280px-Brays_Efe_at_Premios_Goya_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ruben Ortega",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Brays_Efe_at_Premios_Goya_2017.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Durek Verrett, marido de Marta Luisa de Noruega, sigue ingresado por una complicación intestinal",
+   "entradilla": "El esposo de la princesa noruega, trasplantado de riñón hace unos meses, fue operado de urgencia hace dos semanas y asegura en Instagram que «todavía no está fuera de peligro».",
+   "que_ha_pasado": [
+    "Verrett fue llevado al hospital por la princesa Marta Luisa hace unas dos semanas.",
+    "Fue operado durante cuatro horas y media por un problema intestinal.",
+    "Sigue ingresado por una infección, según 20minutos.",
+    "Relaciona la complicación con su trasplante de riñón."
+   ],
+   "por_que_importa": "Noticia sobre la salud de un miembro de la familia real noruega; no tiene efectos en España.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "durek verrett",
+    "marta luisa de noruega",
+    "casa real noruega",
+    "salud"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Asunto personal sin efectos prácticos para los lectores.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: estado de salud",
+     "url": "https://elpais.com/gente/2026-12-10/durek-verrett-marido-de-marta-luisa-de-noruega-ingresado-por-una-complicacion-de-su-trasplante-de-rinon-sentia-un-dolor-insoportable.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: estado de salud",
+     "url": "https://www.20minutos.es/gente/chaman-durek-verrett-marido-marta-luisa-noruega-ingresado-urgencia-por-una-grave-complicacion-intestinal_7071505_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Oslo Royal Palace",
+   "aviso": "La información procede principalmente de las publicaciones del propio Verrett en redes sociales.",
+   "id": "ad015af7b4",
+   "fecha": "2026-12-10T12:56:04+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Durek Verrett, marido de Marta Luisa de Noruega, ingresado por una complicación de su trasplante de riñón: “Sentía un dolor insoportable”",
+     "url": "https://elpais.com/gente/2026-12-10/durek-verrett-marido-de-marta-luisa-de-noruega-ingresado-por-una-complicacion-de-su-trasplante-de-rinon-sentia-un-dolor-insoportable.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El chamán Durek Verrett, marido de Marta Luisa de Noruega, a urgencias por una grave complicación intestinal",
+     "url": "https://www.20minutos.es/gente/chaman-durek-verrett-marido-marta-luisa-noruega-ingresado-urgencia-por-una-grave-complicacion-intestinal_7071505_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Durek Verrett, marido de la princesa Marta Luisa de Noruega, aún ingresado tras sufrir una grave complicación intestinal",
+     "url": "https://www.larazon.es/gente/casa-real/durek-verrett-marido-princesa-marta-luisa-noruega-ingresado-sufrir-grave-complicacion-intestinal_202612106b1a6a20a2718e0ca31eae01.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Oslo_palace1.jpg/1280px-Oslo_palace1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "cs:Wikipedista:Li-sung",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Oslo_palace1.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Una lancha de 1.800 caballos en A Guarda llevó a la detención del narcotraficante Sito Miñanco",
+   "entradilla": "La operación conjunta de Vigilancia Aduanera, Policía Nacional y la DEA estadounidense se ha saldado con 15 detenidos, entre ellos Sito Miñanco, de 71 años.",
+   "que_ha_pasado": [
+    "Los investigadores localizaron en A Guarda (Pontevedra) una lancha con cuatro motores y 1.800 caballos de potencia conjunta.",
+    "La operación, de Vigilancia Aduanera, Policía Nacional y DEA, terminó con 15 detenidos.",
+    "Según Heraldo, Miñanco se tiró al agua al ver a los agentes y tuvo que ser sacado por la Policía.",
+    "La Policía explicó los detalles del operativo en A Coruña."
+   ],
+   "por_que_importa": "Afecta a la lucha contra el narcotráfico en las costas gallegas, un problema persistente en la zona.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "sito miñanco",
+    "narcotráfico",
+    "vigilancia aduanera",
+    "galicia",
+    "dea"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Operación relevante contra el narcotráfico con efecto principalmente en Galicia.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: detalles de la operación",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/una-lancha-1-800-caballos-guarda-delato-historico-narcotraficante-sito-minanco-2076031.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: detalles de la operación",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-10/lancha-1-800-caballos-delato-sito-minanco/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: detalles de la operación",
+     "url": "https://www.larazon.es/sociedad/lancha-1800-caballos-delato-historico-narcotraficante-sito-minanco_202612106b1a89e5d217125ea39a7782.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "A Guarda puerto Pontevedra",
+   "aviso": "Los detenidos no han sido juzgados y se presume su inocencia.",
+   "id": "a433a3af5e",
+   "fecha": "2026-12-10T12:56:04+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Una lancha de 1.800 caballos en A Guarda delató al histórico narcotraficante Sito Miñanco",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/una-lancha-1-800-caballos-guarda-delato-historico-narcotraficante-sito-minanco-2076031.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Una lancha de 1.800 caballos delató al histórico narcotraficante Sito Miñanco",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-10/lancha-1-800-caballos-delato-sito-minanco/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Una lancha de 1.800 caballos delató al histórico narcotraficante Sito Miñanco",
+     "url": "https://www.larazon.es/sociedad/lancha-1800-caballos-delato-historico-narcotraficante-sito-minanco_202612106b1a89e5d217125ea39a7782.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Una lancha de 1.800 caballos delató al histórico narcotraficante Sito Miñanco",
+     "url": "https://www.diariodesevilla.es/videos/video-lancha-1-800-caballos-delato_8_2008706635.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Villa_Borimquen_na_Guarda.jpg/1280px-Villa_Borimquen_na_Guarda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Estevoaei",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Villa_Borimquen_na_Guarda.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Real Madrid gana 2-4 al Arsenal en Londres y mantiene el pleno en la Liga de Campeones",
+   "entradilla": "El equipo blanco logró en el Emirates Stadium su primera victoria en ese campo, con un doblete de Kylian Mbappé, y sigue líder en solitario de la competición.",
+   "que_ha_pasado": [
+    "El Real Madrid venció 2-4 al Arsenal en el Emirates Stadium.",
+    "Kylian Mbappé marcó dos goles.",
+    "Es la primera victoria madridista en ese estadio.",
+    "Vinicius no jugó ningún minuto.",
+    "El equipo mantiene todas las victorias en la fase de liga y el liderato."
+   ],
+   "por_que_importa": "Interesa a los aficionados al fútbol; refuerza las opciones del Real Madrid en la Champions.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "arsenal",
+    "champions league",
+    "mbappé"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Resultado deportivo sin efectos prácticos generales.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: crónica del partido",
+     "url": "https://www.20minutos.es/deportes/futbol/arsenal-real-madrid-champions-directo-ultima-hora-goles-resultado-jornada-6-fase-liga_7071286_6.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: crónica del partido",
+     "url": "https://www.diariodesevilla.es/deportes/real-madrid-museo-champions-conquista_0_2008698096.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: crónica del partido",
+     "url": "https://www.libertaddigital.com/deportes/champions/2026-12-09/punetazo-en-la-mesa-del-madrid-en-el-emirates-7503660/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Emirates Stadium London",
+   "aviso": null,
+   "id": "d1edb54504",
+   "fecha": "2026-12-10T12:56:05+00:00",
+   "fuentes": [
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Golpe de autoridad del Real Madrid en Champions: exhibición ante el Arsenal y primera victoria en el Emirates",
+     "url": "https://www.20minutos.es/deportes/futbol/arsenal-real-madrid-champions-directo-ultima-hora-goles-resultado-jornada-6-fase-liga_7071286_6.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Jarro de agua fría para el Real Madrid tras su exhibición ante el Arsenal en Champions",
+     "url": "https://www.larazon.es/deportes/futbol/jarro-agua-fria-real-madrid-exhibicion-arsenal-champions_202612106b1a8c97a2718e0ca31eca7a.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un Real Madrid de museo en la Champions conquista el Emirates Stadium (2-4)",
+     "url": "https://www.diariodesevilla.es/deportes/real-madrid-museo-champions-conquista_0_2008698096.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Puñetazo en la mesa del Madrid en el Emirates",
+     "url": "https://www.libertaddigital.com/deportes/champions/2026-12-09/punetazo-en-la-mesa-del-madrid-en-el-emirates-7503660/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La jueza Beatriz Biedma, que procesó a David Sánchez, denuncia amenazas de muerte",
+   "entradilla": "La magistrada de Badajoz ha acudido a la Policía Nacional tras recibir un correo con insultos y amenazas, días después de que Interior le retirara la escolta, según varios medios.",
+   "que_ha_pasado": [
+    "Beatriz Biedma presentó una denuncia en una comisaría de la Policía Nacional.",
+    "Recibió un correo electrónico con insultos y amenazas de muerte contra ella y sus hijas.",
+    "Según La Razón, citada por Libertad Digital, el Ministerio del Interior le había retirado el dispositivo de escolta días antes; El Debate habla de una reducción.",
+    "Días antes había recibido el Premio Justicia Andalucía a la trayectoria profesional.",
+    "La jueza ya había denunciado presiones y maniobras para desprestigiarla."
+   ],
+   "por_que_importa": "Afecta a la seguridad e independencia de los jueces que instruyen causas con implicaciones políticas.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "beatriz biedma",
+    "david sánchez",
+    "amenazas",
+    "ministerio del interior",
+    "independencia judicial"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a la protección de los jueces y a la confianza en la justicia.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Condena sin reservas las amenazas a cualquier juez. Recuerda que las decisiones sobre escoltas las toman técnicos policiales según el nivel de riesgo y pide no politizarlas.",
+    "centro": "Las amenazas a un juez son un ataque a todo el sistema judicial. Interior debería explicar con qué criterio técnico redujo o retiró la escolta y revisarlo tras la denuncia.",
+    "derecha": "Ve una relación entre la retirada de la escolta y la exposición de la jueza por investigar al hermano del presidente, y exige que se le restituya la protección y se depuren responsabilidades."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Condenará las amenazas y pedirá explicaciones a Interior por la retirada de la escolta."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Condenará las amenazas y defenderá que la escolta depende de criterios técnicos de riesgo."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Condenará las amenazas y responsabilizará al ministro del Interior."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su postura."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su postura."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: denuncia de la jueza",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-10/juez-biedma-denuncia/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: denuncia de la jueza",
+     "url": "https://www.diariodesevilla.es/andalucia/jueza-caso-david-sanchez-denuncia-amenazas-muerte-junta-andalucia_0_2008706089.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: denuncia de la jueza",
+     "url": "https://www.libertaddigital.com/espana/2026-12-09/amenazas-de-muerte-a-la-juez-biedma-despues-de-que-marlaska-le-retirase-la-escolta-que-pena-que-no-te-han-matado-7503650/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [
+    {
+     "id": "juicio-david-sanchez",
+     "actualizacion": "La jueza que procesó a David Sánchez denuncia amenazas de muerte tras la retirada de su escolta."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de Justicia Badajoz",
+   "aviso": "Los medios difieren sobre si Interior retiró o redujo la escolta; el material recibido no incluye la versión del Ministerio.",
+   "id": "d34f0d6a4b",
+   "fecha": "2026-12-10T12:56:05+00:00",
+   "fuentes": [
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La juez Biedma presenta una denuncia tras recibir amenazas de muerte e insultos",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-10/juez-biedma-denuncia/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La juez Biedma recibe una amenaza de muerte tras Interior reducirle la escolta: «Tendrían que matar a tus hijas y después a ti»",
+     "url": "https://www.eldebate.com/espana/20261209/juez-biedma-recibe-amenaza-muerte-interior-reducirle-escolta-tendrian-matar-tus-hijas-despues-ti_490077.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La jueza del caso David Sánchez denuncia amenazas de muerte días después de ser premiada por la Junta de Andalucía",
+     "url": "https://www.diariodesevilla.es/andalucia/jueza-caso-david-sanchez-denuncia-amenazas-muerte-junta-andalucia_0_2008706089.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Amenazas de muerte a la juez Biedma después de que Marlaska le retirase la escolta: \"Qué pena que no te han matado\"",
+     "url": "https://www.libertaddigital.com/espana/2026-12-09/amenazas-de-muerte-a-la-juez-biedma-despues-de-que-marlaska-le-retirase-la-escolta-que-pena-que-no-te-han-matado-7503650/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
