@@ -47,6 +47,15 @@ function haceCuanto(iso) {
   return new Date(iso).toLocaleDateString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 }
 
+function fechaPublicacion(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (isNaN(d)) return "";
+  const dia = d.toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric", timeZone: "Europe/Madrid" });
+  const hora = d.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
+  return `<time class="publicada" datetime="${esc(iso)}" title="Publicada ${haceCuanto(iso)}">${esc(dia)} · ${esc(hora)}</time>`;
+}
+
 /* ---------- Portada ---------- */
 async function iniciarPortada() {
   const [edicion, categorias, partidos] = await Promise.all([cargar("edicion.json"), cargar("categorias.json"), cargar("partidos.json")]);
@@ -153,6 +162,7 @@ async function iniciarPortada() {
       <div class="cuerpo">
         <div class="meta"><span>${esc(c.nombre)}</span>${medidorImpacto(n.impacto)}</div>
         <h2 class="titular">${esc(n.titular)}</h2>
+        ${fechaPublicacion(n.fecha)}
         <p class="entradilla">${esc(n.entradilla)}</p>
         ${v ? `<p class="vision-corta ${prefs.mirada}"><b>Visión ${NOMBRE_MIRADA[prefs.mirada].toLowerCase()}</b>${esc(v)}</p>` : ""}
         ${barraCobertura(n.cobertura)}
@@ -172,6 +182,7 @@ async function iniciarPortada() {
       <div class="contenido">
         <div class="meta"><span>${esc(cats[n.categoria]?.nombre || n.categoria)} · ${esc(n.ambito || "")}</span>${medidorImpacto(n.impacto)}</div>
         <h2 class="titular">${esc(n.titular)}</h2>
+        ${fechaPublicacion(n.fecha)}
         <p class="entradilla">${esc(n.entradilla)}</p>
         ${n.etiquetas?.length ? `<div class="etiquetas">${n.etiquetas.map((e) => `<span>#${esc(e)}</span>`).join("")}</div>` : ""}
         ${n.aviso ? `<p class="aviso seccion">⚠️ ${esc(n.aviso)}</p>` : ""}
