@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T20:26:22+00:00",
+ "actualizado": "2026-12-11T06:53:48+00:00",
  "noticias": [
   {
    "titular": "Prisión sin fianza para los tres detenidos por la muerte de un hombre que defendió a una camarera en Valencia",
@@ -7805,11 +7805,27 @@
      "mirada": "derecha",
      "titulo": "Puñetazo en la mesa del Madrid en el Emirates",
      "url": "https://www.libertaddigital.com/deportes/champions/2026-12-09/punetazo-en-la-mesa-del-madrid-en-el-emirates-7503660/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Arsenal 2-4 Real Madrid | Resumen",
+     "url": "https://www.marca.com/futbol/champions-league/2026/12/09/arsenal-2-4-real-madrid-resumen-video.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Imágenes que no quizás no viste de la victoria del Real Madrid ante el Arsenal",
+     "url": "https://as.com/futbol/fotorrelato/imagenes-que-no-quizas-no-viste-de-la-victoria-del-real-madrid-ante-el-arsenal-f202612-f/"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
+    "centro": 4,
     "derecha": 2
    },
    "imagen": null,
@@ -8110,12 +8126,20 @@
      "mirada": "derecha",
      "titulo": "Cebrián pierde la batalla por la dirección de la RAE: Inés Fernández-Ordóñez hace historia",
      "url": "https://www.libertaddigital.com/cultura/2026-12-10/cebrian-pierde-la-batalla-por-la-direccion-de-la-rae-ines-fernandez-ordonez-hace-historia-7504119/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La filóloga Inés Fernández-Ordóñez se convierte en la primera directora de la RAE tras vencer a Cebrián",
+     "url": "https://www.eldebate.com/cultura/20261210/filologa-ines-fernandezordonez-convierte-primera-directora-rae-vencer-cebrian_490499.html"
     }
    ],
    "cobertura": {
     "izquierda": 3,
     "centro": 5,
-    "derecha": 7
+    "derecha": 8
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg/1280px-Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8538,12 +8562,60 @@
      "mirada": "derecha",
      "titulo": "¿Quién es Gadi Eisenkot, el nuevo primer ministro de Israel?",
      "url": "https://www.larazon.es/internacional/quien-gadi-eisenkot-nuevo-primer-ministro-israel_202612106b1b097cecb81f0eaee8a687.html"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Gadi Eisenkot gana el voto de confianza en el Parlamento y se convierte en nuevo primer ministro de Israel",
+     "url": "https://www.europapress.es/internacional/noticia-gadi-eisenkot-gana-voto-confianza-parlamento-convierte-nuevo-primer-ministro-israel-20261210212225.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Eisenkot desbanca a Netanyahu y se convierte en el nuevo primer ministro de Israel",
+     "url": "https://www.infolibre.es/internacional/eisenkot-desbanca-netanyahu-convierte-nuevo-primer-ministro-israel_1_2242333.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Gadi Eisenkot, elegido primer ministro de Israel por el Parlamento",
+     "url": "https://www.diariodesevilla.es/mundo/gadi-eisenkot-elegido-primer-ministro_0_2008710912.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Eisenkot logra un acuerdo que parecía imposible y es investido primer ministro de Israel",
+     "url": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-11/eisenkot-logra-un-acuerdo-que-parecia-imposibe-y-es-investido-primer-ministro-de-israel-7504181/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Eisenkot es investido primer ministro de Israel y desaloja a Netanyahu del poder tras tres años de genocidio",
+     "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Gadi Eisenkot es elegido primer ministro de Israel: ¿qué cambios se esperan tras la salida de Netanyahu?",
+     "url": "https://www.eldebate.com/internacional/20261210/gadi-eisenkot-electo-primer-ministro-israel-cambios-esperan-salida-netanyahu_490521.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 3
+    "izquierda": 3,
+    "centro": 5,
+    "derecha": 5
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Knesset_Menorah_P5200006.JPG/1280px-Knesset_Menorah_P5200006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
