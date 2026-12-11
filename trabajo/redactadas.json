@@ -1,594 +1,893 @@
 {
- "1734a1529a": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: fallecimiento confirmado en un comunicado en Instagram",
-    "url": "https://www.abc.es/cultura/musica/muere-don-mclean-compositor-american-pie-anos-20261210225007-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: causa de la muerte y biografía",
-    "url": "https://www.eldiario.es/cultura/muere-don-mclean-cantante-compositor-american-pie_1_13728813.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "Muere Don McLean, autor de 'American Pie', a los 81 años",
-  "entradilla": "El cantautor estadounidense Don McLean murió este jueves 10 de diciembre en un centro médico de Palm Springs (California) por un paro cardíaco, según un comunicado difundido en su perfil de Instagram.",
+ "814e69de75": {
+  "titular": "Feijóo pide al Gobierno en funciones votar el lunes en la UE contra levantar las sanciones a Delcy Rodríguez",
+  "entradilla": "El PP reclamó este viernes que España se oponga en el Consejo de Asuntos Exteriores del lunes al levantamiento de las sanciones europeas a la presidenta de Venezuela, Delcy Rodríguez.",
   "que_ha_pasado": [
-   "McLean nació en Nueva York en 1945 y tenía 81 años.",
-   "La causa fue un paro cardíaco por complicaciones de una enfermedad del corazón, según su representante.",
-   "Era conocido sobre todo por 'American Pie', canción del álbum del mismo nombre publicada en 1972.",
-   "Había anunciado una gira de despedida para mayo de 2027, según Heraldo de Aragón."
+   "Los ministros de Exteriores de la UE votan el lunes en Bruselas si levantan las sanciones a Delcy Rodríguez.",
+   "El PP pide que se mantengan al menos hasta la liberación inmediata e incondicional de los presos políticos, según ABC y El Mundo.",
+   "Feijóo trasladó su postura al presidente del Partido Popular Europeo, Manfred Weber, según Diario de Sevilla.",
+   "Estados Unidos ya levantó sus sanciones en abril, según elDiario.es; El Español atribuye la propuesta europea al ministro Albares, que la impulsó en febrero.",
+   "El PP usa el argumento de Sánchez para aplazar a enero otra negociación europea: un Gobierno en funciones no debe comprometer al siguiente."
   ],
-  "por_que_importa": "'American Pie' es una de las canciones más conocidas de la música popular estadounidense del siglo XX; su muerte cierra una etapa del folk-rock.",
-  "categoria": "cultura",
+  "por_que_importa": "Marca la política exterior de España hacia Venezuela en pleno traspaso de poder entre el Gobierno saliente y el que salga de la investidura de Feijóo.",
+  "categoria": "politica",
   "etiquetas": [
-   "don mclean",
-   "american pie",
-   "música",
-   "folk",
-   "obituario"
+   "venezuela",
+   "delcy rodríguez",
+   "unión europea",
+   "feijóo",
+   "gobierno en funciones",
+   "sanciones"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Fallecimiento de una figura cultural internacional, sin efectos prácticos en España.",
+  "impacto": 5,
+  "impacto_motivo": "Decisión de política exterior con efecto limitado sobre la vida diaria en España, pero relevante para la relación con Venezuela y con la UE.",
   "ambito": "internacional",
-  "busqueda_imagen": "Don McLean concierto"
- },
- "7753ba561a": {
   "visiones": {
-   "izquierda": "Una mayor recaudación permite sostener pensiones, sanidad y educación, y España sigue por debajo de la media de la zona euro. Lo importante es quién paga: que el esfuerzo recaiga más en rentas altas y grandes empresas.",
-   "centro": "El dato confirma una subida rápida, en buena parte por cotizaciones y por no deflactar tramos con la inflación. Falta saber cuánto se debe a más empleo y cuánto a más carga por contribuyente, y qué servicios se obtienen a cambio.",
-   "derecha": "Es la prueba de que el anterior Gobierno ha subido la carga sobre familias y empresas mientras el paro sigue entre los más altos de la OCDE. Pide bajar impuestos y cotizaciones para favorecer la inversión y el empleo."
+   "izquierda": "Las sanciones no han cambiado el régimen venezolano y dificultan el diálogo; si EE UU ya las levantó, mantenerlas deja a Europa sin influencia. Además, el PP usa la política exterior como arma en el traspaso de poder.",
+   "centro": "Ambos tienen parte de razón: un Gobierno en funciones no debería fijar posiciones nuevas, pero esta propuesta es anterior a las elecciones. La clave es si hay avances verificables con los presos políticos.",
+   "derecha": "Levantar sanciones sin la liberación de presos premia a un régimen represor. Si Sánchez dijo que un Gobierno en funciones no debe comprometer al siguiente, debe aplicar el mismo criterio aquí."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "en contra",
-    "argumento": "Considera que la presión fiscal es excesiva y defiende rebajas de impuestos como la del IVA de la primera vivienda y de alimentos básicos."
+    "argumento": "Pide mantener las sanciones hasta la liberación de los presos políticos y que el Gobierno en funciones no comprometa al próximo."
    },
    {
     "partido": "psoe",
     "postura": "con matices",
-    "argumento": "Atribuiría la subida al crecimiento del empleo y de los salarios más que a nuevos impuestos, y recordaría que la presión sigue por debajo de la media europea."
+    "argumento": "Defendería la propuesta de su Gobierno como vía para reabrir el diálogo con Venezuela, en línea con la decisión de EE UU."
    },
    {
     "partido": "vox",
     "postura": "en contra",
-    "argumento": "Defiende una reducción general de impuestos y del gasto político; ve el dato como un 'infierno fiscal' sobre clases medias."
+    "argumento": "Rechaza cualquier gesto hacia el chavismo y suele acusar al PSOE de connivencia con el régimen venezolano."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Apoya una recaudación alta para financiar el Estado del bienestar, pero pide que crezca por impuestos a grandes fortunas y empresas, no por rentas del trabajo."
+    "postura": "a favor",
+    "argumento": "Ha criticado las sanciones como medida que castiga a la población y favorece la vía del diálogo."
    },
    {
     "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Defiende más fiscalidad progresiva sobre bancos, energéticas y grandes patrimonios para reforzar los servicios públicos."
+    "postura": "a favor",
+    "argumento": "Se ha opuesto históricamente a las sanciones a Venezuela y las considera injerencia."
    }
   ],
   "pruebas": [
    {
-    "tipo": "datos",
-    "descripcion": "OCDE, informe Revenue Statistics 2026 (citado por la prensa)",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: petición formal del PP y votación del lunes",
+    "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: datos del informe y media de la OCDE",
-    "url": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html"
+    "descripcion": "ABC: condición de liberación de presos",
+    "url": "https://www.abc.es/espana/feijoo-exige-moncloa-vote-favor-levantar-sanciones-20261211130838-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: subida de 0,9 puntos en 2025",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/11/presion-fiscal-espana-maximo-ocde-cotizaciones-2076148.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: subida de 1,1 puntos y comparación del paro",
-    "url": "https://www.larazon.es/economia/sanchez-deja-una-presion-fiscal-record-que-crece-el-triple-que-en-la-ocde-y-la-segunda-tasa-de-paro-mas-alta-de-los-paises-desarrollados_202612106b1ad131d217125ea39ab339.html"
+    "descripcion": "El Español: origen de la propuesta en el Ministerio de Exteriores",
+    "url": "https://www.elespanol.com/espana/politica/20261211/feijoo-exige-sanchez-oponga-levantar-sanciones-ue-delcy-estrecha-relacion/1003744491124_0.html"
    }
   ],
   "registro": [
    {
-    "id": "promesa-pp-auditoria-100-dias",
-    "actualizacion": "La OCDE sitúa la presión fiscal en el 37,6 % del PIB, punto de partida para la auditoría de gasto e ingresos prometida."
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Nuevo choque entre PP y Gobierno en funciones durante el traspaso de poder tras el 29-N."
    }
   ],
   "sugerencia_registro": null,
-  "aviso": "Los medios difieren en la subida de 2025: Heraldo habla de 0,9 puntos y La Razón de 1,1 puntos.",
-  "titular": "La presión fiscal en España sube al 37,6 % del PIB en 2025, tres veces más que la media de la OCDE",
-  "entradilla": "El informe Revenue Statistics 2026 de la OCDE, publicado el 10 de diciembre, sitúa la recaudación de impuestos y cotizaciones en España en el 37,6 % del PIB, un máximo para el país.",
-  "que_ha_pasado": [
-   "La presión fiscal española alcanzó el 37,6 % del PIB en 2025.",
-   "La media de la OCDE subió 0,3 puntos, hasta un máximo histórico del 34,2 %.",
-   "En el conjunto de la OCDE la subida se debe sobre todo a la tributación del trabajo; Heraldo cita las cotizaciones como factor en España.",
-   "La Razón añade que España tiene la segunda tasa de paro más alta de los países desarrollados."
-  ],
-  "por_que_importa": "La presión fiscal mide cuánto de la riqueza del país pasa por el Estado en impuestos y cotizaciones; afecta a trabajadores, empresas y al margen del nuevo Gobierno para bajar o subir impuestos.",
-  "categoria": "economia",
-  "etiquetas": [
-   "presión fiscal",
-   "ocde",
-   "impuestos",
-   "cotizaciones",
-   "recaudación"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Dato estructural que afecta a todos los contribuyentes y condiciona la política fiscal del próximo Gobierno.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Agencia Tributaria sede Madrid"
+  "busqueda_imagen": "Consejo de la Unión Europea Bruselas",
+  "aviso": "Que la propuesta partiera de Albares en febrero lo afirma solo El Español."
  },
- "b4f29301ff": {
-  "visiones": {
-   "izquierda": "Valora que el Nobel respalde a la justicia internacional y a la comisión de la ONU sobre Gaza, y ve en las sanciones de EE UU a la CPI un ataque al Estado de derecho global.",
-   "centro": "La CPI necesita respaldo de los Estados para funcionar, pero su legitimidad depende de que se la perciba imparcial. Que Israel, EE UU y Rusia la cuestionen a la vez muestra lo difícil que es ese equilibrio.",
-   "derecha": "Comparte la defensa de un orden basado en normas frente a Rusia, pero ve con reservas equiparar a EE UU con Rusia y considera discutible la conclusión de genocidio sobre Israel, que se defendía de un ataque terrorista."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: discurso de Pillay en Oslo",
-    "url": "https://www.lavanguardia.com/internacional/20261210/11705259/pillay-denuncia-ataques-vergonzosos-justicia-internacional-recoger-premio-nobel.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: reacción de Israel",
-    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/navi-pillay-nobel-paz-critica-rusia-eeuu-oslo-2076200.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "Navi Pillay recoge el Nobel de la Paz y acusa a EE UU y Rusia de atacar a la Corte Penal Internacional",
-  "entradilla": "La jurista sudafricana Navi Pillay recibió el 10 de diciembre en Oslo el Nobel de la Paz 2026 y pidió respeto para la Corte Penal Internacional frente a las presiones de Estados Unidos y Rusia.",
+ "e93a14fb3d": {
+  "titular": "Muere Punch, el macaco del zoo de Ichikawa que se hizo viral abrazado a un peluche",
+  "entradilla": "El zoológico de Ichikawa (Japón) anunció este viernes la muerte de Punch, un macaco japonés de un año rechazado por su madre que se hizo famoso en internet en 2026.",
   "que_ha_pasado": [
-   "Pillay calificó de «ataques vergonzosos» las acciones contra la justicia internacional, según La Vanguardia.",
-   "Acusó a EE UU y Rusia de boicotear a la Corte Penal Internacional.",
-   "Defendió el trabajo de la comisión de la ONU que concluyó que en Gaza se perpetraba un genocidio.",
-   "Israel la acusó de encubrir el antisemitismo.",
-   "La reina Mette-Marit de Noruega no asistió por su baja médica tras un trasplante pulmonar; acudió la princesa Ingrid Alexandra con su padre."
+   "El zoo informó de que murió el 11 de diciembre en su hospital veterinario.",
+   "Llevaba días letárgico, sin apetito y aislado del grupo, según Heraldo y La Razón.",
+   "Diario de Sevilla atribuye la muerte a una infección intestinal por un parásito; Heraldo dice que la causa está en investigación.",
+   "Se hizo popular por abrazar un orangután de peluche tras ser rechazado por su madre y atraía a cientos de visitantes."
   ],
-  "por_que_importa": "El Nobel da visibilidad a la disputa sobre la autoridad de la Corte Penal Internacional, de la que España es Estado parte.",
-  "categoria": "internacional",
+  "por_que_importa": "Es una noticia de interés humano sin efectos prácticos; refleja el alcance de los fenómenos virales.",
+  "categoria": "sociedad",
   "etiquetas": [
-   "navi pillay",
-   "nobel de la paz",
-   "corte penal internacional",
-   "gaza",
-   "onu"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Acto simbólico de alcance internacional, sin efectos directos en España.",
-  "ambito": "internacional",
-  "busqueda_imagen": "Ayuntamiento de Oslo Nobel"
- },
- "b85100fd9a": {
-  "visiones": {
-   "izquierda": "Muestra que las grandes tecnológicas necesitan controles públicos más estrictos y transparencia, y no basta con disculpas a puerta cerrada.",
-   "centro": "Falta conocer qué volumen de chips se desvió y por qué vía. Lo relevante es si los nuevos controles de Nvidia son verificables.",
-   "derecha": "Lo ve como un asunto de seguridad nacional frente a China y pide que la empresa responda y que se apliquen con rigor los controles de exportación."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: declaración escrita de Huang",
-    "url": "https://elpais.com/us/2026-12-10/jensen-huang-testifica-en-el-congreso-para-aclarar-si-conocia-el-desvio-de-chips-de-nvidia-a-china.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: compromisos sobre los chips Vera Rubin",
-    "url": "https://www.eldiario.es/economia/jensen-huang-promete-reforzar-control-chips-disculpa-congreso-eeuu-cometi-grave-error-personal_1_13728612.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": "La comparecencia fue a puerta cerrada; el material recibido no detalla en qué consistió la relación personal ni su vínculo exacto con el desvío de chips.",
-  "titular": "Jensen Huang reconoce ante el Congreso de EE UU que chips de Nvidia llegaron a China y promete más control",
-  "entradilla": "El consejero delegado de Nvidia compareció a puerta cerrada ante la comisión de Inteligencia de la Cámara de Representantes de EE UU, que investiga el desvío de chips de la compañía a China.",
-  "que_ha_pasado": [
-   "En su declaración escrita, Huang admite que microprocesadores de Nvidia llegaron a Pekín.",
-   "Calificó una relación personal suya de «grave error personal» y «falta de juicio» en materia de seguridad, según El País.",
-   "Anunció que Nvidia limitará las ventas de sus chips de próxima generación Vera Rubin para evitar que acaben en China.",
-   "La comparecencia fue a puerta cerrada."
-  ],
-  "por_que_importa": "Los chips de Nvidia son clave para la inteligencia artificial y su exportación a China está restringida por EE UU; el caso puede endurecer los controles y afectar al mercado mundial de semiconductores.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "nvidia",
-   "jensen huang",
-   "chips",
-   "china",
-   "estados unidos",
-   "inteligencia artificial"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a una empresa clave del sector tecnológico mundial y a la relación EE UU-China; efecto indirecto en España.",
-  "ambito": "internacional",
-  "busqueda_imagen": "Nvidia sede Santa Clara"
- },
- "6c1feba6ed": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: entrevista con el fundador del museo",
-    "url": "https://elpais.com/gente/2026-12-10/revelado-el-comprador-del-vestido-de-la-venganza-de-diana-de-gales-el-museo-de-la-moda-de-chile.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: precio y fecha de la exposición",
-    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/vestido-venganza-diana-museo-moda-chile-2076253.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "El Museo de la Moda de Chile compra el «vestido de la venganza» de Diana de Gales",
-  "entradilla": "El Museo de la Moda de Santiago de Chile es el comprador del vestido de Diana de Gales conocido como «vestido de la venganza», subastado por Sotheby's. Lo expondrá en París en junio de 2027.",
-  "que_ha_pasado": [
-   "Heraldo cifra el precio en 7,196 millones de dólares; El País, en 6,6 millones de euros tras impuestos y comisiones.",
-   "El fundador del museo dijo a El País que planean una exposición en París para conmemorar la muerte de Diana.",
-   "El museo afirma que quiere preservar y exhibir la prenda, a la que considera «patrimonio mundial»."
-  ],
-  "por_que_importa": "Es una de las prendas más conocidas de la familia real británica y quedará expuesta al público en lugar de en una colección privada.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "diana de gales",
-   "subasta",
-   "sotheby's",
-   "museo de la moda",
-   "moda"
+   "punch",
+   "japón",
+   "animales",
+   "zoo de ichikawa",
+   "redes sociales"
   ],
   "impacto": 1,
   "impacto_motivo": "Curiosidad sin efectos prácticos.",
   "ambito": "internacional",
-  "busqueda_imagen": "Sotheby's subasta sala"
- },
- "19a91237d2": {
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País: detalles de la intervención",
-    "url": "https://elpais.com/espana/madrid/2026-12-11/julieta-recibio-los-pulmones-mas-pequenos-del-mundo-de-apenas-ocho-centimetros.html"
+    "descripcion": "ABC: comunicado del zoo de Ichikawa",
+    "url": "https://www.abc.es/sociedad/muere-punch-mono-japones-conmovio-mundo-tras-20261211101450-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: diagnóstico y tratamiento con ECMO",
-    "url": "https://www.abc.es/sociedad/recien-nacida-julieta-vuelve-respirar-gracias-doble-20261211000000-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: técnica del doble injerto",
-    "url": "https://www.eldiario.es/sociedad/julieta-respira-gracias-trasplante-pulmones-pequenos-mundo-cabian-palma-mano_1_13697019.html"
+    "descripcion": "Heraldo de Aragón: causa en investigación",
+    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/muere-punch-pequeno-mono-que-se-hizo-viral-con-su-peluche-tras-ser-rechazado-por-su-madre-2076295.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "El récord mundial lo atribuyen los medios citando al hospital; no consta una verificación independiente.",
-  "titular": "La Paz trasplanta a una bebé los pulmones de un recién nacido de tres días, de apenas ocho centímetros",
-  "entradilla": "El Hospital Universitario La Paz de Madrid trasplantó los pulmones de un donante de tres días a Julieta, una bebé de casi seis meses con déficit de surfactante. Medios lo describen como los pulmones más pequeños trasplantados en el mundo.",
+  "busqueda_imagen": "macaco japonés",
+  "aviso": "Los medios difieren sobre la causa de la muerte: un medio cita un parásito intestinal y otro dice que sigue en investigación."
+ },
+ "3e2b6682b0": {
+  "titular": "Transportes licita por 846.661 euros el estudio para conectar Teruel con el AVE Madrid-Barcelona",
+  "entradilla": "El Ministerio de Transportes ha sacado a concurso el estudio de viabilidad técnica y económica de un enlace ferroviario entre Teruel y la línea de alta velocidad Madrid-Barcelona, en el entorno de Calatayud.",
   "que_ha_pasado": [
-   "A los dos meses diagnosticaron a Julieta déficit de surfactante, una enfermedad que impide a los pulmones oxigenar bien.",
-   "Pasó meses conectada a una máquina ECMO, que oxigena la sangre fuera del cuerpo.",
-   "Recibió un doble trasplante pulmonar de un recién nacido de tres días; los órganos medían unos ocho centímetros.",
-   "Los médicos le aplicarán un «doble injerto» para que asimile los pulmones sin rechazo, según elDiario.es."
+   "El contrato es para redactar un estudio de viabilidad, no para construir la línea.",
+   "El enlace partiría del entorno de Calatayud, según El País y elDiario.es.",
+   "Busca reducir los tiempos de viaje desde Teruel hacia Madrid y otros destinos de la red de alta velocidad.",
+   "20minutos cifra el contrato en unos 900.000 euros y no espera que se adjudique antes de febrero.",
+   "Es una alternativa a la línea Zaragoza-Teruel-Sagunto, que sigue en obras."
   ],
-  "por_que_importa": "Amplía las opciones de trasplante para bebés con enfermedades pulmonares graves y refuerza el papel de la sanidad pública y de la donación de órganos en España.",
+  "por_que_importa": "Teruel es una de las provincias peor conectadas por tren; el estudio es el primer paso, pero no garantiza la obra ni plazos.",
+  "categoria": "economia",
+  "etiquetas": [
+   "teruel",
+   "alta velocidad",
+   "ministerio de transportes",
+   "ferrocarril",
+   "aragón"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta sobre todo a una provincia y es solo una fase de estudio.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Vertebrar la España vaciada con tren público es una cuestión de igualdad territorial. Teruel lleva décadas esperando y el estudio es un paso concreto.",
+   "centro": "Estudiar no es construir: hará falta ver el coste, la demanda real y el calendario. También es razonable preguntar si debe priorizarse frente al mantenimiento de la red existente.",
+   "derecha": "Bienvenido si llega, pero la red sufre incidencias por falta de mantenimiento y Teruel ha recibido muchos anuncios sin obras. Pide plazos y financiación concretos."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Apoya mejorar la conexión de Teruel, pero critica el estado de mantenimiento de la red y pedirá compromisos de obra."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defiende la licitación de su Ministerio como inversión para la cohesión territorial."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Apoya las infraestructuras para la España rural, pero desconfía de anuncios de un Gobierno en funciones."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Apoya el tren público como herramienta contra la despoblación."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No consta una posición específica sobre este estudio."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: importe de 846.661 euros y objeto del contrato",
+    "url": "https://www.europapress.es/economia/noticia-transportes-licita-846661-euros-estudio-conectar-teruel-alta-velocidad-20261211113122.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: enlace desde Calatayud",
+    "url": "https://elpais.com/economia/2026-12-11/transportes-analiza-conectar-teruel-con-la-linea-de-alta-velocidad-madrid-barcelona.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "medida",
+   "titulo": "Conexión de Teruel con la alta velocidad Madrid-Barcelona",
+   "motivo": "Licitado el estudio de viabilidad; conviene seguir adjudicación, resultado y si se llega a obra."
+  },
+  "busqueda_imagen": "Teruel estación ferrocarril",
+  "aviso": "20minutos da una cifra redondeada de 900.000 euros; la cifra exacta publicada es 846.661 euros."
+ },
+ "f0112f977b": {
+  "titular": "La Junta Electoral Central rechaza por unanimidad repetir las elecciones en Melilla, como pedían PP y Vox",
+  "entradilla": "La Junta Electoral Central desestimó este viernes el recurso de PP y Vox para anular el resultado del 29-N en Melilla y otras 12 reclamaciones de Vox sobre el voto exterior.",
+  "que_ha_pasado": [
+   "La decisión sobre Melilla fue unánime, según elDiario.es.",
+   "Las 12 reclamaciones sobre el voto exterior (CERA) se rechazaron por presentarse fuera de plazo, según El País y elDiario.es.",
+   "El Español añade que Vox no aportó indicios comprobables de anomalías en el recuento.",
+   "Vox pidió además a la presidencia del Consejo de la UE aplazar la reforma del mercado de emisiones de CO2 hasta que haya nuevo Gobierno."
+  ],
+  "por_que_importa": "Confirma los resultados electorales y despeja el camino a la constitución de las nuevas Cortes.",
+  "categoria": "politica",
+  "etiquetas": [
+   "junta electoral central",
+   "elecciones 29-n",
+   "melilla",
+   "voto cera",
+   "vox",
+   "pp"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta a la validez de resultados de las generales y a la composición del Parlamento.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La decisión unánime demuestra que no había base para cuestionar el resultado. Sembrar dudas sobre el voto sin pruebas daña la confianza en la democracia.",
+   "centro": "Recurrir es un derecho y la Junta lo ha resuelto con rapidez. Que la decisión sea unánime y que buena parte se rechace por plazos resta recorrido a la polémica.",
+   "derecha": "Revisar las irregularidades es legítimo y el voto por correo y exterior tiene puntos débiles. Aceptarán la decisión, pero piden reforzar las garantías del voto CERA."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Recurrió el resultado de Melilla; lo presentaría como defensa de las garantías del voto, no como cuestionamiento del sistema."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Respalda la decisión y critica que se cuestione el resultado sin pruebas."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Mantiene que hubo irregularidades en Melilla y en el voto exterior y defiende seguir recurriendo."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Apoya la decisión de la Junta y acusa a la derecha de deslegitimar las elecciones."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Apoya la decisión y critica los recursos de PP y Vox."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "oficial",
+    "descripcion": "Acuerdo de la Junta Electoral Central de 11-12-2026 (citado por la prensa)",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: rechazo por unanimidad",
+    "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: falta de indicios comprobables",
+    "url": "https://www.elespanol.com/espana/tribunales/20261211/junta-electoral-central-rechaza-primeras-reclamaciones-vox-escrutinio-voto-exterior/1003744490851_0.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "La Junta Electoral Central rechaza el recurso de PP y Vox sobre Melilla y 12 reclamaciones de Vox sobre el voto exterior."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Congreso de los Diputados Madrid",
+  "aviso": null
+ },
+ "a0fbf3cd29": {
+  "titular": "La NTSB concluye que un ganso causó el accidente de helicóptero que mató a una familia española en Nueva York",
+  "entradilla": "La Junta Nacional de Seguridad en el Transporte de EE UU (NTSB) ha concluido que el choque con un ganso fue la causa probable del accidente de 2025 en Nueva York en el que murió una familia catalana.",
+  "que_ha_pasado": [
+   "El impacto provocó un desequilibrio grave del rotor principal y la separación del techo, el rotor y la cola del fuselaje, según el informe citado por La Vanguardia.",
+   "La NTSB señala la falta de medidas para prevenir choques con aves y pide actualizar la certificación de helicópteros.",
+   "Según 20minutos, la agencia afirma que detectó graves deficiencias en este ámbito hace más de 15 años sin que se corrigieran."
+  ],
+  "por_que_importa": "Cierra la causa técnica del accidente para las familias y abre la puerta a cambios de seguridad en helicópteros turísticos.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "ntsb",
+   "nueva york",
+   "accidente aéreo",
+   "helicóptero",
+   "seguridad aérea"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Afecta directamente a las familias y a la regulación de seguridad en EE UU.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "oficial",
+    "descripcion": "Informe final de la NTSB sobre el accidente (citado por la prensa)",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: conclusiones y recomendaciones",
+    "url": "https://elpais.com/espana/2026-12-11/la-investigacion-concluye-que-el-impacto-de-un-ganso-causo-el-accidente-de-helicoptero-donde-murio-una-familia-catalana-en-nueva-york.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: deficiencias detectadas hace más de 15 años",
+    "url": "https://www.20minutos.es/internacional/informe-final-confirma-que-un-ganso-causo-accidente-helicoptero-donde-murio-una-familia-espanola-nueva-york_7072027_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "río Hudson Nueva York",
+  "aviso": null
+ },
+ "930f1e7927": {
+  "titular": "CC OO convoca la primera huelga estatal de repartidores de comida el 25 de diciembre y el 1 de enero",
+  "entradilla": "Comisiones Obreras ha convocado un paro de los repartidores de Glovo, Just Eat, Uber Eats y sus flotas en Navidad y Año Nuevo para reclamar mejores condiciones laborales, y pide a los clientes no hacer pedidos esos días.",
+  "que_ha_pasado": [
+   "Es la primera huelga sectorial de repartidores en toda España, posible porque ya trabajan como asalariados y no como autónomos en las grandes plataformas.",
+   "La convocatoria afecta a Glovo, Just Eat, Uber Eats y sus flotas, según elDiario.es.",
+   "UGT no respalda el paro, según El País.",
+   "CC OO denuncia precariedad tras el proceso de laboralización de las plantillas."
+  ],
+  "por_que_importa": "Puede afectar a los pedidos a domicilio en dos de los días de más demanda y es la primera prueba de fuerza sindical del sector tras la laboralización.",
+  "categoria": "economia",
+  "etiquetas": [
+   "riders",
+   "huelga",
+   "cc oo",
+   "glovo",
+   "plataformas digitales",
+   "ley rider"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a un colectivo laboral concreto y a usuarios de reparto en dos días.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La laboralización era necesaria, pero no basta: los repartidores siguen con sueldos y condiciones precarias. La huelga es la herramienta legítima que antes no tenían como falsos autónomos.",
+   "centro": "Que puedan hacer huelga muestra que la laboralización ha cambiado su estatus. Falta conocer las reivindicaciones concretas y por qué UGT no se suma.",
+   "derecha": "Elegir Navidad y Año Nuevo perjudica a clientes y restaurantes. Recuerdan que la rigidez de la ley rider llevó a algunas plataformas a despedir y piden flexibilidad para el sector."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Respeta el derecho de huelga, pero ha criticado la ley rider por reducir empleo y flexibilidad."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Defiende la laboralización impulsada por su Gobierno y el diálogo social para mejorar condiciones."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Critica a los sindicatos de clase y la regulación que, a su juicio, destruye empleo en plataformas."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Impulsó la ley rider desde el Ministerio de Trabajo y apoya las reivindicaciones de los repartidores."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Apoya la huelga y pide más derechos para los trabajadores de plataformas."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: convocatoria y falta de apoyo de UGT",
+    "url": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: plataformas afectadas",
+    "url": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "repartidor bicicleta ciudad",
+  "aviso": null
+ },
+ "707b5ccec6": {
+  "titular": "La Paz trasplanta dos pulmones a la receptora más joven del mundo, de un donante en asistolia también bebé",
+  "entradilla": "El Hospital Universitario La Paz de Madrid ha trasplantado con éxito dos pulmones a una bebé de menos de seis meses, procedentes de un donante en asistolia también bebé, una doble marca mundial.",
+  "que_ha_pasado": [
+   "La receptora tenía desde su nacimiento una insuficiencia respiratoria muy grave por un déficit de surfactante, según Heraldo.",
+   "Los pulmones trasplantados medían unos 8 centímetros, según Heraldo.",
+   "La niña ya respira por sí misma y está cerca de una vida normal para su edad, según La Razón.",
+   "La donación en asistolia es la que se produce tras la parada cardiaca."
+  ],
+  "por_que_importa": "Amplía las opciones de trasplante para bebés con enfermedades pulmonares graves y refuerza la posición de la sanidad pública española en trasplantes.",
   "categoria": "salud",
   "etiquetas": [
    "hospital la paz",
-   "trasplante",
-   "donación de órganos",
-   "pediatría",
-   "sanidad pública"
+   "trasplantes",
+   "sanidad pública",
+   "madrid",
+   "pediatría"
   ],
   "impacto": 4,
-  "impacto_motivo": "Avance médico con efecto directo en pocos pacientes pero relevante para la medicina de trasplantes.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Hospital La Paz Madrid"
- },
- "feb2437ee5": {
+  "impacto_motivo": "Beneficia a un grupo pequeño de pacientes, pero abre una vía médica nueva.",
+  "ambito": "autonomico",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País: crónica de la partida decisiva",
-    "url": "https://elpais.com/ajedrez/actualidad/2026-12-10/el-uzbeko-sindarov-de-21-anos-es-el-nuevo-campeon-del-mundo-de-ajedrez-tras-otra-pelea-epica.html"
+    "descripcion": "Europa Press (Infosalus): anuncio del hospital",
+    "url": "https://www.infosalus.com/asistencia/noticia-paz-realiza-exito-trasplante-bipulmonar-donante-asistolia-receptor-mas-jovenes-mundo-bebes-20261211093048.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: análisis de la partida",
-    "url": "https://www.mundodeportivo.com/otros-deportes/20261211/1004261662/analisis-partida-decisiva-gukesh-dommaraju-javokhir-sindarov-proclamo-uzbeko-nuevo-campeon-mundo-ajedrez.html"
+    "descripcion": "Heraldo de Aragón: diagnóstico y tamaño de los órganos",
+    "url": "https://www.heraldo.es/noticias/salud/2026/12/11/paz-trasplanta-exito-dos-pulmones-bebe-receptora-mas-joven-mundo-sanidad-trasplante-2076331.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "El material recibido no detalla el resultado de la partida decisiva; se deduce de la crónica («no pudo superar una férrea defensa») que no fue una victoria de Gukesh.",
-  "titular": "El uzbeko Javokhir Sindarov, de 21 años, gana el título mundial de ajedrez ante Gukesh",
-  "entradilla": "Sindarov se proclamó campeón del mundo el 10 de diciembre tras resistir cinco horas y media en la penúltima partida del duelo contra el indio Gukesh Dommaraju, que defendía el título.",
-  "que_ha_pasado": [
-   "La partida decisiva fue la decimotercera del enfrentamiento.",
-   "Gukesh tuvo ventaja durante toda la partida, pero no logró superar la defensa de Sindarov.",
-   "Gukesh había ganado el título hace dos años ante el chino Ding Liren como el campeón más joven de la historia.",
-   "Era el duelo por el título con los aspirantes más jóvenes de la historia."
-  ],
-  "por_que_importa": "Cambia el campeón del mundo de ajedrez y confirma el relevo generacional en la élite del juego.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "ajedrez",
-   "javokhir sindarov",
-   "gukesh dommaraju",
-   "campeonato del mundo"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia deportiva sin efectos prácticos en la población.",
-  "ambito": "internacional",
-  "busqueda_imagen": "tablero de ajedrez torneo"
+  "busqueda_imagen": "Hospital La Paz Madrid",
+  "aviso": null
  },
- "871da4b4bf": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: premios obtenidos",
-    "url": "https://www.abc.es/cultura/grand-theft-auto-gana-premio-juego-ano-20261211071936-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "AS/Meristation: historial de Rockstar en los premios",
-    "url": "https://as.com/meristation/noticias/gta-6-gana-el-goty-2026-en-the-game-awards-y-da-a-rockstar-el-premio-que-se-le-escapo-con-red-dead-redemption-2-f202612-n/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "'Grand Theft Auto VI' gana el premio al juego del año en The Game Awards y suma ocho galardones",
-  "entradilla": "El videojuego de Rockstar Games fue elegido mejor juego de 2026 en la gala de The Game Awards, donde se llevó siete premios más.",
+ "d8df9becfb": {
+  "titular": "La jueza pide a la Comunidad de Madrid el expediente de la compra de un ático de 6,3 millones",
+  "entradilla": "La titular del Juzgado de Instrucción 8 de Madrid ha ordenado a la Consejería de Presidencia que remita el expediente completo del encargo a la empresa pública Planifica Madrid para comprar un ático en Chamberí.",
   "que_ha_pasado": [
-   "GTA VI ganó el premio al juego del año y otras siete estatuillas, según ABC.",
-   "Es el primer premio al juego del año para Rockstar, que lo perdió en 2018 con 'Red Dead Redemption 2'.",
-   "El juego llevaba más de una década de desarrollo y expectación antes de su lanzamiento."
+   "El inmueble está en el paseo del General Martínez Campos y costó 6,3 millones de euros.",
+   "La jueza pide además identificar a las personas que negociaron la compra, a petición de la Fiscalía, según ABC y La Vanguardia.",
+   "También reclama información a Planifica Madrid y a la inmobiliaria que vendió el inmueble.",
+   "La decisión es una providencia de instrucción: no supone acusación ni condena."
   ],
-  "por_que_importa": "Los videojuegos son la mayor industria de ocio del mundo; el premio confirma el peso de un lanzamiento que ha marcado el año del sector.",
-  "categoria": "cultura",
+  "por_que_importa": "Se investiga el uso de dinero público en una compra inmobiliaria de la Comunidad de Madrid.",
+  "categoria": "justicia",
   "etiquetas": [
-   "videojuegos",
-   "gta vi",
-   "rockstar games",
-   "the game awards"
+   "comunidad de madrid",
+   "planifica madrid",
+   "ático",
+   "juzgado de instrucción",
+   "ayuso"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia cultural y de ocio sin efectos prácticos.",
-  "ambito": "internacional",
-  "busqueda_imagen": "consola videojuegos mando"
- },
- "9027279928": {
+  "impacto": 4,
+  "impacto_motivo": "Afecta a la gestión de fondos de una comunidad autónoma y está en fase inicial.",
+  "ambito": "autonomico",
   "visiones": {
-   "izquierda": "Frenar la anexión y la violencia de colonos es un avance respecto a Netanyahu, pero rechazar el Estado palestino mantiene la ocupación; pide hechos y rendición de cuentas por Gaza.",
-   "centro": "Supone un giro de tono y una oportunidad diplomática. Habrá que ver si se traduce en medidas concretas sobre asentamientos y ayuda humanitaria.",
-   "derecha": "Valora un liderazgo con experiencia militar que defienda la seguridad de Israel y recomponga alianzas, y comparte que un Estado palestino hoy no ofrece garantías."
+   "izquierda": "Una compra de 6,3 millones con dinero público exige total transparencia. Que la jueza y la Fiscalía quieran saber quién negoció indica que hay dudas razonables.",
+   "centro": "Pedir el expediente es una diligencia habitual. Lo relevante será si el precio y el procedimiento se ajustaron a la ley; hasta entonces no hay conclusión.",
+   "derecha": "Es una diligencia ordinaria y la Comunidad entregará la documentación. Se cuestiona que se convierta en un asunto mediático contra Ayuso antes de que haya indicios sólidos."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Apoyaría el giro diplomático y la recuperación de relaciones con Israel, defendiendo su seguridad y la solución de dos Estados a largo plazo."
+    "argumento": "Defendería la legalidad de la compra y la colaboración de la Comunidad con la Justicia."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Celebraría frenar la anexión y la violencia de colonos, pero mantendría el reconocimiento de Palestina y criticaría el rechazo al Estado palestino."
+    "postura": "en contra",
+    "argumento": "Ha criticado la operación y pedirá explicaciones al Gobierno de Ayuso."
    },
    {
     "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Defiende una relación estrecha con Israel y su derecho a la defensa; rechaza el reconocimiento de Palestina."
+    "postura": "sin posición clara",
+    "argumento": "No consta una posición específica sobre esta compra."
    },
    {
     "partido": "sumar",
     "postura": "en contra",
-    "argumento": "Considera insuficiente el giro sin fin de la ocupación ni Estado palestino, y pide mantener sanciones y embargo de armas."
+    "argumento": "Pedirá transparencia sobre el uso de dinero público en la compra."
    },
    {
     "partido": "podemos",
     "postura": "en contra",
-    "argumento": "Sostiene que no cambia la política de ocupación y exige romper relaciones con Israel y responsabilidades por Gaza."
+    "argumento": "Criticará la operación y pedirá responsabilidades políticas."
    }
   ],
   "pruebas": [
    {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: hoja de ruta de Eisenkot",
-    "url": "https://www.heraldo.es/noticias/internacional/2026/12/11/plan-eisenkot-frenar-anexion-cisjordania-combatir-violencia-colonos-recuperar-apoyo-internacional-2076246.html"
+    "tipo": "judicial",
+    "descripcion": "Providencia del Juzgado de Instrucción 8 de Madrid (citada por la prensa)",
+    "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: perfil y expectativas",
-    "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "Eisenkot propone frenar la anexión de Cisjordania y la violencia de colonos, sin aceptar un Estado palestino",
-  "entradilla": "El nuevo primer ministro israelí, el general retirado Gadi Eisenkot, quiere recuperar el apoyo internacional a Israel. Rechaza el Estado palestino pero defiende la vía diplomática en Gaza.",
-  "que_ha_pasado": [
-   "Eisenkot sustituye a Benjamin Netanyahu y es el cuarto general que encabeza el Gobierno de Israel.",
-   "Su hoja de ruta incluye frenar la anexión de Cisjordania y combatir la violencia de los colonos.",
-   "Rechaza la creación de un Estado palestino.",
-   "Aboga por la «opción diplomática» en Gaza frente al uso de la fuerza, según Heraldo de Aragón."
-  ],
-  "por_que_importa": "El cambio de Gobierno en Israel puede modificar la política en Cisjordania y Gaza y la relación con la UE, incluida España, que reconoció el Estado palestino.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "israel",
-   "gadi eisenkot",
-   "cisjordania",
-   "gaza",
-   "palestina"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Cambio de Gobierno en un conflicto con efectos internacionales y en la política exterior española.",
-  "ambito": "internacional",
-  "busqueda_imagen": "Knéset Jerusalén"
- },
- "b2230f5874": {
-  "visiones": {
-   "izquierda": "Pide respetar la presunción de inocencia y no convertir un informe policial en una condena mediática; recuerda que los informes de la UCO no siempre se confirman en los tribunales.",
-   "centro": "Un informe policial es un indicio, no una prueba de delito. Lo relevante es qué concluye el juez sobre el origen y el destino de las joyas.",
-   "derecha": "Exige transparencia completa al expresidente y que se investigue a fondo cualquier regalo o pago, con la misma vara que se aplicó en otros casos."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Exigiría explicaciones a Zapatero y al PSOE y que la investigación avance sin interferencias."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Defendería la presunción de inocencia del expresidente y su colaboración con la justicia."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Lo presentaría como parte de una trama de corrupción en el entorno socialista y pediría responsabilidades."
-   },
-   {
-    "partido": "sumar",
-    "postura": "sin posición clara",
-    "argumento": "Probablemente pediría que se esclarezcan los hechos y respetaría el proceso judicial."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "Probablemente exigiría transparencia sin pronunciarse sobre la culpabilidad."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: reacción de la joyería",
-    "url": "https://elpais.com/internacional/2026-12-11/sin-noticias-de-las-joyas-de-zapatero-en-la-joyeria-tufenkjian-de-beirut.html"
+    "descripcion": "Europa Press: petición del expediente",
+    "url": "https://www.europapress.es/madrid/noticia-jueza-reclama-comunidad-expediente-encargo-planifica-madrid-comprar-atico-20261211100107.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: perfil de la joyería",
-    "url": "https://www.20minutos.es/nacional/tufenkjian-historica-firma-libanesa-que-ha-engalanado-beyonce-lady-gaga-que-habria-fabricado-las-joyas-zapatero_7071713_0.html"
+    "descripcion": "ABC: identificación de quienes negociaron",
+    "url": "https://www.abc.es/espana/madrid/juez-pide-comunidad-madrid-identificar-negociaron-compra-20261211123458-nt.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": {
    "tipo": "juicio",
-   "titulo": "Investigación judicial sobre el expresidente José Luis Rodríguez Zapatero",
-   "motivo": "Afecta a un expresidente del Gobierno; conviene seguir su evolución judicial hasta archivo o sentencia."
+   "titulo": "Investigación judicial de la compra de un ático por la Comunidad de Madrid",
+   "motivo": "Causa abierta en un juzgado de instrucción sobre el uso de fondos públicos; conviene seguir su evolución."
   },
-  "aviso": "El informe de la UCO solo se conoce por la prensa y es un documento policial, no una resolución judicial. Zapatero goza de la presunción de inocencia.",
-  "titular": "La UCO apunta a una joyería de Beirut como fabricante de las joyas investigadas en el caso Zapatero",
-  "entradilla": "La UCO de la Guardia Civil apunta en un informe a la joyería Tufenkjian, de Beirut, como fabricante de unas joyas incluidas en la investigación judicial que afecta al expresidente José Luis Rodríguez Zapatero.",
-  "que_ha_pasado": [
-   "Tufenkjian es una empresa familiar centenaria de Beirut que ha vendido piezas a celebridades.",
-   "La joyería no quiere pronunciarse sobre la investigación en España, según El País.",
-   "Tras conocerse el informe de la UCO, la empresa cerró su página web.",
-   "Los medios hablan de joyas «por las que está siendo investigado» Zapatero; el material recibido no detalla el delito investigado."
-  ],
-  "por_que_importa": "Afecta a un expresidente del Gobierno y a la credibilidad de las instituciones; su recorrido judicial merece seguimiento hasta que haya una resolución.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "zapatero",
-   "uco",
-   "tufenkjian",
-   "investigación judicial",
-   "corrupción"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Investigación que afecta a un expresidente del Gobierno y con alto interés público.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Beirut ciudad"
+  "busqueda_imagen": "Real Casa de Correos Madrid",
+  "aviso": null
  },
- "bddb4939ba": {
+ "a76bc503ee": {
+  "titular": "Al menos cuatro muertos por un coche bomba en el centro de Kiev",
+  "entradilla": "La explosión de un coche bomba en el centro de Kiev causó este viernes al menos cuatro muertos y un herido. El alcalde, Vitali Klichkó, lo calificó de acto terrorista.",
+  "que_ha_pasado": [
+   "Klichkó descartó relación con los ataques rusos de la madrugada con misiles y drones contra la capital.",
+   "Hay al menos un herido, según El Mundo.",
+   "No se ha informado de autoría."
+  ],
+  "por_que_importa": "Añade un nuevo tipo de amenaza a la seguridad de la capital ucraniana en plena guerra y negociaciones de paz.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "ucrania",
+   "kiev",
+   "atentado",
+   "guerra de ucrania"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Grave para Ucrania, con efecto indirecto en España.",
+  "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País: detención de cuatro personas",
-    "url": "https://elpais.com/sociedad/2026-12-10/detenidas-en-aviles-cuatro-personas-como-presuntas-autoras-de-maltratos-y-agresion-sexual-a-tres-hermanas.html"
+    "descripcion": "La Vanguardia: declaraciones del alcalde Klichkó",
+    "url": "https://www.lavanguardia.com/internacional/20261211/11705958/al-menos-cuatro-muertos-al-explotar-un-coche-en-el-centro-de-kyiv.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: datos de la Policía y libertad de los detenidos",
-    "url": "https://www.eldiario.es/asturias/cuatro-detenidos-asturias-malos-tratos-agresiones-sexuales-continuadas-tres-hermanas_1_13726993.html"
+    "descripcion": "El Mundo: balance de víctimas",
+    "url": "https://www.elmundo.es/internacional/2026/12/11/6b1bdac221efa0dc7e8b4594.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "Los detenidos son presuntos autores; no hay resolución judicial. El material no aclara si las cuatro personas detenidas incluyen a la madre o al menor.",
-  "titular": "Cuatro detenidos en Avilés por maltrato y agresiones sexuales a tres hermanas durante más de una década",
-  "entradilla": "La Policía detuvo en Avilés (Asturias) a cuatro personas como presuntas autoras de malos tratos y agresiones sexuales continuadas a tres hermanas que hoy tienen entre 15 y 25 años.",
-  "que_ha_pasado": [
-   "Según la Policía, las víctimas sufrieron durante más de una década maltrato físico y psicológico por parte de su madre.",
-   "Las dos parejas de la madre y su hermano, menor de edad, están acusados de agredirlas sexualmente.",
-   "Tras su arresto, los detenidos quedaron en libertad, según elDiario.es."
-  ],
-  "por_que_importa": "El caso muestra cómo la violencia dentro de la familia puede prolongarse durante años sin ser detectada por servicios sociales ni educativos.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "avilés",
-   "asturias",
-   "violencia sexual",
-   "maltrato infantil",
-   "policía"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Caso grave con efecto directo en pocas personas y en un ámbito local.",
-  "ambito": "local",
-  "busqueda_imagen": "Avilés Asturias"
+  "busqueda_imagen": "Kiev centro ciudad",
+  "aviso": "Balance provisional; la autoría no está confirmada."
  },
- "cf5e25619e": {
+ "c8efdbde2c": {
+  "titular": "Las reinas Letizia y Sofía presiden el 40 aniversario de Fad Juventud",
+  "entradilla": "La reina Letizia y la reina Sofía asistieron este viernes en el Palacio de El Pardo al 40 aniversario de Fad Juventud, la fundación nacida durante la crisis de la heroína.",
+  "que_ha_pasado": [
+   "Es la primera vez en la última década que ambas comparten agenda pública en solitario, según ABC.",
+   "La fundación ha atendido a 420.000 personas, según Heraldo y Diario de Sevilla.",
+   "Hoy trabaja sobre salud mental, acoso y adicciones digitales, y está presente en El Salvador, Colombia, Nicaragua y Mozambique."
+  ],
+  "por_que_importa": "Pone el foco en la salud mental y las adicciones digitales entre los jóvenes.",
+  "categoria": "sociedad",
+  "etiquetas": [
+   "casa real",
+   "fad juventud",
+   "reina letizia",
+   "reina sofía",
+   "juventud"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Acto institucional sin efectos prácticos inmediatos.",
+  "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "AS: alfombra roja y finalidad de la gala",
-    "url": "https://as.com/futbol/fotorrelato/la-alfombra-roja-de-la-gala-blaugrana-solidaria-f202612-f/"
+    "descripcion": "La Vanguardia: acto y trayectoria de la fundación",
+    "url": "https://www.lavanguardia.com/gente/casa-real/20261211/11705916/drogas-di-salud-mental-letizia-sofia-celebran-40-anos-fad-juventud.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: 420.000 personas atendidas",
+    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/reina-letizia-reina-sofia-se-unen-para-conmemorar-los-40-anos-fad-juventud-2076360.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "El FC Barcelona celebra su primera Gala Blaugrana Solidaria a favor de niños con enfermedades graves",
-  "entradilla": "El club y la Fundació Barça organizaron el 10 de diciembre su primera gala benéfica para niños con enfermedades graves y sus familias. Lamine Yamal acudió con Inés García.",
+  "busqueda_imagen": "Palacio Real de El Pardo",
+  "aviso": null
+ },
+ "c4864ace80": {
+  "titular": "La Diputación Permanente votará el 22 de diciembre los últimos cuatro decretos del Gobierno en funciones",
+  "entradilla": "La Diputación Permanente del Congreso se reunirá el 22 de diciembre, un día antes de que se constituyan las nuevas Cortes, para convalidar o derogar los últimos decretos del Gobierno de Pedro Sánchez.",
   "que_ha_pasado": [
-   "La gala la organizan el FC Barcelona y la Fundació Barça.",
-   "Lo recaudado se destina a niños con enfermedades graves y a sus familias.",
-   "Jugadores como Lamine Yamal desfilaron por la alfombra roja."
+   "Uno de los decretos amplía los permisos por nacimiento y por fallecimiento.",
+   "Otro prorroga las ayudas y descuentos al transporte público.",
+   "Según El Español y La Razón, también se votan la prórroga del impuesto a la banca y un tope del 22 % a los créditos.",
+   "Si no se convalidan, los decretos pierden su vigencia."
   ],
-  "por_que_importa": "Iniciativa solidaria de un club con gran influencia social; el material recibido no indica cuánto se recaudó.",
-  "categoria": "corazon",
+  "por_que_importa": "De la votación dependen ayudas al transporte que usan millones de personas, permisos laborales y un impuesto a la banca.",
+  "categoria": "politica",
   "etiquetas": [
-   "fc barcelona",
-   "fundació barça",
-   "lamine yamal",
-   "solidaridad"
+   "diputación permanente",
+   "decretos ley",
+   "transporte público",
+   "impuesto a la banca",
+   "permisos laborales",
+   "gobierno en funciones"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Las ayudas al transporte y los permisos laborales afectan a una gran parte de la población.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Son medidas sociales con efecto directo: transporte más barato, más tiempo para cuidar y que la banca contribuya. Votarlas antes de que cambie la mayoría evita dejar a la gente sin ayudas.",
+   "centro": "Algunas medidas, como las ayudas al transporte, tienen apoyo amplio; otras, como el impuesto a la banca, dividen. Lo razonable sería votarlas por separado según su mérito.",
+   "derecha": "Un Gobierno en funciones no debería aprobar medidas de calado un día antes de que se forme el nuevo Parlamento. Ve en el impuesto a la banca y el tope a los créditos intervenciones que dañan la inversión."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Criticará que un Gobierno en funciones apure decretos de calado; podría apoyar las ayudas al transporte y rechazar el impuesto a la banca."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defiende los cuatro decretos como protección social y pide su convalidación."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechaza los decretos de un Gobierno en funciones y los impuestos sectoriales."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Apoya los permisos ampliados, las ayudas al transporte y el impuesto a la banca."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Apoya las medidas sociales y el impuesto a la banca, pero suele pedir que vayan más lejos."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: fecha y decretos sometidos a votación",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/diputacion-permanente-votara-ultimos-decretos-gobierno-22-diciembre-2076324.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: los cuatro decretos",
+    "url": "https://www.elespanol.com/espana/politica/20261211/diputacion-permanente-reunira-dia-cortes-constituyan-sacar-ultimos-decretos-sanchez/1003744490838_0.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-disolucion-2026",
+    "actualizacion": "Con las Cortes disueltas, la Diputación Permanente votará el 22 de diciembre los últimos decretos del Gobierno saliente."
+   }
+  ],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Votación de los últimos decretos del Gobierno en funciones (22 de diciembre)",
+   "motivo": "Determina si siguen vigentes las ayudas al transporte, los permisos ampliados y el impuesto a la banca."
+  },
+  "busqueda_imagen": "Congreso de los Diputados hemiciclo",
+  "aviso": null
+ },
+ "3920e7fb88": {
+  "titular": "Netflix estrena 'En nombre de otro', el thriller de Oriol Paulo con Mario Casas y Blanca Suárez",
+  "entradilla": "La película 'En nombre de otro', dirigida por Oriol Paulo y protagonizada por Mario Casas, Blanca Suárez y Eduard Fernández, llega a Netflix este 11 de diciembre.",
+  "que_ha_pasado": [
+   "Oriol Paulo es el director de 'Contratiempo'.",
+   "Casas y Suárez vuelven a trabajar juntos siete años después de terminar su relación sentimental.",
+   "Ambos promocionaron la película en 'El Hormiguero'."
+  ],
+  "por_que_importa": "Es un estreno destacado del cine español en plataformas.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "netflix",
+   "cine español",
+   "oriol paulo",
+   "mario casas",
+   "blanca suárez"
   ],
   "impacto": 1,
-  "impacto_motivo": "Acto social sin efectos prácticos amplios.",
-  "ambito": "autonomico",
-  "busqueda_imagen": "Camp Nou Barcelona"
+  "impacto_motivo": "Estreno de ocio sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: fecha de estreno y reparto",
+    "url": "https://www.20minutos.es/cinemania/noticias/blanca-suarez-mario-casas-crecido-juntos-empezamos-juntos-seguimos-juntos-profesionalmente-nombre-otro_7071112_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Las Provincias: director y reparto",
+    "url": "https://www.lasprovincias.es/culturas/tv/llega-hoy-netflix-nuevo-rompecabezas-director-contratiempo-20261211115116-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "claqueta cine",
+  "aviso": null
+ },
+ "89793f9649": {
+  "titular": "La UE sube los impuestos mínimos al tabaco y grava por primera vez vapeadores y bolsas de nicotina",
+  "entradilla": "Los Veintisiete han acordado actualizar los tipos mínimos del impuesto al tabaco, por primera vez desde 2011, e incluir cigarrillos electrónicos, tabaco calentado y bolsitas de nicotina.",
+  "que_ha_pasado": [
+   "Es la primera actualización de los tipos al tabaco desde 2011, según La Vanguardia.",
+   "Se incluyen por primera vez los líquidos de cigarrillos electrónicos, el tabaco calentado, las bolsitas de nicotina y otros productos con nicotina.",
+   "El objetivo declarado es armonizar los tipos y contribuir a una generación libre de tabaco en 2040, según elDiario.es."
+  ],
+  "por_que_importa": "Encarecerá previsiblemente el tabaco y los vapeadores en los países con impuestos por debajo del nuevo mínimo, y es una medida de salud pública.",
+  "categoria": "economia",
+  "etiquetas": [
+   "unión europea",
+   "tabaco",
+   "vapeadores",
+   "impuestos",
+   "salud pública"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a millones de fumadores y usuarios de vapeadores en la UE.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Subir el precio del tabaco reduce el consumo, sobre todo entre jóvenes, y gravar los vapeadores cierra una vía de entrada a la nicotina. Es una medida de salud pública respaldada por la evidencia.",
+   "centro": "La armonización evita que unos países compitan con otros por precio. Falta conocer los tipos concretos y cuánto subirá el precio en España.",
+   "derecha": "Es otra subida de impuestos indirectos que pagan sobre todo rentas modestas y puede alimentar el contrabando. Cuestionan que Bruselas fije la fiscalidad de cada país."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Comparte el objetivo de salud pública pero es reacio a subidas fiscales y al riesgo de contrabando."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Apoya la armonización europea y la lucha contra el tabaquismo."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechaza nuevos impuestos y que la UE decida sobre la fiscalidad nacional."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Apoya gravar los productos de nicotina como medida de salud pública."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Apoya la prevención, pero advierte de que los impuestos indirectos pesan más en las rentas bajas."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: acuerdo de los Veintisiete",
+    "url": "https://www.lavanguardia.com/vida/20261211/11705953/ue-acuerda-nuevos-impuestos-vapeadores-cigarrillos-electronicos.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: productos incluidos y objetivo 2040",
+    "url": "https://www.eldiario.es/economia/ue-sube-impuestos-minimos-tabaco-euopa-crea-nuevas-tasas-vapeadores_1_13729227.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "medida",
+   "titulo": "Nueva directiva europea de impuestos al tabaco y vapeadores",
+   "motivo": "Habrá que seguir su transposición en España y el efecto en precios."
+  },
+  "busqueda_imagen": "cigarrillo electrónico",
+  "aviso": "La prensa no detalla los nuevos tipos mínimos ni la fecha de aplicación."
+ },
+ "6beac3e2e3": {
+  "titular": "Un fallo de seguridad en los sistemas de visados de seis países deja expuestos pasaportes de líderes y famosos",
+  "entradilla": "Un investigador de seguridad accedió a solicitudes de visado en Nigeria, Etiopía, Ghana, Zambia, Fiyi y Sri Lanka y difundió imágenes de pasaportes para denunciar los fallos de esos sistemas.",
+  "que_ha_pasado": [
+   "El investigador es el analista Eaton Zveare, según The Objective.",
+   "Entre los afectados figuran Emmanuel Macron, Narendra Modi, Bill Gates, Tony Blair, Boris Johnson, los duques de Sussex y Angelina Jolie.",
+   "El objetivo declarado era denunciar las vulnerabilidades de los sistemas de visados."
+  ],
+  "por_que_importa": "Muestra que los datos de cualquier viajero que pida un visado electrónico pueden quedar expuestos si el sistema es inseguro.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "ciberseguridad",
+   "pasaportes",
+   "visados",
+   "brecha de datos",
+   "privacidad"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Afecta a usuarios de sistemas de visado de seis países.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: países y personas afectadas",
+    "url": "https://elpais.com/internacional/2026-12-11/una-brecha-digital-en-seis-paises-expone-los-pasaportes-de-lideres-mundiales-miembros-de-la-realeza-europea-y-empresarios-de-ee-uu.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "The Objective: identidad del investigador",
+    "url": "https://theobjective.com/internacional/2026-12-11/experto-britanico-pasaportes-brecha-seguridad/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "pasaporte",
+  "aviso": null
+ },
+ "a9afe64d7f": {
+  "titular": "Argentina niega la entrada al diputado de IU y líder del PCE Enrique Santiago",
+  "entradilla": "Las autoridades argentinas impidieron a Enrique Santiago, secretario general del PCE, pasar el control migratorio de Buenos Aires y le obligaron a volver a España. Él lo califica de deportación por motivos políticos.",
+  "que_ha_pasado": [
+   "Santiago viajaba a un encuentro del Grupo de Puebla, según Heraldo y Diario de Sevilla.",
+   "Las autoridades alegaron una sospecha fundada de que era un falso turista, según La Vanguardia.",
+   "Santiago dice que no le dieron explicaciones y acusa al Gobierno de Milei de autoritarismo; IU habla de expulsión arbitraria.",
+   "La prensa no recoge una versión del Gobierno argentino más allá del motivo alegado en el control."
+  ],
+  "por_que_importa": "Afecta a un cargo político español y puede generar fricción diplomática entre España y Argentina.",
+  "categoria": "politica",
+  "etiquetas": [
+   "enrique santiago",
+   "argentina",
+   "milei",
+   "pce",
+   "izquierda unida",
+   "grupo de puebla"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Afecta a una persona y a las relaciones bilaterales, sin efectos amplios.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Impedir la entrada a un representante político por su ideología es un gesto autoritario. El Gobierno español debería pedir explicaciones.",
+   "centro": "Cada país controla sus fronteras, pero negar la entrada a un cargo electo exige motivos claros. Falta la versión oficial argentina más allá del 'falso turista'.",
+   "derecha": "Si viajaba a una reunión política con visado de turista, Argentina aplicó sus normas. Critican además la cercanía de IU y el Grupo de Puebla a regímenes como el venezolano."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "sin posición clara",
+    "argumento": "No consta una posición pública; previsiblemente respetará la soberanía argentina sin respaldar a Santiago."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Podría pedir explicaciones a Argentina por el trato a un diputado español, en un contexto de relaciones tensas con Milei."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Respalda al Gobierno de Milei y critica al Grupo de Puebla."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Considera la expulsión arbitraria y pide al Gobierno español una protesta formal."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Ve en la decisión un acto autoritario de Milei contra la izquierda."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: motivo alegado por las autoridades",
+    "url": "https://www.lavanguardia.com/politica/20261211/11705719/enrique-santiago-denuncia-gobierno-milei-le-deportado-argentina.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: versión de Enrique Santiago",
+    "url": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "aeropuerto Ezeiza Buenos Aires",
+  "aviso": "La información procede sobre todo de la versión del afectado y de IU."
  }
 }
