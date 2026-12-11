@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T20:22:58+00:00",
+ "actualizado": "2026-12-11T20:26:21+00:00",
  "noticias": [
   {
    "titular": "La UDEF vincula las joyas incautadas a Zapatero con la joyería libanesa Tufenkjian",
@@ -9563,6 +9563,1608 @@
     "izquierda": 2,
     "centro": 4,
     "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Audiencia Nacional suspende de forma cautelar el proceso de Cultura para extinguir la Fundación Franco",
+   "entradilla": "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional ha estimado el recurso de la Fundación Nacional Francisco Franco y ha paralizado provisionalmente la resolución del Ministerio de Cultura que abrió el procedimiento para su extinción.",
+   "que_ha_pasado": [
+    "La Sección Sexta de la Sala de lo Contencioso-Administrativo suspende cautelarmente la resolución del ministro de Cultura en funciones, Ernest Urtasun, según ABC.",
+    "El tribunal razona que el recurso de la fundación perdería su finalidad si la jurisdicción civil acordara la disolución antes de resolverlo; El País añade que los magistrados aprecian posibles irregularidades en el expediente.",
+    "El Gobierno pidió formalmente la extinción en abril al considerar que la entidad hace apología del franquismo y humilla a las víctimas, según infoLibre.",
+    "El Ministerio de Cultura pedirá a la Abogacía del Estado que recurra el auto, según The Objective.",
+    "La fundación sostiene que se la quiere silenciar por razones ideológicas y apela a las garantías procesales, según La Razón."
+   ],
+   "por_que_importa": "Es el primer freno judicial a una de las medidas más visibles de la Ley de Memoria Democrática, justo cuando PP y Vox plantean derogarla.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "fundación francisco franco",
+    "audiencia nacional",
+    "memoria democrática",
+    "ministerio de cultura",
+    "urtasun"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a una entidad concreta, pero tiene valor simbólico y marca cómo se aplica la Ley de Memoria Democrática.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Una fundación que ensalza una dictadura no debería tener el amparo legal de las fundaciones de interés general. La suspensión es solo cautelar y el Gobierno la recurrirá, así que el fondo sigue pendiente.",
+    "centro": "La suspensión no decide si la fundación debe desaparecer: protege que el recurso no quede vacío. Lo relevante será saber qué irregularidades ve el tribunal y si el expediente de Cultura respetó el procedimiento.",
+    "derecha": "El auto confirma que el Gobierno tramitó la extinción con prisa y por motivos políticos. Cerrar una entidad por sus ideas exige garantías que, según el tribunal, pueden no haberse respetado."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Ha anunciado que derogará la Ley de Memoria Democrática; previsiblemente valorará el auto como prueba de una aplicación política de la norma."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Defendería la extinción como aplicación de una ley aprobada por las Cortes y respaldaría el recurso de la Abogacía del Estado."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Se opone a la Ley de Memoria Democrática y considera la extinción de la fundación un ataque a la libertad de asociación."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "El Ministerio de Cultura, en manos de Sumar, impulsó la extinción y ha anunciado que recurrirá el auto."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Defiende la ilegalización de entidades que hacen apología del franquismo y criticaría la decisión judicial."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: sección del tribunal y resolución suspendida",
+     "url": "https://www.abc.es/espana/audiencia-nacional-paraliza-resolucion-cultura-suspender-fundacion-20261211174046-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: irregularidades apreciadas por los magistrados",
+     "url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: argumento de la pérdida de finalidad del recurso",
+     "url": "https://www.20minutos.es/nacional/audiencia-nacional-paraliza-los-tramites-para-disolver-fundacion-franco_7072444_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: Cultura recurrirá el auto",
+     "url": "https://theobjective.com/espana/politica/2026-12-11/gobierno-recurrira-paralizacion-disolucion-fundacion-franco/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Proceso de extinción de la Fundación Nacional Francisco Franco",
+    "motivo": "Suspendido cautelarmente por la Audiencia Nacional; quedan el recurso del Gobierno, el fondo contencioso y la vía civil."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": null,
+   "id": "7e1489986f",
+   "fecha": "2026-12-11T20:26:16+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
+     "url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
+     "url": "https://www.lavanguardia.com/politica/20261211/11706342/audiencia-nacional-suspende-cautetelarmente-extincion-fundacion-franco.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
+     "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+     "url": "https://www.elconfidencial.com/espana/2026-12-11/la-audiencia-nacional-suspende-cautelarmente-la-extincion-de-la-fundacion-francisco-franco_4482700/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional paraliza los trámites para disolver la Fundación Franco",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1c2e0021efa099108b45b5.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional paraliza el proceso para extinguir la Fundación Francisco Franco",
+     "url": "https://www.abc.es/espana/audiencia-nacional-paraliza-resolucion-cultura-suspender-fundacion-20261211174046-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional frena el cierre de la Fundación Franco por posibles irregularidades del Gobierno en el expediente",
+     "url": "https://www.elcorreo.com/politica/audiencia-nacional-frena-cierre-fundacion-franco-posibles-20261211172840-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/audiencia-nacional-suspende-extincion-fundacion-francisco-franco-2076499.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+     "url": "https://www.infolibre.es/politica/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_1_2242410.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Audiencia Nacional paraliza los trámites para disolver la Fundación Franco",
+     "url": "https://www.20minutos.es/nacional/audiencia-nacional-paraliza-los-tramites-para-disolver-fundacion-franco_7072444_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno recurrirá la paralización de la disolución de la Fundación Francisco Franco",
+     "url": "https://theobjective.com/espana/politica/2026-12-11/gobierno-recurrira-paralizacion-disolucion-fundacion-franco/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Fundación Franco apela a las \"garantías procesales\" tras el fallo que suspende su extinción de forma cautelar",
+     "url": "https://www.larazon.es/espana/fundacion-franco-apela-garantias-procesales-fallo-que-suspende-extincion-forma-cautelar_202612116b1c3cead217125ea39b89a4.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+     "url": "https://www.eldebate.com/espana/20261211/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_490860.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional suspende el plan del Gobierno para extinguir la Fundación Francisco Franco",
+     "url": "https://www.libertaddigital.com/cultura/historia/2026-12-11/la-audiencia-nacional-suspende-el-plan-del-gobierno-para-extinguir-la-fundacion-francisco-franco-7504745/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 3,
+    "centro": 4,
+    "derecha": 7
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Junta Electoral Central abre un segundo expediente a Silvia Intxaurrondo por sus palabras sobre Feijóo",
+   "entradilla": "La Junta Electoral Central admitió una denuncia del PP contra la presentadora de 'La Hora de La 1' por decir el 27 de noviembre, último día de campaña, que Feijóo había mentido al no acudir a su entrevista.",
+   "que_ha_pasado": [
+    "Intxaurrondo dijo en TVE: «El señor Feijóo, que se presenta como un hombre de palabra, mintió a los periodistas cuando dijo que iba a venir a este programa», según El País.",
+    "La Junta estimó la denuncia del PP, según infoLibre; Libertad Digital informa de que la decisión fue unánime.",
+    "La Junta recuerda que la libertad de expresión no exime de la neutralidad exigida a los medios públicos en periodo electoral, según Europa Press.",
+    "Es el segundo expediente que la Junta abre a la periodista."
+   ],
+   "por_que_importa": "Fija hasta dónde pueden opinar los presentadores de la televisión pública durante una campaña electoral.",
+   "categoria": "politica",
+   "etiquetas": [
+    "junta electoral central",
+    "silvia intxaurrondo",
+    "rtve",
+    "feijóo",
+    "neutralidad informativa"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a una periodista y a las normas de la televisión pública en campaña; no tiene efectos directos en la ciudadanía.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Señalar que un candidato no cumplió una cita pactada es periodismo, no propaganda. Expedientar a una periodista a petición de un partido puede desanimar la crítica al poder.",
+    "centro": "La televisión pública tiene una obligación de neutralidad mayor que un medio privado, y llamar mentiroso a un candidato en antena el último día de campaña la tensiona. La Junta decidió por unanimidad, lo que reduce la lectura partidista.",
+    "derecha": "Una presentadora pagada con dinero público no puede atacar a un candidato en pleno cierre de campaña. La unanimidad de la Junta demuestra que la queja del PP era fundada."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Presentó la denuncia y sostiene que RTVE debe ser neutral en campaña."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Previsiblemente defenderá la libertad de los profesionales de RTVE y verá en la denuncia presión sobre los periodistas."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Critica de forma habitual lo que considera sesgo de RTVE a favor del Gobierno."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Previsiblemente lo verá como un ataque a la libertad de expresión de los periodistas."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Suele denunciar la presión de los partidos sobre los periodistas críticos y defendería a la presentadora."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: declaración íntegra y segundo expediente",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-abre-un-segundo-expediente-a-silvia-intxaurrondo-por-criticar-la-negativa-de-feijoo-a-ser-entrevistado.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: argumento de la Junta sobre neutralidad",
+     "url": "https://www.europapress.es/nacional/noticia-jec-abre-otro-expediente-silvia-intxaurrondo-criticar-feijoo-no-acudir-entrevista-electoral-20261211154529.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "infoLibre: origen en una denuncia del PP",
+     "url": "https://www.infolibre.es/medios/jec-expedienta-nuevo-silvia-intxaurrondo-criticar-feijoo-no-acudiera-entrevista_1_2242386.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "La Junta Electoral Central expedienta a una presentadora de TVE por sus palabras sobre Feijóo el último día de campaña."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Torrespaña RTVE Madrid",
+   "aviso": "El Correo habla de «sanción», mientras el resto de medios informa de la apertura de un expediente; no consta todavía una resolución final.",
+   "id": "3522489259",
+   "fecha": "2026-12-11T20:26:16+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La JEC abre un segundo expediente a Silvia Intxaurrondo por criticar a Feijóo por no acudir a su entrevista",
+     "url": "https://www.europapress.es/nacional/noticia-jec-abre-otro-expediente-silvia-intxaurrondo-criticar-feijoo-no-acudir-entrevista-electoral-20261211154529.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Junta Electoral Central abre un segundo expediente a Silvia Intxaurrondo por criticar la negativa de Feijóo a ser entrevistado",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-abre-un-segundo-expediente-a-silvia-intxaurrondo-por-criticar-la-negativa-de-feijoo-a-ser-entrevistado.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral Central sanciona por segunda vez a Silvia Intxaurrondo",
+     "url": "https://www.elcorreo.com/politica/junta-electoral-central-sanciona-segunda-vez-silvia-20261211154938-ntrc.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La JEC expedienta de nuevo a Silvia Intxaurrondo por criticar que Feijóo no acudiera a una entrevista",
+     "url": "https://www.infolibre.es/medios/jec-expedienta-nuevo-silvia-intxaurrondo-criticar-feijoo-no-acudiera-entrevista_1_2242386.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Junta Electoral abre un segundo expediente a Silvia Intxaurrondo por sus críticas a Feijóo el último día de campaña",
+     "url": "https://www.20minutos.es/nacional/junta-electoral-abre-un-segundo-expediente-silvia-intxaurrondo-por-sus-criticas-feijoo-ultimo-dia-campana_7072290_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral abre un segundo expediente contra Intxaurrondo por sus críticas a Feijóo el último día de campaña",
+     "url": "https://www.elespanol.com/espana/politica/20261211/junta-electoral-abre-segundo-expediente-intxaurrondo-criticas-feijoo-ultimo-dia-campana/1003744491226_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral abre un segundo expediente a Silvia Intxaurrondo por sus críticas a Alberto Nuñez Feijóo en RTVE",
+     "url": "https://www.larazon.es/television/junta-electoral-abre-segundo-expediente-silvia-intxaurrondo-sus-criticas-alberto-nunez-feijoo-rtve_202612116b1bff97d217125ea39b630a.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral abre un segundo expediente a Silvia Intxaurrondo por sus palabras tras el plantón de Feijóo",
+     "url": "https://www.eldebate.com/cine-tv-series/20261211/junta-electoral-abre-segundo-expediente-silvia-intxaurrondo-palabras-planton-feijoo_490792.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Junta Electoral abre otro expediente a Silvia Intxaurrondo por criticar a Feijóo el último día de campaña",
+     "url": "https://as.com/actualidad/politica/la-junta-electoral-abre-otro-expediente-a-silvia-intxaurrondo-por-criticar-a-feijoo-el-ultimo-dia-de-campana-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Junta Electoral Central abre un segundo expediente a Silvia Intxaurrondo tras sus palabras sobre Feijóo",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261211/1004261885/junta-electoral-central-abre-segundo-expediente-silvia-intxaurrondo-palabras-sobre-alberto-nunez-feijoo-dct.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral abre un segundo expediente a Silvia Intxaurrondo por criticar a Feijóo en campaña",
+     "url": "https://www.lasprovincias.es/culturas/tv/junta-electoral-abre-segundo-expediente-silvia-intxaurrondo-20261211154516-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La JEC abre un segundo expediente a Intxaurrondo por su ofensiva contra Feijóo en pleno cierre de campaña",
+     "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-11/la-jec-abre-un-segundo-expediente-a-intxaurrondo-por-su-ofensiva-contra-feijoo-en-pleno-cierre-de-campana-7504478/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 4,
+    "derecha": 6
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Torrespa%C3%B1a_%28RTVE%29.jpg/1280px-Torrespa%C3%B1a_%28RTVE%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Consuelo Fernandez",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Torrespa%C3%B1a_(RTVE).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump anuncia que Putin acepta dos treguas navideñas en Ucrania y un canje de prisioneros",
+   "entradilla": "El presidente de EE UU anunció este viernes, tras hablar por teléfono con Vladímir Putin, un alto el fuego en Ucrania del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+   "que_ha_pasado": [
+    "Cada tregua empezaría un minuto después de la medianoche del primer día, según Europa Press.",
+    "Trump ha pedido también una pausa del 24 al 26 de diciembre, que ambas partes estudian, según ABC.",
+    "Ambos líderes ultimaron un canje que permitiría regresar a 3.404 prisioneros, según Heraldo y Diario de Sevilla.",
+    "Cuando se publicó el anuncio, Zelenski no había reaccionado, según El País."
+   ],
+   "por_que_importa": "Sería la primera pausa pactada en los combates en estas fechas y permitiría el regreso de miles de prisioneros, aunque no supone un acuerdo de paz.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "trump",
+    "putin",
+    "alto el fuego",
+    "prisioneros"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a millones de personas en la zona de guerra y a la seguridad europea, pero es temporal y no está confirmada por todas las partes.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Cualquier pausa que salve vidas y devuelva prisioneros es positiva. Pero una paz duradera no puede negociarse entre Washington y Moscú sin Ucrania ni Europa en la mesa.",
+    "centro": "Es un gesto humanitario concreto, pero limitado a unos días. Falta la confirmación de Kiev y del Kremlin, y anteriores treguas anunciadas no siempre se cumplieron.",
+    "derecha": "La presión de Washington consigue resultados que la diplomacia europea no ha logrado. Aun así, una tregua no debe servir a Rusia para reorganizarse sin concesiones reales."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: fechas y horario de las dos treguas",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: petición adicional del 24 al 26 de diciembre",
+     "url": "https://www.abc.es/internacional/trump-anuncia-tregua-ano-nuevo-ucrania-beneplacito-20261211182813-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: canje de 3.404 prisioneros",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/11/putin-tregua-navidena-canje-prisioneros-ucrania-trump-2076486.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Kyiv Maidan Nezalezhnosti winter",
+   "aviso": "La información procede del anuncio de Trump; en el material recibido no figura confirmación del Kremlin ni de Kiev.",
+   "id": "88c89379af",
+   "fecha": "2026-12-11T20:26:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
+     "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump anuncia que Putin ha aceptado una tregua durante la Navidad",
+     "url": "https://www.lavanguardia.com/internacional/20261211/11706370/trump-anuncia-putin-aceptado-tregua-ucrania-festividades-navidenas.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Casa Blanca anuncia una tregua de Año Nuevo en Ucrania con el beneplácito de Putin",
+     "url": "https://www.abc.es/internacional/trump-anuncia-tregua-ano-nuevo-ucrania-beneplacito-20261211182813-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump anuncia que Putin ha aceptado una tregua navideña en Ucrania",
+     "url": "https://www.elcorreo.com/internacional/eeuu/trump-anuncia-putin-aceptado-tregua-navidena-ucrania-20261211191426-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Putin accede a una tregua navideña y a un canje de prisioneros con Ucrania, según Trump",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/11/putin-tregua-navidena-canje-prisioneros-ucrania-trump-2076486.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Putin accede a una tregua navideña y a un canje de prisioneros con Ucrania, según Trump",
+     "url": "https://theobjective.com/internacional/2026-12-11/putin-tregua-navidena-ucrania-trump/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump asegura que Putin ha aceptado una tregua navideña y un intercambio de prisioneros con Ucrania",
+     "url": "https://www.eldebate.com/internacional/20261211/trump-anuncia-putin-acepta-tregua-navidena-intercambio-prisioneros-ucrania_490902.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump anuncia dos treguas pactadas con Putin en Ucrania por Año Nuevo y la Navidad ortodoxa",
+     "url": "https://www.diariodesevilla.es/mundo/trump-anuncia-treguas-pactadas-putin_0_2008719088.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maidan_of_Independence_on_Winter%2C_Kyiv%2C_2009_-_panoramio.jpg/1280px-Maidan_of_Independence_on_Winter%2C_Kyiv%2C_2009_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "ihorp",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Maidan_of_Independence_on_Winter,_Kyiv,_2009_-_panoramio.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Policía identifica a siete cargos marroquíes en la frontera de Ceuta el día de la entrada masiva",
+   "entradilla": "La Comisaría General de Información de la Policía Nacional ha identificado a siete personas con competencias administrativas, políticas o policiales en Marruecos junto a la frontera de Ceuta durante la entrada masiva, a petición de la jueza María Tardón.",
+   "que_ha_pasado": [
+    "Entre los identificados están el gobernador de Tánger y un candidato de un partido que defiende la soberanía marroquí sobre Ceuta y Melilla, según Europa Press.",
+    "El Mundo cita entre ellos al responsable de los servicios de Información en la zona.",
+    "El oficio policial afirma que todos tienen capacidad de decisión y coordinación en el orden público de la zona, según El Mundo.",
+    "La jueza había pedido identificar a posibles miembros de la Policía o del Gobierno marroquí, según La Vanguardia.",
+    "Amplía un informe policial previo que veía probable la implicación de parte del Gobierno marroquí."
+   ],
+   "por_que_importa": "Refuerza la hipótesis de que la entrada masiva no fue espontánea, lo que afecta a la relación con Marruecos y a la seguridad de Ceuta.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "ceuta",
+    "marruecos",
+    "policía nacional",
+    "frontera",
+    "maría tardón"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a la seguridad de una ciudad autónoma y a la relación diplomática con un país vecino clave.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La investigación debe seguir su curso, pero la relación con Marruecos es estratégica en migración y seguridad. Conviene esperar a conclusiones judiciales antes de culpar a un Estado.",
+    "centro": "La presencia de cargos marroquíes en la zona es un indicio relevante, no una prueba de que organizaran la entrada. La clave es qué hicieron allí y si la jueza puede obtener más datos.",
+    "derecha": "Los indicios apuntan a que Marruecos usó la frontera como presión. España debe exigir explicaciones y reforzar la defensa de Ceuta y Melilla."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Exigiría explicaciones a Marruecos y más medios para la frontera, sin romper la relación bilateral."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Ha defendido la relación estratégica con Marruecos; previsiblemente pedirá respetar la investigación judicial."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Acusa a Marruecos de presión deliberada sobre Ceuta y Melilla y pide una respuesta firme."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Ha criticado el giro sobre el Sáhara y la dependencia de Marruecos; pediría explicaciones y respeto a los derechos de los migrantes."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Critica la política del Gobierno hacia Marruecos y pondría el foco en los derechos de las personas que entraron."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: identificados, incluido el gobernador de Tánger",
+     "url": "https://www.europapress.es/nacional/noticia-policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-entrada-20261211132624.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: contenido del oficio de la Comisaría General de Información",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1be34be4d4d8b1648b45b8.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: petición de la jueza María Tardón",
+     "url": "https://www.lavanguardia.com/politica/20261211/11706166/policia-identifica-siete-altos-cargos-marroquies-inmediaciones-dia-asalto.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Investigación judicial de la entrada masiva en Ceuta",
+    "motivo": "La jueza María Tardón investiga la posible implicación de cargos del Estado marroquí; conviene seguir sus conclusiones."
+   },
+   "busqueda_imagen": "frontera Tarajal Ceuta",
+   "aviso": "Los medios no coinciden en el recuento: Europa Press habla de siete identificados en total, El Mundo de «otros cinco» y La Razón de «otros seis».",
+   "id": "481f6811d8",
+   "fecha": "2026-12-11T20:26:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Policía identifica a siete altos cargos políticos y policiales marroquíes en la frontera de Ceuta durante la entrada",
+     "url": "https://www.europapress.es/nacional/noticia-policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-entrada-20261211132624.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Policía amplía sus sospechas sobre las estructuras del Estado marroquí por la entrada masiva a Ceuta",
+     "url": "https://elpais.com/espana/2026-12-11/la-policia-amplia-sus-sospechas-sobre-las-estructuras-del-estado-marroqui-por-la-entrada-masiva-a-ceuta.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Policía identifica a siete altos cargos marroquíes en las inmediaciones el día del asalto",
+     "url": "https://www.lavanguardia.com/politica/20261211/11706166/policia-identifica-siete-altos-cargos-marroquies-inmediaciones-dia-asalto.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía identifica a otros cinco \"altos cargos\" marroquíes en la frontera de Ceuta, entre ellos el responsable de los servicios de Información",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1be34be4d4d8b1648b45b8.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía identifica a otros seis mandos policiales y altos cargos marroquíes durante el asalto a Ceuta",
+     "url": "https://www.larazon.es/espana/policia-identifica-otros-seis-mandos-policiales-altos-cargos-marroquies-asalto-ceuta_202612116b1beb11ecb81f0eaee920bd.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía identifica a siete altos cargos políticos y policiales marroquíes en la frontera de Ceuta durante la invasión",
+     "url": "https://www.eldebate.com/espana/20261211/policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-durante-invasion_490754.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Policía identifica a siete altos cargos marroquíes en la frontera de Ceuta durante la entrada masiva",
+     "url": "https://www.diariodesevilla.es/espana/policia-identifica-siete-altos-cargos_0_2008716462.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía identifica en los vídeos de la invasión a un candidato marroquí que defiende la anexión de Ceuta y Melilla",
+     "url": "https://www.libertaddigital.com/espana/2026-12-11/la-policia-identifica-a-un-candidato-marroqui-en-un-video-de-la-invasion-de-ceuta-que-defiende-la-anexion-de-la-ciudad-7504440/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Institut del Teatre aparta a un profesor y le abre expediente tras la denuncia de 11 exalumnos",
+   "entradilla": "El centro de artes escénicas ha abierto un expediente disciplinario por presunto acoso sexual a un docente y lo ha apartado de forma preventiva tras la denuncia colectiva de 11 estudiantes ya graduados.",
+   "que_ha_pasado": [
+    "Los denunciantes relatan conductas de naturaleza afectiva o sexual y posibles abusos de poder, según Heraldo y elDiario.es.",
+    "El expediente puede terminar con el despido del profesor, según La Vanguardia.",
+    "Cuando se resuelva, el centro valorará si traslada el caso a la Fiscalía.",
+    "La Razón informa de que el docente propuso una relación sentimental a una alumna."
+   ],
+   "por_que_importa": "Afecta a la seguridad de los estudiantes en un centro público de formación artística y a cómo se gestionan estas denuncias.",
+   "categoria": "educacion",
+   "etiquetas": [
+    "institut del teatre",
+    "acoso sexual",
+    "barcelona",
+    "enseñanzas artísticas"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a la comunidad de un centro concreto, aunque abre el debate sobre los protocolos en la enseñanza artística.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: expediente, posible despido y Fiscalía",
+     "url": "https://www.lavanguardia.com/cultura/20261211/11706210/institut-teatre-abre-expediente-aparta-profesor-denuncia-once-alumnos-acoso-sexual.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: contenido de la denuncia colectiva",
+     "url": "https://www.eldiario.es/catalunya/institut-teatre-abre-expediente-aparta-profesor-denuncia-11-alumnos-acoso-sexual_1_13730613.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Institut del Teatre Barcelona",
+   "aviso": "Es un expediente interno sin resolver; el profesor no ha sido sancionado y rige la presunción de inocencia.",
+   "id": "63c978233a",
+   "fecha": "2026-12-11T20:26:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Institut del Teatre de Barcelona abre un expediente por acoso sexual a un profesor denunciado por 11 estudiantes",
+     "url": "https://elpais.com/sociedad/2026-12-11/el-institut-del-teatre-de-barcelona-abre-un-expediente-por-acoso-sexual-a-un-profesor-denunciado-por-once-alumnos.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Institut del Teatre aparta a un profesor por la denuncia de 11 alumnos por acoso sexual",
+     "url": "https://www.lavanguardia.com/cultura/20261211/11706210/institut-teatre-abre-expediente-aparta-profesor-denuncia-once-alumnos-acoso-sexual.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Institut del Teatre abre un expediente y aparta a un profesor por la denuncia de 11 alumnos por acoso sexual",
+     "url": "https://www.eldiario.es/catalunya/institut-teatre-abre-expediente-aparta-profesor-denuncia-11-alumnos-acoso-sexual_1_13730613.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Institut del Teatre de Barcelona aparta a un profesor por denuncias de acoso sexual",
+     "url": "https://www.elcorreo.com/sociedad/institut-teatre-barcelona-aparta-profesor-denuncias-acoso-20261211173318-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Institut del Teatre abre expediente disciplinario y aparta a un profesor por presunto acoso",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/institut-teatre-abre-expediente-disciplinario-aparta-profesor-acoso-sexual-2076498.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Institut del Teatre abre expediente disciplinario y aparta a un docente por presunto abuso",
+     "url": "https://www.larazon.es/cataluna/institut-teatre-abre-expediente-disciplinario-aparta-docente-presunto-abuso_202612116b1c15a5ecb81f0eaee94382.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Institut del Teatre aparta a un profesor tras la denuncia de acoso sexual de 11 alumnos",
+     "url": "https://www.eldebate.com/espana/cataluna/20261211/institut-teatre-aparta-profesor-denuncia-acoso-sexual-11-alumnos_490802.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Institut_del_Teatre_-_Barcelona_%28Catalonia%29.jpg/1280px-Institut_del_Teatre_-_Barcelona_%28Catalonia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Autor desconocido",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Institut_del_Teatre_-_Barcelona_(Catalonia).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Fiscalía se opone a retirar el pasaporte a Begoña Gómez, como pedía HazteOír tras el 29-N",
+   "entradilla": "La Fiscalía de Madrid rechaza retirar el pasaporte a Begoña Gómez y prohibirle salir de España, como pidió la acusación popular de HazteOír tras la derrota electoral del PSOE.",
+   "que_ha_pasado": [
+    "El fiscal sostiene que ya se acreditó su «arraigo suficiente» personal y laboral en España, según elDiario.es.",
+    "Considera que la salida de Pedro Sánchez de la Moncloa no aumenta el riesgo de fuga, según El Correo y Libertad Digital.",
+    "Califica de «maximalistas» y «desorbitadas» las pretensiones de las acusaciones populares, según El País.",
+    "Las acusaciones, encabezadas por HazteOír, piden 13 años de cárcel para Gómez, según El Español.",
+    "La decisión corresponde ahora al juez."
+   ],
+   "por_que_importa": "Es el primer movimiento de la causa tras el cambio político y muestra que la Fiscalía mantiene su criterio sobre las medidas cautelares.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "begoña gómez",
+    "fiscalía",
+    "hazteoír",
+    "pasaporte",
+    "tráfico de influencias"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Causa con gran repercusión política, aunque la decisión solo afecta a la situación personal de la investigada.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Retirar el pasaporte a alguien con arraigo y sin indicio de fuga sería una medida desproporcionada. La petición busca convertir un resultado electoral en un argumento judicial.",
+    "centro": "El riesgo de fuga se mide por hechos, no por quién gobierna. La Fiscalía razona su postura, pero tendrá que ser el juez quien valore si algo ha cambiado.",
+    "derecha": "Con penas solicitadas tan altas y sin el amparo de la Moncloa, es razonable revisar las cautelares. La Fiscalía vuelve a alinearse con la defensa de la esposa del expresidente."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente pedirá que la justicia actúe sin trato de favor y criticará la actuación de la Fiscalía en esta causa."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Ha defendido que la causa carece de base y respaldaría el criterio de la Fiscalía."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Es acusación popular en causas del entorno de Sánchez y apoya endurecer las medidas cautelares."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Ha considerado la causa un ejemplo de uso político de la justicia."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Critica la actuación de acusaciones populares de ultraderecha y defendería la postura de la Fiscalía."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: escrito de la Fiscalía",
+     "url": "https://elpais.com/espana/2026-12-11/la-fiscalia-se-opone-a-retirarle-el-pasaporte-a-begona-gomez.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: argumento del arraigo",
+     "url": "https://www.eldiario.es/politica/fiscalia-opone-retirada-pasaporte-begona-gomez-elecciones-peticion-hazteoir_1_13731220.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: penas solicitadas por las acusaciones",
+     "url": "https://www.elespanol.com/espana/tribunales/20261211/fiscal-opone-nueva-coyuntura-politica-deje-sin-pasaporte-begona-critica-impactantes-penas-afronta/1003744491411_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "juicio-begona-gomez",
+     "actualizacion": "La Fiscalía se opone a retirar el pasaporte a Begoña Gómez, como pedía HazteOír tras las elecciones."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Juzgados Plaza de Castilla Madrid",
+   "aviso": null,
+   "id": "9b3de97df4",
+   "fecha": "2026-12-11T20:26:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Fiscalía se opone a retirarle el pasaporte a Begoña Gómez",
+     "url": "https://elpais.com/espana/2026-12-11/la-fiscalia-se-opone-a-retirarle-el-pasaporte-a-begona-gomez.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Fiscalía se opone a la retirada del pasaporte a Begoña Gómez ante la petición de HazteOir tras las elecciones",
+     "url": "https://www.eldiario.es/politica/fiscalia-opone-retirada-pasaporte-begona-gomez-elecciones-peticion-hazteoir_1_13731220.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía se niega a retirar el pasaporte a Begoña Gómez: la derrota de Sánchez no aumenta el riesgo de fuga",
+     "url": "https://www.elcorreo.com/politica/fiscalia-niega-retirar-pasaporte-begona-gomez-derrota-20261211164559-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Fiscalía se opone a retirar el pasaporte a Begoña Gómez y a prohibirle salir de España",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/fiscalia-se-opone-retirar-pasaporte-begona-gomez-2076552.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El fiscal se opone a que la nueva \"coyuntura política\" deje sin pasaporte a Begoña y critica las \"impactantes\" penas que afronta",
+     "url": "https://www.elespanol.com/espana/tribunales/20261211/fiscal-opone-nueva-coyuntura-politica-deje-sin-pasaporte-begona-critica-impactantes-penas-afronta/1003744491411_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía se opone a que se le retire el pasaporte a Begoña Gómez",
+     "url": "https://www.eldebate.com/espana/20261211/fiscalia-opone-le-retire-pasaporte-begona-gomez_490855.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía sigue al rescate de Begoña Gómez y se opone otra vez a que se le retire el pasaporte",
+     "url": "https://www.libertaddigital.com/espana/2026-12-11/la-fiscalia-sigue-al-rescate-de-begona-gomez-y-se-opone-otra-vez-a-que-se-le-retire-el-pasaporte-7504693/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Juzgados_Plaza_Castilla_%28Madrid%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Luis García ( Zaqarbal )",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "origen": "https://commons.wikimedia.org/wiki/File:Juzgados_Plaza_Castilla_(Madrid)_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Organización Nacional de Trasplantes sufre un ciberataque y coordina los trasplantes por teléfono",
+   "entradilla": "La ONT detectó este viernes un ciberataque que ha ralentizado sus sistemas; la donación y los trasplantes continúan mediante un plan de contingencia.",
+   "que_ha_pasado": [
+    "El organismo dice no tener constancia de que se hayan comprometido datos sensibles de donantes o receptores, según El País.",
+    "El Centro Criptológico Nacional investiga el incidente, según La Vanguardia.",
+    "La ONT ha actualizado todos los accesos remotos a sus programas, que de momento no están accesibles.",
+    "Los trasplantes se coordinan por teléfono, según ABC; no hay reivindicación del ataque.",
+    "La noticia la adelantó la Cadena SER, según elDiario.es."
+   ],
+   "por_que_importa": "La ONT coordina todas las donaciones y trasplantes de España; un fallo prolongado podría retrasar operaciones urgentes y exponer datos médicos.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "ont",
+    "ciberataque",
+    "trasplantes",
+    "ciberseguridad",
+    "centro criptológico nacional"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a un servicio sanitario nacional crítico, aunque la actividad continúa y no se ha confirmado robo de datos.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Los servicios públicos esenciales necesitan inversión estable en ciberseguridad. El plan de contingencia ha funcionado gracias a los profesionales del sistema.",
+    "centro": "La respuesta inmediata ha evitado interrumpir los trasplantes. Falta saber el alcance real y si hubo filtración de datos.",
+    "derecha": "Es otro ataque a un organismo público que revela fallos de protección en la Administración. El Gobierno debe explicar qué medidas había y cuáles faltaron."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: comunicado de la ONT sobre los datos",
+     "url": "https://elpais.com/tecnologia/2026-12-11/la-organizacion-nacional-de-transplantes-sufre-un-ciberataque.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: investigación del Centro Criptológico Nacional",
+     "url": "https://www.lavanguardia.com/vida/20261211/11706191/centro-criptologico-nacional-investiga-ciberataque-organizacion-nacional-trasplantes.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: plan de contingencia",
+     "url": "https://www.eldiario.es/tecnologia/ciberataque-ralentiza-sistemas-organizacion-nacional-trasplantes_1_13730651.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Organización Nacional de Trasplantes",
+   "aviso": "El alcance del ataque aún no se ha determinado.",
+   "id": "1207b01c5f",
+   "fecha": "2026-12-11T20:26:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Organización Nacional de Trasplantes sufre un ciberataque",
+     "url": "https://elpais.com/tecnologia/2026-12-11/la-organizacion-nacional-de-transplantes-sufre-un-ciberataque.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Centro Criptológico Nacional investiga un ciberataque a la Organización Nacional de Trasplantes",
+     "url": "https://www.lavanguardia.com/vida/20261211/11706191/centro-criptologico-nacional-investiga-ciberataque-organizacion-nacional-trasplantes.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes",
+     "url": "https://www.eldiario.es/tecnologia/ciberataque-ralentiza-sistemas-organizacion-nacional-trasplantes_1_13730651.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La ONT sufre un ciberataque: «Estamos coordinando los trasplantes a la antigua usanza, con teléfono»",
+     "url": "https://www.abc.es/sociedad/organizacion-nacional-trasplantes-sufre-ciberataque-20261211153345-nt.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Organización Nacional de Trasplantes ha sido hackeada: el servicio se suspende y se vuelve al teléfono para las donaciones",
+     "url": "https://www.elespanol.com/omicrono/software/20261211/organizacion-nacional-trasplantes-hackeada-servicio-suspende-vuelve-telefono-donaciones/1003744490905_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Madrid_homenajea_a_todas_las_personas_donantes_de_%C3%B3rganos_con_un_monolito_06.jpg/1280px-Madrid_homenajea_a_todas_las_personas_donantes_de_%C3%B3rganos_con_un_monolito_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diario de Madrid",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_homenajea_a_todas_las_personas_donantes_de_%C3%B3rganos_con_un_monolito_06.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "EE UU plantea a Díaz-Canel y Raúl Castro exiliarse en Turquía o ser detenidos, según The New York Times",
+   "entradilla": "La Administración Trump ha planteado a varios dirigentes cubanos que abandonen la isla y se instalen en Turquía, con la advertencia de que podría actuar como en Venezuela, según The New York Times citado por ABC.",
+   "que_ha_pasado": [
+    "La propuesta incluye al presidente Miguel Díaz-Canel, a Raúl Castro y a su nieto Raúl Guillermo Rodríguez Castro, y llegó a entre tres y seis dirigentes, según ABC.",
+    "La advertencia alude a la detención de Nicolás Maduro por EE UU el 3 de enero.",
+    "Los dirigentes cubanos habrían rechazado la oferta al considerarla un farol, según El Mundo.",
+    "Según 20minutos, ven poco creíble una intervención militar por la guerra de EE UU con Irán."
+   ],
+   "por_que_importa": "Eleva la presión sobre Cuba, con la que España tiene fuertes lazos humanos y económicos, y anticipa un posible nuevo conflicto en el Caribe.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "cuba",
+    "estados unidos",
+    "trump",
+    "díaz-canel",
+    "raúl castro"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Relevante para la estabilidad regional y para los muchos españoles y empresas con vínculos en Cuba, aunque sin efecto inmediato.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Amenazar con detener a dirigentes de otro país vulnera el derecho internacional. El cambio en Cuba debe decidirlo su población, no una potencia extranjera.",
+    "centro": "La presión de EE UU es real tras lo ocurrido en Venezuela, pero la noticia se basa en una filtración. Lo que importa es si abre una transición pacífica o una escalada.",
+    "derecha": "El régimen cubano lleva décadas sin libertades y sin elecciones; ofrecerle una salida negociada puede ahorrar sufrimiento. La presión ha funcionado antes con Venezuela."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: detalles del informe de The New York Times",
+     "url": "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: respuesta de los dirigentes cubanos",
+     "url": "https://www.20minutos.es/internacional/trump-amenaza-con-detener-diaz-canel-los-castro-como-maduro-si-no-se-exilian-turquia_7072494_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Plaza de la Revolución La Habana",
+   "aviso": "La información procede de una exclusiva de The New York Times citada por la prensa española; no hay confirmación oficial ni de Washington ni de La Habana en el material recibido.",
+   "id": "e6f1c134e1",
+   "fecha": "2026-12-11T20:26:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump exige el exilio en Turquía a Díaz-Canel y los Castro o los detendrá como a Maduro",
+     "url": "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump ofrece el exilio en Turquía al presidente de Cuba y a los Castro o los detendrá como a Maduro",
+     "url": "https://www.elcorreo.com/internacional/eeuu/trump-ofrece-exilio-turquia-presidente-cuba-castro-20261211171837-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump amenaza con detener a Díaz-Canel y a los Castro como a Maduro si no se van a Turquía",
+     "url": "https://www.20minutos.es/internacional/trump-amenaza-con-detener-diaz-canel-los-castro-como-maduro-si-no-se-exilian-turquia_7072494_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump repite la ‘fórmula Maduro’ con la cúpula cubana: exilio en Turquía o posible invasión",
+     "url": "https://theobjective.com/internacional/2026-12-11/trump-cuba-exilio-turquia-invasion/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump ofrece el exilio en Turquía a los altos cargos del régimen de Cuba para evitar una intervención militar",
+     "url": "https://www.eldebate.com/internacional/20261211/trump-ofrece-altos-cargos-regimen-exilio-turquia-evitar-intervencion-militar-cuba_490807.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Plaza_de_la_Revoluci%C3%B3n_La_Habana_20240420_160132.jpg/1280px-Plaza_de_la_Revoluci%C3%B3n_La_Habana_20240420_160132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Josefito123",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Revoluci%C3%B3n_La_Habana_20240420_160132.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El dueño de Sargadelos dimite como administrador único y acusa a Trabajo de abuso de poder",
+   "entradilla": "Segismundo García, máximo accionista del grupo cerámico gallego Sargadelos, ha anunciado su dimisión como administrador único de la empresa.",
+   "que_ha_pasado": [
+    "García acusa a la Seguridad Social y al Ministerio de Trabajo de abuso de poder, según El País.",
+    "Mantiene desde hace un año un enfrentamiento con la Inspección de Trabajo por las exigencias de seguridad laboral, según elDiario.es.",
+    "Ya anunció entonces su renuncia; CC OO no cree que esta vez vaya en serio, según elDiario.es."
+   ],
+   "por_que_importa": "Sargadelos es una marca histórica de Galicia y la tensión con la Inspección afecta a su plantilla y a su futuro.",
+   "categoria": "economia",
+   "etiquetas": [
+    "sargadelos",
+    "segismundo garcía",
+    "inspección de trabajo",
+    "galicia",
+    "seguridad laboral"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a una empresa y su plantilla en Galicia.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "La Inspección de Trabajo existe para proteger la salud de los trabajadores; cumplir la normativa de seguridad no es abuso de poder. Los anuncios repetidos de dimisión parecen una estrategia de presión.",
+    "centro": "Sin conocer las actas de la Inspección es difícil saber quién tiene razón. Lo importante es que la empresa cumpla las normas y que la plantilla no pague el conflicto.",
+    "derecha": "Muchos empresarios denuncian una Inspección más dura con ellos que con las administraciones. Si la burocracia ahoga a una empresa histórica, el problema es del sistema."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: anuncio de dimisión y acusaciones",
+     "url": "https://elpais.com/economia/2026-12-11/el-dueno-de-sargadelos-segismundo-garcia-presenta-su-dimision-como-administrador-unico-de-la-empresa.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: antecedentes y respuesta de CC OO",
+     "url": "https://www.eldiario.es/galicia/dueno-sargadelos-dimite-volver-encarar-trabajo-no-sancionar-empresas-entes-publicos_1_13730468.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Sargadelos cerámica Cervo",
+   "aviso": null,
+   "id": "598b18fe1c",
+   "fecha": "2026-12-11T20:26:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El dueño de Sargadelos, Segismundo García, presenta su dimisión como administrador único de la empresa",
+     "url": "https://elpais.com/economia/2026-12-11/el-dueno-de-sargadelos-segismundo-garcia-presenta-su-dimision-como-administrador-unico-de-la-empresa.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El dueño de Sargadelos, Segismundo García, presenta su dimisión como administrador único de la empresa",
+     "url": "https://elpais.com/economia/2026-12-11/el-dueno-de-sargadelos-segismundo-garcia-presenta-su-dimision-como-administrador-unico-de-la-empresa.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El dueño de Sargadelos anuncia su dimisión como administrador único tras volver a enfrentarse a Trabajo",
+     "url": "https://www.eldiario.es/galicia/dueno-sargadelos-dimite-volver-encarar-trabajo-no-sancionar-empresas-entes-publicos_1_13730468.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Segismundo García dimite como administrador único de Sargadelos tras denunciar a Trabajo por «abuso de poder»",
+     "url": "https://www.eldebate.com/espana/galicia/20261211/segismundo-garcia-dimite-como-administrador-unico-sargadelos_490751.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sargadelos_traballadora_de_Cer%C3%A1mica.jpg/1280px-Sargadelos_traballadora_de_Cer%C3%A1mica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Luis Miguel Bugallo Sánchez ( Lmbuga Commons )( Lmbuga Galipedia )",
+    "licencia": "CC BY-SA 2.5 es",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Sargadelos_traballadora_de_Cer%C3%A1mica.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Ibex 35 cae un 2,18 % en la semana pero cierra por encima de los 19.000 puntos",
+   "entradilla": "La Bolsa española cerró este viernes una semana de pérdidas marcada por la subida de tipos de la Reserva Federal y las dudas sobre la inteligencia artificial.",
+   "que_ha_pasado": [
+    "El Ibex 35 pierde un 2,18 % en la semana y se mantiene por encima de los 19.000 puntos, según 20minutos.",
+    "Los temores sobre el endeudamiento de los proveedores de servicios en la nube castigan a las tecnológicas, según Cinco Días.",
+    "El barril de Brent cae a mínimos desde agosto, sin calmar a los inversores.",
+    "Cellnex sube un 3,8 % tras anunciar un dividendo de 268,75 millones de euros, según La Razón."
+   ],
+   "por_que_importa": "La evolución de la Bolsa afecta a fondos de inversión y planes de pensiones de millones de ahorradores.",
+   "categoria": "economia",
+   "etiquetas": [
+    "ibex 35",
+    "bolsa",
+    "reserva federal",
+    "inteligencia artificial",
+    "cellnex"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Movimiento semanal moderado sin efecto inmediato para la mayoría de ciudadanos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: crónica semanal del mercado",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: caída semanal del 2,18 %",
+     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ibex-35-cierra-semana-con-una-caida-2-18-pero-logra-salvar-los-19-000-puntos_7072479_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Bolsa de Madrid Palacio",
+   "aviso": null,
+   "id": "61af0f9d4c",
+   "fecha": "2026-12-11T20:26:21+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Ibex 35 cierra la semana con una caída del 2,18%, pero logra salvar los 19.000 puntos",
+     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ibex-35-cierra-semana-con-una-caida-2-18-pero-logra-salvar-los-19-000-puntos_7072479_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Ibex 35 cae hasta los 19.000 puntos",
+     "url": "https://www.larazon.es/economia/el-ibex-35-cae-hasta-los-19-000-puntos_202612116b1c28e2d217125ea39b7df6.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Palacio_de_la_Bolsa_de_Madrid_02.jpg/1280px-Palacio_de_la_Bolsa_de_Madrid_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Javier Perez Montes",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Bolsa_de_Madrid_02.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Lecornu supera dos mociones de censura sin los votos de Le Pen y avanza en el Presupuesto francés",
+   "entradilla": "El primer ministro francés, Sébastien Lecornu, superó este viernes dos mociones de censura presentadas por la izquierda, que no prosperaron porque el partido de Marine Le Pen no las apoyó.",
+   "que_ha_pasado": [
+    "Las mociones las presentaron grupos de izquierda en la Asamblea Nacional, según La Razón.",
+    "Lecornu logra el visto bueno a la primera parte de las cuentas públicas, según El País.",
+    "Aprobará la segunda parte del presupuesto de la Seguridad Social sin votación en la Cámara, según El Español.",
+    "Le Pen avisa de que podría presentar su propia moción si los Presupuestos no recogen sus demandas, según Heraldo."
+   ],
+   "por_que_importa": "La estabilidad de Francia, segunda economía de la zona euro, influye en los mercados y en la política europea.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "francia",
+    "lecornu",
+    "le pen",
+    "moción de censura",
+    "presupuestos"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a la estabilidad de un socio clave de la UE, con efecto indirecto en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Gobernar por decreto y con la abstención de la extrema derecha debilita la democracia parlamentaria. Lecornu depende de Le Pen para sobrevivir.",
+    "centro": "Francia evita otra crisis de gobierno y avanza hacia unas cuentas aprobadas, pero la estabilidad depende de un partido que puede retirar su apoyo en cualquier momento.",
+    "derecha": "Frente al bloqueo de la izquierda, el Gobierno asegura unas cuentas necesarias. Reagrupamiento Nacional actúa con responsabilidad, pero exige que se atiendan sus demandas."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: votaciones y aprobación de la primera parte",
+     "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: aprobación sin votación de la segunda parte",
+     "url": "https://www.elespanol.com/mundo/europa/20261211/lecornu-supera-mociones-censura-apoyo-extrema-derecha-sigue-sin-apoyos-presupuestos/1003744491130_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: advertencia de Le Pen",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/11/primer-ministro-francia-supera-dos-mociones-censura-con-apoyo-ultraderecha-2076459.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Assemblée nationale Palais Bourbon",
+   "aviso": null,
+   "id": "1a2c4ad688",
+   "fecha": "2026-12-11T20:26:21+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Lecornu supera dos mociones de censura gracias al apoyo de Le Pen y encarrila la aprobación del Presupuesto",
+     "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El primer ministro de Francia supera dos mociones de censura con el apoyo de la ultraderecha",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/11/primer-ministro-francia-supera-dos-mociones-censura-con-apoyo-ultraderecha-2076459.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Lecornu supera dos mociones de censura con el apoyo de la extrema derecha pero sigue sin apoyos para los presupuestos",
+     "url": "https://www.elespanol.com/mundo/europa/20261211/lecornu-supera-mociones-censura-apoyo-extrema-derecha-sigue-sin-apoyos-presupuestos/1003744491130_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno francés supera dos mociones de censura gracias a la extrema derecha de Le Pen",
+     "url": "https://www.larazon.es/internacional/gobierno-frances-supera-dos-mociones-censura-gracias-extrema-derecha-pen_202612116b1c39aaa2718e0ca31fd5e4.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Roban la figura del Niño Jesús del belén municipal de la avenida Pérez Galdós en Valencia",
+   "entradilla": "El Ayuntamiento de Valencia ha pedido que se devuelva la figura del Niño Jesús sustraída del nacimiento instalado este año en el cruce de la calle Jesús con la avenida Pérez Galdós.",
+   "que_ha_pasado": [
+    "El belén se instaló por primera vez este año, hace una semana, según Libertad Digital y La Razón.",
+    "El Ayuntamiento apela al civismo de los vecinos para que la devuelvan, según 20minutos.",
+    "El Consistorio ha encargado la reposición urgente de la talla, según Libertad Digital."
+   ],
+   "por_que_importa": "Es un hecho menor que afecta a un adorno navideño municipal.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "valencia",
+    "belén",
+    "navidad",
+    "ayuntamiento de valencia"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad local sin efectos prácticos.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: ubicación del belén y petición del Ayuntamiento",
+     "url": "https://www.lavanguardia.com/local/valencia/20261211/11706270/roban-nino-jesus-belen-valencia-ayuntamiento-pide-aparezca.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: reposición de la figura",
+     "url": "https://www.libertaddigital.com/valencia/2026-12-11/roban-el-nino-jesus-del-nuevo-belen-de-valencia-una-semana-despues-de-su-estreno-7504658/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Navidad Valencia belén",
+   "aviso": null,
+   "id": "0aa38c84c2",
+   "fecha": "2026-12-11T20:26:21+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Roban el Niño Jesús de un belén de València y el Ayuntamiento pide que aparezca",
+     "url": "https://www.lavanguardia.com/local/valencia/20261211/11706270/roban-nino-jesus-belen-valencia-ayuntamiento-pide-aparezca.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Roban el niño Jesús de un belén de Navidad de Valencia",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/roban-nino-jesus-un-belen-navidad-valencia-ayuntamiento-pide-que-aparezca_7072407_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Desaparece el Niño Jesús de un Belén de Valencia y el Ayuntamiento pide que sea devuelta",
+     "url": "https://www.larazon.es/comunidad-valenciana/valencia/desaparece-nino-jesus-belen-valencia-ayuntamiento-pide-que-reaparezca_202612116b1c1b3ba2718e0ca31fc3d9.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Roban el Niño Jesús del Nacimiento de Pérez Galdós",
+     "url": "https://www.lasprovincias.es/valencia-ciudad/roban-nino-jesus-nacimiento-perez-galdos-20261211161400-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Roban el Niño Jesús del nuevo belén de Valencia una semana después de su estreno",
+     "url": "https://www.libertaddigital.com/valencia/2026-12-11/roban-el-nino-jesus-del-nuevo-belen-de-valencia-una-semana-despues-de-su-estreno-7504658/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Gerard Farrés no correrá el Dakar 2027 por una lesión en el brazo izquierdo",
+   "entradilla": "El piloto catalán Gerard Farrés, que volvía a las motos con el equipo Macbor, se pierde el Dakar 2027 por una lesión.",
+   "que_ha_pasado": [
+    "La lesión afecta a su brazo izquierdo, según Marca.",
+    "Farrés explicó días antes en un vídeo que había sufrido un accidente entrenando, según Mundo Deportivo.",
+    "Macbor tendrá que aplazar su debut en el rally."
+   ],
+   "por_que_importa": "Deja a la marca española Macbor sin su piloto para su estreno en el Dakar.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "dakar",
+    "gerard farrés",
+    "macbor",
+    "motociclismo"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Noticia deportiva sin efecto en la vida de los ciudadanos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Marca: lesión de Farrés",
+     "url": "https://www.marca.com/motor/dakar/2026/12/10/gerard-farres-pierde-dakar-vuelta-motos-lesion.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: aplazamiento del debut de Macbor",
+     "url": "https://www.mundodeportivo.com/motor/rally-dakar/20261210/1004261404/gerard-farres-pierde-dakar-2027-lesion-ultima-hora.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Rally Dakar motorcycle",
+   "aviso": null,
+   "id": "ef0fc637ce",
+   "fecha": "2026-12-11T20:26:21+00:00",
+   "fuentes": [
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Gerard Farrés se pierde el Dakar de su vuelta a las motos",
+     "url": "https://www.marca.com/motor/dakar/2026/12/10/gerard-farres-pierde-dakar-vuelta-motos-lesion.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Gerard Farrés se pierde el Dakar 2027 por una lesión de última hora",
+     "url": "https://www.mundodeportivo.com/motor/rally-dakar/20261210/1004261404/gerard-farres-pierde-dakar-2027-lesion-ultima-hora.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
