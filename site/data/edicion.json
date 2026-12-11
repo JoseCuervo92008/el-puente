@@ -1,1106 +1,6 @@
 {
- "actualizado": "2026-12-11T06:53:48+00:00",
+ "actualizado": "2026-12-11T06:56:23+00:00",
  "noticias": [
-  {
-   "titular": "Prisión sin fianza para los tres detenidos por la muerte de un hombre que defendió a una camarera en Valencia",
-   "entradilla": "Un juzgado de Valencia envió el lunes 8 de diciembre a prisión a tres jóvenes investigados por la muerte de José Vicente, que intentó retener a los presuntos agresores sexuales de una camarera en la zona de Cánovas.",
-   "que_ha_pasado": [
-    "La víctima, José Vicente Ribas según La Vanguardia, intentó retener junto a otras personas a los presuntos agresores de una camarera hasta que llegara la policía y murió apuñalado.",
-    "Los tres detenidos tienen 18, 20 y 25 años y son de nacionalidad serbia y croata, según El Mundo; El Debate los describe como turistas.",
-    "Están investigados por homicidio o asesinato, por otros dos delitos en grado de tentativa o de lesiones y por una agresión sexual.",
-    "El juez decretó prisión provisional sin fianza."
-   ],
-   "por_que_importa": "El caso abre la fase de instrucción de un crimen con violencia sexual previa y víctimas que intervinieron para ayudar. La calificación final (homicidio o asesinato) se decidirá en el proceso.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "valencia",
-    "agresión sexual",
-    "homicidio",
-    "prisión provisional",
-    "cánovas"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Crimen grave con efectos directos sobre las personas implicadas y repercusión local.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia, 8-12-2026.",
-     "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo, 8-12-2026.",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español, 8-12-2026.",
-     "url": "https://www.elespanol.com/valencia/sucesos/20261208/prision-detenidos-muerte-jose-vicente-hombre-defendio-camarera-canovas-valencia/1003744486890_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Ciudad de la Justicia Valencia",
-   "aviso": "Los medios difieren en algunos detalles: El Debate llama a la víctima «Riba» y Las Provincias dice que «mediaba en una pelea». Los detenidos son investigados y gozan de presunción de inocencia.",
-   "id": "b7a4cb5331",
-   "fecha": "2026-12-09T06:56:02+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Prisión para los jóvenes que asesinaron a un varón por defender a una joven de una agresión sexual",
-     "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Prisión para el detenido por la muerte de un compañero de trabajo en Santander",
-     "url": "https://www.20minutos.es/cantabria/prision-para-detenido-por-muerte-un-companero-trabajo-santander_7070862_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "A prisión los tres detenidos por la muerte de José Vicente, el hombre que defendió a una camarera en Cánovas (Valencia)",
-     "url": "https://www.elespanol.com/valencia/sucesos/20261208/prision-detenidos-muerte-jose-vicente-hombre-defendio-camarera-canovas-valencia/1003744486890_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El detenido por la muerte de un compañero de trabajo en Cantabria ingresa en prisión",
-     "url": "https://www.larazon.es/sociedad/detenido-muerte-companero-trabajo-cantabria-ingresa-prision_202612086b18401f7de908406e547c6b.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Prisión para los tres turistas por el asesinato de Riba, el exmilitar y empresario de Valencia que defendió a una joven de un abuso sexual",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261208/prision-tres-turistas-asesinato-riba-exmilitar-empresario-valencia-defendio-joven-abuso-sexual_489649.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Prisión para los tres detenidos por matar a cuchilladas a un hombre cuando mediaba en una pelea en Cánovas",
-     "url": "https://www.lasprovincias.es/sucesos/prision-tres-detenidos-asesinar-cuchilladas-hombre-defendio-20261208204248-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 5
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Yaqui_musicians_2015.jpg/1280px-Yaqui_musicians_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Secretaría de Cultura de la Ciudad de México",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Yaqui_musicians_2015.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Un comité de la ONU da la razón a Rafael Correa y pide a Ecuador restituir sus derechos políticos",
-   "entradilla": "El comité concluyó el 8 de diciembre que Ecuador vulneró los derechos del expresidente en el «caso Sobornos» y pide revisar el proceso y restablecer su pensión vitalicia.",
-   "que_ha_pasado": [
-    "El Comité de Derechos Humanos de la ONU pone en duda la imparcialidad de los jueces del «caso Sobornos 2012-2016».",
-    "Pide a Ecuador revisar el proceso, restituir los derechos políticos de Correa y restablecer el pago de su pensión vitalicia, según El País.",
-    "Correa fue condenado a ocho años de cárcel e inhabilitación y vive como refugiado en Bélgica.",
-    "Correa celebró el dictamen y dijo que se acerca «el fin de una pesadilla», según Europa Press."
-   ],
-   "por_que_importa": "El dictamen presiona a Ecuador para revisar una condena que apartó al expresidente de la política. Ecuador decide ahora cómo responde.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "rafael correa",
-    "ecuador",
-    "onu",
-    "derechos humanos",
-    "caso sobornos"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Afecta a la política de Ecuador; en España su efecto es indirecto.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Ve confirmada la denuncia de persecución judicial (lawfare) contra un dirigente progresista y pide que Ecuador repare el daño.",
-    "centro": "El dictamen cuestiona las garantías del juicio, no declara inocente a Correa. Falta saber si Ecuador revisará la causa y con qué resultado.",
-    "derecha": "Recuerda que la condena fue confirmada por los tribunales ecuatorianos y advierte que un comité de la ONU no anula una sentencia por corrupción."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, 8-12-2026.",
-     "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press, 8-12-2026.",
-     "url": "https://www.europapress.es/internacional/noticia-comite-ddhh-onu-falla-favor-expresidente-rafael-correa-reclama-rehabilitacion-politica-20261208205219.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palais Wilson Ginebra",
-   "aviso": "El texto del dictamen no estaba en el material recibido; los detalles proceden de la prensa.",
-   "id": "bacecf00be",
-   "fecha": "2026-12-09T06:56:03+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Comité de DDHH de la ONU falla a favor del expresidente Rafael Correa y reclama su rehabilitación",
-     "url": "https://www.europapress.es/internacional/noticia-comite-ddhh-onu-falla-favor-expresidente-rafael-correa-reclama-rehabilitacion-politica-20261208205219.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La ONU falla a favor de Rafael Correa y pide la restitución de sus derechos políticos en Ecuador",
-     "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La ONU falla a favor de Rafael Correa y pide la restitución de sus derechos en Ecuador",
-     "url": "https://www.elcorreo.com/internacional/america-latina/onu-falla-favor-rafael-correa-pide-restitucion-20261208205250-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La ONU falla a favor del expresidente de Ecuador Rafael Correa, quien celebra el recuperar sus derechos",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/08/onu-falla-favor-expresidente-ecuador-rafael-correa-celebra-recuperar-derechos-2075582.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Reino Unido prohibirá el acceso a redes sociales a los menores de 16 años desde el 26 de mayo",
-   "entradilla": "El Gobierno británico aplicará desde el 26 de mayo una prohibición de redes sociales para menores de 16 años que puede afectar a unas 200 plataformas.",
-   "que_ha_pasado": [
-    "La prohibición entrará en vigor el 26 de mayo, según La Vanguardia y 20minutos.",
-    "Se calcula que afectará a unas 200 plataformas, entre ellas Facebook, Instagram, TikTok, YouTube, Snapchat y Reddit.",
-    "El Correo la describe como la ley más dura de este tipo."
-   ],
-   "por_que_importa": "Afecta a millones de adolescentes británicos y sirve de precedente para el debate en España, donde el PP prometió prohibir las redes a menores de 14 años.",
-   "categoria": "tecnologia",
-   "etiquetas": [
-    "redes sociales",
-    "menores",
-    "reino unido",
-    "regulación digital",
-    "tiktok"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Medida de otro país; en España influye en un debate abierto pero no cambia nada directamente.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Apoya proteger a los menores frente a plataformas que lucran con su atención, y pide que la carga recaiga en las empresas y no en las familias.",
-    "centro": "El objetivo tiene amplio apoyo; la duda es si la verificación de edad funcionará sin poner en riesgo la privacidad de todos los usuarios.",
-    "derecha": "Valora proteger a la infancia, pero parte de ella advierte de que la verificación de edad puede abrir la puerta a más control estatal sobre internet y prefiere reforzar el papel de los padres."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Su programa incluye prohibir las redes sociales a menores de 14 años, en la misma línea de protección."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Impulsó en la anterior legislatura medidas para proteger a los menores en entornos digitales y elevar la edad de acceso."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Defiende proteger a los menores, pero desconfía de sistemas de identificación que den al Estado más control sobre internet."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Apoya limitar el poder de las plataformas sobre los menores, con garantías de privacidad en la verificación de edad."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No hay una posición pública conocida sobre una prohibición por edad de este alcance."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia, 8-12-2026.",
-     "url": "https://www.lavanguardia.com/vida/20261208/11703151/reino-unido-prohibira-menores-16-anos-acceder-redes-sociales-partir-26-mayo.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos, 8-12-2026.",
-     "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "teenager smartphone",
-   "aviso": "La Vanguardia y 20minutos hablan de una fecha de entrada en vigor; El Correo dice que la ley aún se aprobará. El texto legal no estaba en el material recibido.",
-   "id": "af2af4b370",
-   "fecha": "2026-12-09T06:56:03+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Reino Unido prohibirá a menores de 16 años acceder a redes sociales a partir del 26 de mayo",
-     "url": "https://www.lavanguardia.com/vida/20261208/11703151/reino-unido-prohibira-menores-16-anos-acceder-redes-sociales-partir-26-mayo.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Reino Unido aprobará la ley más dura para prohibir el acceso a redes a menores de 16",
-     "url": "https://www.elcorreo.com/sociedad/reino-unido-aprobara-ley-dura-prohibir-acceso-20261208000547-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Reino Unido prohibirá a los menores de 16 años acceder a redes desde esta fecha",
-     "url": "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Reino Unido prohibirá a menores de 16 años acceder a redes sociales",
-     "url": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-08/el-reino-unido-prohibira-a-menores-de-16-anos-acceder-a-redes-sociales-7503043/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Adolescents_en_promenade_sur_la_Seudre_%281%29.JPG/1280px-Adolescents_en_promenade_sur_la_Seudre_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Jean-Pierre Bazard Jpbazard",
-    "licencia": "CC BY 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Adolescents_en_promenade_sur_la_Seudre_(1).JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
-   "entradilla": "La Policía Judicial investiga la muerte de una mujer cuyo cuerpo apareció con quemaduras el lunes 8 de diciembre, hacia las siete de la tarde, en una parcela de esta pedanía de Badajoz.",
-   "que_ha_pasado": [
-    "El hallazgo se produjo hacia las 19:00 del 8 de diciembre, según Heraldo de Aragón.",
-    "La investigación no descarta ninguna hipótesis.",
-    "Según El Mundo y 20minutos, no parece haber intervención de terceros y la muerte podría deberse a un accidente."
-   ],
-   "por_que_importa": "La investigación debe aclarar si fue un accidente. Por ahora no hay indicios de crimen.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "badajoz",
-    "valdebótoa",
-    "policía judicial",
-    "investigación"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Suceso local sin efectos más allá de las personas cercanas.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón, 9-12-2026.",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/hallan-cadaver-mujer-quemaduras-parcela-valdebotoa-badajoz-2075621.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos, 8-12-2026.",
-     "url": "https://www.20minutos.es/extremadura/badajoz/hallan-cadaver-una-mujer-con-quemaduras-una-parcela-badajoz_7070916_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Badajoz paisaje",
-   "aviso": "Investigación en curso: las causas de la muerte no están confirmadas.",
-   "id": "f663e5cc73",
-   "fecha": "2026-12-09T06:56:04+00:00",
-   "fuentes": [
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
-     "url": "https://www.elmundo.es/espana/2026/12/08/6b188449e85ece83258b457c.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Hallan el cadáver de una mujer con quemaduras en una parcela de Valdebótoa (Badajoz)",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/09/hallan-cadaver-mujer-quemaduras-parcela-valdebotoa-badajoz-2075621.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Hallan el cadáver de una mujer con quemaduras en una parcela de Badajoz",
-     "url": "https://www.20minutos.es/extremadura/badajoz/hallan-cadaver-una-mujer-con-quemaduras-una-parcela-badajoz_7070916_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Paisaje_de_Guillermo_Silveira_1968_firma.jpg/1280px-Paisaje_de_Guillermo_Silveira_1968_firma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Mperezreviriego",
-    "licencia": "Public domain",
-    "licencia_url": null,
-    "origen": "https://commons.wikimedia.org/wiki/File:Paisaje_de_Guillermo_Silveira_1968_firma.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Decenas de miles de sirios celebran en la calle el segundo aniversario de la caída de Asad",
-   "entradilla": "Miles de personas se concentraron el 8 de diciembre en Damasco, Alepo, Homs y Deraa para celebrar los dos años del fin del régimen de Bachar al Asad.",
-   "que_ha_pasado": [
-    "Las concentraciones se extendieron más allá de la capital, a ciudades como Alepo, Homs y Deraa, según La Razón.",
-    "El ambiente fue festivo, según La Razón.",
-    "El Correo y Heraldo señalan que la celebración convive con las penurias que sigue sufriendo la población."
-   ],
-   "por_que_importa": "Siria sigue en una transición frágil tras más de una década de guerra; su estabilidad influye en los refugiados y en la seguridad de Oriente Próximo y Europa.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "siria",
-    "bachar al asad",
-    "oriente próximo",
-    "aniversario"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Hecho simbólico en otro país; sin efecto directo en España.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Celebra el fin de una dictadura que causó una guerra devastadora, y pide vigilar los derechos de las minorías y de las mujeres en la nueva Siria.",
-    "centro": "La caída de Asad abrió una oportunidad real, pero dos años después la economía y la seguridad siguen siendo frágiles; queda por ver si llega una transición estable.",
-    "derecha": "Valora la caída de un aliado de Irán y Rusia, y vigila el peso del islamismo en el nuevo poder y su efecto sobre la seguridad europea."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 8-12-2026.",
-     "url": "https://www.larazon.es/internacional/decenas-miles-sirios-salen-calles-segundo-aniversario-caida-asad_202612086b186fdf3ff32874f90f31ff.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón, 9-12-2026.",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-assad-2075594.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Umayyad Square Damascus",
-   "aviso": null,
-   "id": "2841240bd1",
-   "fecha": "2026-12-09T06:56:04+00:00",
-   "fuentes": [
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La libertad eclipsa las penurias de los sirios en el segundo aniversario de la caída de Assad",
-     "url": "https://www.elcorreo.com/internacional/oriente-proximo/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-20261208183738-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La libertad eclipsa las penurias de los sirios en el segundo aniversario de la caída de Assad",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/09/libertad-eclipsa-penurias-sirios-segundo-aniversario-caida-assad-2075594.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Decenas de miles de sirios salen a las calles en el segundo aniversario de la caída de Asad",
-     "url": "https://www.larazon.es/internacional/decenas-miles-sirios-salen-calles-segundo-aniversario-caida-asad_202612086b186fdf3ff32874f90f31ff.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Umayyad_Square%2C_Damascus.jpg/1280px-Umayyad_Square%2C_Damascus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Bernard Gagnon",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Umayyad_Square,_Damascus.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Ayuntamiento de Madrid saca a concurso 12 parcelas municipales para construir 240 viviendas libres",
-   "entradilla": "El Ayuntamiento de Madrid pone en el mercado cerca de 8.000 metros cuadrados de suelo municipal sin uso en diez distritos para construir 240 viviendas de renta libre.",
-   "que_ha_pasado": [
-    "Son 12 parcelas que suman 7.989 metros cuadrados, según La Razón.",
-    "Están en Arganzuela, Chamartín, Ciudad Lineal, Latina, Usera, Hortaleza, Vicálvaro, Barajas, Carabanchel y Puente de Vallecas.",
-    "Se destinarán a uso residencial libre, no a vivienda protegida, según El Mundo.",
-    "Los suelos se adjudicarán por concurso, según 20minutos."
-   ],
-   "por_que_importa": "Añade oferta de vivienda en una ciudad con precios muy altos, aunque 240 viviendas es una cifra pequeña frente a la demanda y no serán de precio limitado.",
-   "categoria": "economia",
-   "etiquetas": [
-    "vivienda",
-    "madrid",
-    "ayuntamiento de madrid",
-    "suelo público"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta al mercado de vivienda de Madrid con un volumen pequeño de viviendas.",
-   "ambito": "local",
-   "visiones": {
-    "izquierda": "Critica vender suelo público para vivienda libre en plena crisis de acceso: ese suelo podría servir para alquiler social o asequible que se mantuviera público.",
-    "centro": "Poner suelo ocioso en uso ayuda a la oferta; el debate es si el destino libre o protegido sirve mejor a quien hoy no puede comprar. La cifra es modesta.",
-    "derecha": "Defiende que el problema es la falta de oferta y que liberar suelo sin uso es la vía más rápida para construir y moderar precios."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Defiende liberar suelo y aumentar la oferta como solución al precio de la vivienda."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Apoya construir más, pero prioriza que el suelo público se destine a vivienda protegida o asequible."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Defiende liberar suelo y reducir trabas para construir más viviendas."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Sostiene que el suelo público debe ampliar el parque de vivienda pública en alquiler, no venderse para vivienda libre."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Rechaza ceder suelo público al mercado libre y reclama un parque público de vivienda."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos, 9-12-2026.",
-     "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-saca-concurso-12-parcelas-publicas-suelo-residencial-diez-distritos-para-construir-240-viviendas_7069776_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo, 9-12-2026.",
-     "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 9-12-2026.",
-     "url": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palacio de Cibeles Madrid",
-   "aviso": "El pliego del concurso no estaba en el material recibido; los datos proceden de la prensa.",
-   "id": "363ee13c25",
-   "fecha": "2026-12-09T06:56:05+00:00",
-   "fuentes": [
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
-     "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Ayuntamiento de Madrid saca a concurso 12 parcelas públicas de suelo residencial en diez distritos para construir 240 viviendas",
-     "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-saca-concurso-12-parcelas-publicas-suelo-residencial-diez-distritos-para-construir-240-viviendas_7069776_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "De Latina a Barajas: los 12 solares que Madrid ofrece para construir 240 viviendas",
-     "url": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Palacio_de_Comunicaciones%2C_Plaza_de_Cibeles%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_32-34_HDR.jpg/1280px-Palacio_de_Comunicaciones%2C_Plaza_de_Cibeles%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_32-34_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Diego Delso",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones,_Plaza_de_Cibeles,_Madrid,_Espa%C3%B1a,_2017-05-18,_DD_32-34_HDR.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Barcelona gana al Manchester City con un gol de Raphinha y encarrila los octavos de la Champions",
-   "entradilla": "El Barcelona venció al Manchester City el martes 8 de diciembre en la fase liga con un gol de Raphinha en el último cuarto de hora.",
-   "que_ha_pasado": [
-    "Raphinha marcó el gol decisivo dentro del último cuarto de hora, según El Español.",
-    "En el minuto 92, Kushanov remató al palo para el City.",
-    "La victoria acerca al Barcelona a los ocho primeros puestos, que dan acceso directo a octavos."
-   ],
-   "por_que_importa": "Acerca al Barcelona al pase directo a octavos de final sin jugar la ronda previa. Afecta sobre todo a aficionados.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "fc barcelona",
-    "manchester city",
-    "champions league",
-    "raphinha",
-    "fútbol"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español, 8-12-2026.",
-     "url": "https://www.elespanol.com/deportes/futbol/20261208/barca-apura-ganar-manchester-city-encarrila-pase-octavos-final-champions-league/1003744487254_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo, 8-12-2026.",
-     "url": "https://www.elcorreo.com/deportes/futbol/liga-campeones/barca-encarrila-top-ante-city-20261208230230-ntrc.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Spotify Camp Nou",
-   "aviso": "El marcador exacto no aparece en el material recibido.",
-   "id": "f6984bc09f",
-   "fecha": "2026-12-09T06:56:05+00:00",
-   "fuentes": [
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Barça encarrila el 'top 8' ante el City",
-     "url": "https://www.elcorreo.com/deportes/futbol/liga-campeones/barca-encarrila-top-ante-city-20261208230230-ntrc.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Barça apura para ganar al Manchester City y encarrila su pase a los octavos de final de la Champions League",
-     "url": "https://www.elespanol.com/deportes/futbol/20261208/barca-apura-ganar-manchester-city-encarrila-pase-octavos-final-champions-league/1003744487254_0.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El 1x1 del Barça ante el City",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260719/1x1-barca-city.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/1280px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Paolo Costa Baldi",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La chaqueta de Michael Jackson en «Thriller» se vende por 13,3 millones de dólares, récord en su categoría",
-   "entradilla": "La chaqueta roja que el cantante llevó en el videoclip de 1983 se subastó en Abu Dabi por 13,3 millones de dólares en una puja de la casa Julien's.",
-   "que_ha_pasado": [
-    "La prenda se vendió por 13,3 millones de dólares, según 20minutos y Diario de Sevilla; El Correo habla de más de 12 millones.",
-    "La subasta la organizó la casa Julien's en Abu Dabi.",
-    "Es la prenda más cara de su categoría vendida en subasta, según Diario de Sevilla."
-   ],
-   "por_que_importa": "Es una curiosidad del mercado de objetos de la cultura pop, sin efectos prácticos para el lector.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "michael jackson",
-    "thriller",
-    "subasta",
-    "julien's"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Curiosidad sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos, 8-12-2026.",
-     "url": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Diario de Sevilla, 8-12-2026.",
-     "url": "https://www.diariodesevilla.es/ocio/iconica-chaqueta-thriller-michael-jackson_0_2008685697.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Michael Jackson star Hollywood",
-   "aviso": "La diferencia de cifras (13,3 millones de dólares frente a «más de 12 millones») probablemente se debe a la conversión a euros, pero no está confirmado.",
-   "id": "968a6c1ba2",
-   "fecha": "2026-12-09T06:56:05+00:00",
-   "fuentes": [
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Pagan más de 12 millones por la icónica chaqueta que llevó Michael Jackson en 'Thriller'",
-     "url": "https://www.elcorreo.com/gente-estilo/pagan-millones-iconica-chaqueta-llevo-michael-jackson-20261208104840-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La icónica chaqueta de 'Thriller' de Michael Jackson se vende por 13,3 millones de dólares y bate récords",
-     "url": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La icónica chaqueta de 'Thriller' de Michael Jackson se vende por 13,3 millones de dólares",
-     "url": "https://www.diariodesevilla.es/ocio/iconica-chaqueta-thriller-michael-jackson_0_2008685697.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Michael_Jackson_star_%28Hollywood_Walk_of_Fame_stars%29.jpg/1280px-Michael_Jackson_star_%28Hollywood_Walk_of_Fame_stars%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Alexis Doine",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "origen": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_star_(Hollywood_Walk_of_Fame_stars).jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere el abogado zaragozano Bernardo Cremades, referente del arbitraje internacional en España",
-   "entradilla": "Bernardo M. Cremades, fundador de la Corte Española de Arbitraje y académico de la Real Academia de Jurisprudencia y Legislación, murió el 8 de diciembre.",
-   "que_ha_pasado": [
-    "Fundó el despacho B. Cremades y Asociados en 1969.",
-    "Fue fundador de la Corte Española de Arbitraje en 1981, según La Razón.",
-    "Era académico numerario de la Real Academia de Jurisprudencia y Legislación de España.",
-    "Recibió distinciones en Francia y Alemania, según Heraldo de Aragón."
-   ],
-   "por_que_importa": "Fue una de las figuras que impulsaron el arbitraje como vía para resolver conflictos empresariales en España.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "bernardo cremades",
-    "arbitraje",
-    "abogacía",
-    "zaragoza",
-    "obituario"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Obituario de una figura relevante en un ámbito profesional concreto.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón, 8-12-2026.",
-     "url": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 8-12-2026.",
-     "url": "https://www.larazon.es/espana/fallece-bernardo-cremades-padre-arbitraje-internacional-espana_202612086b183483cbdd9a279d94c618.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Real Academia de Jurisprudencia y Legislación",
-   "aviso": null,
-   "id": "8cbbdae504",
-   "fecha": "2026-12-09T06:56:06+00:00",
-   "fuentes": [
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere el abogado zaragozano Bernardo Cremades, pionero en el arbitraje internacional",
-     "url": "https://www.heraldo.es/noticias/aragon/2026/12/08/muere-abogado-zaragozano-bernardo-cremades-pionero-arbitraje-internacional-2075545.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere el abogado zaragozano Bernardo Cremades, pionero y referente del arbitraje internacional en España",
-     "url": "https://www.elespanol.com/aragon/actualidad/20261208/muere-abogado-zaragozano-bernardo-cremades-pionero-referente-arbitraje-internacional-espana/1003744487247_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Fallece Bernardo M. Cremades, el padre del arbitraje internacional en España",
-     "url": "https://www.larazon.es/espana/fallece-bernardo-cremades-padre-arbitraje-internacional-espana_202612086b183483cbdd9a279d94c618.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Real_Academia_de_Jurisprudencia_y_Legislaci%C3%B3n.jpg/1280px-Real_Academia_de_Jurisprudencia_y_Legislaci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Mentxuwiki",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Real_Academia_de_Jurisprudencia_y_Legislaci%C3%B3n.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Villarreal gana 4-2 al Sabah y mantiene sus opciones en la Champions",
-   "entradilla": "El Villarreal venció 4-2 al Sabah el martes 8 de diciembre tras dejarse empatar una ventaja de dos goles; un tanto de Pape Gueye desequilibró el partido.",
-   "que_ha_pasado": [
-    "El equipo de Iñigo Pérez se puso 2-0 y el Sabah empató.",
-    "Pape Gueye marcó el gol que volvió a adelantar al Villarreal, que acabó ganando 4-2.",
-    "Con la victoria se acerca a los 24 primeros puestos de la fase liga, según Heraldo de Aragón."
-   ],
-   "por_que_importa": "Mantiene al Villarreal con opciones de seguir en la competición europea. Afecta sobre todo a aficionados.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "villarreal",
-    "sabah",
-    "champions league",
-    "pape gueye",
-    "fútbol"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón, 8-12-2026.",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/partido-villarreal-sabah-champions-league-2075614.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio de la Cerámica",
-   "aviso": null,
-   "id": "b8cee8bc97",
-   "fecha": "2026-12-09T06:56:07+00:00",
-   "fuentes": [
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en la Champions (4-2)",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/08/partido-villarreal-sabah-champions-league-2075614.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las fotos del Villarreal-Sabah",
-     "url": "https://www.diariodesevilla.es/deportes/fotos-villarreal-sabah_3_2008689570.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Villarreal despierta a tiempo ante el Sabah y se mantiene muy vivo en Europa (4-2)",
-     "url": "https://www.libertaddigital.com/deportes/champions/2026-12-08/el-villarreal-despierta-a-tiempo-ante-el-sabah-y-se-mantiene-muy-vivo-en-europa-7503106/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/City_v_Villarreal.jpg/1280px-City_v_Villarreal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Oldelpaso",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:City_v_Villarreal.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Hugo González y los Celtics ganan a los Hawks y jugarán la final de la Copa NBA contra los Spurs",
-   "entradilla": "El español Hugo González firmó su segunda mejor anotación de la temporada en la victoria de los Boston Celtics ante los Atlanta Hawks, que les da el pase a la final de la Copa NBA.",
-   "que_ha_pasado": [
-    "Los Celtics vencieron a los Hawks en la semifinal de la Copa NBA.",
-    "Hugo González, exjugador del Real Madrid, logró su segunda mejor anotación del curso, según AS.",
-    "Jayson Tatum fue el jugador decisivo, según AS.",
-    "En la final se enfrentarán a los San Antonio Spurs de Victor Wembanyama."
-   ],
-   "por_que_importa": "Un jugador español disputará una final de la NBA Cup. Interesa sobre todo a aficionados al baloncesto.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "hugo gonzález",
-    "boston celtics",
-    "nba cup",
-    "baloncesto",
-    "san antonio spurs"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera de la competición.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS, 9-12-2026.",
-     "url": "https://as.com/baloncesto/hugo-gonzalez-a-la-final-de-la-nba-cup-f202612-n/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo, 9-12-2026.",
-     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261209/1004260823/espectacular-hugo-gonzalez-cita-celtics-spurs-wembanyama-final-copa.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "TD Garden Boston",
-   "aviso": "El marcador y los puntos de Hugo González no aparecen en el material recibido.",
-   "id": "84a295a074",
-   "fecha": "2026-12-09T06:56:07+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Hugo González, a la final de la NBA Cup",
-     "url": "https://as.com/baloncesto/hugo-gonzalez-a-la-final-de-la-nba-cup-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Un espectacular Hugo González cita a los Celtics con los Spurs de Wembanyama en la final de Copa",
-     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261209/1004260823/espectacular-hugo-gonzalez-cita-celtics-spurs-wembanyama-final-copa.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Real Madrid visita al Arsenal en la Champions con pleno de victorias en la fase liga",
-   "entradilla": "El Real Madrid, líder de la fase liga con todos sus partidos ganados, juega este miércoles 9 de diciembre en el Emirates Stadium ante el Arsenal.",
-   "que_ha_pasado": [
-    "El Real Madrid ha ganado todos sus partidos de esta Champions y es líder de la tabla, según Mundo Deportivo.",
-    "Llega tras varios tropiezos en la Liga.",
-    "El Arsenal eliminó al Real Madrid en 2006 y en 2025, recuerda AS.",
-    "El técnico del Arsenal, Mikel Arteta, dijo a AS que perder la final de la Champions le dejó «muy tocado» y que ese daño «solo se resuelve ganándola»."
-   ],
-   "por_que_importa": "El partido mide al líder de la Champions ante uno de los rivales que mejor se le han dado. Afecta sobre todo a aficionados.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "arsenal",
-    "champions league",
-    "mikel arteta",
-    "fútbol"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Partido de fútbol sin efectos prácticos fuera de la competición.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo, 9-12-2026.",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Entrevista a Mikel Arteta en AS, 9-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Emirates Stadium London",
-   "aviso": "Noticia redactada antes de disputarse el partido.",
-   "id": "ddc3afb24b",
-   "fecha": "2026-12-09T06:56:07+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "¿Por qué el Arsenal es la pesadilla del Real Madrid? De Henry a Rice",
-     "url": "https://as.com/videos/minuto-116/por-que-el-arsenal-es-la-pesadilla-del-real-madrid-de-henry-a-rice-f202612-v/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Arsenal - Real Madrid: Prueba de nivel en el Emirates",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Elizabeth Hurley y Tish Cyrus se conocieron en la boda de Miley Cyrus, según Brandi Cyrus",
-   "entradilla": "Brandi Cyrus, hermana de Miley, contó que la actriz Elizabeth Hurley y su madre, Tish Cyrus, se conocieron en persona en la boda de la cantante.",
-   "que_ha_pasado": [
-    "Brandi Cyrus reveló que Elizabeth Hurley y Tish Cyrus se vieron por primera vez en la boda de Miley Cyrus.",
-    "Compartió detalles de la reunión familiar, según la edición estadounidense de ¡Hola!."
-   ],
-   "por_que_importa": "Es una noticia de crónica social sin efectos prácticos.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "miley cyrus",
-    "elizabeth hurley",
-    "tish cyrus",
-    "boda"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Crónica social sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "¡Hola! (edición de EE. UU.), 9-12-2026.",
-     "url": "https://www.hola.com/us/celebrities/20261208939702/brandi-cyrus-elizabeth-hurley-tish-cyrus-miley-wedding/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "wedding flowers",
-   "aviso": "Una sola fuente, en inglés.",
-   "id": "368d38265a",
-   "fecha": "2026-12-09T06:56:07+00:00",
-   "fuentes": [
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Elizabeth Hurley and Tish Cyrus met for the first time at Miley Cyrus' wedding",
-     "url": "https://www.hola.com/us/celebrities/20261208939702/brandi-cyrus-elizabeth-hurley-tish-cyrus-miley-wedding/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "El Supremo confirma la absolución de Dani Alves por falta de prueba suficiente de agresión sexual",
    "entradilla": "La Sala de lo Penal del Tribunal Supremo confirmó este miércoles, por unanimidad, la absolución del exfutbolista Dani Alves, acusado de agresión sexual a una joven en una discoteca de Barcelona en diciembre de 2022.",
@@ -9739,6 +8639,1152 @@
     "izquierda": 0,
     "centro": 1,
     "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere Don McLean, autor de 'American Pie', a los 81 años",
+   "entradilla": "El cantautor estadounidense Don McLean murió este jueves 10 de diciembre en un centro médico de Palm Springs (California) por un paro cardíaco, según un comunicado difundido en su perfil de Instagram.",
+   "que_ha_pasado": [
+    "McLean nació en Nueva York en 1945 y tenía 81 años.",
+    "La causa fue un paro cardíaco por complicaciones de una enfermedad del corazón, según su representante.",
+    "Era conocido sobre todo por 'American Pie', canción del álbum del mismo nombre publicada en 1972.",
+    "Había anunciado una gira de despedida para mayo de 2027, según Heraldo de Aragón."
+   ],
+   "por_que_importa": "'American Pie' es una de las canciones más conocidas de la música popular estadounidense del siglo XX; su muerte cierra una etapa del folk-rock.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "don mclean",
+    "american pie",
+    "música",
+    "folk",
+    "obituario"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Fallecimiento de una figura cultural internacional, sin efectos prácticos en España.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: fallecimiento confirmado en un comunicado en Instagram",
+     "url": "https://www.abc.es/cultura/musica/muere-don-mclean-compositor-american-pie-anos-20261210225007-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: causa de la muerte y biografía",
+     "url": "https://www.eldiario.es/cultura/muere-don-mclean-cantante-compositor-american-pie_1_13728813.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Don McLean concierto",
+   "aviso": null,
+   "id": "1734a1529a",
+   "fecha": "2026-12-11T06:56:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Don McLean, la voz que cantó el fin del sueño americano en 'American Pie'",
+     "url": "https://www.lavanguardia.com/cultura/20261210/11705456/muere-81-anos-don-mclean-solista-american-pie.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Don McLean, el cantante y compositor de ‘American Pie’",
+     "url": "https://www.eldiario.es/cultura/muere-don-mclean-cantante-compositor-american-pie_1_13728813.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Don McLean, cantautor de 'American Pie', a los 81 años",
+     "url": "https://www.elmundo.es/cultura/musica/2026/12/10/6b1b23f8e85ece6a488b4589.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Don McLean, compositor de 'American Pie', a los 81 años",
+     "url": "https://www.abc.es/cultura/musica/muere-don-mclean-compositor-american-pie-anos-20261210225007-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Don McLean, el cantautor de 'American Pie'",
+     "url": "https://www.elcorreo.com/culturas/musica/muere-don-mclean-cantautor-american-pie-20261210235505-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Don McLean, autor de 'American Pie', a los 81 años por un paro cardíaco",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/muere-don-mclean-american-pie-81-anos-paro-cardiaco-2076252.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Don McLean, cantante y compositor de 'American Pie', a los 81 años",
+     "url": "https://www.20minutos.es/musica/muere-don-mclean-cantante-compositor-american-pie-los-81-anos_7072016_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Don McLean, el cantante y compositor de 'American Pie'",
+     "url": "https://www.elespanol.com/el-cultural/escenarios/musica/20261211/muere-don-mclean-cantante-compositor-american-pie/1003744490367_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Don McLean, el cantante compositor de 'American Pie'",
+     "url": "https://www.larazon.es/actualidad/muere-don-mclean-cantante-compositor-american-pie_202612106b1b27db9b69b52b4e3dc3f3.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 81 años Don McLean, leyenda del folk y autor del himno eterno 'American Pie'",
+     "url": "https://www.eldebate.com/cultura/musica/20261210/muere-81-anos-don-mclean-leyenda-folk-autor-himno-eterno-american-pie_490529.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Don McLean, cantante y compositor de 'American Pie'",
+     "url": "https://www.libertaddigital.com/cultura/musica/2026-12-10/muere-don-mclean-cantante-y-compositor-de-american-pie-7504196/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 7
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La presión fiscal en España sube al 37,6 % del PIB en 2025, tres veces más que la media de la OCDE",
+   "entradilla": "El informe Revenue Statistics 2026 de la OCDE, publicado el 10 de diciembre, sitúa la recaudación de impuestos y cotizaciones en España en el 37,6 % del PIB, un máximo para el país.",
+   "que_ha_pasado": [
+    "La presión fiscal española alcanzó el 37,6 % del PIB en 2025.",
+    "La media de la OCDE subió 0,3 puntos, hasta un máximo histórico del 34,2 %.",
+    "En el conjunto de la OCDE la subida se debe sobre todo a la tributación del trabajo; Heraldo cita las cotizaciones como factor en España.",
+    "La Razón añade que España tiene la segunda tasa de paro más alta de los países desarrollados."
+   ],
+   "por_que_importa": "La presión fiscal mide cuánto de la riqueza del país pasa por el Estado en impuestos y cotizaciones; afecta a trabajadores, empresas y al margen del nuevo Gobierno para bajar o subir impuestos.",
+   "categoria": "economia",
+   "etiquetas": [
+    "presión fiscal",
+    "ocde",
+    "impuestos",
+    "cotizaciones",
+    "recaudación"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Dato estructural que afecta a todos los contribuyentes y condiciona la política fiscal del próximo Gobierno.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Una mayor recaudación permite sostener pensiones, sanidad y educación, y España sigue por debajo de la media de la zona euro. Lo importante es quién paga: que el esfuerzo recaiga más en rentas altas y grandes empresas.",
+    "centro": "El dato confirma una subida rápida, en buena parte por cotizaciones y por no deflactar tramos con la inflación. Falta saber cuánto se debe a más empleo y cuánto a más carga por contribuyente, y qué servicios se obtienen a cambio.",
+    "derecha": "Es la prueba de que el anterior Gobierno ha subido la carga sobre familias y empresas mientras el paro sigue entre los más altos de la OCDE. Pide bajar impuestos y cotizaciones para favorecer la inversión y el empleo."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Considera que la presión fiscal es excesiva y defiende rebajas de impuestos como la del IVA de la primera vivienda y de alimentos básicos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Atribuiría la subida al crecimiento del empleo y de los salarios más que a nuevos impuestos, y recordaría que la presión sigue por debajo de la media europea."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Defiende una reducción general de impuestos y del gasto político; ve el dato como un 'infierno fiscal' sobre clases medias."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Apoya una recaudación alta para financiar el Estado del bienestar, pero pide que crezca por impuestos a grandes fortunas y empresas, no por rentas del trabajo."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Defiende más fiscalidad progresiva sobre bancos, energéticas y grandes patrimonios para reforzar los servicios públicos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "datos",
+     "descripcion": "OCDE, informe Revenue Statistics 2026 (citado por la prensa)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: datos del informe y media de la OCDE",
+     "url": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: subida de 0,9 puntos en 2025",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/11/presion-fiscal-espana-maximo-ocde-cotizaciones-2076148.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: subida de 1,1 puntos y comparación del paro",
+     "url": "https://www.larazon.es/economia/sanchez-deja-una-presion-fiscal-record-que-crece-el-triple-que-en-la-ocde-y-la-segunda-tasa-de-paro-mas-alta-de-los-paises-desarrollados_202612106b1ad131d217125ea39ab339.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "promesa-pp-auditoria-100-dias",
+     "actualizacion": "La OCDE sitúa la presión fiscal en el 37,6 % del PIB, punto de partida para la auditoría de gasto e ingresos prometida."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Agencia Tributaria sede Madrid",
+   "aviso": "Los medios difieren en la subida de 2025: Heraldo habla de 0,9 puntos y La Razón de 1,1 puntos.",
+   "id": "7753ba561a",
+   "fecha": "2026-12-11T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La presión fiscal en España crece tres veces más que la de la OCDE y se sitúa en el 37,6%",
+     "url": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La presión fiscal en España crece tres veces más que la de la OCDE y se sitúa en el 37,6%",
+     "url": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La presión fiscal en España alcanza su máximo y crece tres veces más que la media",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/11/presion-fiscal-espana-maximo-ocde-cotizaciones-2076148.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez deja una presión fiscal récord, que crece el triple que en la OCDE, y la segunda tasa de paro más alta de los países desarrollados",
+     "url": "https://www.larazon.es/economia/sanchez-deja-una-presion-fiscal-record-que-crece-el-triple-que-en-la-ocde-y-la-segunda-tasa-de-paro-mas-alta-de-los-paises-desarrollados_202612106b1ad131d217125ea39ab339.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/El_Escorial%2C_agencia_tributaria.jpg/1280px-El_Escorial%2C_agencia_tributaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Rodelar",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:El_Escorial,_agencia_tributaria.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Navi Pillay recoge el Nobel de la Paz y acusa a EE UU y Rusia de atacar a la Corte Penal Internacional",
+   "entradilla": "La jurista sudafricana Navi Pillay recibió el 10 de diciembre en Oslo el Nobel de la Paz 2026 y pidió respeto para la Corte Penal Internacional frente a las presiones de Estados Unidos y Rusia.",
+   "que_ha_pasado": [
+    "Pillay calificó de «ataques vergonzosos» las acciones contra la justicia internacional, según La Vanguardia.",
+    "Acusó a EE UU y Rusia de boicotear a la Corte Penal Internacional.",
+    "Defendió el trabajo de la comisión de la ONU que concluyó que en Gaza se perpetraba un genocidio.",
+    "Israel la acusó de encubrir el antisemitismo.",
+    "La reina Mette-Marit de Noruega no asistió por su baja médica tras un trasplante pulmonar; acudió la princesa Ingrid Alexandra con su padre."
+   ],
+   "por_que_importa": "El Nobel da visibilidad a la disputa sobre la autoridad de la Corte Penal Internacional, de la que España es Estado parte.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "navi pillay",
+    "nobel de la paz",
+    "corte penal internacional",
+    "gaza",
+    "onu"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Acto simbólico de alcance internacional, sin efectos directos en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Valora que el Nobel respalde a la justicia internacional y a la comisión de la ONU sobre Gaza, y ve en las sanciones de EE UU a la CPI un ataque al Estado de derecho global.",
+    "centro": "La CPI necesita respaldo de los Estados para funcionar, pero su legitimidad depende de que se la perciba imparcial. Que Israel, EE UU y Rusia la cuestionen a la vez muestra lo difícil que es ese equilibrio.",
+    "derecha": "Comparte la defensa de un orden basado en normas frente a Rusia, pero ve con reservas equiparar a EE UU con Rusia y considera discutible la conclusión de genocidio sobre Israel, que se defendía de un ataque terrorista."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: discurso de Pillay en Oslo",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11705259/pillay-denuncia-ataques-vergonzosos-justicia-internacional-recoger-premio-nobel.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: reacción de Israel",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/navi-pillay-nobel-paz-critica-rusia-eeuu-oslo-2076200.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Ayuntamiento de Oslo Nobel",
+   "aviso": null,
+   "id": "b4f29301ff",
+   "fecha": "2026-12-11T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Pillay denuncia los «ataques vergonzosos» a la justicia internacional al recoger el premio Nobel",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11705259/pillay-denuncia-ataques-vergonzosos-justicia-internacional-recoger-premio-nobel.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Nobel de la Paz arremete contra Rusia y EE UU al recoger el premio",
+     "url": "https://www.elcorreo.com/internacional/europa/nobel-paz-arremete-rusia-recoger-premio-20261210192028-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Nobel de la Paz Navi Pillay arremete contra Rusia y EE. UU. al recoger el premio en Oslo",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/navi-pillay-nobel-paz-critica-rusia-eeuu-oslo-2076200.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El protagonismo de Ingrid Alexandra en el Premio Nobel de la Paz ante la ausencia de la reina Mette-Marit",
+     "url": "https://www.libertaddigital.com/chic/casas-reales/2026-12-10/el-protagonismo-de-ingrid-alexandra-en-el-premio-nobel-de-la-paz-ante-la-ausencia-de-la-reina-mette-marit-7503986/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg/1280px-Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ryan Hodnett",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo,_Norway_2020-09-16.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Jensen Huang reconoce ante el Congreso de EE UU que chips de Nvidia llegaron a China y promete más control",
+   "entradilla": "El consejero delegado de Nvidia compareció a puerta cerrada ante la comisión de Inteligencia de la Cámara de Representantes de EE UU, que investiga el desvío de chips de la compañía a China.",
+   "que_ha_pasado": [
+    "En su declaración escrita, Huang admite que microprocesadores de Nvidia llegaron a Pekín.",
+    "Calificó una relación personal suya de «grave error personal» y «falta de juicio» en materia de seguridad, según El País.",
+    "Anunció que Nvidia limitará las ventas de sus chips de próxima generación Vera Rubin para evitar que acaben en China.",
+    "La comparecencia fue a puerta cerrada."
+   ],
+   "por_que_importa": "Los chips de Nvidia son clave para la inteligencia artificial y su exportación a China está restringida por EE UU; el caso puede endurecer los controles y afectar al mercado mundial de semiconductores.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "nvidia",
+    "jensen huang",
+    "chips",
+    "china",
+    "estados unidos",
+    "inteligencia artificial"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a una empresa clave del sector tecnológico mundial y a la relación EE UU-China; efecto indirecto en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Muestra que las grandes tecnológicas necesitan controles públicos más estrictos y transparencia, y no basta con disculpas a puerta cerrada.",
+    "centro": "Falta conocer qué volumen de chips se desvió y por qué vía. Lo relevante es si los nuevos controles de Nvidia son verificables.",
+    "derecha": "Lo ve como un asunto de seguridad nacional frente a China y pide que la empresa responda y que se apliquen con rigor los controles de exportación."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: declaración escrita de Huang",
+     "url": "https://elpais.com/us/2026-12-10/jensen-huang-testifica-en-el-congreso-para-aclarar-si-conocia-el-desvio-de-chips-de-nvidia-a-china.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: compromisos sobre los chips Vera Rubin",
+     "url": "https://www.eldiario.es/economia/jensen-huang-promete-reforzar-control-chips-disculpa-congreso-eeuu-cometi-grave-error-personal_1_13728612.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Nvidia sede Santa Clara",
+   "aviso": "La comparecencia fue a puerta cerrada; el material recibido no detalla en qué consistió la relación personal ni su vínculo exacto con el desvío de chips.",
+   "id": "b85100fd9a",
+   "fecha": "2026-12-11T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Jensen Huang admite que su idilio fue un “grave error personal” y una “falta de juicio” en materia de seguridad",
+     "url": "https://elpais.com/us/2026-12-10/jensen-huang-testifica-en-el-congreso-para-aclarar-si-conocia-el-desvio-de-chips-de-nvidia-a-china.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Jensen Huang admite que su idilio fue un “grave error personal” y una “falta de juicio” en materia de seguridad",
+     "url": "https://elpais.com/us/2026-12-10/jensen-huang-testifica-en-el-congreso-para-aclarar-si-conocia-el-desvio-de-chips-de-nvidia-a-china.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Jensen Huang promete reforzar el control de los chips y se disculpa ante el Congreso de EEUU: \"Cometí un grave error personal\"",
+     "url": "https://www.eldiario.es/economia/jensen-huang-promete-reforzar-control-chips-disculpa-congreso-eeuu-cometi-grave-error-personal_1_13728612.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Coolcaesar",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Museo de la Moda de Chile compra el «vestido de la venganza» de Diana de Gales",
+   "entradilla": "El Museo de la Moda de Santiago de Chile es el comprador del vestido de Diana de Gales conocido como «vestido de la venganza», subastado por Sotheby's. Lo expondrá en París en junio de 2027.",
+   "que_ha_pasado": [
+    "Heraldo cifra el precio en 7,196 millones de dólares; El País, en 6,6 millones de euros tras impuestos y comisiones.",
+    "El fundador del museo dijo a El País que planean una exposición en París para conmemorar la muerte de Diana.",
+    "El museo afirma que quiere preservar y exhibir la prenda, a la que considera «patrimonio mundial»."
+   ],
+   "por_que_importa": "Es una de las prendas más conocidas de la familia real británica y quedará expuesta al público en lugar de en una colección privada.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "diana de gales",
+    "subasta",
+    "sotheby's",
+    "museo de la moda",
+    "moda"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: entrevista con el fundador del museo",
+     "url": "https://elpais.com/gente/2026-12-10/revelado-el-comprador-del-vestido-de-la-venganza-de-diana-de-gales-el-museo-de-la-moda-de-chile.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: precio y fecha de la exposición",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/vestido-venganza-diana-museo-moda-chile-2076253.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Sotheby's subasta sala",
+   "aviso": null,
+   "id": "6c1feba6ed",
+   "fecha": "2026-12-11T06:56:21+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Revelado el comprador del vestido de la venganza de Diana de Gales: el Museo de la Moda de Chile",
+     "url": "https://elpais.com/gente/2026-12-10/revelado-el-comprador-del-vestido-de-la-venganza-de-diana-de-gales-el-museo-de-la-moda-de-chile.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Revelado el comprador del vestido de la venganza de Diana de Gales",
+     "url": "https://www.lavanguardia.com/gente/20261210/11705233/revelado-comprador-vestido-venganza-diana-gales.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Museo de la Moda de Chile compra el \"vestido de la venganza\" de Diana: \"Es patrimonio mundial\"",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/vestido-venganza-diana-museo-moda-chile-2076253.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mar%C3%ADa_Mirando_los_Peces%2C_Granja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Joaquín Sorolla",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mar%C3%ADa_Mirando_los_Peces,_Granja.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Paz trasplanta a una bebé los pulmones de un recién nacido de tres días, de apenas ocho centímetros",
+   "entradilla": "El Hospital Universitario La Paz de Madrid trasplantó los pulmones de un donante de tres días a Julieta, una bebé de casi seis meses con déficit de surfactante. Medios lo describen como los pulmones más pequeños trasplantados en el mundo.",
+   "que_ha_pasado": [
+    "A los dos meses diagnosticaron a Julieta déficit de surfactante, una enfermedad que impide a los pulmones oxigenar bien.",
+    "Pasó meses conectada a una máquina ECMO, que oxigena la sangre fuera del cuerpo.",
+    "Recibió un doble trasplante pulmonar de un recién nacido de tres días; los órganos medían unos ocho centímetros.",
+    "Los médicos le aplicarán un «doble injerto» para que asimile los pulmones sin rechazo, según elDiario.es."
+   ],
+   "por_que_importa": "Amplía las opciones de trasplante para bebés con enfermedades pulmonares graves y refuerza el papel de la sanidad pública y de la donación de órganos en España.",
+   "categoria": "salud",
+   "etiquetas": [
+    "hospital la paz",
+    "trasplante",
+    "donación de órganos",
+    "pediatría",
+    "sanidad pública"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Avance médico con efecto directo en pocos pacientes pero relevante para la medicina de trasplantes.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: detalles de la intervención",
+     "url": "https://elpais.com/espana/madrid/2026-12-11/julieta-recibio-los-pulmones-mas-pequenos-del-mundo-de-apenas-ocho-centimetros.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: diagnóstico y tratamiento con ECMO",
+     "url": "https://www.abc.es/sociedad/recien-nacida-julieta-vuelve-respirar-gracias-doble-20261211000000-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: técnica del doble injerto",
+     "url": "https://www.eldiario.es/sociedad/julieta-respira-gracias-trasplante-pulmones-pequenos-mundo-cabian-palma-mano_1_13697019.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Hospital La Paz Madrid",
+   "aviso": "El récord mundial lo atribuyen los medios citando al hospital; no consta una verificación independiente.",
+   "id": "19a91237d2",
+   "fecha": "2026-12-11T06:56:21+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Julieta recibió los pulmones más pequeños del mundo, de apenas ocho centímetros",
+     "url": "https://elpais.com/espana/madrid/2026-12-11/julieta-recibio-los-pulmones-mas-pequenos-del-mundo-de-apenas-ocho-centimetros.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Julieta ya respira gracias al trasplante de los pulmones más pequeños del mundo: “Cabían en la palma de la mano”",
+     "url": "https://www.eldiario.es/sociedad/julieta-respira-gracias-trasplante-pulmones-pequenos-mundo-cabian-palma-mano_1_13697019.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Julieta, con seis meses, vuelve a respirar gracias al doble trasplante pulmonar del donante más joven del mundo",
+     "url": "https://www.abc.es/sociedad/recien-nacida-julieta-vuelve-respirar-gracias-doble-20261211000000-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 0,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hospital_Universitario_La_Paz_%28Madrid%29_01.jpg/1280px-Hospital_Universitario_La_Paz_%28Madrid%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Luis García ( Zaqarbal )",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Hospital_Universitario_La_Paz_(Madrid)_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El uzbeko Javokhir Sindarov, de 21 años, gana el título mundial de ajedrez ante Gukesh",
+   "entradilla": "Sindarov se proclamó campeón del mundo el 10 de diciembre tras resistir cinco horas y media en la penúltima partida del duelo contra el indio Gukesh Dommaraju, que defendía el título.",
+   "que_ha_pasado": [
+    "La partida decisiva fue la decimotercera del enfrentamiento.",
+    "Gukesh tuvo ventaja durante toda la partida, pero no logró superar la defensa de Sindarov.",
+    "Gukesh había ganado el título hace dos años ante el chino Ding Liren como el campeón más joven de la historia.",
+    "Era el duelo por el título con los aspirantes más jóvenes de la historia."
+   ],
+   "por_que_importa": "Cambia el campeón del mundo de ajedrez y confirma el relevo generacional en la élite del juego.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "ajedrez",
+    "javokhir sindarov",
+    "gukesh dommaraju",
+    "campeonato del mundo"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia deportiva sin efectos prácticos en la población.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: crónica de la partida decisiva",
+     "url": "https://elpais.com/ajedrez/actualidad/2026-12-10/el-uzbeko-sindarov-de-21-anos-es-el-nuevo-campeon-del-mundo-de-ajedrez-tras-otra-pelea-epica.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: análisis de la partida",
+     "url": "https://www.mundodeportivo.com/otros-deportes/20261211/1004261662/analisis-partida-decisiva-gukesh-dommaraju-javokhir-sindarov-proclamo-uzbeko-nuevo-campeon-mundo-ajedrez.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "tablero de ajedrez torneo",
+   "aviso": "El material recibido no detalla el resultado de la partida decisiva; se deduce de la crónica («no pudo superar una férrea defensa») que no fue una victoria de Gukesh.",
+   "id": "feb2437ee5",
+   "fecha": "2026-12-11T06:56:22+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El uzbeko Sindárov, de 21 años, es el nuevo campeón del mundo de ajedrez tras otra pelea épica, de cinco horas y media",
+     "url": "https://elpais.com/ajedrez/actualidad/2026-12-10/el-uzbeko-sindarov-de-21-anos-es-el-nuevo-campeon-del-mundo-de-ajedrez-tras-otra-pelea-epica.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Sindarov resiste con maestría para ser el nuevo campeón mundial de ajedrez",
+     "url": "https://www.lavanguardia.com/deportes/20261210/11705325/sindarov-resiste-maestria-nuevo-campeon-mundial-ajedrez.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Análisis de la partida decisiva entre Dommaraju y Sindarov que proclamó al uzbeko nuevo campeón del mundo de ajedrez",
+     "url": "https://www.mundodeportivo.com/otros-deportes/20261211/1004261662/analisis-partida-decisiva-gukesh-dommaraju-javokhir-sindarov-proclamo-uzbeko-nuevo-campeon-mundo-ajedrez.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg/1280px-Chess_game_Staunton_No._6_perfil_view_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Wilfredo Rodríguez (Wilfredor)",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "'Grand Theft Auto VI' gana el premio al juego del año en The Game Awards y suma ocho galardones",
+   "entradilla": "El videojuego de Rockstar Games fue elegido mejor juego de 2026 en la gala de The Game Awards, donde se llevó siete premios más.",
+   "que_ha_pasado": [
+    "GTA VI ganó el premio al juego del año y otras siete estatuillas, según ABC.",
+    "Es el primer premio al juego del año para Rockstar, que lo perdió en 2018 con 'Red Dead Redemption 2'.",
+    "El juego llevaba más de una década de desarrollo y expectación antes de su lanzamiento."
+   ],
+   "por_que_importa": "Los videojuegos son la mayor industria de ocio del mundo; el premio confirma el peso de un lanzamiento que ha marcado el año del sector.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "videojuegos",
+    "gta vi",
+    "rockstar games",
+    "the game awards"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia cultural y de ocio sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: premios obtenidos",
+     "url": "https://www.abc.es/cultura/grand-theft-auto-gana-premio-juego-ano-20261211071936-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS/Meristation: historial de Rockstar en los premios",
+     "url": "https://as.com/meristation/noticias/gta-6-gana-el-goty-2026-en-the-game-awards-y-da-a-rockstar-el-premio-que-se-le-escapo-con-red-dead-redemption-2-f202612-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "consola videojuegos mando",
+   "aviso": null,
+   "id": "871da4b4bf",
+   "fecha": "2026-12-11T06:56:22+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "‘GTA VI’, mejor videojuego del año en los The Game Awards",
+     "url": "https://www.lavanguardia.com/neo/20261211/11705677/videojuegos-grand-theft-auto-vi-gtavi-mejor-juego-2026-the-game-awards.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "'Grand Theft Auto VI' gana el premio al juego del año en The Game Awards y se lleva siete estatuillas más",
+     "url": "https://www.abc.es/cultura/grand-theft-auto-gana-premio-juego-ano-20261211071936-nt.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "GTA 6 gana el GOTY 2026 en The Game Awards y da a Rockstar el premio que se le escapó con Red Dead Redemption 2",
+     "url": "https://as.com/meristation/noticias/gta-6-gana-el-goty-2026-en-the-game-awards-y-da-a-rockstar-el-premio-que-se-le-escapo-con-red-dead-redemption-2-f202612-n/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mando_gigante.jpg/1280px-Mando_gigante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "EliaRueda",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Mando_gigante.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Eisenkot propone frenar la anexión de Cisjordania y la violencia de colonos, sin aceptar un Estado palestino",
+   "entradilla": "El nuevo primer ministro israelí, el general retirado Gadi Eisenkot, quiere recuperar el apoyo internacional a Israel. Rechaza el Estado palestino pero defiende la vía diplomática en Gaza.",
+   "que_ha_pasado": [
+    "Eisenkot sustituye a Benjamin Netanyahu y es el cuarto general que encabeza el Gobierno de Israel.",
+    "Su hoja de ruta incluye frenar la anexión de Cisjordania y combatir la violencia de los colonos.",
+    "Rechaza la creación de un Estado palestino.",
+    "Aboga por la «opción diplomática» en Gaza frente al uso de la fuerza, según Heraldo de Aragón."
+   ],
+   "por_que_importa": "El cambio de Gobierno en Israel puede modificar la política en Cisjordania y Gaza y la relación con la UE, incluida España, que reconoció el Estado palestino.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "israel",
+    "gadi eisenkot",
+    "cisjordania",
+    "gaza",
+    "palestina"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Cambio de Gobierno en un conflicto con efectos internacionales y en la política exterior española.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Frenar la anexión y la violencia de colonos es un avance respecto a Netanyahu, pero rechazar el Estado palestino mantiene la ocupación; pide hechos y rendición de cuentas por Gaza.",
+    "centro": "Supone un giro de tono y una oportunidad diplomática. Habrá que ver si se traduce en medidas concretas sobre asentamientos y ayuda humanitaria.",
+    "derecha": "Valora un liderazgo con experiencia militar que defienda la seguridad de Israel y recomponga alianzas, y comparte que un Estado palestino hoy no ofrece garantías."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Apoyaría el giro diplomático y la recuperación de relaciones con Israel, defendiendo su seguridad y la solución de dos Estados a largo plazo."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Celebraría frenar la anexión y la violencia de colonos, pero mantendría el reconocimiento de Palestina y criticaría el rechazo al Estado palestino."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Defiende una relación estrecha con Israel y su derecho a la defensa; rechaza el reconocimiento de Palestina."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Considera insuficiente el giro sin fin de la ocupación ni Estado palestino, y pide mantener sanciones y embargo de armas."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Sostiene que no cambia la política de ocupación y exige romper relaciones con Israel y responsabilidades por Gaza."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: hoja de ruta de Eisenkot",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/11/plan-eisenkot-frenar-anexion-cisjordania-combatir-violencia-colonos-recuperar-apoyo-internacional-2076246.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: perfil y expectativas",
+     "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Knéset Jerusalén",
+   "aviso": null,
+   "id": "9027279928",
+   "fecha": "2026-12-11T06:56:22+00:00",
+   "fuentes": [
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
+     "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El plan de Eisenkot para Israel: frenar la anexión de Cisjordania, frenar a los colonos y recuperar el apoyo internacional",
+     "url": "https://www.elcorreo.com/internacional/oriente-proximo/hoja-ruta-eisenkot-frenar-anexion-cisjordania-combatir-20261210165526-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El plan de Eisenkot: frenar la anexión de Cisjordania, combatir la violencia de colonos y recuperar apoyo internacional",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/11/plan-eisenkot-frenar-anexion-cisjordania-combatir-violencia-colonos-recuperar-apoyo-internacional-2076246.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Knesset_Menorah_P5200006.JPG/1280px-Knesset_Menorah_P5200006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Deror avi",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Knesset_Menorah_P5200006.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La UCO apunta a una joyería de Beirut como fabricante de las joyas investigadas en el caso Zapatero",
+   "entradilla": "La UCO de la Guardia Civil apunta en un informe a la joyería Tufenkjian, de Beirut, como fabricante de unas joyas incluidas en la investigación judicial que afecta al expresidente José Luis Rodríguez Zapatero.",
+   "que_ha_pasado": [
+    "Tufenkjian es una empresa familiar centenaria de Beirut que ha vendido piezas a celebridades.",
+    "La joyería no quiere pronunciarse sobre la investigación en España, según El País.",
+    "Tras conocerse el informe de la UCO, la empresa cerró su página web.",
+    "Los medios hablan de joyas «por las que está siendo investigado» Zapatero; el material recibido no detalla el delito investigado."
+   ],
+   "por_que_importa": "Afecta a un expresidente del Gobierno y a la credibilidad de las instituciones; su recorrido judicial merece seguimiento hasta que haya una resolución.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "zapatero",
+    "uco",
+    "tufenkjian",
+    "investigación judicial",
+    "corrupción"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Investigación que afecta a un expresidente del Gobierno y con alto interés público.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Pide respetar la presunción de inocencia y no convertir un informe policial en una condena mediática; recuerda que los informes de la UCO no siempre se confirman en los tribunales.",
+    "centro": "Un informe policial es un indicio, no una prueba de delito. Lo relevante es qué concluye el juez sobre el origen y el destino de las joyas.",
+    "derecha": "Exige transparencia completa al expresidente y que se investigue a fondo cualquier regalo o pago, con la misma vara que se aplicó en otros casos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Exigiría explicaciones a Zapatero y al PSOE y que la investigación avance sin interferencias."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Defendería la presunción de inocencia del expresidente y su colaboración con la justicia."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Lo presentaría como parte de una trama de corrupción en el entorno socialista y pediría responsabilidades."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "Probablemente pediría que se esclarezcan los hechos y respetaría el proceso judicial."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "Probablemente exigiría transparencia sin pronunciarse sobre la culpabilidad."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: reacción de la joyería",
+     "url": "https://elpais.com/internacional/2026-12-11/sin-noticias-de-las-joyas-de-zapatero-en-la-joyeria-tufenkjian-de-beirut.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: perfil de la joyería",
+     "url": "https://www.20minutos.es/nacional/tufenkjian-historica-firma-libanesa-que-ha-engalanado-beyonce-lady-gaga-que-habria-fabricado-las-joyas-zapatero_7071713_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Investigación judicial sobre el expresidente José Luis Rodríguez Zapatero",
+    "motivo": "Afecta a un expresidente del Gobierno; conviene seguir su evolución judicial hasta archivo o sentencia."
+   },
+   "busqueda_imagen": "Beirut ciudad",
+   "aviso": "El informe de la UCO solo se conoce por la prensa y es un documento policial, no una resolución judicial. Zapatero goza de la presunción de inocencia.",
+   "id": "b2230f5874",
+   "fecha": "2026-12-11T06:56:23+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Sin noticias de las joyas de Zapatero en la joyería Tufenkjian de Beirut",
+     "url": "https://elpais.com/internacional/2026-12-11/sin-noticias-de-las-joyas-de-zapatero-en-la-joyeria-tufenkjian-de-beirut.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Tufenkjian, la joyería libanesa de Beyoncé y Lady Gaga que habría fabricado las joyas de Zapatero por las que está siendo investigado",
+     "url": "https://www.20minutos.es/nacional/tufenkjian-historica-firma-libanesa-que-ha-engalanado-beyonce-lady-gaga-que-habria-fabricado-las-joyas-zapatero_7071713_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Así es Tufenkjian, la joyería ligada al caso Zapatero",
+     "url": "https://www.diariodesevilla.es/espana/tufenkjian-joyeria-ligada-caso-zapatero_0_2008708109.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Camille_Chamoun_Sports_City_Stadium_2018_-_Beirut_derby_%28Nejmeh_fans%29.png/1280px-Camille_Chamoun_Sports_City_Stadium_2018_-_Beirut_derby_%28Nejmeh_fans%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Alizeindin10",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Camille_Chamoun_Sports_City_Stadium_2018_-_Beirut_derby_(Nejmeh_fans).png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Cuatro detenidos en Avilés por maltrato y agresiones sexuales a tres hermanas durante más de una década",
+   "entradilla": "La Policía detuvo en Avilés (Asturias) a cuatro personas como presuntas autoras de malos tratos y agresiones sexuales continuadas a tres hermanas que hoy tienen entre 15 y 25 años.",
+   "que_ha_pasado": [
+    "Según la Policía, las víctimas sufrieron durante más de una década maltrato físico y psicológico por parte de su madre.",
+    "Las dos parejas de la madre y su hermano, menor de edad, están acusados de agredirlas sexualmente.",
+    "Tras su arresto, los detenidos quedaron en libertad, según elDiario.es."
+   ],
+   "por_que_importa": "El caso muestra cómo la violencia dentro de la familia puede prolongarse durante años sin ser detectada por servicios sociales ni educativos.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "avilés",
+    "asturias",
+    "violencia sexual",
+    "maltrato infantil",
+    "policía"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Caso grave con efecto directo en pocas personas y en un ámbito local.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: detención de cuatro personas",
+     "url": "https://elpais.com/sociedad/2026-12-10/detenidas-en-aviles-cuatro-personas-como-presuntas-autoras-de-maltratos-y-agresion-sexual-a-tres-hermanas.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: datos de la Policía y libertad de los detenidos",
+     "url": "https://www.eldiario.es/asturias/cuatro-detenidos-asturias-malos-tratos-agresiones-sexuales-continuadas-tres-hermanas_1_13726993.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Avilés Asturias",
+   "aviso": "Los detenidos son presuntos autores; no hay resolución judicial. El material no aclara si las cuatro personas detenidas incluyen a la madre o al menor.",
+   "id": "bddb4939ba",
+   "fecha": "2026-12-11T06:56:23+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Detenidas en Avilés cuatro personas como presuntas autoras de maltratos y agresión sexual a tres hermanas",
+     "url": "https://elpais.com/sociedad/2026-12-10/detenidas-en-aviles-cuatro-personas-como-presuntas-autoras-de-maltratos-y-agresion-sexual-a-tres-hermanas.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Cuatro detenidos en Asturias por malos tratos y agresiones sexuales durante una década a tres hermanas de entre 15 y 25 años",
+     "url": "https://www.eldiario.es/asturias/cuatro-detenidos-asturias-malos-tratos-agresiones-sexuales-continuadas-tres-hermanas_1_13726993.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Tres subsaharianos detenidos por agresión sexual a dos mujeres en Ceuta",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-10/tres-subsaharianos-detenidos-por-agresion-sexual-a-dos-mujeres-en-ceuta-7503762/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 0,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El FC Barcelona celebra su primera Gala Blaugrana Solidaria a favor de niños con enfermedades graves",
+   "entradilla": "El club y la Fundació Barça organizaron el 10 de diciembre su primera gala benéfica para niños con enfermedades graves y sus familias. Lamine Yamal acudió con Inés García.",
+   "que_ha_pasado": [
+    "La gala la organizan el FC Barcelona y la Fundació Barça.",
+    "Lo recaudado se destina a niños con enfermedades graves y a sus familias.",
+    "Jugadores como Lamine Yamal desfilaron por la alfombra roja."
+   ],
+   "por_que_importa": "Iniciativa solidaria de un club con gran influencia social; el material recibido no indica cuánto se recaudó.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "fc barcelona",
+    "fundació barça",
+    "lamine yamal",
+    "solidaridad"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Acto social sin efectos prácticos amplios.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: alfombra roja y finalidad de la gala",
+     "url": "https://as.com/futbol/fotorrelato/la-alfombra-roja-de-la-gala-blaugrana-solidaria-f202612-f/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Camp Nou Barcelona",
+   "aviso": null,
+   "id": "cf5e25619e",
+   "fecha": "2026-12-11T06:56:23+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Lamine Yamal e Inés García derrochan estilo en la Gala Blaugrana Solidaria",
+     "url": "https://www.lavanguardia.com/gente/20261210/11704743/lamine-yamal-e-ines-garcia-derrochan-estilo-gala-blaugrana-solidaria.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Inés García luce un little black dress de terciopelo ideal para Navidad en la gala del Barça junto a Lamine Yamal",
+     "url": "https://www.larazon.es/tendencias-futuro/moda/ines-garcia-luce-little-black-dress-terciopelo-ideal-navidad-gala-barca-junto-lamine-yamal_202612106b1a79f2086add055fe84368.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La alfombra roja de la Gala Blaugrana Solidaria",
+     "url": "https://as.com/futbol/fotorrelato/la-alfombra-roja-de-la-gala-blaugrana-solidaria-f202612-f/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
