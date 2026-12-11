@@ -167,6 +167,20 @@
      "noticia": "bc89fa6544",
      "fuente": "https://www.lavanguardia.com/politica/20261210/11704955/ayuso-afea-actitud-desleal-e-inapropiada-vox-plenas-negociaciones-gobierno.html",
      "automatico": true
+    },
+    {
+     "fecha": "2026-12-11",
+     "hecho": "Nuevo choque entre PP y Gobierno en funciones durante el traspaso de poder tras el 29-N.",
+     "noticia": "814e69de75",
+     "fuente": "https://www.lavanguardia.com/politica/20261211/11706087/feijoo-exige-sanchez-rechace-levanten-sanciones-delcy-rodriguez-ue.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-11",
+     "hecho": "La Junta Electoral Central rechaza el recurso de PP y Vox sobre Melilla y 12 reclamaciones de Vox sobre el voto exterior.",
+     "noticia": "f0112f977b",
+     "fuente": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-espana-directo-recursos-vox-junta-electoral-negociaciones-20261211083840.html",
+     "automatico": true
     }
    ],
    "pruebas": [
@@ -191,6 +205,13 @@
      "fecha": "2026-10-05",
      "hecho": "Real decreto de disolución de las Cortes Generales.",
      "fuente": "https://www.politicaelectoral.com/es/espana/eventos/elecciones-generales-29n-2026"
+    },
+    {
+     "fecha": "2026-12-11",
+     "hecho": "Con las Cortes disueltas, la Diputación Permanente votará el 22 de diciembre los últimos decretos del Gobierno saliente.",
+     "noticia": "c4864ace80",
+     "fuente": "https://www.heraldo.es/noticias/nacional/2026/12/11/diputacion-permanente-votara-ultimos-decretos-gobierno-22-diciembre-2076324.html",
+     "automatico": true
     }
    ],
    "pruebas": [],

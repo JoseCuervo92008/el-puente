@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T12:53:28+00:00",
+ "actualizado": "2026-12-11T12:56:47+00:00",
  "noticias": [
   {
    "titular": "El Supremo confirma la absolución de Dani Alves por falta de prueba suficiente de agresión sexual",
@@ -9913,6 +9913,1836 @@
     "izquierda": 0,
     "centro": 2,
     "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Feijóo pide al Gobierno en funciones votar el lunes en la UE contra levantar las sanciones a Delcy Rodríguez",
+   "entradilla": "El PP reclamó este viernes que España se oponga en el Consejo de Asuntos Exteriores del lunes al levantamiento de las sanciones europeas a la presidenta de Venezuela, Delcy Rodríguez.",
+   "que_ha_pasado": [
+    "Los ministros de Exteriores de la UE votan el lunes en Bruselas si levantan las sanciones a Delcy Rodríguez.",
+    "El PP pide que se mantengan al menos hasta la liberación inmediata e incondicional de los presos políticos, según ABC y El Mundo.",
+    "Feijóo trasladó su postura al presidente del Partido Popular Europeo, Manfred Weber, según Diario de Sevilla.",
+    "Estados Unidos ya levantó sus sanciones en abril, según elDiario.es; El Español atribuye la propuesta europea al ministro Albares, que la impulsó en febrero.",
+    "El PP usa el argumento de Sánchez para aplazar a enero otra negociación europea: un Gobierno en funciones no debe comprometer al siguiente."
+   ],
+   "por_que_importa": "Marca la política exterior de España hacia Venezuela en pleno traspaso de poder entre el Gobierno saliente y el que salga de la investidura de Feijóo.",
+   "categoria": "politica",
+   "etiquetas": [
+    "venezuela",
+    "delcy rodríguez",
+    "unión europea",
+    "feijóo",
+    "gobierno en funciones",
+    "sanciones"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Decisión de política exterior con efecto limitado sobre la vida diaria en España, pero relevante para la relación con Venezuela y con la UE.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Las sanciones no han cambiado el régimen venezolano y dificultan el diálogo; si EE UU ya las levantó, mantenerlas deja a Europa sin influencia. Además, el PP usa la política exterior como arma en el traspaso de poder.",
+    "centro": "Ambos tienen parte de razón: un Gobierno en funciones no debería fijar posiciones nuevas, pero esta propuesta es anterior a las elecciones. La clave es si hay avances verificables con los presos políticos.",
+    "derecha": "Levantar sanciones sin la liberación de presos premia a un régimen represor. Si Sánchez dijo que un Gobierno en funciones no debe comprometer al siguiente, debe aplicar el mismo criterio aquí."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Pide mantener las sanciones hasta la liberación de los presos políticos y que el Gobierno en funciones no comprometa al próximo."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Defendería la propuesta de su Gobierno como vía para reabrir el diálogo con Venezuela, en línea con la decisión de EE UU."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza cualquier gesto hacia el chavismo y suele acusar al PSOE de connivencia con el régimen venezolano."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Ha criticado las sanciones como medida que castiga a la población y favorece la vía del diálogo."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Se ha opuesto históricamente a las sanciones a Venezuela y las considera injerencia."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: petición formal del PP y votación del lunes",
+     "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: condición de liberación de presos",
+     "url": "https://www.abc.es/espana/feijoo-exige-moncloa-vote-favor-levantar-sanciones-20261211130838-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: origen de la propuesta en el Ministerio de Exteriores",
+     "url": "https://www.elespanol.com/espana/politica/20261211/feijoo-exige-sanchez-oponga-levantar-sanciones-ue-delcy-estrecha-relacion/1003744491124_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "Nuevo choque entre PP y Gobierno en funciones durante el traspaso de poder tras el 29-N."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Consejo de la Unión Europea Bruselas",
+   "aviso": "Que la propuesta partiera de Albares en febrero lo afirma solo El Español.",
+   "id": "814e69de75",
+   "fecha": "2026-12-11T12:56:41+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Feijóo exige a Sánchez que rechace que se levanten las sanciones a Delcy Rodríguez en la UE",
+     "url": "https://www.lavanguardia.com/politica/20261211/11706087/feijoo-exige-sanchez-rechace-levanten-sanciones-delcy-rodriguez-ue.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Feijóo pide que Sánchez vete el acuerdo europeo para levantar las sanciones a Delcy Rodríguez",
+     "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo exige a Sánchez que rechace este lunes en la UE levantar las sanciones a Delcy Rodríguez: \"Es cómplice de la represión\"",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo exige a Moncloa que no vote a favor de levantar las sanciones de Delcy",
+     "url": "https://www.abc.es/espana/feijoo-exige-moncloa-vote-favor-levantar-sanciones-20261211130838-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El PP exige al Gobierno que rechace en Bruselas el levantamiento de sanciones a Delcy Rodríguez",
+     "url": "https://www.elcorreo.com/politica/pp-exige-gobierno-rechace-bruselas-levantamiento-sanciones-20261211132123-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Feijóo exige a Sánchez que se oponga el lunes en Bruselas al levantamiento de las sanciones a Delcy Rodríguez",
+     "url": "https://www.20minutos.es/nacional/feijoo-exige-sanchez-que-se-oponga-lunes-bruselas-levantamiento-sanciones-delcy-rodriguez_7072266_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo exige a Sánchez que se oponga a levantar las sanciones de la UE a Delcy \"por muy estrecha que sea su relación\"",
+     "url": "https://www.elespanol.com/espana/politica/20261211/feijoo-exige-sanchez-oponga-levantar-sanciones-ue-delcy-estrecha-relacion/1003744491124_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El PP exige a Sánchez votar en la UE contra el levantamiento de sanciones a Delcy Rodríguez",
+     "url": "https://theobjective.com/espana/politica/2026-12-11/delcy-rodriguez-pp/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo exige a Sánchez que se oponga al levantamiento de las sanciones a Delcy Rodríguez en la UE",
+     "url": "https://www.eldebate.com/espana/20261211/feijoo-exige-sanchez-oponga-levantamiento-sanciones-delcy-rodriguez-ue_490706.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Feijóo exige a Sánchez que se oponga al levantamiento de las sanciones a Delcy Rodríguez",
+     "url": "https://www.diariodesevilla.es/espana/feijoo-exige-sanchez-oponga-levantamiento_0_2008715901.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 6
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bruselas%2C_barrio_europeo_2.jpg/1280px-Bruselas%2C_barrio_europeo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "LBM1948",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Bruselas,_barrio_europeo_2.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere Punch, el macaco del zoo de Ichikawa que se hizo viral abrazado a un peluche",
+   "entradilla": "El zoológico de Ichikawa (Japón) anunció este viernes la muerte de Punch, un macaco japonés de un año rechazado por su madre que se hizo famoso en internet en 2026.",
+   "que_ha_pasado": [
+    "El zoo informó de que murió el 11 de diciembre en su hospital veterinario.",
+    "Llevaba días letárgico, sin apetito y aislado del grupo, según Heraldo y La Razón.",
+    "Diario de Sevilla atribuye la muerte a una infección intestinal por un parásito; Heraldo dice que la causa está en investigación.",
+    "Se hizo popular por abrazar un orangután de peluche tras ser rechazado por su madre y atraía a cientos de visitantes."
+   ],
+   "por_que_importa": "Es una noticia de interés humano sin efectos prácticos; refleja el alcance de los fenómenos virales.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "punch",
+    "japón",
+    "animales",
+    "zoo de ichikawa",
+    "redes sociales"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: comunicado del zoo de Ichikawa",
+     "url": "https://www.abc.es/sociedad/muere-punch-mono-japones-conmovio-mundo-tras-20261211101450-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: causa en investigación",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/muere-punch-pequeno-mono-que-se-hizo-viral-con-su-peluche-tras-ser-rechazado-por-su-madre-2076295.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "macaco japonés",
+   "aviso": "Los medios difieren sobre la causa de la muerte: un medio cita un parásito intestinal y otro dice que sigue en investigación.",
+   "id": "e93a14fb3d",
+   "fecha": "2026-12-11T12:56:41+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Punch, el pequeño mono viral que abrazaba a su orangután de peluche",
+     "url": "https://www.lavanguardia.com/natural/20261211/11705845/muere-punch-pequeno-mono-viral-abrazaba-orangutan-peluche.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Punch, el mono viral japonés que abrazaba un peluche",
+     "url": "https://www.elmundo.es/ciencia/2026/12/11/6b1bbc7221efa0a24f8b458f.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Punch, el mono japonés que conmovió al mundo tras ser rechazado por su madre",
+     "url": "https://www.abc.es/sociedad/muere-punch-mono-japones-conmovio-mundo-tras-20261211101450-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere 'Punch', el mono japonés rechazado por su madre que emocionó al mundo con su peluche",
+     "url": "https://www.elcorreo.com/sociedad/muere-punch-mono-japones-rechazado-madre-emociono-20261211105239-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Punch, el mono que se hizo viral con su peluche tras ser rechazado por su madre",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/muere-punch-pequeno-mono-que-se-hizo-viral-con-su-peluche-tras-ser-rechazado-por-su-madre-2076295.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Punch, el pequeño mono que conmovió a todo el mundo mientras abrazaba a su peluche naranja",
+     "url": "https://www.20minutos.es/gonzoo/muere-punch-pequeno-mono-que-conmovio-mundo-abrazado-su-peluche-naranja_7072143_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "VÍDEO | Muere Punch, el pequeño macaco que conquistó al mundo",
+     "url": "https://theobjective.com/videos/sociedad/2026-12-11/muere-punch-macaco-peluche/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Punch, el mono que conmovió al mundo al abrazarse a un peluche tras ser rechazado por su madre",
+     "url": "https://www.larazon.es/animales-mascotas/muere-punch-mono-que-conmovio-mundo-abrazarse-peluche-ser-rechazado-madre_202612116b1bbf99a2718e0ca31f7a1b.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Punch, el mono que conmovió al mundo al abrazarse a un peluche tras ser rechazado por su madre",
+     "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261211/muere-punch-mono-conmovio-mundo-abrazarse-peluche-rechazado-madre_490561.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Punch, el mono que conquistó al mundo por abrazarse a un peluche tras el rechazo de su madre",
+     "url": "https://www.diariodesevilla.es/sociedad/muere-punch-mono-conquisto-mundo_0_2008713274.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Punch, el pequeño mono que conquistó las redes sociales con su peluche tras ser rechazado por su madre",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/ciencia/2026-12-11/muere-punch-el-pequeno-mono-que-conquisto-las-redes-sociales-con-su-peluche-tras-ser-rechazado-por-su-madre-7504415/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 4,
+    "derecha": 7
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kopfstudie_eines_Japanmakaken_%28Macaca_fuscata%29_im_Jigokudani_Yaen_K%C5%8Den%2C_Japan.jpg/1280px-Kopfstudie_eines_Japanmakaken_%28Macaca_fuscata%29_im_Jigokudani_Yaen_K%C5%8Den%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Frank Schulenburg",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kopfstudie_eines_Japanmakaken_(Macaca_fuscata)_im_Jigokudani_Yaen_K%C5%8Den,_Japan.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Transportes licita por 846.661 euros el estudio para conectar Teruel con el AVE Madrid-Barcelona",
+   "entradilla": "El Ministerio de Transportes ha sacado a concurso el estudio de viabilidad técnica y económica de un enlace ferroviario entre Teruel y la línea de alta velocidad Madrid-Barcelona, en el entorno de Calatayud.",
+   "que_ha_pasado": [
+    "El contrato es para redactar un estudio de viabilidad, no para construir la línea.",
+    "El enlace partiría del entorno de Calatayud, según El País y elDiario.es.",
+    "Busca reducir los tiempos de viaje desde Teruel hacia Madrid y otros destinos de la red de alta velocidad.",
+    "20minutos cifra el contrato en unos 900.000 euros y no espera que se adjudique antes de febrero.",
+    "Es una alternativa a la línea Zaragoza-Teruel-Sagunto, que sigue en obras."
+   ],
+   "por_que_importa": "Teruel es una de las provincias peor conectadas por tren; el estudio es el primer paso, pero no garantiza la obra ni plazos.",
+   "categoria": "economia",
+   "etiquetas": [
+    "teruel",
+    "alta velocidad",
+    "ministerio de transportes",
+    "ferrocarril",
+    "aragón"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta sobre todo a una provincia y es solo una fase de estudio.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Vertebrar la España vaciada con tren público es una cuestión de igualdad territorial. Teruel lleva décadas esperando y el estudio es un paso concreto.",
+    "centro": "Estudiar no es construir: hará falta ver el coste, la demanda real y el calendario. También es razonable preguntar si debe priorizarse frente al mantenimiento de la red existente.",
+    "derecha": "Bienvenido si llega, pero la red sufre incidencias por falta de mantenimiento y Teruel ha recibido muchos anuncios sin obras. Pide plazos y financiación concretos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Apoya mejorar la conexión de Teruel, pero critica el estado de mantenimiento de la red y pedirá compromisos de obra."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende la licitación de su Ministerio como inversión para la cohesión territorial."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Apoya las infraestructuras para la España rural, pero desconfía de anuncios de un Gobierno en funciones."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoya el tren público como herramienta contra la despoblación."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No consta una posición específica sobre este estudio."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: importe de 846.661 euros y objeto del contrato",
+     "url": "https://www.europapress.es/economia/noticia-transportes-licita-846661-euros-estudio-conectar-teruel-alta-velocidad-20261211113122.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: enlace desde Calatayud",
+     "url": "https://elpais.com/economia/2026-12-11/transportes-analiza-conectar-teruel-con-la-linea-de-alta-velocidad-madrid-barcelona.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "medida",
+    "titulo": "Conexión de Teruel con la alta velocidad Madrid-Barcelona",
+    "motivo": "Licitado el estudio de viabilidad; conviene seguir adjudicación, resultado y si se llega a obra."
+   },
+   "busqueda_imagen": "Teruel estación ferrocarril",
+   "aviso": "20minutos da una cifra redondeada de 900.000 euros; la cifra exacta publicada es 846.661 euros.",
+   "id": "3e2b6682b0",
+   "fecha": "2026-12-11T12:56:42+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Transportes licita por 846.661 euros el estudio para conectar Teruel con la alta velocidad",
+     "url": "https://www.europapress.es/economia/noticia-transportes-licita-846661-euros-estudio-conectar-teruel-alta-velocidad-20261211113122.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Transportes analiza conectar Teruel con la línea de alta velocidad Madrid-Barcelona",
+     "url": "https://elpais.com/economia/2026-12-11/transportes-analiza-conectar-teruel-con-la-linea-de-alta-velocidad-madrid-barcelona.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Transportes analiza conectar Teruel con la línea de alta velocidad Madrid-Barcelona",
+     "url": "https://elpais.com/economia/2026-12-11/transportes-analiza-conectar-teruel-con-la-linea-de-alta-velocidad-madrid-barcelona.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Transportes licita un estudio para conectar Teruel con la alta velocidad a través de la línea Madrid-Barcelona",
+     "url": "https://www.eldiario.es/aragon/economia/transportes-licita-estudio-conectar-teruel-alta-velocidad-traves-linea-madrid-barcelona_1_13729535.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Retrasos en la alta velocidad Madrid-Barcelona por una incidencia en la señalización",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/11/retrasos-alta-velocidad-madrid-barcelona-incidencia-senalizacion-transporte-ferroviario-2076276.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Transportes desafía la apuesta por priorizar el mantenimiento y encarga un estudio para conectar Teruel con la línea de AVE entre Madrid y Barcelona",
+     "url": "https://www.20minutos.es/nacional/transportes-desafia-apuesta-por-priorizar-mantenimiento-encarga-un-estudio-para-conectar-teruel-con-ave-madrid-barcelona_7072167_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Transportes estudiará conectar Teruel con la alta velocidad Madrid-Barcelona",
+     "url": "https://theobjective.com/economia/transporte/2026-12-11/transportes-conexion-teruel-madrid-barcelona/"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El Gobierno lo confirma: la alta velocidad podría pasar por Teruel en la línea Madrid-Barcelona",
+     "url": "https://as.com/actualidad/sociedad/el-gobierno-lo-confirma-la-alta-velocidad-podria-pasar-por-teruel-en-la-linea-madrid-barcelona-f202612-n/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Adif ya ha auscultado la línea completa del AVE a Madrid",
+     "url": "https://www.diariodesevilla.es/sevilla/adif-auscultado-linea-completa-ave_0_2008710385.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 6,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Estaci%C3%B3n_de_Teruel_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Roberto Abizanda",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Teruel_2006.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Junta Electoral Central rechaza por unanimidad repetir las elecciones en Melilla, como pedían PP y Vox",
+   "entradilla": "La Junta Electoral Central desestimó este viernes el recurso de PP y Vox para anular el resultado del 29-N en Melilla y otras 12 reclamaciones de Vox sobre el voto exterior.",
+   "que_ha_pasado": [
+    "La decisión sobre Melilla fue unánime, según elDiario.es.",
+    "Las 12 reclamaciones sobre el voto exterior (CERA) se rechazaron por presentarse fuera de plazo, según El País y elDiario.es.",
+    "El Español añade que Vox no aportó indicios comprobables de anomalías en el recuento.",
+    "Vox pidió además a la presidencia del Consejo de la UE aplazar la reforma del mercado de emisiones de CO2 hasta que haya nuevo Gobierno."
+   ],
+   "por_que_importa": "Confirma los resultados electorales y despeja el camino a la constitución de las nuevas Cortes.",
+   "categoria": "politica",
+   "etiquetas": [
+    "junta electoral central",
+    "elecciones 29-n",
+    "melilla",
+    "voto cera",
+    "vox",
+    "pp"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a la validez de resultados de las generales y a la composición del Parlamento.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La decisión unánime demuestra que no había base para cuestionar el resultado. Sembrar dudas sobre el voto sin pruebas daña la confianza en la democracia.",
+    "centro": "Recurrir es un derecho y la Junta lo ha resuelto con rapidez. Que la decisión sea unánime y que buena parte se rechace por plazos resta recorrido a la polémica.",
+    "derecha": "Revisar las irregularidades es legítimo y el voto por correo y exterior tiene puntos débiles. Aceptarán la decisión, pero piden reforzar las garantías del voto CERA."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Recurrió el resultado de Melilla; lo presentaría como defensa de las garantías del voto, no como cuestionamiento del sistema."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Respalda la decisión y critica que se cuestione el resultado sin pruebas."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Mantiene que hubo irregularidades en Melilla y en el voto exterior y defiende seguir recurriendo."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoya la decisión de la Junta y acusa a la derecha de deslegitimar las elecciones."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Apoya la decisión y critica los recursos de PP y Vox."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Acuerdo de la Junta Electoral Central de 11-12-2026 (citado por la prensa)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: rechazo por unanimidad",
+     "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: falta de indicios comprobables",
+     "url": "https://www.elespanol.com/espana/tribunales/20261211/junta-electoral-central-rechaza-primeras-reclamaciones-vox-escrutinio-voto-exterior/1003744490851_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "La Junta Electoral Central rechaza el recurso de PP y Vox sobre Melilla y 12 reclamaciones de Vox sobre el voto exterior."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados Madrid",
+   "aviso": null,
+   "id": "f0112f977b",
+   "fecha": "2026-12-11T12:56:43+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Última hora de la actualidad política en España, en directo: recursos de Vox ante la Junta Electoral y negociaciones con",
+     "url": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-espana-directo-recursos-vox-junta-electoral-negociaciones-20261211083840.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
+     "url": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
+     "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral Central rechaza las primeras reclamaciones de Vox por el escrutinio del voto exterior",
+     "url": "https://www.elespanol.com/espana/tribunales/20261211/junta-electoral-central-rechaza-primeras-reclamaciones-vox-escrutinio-voto-exterior/1003744490851_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral Central rechaza las primeras reclamaciones de Vox sobre el voto CERA",
+     "url": "https://theobjective.com/espana/politica/2026-12-11/junta-electoral-central-vox-2/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta Electoral Central rechaza parte los recursos de Vox contra el escrutinio del voto exterior",
+     "url": "https://www.larazon.es/espana/junta-electoral-central-rechaza-parte-recursos-vox-escrutinio-voto-exterior_202612116b1beea3a2718e0ca31fa23e.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Última hora de la actualidad política, en directo: negociaciones PP-Vox, posibles ministros de Feijóo...",
+     "url": "https://as.com/actualidad/politica/ultima-hora-de-la-actualidad-politica-en-directo-negociaciones-pp-vox-posibles-ministros-de-feijoo-f202612-d-2/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-_Congreso_de_los_Diputados_01.jpg/1280px-Madrid_-_Congreso_de_los_Diputados_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Selbymay",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Congreso_de_los_Diputados_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La NTSB concluye que un ganso causó el accidente de helicóptero que mató a una familia española en Nueva York",
+   "entradilla": "La Junta Nacional de Seguridad en el Transporte de EE UU (NTSB) ha concluido que el choque con un ganso fue la causa probable del accidente de 2025 en Nueva York en el que murió una familia catalana.",
+   "que_ha_pasado": [
+    "El impacto provocó un desequilibrio grave del rotor principal y la separación del techo, el rotor y la cola del fuselaje, según el informe citado por La Vanguardia.",
+    "La NTSB señala la falta de medidas para prevenir choques con aves y pide actualizar la certificación de helicópteros.",
+    "Según 20minutos, la agencia afirma que detectó graves deficiencias en este ámbito hace más de 15 años sin que se corrigieran."
+   ],
+   "por_que_importa": "Cierra la causa técnica del accidente para las familias y abre la puerta a cambios de seguridad en helicópteros turísticos.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "ntsb",
+    "nueva york",
+    "accidente aéreo",
+    "helicóptero",
+    "seguridad aérea"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta directamente a las familias y a la regulación de seguridad en EE UU.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Informe final de la NTSB sobre el accidente (citado por la prensa)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: conclusiones y recomendaciones",
+     "url": "https://elpais.com/espana/2026-12-11/la-investigacion-concluye-que-el-impacto-de-un-ganso-causo-el-accidente-de-helicoptero-donde-murio-una-familia-catalana-en-nueva-york.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: deficiencias detectadas hace más de 15 años",
+     "url": "https://www.20minutos.es/internacional/informe-final-confirma-que-un-ganso-causo-accidente-helicoptero-donde-murio-una-familia-espanola-nueva-york_7072027_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "río Hudson Nueva York",
+   "aviso": null,
+   "id": "a0fbf3cd29",
+   "fecha": "2026-12-11T12:56:43+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La investigación concluye que el impacto de un ganso causó el accidente de helicóptero donde murió una familia catalana en Nueva York",
+     "url": "https://elpais.com/espana/2026-12-11/la-investigacion-concluye-que-el-impacto-de-un-ganso-causo-el-accidente-de-helicoptero-donde-murio-una-familia-catalana-en-nueva-york.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un ganso causó el accidente de helicóptero donde murió una familia catalana en Nueva York",
+     "url": "https://www.lavanguardia.com/vida/20261211/11705691/ganso-causo-accidente-helicoptero-murio-familia-catalana-nueva-york.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La investigación concluye que un ganso causó el accidente de helicóptero en el que murió una familia española en Nueva York",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1ba23021efa03b418b4592.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El impacto contra un ganso provocó el accidente de helicóptero en el que murió una familia española en Nueva York",
+     "url": "https://www.elcorreo.com/internacional/eeuu/impacto-ganso-provoco-accidente-helicoptero-murio-familia-20261211092200-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ya se conoce la causa del accidente de helicóptero donde murió una familia española en Nueva York",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/accidente-helicoptero-nueva-york-ave-espanoles-ntsb-2076255.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Confirman que un ganso causó el accidente de helicóptero donde murió una familia en Nueva York",
+     "url": "https://www.20minutos.es/internacional/informe-final-confirma-que-un-ganso-causo-accidente-helicoptero-donde-murio-una-familia-espanola-nueva-york_7072027_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un ganso provocó el accidente de helicóptero que mató a la familia española en Nueva York",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-11/un-ganso-provoco-el-accidente-de-helicoptero-que-mato-a-la-familia-espanola-en-nueva-york-7504210/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hudson_Valley_Writers_Center_Venue.jpg/1280px-Hudson_Valley_Writers_Center_Venue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Hudson Valley Writers Center",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Hudson_Valley_Writers_Center_Venue.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "CC OO convoca la primera huelga estatal de repartidores de comida el 25 de diciembre y el 1 de enero",
+   "entradilla": "Comisiones Obreras ha convocado un paro de los repartidores de Glovo, Just Eat, Uber Eats y sus flotas en Navidad y Año Nuevo para reclamar mejores condiciones laborales, y pide a los clientes no hacer pedidos esos días.",
+   "que_ha_pasado": [
+    "Es la primera huelga sectorial de repartidores en toda España, posible porque ya trabajan como asalariados y no como autónomos en las grandes plataformas.",
+    "La convocatoria afecta a Glovo, Just Eat, Uber Eats y sus flotas, según elDiario.es.",
+    "UGT no respalda el paro, según El País.",
+    "CC OO denuncia precariedad tras el proceso de laboralización de las plantillas."
+   ],
+   "por_que_importa": "Puede afectar a los pedidos a domicilio en dos de los días de más demanda y es la primera prueba de fuerza sindical del sector tras la laboralización.",
+   "categoria": "economia",
+   "etiquetas": [
+    "riders",
+    "huelga",
+    "cc oo",
+    "glovo",
+    "plataformas digitales",
+    "ley rider"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a un colectivo laboral concreto y a usuarios de reparto en dos días.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La laboralización era necesaria, pero no basta: los repartidores siguen con sueldos y condiciones precarias. La huelga es la herramienta legítima que antes no tenían como falsos autónomos.",
+    "centro": "Que puedan hacer huelga muestra que la laboralización ha cambiado su estatus. Falta conocer las reivindicaciones concretas y por qué UGT no se suma.",
+    "derecha": "Elegir Navidad y Año Nuevo perjudica a clientes y restaurantes. Recuerdan que la rigidez de la ley rider llevó a algunas plataformas a despedir y piden flexibilidad para el sector."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Respeta el derecho de huelga, pero ha criticado la ley rider por reducir empleo y flexibilidad."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Defiende la laboralización impulsada por su Gobierno y el diálogo social para mejorar condiciones."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Critica a los sindicatos de clase y la regulación que, a su juicio, destruye empleo en plataformas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Impulsó la ley rider desde el Ministerio de Trabajo y apoya las reivindicaciones de los repartidores."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Apoya la huelga y pide más derechos para los trabajadores de plataformas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: convocatoria y falta de apoyo de UGT",
+     "url": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: plataformas afectadas",
+     "url": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "repartidor bicicleta ciudad",
+   "aviso": null,
+   "id": "930f1e7927",
+   "fecha": "2026-12-11T12:56:44+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "CC OO convoca una huelga de repartidores de comida en Navidad y Año Nuevo y llama a los clientes a no consumir",
+     "url": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "CC OO convoca una huelga de repartidores de comida en Navidad y Año Nuevo y llama a los clientes a no consumir",
+     "url": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Primera huelga de riders en toda España: CCOO llama a parar en Navidad y Año Nuevo",
+     "url": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los 'riders' irán a la huelga por primera vez en Navidad y Año Nuevo",
+     "url": "https://www.abc.es/economia/riders-iran-huelga-primera-vez-navidad-ano-20261211105556-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Los 'riders' van a la huelga en Navidad y Año Nuevo para mejorar sus condiciones laborales",
+     "url": "https://www.elcorreo.com/economia/trabajo/riders-van-huelga-navidad-ano-nuevo-mejorar-20261211123046-ntrc.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Paz trasplanta dos pulmones a la receptora más joven del mundo, de un donante en asistolia también bebé",
+   "entradilla": "El Hospital Universitario La Paz de Madrid ha trasplantado con éxito dos pulmones a una bebé de menos de seis meses, procedentes de un donante en asistolia también bebé, una doble marca mundial.",
+   "que_ha_pasado": [
+    "La receptora tenía desde su nacimiento una insuficiencia respiratoria muy grave por un déficit de surfactante, según Heraldo.",
+    "Los pulmones trasplantados medían unos 8 centímetros, según Heraldo.",
+    "La niña ya respira por sí misma y está cerca de una vida normal para su edad, según La Razón.",
+    "La donación en asistolia es la que se produce tras la parada cardiaca."
+   ],
+   "por_que_importa": "Amplía las opciones de trasplante para bebés con enfermedades pulmonares graves y refuerza la posición de la sanidad pública española en trasplantes.",
+   "categoria": "salud",
+   "etiquetas": [
+    "hospital la paz",
+    "trasplantes",
+    "sanidad pública",
+    "madrid",
+    "pediatría"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Beneficia a un grupo pequeño de pacientes, pero abre una vía médica nueva.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press (Infosalus): anuncio del hospital",
+     "url": "https://www.infosalus.com/asistencia/noticia-paz-realiza-exito-trasplante-bipulmonar-donante-asistolia-receptor-mas-jovenes-mundo-bebes-20261211093048.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: diagnóstico y tamaño de los órganos",
+     "url": "https://www.heraldo.es/noticias/salud/2026/12/11/paz-trasplanta-exito-dos-pulmones-bebe-receptora-mas-joven-mundo-sanidad-trasplante-2076331.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Hospital La Paz Madrid",
+   "aviso": null,
+   "id": "707b5ccec6",
+   "fecha": "2026-12-11T12:56:45+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Paz realiza con éxito un trasplante bipulmonar con donante en asistolia y receptor más jóvenes del mundo, unos bebés",
+     "url": "https://www.infosalus.com/asistencia/noticia-paz-realiza-exito-trasplante-bipulmonar-donante-asistolia-receptor-mas-jovenes-mundo-bebes-20261211093048.html"
+    },
+    {
+     "fuente": "xataka",
+     "nombre": "Xataka",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El Hospital La Paz logra un hito mundial: un trasplante bipulmonar con el donante en asistolia y el receptor más joven del mundo",
+     "url": "https://www.xataka.com/medicina-y-salud/hospital-paz-logra-hito-mundial-trasplante-bipulmonar-donante-asistolia-receptor-joven-mundo"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Una bebé española se convierte en el receptor más joven del mundo de un trasplante bipulmonar",
+     "url": "https://www.elcorreo.com/sociedad/bebe-espanola-convierte-receptor-joven-mundo-trasplante-20261211000710-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El hito sanitario que salvó a Julieta: trasplantan dos pulmones de 8 centímetros a la receptora más joven del mundo",
+     "url": "https://www.heraldo.es/noticias/salud/2026/12/11/paz-trasplanta-exito-dos-pulmones-bebe-receptora-mas-joven-mundo-sanidad-trasplante-2076331.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Hito mundial en La Paz: trasplante bipulmonar con el donante y receptor más jóvenes",
+     "url": "https://www.larazon.es/madrid/hito-mundial-paz-trasplante-bipulmonar-donante-receptor-mas-jovenes_202612116b1b2f049b69b52b4e3dc6f6.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hospital_Universitario_La_Paz_%28Madrid%29_01.jpg/1280px-Hospital_Universitario_La_Paz_%28Madrid%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Luis García ( Zaqarbal )",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Hospital_Universitario_La_Paz_(Madrid)_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La jueza pide a la Comunidad de Madrid el expediente de la compra de un ático de 6,3 millones",
+   "entradilla": "La titular del Juzgado de Instrucción 8 de Madrid ha ordenado a la Consejería de Presidencia que remita el expediente completo del encargo a la empresa pública Planifica Madrid para comprar un ático en Chamberí.",
+   "que_ha_pasado": [
+    "El inmueble está en el paseo del General Martínez Campos y costó 6,3 millones de euros.",
+    "La jueza pide además identificar a las personas que negociaron la compra, a petición de la Fiscalía, según ABC y La Vanguardia.",
+    "También reclama información a Planifica Madrid y a la inmobiliaria que vendió el inmueble.",
+    "La decisión es una providencia de instrucción: no supone acusación ni condena."
+   ],
+   "por_que_importa": "Se investiga el uso de dinero público en una compra inmobiliaria de la Comunidad de Madrid.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "comunidad de madrid",
+    "planifica madrid",
+    "ático",
+    "juzgado de instrucción",
+    "ayuso"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a la gestión de fondos de una comunidad autónoma y está en fase inicial.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Una compra de 6,3 millones con dinero público exige total transparencia. Que la jueza y la Fiscalía quieran saber quién negoció indica que hay dudas razonables.",
+    "centro": "Pedir el expediente es una diligencia habitual. Lo relevante será si el precio y el procedimiento se ajustaron a la ley; hasta entonces no hay conclusión.",
+    "derecha": "Es una diligencia ordinaria y la Comunidad entregará la documentación. Se cuestiona que se convierta en un asunto mediático contra Ayuso antes de que haya indicios sólidos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defendería la legalidad de la compra y la colaboración de la Comunidad con la Justicia."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Ha criticado la operación y pedirá explicaciones al Gobierno de Ayuso."
+    },
+    {
+     "partido": "vox",
+     "postura": "sin posición clara",
+     "argumento": "No consta una posición específica sobre esta compra."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Pedirá transparencia sobre el uso de dinero público en la compra."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Criticará la operación y pedirá responsabilidades políticas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Providencia del Juzgado de Instrucción 8 de Madrid (citada por la prensa)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: petición del expediente",
+     "url": "https://www.europapress.es/madrid/noticia-jueza-reclama-comunidad-expediente-encargo-planifica-madrid-comprar-atico-20261211100107.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: identificación de quienes negociaron",
+     "url": "https://www.abc.es/espana/madrid/juez-pide-comunidad-madrid-identificar-negociaron-compra-20261211123458-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Investigación judicial de la compra de un ático por la Comunidad de Madrid",
+    "motivo": "Causa abierta en un juzgado de instrucción sobre el uso de fondos públicos; conviene seguir su evolución."
+   },
+   "busqueda_imagen": "Real Casa de Correos Madrid",
+   "aviso": null,
+   "id": "d8df9becfb",
+   "fecha": "2026-12-11T12:56:45+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La jueza reclama a la Comunidad el expediente sobre el encargo a Planifica Madrid para comprar el ático",
+     "url": "https://www.europapress.es/madrid/noticia-jueza-reclama-comunidad-expediente-encargo-planifica-madrid-comprar-atico-20261211100107.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La jueza reclama a la Comunidad de Madrid el expediente de la compra del ático de Ayuso",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705831/jueza-reclama-comunidad-madrid-expediente-compra-atico-ayuso.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La juez pide a la Comunidad de Madrid identificar a quienes negociaron la compra del ático",
+     "url": "https://www.abc.es/espana/madrid/juez-pide-comunidad-madrid-identificar-negociaron-compra-20261211123458-nt.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La jueza reclama a la Comunidad de Madrid el expediente sobre el encargo para comprar el ático",
+     "url": "https://www.eldebate.com/espana/madrid/20261211/jueza-reclama-comunidad-madrid-expediente-sobre-encargo-comprar-atico_490590.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un Juzgado pide toda la documentación de la compra del ático de la Comunidad de Madrid",
+     "url": "https://www.diariodesevilla.es/espana/juzgado-pide-documentacion-compra-atico_0_2008714931.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Real_Casa_de_Correos%2C_Madrid%2C_Espa%C3%B1a%2C_2023-01-03%2C_DD_81.jpg/1280px-Real_Casa_de_Correos%2C_Madrid%2C_Espa%C3%B1a%2C_2023-01-03%2C_DD_81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Real_Casa_de_Correos,_Madrid,_Espa%C3%B1a,_2023-01-03,_DD_81.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Al menos cuatro muertos por un coche bomba en el centro de Kiev",
+   "entradilla": "La explosión de un coche bomba en el centro de Kiev causó este viernes al menos cuatro muertos y un herido. El alcalde, Vitali Klichkó, lo calificó de acto terrorista.",
+   "que_ha_pasado": [
+    "Klichkó descartó relación con los ataques rusos de la madrugada con misiles y drones contra la capital.",
+    "Hay al menos un herido, según El Mundo.",
+    "No se ha informado de autoría."
+   ],
+   "por_que_importa": "Añade un nuevo tipo de amenaza a la seguridad de la capital ucraniana en plena guerra y negociaciones de paz.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "ucrania",
+    "kiev",
+    "atentado",
+    "guerra de ucrania"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Grave para Ucrania, con efecto indirecto en España.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: declaraciones del alcalde Klichkó",
+     "url": "https://www.lavanguardia.com/internacional/20261211/11705958/al-menos-cuatro-muertos-al-explotar-un-coche-en-el-centro-de-kyiv.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: balance de víctimas",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1bdac221efa0dc7e8b4594.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Kiev centro ciudad",
+   "aviso": "Balance provisional; la autoría no está confirmada.",
+   "id": "a76bc503ee",
+   "fecha": "2026-12-11T12:56:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al menos cuatro muertos en un “acto terrorista” con coche bomba en el centro de Kyiv",
+     "url": "https://www.lavanguardia.com/internacional/20261211/11705958/al-menos-cuatro-muertos-al-explotar-un-coche-en-el-centro-de-kyiv.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos cuatro muertos en un \"acto terrorista\" con coche bomba en el centro de Kiev",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1bdac221efa0dc7e8b4594.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos cuatro muertos en un ataque \"terrorista\" con coche bomba en el centro de Kiev",
+     "url": "https://www.elcorreo.com/internacional/europa/cuatro-muertos-explosion-coche-centro-kiev-20261211130916-ntrc.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Terror en el centro de Kiev: al menos cuatro muertos tras la explosión de un coche bomba",
+     "url": "https://www.elespanol.com/mundo/europa/20261211/terror-centro-kiev-muertos-explosion-coche-bomba/1003744490764_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La explosión de un coche-bomba en Kiev provoca cuatro muertos",
+     "url": "https://www.diariodesevilla.es/mundo/explosion-coche-bomba-kiev-provoca_0_2008716136.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kyiv_Palace_of_Sports.jpg/1280px-Kyiv_Palace_of_Sports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "NickK",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kyiv_Palace_of_Sports.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Las reinas Letizia y Sofía presiden el 40 aniversario de Fad Juventud",
+   "entradilla": "La reina Letizia y la reina Sofía asistieron este viernes en el Palacio de El Pardo al 40 aniversario de Fad Juventud, la fundación nacida durante la crisis de la heroína.",
+   "que_ha_pasado": [
+    "Es la primera vez en la última década que ambas comparten agenda pública en solitario, según ABC.",
+    "La fundación ha atendido a 420.000 personas, según Heraldo y Diario de Sevilla.",
+    "Hoy trabaja sobre salud mental, acoso y adicciones digitales, y está presente en El Salvador, Colombia, Nicaragua y Mozambique."
+   ],
+   "por_que_importa": "Pone el foco en la salud mental y las adicciones digitales entre los jóvenes.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "casa real",
+    "fad juventud",
+    "reina letizia",
+    "reina sofía",
+    "juventud"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Acto institucional sin efectos prácticos inmediatos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: acto y trayectoria de la fundación",
+     "url": "https://www.lavanguardia.com/gente/casa-real/20261211/11705916/drogas-di-salud-mental-letizia-sofia-celebran-40-anos-fad-juventud.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: 420.000 personas atendidas",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/reina-letizia-reina-sofia-se-unen-para-conmemorar-los-40-anos-fad-juventud-2076360.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio Real de El Pardo",
+   "aviso": null,
+   "id": "c8efdbde2c",
+   "fecha": "2026-12-11T12:56:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Del “Drogas. Di no” a la salud mental: Letizia y Sofía celebran los 40 años de Fad Juventud",
+     "url": "https://www.lavanguardia.com/gente/casa-real/20261211/11705916/drogas-di-salud-mental-letizia-sofia-celebran-40-anos-fad-juventud.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Reina Letizia y Doña Sofía, unidas por la juventud: 40⁰ aniversario de la FAD",
+     "url": "https://www.abc.es/espana/reina-letizia-dona-sofia-unidas-juventud-400-20261211114725-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las reinas Letizia y Sofía se unen para conmemorar los 40 años de Fad Juventud",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/11/reina-letizia-reina-sofia-se-unen-para-conmemorar-los-40-anos-fad-juventud-2076360.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Letizia y doña Sofía asisten al 40 aniversario de Fad Juventud en una semana repleta de compromisos con los jóvenes",
+     "url": "https://www.elespanol.com/mujer/royals/20261211/letizia-dona-sofia-asisten-aniversario-fad-juventud-semana-repleta-compromisos-jovenes/1003744490669_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las reinas Letizia y Sofía se unen para celebrar los 40 años de Fad Juventud",
+     "url": "https://www.diariodesevilla.es/sociedad/letizia-sofia-unen-celebrar-40_0_2008715025.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Palacio_Real_de_El_Pardo_-_01.jpg/1280px-Palacio_Real_de_El_Pardo_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_El_Pardo_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Diputación Permanente votará el 22 de diciembre los últimos cuatro decretos del Gobierno en funciones",
+   "entradilla": "La Diputación Permanente del Congreso se reunirá el 22 de diciembre, un día antes de que se constituyan las nuevas Cortes, para convalidar o derogar los últimos decretos del Gobierno de Pedro Sánchez.",
+   "que_ha_pasado": [
+    "Uno de los decretos amplía los permisos por nacimiento y por fallecimiento.",
+    "Otro prorroga las ayudas y descuentos al transporte público.",
+    "Según El Español y La Razón, también se votan la prórroga del impuesto a la banca y un tope del 22 % a los créditos.",
+    "Si no se convalidan, los decretos pierden su vigencia."
+   ],
+   "por_que_importa": "De la votación dependen ayudas al transporte que usan millones de personas, permisos laborales y un impuesto a la banca.",
+   "categoria": "politica",
+   "etiquetas": [
+    "diputación permanente",
+    "decretos ley",
+    "transporte público",
+    "impuesto a la banca",
+    "permisos laborales",
+    "gobierno en funciones"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Las ayudas al transporte y los permisos laborales afectan a una gran parte de la población.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Son medidas sociales con efecto directo: transporte más barato, más tiempo para cuidar y que la banca contribuya. Votarlas antes de que cambie la mayoría evita dejar a la gente sin ayudas.",
+    "centro": "Algunas medidas, como las ayudas al transporte, tienen apoyo amplio; otras, como el impuesto a la banca, dividen. Lo razonable sería votarlas por separado según su mérito.",
+    "derecha": "Un Gobierno en funciones no debería aprobar medidas de calado un día antes de que se forme el nuevo Parlamento. Ve en el impuesto a la banca y el tope a los créditos intervenciones que dañan la inversión."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Criticará que un Gobierno en funciones apure decretos de calado; podría apoyar las ayudas al transporte y rechazar el impuesto a la banca."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende los cuatro decretos como protección social y pide su convalidación."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza los decretos de un Gobierno en funciones y los impuestos sectoriales."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoya los permisos ampliados, las ayudas al transporte y el impuesto a la banca."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Apoya las medidas sociales y el impuesto a la banca, pero suele pedir que vayan más lejos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: fecha y decretos sometidos a votación",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/diputacion-permanente-votara-ultimos-decretos-gobierno-22-diciembre-2076324.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: los cuatro decretos",
+     "url": "https://www.elespanol.com/espana/politica/20261211/diputacion-permanente-reunira-dia-cortes-constituyan-sacar-ultimos-decretos-sanchez/1003744490838_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-disolucion-2026",
+     "actualizacion": "Con las Cortes disueltas, la Diputación Permanente votará el 22 de diciembre los últimos decretos del Gobierno saliente."
+    }
+   ],
+   "sugerencia_registro": {
+    "tipo": "hito",
+    "titulo": "Votación de los últimos decretos del Gobierno en funciones (22 de diciembre)",
+    "motivo": "Determina si siguen vigentes las ayudas al transporte, los permisos ampliados y el impuesto a la banca."
+   },
+   "busqueda_imagen": "Congreso de los Diputados hemiciclo",
+   "aviso": null,
+   "id": "c4864ace80",
+   "fecha": "2026-12-11T12:56:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Diputación Permanente votará los últimos decretos del Gobierno el 22 de diciembre",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/diputacion-permanente-votara-ultimos-decretos-gobierno-22-diciembre-2076324.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Diputación Permanente se reunirá para votar los últimos decretos de Pedro Sánchez un día antes de que se formen las nuevas Cortes",
+     "url": "https://www.20minutos.es/nacional/diputacion-permanente-se-reunira-para-votar-los-ultimos-decretos-sanchez-un-dia-antes-formacion-las-nuevas-cortes_7072245_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Diputación Permanente se reunirá un día antes de que las Cortes se constituyan para sacar los últimos decretos de Sánchez",
+     "url": "https://www.elespanol.com/espana/politica/20261211/diputacion-permanente-reunira-dia-cortes-constituyan-sacar-ultimos-decretos-sanchez/1003744490838_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Diputación Permanente apurará hasta el 22 de diciembre para votar los últimos decretos",
+     "url": "https://theobjective.com/espana/politica/2026-12-11/diputacion-permanente-decretos-22-diciembre/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno llevará a la Diputación Permanente los últimos decretos un día antes del nuevo Congreso",
+     "url": "https://www.larazon.es/espana/gobierno-llevara-diputacion-permanente-ultimos-decretos-dia-antes-nuevo-congreso_202612116b1bdff2a2718e0ca31f9503.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Netflix estrena 'En nombre de otro', el thriller de Oriol Paulo con Mario Casas y Blanca Suárez",
+   "entradilla": "La película 'En nombre de otro', dirigida por Oriol Paulo y protagonizada por Mario Casas, Blanca Suárez y Eduard Fernández, llega a Netflix este 11 de diciembre.",
+   "que_ha_pasado": [
+    "Oriol Paulo es el director de 'Contratiempo'.",
+    "Casas y Suárez vuelven a trabajar juntos siete años después de terminar su relación sentimental.",
+    "Ambos promocionaron la película en 'El Hormiguero'."
+   ],
+   "por_que_importa": "Es un estreno destacado del cine español en plataformas.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "netflix",
+    "cine español",
+    "oriol paulo",
+    "mario casas",
+    "blanca suárez"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Estreno de ocio sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: fecha de estreno y reparto",
+     "url": "https://www.20minutos.es/cinemania/noticias/blanca-suarez-mario-casas-crecido-juntos-empezamos-juntos-seguimos-juntos-profesionalmente-nombre-otro_7071112_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Las Provincias: director y reparto",
+     "url": "https://www.lasprovincias.es/culturas/tv/llega-hoy-netflix-nuevo-rompecabezas-director-contratiempo-20261211115116-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "claqueta cine",
+   "aviso": null,
+   "id": "3920e7fb88",
+   "fecha": "2026-12-11T12:56:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Llega a Netflix el nuevo thriller de Mario Casas y Blanca Suárez",
+     "url": "https://www.abc.es/play/cine/noticias/llega-hoy-netflix-nueva-pelicula-mario-casas-20261211070000-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Blanca Suárez, 38 años, sobre Mario Casas (40): \"Hemos crecido juntos, empezamos juntos, seguimos juntos profesionalmente\"",
+     "url": "https://www.20minutos.es/cinemania/noticias/blanca-suarez-mario-casas-crecido-juntos-empezamos-juntos-seguimos-juntos-profesionalmente-nombre-otro_7071112_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Blanca Suárez y Mario Casas, un reencuentro cómplice siete años después de su ruptura",
+     "url": "https://www.diariodesevilla.es/gente/blanca-suarez-mario-casas-reencuentro_0_2008705899.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Llega hoy a Netflix: el 'thriller' del director de 'Contratiempo' protagonizado por Mario Casas, Blanca Suárez y Eduard Fernández",
+     "url": "https://www.lasprovincias.es/culturas/tv/llega-hoy-netflix-nuevo-rompecabezas-director-contratiempo-20261211115116-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Blanca Suárez, sobre su ex Mario Casas: \"Si hay salseo o no, ya no es cosa nuestra\"",
+     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-10/blanca-suarez-sobre-su-ex-mario-casas-si-hay-salseo-o-no-ya-no-es-cosa-nuestra-7503708/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La UE sube los impuestos mínimos al tabaco y grava por primera vez vapeadores y bolsas de nicotina",
+   "entradilla": "Los Veintisiete han acordado actualizar los tipos mínimos del impuesto al tabaco, por primera vez desde 2011, e incluir cigarrillos electrónicos, tabaco calentado y bolsitas de nicotina.",
+   "que_ha_pasado": [
+    "Es la primera actualización de los tipos al tabaco desde 2011, según La Vanguardia.",
+    "Se incluyen por primera vez los líquidos de cigarrillos electrónicos, el tabaco calentado, las bolsitas de nicotina y otros productos con nicotina.",
+    "El objetivo declarado es armonizar los tipos y contribuir a una generación libre de tabaco en 2040, según elDiario.es."
+   ],
+   "por_que_importa": "Encarecerá previsiblemente el tabaco y los vapeadores en los países con impuestos por debajo del nuevo mínimo, y es una medida de salud pública.",
+   "categoria": "economia",
+   "etiquetas": [
+    "unión europea",
+    "tabaco",
+    "vapeadores",
+    "impuestos",
+    "salud pública"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a millones de fumadores y usuarios de vapeadores en la UE.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Subir el precio del tabaco reduce el consumo, sobre todo entre jóvenes, y gravar los vapeadores cierra una vía de entrada a la nicotina. Es una medida de salud pública respaldada por la evidencia.",
+    "centro": "La armonización evita que unos países compitan con otros por precio. Falta conocer los tipos concretos y cuánto subirá el precio en España.",
+    "derecha": "Es otra subida de impuestos indirectos que pagan sobre todo rentas modestas y puede alimentar el contrabando. Cuestionan que Bruselas fije la fiscalidad de cada país."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Comparte el objetivo de salud pública pero es reacio a subidas fiscales y al riesgo de contrabando."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Apoya la armonización europea y la lucha contra el tabaquismo."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza nuevos impuestos y que la UE decida sobre la fiscalidad nacional."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoya gravar los productos de nicotina como medida de salud pública."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Apoya la prevención, pero advierte de que los impuestos indirectos pesan más en las rentas bajas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: acuerdo de los Veintisiete",
+     "url": "https://www.lavanguardia.com/vida/20261211/11705953/ue-acuerda-nuevos-impuestos-vapeadores-cigarrillos-electronicos.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: productos incluidos y objetivo 2040",
+     "url": "https://www.eldiario.es/economia/ue-sube-impuestos-minimos-tabaco-euopa-crea-nuevas-tasas-vapeadores_1_13729227.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "medida",
+    "titulo": "Nueva directiva europea de impuestos al tabaco y vapeadores",
+    "motivo": "Habrá que seguir su transposición en España y el efecto en precios."
+   },
+   "busqueda_imagen": "cigarrillo electrónico",
+   "aviso": "La prensa no detalla los nuevos tipos mínimos ni la fecha de aplicación.",
+   "id": "89793f9649",
+   "fecha": "2026-12-11T12:56:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La UE acuerda nuevos impuestos a los vapeadores y los cigarrillos electrónicos",
+     "url": "https://www.lavanguardia.com/vida/20261211/11705953/ue-acuerda-nuevos-impuestos-vapeadores-cigarrillos-electronicos.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La UE sube los impuestos mínimos del tabaco en toda Europa y crea nuevas tasas para los vapeadores",
+     "url": "https://www.eldiario.es/economia/ue-sube-impuestos-minimos-tabaco-euopa-crea-nuevas-tasas-vapeadores_1_13729227.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La UE subirá los impuestos mínimos al tabaco y gravará los cigarrillos electrónicos",
+     "url": "https://www.elcorreo.com/economia/ue-subira-impuestos-tabaco-gravara-cigarrillos-electronicos-20261211122455-ntrc.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un fallo de seguridad en los sistemas de visados de seis países deja expuestos pasaportes de líderes y famosos",
+   "entradilla": "Un investigador de seguridad accedió a solicitudes de visado en Nigeria, Etiopía, Ghana, Zambia, Fiyi y Sri Lanka y difundió imágenes de pasaportes para denunciar los fallos de esos sistemas.",
+   "que_ha_pasado": [
+    "El investigador es el analista Eaton Zveare, según The Objective.",
+    "Entre los afectados figuran Emmanuel Macron, Narendra Modi, Bill Gates, Tony Blair, Boris Johnson, los duques de Sussex y Angelina Jolie.",
+    "El objetivo declarado era denunciar las vulnerabilidades de los sistemas de visados."
+   ],
+   "por_que_importa": "Muestra que los datos de cualquier viajero que pida un visado electrónico pueden quedar expuestos si el sistema es inseguro.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "pasaportes",
+    "visados",
+    "brecha de datos",
+    "privacidad"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a usuarios de sistemas de visado de seis países.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: países y personas afectadas",
+     "url": "https://elpais.com/internacional/2026-12-11/una-brecha-digital-en-seis-paises-expone-los-pasaportes-de-lideres-mundiales-miembros-de-la-realeza-europea-y-empresarios-de-ee-uu.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: identidad del investigador",
+     "url": "https://theobjective.com/internacional/2026-12-11/experto-britanico-pasaportes-brecha-seguridad/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "pasaporte",
+   "aviso": null,
+   "id": "6beac3e2e3",
+   "fecha": "2026-12-11T12:56:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Una brecha digital en seis países expone los pasaportes de líderes mundiales, miembros de la realeza europea y empresarios de EE UU",
+     "url": "https://elpais.com/internacional/2026-12-11/una-brecha-digital-en-seis-paises-expone-los-pasaportes-de-lideres-mundiales-miembros-de-la-realeza-europea-y-empresarios-de-ee-uu.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Una brecha de seguridad en seis países filtra pasaportes de líderes y de la realeza, entre ellos Harry y Meghan",
+     "url": "https://www.20minutos.es/internacional/una-brecha-seguridad-seis-paises-filtra-los-pasaportes-lideres-mundiales-realeza-entre-ellos-harry-meghan_7072239_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Una brecha de seguridad expone los pasaportes de famosos y líderes mundiales",
+     "url": "https://theobjective.com/internacional/2026-12-11/experto-britanico-pasaportes-brecha-seguridad/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Argentina niega la entrada al diputado de IU y líder del PCE Enrique Santiago",
+   "entradilla": "Las autoridades argentinas impidieron a Enrique Santiago, secretario general del PCE, pasar el control migratorio de Buenos Aires y le obligaron a volver a España. Él lo califica de deportación por motivos políticos.",
+   "que_ha_pasado": [
+    "Santiago viajaba a un encuentro del Grupo de Puebla, según Heraldo y Diario de Sevilla.",
+    "Las autoridades alegaron una sospecha fundada de que era un falso turista, según La Vanguardia.",
+    "Santiago dice que no le dieron explicaciones y acusa al Gobierno de Milei de autoritarismo; IU habla de expulsión arbitraria.",
+    "La prensa no recoge una versión del Gobierno argentino más allá del motivo alegado en el control."
+   ],
+   "por_que_importa": "Afecta a un cargo político español y puede generar fricción diplomática entre España y Argentina.",
+   "categoria": "politica",
+   "etiquetas": [
+    "enrique santiago",
+    "argentina",
+    "milei",
+    "pce",
+    "izquierda unida",
+    "grupo de puebla"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a una persona y a las relaciones bilaterales, sin efectos amplios.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Impedir la entrada a un representante político por su ideología es un gesto autoritario. El Gobierno español debería pedir explicaciones.",
+    "centro": "Cada país controla sus fronteras, pero negar la entrada a un cargo electo exige motivos claros. Falta la versión oficial argentina más allá del 'falso turista'.",
+    "derecha": "Si viajaba a una reunión política con visado de turista, Argentina aplicó sus normas. Critican además la cercanía de IU y el Grupo de Puebla a regímenes como el venezolano."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "sin posición clara",
+     "argumento": "No consta una posición pública; previsiblemente respetará la soberanía argentina sin respaldar a Santiago."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Podría pedir explicaciones a Argentina por el trato a un diputado español, en un contexto de relaciones tensas con Milei."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Respalda al Gobierno de Milei y critica al Grupo de Puebla."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Considera la expulsión arbitraria y pide al Gobierno español una protesta formal."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Ve en la decisión un acto autoritario de Milei contra la izquierda."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: motivo alegado por las autoridades",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705719/enrique-santiago-denuncia-gobierno-milei-le-deportado-argentina.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: versión de Enrique Santiago",
+     "url": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "aeropuerto Ezeiza Buenos Aires",
+   "aviso": "La información procede sobre todo de la versión del afectado y de IU.",
+   "id": "a9afe64d7f",
+   "fecha": "2026-12-11T12:56:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Enrique Santiago denuncia que el Gobierno de Milei le ha deportado de Argentina",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705719/enrique-santiago-denuncia-gobierno-milei-le-deportado-argentina.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Enrique Santiago denuncia su \"deportación\" de Argentina por el Gobierno de Milei",
+     "url": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "IU acusa al Gobierno de Milei de expulsar de forma \"arbitraria\" de Argentina a Enrique Santiago",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/enrique-santiago-expulsado-argentina-iu-milei-2076256.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El gobierno de Argentina impide la entrada al diputado de IU Enrique Santiago cuando viajaba a un encuentro del Grupo de Puebla",
+     "url": "https://www.diariodesevilla.es/espana/gobierno-argentina-impide-entrada-diputado_0_2008713078.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
