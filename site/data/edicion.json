@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T06:56:23+00:00",
+ "actualizado": "2026-12-11T12:53:28+00:00",
  "noticias": [
   {
    "titular": "El Supremo confirma la absolución de Dani Alves por falta de prueba suficiente de agresión sexual",
@@ -5861,11 +5861,19 @@
      "mirada": "derecha",
      "titulo": "Supersubmarina volverá el 2 de marzo a los escenarios 10 años después de su accidente",
      "url": "https://theobjective.com/cultura/musica/2026-12-10/supersubmarina-concierto-accidente/"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Supersubmarina vuelve a escena diez años después de su grave accidente con nuevo disco, que presentará en el Movistar Arena",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/supersubmarina-vuelve-escena-diez-anos-despues-su-grave-accidente-con-nuevo-disco-que-presentara-movistar-arena-d-emadrid-2076265.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 3,
+    "centro": 4,
     "derecha": 4
    },
    "imagen": {
@@ -7510,11 +7518,19 @@
      "mirada": "derecha",
      "titulo": "Gadi Eisenkot es elegido primer ministro de Israel: ¿qué cambios se esperan tras la salida de Netanyahu?",
      "url": "https://www.eldebate.com/internacional/20261210/gadi-eisenkot-electo-primer-ministro-israel-cambios-esperan-salida-netanyahu_490521.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Benjamín Netanyahu deja de ser primer ministro de Israel tras la investidura de Gadi Eisenkot",
+     "url": "https://www.mundodeportivo.com/actualidad/20261211/1004261703/benjamin-netanyahu-deja-primer-ministro-israel-investidura-gadi-eisenkot-dct.html"
     }
    ],
    "cobertura": {
     "izquierda": 3,
-    "centro": 5,
+    "centro": 6,
     "derecha": 5
    },
    "imagen": {
@@ -8772,11 +8788,27 @@
      "mirada": "derecha",
      "titulo": "Muere Don McLean, cantante y compositor de 'American Pie'",
      "url": "https://www.libertaddigital.com/cultura/musica/2026-12-10/muere-don-mclean-cantante-y-compositor-de-american-pie-7504196/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Don McLean, el cantante y compositor de ‘American Pie’",
+     "url": "https://elpais.com/us/entretenimiento/2026-12-10/muere-don-mclean-el-cantante-y-compositor-de-american-pie.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Don McLean, autor y cantante del tema 'American Pie'",
+     "url": "https://www.diariodesevilla.es/ocio/muere-don-mclean-autor-cantante_0_2008712741.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
+    "izquierda": 2,
+    "centro": 4,
     "derecha": 7
    },
    "imagen": null,
@@ -9160,12 +9192,44 @@
      "mirada": "centro",
      "titulo": "El Museo de la Moda de Chile compra el \"vestido de la venganza\" de Diana: \"Es patrimonio mundial\"",
      "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/vestido-venganza-diana-museo-moda-chile-2076253.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Museo de la Moda de Chile compra el vestido de la venganza de Lady Di: «Es un gran privilegio»",
+     "url": "https://www.elcorreo.com/gente-estilo/museo-moda-chile-compra-vestido-venganza-lady-20261211092400-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Desvelan el comprador del millonario 'vestido de la venganza' de Lady Di",
+     "url": "https://www.20minutos.es/theluxonomist/subastas/desvelan-comprador-millonario-vestido-venganza-lady-di_7072141_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Se desvela quién es el nuevo dueño del \"vestido de la venganza\" de Lady Di",
+     "url": "https://www.larazon.es/gente/casa-real/desvela-quien-nuevo-dueno-vestido-venganza-lady_202612116b1bc90e086add055fe90bde.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El vestido de la venganza de Lady Di, su historia, su subasta y su viaje al fin del mundo",
+     "url": "https://www.diariodesevilla.es/gente/venganza-lady-di-historia_0_2008709670.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
-    "derecha": 0
+    "centro": 4,
+    "derecha": 2
    },
    "imagen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Mar%C3%ADa_Mirando_los_Peces%2C_Granja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -9246,12 +9310,44 @@
      "mirada": "derecha",
      "titulo": "Julieta, con seis meses, vuelve a respirar gracias al doble trasplante pulmonar del donante más joven del mundo",
      "url": "https://www.abc.es/sociedad/recien-nacida-julieta-vuelve-respirar-gracias-doble-20261211000000-nt.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Julieta, que ha recibido los pulmones más pequeños del mundo, ya respira por sí sola",
+     "url": "https://www.lavanguardia.com/vida/20261211/11705714/paz-trasplanta-exito-pulmones-mas-pequenos-mundo-bebe-seis-meses.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El trasplante bipulmonar con el receptor más joven del mundo, Julieta: \"A los seis meses llegaron sus pulmoncitos y a los 11 ya respira sola\"",
+     "url": "https://www.elmundo.es/salud/2026/12/11/6b1bc2c4e85ece00208b4576.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "\"Está respirando por ella misma\": Julieta, la bebé que vive gracias al trasplante de dos pulmones",
+     "url": "https://www.20minutos.es/salud/esta-respirando-por-ella-misma-julieta-bebe-que-vive-gracias-trasplante-dos-pulmones-diminutos-ocho-centimetros_7072082_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Hito en Madrid: La Paz trasplanta los dos pulmones más pequeños del mundo a Julieta, una bebé de seis meses",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-11/hito-en-madrid-la-paz-trasplanta-los-dos-pulmones-mas-pequenos-del-mundo-a-julieta-una-bebe-de-seis-meses-7504345/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 0,
-    "derecha": 1
+    "centro": 2,
+    "derecha": 3
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hospital_Universitario_La_Paz_%28Madrid%29_01.jpg/1280px-Hospital_Universitario_La_Paz_%28Madrid%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9405,12 +9501,44 @@
      "mirada": "centro",
      "titulo": "GTA 6 gana el GOTY 2026 en The Game Awards y da a Rockstar el premio que se le escapó con Red Dead Redemption 2",
      "url": "https://as.com/meristation/noticias/gta-6-gana-el-goty-2026-en-the-game-awards-y-da-a-rockstar-el-premio-que-se-le-escapo-con-red-dead-redemption-2-f202612-n/"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "‘GTA VI’ arrasa en los Game Awards, los Oscar de los videojuegos, y se alza como Juego del Año 2026",
+     "url": "https://elpais.com/cultura/2026-12-11/gta-vi-arrasa-en-los-game-awards-los-oscar-de-los-videojuegos-y-se-alza-como-juego-del-ano-2026.html"
+    },
+    {
+     "fuente": "xataka",
+     "nombre": "Xataka",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "6 momentos de los Game Awards 2026 que definen el futuro inmediato de los videojuegos",
+     "url": "https://www.xataka.com/videojuegos/6-momentos-game-awards-2026-que-definen-futuro-inmediato-videojuegos"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "'GTA VI' arrasa en los Oscar de los videojuegos: logra ocho premios, incluido el de Juego del Año",
+     "url": "https://www.20minutos.es/videojuegos/gta-vi-arrasa-los-game-awards-los-oscar-los-videojuegos-con-8-premios-incluido-juego-ano_7072060_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Las mejores imágenes de ‘The Game Awards’, marcados por el reinado absoluto de GTA VI",
+     "url": "https://theobjective.com/galerias/tecnologia/2026-12-11/mejores-imagenes-the-game-awards-gta-vi/"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 2
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mando_gigante.jpg/1280px-Mando_gigante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
