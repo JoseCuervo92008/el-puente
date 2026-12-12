@@ -1,927 +1,6 @@
 {
- "actualizado": "2026-12-12T06:53:27+00:00",
+ "actualizado": "2026-12-12T06:56:20+00:00",
  "noticias": [
-  {
-   "titular": "El presidente de Colombia denuncia un ataque con dron contra su helicóptero en Pasto: una mujer muerta",
-   "entradilla": "Abelardo de la Espriella afirma que un dron con explosivos que mató a una mujer e hirió a otra persona en Pasto iba dirigido contra el helicóptero en el que aterrizó. Ha ordenado militarizar la ciudad.",
-   "que_ha_pasado": [
-    "El presidente colombiano, Abelardo de la Espriella, denunció el miércoles 9 de diciembre un intento de atentado con un dron cargado de explosivos en Pasto.",
-    "Según su versión, el objetivo era el helicóptero en el que acababa de aterrizar. Una mujer murió y otra persona resultó herida; 20minutos la describe en estado crítico.",
-    "El presidente atribuyó el ataque, «al parecer», al Bloque Occidental Jacobo Arenas del Estado Mayor Central, la mayor disidencia de las FARC.",
-    "De la Espriella ordenó militarizar Pasto.",
-    "El secretario de Estado de EE. UU., Marco Rubio, condenó el «intento de atentado»."
-   ],
-   "por_que_importa": "Un ataque contra un jefe de Estado reabre el debate sobre la seguridad en Colombia y el poder de las disidencias armadas, y afecta a la relación con España por los lazos políticos y migratorios entre ambos países.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "colombia",
-    "abelardo de la espriella",
-    "farc",
-    "pasto",
-    "seguridad"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Hecho grave en un país con fuertes lazos con España, sin efectos directos sobre la vida de los ciudadanos españoles.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Condena sin matices la violencia, que se ha cobrado una víctima civil. Advierte de que la militarización de una ciudad no resuelve las causas del conflicto y pide que la respuesta respete los derechos de la población de Pasto.",
-    "centro": "Lo prioritario es esclarecer los hechos: por ahora la autoría y el objetivo del ataque se conocen por la versión del presidente. La investigación debe confirmar si el dron buscaba el helicóptero y quién lo lanzó.",
-    "derecha": "Ve el ataque como prueba de que las disidencias de las FARC siguen siendo una amenaza armada y respalda una respuesta firme del Estado. Valora el apoyo de Estados Unidos al Gobierno colombiano."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: el presidente denuncia el atentado y ordena militarizar Pasto",
-     "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: atribución del ataque al Estado Mayor Central según el presidente",
-     "url": "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "The Objective: condena de Marco Rubio",
-     "url": "https://theobjective.com/internacional/2026-12-10/rubio-atentado-presidente-colombia/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Pasto Nariño Colombia",
-   "aviso": "La autoría y el objetivo del ataque proceden de la versión del presidente colombiano y aún no están confirmados por una investigación.",
-   "id": "3f6a7d774c",
-   "fecha": "2026-12-10T06:55:14+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
-     "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El presidente colombiano denuncia haber sufrido un intento de atentado con dron en Pasto",
-     "url": "https://www.lavanguardia.com/internacional/20261209/11704460/presidente-colombiano-denuncia-haber-sufrido-intento-atentado-dron-pasto.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "De la Espriella denuncia un \"atentado\" en su contra: una mujer ha sido asesinada y otra persona está crítica",
-     "url": "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rubio condena el «intento de atentado» contra el presidente de Colombia y respalda a Trump",
-     "url": "https://theobjective.com/internacional/2026-12-10/rubio-atentado-presidente-colombia/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pasto_-_Nari%C3%B1o_21_de_junio_de_2026.jpg/1280px-Pasto_-_Nari%C3%B1o_21_de_junio_de_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Vlahebo",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Pasto_-_Nari%C3%B1o_21_de_junio_de_2026.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Marco Rubio advierte de que no respetar los acuerdos petroleros con EE. UU. sería «destructivo» para Venezuela",
-   "entradilla": "El secretario de Estado de EE. UU. defendió el 9 de diciembre los acuerdos energéticos pactados este año con Caracas y advirtió contra su revisión, que según 20minutos plantea María Corina Machado.",
-   "que_ha_pasado": [
-    "Marco Rubio afirmó que sería «muy destructivo» para Venezuela no respetar los acuerdos petroleros pactados con Estados Unidos.",
-    "Sostuvo que los contratos «resultan muy favorables» para el país y beneficiarán a los venezolanos.",
-    "20minutos sitúa la advertencia en respuesta a la intención de María Corina Machado de revisar esos acuerdos.",
-    "Rubio aseguró que ya se ven las «semillas» de la democracia en Venezuela."
-   ],
-   "por_que_importa": "Venezuela tiene una de las mayores reservas de petróleo del mundo y una gran comunidad en España; el futuro de esos contratos influye en su economía y en la transición política del país.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "venezuela",
-    "estados unidos",
-    "marco rubio",
-    "maría corina machado",
-    "petróleo"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta sobre todo a Venezuela y al mercado energético; efecto indirecto en España.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Ve en la advertencia una presión de Washington para blindar contratos que favorecen a sus empresas, y defiende que un Gobierno venezolano pueda revisar acuerdos sobre sus recursos naturales.",
-    "centro": "La seguridad jurídica de los contratos atrae inversión, pero también es legítimo revisarlos si se firmaron en condiciones dudosas. Falta conocer el contenido de los acuerdos para juzgar si son favorables.",
-    "derecha": "Considera que los acuerdos con EE. UU. ayudan a estabilizar Venezuela tras años de crisis y que romperlos ahuyentaría la inversión que necesita el país para recuperarse."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: declaraciones de Marco Rubio",
-     "url": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: contexto sobre la revisión de los acuerdos por Machado",
-     "url": "https://www.20minutos.es/internacional/marco-rubio-ve-sumamente-destructivo-para-venezuela-que-maria-corina-machado-revise-los-acuerdos-petroleros-con-eeuu_7071432_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Venezuela oil refinery",
-   "aviso": "El contenido concreto de los acuerdos petroleros no se detalla en las informaciones recibidas.",
-   "id": "ffd342b775",
-   "fecha": "2026-12-10T06:55:15+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Marco Rubio: “Sería muy destructivo para Venezuela” no respetar los acuerdos petroleros pactados con EE UU",
-     "url": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rubio ve \"sumamente destructivo\" para Venezuela que Machado revise los acuerdos petroleros",
-     "url": "https://www.20minutos.es/internacional/marco-rubio-ve-sumamente-destructivo-para-venezuela-que-maria-corina-machado-revise-los-acuerdos-petroleros-con-eeuu_7071432_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Marco Rubio cree que \"sería destructivo\" para Venezuela no respetar los acuerdos petroleros",
-     "url": "https://www.larazon.es/internacional/marco-rubio-cree-que-seria-destructivo-venezuela-respetar-acuerdos-petroleros_202612096b19bb29d5ef9f61f4bd7f5e.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Refiner%C3%ADa_El_Palito%2C_Carabobo%2C_Venezuela.JPG/1280px-Refiner%C3%ADa_El_Palito%2C_Carabobo%2C_Venezuela.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Marive Casimiro",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Refiner%C3%ADa_El_Palito,_Carabobo,_Venezuela.JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El CGPJ abre diligencias al juez Villegas por recoger firmas contra el regreso de Marlaska a la judicatura",
-   "entradilla": "El Promotor de la Acción Disciplinaria del Consejo General del Poder Judicial abrió el 9 de diciembre diligencias informativas al magistrado Jesús Villegas, que pidió que Fernando Grande-Marlaska no vuelva a la judicatura.",
-   "que_ha_pasado": [
-    "El Promotor de la Acción Disciplinaria del CGPJ ha abierto diligencias informativas, un paso previo que no supone sanción, al juez Jesús Villegas.",
-    "Villegas, magistrado de violencia sobre la mujer, publicó una carta abierta y recogió firmas para que el ministro del Interior en funciones, Fernando Grande-Marlaska, no regrese a la carrera judicial al dejar la política.",
-    "En la carta escribió que «la política mancha, no manche su toga» y que «una retirada a tiempo es una victoria».",
-    "elDiario.es recuerda que Villegas es tertuliano habitual en un programa de televisión y que el CGPJ ya le investigó por expresiones contra Pedro Sánchez."
-   ],
-   "por_que_importa": "Plantea dónde está el límite de la libertad de expresión de los jueces y cómo debe ser el regreso a la judicatura de los magistrados que pasan por la política.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "cgpj",
-    "jesús villegas",
-    "fernando grande-marlaska",
-    "puertas giratorias",
-    "independencia judicial"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a la imagen de la justicia y al debate sobre jueces en política, sin efectos directos en la ciudadanía.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Considera que un juez en activo que hace campaña pública contra un ministro compromete la apariencia de imparcialidad y que el CGPJ hace bien en investigarlo.",
-    "centro": "Hay dos debates distintos: si un juez puede expresarse así sin vulnerar su deber de neutralidad, y si conviene regular el regreso a la judicatura de quien ha sido ministro. Ambos merecen respuesta, y las diligencias aún no son una sanción.",
-    "derecha": "Ve la investigación como un intento de silenciar a un juez crítico y sostiene que el problema de fondo es la puerta giratoria entre política y judicatura que Villegas denuncia."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Ha defendido endurecer el paso de la política a la judicatura, pero también suele respaldar la actuación disciplinaria del CGPJ como órgano de gobierno de los jueces."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Probablemente respalde la investigación, al entender que un juez no debe hacer campaña contra un ministro del Gobierno."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Previsiblemente critique la investigación como una persecución a un juez por sus opiniones y apoye la petición contra el regreso de Marlaska."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Coherente con sus críticas a la politización de parte de la judicatura, probablemente vea justificada la apertura de diligencias."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Ha denunciado con frecuencia lo que llama activismo político de algunos jueces, por lo que probablemente apoye la investigación."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: apertura de diligencias por el CGPJ",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704062/cgpj-abre-diligencias-juez-pidio-marlaska-reingrese-carrera-judicial.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: detalle del Promotor de la Acción Disciplinaria",
-     "url": "https://www.eldiario.es/politica/judicial-abre-investigacion-juez-recoge-firmas-marlaska_1_13724369.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Libertad Digital: contenido de la carta abierta",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Consejo General del Poder Judicial",
-   "aviso": null,
-   "id": "587ddc3bb8",
-   "fecha": "2026-12-10T06:55:15+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El CGPJ abre diligencias contra el juez que pidió que Marlaska no reingrese en la carrera judicial",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704062/cgpj-abre-diligencias-juez-pidio-marlaska-reingrese-carrera-judicial.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Poder Judicial abre una investigación al juez que recoge firmas contra Marlaska",
-     "url": "https://www.eldiario.es/politica/judicial-abre-investigacion-juez-recoge-firmas-marlaska_1_13724369.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El CGPJ abre una investigación contra el juez Villegas por pedir a Marlaska que no vuelva a la carrera judicial",
-     "url": "https://www.libertaddigital.com/espana/2026-12-09/el-cgpj-abre-una-investigacion-contra-el-juez-villegas-por-pedir-a-marlaska-que-no-vuelva-a-la-carrera-judicial-7503407/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Madrid_-_Consejo_General_del_Poder_Judicial.jpg/1280px-Madrid_-_Consejo_General_del_Poder_Judicial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Zarateman",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Consejo_General_del_Poder_Judicial.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Bohemian FC de Dublín homenajea a los brigadistas irlandeses con una camiseta con los colores republicanos",
-   "entradilla": "El club de fútbol más antiguo de la liga irlandesa ha presentado su segunda equipación para 2027 con el lema «No pasarán» y destinará el 30 % de los beneficios a organizaciones de memoria histórica.",
-   "que_ha_pasado": [
-    "El Bohemian FC presentó el miércoles su camiseta de visitante para la temporada 2027, con los colores de la bandera de la Segunda República y el lema «No pasarán».",
-    "El homenaje recuerda a los voluntarios irlandeses de las Brigadas Internacionales, 90 años después de su llegada a España.",
-    "El club destinará el 30 % de los beneficios de la venta a organizaciones de memoria histórica.",
-    "Según La Vanguardia, entre los vinculados al club figura Michael O'Riordan, brigadista herido en la batalla del Ebro y autor de «Connolly Column».",
-    "El club es propiedad de sus socios."
-   ],
-   "por_que_importa": "Muestra cómo la Guerra Civil española sigue presente en la memoria de otros países y vuelve a poner sobre la mesa el debate sobre la memoria histórica.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "bohemian fc",
-    "brigadas internacionales",
-    "memoria histórica",
-    "guerra civil",
-    "irlanda"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Gesto simbólico sin efectos prácticos en España.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Lo celebra como un reconocimiento a quienes defendieron la democracia republicana frente al fascismo, y como ejemplo de que la memoria se mantiene viva fuera de España.",
-    "centro": "Es un homenaje legítimo a hechos históricos documentados; el valor de la memoria está en recordar a todas las víctimas y en no usarla como arma política actual.",
-    "derecha": "Respeta el homenaje a los combatientes, pero señala que la Segunda República y las Brigadas Internacionales tienen una historia compleja y que convertirlas en símbolo comercial simplifica el pasado."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: detalles de la camiseta y del destino de los beneficios",
-     "url": "https://www.eldiario.es/internacional/equipo-futbol-antiguo-irlanda-homenajea-brigadistas-lucharon-republica-espana-no-pasaran_1_13722820.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: vínculo del club con Michael O'Riordan",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261209/11704271/equipo-mas-antiguo-irlanda-grita-pasaran.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Dalymount Park Dublin",
-   "aviso": null,
-   "id": "3c16ff9880",
-   "fecha": "2026-12-10T06:55:16+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El equipo más antiguo de Irlanda grita: “¡No pasarán!”",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261209/11704271/equipo-mas-antiguo-irlanda-grita-pasaran.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El equipo de fútbol más antiguo de Irlanda homenajea a los brigadistas que lucharon por la República en España: \"No pasarán\"",
-     "url": "https://www.eldiario.es/internacional/equipo-futbol-antiguo-irlanda-homenajea-brigadistas-lucharon-republica-espana-no-pasaran_1_13722820.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Un club irlandés lanza una camiseta en homenaje a los brigadistas que lucharon por la República",
-     "url": "https://www.infolibre.es/politica/club-futbol-irlandes-lanza-camiseta-homenaje-brigadistas-lucharon-republica_1_2242226.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Bohemians-Football-Club-Dalymount-Park-Entrance-2012.JPG/1280px-Bohemians-Football-Club-Dalymount-Park-Entrance-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Bjørn Christian Tørrissen",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Bohemians-Football-Club-Dalymount-Park-Entrance-2012.JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Messi protagoniza el anuncio de lanzamiento de la nueva serie de Harry Potter en HBO Max",
-   "entradilla": "El futbolista argentino aparece en la campaña promocional de la serie, que se estrena el día de Navidad, vestido con los colores de Gryffindor.",
-   "que_ha_pasado": [
-    "Leo Messi recibe en el anuncio una carta de invitación a Hogwarts y aparece junto al actor que interpreta a Harry Potter, Dominic McLaughlin.",
-    "Según ¡Hola!, la serie se estrena el 25 de diciembre.",
-    "Los protagonistas contaron que J. K. Rowling les animó a disfrutar de la experiencia sin interferir en su trabajo.",
-    "Libertad Digital destaca que Messi no pronuncia ninguna palabra en inglés en el anuncio."
-   ],
-   "por_que_importa": "Es uno de los estrenos televisivos más esperados del año y une a dos fenómenos de masas, el fútbol y la saga de Harry Potter.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "leo messi",
-    "harry potter",
-    "hbo max",
-    "series"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Noticia de entretenimiento sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: campaña de lanzamiento",
-     "url": "https://www.lavanguardia.com/television/20261209/11704192/messi-protagoniza-campana-lanzamiento-nueva-serie-harry-potter-hbo-max.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "¡Hola!: fecha de estreno",
-     "url": "https://www.hola.com/us/celebrities/20261209939973/leo-messi-quidditch-harry-potter-series-promo-hbo/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Harry Potter Warner Bros Studio",
-   "aviso": null,
-   "id": "d5ed56d025",
-   "fecha": "2026-12-10T06:55:17+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Messi protagoniza la campaña de lanzamiento de la nueva serie de Harry Potter de HBO Max",
-     "url": "https://www.lavanguardia.com/television/20261209/11704192/messi-protagoniza-campana-lanzamiento-nueva-serie-harry-potter-hbo-max.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Los nuevos protagonistas de 'Harry Potter' desvelan el consejo que les dio J.K. Rowling antes del estreno en HBO Max",
-     "url": "https://www.larazon.es/television/programas/protagonistas-harry-potter-consejo-rowling-estreno-hbo_202612096b19c2891a01822aa0ba2080.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Harry Potter en HBO: todo lo que cambiará la serie de las películas",
-     "url": "https://www.lasprovincias.es/culturas/tv/harry-potter-hbo-max-cambiara-serie-peliculas-20261208003640-nt.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El nuevo anuncio de Messi con Harry Potter en el que no dice ni \"yes\"",
-     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-09/el-nuevo-anuncio-de-messi-con-harry-potter-en-el-que-no-dice-ni-yes-7503528/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Leo Messi suits up for Quidditch in Harry Potter series promo",
-     "url": "https://www.hola.com/us/celebrities/20261209939973/leo-messi-quidditch-harry-potter-series-promo-hbo/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 3
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Entrance_to_the_Making_of_Harry_Potter_studio_tour.jpg/1280px-Entrance_to_the_Making_of_Harry_Potter_studio_tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Making_of_Harry_Potter_studio_tour.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Lamine Yamal acude al Spotify Camp Nou con un bolso Hermès que la prensa valora en unos 38.000 euros",
-   "entradilla": "El jugador del FC Barcelona llamó la atención por su estilismo en rosa, que según La Vanguardia incluía un bolso Hermès y un reloj Cartier de alto precio.",
-   "que_ha_pasado": [
-    "Lamine Yamal apareció en el Spotify Camp Nou con un conjunto de color rosa.",
-    "La Vanguardia cifra el bolso Hermès en 38.000 euros; El Correo habla de más de 35.000 euros.",
-    "El Debate informa de otra aparición con un bolso de Chanel de unos 8.000 euros."
-   ],
-   "por_que_importa": "Tiene interés para los seguidores de la moda y del futbolista; no tiene efectos prácticos.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "lamine yamal",
-    "fc barcelona",
-    "moda"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Noticia de moda sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: estilismo y precios",
-     "url": "https://www.lavanguardia.com/gente/20261209/11704034/lujoso-look-pantera-rosa-lamine-yamal-bolso-hermes-38-000-euros-reloj-cartier-18-0000.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo: estilismo en rosa",
-     "url": "https://www.elcorreo.com/gente-estilo/lamine-yamal-sorprende-outfit-rosa-incluye-bolso-20261209091642-nt.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Camp Nou Barcelona",
-   "aviso": "Los precios son estimaciones de la prensa y difieren entre medios.",
-   "id": "2a41a4b88b",
-   "fecha": "2026-12-10T06:55:18+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El lujoso look “Pantera Rosa” de Lamine Yamal: bolso Hermès de 38.000 euros y reloj Cartier de casi 18.0000",
-     "url": "https://www.lavanguardia.com/gente/20261209/11704034/lujoso-look-pantera-rosa-lamine-yamal-bolso-hermes-38-000-euros-reloj-cartier-18-0000.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Lamine Yamal sorprende con su 'outfit' rosa que incluye un bolso de más de 35.000 euros",
-     "url": "https://www.elcorreo.com/gente-estilo/lamine-yamal-sorprende-outfit-rosa-incluye-bolso-20261209091642-nt.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El último atrevimiento de Lamine Yamal: un bolso negro de mujer de Chanel de 8.000 euros",
-     "url": "https://www.eldebate.com/estilo-vida/moda/20261210/ultimo-atrevimiento-lamine-yamal-bolso-negro-mujer-chanel-8000-euros_489986.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/1280px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Paolo Costa Baldi",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La revista Time elige a Bad Bunny como icono del año 2026",
-   "entradilla": "El cantante puertorriqueño recibe el reconocimiento de la revista estadounidense tras ganar el primer Grammy a Álbum del Año para un disco en español y actuar en la Super Bowl.",
-   "que_ha_pasado": [
-    "Time ha elegido a Bad Bunny como icono del año 2026.",
-    "La revista destaca su Grammy a Álbum del Año, el primero para un trabajo en español, por «Debí tirar más fotos».",
-    "También menciona su actuación en el descanso de la Super Bowl.",
-    "El Correo recoge una frase del artista en la entrevista: «El mundo se ríe de la Casa Blanca»."
-   ],
-   "por_que_importa": "Confirma el peso de la música en español en la industria mundial.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "bad bunny",
-    "time",
-    "música",
-    "grammy"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Reconocimiento cultural sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: elección como icono del año",
-     "url": "https://www.abc.es/cultura/musica/bad-bunny-elegido-icono-ano-revista-time-20261209180938-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo: declaraciones del artista",
-     "url": "https://www.elcorreo.com/gente-estilo/bad-bunny-persona-ano-2026-time-mundo-20261209172907-nt.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Bad Bunny concert",
-   "aviso": "El Correo lo describe como «Persona del Año»; ABC y Diario de Sevilla hablan de «icono del año».",
-   "id": "9dd14c71f0",
-   "fecha": "2026-12-10T06:55:18+00:00",
-   "fuentes": [
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Bad Bunny, elegido 'icono del año' por la revista 'Time'",
-     "url": "https://www.abc.es/cultura/musica/bad-bunny-elegido-icono-ano-revista-time-20261209180938-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Bad Bunny, Persona del Año 2026 de 'Time': «El mundo se ríe de la Casa Blanca»",
-     "url": "https://www.elcorreo.com/gente-estilo/bad-bunny-persona-ano-2026-time-mundo-20261209172907-nt.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La revista 'Time' encumbra a Bad Bunny, icono del año 2026 por su relevancia musical",
-     "url": "https://www.diariodesevilla.es/gente/revista-time-encumbra-bad-bunny_0_2008693879.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bad_Bunny_Performs.jpg/1280px-Bad_Bunny_Performs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Comecoquito",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "origen": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_Performs.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La revista ¡Hola! publica fotos de Lara Álvarez con el meteorólogo de laSexta Francisco Cacho",
-   "entradilla": "La presentadora asturiana aparece junto al hombre del tiempo de laSexta por el centro de Madrid, en unas imágenes publicadas en exclusiva por ¡Hola!.",
-   "que_ha_pasado": [
-    "¡Hola! publicó el miércoles imágenes de Lara Álvarez y Francisco Cacho paseando de la mano por Madrid.",
-    "Según La Vanguardia, llevan más de un mes haciendo planes juntos.",
-    "Álvarez rompió a principios de año su relación con Pedro «Perico» Durán."
-   ],
-   "por_que_importa": "Interesa a los seguidores de la prensa del corazón; no tiene efectos prácticos.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "lara álvarez",
-    "francisco cacho",
-    "lasexta"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Noticia de la vida privada de personas conocidas sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: información sobre la pareja",
-     "url": "https://www.lavanguardia.com/gente/20261209/11703678/lara-alvarez-francisco-cacho-meteorologo-sexta-nueva-pareja-inesperada-mano-abrazados-centro-madrid.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: exclusiva de ¡Hola!",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Madrid Gran Vía",
-   "aviso": "Información basada en una exclusiva de revista; los protagonistas no han hecho declaraciones según el material recibido.",
-   "id": "b12329e0f9",
-   "fecha": "2026-12-10T06:55:18+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lara Álvarez y Francisco Cacho, meteorólogo de La Sexta, nueva pareja inesperada: de la mano y abrazados por el centro de Madrid",
-     "url": "https://www.lavanguardia.com/gente/20261209/11703678/lara-alvarez-francisco-cacho-meteorologo-sexta-nueva-pareja-inesperada-mano-abrazados-centro-madrid.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lara Álvarez y el meteorólogo Francisco Cacho, la nueva pareja sorpresa",
-     "url": "https://www.diariodesevilla.es/gente/lara-alvarez-meteorologo-francisco-cacho_0_2008692251.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lara Álvarez sale con Francisco Cacho, el hombre del tiempo de La Sexta",
-     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-09/lara-alvarez-sale-con-francisco-cacho-el-hombre-del-tiempo-de-la-sexta-7503186/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Madrid_-_Edificio_Grassy_%28Gran_V%C3%ADa_1%29_-_north_facade_-_relief_over_entrance.jpg/1280px-Madrid_-_Edificio_Grassy_%28Gran_V%C3%ADa_1%29_-_north_facade_-_relief_over_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Tomascastelazo",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Edificio_Grassy_(Gran_V%C3%ADa_1)_-_north_facade_-_relief_over_entrance.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Real Madrid de Mourinho gana al Arsenal en el Emirates en la Liga de Campeones",
-   "entradilla": "José Mourinho celebró la victoria en Londres en su partido número 200 como entrenador del Real Madrid y apuntó, sin concretar, a factores externos en LaLiga.",
-   "que_ha_pasado": [
-    "El Real Madrid ganó al Arsenal el miércoles en el Emirates Stadium, en la Liga de Campeones.",
-    "Mourinho habló de un «partido extraordinario» y recordó que era su partido 200 con el club.",
-    "Sobre la liga española dijo: «Vosotros sabéis por qué no lo hacemos tan bien en LaLiga», sin dar más detalles."
-   ],
-   "por_que_importa": "Refuerza al Real Madrid en la competición europea; interesa a los aficionados al fútbol.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "josé mourinho",
-    "arsenal",
-    "liga de campeones"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: declaraciones de Mourinho",
-     "url": "https://as.com/futbol/champions/mourinho-por-primera-vez-no-jugamos-playoff-f202612-n/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: rueda de prensa",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261238/mourinho-vosotros-sabeis-no-laliga.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Emirates Stadium London",
-   "aviso": "El material recibido no incluye el marcador final.",
-   "id": "4259d3f3f5",
-   "fecha": "2026-12-10T06:55:19+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Mourinho: “Si en España no hacemos mejor las cosas, sabéis por qué...”",
-     "url": "https://as.com/futbol/champions/mourinho-por-primera-vez-no-jugamos-playoff-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Mourinho: \" Vosotros sabéis por qué no lo hacemos tan bien en LaLiga\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261238/mourinho-vosotros-sabeis-no-laliga.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Emirates_Stadium_-_East_stand_Club_Level.jpg/1280px-Emirates_Stadium_-_East_stand_Club_Level.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Ed g2s",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_-_East_stand_Club_Level.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Borja Sainz marca en el minuto 89 y el Oporto gana 1-2 al Liverpool en Anfield",
-   "entradilla": "El delantero español dio al Oporto su primera victoria en Inglaterra en la Liga de Campeones, después de que Wirtz adelantara al Liverpool de Andoni Iraola.",
-   "que_ha_pasado": [
-    "El Liverpool se adelantó con un gol de Florian Wirtz.",
-    "El Oporto, entrenado por Francesco Farioli, remontó y Borja Sainz marcó el 1-2 en el minuto 89.",
-    "Es la primera victoria del Oporto en Inglaterra, según AS.",
-    "El resultado acerca al Oporto a la siguiente fase."
-   ],
-   "por_que_importa": "Interesa a los aficionados al fútbol y destaca a un jugador español en la máxima competición europea.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "borja sainz",
-    "oporto",
-    "liverpool",
-    "andoni iraola",
-    "liga de campeones"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: crónica del partido",
-     "url": "https://www.mundodeportivo.com/futbol/champions-league/20261209/1004261210/borja-sainz-asalta-anfield-89.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: crónica del partido",
-     "url": "https://as.com/futbol/champions/borja-sainz-da-la-campanada-en-anfield-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Anfield stadium Liverpool",
-   "aviso": null,
-   "id": "16230b4007",
-   "fecha": "2026-12-10T06:55:19+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Borja Sainz da la campanada en Anfield",
-     "url": "https://as.com/futbol/champions/borja-sainz-da-la-campanada-en-anfield-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "1-2: Borja Sainz asalta Anfield en el 89'",
-     "url": "https://www.mundodeportivo.com/futbol/champions-league/20261209/1004261210/borja-sainz-asalta-anfield-89.html"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Borja Sainz incendia Anfield",
-     "url": "https://www.marca.com/futbol/champions-league/cronica/2026/12/09/borja-sainz-incendia-anfield-le-cambia-paso-liverpool.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Paisley_Gateway%2C_Anfield.jpg/1280px-Paisley_Gateway%2C_Anfield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Rodhullandemu",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Paisley_Gateway,_Anfield.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Un juez acepta sellar parte de las objeciones de Paris Jackson al gasto de la herencia de Michael Jackson",
-   "entradilla": "La hija de Michael Jackson sufre un revés en su disputa con los gestores de la herencia de su padre, tras haber logrado antes una victoria legal de un millón de dólares.",
-   "que_ha_pasado": [
-    "Un juez aceptó mantener en secreto parte de las objeciones de Paris Jackson al gasto de la herencia de Michael Jackson.",
-    "Paris Jackson había obtenido recientemente una victoria legal de un millón de dólares en el mismo litigio.",
-    "La disputa enfrenta a la heredera con los gestores del patrimonio del cantante."
-   ],
-   "por_que_importa": "Afecta solo a las partes del litigio; interesa a los seguidores de la familia Jackson.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "paris jackson",
-    "michael jackson",
-    "herencia"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Litigio privado sin efectos prácticos para el público.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "¡Hola! (edición EE. UU.): información sobre el litigio",
-     "url": "https://www.hola.com/us/celebrities/20261209940008/paris-jackson-legal-setback-michael-jackson-estate/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Michael Jackson star Hollywood",
-   "aviso": "Información de una sola fuente.",
-   "id": "015d321324",
-   "fecha": "2026-12-10T06:55:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Paris Jackson suffers setback in fight over Michael Jackson's estate after recent $1 million legal win",
-     "url": "https://www.hola.com/us/celebrities/20261209940008/paris-jackson-legal-setback-michael-jackson-estate/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Santi Mina ingresa en la prisión de Pereiro de Aguiar para cumplir cuatro años por abuso sexual",
    "entradilla": "El exfutbolista del Celta y del Valencia entró este miércoles en el centro penitenciario ourensano tras confirmar el Tribunal Supremo su condena por un abuso sexual cometido en Mojácar (Almería) en 2017.",
@@ -9483,6 +8562,987 @@
    "cobertura": {
     "izquierda": 0,
     "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Inés Fernández-Ordóñez, primera mujer elegida para dirigir la RAE en sus 313 años de historia",
+   "entradilla": "La filóloga y académica Inés Fernández-Ordóñez fue elegida el jueves directora de la Real Academia Española, en sustitución de Santiago Muñoz Machado. Tomará posesión el 14 de enero.",
+   "que_ha_pasado": [
+    "Es la primera mujer al frente de la RAE en más de tres siglos; ella atribuye su elección más a su trayectoria profesional que a su condición de mujer, según Heraldo de Aragón.",
+    "Su prioridad es reunirse con el próximo Gobierno para asegurar la financiación pública de la Academia, según El País y La Vanguardia.",
+    "Se muestra abierta al uso de inteligencia artificial en la institución y promete mantener la línea panhispánica, según El País.",
+    "Ha defendido que la Academia «no es una gran empresa», sino «una gran institución cultural», según Europa Press."
+   ],
+   "por_que_importa": "La RAE fija la norma del español y depende en parte de una subvención estatal cuya continuidad la nueva directora quiere asegurar con el próximo Gobierno.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "rae",
+    "inés fernández-ordóñez",
+    "lengua española",
+    "financiación pública"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Relevo simbólico en una institución cultural de referencia, sin efectos prácticos inmediatos para los ciudadanos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: entrevista con sus prioridades y fecha de toma de posesión",
+     "url": "https://elpais.com/cultura/2026-12-11/ines-fernandez-ordonez-directora-de-la-rae-hay-que-averiguar-si-el-proximo-gobierno-sigue-considerando-a-la-rae-una-cuestion-de-estado.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: petición de mantener la subvención",
+     "url": "https://www.lavanguardia.com/cultura/20261212/11706374/ines-fernandez-ordonez-espero-nuevo-gobierno-mantenga-subvencion-rae.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: declaraciones sobre el modelo de institución",
+     "url": "https://www.europapress.es/cultura/exposiciones-00131/noticia-ines-fernandez-ordonez-directora-rae-academia-no-gran-empresa-gran-institucion-cultural-20261211175924.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Real Academia Española sede",
+   "aviso": null,
+   "id": "c9634b54b5",
+   "fecha": "2026-12-12T06:56:16+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Inés Fernández-Ordóñez, directora de la RAE: \"La Academia no es una gran empresa, es una gran institución cultural\"",
+     "url": "https://www.europapress.es/cultura/exposiciones-00131/noticia-ines-fernandez-ordonez-directora-rae-academia-no-gran-empresa-gran-institucion-cultural-20261211175924.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Inés Fernández-Ordóñez, directora de la RAE: “Hay que averiguar si el próximo Gobierno sigue considerando a la RAE una cuestión de Estado”",
+     "url": "https://elpais.com/cultura/2026-12-11/ines-fernandez-ordonez-directora-de-la-rae-hay-que-averiguar-si-el-proximo-gobierno-sigue-considerando-a-la-rae-una-cuestion-de-estado.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Inés Fernández-Ordóñez: “Espero que el nuevo gobierno mantenga la subvención a la RAE”",
+     "url": "https://www.lavanguardia.com/cultura/20261212/11706374/ines-fernandez-ordonez-espero-nuevo-gobierno-mantenga-subvencion-rae.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "«La RAE no es una gran empresa»",
+     "url": "https://www.elcorreo.com/culturas/rae-gran-empresa-20261211165841-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Inés Fernández-Ordóñez, directora de la RAE: \"La Academia no es una empresa, es una gran institución cultural\"",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/ines-fernandez-ordonez-directora-rae-academia-no-es-una-gran-empresa-es-una-gran-institucion-cultural-2076492.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Inés Fernández-Ordóñez, la primera directora de la RAE: \"Mis acciones se examinarán con una lupa más potente\"",
+     "url": "https://www.elespanol.com/el-cultural/letras/20261211/ines-fernandez-ordonez-primera-directora-rae-acciones-examinaran-lupa-potente/1003744491635_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg/1280px-Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Dos muertos, entre ellos el atacante, en un tiroteo contra una mezquita de Milwaukee (EE UU)",
+   "entradilla": "Un joven de 19 años mató a una persona e hirió a otra a las puertas de un centro islámico de Milwaukee antes de ser abatido. La policía cree que el ataque iba dirigido contra la comunidad musulmana.",
+   "que_ha_pasado": [
+    "El atacante, de 19 años y vestido con ropa militar, disparó a las puertas de la mezquita; murieron él y una de sus víctimas, y otra persona resultó herida, según La Vanguardia.",
+    "La policía halló simbología nazi vinculada al autor, que llevaba una esvástica, según El País y La Razón.",
+    "Lo abatió una persona armada que estaba en la zona según la policía citada por El País; El Español, con medios locales, habla de un guardia del templo.",
+    "Las primeras informaciones hablaban de dos personas en estado crítico y un herido grave, según 20minutos; el balance posterior es de dos muertos."
+   ],
+   "por_que_importa": "Es un ataque con motivación de odio contra una minoría religiosa y reabre en EE UU el debate sobre armas y extremismo; El Español recuerda un ataque anterior contra una mezquita de San Diego.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "milwaukee",
+    "estados unidos",
+    "tiroteo",
+    "islamofobia",
+    "extremismo"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Suceso grave en el extranjero con efecto en la seguridad de comunidades religiosas, sin consecuencias directas en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Es terrorismo de extrema derecha contra musulmanes y debe nombrarse así. El acceso fácil a armas en EE UU convierte el odio en muertes.",
+    "centro": "La policía ya apunta a un ataque dirigido contra musulmanes; falta conocer cómo se radicalizó el autor y cómo obtuvo el arma. Los detalles iniciales cambiaron, así que conviene esperar al informe oficial.",
+    "derecha": "Es un crimen de odio que merece condena sin matices. La intervención de una persona armada evitó más víctimas, lo que alimenta el argumento de la defensa armada."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: esvástica y versión policial",
+     "url": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: edad del atacante y balance",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706711/dos-muertos-tiroteo-mezquita-milwaukee-incluido-atacante.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: versión del guardia del templo",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261211/muerto-persona-herida-tiroteo-dentro-centro-islamico-milwaukee/1003744492043_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Milwaukee Wisconsin skyline",
+   "aviso": "Los medios difieren en detalles: si el tiroteo fue dentro o a las puertas del centro y quién abatió al atacante. Balance aún provisional.",
+   "id": "19ac059d9d",
+   "fecha": "2026-12-12T06:56:16+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un tiroteo en una mezquita en Milwaukee deja dos muertos, incluido el tirador, que llevaba una esvástica",
+     "url": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dos muertos en un tiroteo en una mezquita de Milwaukee, incluido el atacante",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706711/dos-muertos-tiroteo-mezquita-milwaukee-incluido-atacante.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dos muertos, incluido el atacante, en un tiroteo cerca de un centro islámico de Milwaukee",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/12/tiroteo-centro-islamico-milwaukee-estados-unidos-muertos-2076566.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Registrado un tiroteo cerca de un centro islámico de Milwaukee",
+     "url": "https://www.20minutos.es/internacional/registrado-un-tiroteo-con-multiples-victimas-cerca-un-centro-islamico-milwaukee_7072525_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos dos muertos y una persona herida en un tiroteo dentro de un centro islámico de Milwaukee (EEUU)",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261211/muerto-persona-herida-tiroteo-dentro-centro-islamico-milwaukee/1003744492043_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos dos muertos, incluyendo al presunto tirador, en un tiroteo en una mezquita de Milwaukee",
+     "url": "https://www.larazon.es/internacional/tiroteo-centro-islamico-milwaukee-estados-unidos-deja-varios-heridos_202612116b1c607ad217125ea39b9d40.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Milwaukee_Wisconsin_0049.jpg/1280px-Milwaukee_Wisconsin_0049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Dori",
+    "licencia": "CC BY-SA 3.0 us",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Milwaukee_Wisconsin_0049.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "España jugará contra Australia, Argentina y Malaui en la primera fase del Mundial femenino de Brasil 2027",
+   "entradilla": "El sorteo celebrado el viernes en Río de Janeiro encuadró a la selección española, vigente campeona del mundo, con Australia, Argentina y Malaui.",
+   "que_ha_pasado": [
+    "El torneo se disputará en Brasil del 24 de junio al 25 de julio de 2027, según La Razón y Mundo Deportivo.",
+    "El sorteo tuvo lugar en el Museo de Arte Moderno de Río de Janeiro, según Mundo Deportivo.",
+    "España, entrenada por Sonia Bermúdez, es número uno del ranking FIFA y ganó el Mundial de 2023, según El País y Mundo Deportivo.",
+    "Si acaba primera de grupo, no se cruzaría con Inglaterra ni EE UU, también primeras, hasta la final, según El País."
+   ],
+   "por_que_importa": "Define el camino de la selección en su intento de revalidar el título mundial.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "selección española femenina",
+    "mundial 2027",
+    "fútbol femenino",
+    "sonia bermúdez"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Interés deportivo sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: grupo y posibles cruces",
+     "url": "https://elpais.com/deportes/futbol/2026-12-11/espana-comenzara-en-brasil-2027-la-defensa-de-su-titulo-mundial-ante-australia-argentina-y-malawi.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: fechas y lugar del sorteo",
+     "url": "https://www.mundodeportivo.com/futbol/femenino/seleccion-espanola/20261211/1004261893/espana-conoce-rivales-mundial-brasil-2027.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Maracanã stadium Rio",
+   "aviso": null,
+   "id": "924c29a65b",
+   "fecha": "2026-12-12T06:56:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "España comenzará en Brasil 2027 la defensa de su título mundial ante Australia, Argentina y Malawi",
+     "url": "https://elpais.com/deportes/futbol/2026-12-11/espana-comenzara-en-brasil-2027-la-defensa-de-su-titulo-mundial-ante-australia-argentina-y-malawi.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "España ya conoce a sus rivales para la defensa del trono en el Mundial 2027",
+     "url": "https://www.20minutos.es/deportes/futbol/sorteo-mundial-femenino-futbol-brasil-2027-directo-ultima-hora-los-rivales-espana_7072334_6.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Australia, Malawi y Argentina, los rivales de España en el Mundial femenino camino de revalidar la corona",
+     "url": "https://www.elespanol.com/deportes/futbol/20261211/australia-malawi-argentina-rivales-espana-mundial-femenino-camino-revalidar-corona/1003744491712_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Australia, Argentina y Malaui, rivales de España en la primera fase del Mundial femenino",
+     "url": "https://www.larazon.es/deportes/futbol/australia-argentina-malaui-rivales-espana-primera-fase-mundial-femenino_202612116b1c4028d217125ea39b8b7b.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "España ya conoce sus rivales en el Mundial Femenino de Brasil 2027: así quedan todos los grupos",
+     "url": "https://www.mundodeportivo.com/futbol/femenino/seleccion-espanola/20261211/1004261893/espana-conoce-rivales-mundial-brasil-2027.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rio_de_Janeiro_Maracan%C3%A3_Stadium_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Валерий Дед",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_Maracan%C3%A3_Stadium_5.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Senado de EE UU aprueba fondos provisionales hasta el 19 de marzo y evita un cierre parcial del Gobierno",
+   "entradilla": "El Senado estadounidense ha aprobado el mismo plan de financiación temporal que la Cámara de Representantes había aprobado días antes.",
+   "que_ha_pasado": [
+    "La ley es una prórroga presupuestaria de corto plazo, según El País y La Vanguardia.",
+    "Mantiene la financiación de la mayoría de agencias federales hasta el 19 de marzo, según La Vanguardia.",
+    "Se aprobó a última hora, lo que evita un nuevo cierre de la Administración, según La Vanguardia y El Debate."
+   ],
+   "por_que_importa": "Garantiza el funcionamiento de los servicios federales y el pago a sus empleados durante tres meses, pero aplaza el acuerdo presupuestario de fondo.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "estados unidos",
+    "senado",
+    "presupuestos",
+    "cierre del gobierno"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a la Administración estadounidense; en España su efecto es indirecto.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Evitar el cierre protege a funcionarios y a quienes dependen de servicios públicos. Gobernar a base de prórrogas, sin embargo, impide planificar.",
+    "centro": "Es un alivio temporal: el problema de fondo vuelve en marzo. Lo útil sería saber qué partidas quedan fuera y qué pacto hay para el presupuesto completo.",
+    "derecha": "Las prórrogas evitan el caos, pero perpetúan el gasto sin revisarlo. El debate pendiente es cómo contener el déficit federal."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: aprobación en el Senado del plan de la Cámara",
+     "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: plazo hasta el 19 de marzo",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706703/senado-ee-uu-aprueba-prorroga-presupuestaria-evita-ultima-hora-cierre-gobierno.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "United States Capitol",
+   "aviso": null,
+   "id": "e620d07ac0",
+   "fecha": "2026-12-12T06:56:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
+     "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Senado aprueba una prórroga presupuestaria y evita a última hora el cierre de Gobierno",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706703/senado-ee-uu-aprueba-prorroga-presupuestaria-evita-ultima-hora-cierre-gobierno.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Senado de EE.UU. evita un nuevo cierre del Gobierno con un acuerdo presupuestario",
+     "url": "https://www.eldebate.com/internacional/20261212/senado-eeuu-evita-nuevo-cierre-gobierno-acuerdo-presupuestario_490955.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Martin Falbisoner",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La revista Time nombra a Dario Amodei, consejero delegado de Anthropic, persona del año 2026",
+   "entradilla": "Time ha elegido persona del año a Dario Amodei, consejero delegado de Anthropic, la empresa de inteligencia artificial que creó Claude, menos de un mes después de su salida a Bolsa.",
+   "que_ha_pasado": [
+    "Amodei es físico de formación; El País señala que Anthropic protagonizó la mayor salida a Bolsa de la historia.",
+    "El País sostiene que la empresa ha adelantado a Google y OpenAI en la carrera de la inteligencia artificial.",
+    "Newtral desmiente una portada viral que atribuía el título a un hombre enfrentado al ICE: está hecha con inteligencia artificial."
+   ],
+   "por_que_importa": "La elección refleja el peso que ha ganado la inteligencia artificial en la economía y la política; el bulo de la portada falsa muestra también su capacidad para desinformar.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "inteligencia artificial",
+    "anthropic",
+    "dario amodei",
+    "time",
+    "desinformación"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Reconocimiento simbólico; refleja una tendencia relevante pero no cambia nada por sí mismo.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "El reconocimiento confirma el poder que concentran unas pocas empresas tecnológicas. Urge regular la IA y repartir sus beneficios antes de que decida por todos.",
+    "centro": "La IA ya es un actor económico de primer orden; la cuestión es cómo combinar innovación y control. El bulo de la portada recuerda que verificar es parte del problema.",
+    "derecha": "Es el éxito de la iniciativa privada y del capital riesgo. Europa debería tomar nota y evitar que el exceso de regulación la deje fuera de la carrera."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: elección y contexto empresarial",
+     "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Newtral: verificación de la portada falsa",
+     "url": "https://www.newtral.es/time-persona-ano-2026/20261211/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: salida a Bolsa",
+     "url": "https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/time-elige-dario-amodei-consejero-delegado-anthropic-persona-ano-2026-menos-mes-despues-salida-bolsa-empresa-creadora-claude_202612126b1c92b9a2718e0ca32002ac.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Time magazine logo",
+   "aviso": "El Puente se redacta de forma automática con Claude, un modelo de Anthropic, la empresa de la que trata esta noticia. La afirmación de que adelanta a Google y OpenAI es una valoración de El País.",
+   "id": "e8f381c651",
+   "fecha": "2026-12-12T06:56:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+     "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html"
+    },
+    {
+     "fuente": "newtral",
+     "nombre": "Newtral",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La revista ‘Time’ no ha elegido como persona del año 2026 a un hombre que se enfrenta al ICE",
+     "url": "https://www.newtral.es/time-persona-ano-2026/20261211/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Time elige a Dario Amodei, consejero delegado de Anthropic, Persona del Año 2026, menos de un mes después de la salida a bolsa de la empresa creadora de Claude",
+     "url": "https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/time-elige-dario-amodei-consejero-delegado-anthropic-persona-ano-2026-menos-mes-despues-salida-bolsa-empresa-creadora-claude_202612126b1c92b9a2718e0ca32002ac.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Time_Trend_Magazine%2C_International_Magazine.png/1280px-Time_Trend_Magazine%2C_International_Magazine.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Time Trend Magazine",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Time_Trend_Magazine,_International_Magazine.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "León XIV recibe a los Clooney y a Susan Sarandon antes del concierto solidario de Navidad del Vaticano",
+   "entradilla": "El papa León XIV ha recibido a los Clooney y a la actriz Susan Sarandon, invitados al concierto benéfico que se celebra este sábado en el Vaticano.",
+   "que_ha_pasado": [
+    "Está previsto que George Clooney haga un llamamiento a favor de la paz durante el concierto, según El País.",
+    "La Fundación Clooney para la Justicia recibirá el sábado el Premio Internacional de Paz y Educación, según Heraldo de Aragón.",
+    "El encuentro se produjo antes del concierto de Navidad del Vaticano, según La Vanguardia."
+   ],
+   "por_que_importa": "Noticia de sociedad sin efectos prácticos; muestra el uso de actos culturales del Vaticano para causas solidarias.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "papa león xiv",
+    "george clooney",
+    "susan sarandon",
+    "vaticano"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: encuentro y llamamiento a la paz",
+     "url": "https://elpais.com/gente/2026-12-11/el-papa-recibe-a-los-clooney-y-susan-sarandon-invitados-a-un-concierto-solidario-en-el-vaticano.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: premio a la fundación",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/leon-xiv-saluda-clooney-susan-sarandon-invitados-concierto-solidario-vaticano-2076556.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Vatican Saint Peter's Basilica",
+   "aviso": null,
+   "id": "41ee6a50d7",
+   "fecha": "2026-12-12T06:56:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Papa recibe a los Clooney y Susan Sarandon, invitados a un concierto solidario en el Vaticano",
+     "url": "https://elpais.com/gente/2026-12-11/el-papa-recibe-a-los-clooney-y-susan-sarandon-invitados-a-un-concierto-solidario-en-el-vaticano.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "León XIV recibe a los Clooney y a Susan Sarandon antes del concierto de Navidad del Vaticano",
+     "url": "https://www.lavanguardia.com/gente/20261211/11706326/leon-xiv-recibe-clooney-susan-sarandon-concierto-navidad-vaticano.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "León XIV saluda a Clooney y Susan Sarandon, invitados a un concierto solidario en Vaticano",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/leon-xiv-saluda-clooney-susan-sarandon-invitados-concierto-solidario-vaticano-2076556.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Basilica_Sancti_Petri_blue_hour.jpg/1280px-Basilica_Sancti_Petri_blue_hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Jebulon",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Basilica_Sancti_Petri_blue_hour.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Landaluce acusa al PP andaluz de ofrecerle frenar una denuncia por agresión sexual si dejaba la Alcaldía",
+   "entradilla": "El exalcalde de Algeciras José Ignacio Landaluce se ha querellado contra dirigentes del PP andaluz por presuntas coacciones y ha aportado audios en los que, según él, le ofrecían parar una denuncia interna a cambio de su dimisión.",
+   "que_ha_pasado": [
+    "La querella se dirige contra el número dos del PP andaluz, Antonio Repullo, y el presidente del PP de Cádiz, Bruno García, según elDiario.es.",
+    "Landaluce aporta trece grabaciones; en ellas se habla de «quitar la denuncia a cambio de dimisión», según El País y Diario de Sevilla.",
+    "La denuncia interna la presentó una senadora del PP; Landaluce revela además que existe una tercera denuncia contra él por agresión sexual, según Diario de Sevilla.",
+    "Bruno García niega las coacciones y afirma que apoyó a la senadora, según Diario de Sevilla.",
+    "Los partidos de izquierda en Andalucía piden explicaciones y dimisiones en el PP, según Diario de Sevilla."
+   ],
+   "por_que_importa": "Afecta a cómo gestionan los partidos las denuncias internas de agresión sexual: si se protege a la víctima o se negocian salidas discretas para el acusado.",
+   "categoria": "politica",
+   "etiquetas": [
+    "landaluce",
+    "pp andaluz",
+    "algeciras",
+    "agresión sexual",
+    "coacciones"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Implica a la dirección del partido que gobierna Andalucía y a la gestión de denuncias de violencia sexual.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Los audios muestran a un partido que trató una denuncia de agresión sexual como un problema de imagen a negociar. La dirección andaluza debe dar explicaciones y asumir responsabilidades.",
+    "centro": "Hay dos asuntos distintos: las denuncias contra Landaluce y la presunta coacción de su partido. Las grabaciones las aporta el propio acusado, que tiene interés en el caso; corresponde a los tribunales valorarlas.",
+    "derecha": "Bruno García sostiene que apoyó a la senadora y niega cualquier presión. La querella es la estrategia de defensa de un acusado y no prueba coacción alguna."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Sus dirigentes niegan las coacciones y sostienen que actuaron para proteger a la senadora y apartar al alcalde."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Exigiría explicaciones a Juanma Moreno y a la dirección del PP andaluz por la gestión de las denuncias."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Previsiblemente criticaría la gestión interna del PP sin prejuzgar el fondo hasta que hablen los tribunales."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Pediría dimisiones en el PP andaluz y denunciaría que se antepusiera la imagen del partido a la víctima."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Exigiría dimisiones y lo presentaría como encubrimiento de la violencia sexual dentro de un partido."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: querella y contenido de los audios",
+     "url": "https://elpais.com/espana/2026-12-11/el-pp-de-moreno-ofrecio-a-landaluce-frenar-una-denuncia-interna-por-agresion-sexual-si-dejaba-la-alcaldia-de-algeciras.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: nombres de los querellados",
+     "url": "https://www.eldiario.es/andalucia/pp-juanma-moreno-maniobro-cargarse-denuncia-agresion-sexual-landaluce-cambio-dimision_1_13729757.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: trece grabaciones, tercera denuncia y respuesta de García",
+     "url": "https://www.diariodesevilla.es/andalucia/jose-ignacio-landaluce-desvela-hay_0_2008720682.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Caso Landaluce: denuncias por agresión sexual y querella por coacciones contra dirigentes del PP andaluz",
+    "motivo": "Hay dos procesos abiertos con implicación de la dirección de un partido de gobierno autonómico; conviene seguir su resolución judicial."
+   },
+   "busqueda_imagen": "Ayuntamiento de Algeciras",
+   "aviso": "Las grabaciones y la acusación de coacciones proceden del propio Landaluce, que es el denunciado. Los querellados lo niegan. Rige la presunción de inocencia para todas las partes.",
+   "id": "25cacc368e",
+   "fecha": "2026-12-12T06:56:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PP de Moreno ofreció a Landaluce frenar una denuncia interna por agresión sexual si dejaba la Alcaldía de Algeciras",
+     "url": "https://elpais.com/espana/2026-12-11/el-pp-de-moreno-ofrecio-a-landaluce-frenar-una-denuncia-interna-por-agresion-sexual-si-dejaba-la-alcaldia-de-algeciras.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PP de Juanma Moreno maniobró para \"cargarse\" la denuncia por agresión sexual contra Landaluce a cambio de su dimisión",
+     "url": "https://www.eldiario.es/andalucia/pp-juanma-moreno-maniobro-cargarse-denuncia-agresion-sexual-landaluce-cambio-dimision_1_13729757.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "José Ignacio Landaluce desvela que hay una tercera denuncia contra él por agresión sexual",
+     "url": "https://www.diariodesevilla.es/andalucia/jose-ignacio-landaluce-desvela-hay_0_2008720682.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ayuntamiento_de_Algeciras_%281%29.JPG/1280px-Ayuntamiento_de_Algeciras_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Falconaumanni",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Algeciras_(1).JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "GTA VI gana el premio al juego del año en The Game Awards 2026 y suma ocho galardones",
+   "entradilla": "Grand Theft Auto VI, de Rockstar, fue elegido juego del año en la gala de The Game Awards celebrada en Los Ángeles en la madrugada del viernes, hora española.",
+   "que_ha_pasado": [
+    "Es el primer premio al juego del año para Rockstar en trece ediciones, con un título que llevaba menos de un mes a la venta, según Mundo Deportivo.",
+    "Se llevó ocho premios; solo se le escapó uno, que ganó un clásico de Nintendo, según Mundo Deportivo.",
+    "En la gala se anunciaron The Witcher 4, un nuevo juego de FromSoftware y Resident Evil Veronica, según AS."
+   ],
+   "por_que_importa": "Los videojuegos son la mayor industria de ocio del mundo y estos premios marcan las tendencias del sector.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "videojuegos",
+    "the game awards",
+    "gta vi",
+    "rockstar"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Interés para el ocio sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: lista de ganadores",
+     "url": "https://www.mundodeportivo.com/videojuegos/20261211/1004261851/ganadores-game-awards-2026-gta-vi-arrasa-le-escapa-premio-le-quito-clasico-nintendo.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: resumen de anuncios",
+     "url": "https://as.com/meristation/noticias/the-game-awards-2026-en-directo-ganadores-de-los-goty-anuncios-y-ultima-hora-de-gta-6-zelda-phantom-blade-zero-f202612-d/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Peacock Theater Los Angeles",
+   "aviso": "Información de dos medios deportivos; el premio que no ganó GTA VI no se especifica en el material recibido.",
+   "id": "f46ae89387",
+   "fecha": "2026-12-12T06:56:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Resumen The Game Awards 2026: The Witcher 4, nuevo juego de FromSoftware, Resident Evil Veronica, ganador del GOTY...",
+     "url": "https://as.com/meristation/noticias/the-game-awards-2026-en-directo-ganadores-de-los-goty-anuncios-y-ultima-hora-de-gta-6-zelda-phantom-blade-zero-f202612-d/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Ganadores Game Awards 2026: GTA VI arrasa y solo se le escapa el premio que le quitó un clásico de Nintendo",
+     "url": "https://www.mundodeportivo.com/videojuegos/20261211/1004261851/ganadores-game-awards-2026-gta-vi-arrasa-le-escapa-premio-le-quito-clasico-nintendo.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Microsoft_Theater_%28Los_Angeles%29_July_2022.JPG/1280px-Microsoft_Theater_%28Los_Angeles%29_July_2022.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Benoît Prieur",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Microsoft_Theater_(Los_Angeles)_July_2022.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Los Boston Celtics ganan la Copa NBA tras vencer a los San Antonio Spurs, con Tatum como MVP",
+   "entradilla": "Los Boston Celtics se proclamaron campeones de la Copa NBA al derrotar en la final a los San Antonio Spurs.",
+   "que_ha_pasado": [
+    "La final se jugó en Indiana, según AS.",
+    "Tatum fue elegido MVP del torneo, según AS.",
+    "AS destaca también la actuación de George en el equipo de Boston."
+   ],
+   "por_que_importa": "Suma un nuevo título a la historia de los Celtics; no tiene efectos fuera del ámbito deportivo.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "nba",
+    "boston celtics",
+    "copa nba",
+    "tatum"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: crónica de la final",
+     "url": "https://as.com/baloncesto/nba/los-celtics-diversifican-su-palmares-f202612-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "TD Garden Boston",
+   "aviso": "Una sola fuente; el material no incluye el resultado del partido.",
+   "id": "e21d9c80ac",
+   "fecha": "2026-12-12T06:56:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los Celtics diversifican su palmarés",
+     "url": "https://as.com/baloncesto/nba/los-celtics-diversifican-su-palmares-f202612-n/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/TD_Garden.JPG/1280px-TD_Garden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Nywalton at English Wikipedia",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:TD_Garden.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Gotye demanda a Doechii por 10 millones de dólares por usar un fragmento de ‘Somebody That I Used to Know’",
+   "entradilla": "El cantante Gotye ha demandado a la rapera Doechii por el uso de su éxito de 2011 en la canción ‘Anxiety’, según ¡Hola! en su edición estadounidense.",
+   "que_ha_pasado": [
+    "Gotye reclama 10 millones de dólares y asegura que no ha cobrado por el uso del fragmento.",
+    "‘Anxiety’ ganó un Grammy y fue una de las canciones más escuchadas de 2025.",
+    "La demanda se basa en el uso de un sample de ‘Somebody That I Used to Know’."
+   ],
+   "por_que_importa": "Vuelve a plantear cómo se pagan los derechos de autor cuando un artista reutiliza fragmentos de otra canción.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "gotye",
+    "doechii",
+    "derechos de autor",
+    "música"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Conflicto privado entre artistas sin efectos prácticos para el público.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola!: demanda y cuantía",
+     "url": "https://www.hola.com/us/entertainment/20261211940515/gotye-sues-doechii-anxiety-sample-10-million/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "music studio microphone",
+   "aviso": "Una sola fuente. Es la versión del demandante; no consta la respuesta de Doechii.",
+   "id": "b33ce64c9b",
+   "fecha": "2026-12-12T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Gotye sues Doechii for $10 million over ‘Somebody That I Used to Know’ sample in ‘Anxiety’",
+     "url": "https://www.hola.com/us/entertainment/20261211940515/gotye-sues-doechii-anxiety-sample-10-million/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Drum_set_ready_for_practice_in_a_music_studio_with_microphone_and_cymbals.jpg/1280px-Drum_set_ready_for_practice_in_a_music_studio_with_microphone_and_cymbals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Shixart1985",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Drum_set_ready_for_practice_in_a_music_studio_with_microphone_and_cymbals.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Aaron Taylor-Johnson cuenta que comió 500 calorías al día para preparar su papel en ‘Werwulf’",
+   "entradilla": "El actor Aaron Taylor-Johnson ha contado que siguió una dieta de 500 calorías diarias para su papel en ‘Werwulf’, la película de Robert Eggers, según ¡Hola! en su edición estadounidense.",
+   "que_ha_pasado": [
+    "El actor afirma que comía unas 500 calorías al día durante la preparación.",
+    "También cambió su forma de moverse para el personaje.",
+    "‘Werwulf’ está dirigida por Robert Eggers."
+   ],
+   "por_que_importa": "Es una curiosidad de rodaje sin efectos prácticos para el lector.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "aaron taylor-johnson",
+    "werwulf",
+    "robert eggers",
+    "cine"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola!: declaraciones del actor",
+     "url": "https://www.hola.com/us/entertainment/20261211940513/aaron-taylor-johnson-500-calorie-diet-werwulf/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "film set camera",
+   "aviso": "Una sola fuente.",
+   "id": "f54f1587db",
+   "fecha": "2026-12-12T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Aaron Taylor-Johnson reveals he was only eating 500 calories a day to prepare for Werwulf",
+     "url": "https://www.hola.com/us/entertainment/20261211940513/aaron-taylor-johnson-500-calorie-diet-werwulf/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Dalton Gomez, exmarido de Ariana Grande, se compromete con la actriz Maika Monroe",
+   "entradilla": "Dalton Gomez se ha comprometido con la actriz Maika Monroe tres años después de su separación de Ariana Grande, según ¡Hola! en su edición estadounidense.",
+   "que_ha_pasado": [
+    "Gomez y Monroe han anunciado su compromiso.",
+    "Gomez estuvo casado con la cantante Ariana Grande; se separaron hace tres años.",
+    "Maika Monroe es actriz."
+   ],
+   "por_que_importa": "Noticia de sociedad sin efectos prácticos.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "dalton gomez",
+    "maika monroe",
+    "ariana grande"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola!: anuncio del compromiso",
+     "url": "https://www.hola.com/us/celebrities/20261211940510/dalton-gomez-engaged-maika-monroe-ariana-grande/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "wedding rings",
+   "aviso": "Una sola fuente.",
+   "id": "bf57fa4fc2",
+   "fecha": "2026-12-12T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Ariana Grande's ex-husband Dalton Gomez and Maika Monroe are engaged",
+     "url": "https://www.hola.com/us/celebrities/20261211940510/dalton-gomez-engaged-maika-monroe-ariana-grande/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
     "derecha": 0
    },
    "imagen": null,
