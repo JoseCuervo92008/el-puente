@@ -94,6 +94,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .vision-corta b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--gris)}
 .boton{margin-top:auto;align-self:flex-start;border:1px solid var(--acento);color:var(--acento);background:transparent;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
 .boton:hover{background:var(--acento);color:#fff}
+.rejilla{align-items:start}
+.detalles{display:flex;flex-direction:column;gap:10px}
+.detalles[hidden]{display:none}
+.tarjeta.abierta .detalles{animation:desplegar .18s ease-out}
+@keyframes desplegar{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tarjeta.abierta .detalles{animation:none}}
+.acciones{margin-top:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.acciones .boton{margin-top:0}
+.boton-texto{border:0;background:none;color:var(--gris);font-size:14px;padding:7px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.boton-texto:hover{color:var(--tinta)}
 .vacio{text-align:center;color:var(--gris);padding:60px 0}
 
 /* Detalle */

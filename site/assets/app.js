@@ -133,8 +133,31 @@ async function iniciarPortada() {
       return;
     }
     $("#noticias").innerHTML = visibles.map((n, i) => tarjeta(n, i === 0)).join("") ;
-    $$("#noticias [data-abrir]").forEach((b) => b.addEventListener("click", () => abrir(b.dataset.abrir)));
   }
+
+  // Versión simplificada: cada tarjeta muestra solo foto, tema, impacto y titular.
+  // «Detalles» despliega el resumen (entradilla, visión, cobertura) y desde ahí
+  // «Análisis completo» abre la ficha entera.
+  const desplegadas = new Set();
+  function cambiarTarjeta(id, abrirla) {
+    if (abrirla) desplegadas.add(id); else desplegadas.delete(id);
+    const n = edicion.noticias.find((x) => x.id === id);
+    const vieja = $(`#noticias .tarjeta[data-id="${CSS.escape(id)}"]`);
+    if (!n || !vieja) return;
+    const plantilla = document.createElement("template");
+    plantilla.innerHTML = tarjeta(n, vieja.classList.contains("portada")).trim();
+    const nueva = plantilla.content.firstElementChild;
+    vieja.replaceWith(nueva);
+    // Deja el foco en el botón que ocupa ahora ese sitio (navegación con teclado).
+    nueva.querySelector(abrirla ? "[data-abrir]" : "[data-desplegar]")?.focus({ preventScroll: true });
+  }
+  $("#noticias").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.abrir) abrir(b.dataset.abrir);
+    else if (b.dataset.desplegar) cambiarTarjeta(b.dataset.desplegar, true);
+    else if (b.dataset.plegar) cambiarTarjeta(b.dataset.plegar, false);
+  });
 
   function foto(n) {
     const c = cats[n.categoria] || { icono: "📰" };
@@ -160,17 +183,25 @@ async function iniciarPortada() {
   function tarjeta(n, portada) {
     const c = cats[n.categoria] || { nombre: n.categoria };
     const v = prefs.mirada !== "todas" && n.visiones ? n.visiones[prefs.mirada] : null;
-    return `<article class="tarjeta ${portada ? "portada" : ""}">
+    const abierta = desplegadas.has(n.id);
+    return `<article class="tarjeta ${portada ? "portada" : ""} ${abierta ? "abierta" : "plegada"}" data-id="${esc(n.id)}">
       ${foto(n)}
       <div class="cuerpo">
         <div class="meta"><span>${esc(c.nombre)}</span>${medidorImpacto(n.impacto)}</div>
         <h2 class="titular">${esc(n.titular)}</h2>
-        <p class="entradilla">${esc(n.entradilla)}</p>
-        ${v ? `<p class="vision-corta ${prefs.mirada}"><b>Visión ${NOMBRE_MIRADA[prefs.mirada].toLowerCase()}</b>${esc(v)}</p>` : ""}
-        ${fechaPublicacion(n.fecha)}
-        ${barraCobertura(n.cobertura)}
-        ${esCiego(n) ? `<span class="ciego">${textoCiego(n)}</span>` : ""}
-        <button class="boton" data-abrir="${n.id}">Análisis completo →</button>
+        <div class="detalles" id="det-${esc(n.id)}" ${abierta ? "" : "hidden"}>
+          <p class="entradilla">${esc(n.entradilla)}</p>
+          ${v ? `<p class="vision-corta ${prefs.mirada}"><b>Visión ${NOMBRE_MIRADA[prefs.mirada].toLowerCase()}</b>${esc(v)}</p>` : ""}
+          ${fechaPublicacion(n.fecha)}
+          ${barraCobertura(n.cobertura)}
+          ${esCiego(n) ? `<span class="ciego">${textoCiego(n)}</span>` : ""}
+        </div>
+        <div class="acciones">
+          ${abierta
+            ? `<button class="boton" data-abrir="${esc(n.id)}">Análisis completo →</button>
+               <button class="boton-texto" data-plegar="${esc(n.id)}" aria-controls="det-${esc(n.id)}" aria-expanded="true">Ocultar</button>`
+            : `<button class="boton" data-desplegar="${esc(n.id)}" aria-controls="det-${esc(n.id)}" aria-expanded="false">Detalles ↓</button>`}
+        </div>
       </div></article>`;
   }
 
