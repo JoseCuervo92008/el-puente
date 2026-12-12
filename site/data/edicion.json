@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:53:10+00:00",
+ "actualizado": "2026-12-12T12:55:36+00:00",
  "noticias": [
   {
    "titular": "Santi Mina ingresa en la prisión de Pereiro de Aguiar para cumplir cuatro años por abuso sexual",
@@ -9578,6 +9578,779 @@
     "derecha": 0
    },
    "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Explosiones en una fábrica militar de explosivos cerca de Belgrado dejan varios muertos y al menos 700 heridos",
+   "entradilla": "Una cadena de detonaciones arrasó de madrugada este sábado la planta de defensa Prva Iskra, en Baric, a unos 30 kilómetros de Belgrado (Serbia). El Gobierno serbio no descarta un sabotaje.",
+   "que_ha_pasado": [
+    "La primera explosión se produjo hacia las 3.40 (hora local) en la planta de secado de explosivos y provocó una reacción en cadena en otros edificios del complejo, según El Español y ABC.",
+    "Las cifras varían entre medios: de uno a siete muertos (entre ellos un bombero) y de 700 a más de 1.000 heridos, 60 de ellos menores según elDiario.es y Heraldo de Aragón.",
+    "La onda expansiva destruyó el centro de Baric, que ha sido evacuado; el instituto sismográfico registró las detonaciones como temblores de hasta 2,8 grados, según Diario de Sevilla.",
+    "El ministro de Defensa en funciones, Bratislav Gasic, dijo que se investigan todas las causas, incluido el sabotaje; la Fiscalía contra el Crimen Organizado ha asumido el caso, según El Mundo.",
+    "El Mundo vincula la hipótesis del sabotaje a la guerra de Ucrania; no hay confirmación oficial de esa relación."
+   ],
+   "por_que_importa": "Es uno de los accidentes industriales más graves de Europa este año y afecta a una fábrica de la industria de defensa; si se confirma un sabotaje, tendría consecuencias para la seguridad europea.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "serbia",
+    "explosión",
+    "industria de defensa",
+    "prva iskra",
+    "sabotaje"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Gran número de víctimas y una localidad destruida, pero sin efecto directo sobre los ciudadanos españoles.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Subraya el riesgo que supone la expansión de la industria armamentística junto a zonas habitadas y pide responsabilidades sobre las condiciones de seguridad de los trabajadores del turno de noche.",
+    "centro": "Lo prioritario es atender a los heridos y esperar a la investigación de la Fiscalía antes de atribuir culpas. Las cifras de víctimas aún no están consolidadas.",
+    "derecha": "Pone el foco en la hipótesis del sabotaje y en la necesidad de que Europa proteja su industria de defensa frente a ataques híbridos en el contexto de la guerra de Ucrania."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: la Fiscalía contra el Crimen Organizado asume la investigación",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: declaraciones del ministro de Defensa en funciones sobre el posible sabotaje",
+     "url": "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: registro sísmico de las detonaciones",
+     "url": "https://www.diariodesevilla.es/mundo/700-heridos-muerto-detonaciones-fabrica_0_2008721690.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Belgrade Serbia",
+   "aviso": "Las cifras de muertos y heridos difieren entre medios y pueden cambiar; la causa de la explosión no está confirmada.",
+   "id": "b731e600bf",
+   "fecha": "2026-12-12T12:55:33+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Más de 700 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
+     "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al menos 700 heridos y dos muertos en una serie de explosiones en una fábrica de armas en Serbia",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706716/potente-explosion-sacude-zona-industrial-serbia.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Varios muertos y más de mil heridos en una cadena de explosiones en un complejo militar de Serbia",
+     "url": "https://www.eldiario.es/internacional/300-heridos-serie-fuertes-detonaciones-fabrica-explosivos-serbia_1_13731599.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja muertos y mil heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos un muerto y mil heridos por la explosión de un complejo industrial de defensa en Serbia",
+     "url": "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos un fallecido y 1.000 heridos tras detonar una fábrica de explosivos en Serbia",
+     "url": "https://www.elcorreo.com/internacional/europa/muerto-700-heridos-tras-detonar-fabrica-explosivos-20261212123243-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "En fotos | Devastación tras la explosión de una fábrica de municiones en Serbia",
+     "url": "https://www.heraldo.es/internacional/fotos-explosion-fabrica-explosivos-serbia-2076606-1.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos siete muertos y más de 700 heridos tras una explosión en una instalación militar serbia",
+     "url": "https://www.elespanol.com/mundo/europa/20261212/varios-muertos-heridos-explosion-instalacion-militar-serbia/1003744492120_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos siete muertos y 1.000 heridos por la explosión de una fábrica militar en Serbia",
+     "url": "https://theobjective.com/internacional/2026-12-12/heridos-explosiones-serbia/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Serbia no descarta un sabotaje en la explosión que ha causado mil heridos y siete muertos",
+     "url": "https://www.larazon.es/actualidad/menos-muerto-700-heridos-varias-explosiones-fabrica-serbia-evacuan-localidad-cercana-belgrado-b50m_202612126b1d2cfe9b69b52b4e3ed392.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Serbia no descarta un sabotaje en la explosión que ha causado 700 heridos y varios muertos",
+     "url": "https://www.diariodesevilla.es/mundo/700-heridos-muerto-detonaciones-fabrica_0_2008721690.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 3,
+    "derecha": 6
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg/1280px-Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Petar Milošević",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Puigdemont vuelve a Cataluña nueve años después, amnistiado, y pide reactivar el independentismo",
+   "entradilla": "El expresidente de la Generalitat Carles Puigdemont aterrizó este sábado en El Prat en un vuelo chárter desde Bruselas, después de que el Tribunal Supremo le aplicara la amnistía hace dos semanas. Fue recibido en el Parlament y en un acto en la Ciutadella.",
+   "que_ha_pasado": [
+    "El avión llegó a El Prat pasadas las 10.00 con 167 personas a bordo, según La Vanguardia; Puigdemont llevaba 3.332 días fuera de España, según elDiario.es.",
+    "En el Parlament se reunió con los miembros de su Govern de 2017; El País cifra en unas 8.000 las personas que le arroparon en la Ciutadella.",
+    "Defendió el referéndum del 1-O y la declaración de independencia como «legales y legítimos» y dijo que «la fórmula existe y tenemos que volverla a poner en marcha», según El Correo y 20minutos.",
+    "Declaró volver «con las convicciones intactas» y no ha aclarado su futuro político, según La Vanguardia.",
+    "El PP calificó el regreso como «el último ejemplo de la degradación a la que el PSOE ha sometido a España», según El Debate."
+   ],
+   "por_que_importa": "Cierra la aplicación judicial de la amnistía a la figura central del procés y reabre el debate sobre el independentismo en plena negociación de un nuevo Gobierno en España.",
+   "categoria": "politica",
+   "etiquetas": [
+    "carles puigdemont",
+    "amnistía",
+    "junts",
+    "cataluña",
+    "procés"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Afecta a una cuestión de Estado (la unidad territorial y la aplicación de la amnistía) y condiciona la política nacional.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve el regreso como el final normalizado de un conflicto que se judicializó en exceso: la amnistía ha permitido devolver la cuestión catalana a la política. Recuerda que el independentismo pierde apoyo en las encuestas.",
+    "centro": "El regreso es legal tras la decisión del Supremo, pero su llamada a repetir la «fórmula» del 1-O plantea si la amnistía ha servido para cerrar el conflicto o solo lo aplaza. Habrá que ver qué papel asume en Junts.",
+    "derecha": "Considera que la amnistía fue el precio de la investidura de 2023 y que Puigdemont vuelve sin haber rendido cuentas y anunciando que lo repetiría, lo que demuestra que la medida no pacificó nada."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Se opone a la amnistía, que considera un pago político, y ha anunciado que la derogará si gobierna."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende la amnistía como herramienta de convivencia que ha reducido la tensión en Cataluña, aunque rechaza un nuevo referéndum unilateral."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza la amnistía por inconstitucional y defiende que Puigdemont debería ser juzgado por el 1-O."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoyó la amnistía como vía para desjudicializar el conflicto y favorecer el diálogo político."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Apoyó la amnistía y defiende una solución negociada al conflicto catalán, incluida la posibilidad de votar."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Auto del Tribunal Supremo que aplicó la amnistía a Puigdemont (citado por El Confidencial, hace dos semanas)",
+     "url": null
+    },
+    {
+     "tipo": "oficial",
+     "descripcion": "Ley Orgánica 1/2024, de amnistía para la normalización institucional, política y social en Cataluña",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Correo: declaraciones sobre el referéndum y la declaración de independencia",
+     "url": "https://www.elcorreo.com/politica/directo-puigdemont-regresa-cataluna-amnistiado-nueve-anos-20261212113818-dirc.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: perfil del regreso y su futuro político",
+     "url": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "medida-ley-amnistia",
+     "actualizacion": "Puigdemont regresa a España el 12-12-2026 tras serle aplicada la amnistía por el Supremo."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Parlament de Catalunya",
+   "aviso": null,
+   "id": "b744617a3c",
+   "fecha": "2026-12-12T12:55:33+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Última hora del regreso de Puigdemont a Cataluña, en directo: Puigdemont: \"Después de 9 años, vuelvo a casa\"",
+     "url": "https://www.europapress.es/catalunya/noticia-ultima-hora-regreso-puigdemont-cataluna-directo-20261212084749.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+     "url": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Puigdemont regresa a Catalunya nueve años después: \"El referéndum y la proclamación de independencia fueron actos legítimos\"",
+     "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Puigdemont reivindica como legales y legítimos el referéndum y la proclamación de independencia",
+     "url": "https://www.elcorreo.com/politica/directo-puigdemont-regresa-cataluna-amnistiado-nueve-anos-20261212113818-dirc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont a su regreso a España nueve años después de su huida a Bélgica: \"El retorno es una victoria\"",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/12/puigdemont-su-regreso-espana-retorno-es-una-victoria-2076604.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont vuelve a Catalunya, en directo hoy | El 'expresident' desde el Parlament: \"Hemos aprendido de nuestros errores y de los de nuestros enemigos\"",
+     "url": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-directo-expresident-punto-coger-avion-desde-bruselas-llegar-espana-nueve-anos-despues-su-fuga_7072286_6.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Puigdemont parte de Bruselas rumbo a Barcelona nueve años después",
+     "url": "https://theobjective.com/espana/politica/2026-12-12/puigdemont-bruselas-cataluna/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Puigdemont se da un homenaje en su vuelta a Cataluña: \"Disculpadme el retraso de nueve años\"",
+     "url": "https://www.larazon.es/cataluna/puigdemont-homenaje-vuelta-parlament_202612126b1d2f43ecb81f0eaee9cb8e.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Carles Puigdemont vuelve a Catalunya tras nueve años en Bélgica",
+     "url": "https://www.mundodeportivo.com/actualidad/20261212/1004262107/carles-puigdemont-vuelve-catalunya-nueve-anos-belgica-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont entra en el avión de regreso a Cataluña",
+     "url": "https://www.diariodesevilla.es/videos/video-puigdemont-entra-avion-regreso-cataluna_8_2008721405.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 6,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Parlament_Catalunya_Vista.JPG/1280px-Parlament_Catalunya_Vista.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Autor desconocido",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "origen": "https://commons.wikimedia.org/wiki/File:Parlament_Catalunya_Vista.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Feijóo anuncia en Roma un Gobierno de «centroderecha reformista» para las próximas semanas",
+   "entradilla": "El presidente del PP, Alberto Núñez Feijóo, intervino este sábado en Roma en el Consejo Nacional de Forza Italia, mientras el líder de Vox, Santiago Abascal, también estaba de viaje en la capital italiana.",
+   "que_ha_pasado": [
+    "Feijóo afirmó que en las «próximas semanas» habrá en España un Gobierno «de centroderecha, reformista, valiente, decente, europeísta y fiable», según Europa Press.",
+    "Entre sus objetivos citó defender una política europea común de inmigración y fronteras seguras.",
+    "Prometió ser un «socio leal» del Gobierno de Giorgia Meloni y estrechar relaciones con Italia, según Diario de Sevilla y La Razón.",
+    "La Razón enmarca el viaje en el pulso entre PP y Vox por el control de la política exterior en la negociación de gobierno."
+   ],
+   "por_que_importa": "Anticipa la orientación europea y migratoria del próximo Gobierno, cuya formación aún depende del acuerdo entre PP y Vox.",
+   "categoria": "politica",
+   "etiquetas": [
+    "alberto núñez feijóo",
+    "pp",
+    "forza italia",
+    "inmigración",
+    "formación de gobierno"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Declaración de intenciones del probable próximo presidente; aún no es una medida aprobada.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Señala que hablar de Gobierno «decente y europeísta» choca con negociar con Vox, y que el discurso de fronteras seguras se acerca a las posiciones de Meloni sobre inmigración.",
+    "centro": "Es positivo el compromiso europeísta, pero el anuncio no concreta plazos ni con quién gobernará. Falta saber qué cederá a Vox y qué política migratoria concreta propone.",
+    "derecha": "Valora un PP alineado con el Partido Popular Europeo, que busca una política migratoria común y ordenada y recupera la fiabilidad de España ante sus socios."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defiende un Gobierno moderado y europeísta con control migratorio coordinado en la UE."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Probablemente critique que el PP dependa de Vox y cuestione su modelo migratorio."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Comparte el control de fronteras, pero es reacio a ceder competencias a la UE y disputa al PP la política exterior en la negociación."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechaza un enfoque migratorio centrado en fronteras y un Gobierno con apoyo de Vox."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Se opone a un Gobierno PP-Vox y a la política migratoria de Meloni que el PP toma como referencia."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: crónica de la intervención de Feijóo",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-avanza-gobierno-centroderecha-reformista-defienda-politica-europea-comun-fronteras-seguras-20261212125001.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: contexto de la negociación PP-Vox sobre política exterior",
+     "url": "https://www.larazon.es/espana/feijoo-interviene-acto-forza-italia-pleno-viaje-abascal-roma-espana-tendra-gobierno-centroderecha_202612126b1d340da2718e0ca3204d94.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "Feijóo asegura que habrá nuevo Gobierno de centroderecha en las próximas semanas."
+    }
+   ],
+   "sugerencia_registro": {
+    "tipo": "promesa",
+    "titulo": "Impulsar una política europea común de inmigración y fronteras seguras",
+    "motivo": "Compromiso de Feijóo como futuro presidente que se puede verificar con su acción en el Consejo Europeo."
+   },
+   "busqueda_imagen": "Alberto Núñez Feijóo",
+   "aviso": null,
+   "id": "6c46296d87",
+   "fecha": "2026-12-12T12:55:34+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Feijóo avanza un Gobierno de \"centroderecha reformista\" que defienda una política europea común de fronteras seguras",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-avanza-gobierno-centroderecha-reformista-defienda-politica-europea-comun-fronteras-seguras-20261212125001.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo: «España tendrá un gobierno de centroderecha, reformista, europeísta y fiable»",
+     "url": "https://theobjective.com/espana/politica/2026-12-12/feijoo-espana-gobierno-centroderecha-europeista/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo interviene en un acto de Forza Italia en pleno viaje de Abascal a Roma: \"España tendrá un gobierno de centroderecha\"",
+     "url": "https://www.larazon.es/espana/feijoo-interviene-acto-forza-italia-pleno-viaje-abascal-roma-espana-tendra-gobierno-centroderecha_202612126b1d340da2718e0ca3204d94.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo avanza un Gobierno de «centroderecha reformista y europeísta» en el Consejo Nacional de Forza Italia",
+     "url": "https://www.eldebate.com/espana/20261212/feijoo-avanza-gobierno-centroderecha-reformista-europeista-consejo-nacional-forza-italia_491030.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Feijóo promete un Gobierno \"de centroderecha, reformista, europeísta y fiable\"",
+     "url": "https://www.diariodesevilla.es/espana/feijoo-promete-gobierno-centroderecha-reformista_0_2008722499.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_June_2023_%281%29.jpg/1280px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_June_2023_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "European People's Party",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_June_2023_(1).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Prisión para el vicepresidente de Cosco en España por la presunta infiltración narco en la estiba de Valencia",
+   "entradilla": "Un juzgado ha decretado prisión provisional para cuatro de los 13 detenidos por la presunta infiltración de narcotraficantes en el Puerto de Valencia, entre ellos el vicepresidente en España de la naviera china Cosco Shipping.",
+   "que_ha_pasado": [
+    "El auto describe a Gustavo F. S., vicepresidente de Cosco en España, como «elemento indispensable» de un «sistema corrupto» para colocar estibadores vinculados al narcotráfico, según elDiario.es.",
+    "Se le imputan presuntos delitos de organización criminal, falsedad documental y corrupción en los negocios.",
+    "También ha entrado en prisión el presidente del Consejo de Administración del Centro Portuario de Empleo, según 20minutos.",
+    "El Centro Portuario de Empleo defiende la presunción de inocencia e integridad de su equipo directivo y de los procesos de acceso a la estiba, según El Español."
+   ],
+   "por_que_importa": "Valencia es uno de los principales puertos de Europa; la infiltración del narcotráfico en la estiba afecta a la seguridad del comercio y a la lucha contra la droga.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "puerto de valencia",
+    "narcotráfico",
+    "cosco",
+    "estiba",
+    "prisión provisional"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a una infraestructura clave de una comunidad autónoma y a la seguridad portuaria.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Destaca que la investigación alcanza a directivos empresariales, no solo a trabajadores, y pide más control público sobre el acceso al empleo portuario.",
+    "centro": "Es un avance policial y judicial relevante, pero los investigados tienen presunción de inocencia. Conviene revisar los mecanismos de contratación en la estiba.",
+    "derecha": "Subraya la gravedad de la penetración del narco en infraestructuras estratégicas y reclama más medios para la Policía y la Guardia Civil en los puertos."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Auto del juzgado de instrucción que decreta la prisión provisional (citado por elDiario.es)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: contenido del auto",
+     "url": "https://www.eldiario.es/comunitat-valenciana/juez-implica-vicepresidente-cosco-sistema-corrupto-meter-narcoestibadores-puerto-valencia_1_13731165.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: respuesta del Centro Portuario de Empleo",
+     "url": "https://www.elespanol.com/valencia/20261212/vicepresidente-cosco-espana-participo-sistema-corrupto-colocar-narcoestibadores-juez/1003744491879_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Caso de los narcoestibadores del Puerto de Valencia",
+    "motivo": "Causa con directivos de empresas y de la estiba en prisión provisional; conviene seguir su instrucción y juicio."
+   },
+   "busqueda_imagen": "Port of Valencia containers",
+   "aviso": null,
+   "id": "73250a3e86",
+   "fecha": "2026-12-12T12:55:34+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El juez implica al vicepresidente de Cosco en el \"sistema corrupto\" para meter narcoestibadores en el Puerto de València",
+     "url": "https://www.eldiario.es/comunitat-valenciana/juez-implica-vicepresidente-cosco-sistema-corrupto-meter-narcoestibadores-puerto-valencia_1_13731165.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El juez envía a prisión provisional a cuatro detenidos por la presunta infiltración de 'narcos' en el Puerto de Valencia",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/juez-envia-prision-provisional-cuatro-detenidos-por-presunta-infiltracion-narcos-puerto-valencia_7072434_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El vicepresidente de Cosco en España participó en un \"sistema corrupto\" para colocar a narcoestibadores, según el juez",
+     "url": "https://www.elespanol.com/valencia/20261212/vicepresidente-cosco-espana-participo-sistema-corrupto-colocar-narcoestibadores-juez/1003744491879_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Port_of_Valencia_2019.jpg/1280px-Port_of_Valencia_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Steven Lek",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Port_of_Valencia_2019.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La prensa nicaragüense informa de que Daniel Ortega está hospitalizado en estado grave",
+   "entradilla": "Medios independientes de Nicaragua aseguran que el presidente Daniel Ortega está hospitalizado en estado grave. El Gobierno no ha dado información oficial.",
+   "que_ha_pasado": [
+    "Ortega no aparece en público desde el 9 de noviembre, cuando se le vio caminar con dificultad de la mano de su esposa, Rosario Murillo, según La Vanguardia.",
+    "Ha delegado sus funciones en Murillo, copresidenta del país.",
+    "El Mundo señala que hace un mes ya mostró una delgadez inusual y problemas de orientación.",
+    "El Gobierno nicaragüense mantiene silencio sobre su estado de salud, según La Razón."
+   ],
+   "por_que_importa": "Una sucesión en Nicaragua afectaría a un régimen señalado por la represión de la oposición y a miles de nicaragüenses residentes en España.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "daniel ortega",
+    "nicaragua",
+    "rosario murillo",
+    "salud"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Asunto de política exterior sin efecto directo en España, aunque con relevancia para la comunidad nicaragüense.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: información de la prensa nicaragüense",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706788/dictador-nicaragua-daniel-ortega-esta-grave-salud-prensa-nicaragueense.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: antecedentes de su estado de salud",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Managua Nicaragua",
+   "aviso": "Información no confirmada oficialmente: procede de medios independientes nicaragüenses.",
+   "id": "d59934f6b6",
+   "fecha": "2026-12-12T12:55:35+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El dictador de Nicaragua, Daniel Ortega, está grave de salud, según la prensa nicaragüense",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706788/dictador-nicaragua-daniel-ortega-esta-grave-salud-prensa-nicaragueense.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El dictador Daniel Ortega, hospitalizado en estado grave, según medios independientes",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La prensa de Nicaragua informa del grave estado de salud de Daniel Ortega",
+     "url": "https://www.larazon.es/internacional/prensa-nicaragua-informa-grave-estado-salud-daniel-ortega_202612126b1d19d09b69b52b4e3ec77d.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El dictador de Nicaragua, Daniel Ortega, hospitalizado en estado grave",
+     "url": "https://www.eldebate.com/internacional/20261212/dictador-nicaragua-daniel-ortega-hospitalizado-estado-grave_490970.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Avenida_Bolivar_A_Chavez.jpg/1280px-Avenida_Bolivar_A_Chavez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Jairo Cajina",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Avenida_Bolivar_A_Chavez.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Gobierno en funciones pide aplazar en la UE las sanciones a Delcy Rodríguez ante la exigencia del PP",
+   "entradilla": "Sánchez y Feijóo han llevado a Bruselas sus diferencias sobre Venezuela y Gibraltar. El Ejecutivo en funciones ha pedido aplazar el debate sobre las sanciones a la vicepresidenta venezolana, mientras la diputada del PP Cayetana Álvarez de Toledo viajaba a Caracas.",
+   "que_ha_pasado": [
+    "El Gobierno en funciones pidió aplazar el debate sobre el presupuesto europeo y las sanciones a Delcy Rodríguez, empujado por el PP, según Europa Press.",
+    "El País habla de confusión en Bruselas: mantener las sanciones a Rodríguez pondría en riesgo el resto de medidas contra responsables venezolanos.",
+    "Libertad Digital informa de malestar en la UE por el cambio de posición de Moncloa, que deja en el aire las sanciones antes del 10 de enero.",
+    "Álvarez de Toledo se reunió en Venezuela con María Corina Machado y exigió mantener las sanciones mientras haya presos políticos, según elDiario.es y The Objective.",
+    "Heraldo de Aragón sitúa el origen de la tensión en las 93 condiciones que el PP trasladó al Gobierno en funciones para el traspaso de poderes."
+   ],
+   "por_que_importa": "La política de España hacia Venezuela, con una gran comunidad venezolana en el país, se está decidiendo en plena transición entre Gobiernos y con posiciones enfrentadas ante los socios europeos.",
+   "categoria": "politica",
+   "etiquetas": [
+    "delcy rodríguez",
+    "venezuela",
+    "sanciones ue",
+    "pp",
+    "gobierno en funciones"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a la posición de España en la UE y a las relaciones con Venezuela, sin efecto inmediato en la mayoría de ciudadanos.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Critica que el PP condicione la política exterior antes de gobernar y que su exigencia pueda bloquear el resto de sanciones; defiende la diplomacia para una salida negociada en Venezuela.",
+    "centro": "España debería hablar con una sola voz en Bruselas durante el traspaso. El cambio de criterio del Gobierno en funciones y las exigencias del PP generan incertidumbre ante los socios.",
+    "derecha": "Considera que levantar sanciones a Delcy Rodríguez mientras haya presos políticos sería premiar al chavismo y respalda el apoyo a la oposición de Machado."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Exige mantener las sanciones a Delcy Rodríguez mientras haya presos políticos en Venezuela."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Ha pedido aplazar la decisión en la UE para no tomarla en funciones sin acuerdo con el próximo Gobierno."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza cualquier alivio de sanciones al chavismo y reclama más presión sobre el régimen."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Suele priorizar la vía diplomática y el diálogo sobre las sanciones personales."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su posición sobre este aplazamiento concreto."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: efectos de la exigencia del PP en Bruselas",
+     "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: reunión de Álvarez de Toledo con Machado",
+     "url": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: declaraciones de Álvarez de Toledo en Caracas",
+     "url": "https://theobjective.com/espana/politica/2026-12-12/alvarez-toledo-sanciones-venezuela/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Berlaymont Brussels",
+   "aviso": null,
+   "id": "440467e888",
+   "fecha": "2026-12-12T12:55:35+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Confusión en Bruselas tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez",
+     "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
+     "url": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Álvarez de Toledo exige mantener las sanciones a Venezuela mientras haya presos políticos",
+     "url": "https://theobjective.com/espana/politica/2026-12-12/alvarez-toledo-sanciones-venezuela/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 0,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "EmDee",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   },
    "generado_por": "claude-suscripcion"
   }
  ]
