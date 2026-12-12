@@ -135,8 +135,8 @@ async function iniciarPortada() {
     $("#noticias").innerHTML = visibles.map((n, i) => tarjeta(n, i === 0)).join("") ;
   }
 
-  // Versión simplificada: cada tarjeta muestra solo foto, tema, impacto y titular.
-  // «Detalles» despliega el resumen (entradilla, visión, cobertura) y desde ahí
+  // Versión simplificada: cada tarjeta muestra foto, tema, impacto, titular, fecha y cobertura.
+  // «Detalles» despliega el resumen (entradilla, visión, punto ciego) y desde ahí
   // «Análisis completo» abre la ficha entera.
   const desplegadas = new Set();
   function cambiarTarjeta(id, abrirla) {
@@ -192,10 +192,10 @@ async function iniciarPortada() {
         <div class="detalles" id="det-${esc(n.id)}" ${abierta ? "" : "hidden"}>
           <p class="entradilla">${esc(n.entradilla)}</p>
           ${v ? `<p class="vision-corta ${prefs.mirada}"><b>Visión ${NOMBRE_MIRADA[prefs.mirada].toLowerCase()}</b>${esc(v)}</p>` : ""}
-          ${fechaPublicacion(n.fecha)}
-          ${barraCobertura(n.cobertura)}
-          ${esCiego(n) ? `<span class="ciego">${textoCiego(n)}</span>` : ""}
         </div>
+        ${fechaPublicacion(n.fecha)}
+        ${barraCobertura(n.cobertura)}
+        ${abierta && esCiego(n) ? `<span class="ciego">${textoCiego(n)}</span>` : ""}
         <div class="acciones">
           ${abierta
             ? `<button class="boton" data-abrir="${esc(n.id)}">Análisis completo →</button>

@@ -5,7 +5,7 @@ Puntos de retorno por si hay que deshacer un cambio de diseño.
 | Nombre | Commit | Fecha | Qué es |
 |---|---|---|---|
 | **Completa (v1)** | `f67d7374fa638bf42766c0ef3b089b61914d8499` | 12/12/2026 | Cada tarjeta muestra a la vista resumen, visión de tu mirada, fecha, cobertura y punto ciego, con el botón «Análisis completo». |
-| **Simplificada** | (este cambio) | 12/12/2026 | La tarjeta muestra solo foto, tema, impacto y titular. «Detalles» despliega lo que antes se veía a la vista; desde ahí «Análisis completo» abre la ficha entera. «Ocultar» la vuelve a plegar. |
+| **Simplificada** | (este cambio) | 12/12/2026 | La tarjeta muestra foto, tema, impacto, titular, fecha y cobertura. «Detalles» despliega el resumen, la visión y el punto ciego; desde ahí «Análisis completo» abre la ficha entera. «Ocultar» la vuelve a plegar. |
 
 ## Cómo volver a la versión completa
 
