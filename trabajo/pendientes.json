@@ -429,59 +429,651 @@
  ],
  "grupos": [
   {
-   "id": "4201234499",
+   "id": "e47ae47664",
    "articulos": [
     {
-     "id": "f5e63a3eb44b",
+     "id": "e0ff5f32eeae",
+     "fuente": "europapress",
+     "titulo": "Sánchez y Feijóo se reúnen este lunes en Moncloa para tratar el traspaso de poderes en un clima de desconfianza mutua",
+     "entradilla": "El choque entre Moncloa y Génova se ha acrecentado con la carta de Sánchez para aplazar el Presupuesto de la UE o las sanciones a Delcy",
+     "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html",
+     "fecha": "2026-12-13T10:59:49+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "bfecbb66eba5",
      "fuente": "lavanguardia",
-     "titulo": "Landaluce mantiene su autoridad ante Sakamoto y alcanza la final de las Next Gen",
-     "entradilla": "El madrileño supera al tenista japonés en cuatro mangas y se convierte en el segundo español en disputar la final del torneo que reúne a los mejores jugadores sub-20",
-     "url": "https://www.lavanguardia.com/deportes/tenis/20261212/11706961/landaluce-mantiene-autoridad-sakamoto-alcanza-final-next-gen.html",
-     "fecha": "2026-12-12T21:22:20+01:00",
+     "titulo": "Feijóo pedirá a Sánchez crear un equipo para el traspaso de poderes",
+     "entradilla": "El líder del PP considera “imprescindible empezar a trabajar en el intercambio de documentación”",
+     "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+     "fecha": "2026-12-13T12:17:10+01:00",
      "medio": "La Vanguardia",
      "linea": "centro",
      "nota": 8
     },
     {
-     "id": "2087fa42b209",
+     "id": "dc7627a2c57b",
+     "fuente": "eldiario",
+     "titulo": "Feijóo pide a Sánchez que designe un \"equipo negociador\" para el traspaso de poderes",
+     "entradilla": "Desde el PP consideran que es \"imprescindible\" comenzar a trabajar en el intercambio de documentación para afrontar la nueva etapa y avanzan que Núñez Feijóo pedirá a Sánchez en el encuentro que ambos tienen previsto mantener el lunes \"la designación formal de un equipo negociador\" Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el aterrizaje del nuevo Gobierno A falta",
+     "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html",
+     "fecha": "2026-12-13T11:29:38+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "ae3d0e498e71",
+     "fuente": "elmundo",
+     "titulo": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
+     "entradilla": "La reunión de este lunes en La Moncloa se produce en un clima de desconfianza mutua y tras tres años sin apenas interlocución Leer",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
+     "fecha": "2026-12-13T12:30:46+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "039c354de307",
+     "fuente": "abc",
+     "titulo": "Feijóo pedirá a Sánchez un equipo negociador para organizar el traspaso de poderes",
+     "entradilla": "El presidente del Partido Popular, Alberto Núñez Feijóo, solicitará formalmente este lunes al presidente del Gobierno en funciones, Pedro Sánchez, la designación de un equipo negociador encargado de articular el traspaso de poderes. El líder popular considera «imprescindible» empezar a trabajar de inmediato en el intercambio de documentación para afrontar con garantías una nueva etapa con un nuevo",
+     "url": "https://www.abc.es/espana/feijoo-pedira-sanchez-equipo-negociador-organizar-traspaso-20261213121655-nt.html",
+     "fecha": "2026-12-13T12:18:43+01:00",
+     "medio": "ABC",
+     "linea": "derecha",
+     "nota": 7
+    },
+    {
+     "id": "255b1c23a7c7",
+     "fuente": "elcorreo",
+     "titulo": "Feijóo le pedirá a Sánchez este lunes designar un equipo negociador para el traspaso de poderes",
+     "entradilla": "",
+     "url": "https://www.elcorreo.com/politica/feijoo-pedira-sanchez-lunes-designar-equipo-negociador-20261213125719-ntrc.html",
+     "fecha": "2026-12-13T13:37:45+01:00",
+     "medio": "El Correo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "8be9866df53e",
      "fuente": "20minutos",
-     "titulo": "Martín Landaluce disputará el título de las Next Gen ATP Finals después de tumbar a Rei Sakamoto",
-     "entradilla": "El tenista español, que ganó las semifinales del torneo en cuatro sets, disputará la final ante Darwin Blanch o Jan Kumstát.",
-     "url": "https://www.20minutos.es/deportes/tenis/martin-landaluce-disputara-titulo-las-next-gen-atp-finals-despues-tumbar-rei-sakamoto_7072696_0.html",
-     "fecha": "2026-12-12T22:00:34+01:00",
+     "titulo": "Feijóo le pedirá a Sánchez en su reunión de este lunes nombrar un equipo negociador para el traspaso de poderes",
+     "entradilla": "La petición ha sido avanzada este domingo por los populares, quienes ya se lo han comunicado a Moncloa.",
+     "url": "https://www.20minutos.es/nacional/feijoo-le-pedira-sanchez-su-reunion-este-lunes-nombrar-un-equipo-negociador-para-traspaso-poderes_7072776_0.html",
+     "fecha": "2026-12-13T13:40:43+01:00",
      "medio": "20minutos",
      "linea": "centro",
      "nota": 6
     },
     {
-     "id": "9854573b3381",
+     "id": "c8f461f13f02",
+     "fuente": "elespanol",
+     "titulo": "Feijóo pide a Sánchez formar un equipo negociador para el traspaso: \"Debe empezar ya el intercambio de documentos\"",
+     "entradilla": "El PP considera \"necesario\" establecer \"un canal de trabajo leal\" que agilice la puesta en funcionamiento del nuevo Gobierno. Más información: \"No se le puede pedir elegancia ni en sus últimos días\": el PP acusa a Sánchez de filtrar el plan del traspaso de poderes",
+     "url": "https://www.elespanol.com/espana/politica/20261213/feijoo-pide-sanchez-formar-equipo-negociador-traspaso-debe-empezar-intercambio-documentos/1003744492790_0.html",
+     "fecha": "2026-12-13T12:15:11+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "1c9a07a41265",
+     "fuente": "theobjective",
+     "titulo": "Feijóo le exigirá a Sánchez que nombre ya el equipo negociador del traspaso de poderes",
+     "entradilla": "El presidente del Partido Popular, Alberto Núñez Feijóo, le exigirá este lunes al presidente del Gobierno en funciones, Pedro Sánchez, que nombre ya el equipo negociador […]",
+     "url": "https://theobjective.com/espana/politica/2026-12-13/feijoo-sanchez-reunion-traspaso/",
+     "fecha": "2026-12-13T10:46:42+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "71591ef4ae9a",
      "fuente": "larazon",
-     "titulo": "Martín Landaluce contra Darwin Blanch: horario y dónde ver hoy la final de las Next Gen ATP Finals 2026",
-     "entradilla": "El español y el estadounidense ya se enfrentaron en la fase de grupos",
-     "url": "https://www.larazon.es/deportes/tenis/martin-landaluce-darwin-blanch-horario-donde-ver-hoy-final-next-gen-atp-finals-2026_202612136b1dc74a9b69b52b4e3f2473.html",
-     "fecha": "2026-12-13T06:01:00+01:00",
+     "titulo": "Feijóo pedirá a Sánchez que designe un equipo negociador para el traspaso de poderes",
+     "entradilla": "El presidente en funciones y el líder del PP se reunirán por primera vez en 21 meses en plena batalla por el relato de la herencia que deja el Gobierno socialista",
+     "url": "https://www.larazon.es/politica/feijoo-pedira-sanchez-que-designe-equipo-negociador-traspaso-poderes-desencuentros-bruselas_202612136b1e7a0fa2718e0ca320e622.html",
+     "fecha": "2026-12-13T11:57:51+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
     },
     {
-     "id": "da9dd340bd46",
+     "id": "829e56a721cc",
+     "fuente": "eldebate",
+     "titulo": "Feijóo pedirá a Sánchez designar un equipo negociador para el traspaso de poderes",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/espana/20261213/feijoo-pedira-sanchez-designar-equipo-negociador-traspaso-poderes_491161.html",
+     "fecha": "2026-12-13T12:13:26+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "5b78c629cf87",
+     "fuente": "diariodesevilla",
+     "titulo": "Feijoo pedirá a Sánchez que designe un equipo negociador para el traspaso de poderes",
+     "entradilla": "El líder del PP considera \"imprescindible empezar a trabajar en el intercambio de documentación\"",
+     "url": "https://www.diariodesevilla.es/espana/feijoo-pedira-sanchez-designe-equipo_0_2008728565.html",
+     "fecha": "2026-12-13T12:30:05+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "6abe28b51575",
+     "fuente": "libertaddigital",
+     "titulo": "Feijóo exige a Sánchez \"un equipo negociador\" para agilizar el traspaso de poderes",
+     "entradilla": "Fuentes del PP piden \"un canal de trabajo leal que agilice la puesta en funcionamiento del nuevo Gobierno\".",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-13/feijoo-exige-a-sanchez-un-equipo-negociador-para-agilizar-el-traspaso-de-poderes-7504999/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-13T13:22:47+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "f612709088",
+   "articulos": [
+    {
+     "id": "0d4a78b7c585",
+     "fuente": "europapress",
+     "titulo": "El nuevo Gobierno israelí anuncia el regreso de la representación diplomática a España",
+     "entradilla": "El nuevo ministro de Asuntos Exteriores israelí, Yair Lapid, ha anunciado este domingo el regreso de la representación diplomática a España y a Irlanda y el final de \"la política del boicot\".",
+     "url": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
+     "fecha": "2026-12-13T12:25:07+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "da07da298c27",
+     "fuente": "elpais",
+     "titulo": "Israel anuncia que devolverá a su embajador a España",
+     "entradilla": "El nuevo ministro de Asuntos Exteriores del país también ha ordenado reabrir la embajada en Irlanda",
+     "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+     "fecha": "2026-12-13T12:10:28+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "938f7d880b63",
+     "fuente": "eldiario",
+     "titulo": "El nuevo Gobierno de Israel anuncia que devolverá a su embajadora a España y que reabrirá su delegación en Irlanda",
+     "entradilla": "El antiguo Ejecutivo israelí, liderado por Netanyahu, retiró de forma temporal a su representante diplomática en España después de que Sánchez denunciase el genocidio en Gaza y reconociese el Estado de Palestina ANÁLISIS | Retoques cosméticos y equilibrios delicados: por qué el Gobierno de Eisenkot no cambiará nada para los palestinos El nuevo ministro de Asuntos Exteriores de Israel, Yair Lapid, ",
+     "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_1_13733019.html",
+     "fecha": "2026-12-13T11:51:47+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "e2b97dd7e9f8",
+     "fuente": "elmundo",
+     "titulo": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
+     "entradilla": "El nuevo ministro de Exteriores de Israel, yair Lapid, anunció también que su país reabrirá su embajada en Irlanda Leer",
+     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
+     "fecha": "2026-12-13T12:57:54+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "efd51e7ad325",
+     "fuente": "abc",
+     "titulo": "Israel anuncia que restablecerá su presencia diplomática en la embajada de España",
+     "entradilla": "El ministro de Exteriores de Israel, Yair Lapid, ha anunciado este domingo que restablecerán la representación diplomática de Israel en España e Irlanda tras el deterioro de las relaciones después de que Madrid y Dublín reconocieran el Estado palestino.Yair Lapid lo ha comunicado durante el traspaso de carteras con el anterior ministro saliente Gideon Sa'ar. «Lucharemos por la posición internacion",
+     "url": "https://www.abc.es/espana/israel-anuncia-restablecera-embajada-espana-20261213124531-nt.html",
+     "fecha": "2026-12-13T13:25:53+01:00",
+     "medio": "ABC",
+     "linea": "derecha",
+     "nota": 7
+    },
+    {
+     "id": "cffd2ea96a2a",
+     "fuente": "elcorreo",
+     "titulo": "Israel anuncia el regreso de su embajadora a España",
+     "entradilla": "",
+     "url": "https://www.elcorreo.com/politica/israel-anuncia-regreso-embajadora-espana-20261213132812-ntrc.html",
+     "fecha": "2026-12-13T13:28:13+01:00",
+     "medio": "El Correo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "b27a24fda64c",
+     "fuente": "20minutos",
+     "titulo": "Israel anuncia que devolverá a su embajadora a España: \"El país que recuerdan ha vuelto\"",
+     "entradilla": "El nuevo ministro de Exteriores israelí también ha anunciado que reabrirá su embajada en Irlanda, en un gesto por cerrar las crisis diplomáticas abiertas.",
+     "url": "https://www.20minutos.es/internacional/israel-anuncia-que-devolvera-su-embajadora-espana-pais-que-recuerdan-ha-vuelto-poder_7072789_0.html",
+     "fecha": "2026-12-13T12:52:00+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "999053a0d10f",
+     "fuente": "elespanol",
+     "titulo": "Israel anuncia que su embajadora volverá a España después de dos años de crisis por la guerra en Gaza",
+     "entradilla": "El ministro de Asuntos Exteriores asegura que el nuevo Gobierno de Gadi Eisenkot luchará por restaurar la imagen israelí en el mundo. Más información: Eisenkot destrona a Netanyahu: jura como primer ministro de Israel al conseguir el aval de los árabes y los ultraortodoxos",
+     "url": "https://www.elespanol.com/mundo/oriente-proximo/20261213/israel-anuncia-devolvera-embajadora-espana-recuperar-estatus-internacional/1003744492798_0.html",
+     "fecha": "2026-12-13T12:30:10+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "bd79750478c7",
+     "fuente": "theobjective",
+     "titulo": "Israel anuncia que devolverá a su embajadora a España y reabrirá embajada en Irlanda",
+     "entradilla": "El nuevo ministro de Asuntos Exteriores de Israel, Yair Lapid, ha anunciado este domingo que su país devolverá a su embajadora a Madrid y reabrirá su […]",
+     "url": "https://theobjective.com/internacional/2026-12-13/israel-embajada-espana-irlanda-diplomacia/",
+     "fecha": "2026-12-13T11:50:56+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "4795b67217e7",
+     "fuente": "eldebate",
+     "titulo": "Israel anuncia que devolverá a su embajadora a España tras años de crisis diplomática",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/internacional/20261213/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_491175.html",
+     "fecha": "2026-12-13T12:35:34+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "531f1dcc8c1e",
      "fuente": "as",
-     "titulo": "Landaluce sigue de dulce y alcanza la final en Italia",
-     "entradilla": "Martín supera a Sakamoto en cuatro sets y se suma a Alcaraz como los únicos españoles en llegar al duelo por el título de las NextGen Finals. Este domingo, otra vez ante Blanch.",
-     "url": "https://as.com/tenis/landaluce-sigue-de-dulce-y-alcanza-la-final-en-italia-f202612-n/",
-     "fecha": "2026-12-12T20:06:18+00:00",
+     "titulo": "Israel cambia de rumbo con España tras más de dos años de crisis diplomática: su embajadora volverá a Madrid",
+     "entradilla": "La crisis se remonta a mayo de 2024, cuando España reconoció oficialmente el Estado de Palestina, Sánchez calificó la guerra en Gaza de “genocidio” y anunció un embargo de armas.",
+     "url": "https://as.com/actualidad/politica/israel-cambia-de-rumbo-con-espana-tras-mas-de-dos-anos-de-crisis-diplomatica-su-embajadora-volvera-a-madrid-f202612-n/",
+     "fecha": "2026-12-13T12:25:40+00:00",
      "medio": "AS",
      "linea": "sin-linea",
      "nota": 6
     },
     {
-     "id": "e418f2c75a79",
+     "id": "2e70a2f42ea1",
+     "fuente": "diariodesevilla",
+     "titulo": "Israel anuncia que devolverá a su embajadora en España",
+     "entradilla": "El nuevo ministro de Exteriores de Israel, Yair Lapid, adelanta también que su país reabrirá su Embajada en Irlanda Anuncia un cambio de estrategia diplomática para recuperar el apoyo de aliados internacionales",
+     "url": "https://www.diariodesevilla.es/espana/israel-anuncia-devolvera-embajadora-espana_0_2008728781.html",
+     "fecha": "2026-12-13T12:57:38+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "4be2f9f4b8",
+   "articulos": [
+    {
+     "id": "124ef49eb9b9",
+     "fuente": "elpais",
+     "titulo": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+     "entradilla": "El presidente de Estados Unidos descarta por ahora una intervención militar inminente en la isla, pero advierte de un desenlace próximo ante el colapso económico",
+     "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+     "fecha": "2026-12-13T03:14:13+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "2769dc17f494",
+     "fuente": "lavanguardia",
+     "titulo": "Trump asegura que no prevé una acción militar inminente en Cuba",
+     "entradilla": "“No lo estamos contemplando, pero la isla está en una situación muy difícil” afirma el presidente de EE.UU.",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11707246/trump-asegura-preve-accion-militar-inminente-cuba.html",
+     "fecha": "2026-12-13T09:01:43+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "6bd289d84e63",
+     "fuente": "eldiario",
+     "titulo": "Trump, sobre una posible acción militar de EEUU contra Cuba: \"Todavía no estamos pensando en eso\"",
+     "entradilla": "El presidente de EEUU también anunció que Putin participará de forma telemática a través de Zoom en la cumbre del G20 y descartó la presencia virtual de Zelenski porque \"no es miembro\" Una avioneta entra en el espacio aéreo cubano, lanza panfletos contra el Gobierno sobre La Habana y aterriza en Florida El presidente de Estados Unidos, Donald Trump, afirmó este sábado que su Administración “todaví",
+     "url": "https://www.eldiario.es/internacional/trump-posible-accion-militar-eeuu-cuba-todavia-no-pensando_1_13732791.html",
+     "fecha": "2026-12-13T09:20:05+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "95b8c68d6ac1",
+     "fuente": "20minutos",
+     "titulo": "Trump asegura que \"todavía\" no piensa en una acción militar en Cuba, pero que sucederá \"en un futuro no muy lejano\"",
+     "entradilla": "A pesar de sus reticencias a hablar de la incursión militar en Cuba, el presidente de Estados Unidos ha dejado entrever que ya tienen perfilado quien será la figura que tome el mando del país.",
+     "url": "https://www.20minutos.es/internacional/trump-asegura-que-todavia-no-piensa-una-accion-militar-cuba-pero-que-sucedera-un-futuro-no-muy-lejano_7072753_0.html",
+     "fecha": "2026-12-13T11:27:07+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "8066bf5db422",
+     "fuente": "elespanol",
+     "titulo": "Trump dice que \"todavía\" no contempla una acción militar contra Cuba pero \"en un futuro no muy lejano\" algo ocurrirá",
+     "entradilla": "El mandatario estadounidense ha evitado hablar de una figura de transición política para el país caribeño. Más información: EEUU ofrece a los líderes cubanos exiliarse a Turquía como ya le propuso a Maduro o una posible invasión militar",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261213/trump-dice-todavia-no-contempla-accion-militar-cuba-evita-hablar-figura-transicion-politica/1003744492695_0.html",
+     "fecha": "2026-12-13T09:36:07+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "2fa0f96760bb",
+     "fuente": "theobjective",
+     "titulo": "Trump asegura que «todavía» no contempla una acción militar contra Cuba",
+     "entradilla": "El presidente de Estados Unidos, Donald Trump, ha afirmado este sábado en declaraciones ante los medios que «todavía» no piensa en realizar alguna acción militar contra […]",
+     "url": "https://theobjective.com/internacional/2026-12-13/trump-accion-militar-cuba/",
+     "fecha": "2026-12-13T07:19:10+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "de39a442178e",
+     "fuente": "larazon",
+     "titulo": "Trump asegura que \"todavía\" no prevé una acción militar contra Cuba",
+     "entradilla": "Miguel Díaz-Canel advierte de que las amenazas de agresión de EE. UU son \"reales y crecientes\"",
+     "url": "https://www.larazon.es/internacional/trump-asegura-que-todavia-preve-accion-militar-cuba_202612136b1e5fe4ecb81f0eaeea5893.html",
+     "fecha": "2026-12-13T10:05:40+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "de44a5c4a5",
+   "articulos": [
+    {
+     "id": "9dd4a1dddf41",
+     "fuente": "elpais",
+     "titulo": "El Reino Unido investiga al expríncipe Andrés por facilitar tratos entre Epstein y Gadafi",
+     "entradilla": "El hermano de Carlos III de Inglaterra propició encuentros entre el multimillonario pedófilo y el dictador para potenciales negocios en Libia",
+     "url": "https://elpais.com/internacional/2026-12-13/el-reino-unido-investiga-al-exprincipe-andres-por-facilitar-tratos-entre-epstein-y-gadafi.html",
+     "fecha": "2026-12-13T11:27:44+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "147c54b81fab",
+     "fuente": "lavanguardia",
+     "titulo": "El expríncipe Andrés investigado por su posible mediación entre Epstein y el libio Gadafi",
+     "entradilla": "Una serie de correos de 2010 publicados hoy por The Sunday Times muestran como el noble británico trató de propiciar una serie de encuentros o tratos entre Epstein y Gadafi",
+     "url": "https://www.lavanguardia.com/gente/20261213/11707325/exprincipe-andres-investigado-posible-mediacion-epstein-libio-gadafi.html",
+     "fecha": "2026-12-13T11:44:07+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "7703dff73e6d",
+     "fuente": "eldiario",
+     "titulo": "Nuevo escándalo del expríncipe Andrés: la policía investiga su supuesta mediación entre Epstein y Gadafi",
+     "entradilla": "El diario The Sunday Times publica hoy una serie de correos intercambiados entre el hermano del rey Carlos III y el pederasta en los cuales se habla de encuentros y tratos entre este y dictador libio Muamar Gadafi Los archivos de Epstein revelan nuevas imágenes y correos del expríncipe Andrés comprometedores El expríncipe Andrés, hermano del rey Carlos III hoy desposeído de todos sus títulos, es a",
+     "url": "https://www.eldiario.es/internacional/nuevo-escandalo-exprincipe-andres-policia-investiga-supuesta-mediacion-epstein-gadafi_1_13732955.html",
+     "fecha": "2026-12-13T10:54:58+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "409100f041ac",
+     "fuente": "20minutos",
+     "titulo": "Investigan al expríncipe Andrés por su presunta mediación entre Epstein y Gadafi",
+     "entradilla": "Los correos publicados por 'The Sunday Times' revelan que el hermano de Carlos III habría facilitado contactos entre Epstein y el dictador libio en 2010.",
+     "url": "https://www.20minutos.es/gente/investigan-exprincipe-andres-por-su-presunta-mediacion-entre-epstein-gadafi_7072774_0.html",
+     "fecha": "2026-12-13T12:12:01+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "4b30966a661c",
+     "fuente": "elespanol",
+     "titulo": "La policía investiga al expríncipe Andrés por sus vínculos con Gadafi: movió hilos para una cita con Epstein",
+     "entradilla": "Los agentes de Thames Valley examinan los contactos del hermano de Carlos III con el difunto dictador libio y con el entorno del depuesto líder tunecino. Más información: El expríncipe Andrés, sin escapatoria: las 80 páginas que probarían su \"mala conducta\" en el ejercicio de cargos públicos",
+     "url": "https://www.elespanol.com/corazon/casas-reales/20261213/policia-investiga-exprincipe-andres-vinculos-gadafi-movio-hilos-cita-epstein/1003744492719_0.html",
+     "fecha": "2026-12-13T11:05:17+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "fa824cd82926",
+     "fuente": "eldebate",
+     "titulo": "El Reino Unido investiga al expríncipe Andrés por mediar entre Epstein y el dictador libio Gadafi",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/internacional/20261213/reino-unido-investiga-exprincipe-andres-mediar-entre-epstein-dictador-libio-gadafi_491183.html",
+     "fecha": "2026-12-13T13:19:39+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "68f8b64bb5c0",
+     "fuente": "diariodesevilla",
+     "titulo": "El Reino Unido investiga al ex príncipe Andrés por mediar entre Eipstein y Gadafi",
+     "entradilla": "'The Sunday Times' publica correos entre el hermano del rey Carlos III y el pederasta en los que habla de encuentros y tratos entre este y el dictador libio",
+     "url": "https://www.diariodesevilla.es/mundo/reino-unido-investiga-ex-principe_0_2008728897.html",
+     "fecha": "2026-12-13T13:09:27+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "f2ae9e4aeb",
+   "articulos": [
+    {
+     "id": "78068facd8e4",
+     "fuente": "europapress",
+     "titulo": "Estos son los ocho presidentes autonómicos que prevén subirse el sueldo en 2027",
+     "entradilla": "Los presidentes de Aragón, Cantabria, Castilla-La Mancha, Navarra, Extremadura, Galicia, La Rioja y Asturias son los líderes territoriales que, hasta el momento, han previsto en sus cuentas públicas un incremento salarial para el próximo año 2027 en consonancia con la subida preparada para los funcionarios de hasta el 4,5%.",
+     "url": "https://www.europapress.es/nacional/noticia-son-ocho-presidentes-autonomicos-preven-subirse-sueldo-2027-20261213103954.html",
+     "fecha": "2026-12-13T09:39:54+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "bcb127d62b82",
+     "fuente": "lavanguardia",
+     "titulo": "Al menos ocho presidentes autonómicos prevén subirse el sueldo en 2027",
+     "entradilla": "Los presidentes de Aragón, Cantabria, Castilla-La Mancha, Navarra, Extremadura, Galicia, La Rioja y Asturias contemplan esa subida, mientras que la de Madrid y el de Canarias optan por congelarlo",
+     "url": "https://www.lavanguardia.com/politica/20261213/11707301/ocho-presidentes-autonomicos-preven-subirse-sueldo-2027.html",
+     "fecha": "2026-12-13T11:06:14+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "feeed9ba6ade",
+     "fuente": "20minutos",
+     "titulo": "Al menos ocho presidentes autonómicos tienen previsto subirse el sueldo en 2027",
+     "entradilla": "Algunas CCAA todavía no han presentado sus presupuestos, aunque Ayuso y Clavijo han decidido congelar su salario. El presidente que más gana es el catalán Salvador Illa con 143.635 euros al año.",
+     "url": "https://www.20minutos.es/nacional/menos-ocho-presidentes-autonomicos-tienen-previsto-subirse-sueldo-2027_7072752_0.html",
+     "fecha": "2026-12-13T11:09:18+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "b559b9098efa",
+     "fuente": "eldebate",
+     "titulo": "Ocho presidentes autonómicos se subirán el sueldo el próximo año, mientras Ayuso y Clavijo lo mantendrán congelado",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/espana/madrid/20261213/ayuso-mantendra-ano-viene-sueldo-congelado-mientras-otros-ocho-presidentes-autonomicos-suben_491151.html",
+     "fecha": "2026-12-13T11:33:28+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "833ba70650",
+   "articulos": [
+    {
+     "id": "078a32c4e04e",
+     "fuente": "europapress",
+     "titulo": "Trump anuncia que Putin participará por videoconferencia en la cumbre del G20",
+     "entradilla": "El presidente de Estados Unidos, Donald Trump, ha anunciado que si homólogo ruso, Vladimir Putin, intervendrá por videoconferncia en la cumbre del G20, que se celebrará los próximos 14 y 15 de diciembre en Miami, en el estado estadounidense de Florida, mientras que ha descartado nuevamente la participación del mandatario ucraniano, Volodimir Zelenski, al recordar que Ucrania no pertenece a este fo",
+     "url": "https://www.europapress.es/internacional/noticia-trump-anuncia-putin-participara-videoconferencia-cumbre-g20-20261213091244.html",
+     "fecha": "2026-12-13T08:12:44+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "4d7ad73cafe0",
+     "fuente": "lavanguardia",
+     "titulo": "Trump anuncia que Putin participará a través de Zoom en el G20",
+     "entradilla": "El presidente estadounidense descartó la presencia virtual del mandatario ucraniano, Volodímir Zelenski, porque “no es miembro del G20”",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11707228/trump-anuncia-putin-participara-traves-zoom-g20.html",
+     "fecha": "2026-12-13T06:35:13+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "6f281cdeb774",
+     "fuente": "20minutos",
+     "titulo": "Trump anuncia que Putin participará por Zoom en el G20",
+     "entradilla": "El ministro de Exteriores ruso, Serguéi Lavrov, acudirá presencialmente a la cumbre, mientras que la exclusión de Zelenski ha generado malestar en Kiev.",
+     "url": "https://www.20minutos.es/internacional/trump-anuncia-que-putin-participara-traves-zoom-g20_7072728_0.html",
+     "fecha": "2026-12-13T10:04:14+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "2ac0569f76db",
+     "fuente": "theobjective",
+     "titulo": "Trump anuncia que Putin participará por videoconferencia en el G20",
+     "entradilla": "El presidente de Estados Unidos, Donald Trump, ha anunciado que su homólogo ruso, Vladimir Putin, intervendrá por videoconferencia en la cumbre del G20, que se celebrará […]",
+     "url": "https://theobjective.com/internacional/2026-12-13/trump-putin-zelenski-g20-participacion/",
+     "fecha": "2026-12-13T12:42:46+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "aec0a8e712",
+   "articulos": [
+    {
+     "id": "f2def5e74481",
+     "fuente": "lavanguardia",
+     "titulo": "La Guardia Civil rescata a 68 perros en mal estado en Amposta",
+     "entradilla": "La actuación de los agentes también ha permitido activar los recursos sociales necesarios para atender a su propietario, un vecino en una situación de especial vulnerabilidad personal, sanitaria y económica",
+     "url": "https://www.lavanguardia.com/local/catalunya/20261213/11707251/guardia-civil-rescata-68-perros-mal-amposta.html",
+     "fecha": "2026-12-13T10:20:14+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "0b30ebcb719d",
+     "fuente": "elconfidencial",
+     "titulo": "La Guardia Civil rescata a 68 perros en Amposta (Tarragona) y activa ayuda social para propietario en situación vulnerable",
+     "entradilla": "La protectora Engrescats asumirá la atención veterinaria, mientras los servicios municipales apoyan al dueño, afectado por problemas de salud y económicos",
+     "url": "https://www.elconfidencial.com/espana/2026-12-13/guardia-civil-perros-amposta-1tna-1tps_4483226/",
+     "fecha": "2026-12-13T11:34:00+01:00",
+     "medio": "El Confidencial",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "76aaa8dfa6d9",
+     "fuente": "20minutos",
+     "titulo": "Rescatan a 68 perros en una finca en Amposta y la Guardia Civil activa la ayuda al propietario en situación vulnerable",
+     "entradilla": "Los animales presentaban importantes carencias higiénico-sanitarias y carecían de cartilla veterinaria.",
+     "url": "https://www.20minutos.es/cataluna/tarragona/rescatan-68-perros-una-finca-amposta-guardia-civil-activa-ayuda-social-para-propietario-situacion-vulnerable_7072729_0.html",
+     "fecha": "2026-12-13T10:12:10+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "c99581f6b5a2",
+     "fuente": "larazon",
+     "titulo": "La Guardia Civil rescata a 68 perros que se reproducían sin control en Amposta: el propietario, en situación de gran vulnerabilidad",
+     "entradilla": "Las quejas de los vecinos alertaron a los agentes, que derivaron al dueño a los servicios sociales",
+     "url": "https://www.larazon.es/cataluna/guardia-civil-rescata-68-perros-que-reproducian-control-amposta-propietario-situacion-gran-vulnerabilidad_202612136b1e68c5ecb81f0eaeea5d2e.html",
+     "fecha": "2026-12-13T10:43:33+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "a346d60dcd",
+   "articulos": [
+    {
+     "id": "1388bd04ca01",
+     "fuente": "lavanguardia",
+     "titulo": "Dónde ver el Deportivo - Athletic Club: día y hora del partido de LaLiga",
+     "entradilla": "Deportivo y Athletic llegan separados por cinco puntos y con ganas de asomarse a la zona tranquila de la tabla. El duelo, que no se jugaba en Primera desde 2018, se emite en Movistar Plus",
+     "url": "https://www.lavanguardia.com/comprar/cultura-ocio/20261213/11705853/donde-ver-deportivo-athletic-dia-hora-partido-laliga-ea-sports-mkt-movi.html",
+     "fecha": "2026-12-13T07:50:00+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "3bfc93e1e6e7",
+     "fuente": "larazon",
+     "titulo": "El Madrid se juega seguir en la pelea por LaLiga ante Osasuna: así puedes verlo en DAZN",
+     "entradilla": "LaLiga EA Sports",
+     "url": "https://www.larazon.es/tecnologia-consumo/operadoras/madrid-se-juega-seguir-pelea-laliga-osasuna-asi-puedes-verlo-dazn_202612136b1bc8619b69b52b4e3e0e09.html",
+     "fecha": "2026-12-13T11:00:00+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "b87571d67fe9",
+     "fuente": "as",
+     "titulo": "Atlético - Valencia hoy, en directo: partido de LaLiga EA Sports en vivo",
+     "entradilla": "Sigue el Atlético de Madrid vs Valencia, hoy en vivo y en directo online, partido de la jornada 16 de LaLiga EA Sports en el Metropolitano, a través de AS.com.",
+     "url": "https://as.com/futbol/primera/atletico-valencia-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+     "fecha": "2026-12-13T12:52:06+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "334411099d66",
      "fuente": "mundodeportivo",
-     "titulo": "Landaluce alcanza la final de las Finales Next Gen con autoridad",
-     "entradilla": "El español Martín Landaluce se clasificó este sábado para la final de las Finales Next Gen de Reggio Calabria (Italia) tras imponerse al japonés Rei Sakamoto en cuatro mangas (4-0, 3(4)-4, 4-2, 4-3 (4), en un partido que dominó de nuevo con autoridad, aunque con más dificultades que en los anteriores, y en el que cedió su primer set.",
-     "url": "https://www.mundodeportivo.com/tenis/20261212/1004262329/landaluce-alcanza-final-finales-next-gen-autoridad.html",
-     "fecha": "2026-12-12T21:07:49+01:00",
+     "titulo": "El Real Madrid de Mourinho mide la racha de un renacido Osasuna: la estrategia para ver el partido ahorrando 60€ al año",
+     "entradilla": "El Santiago Bernabéu se viste de gala para albergar un vibrante duelo donde el Real Madrid necesita disipar dudas en LaLiga EA Sports. Enfrente estará un Osasuna en racha dispuesto a dar la gran sorpresa de la jornada. Será un choque que nadie quiere perderse y que puedes ver en DAZN con una oferta que vale la pena.",
+     "url": "https://www.mundodeportivo.com/elrecomendador/deportes/20261213/1004261748/real-madrid-mourinho-mide-racha-renacido-osasuna-estrategia-ver-partido-ahorrando-60e-ano-mkt-dasp.html",
+     "fecha": "2026-12-13T08:00:00+01:00",
      "medio": "Mundo Deportivo",
      "linea": "sin-linea",
      "nota": 6
@@ -490,48 +1082,48 @@
    "boe": []
   },
   {
-   "id": "84cf167850",
+   "id": "c9f23dba24",
    "articulos": [
     {
-     "id": "a2aefbf541aa",
-     "fuente": "elcorreo",
-     "titulo": "Netanyahu llama a sus seguidores a manifestarse contra el Gobierno de Eisenkot en Tel Aviv",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/internacional/oriente-proximo/netanyahu-llama-seguidores-manifestarse-gobierno-eisenkot-tel-20261212190654-ntrc.html",
-     "fecha": "2026-12-12T19:06:54+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "0390a4db3987",
-     "fuente": "heraldo",
-     "titulo": "Netanyahu llama a sus seguidores a manifestarse contra el Gobierno de Eisenkot en Tel Aviv",
-     "entradilla": "La convocatoria del ex primer ministro coincide con otra concentración de apoyo al nuevo Ejecutivo, organizada por familiares de víctimas del 7 de octubre.",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/13/medio-netanyahu-llama-sus-seguidores-manifestarse-contra-gobierno-eisenkot-tel-aviv-2076699.html",
-     "fecha": "2026-12-13T05:00:00+01:00",
-     "medio": "Heraldo de Aragón",
+     "id": "6808e7b9f78e",
+     "fuente": "lavanguardia",
+     "titulo": "Dos detenidos por poseer miles de archivos y vídeos de contenido pedófilo",
+     "entradilla": "A uno de los arrestados se le localizaron en sus equipos informáticos 140.000 descargas de archivos y 2.000 videos con contenido pedófilo",
+     "url": "https://www.lavanguardia.com/local/baleares/20261213/11707267/dos-detenidos-poseer-miles-archivos-videos-contenido-pedofilo.html",
+     "fecha": "2026-12-13T10:08:43+01:00",
+     "medio": "La Vanguardia",
      "linea": "centro",
-     "nota": 7
+     "nota": 8
     },
     {
-     "id": "8b7089fae630",
+     "id": "fe10319b517a",
      "fuente": "20minutos",
-     "titulo": "Cinco detenidos en los disturbios producidos en una manifestación contra el nuevo Gobierno de Gadi Eisenkot en Tel Aviv",
-     "entradilla": "Esta protesta se ha producido al mismo tiempo que otra en sentido contrario, a favor del nuevo gobierno que ha desalojado a Netanyahu del poder.",
-     "url": "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html",
-     "fecha": "2026-12-12T21:59:27+01:00",
+     "titulo": "Dos detenidos en Mallorca por poseer 140.000 archivos y 2.000 vídeos de contenido pedófilo",
+     "entradilla": "A los dos se les acusa ahora de un delito de posesión de pornografía infantil y de corrupción de menores.",
+     "url": "https://www.20minutos.es/baleares/dos-detenidos-mallorca-por-poseer-140-000-archivos-2-000-videos-contenido-pedofilo_7072737_0.html",
+     "fecha": "2026-12-13T10:28:18+01:00",
      "medio": "20minutos",
      "linea": "centro",
      "nota": 6
     },
     {
-     "id": "2085606bf065",
+     "id": "7016609001ef",
+     "fuente": "theobjective",
+     "titulo": "Detienen a dos hombres por descargarse más de 140.000 archivos de pornografía infantil",
+     "entradilla": "La Policía Nacional han detenido a dos hombres en Palma por, supuestamente, encontrarles en sus dispositivos más de 140.000 archivos y 2.000 vídeos con contenido pedófilo. […]",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-13/detenidos-hombres-palma-pornografia-pedofilia/",
+     "fecha": "2026-12-13T11:42:19+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "beaa9d39f42a",
      "fuente": "larazon",
-     "titulo": "Dieciséis detenidos en los disturbios durante la manifestación contra el Gobierno de Eisenkot en Tel Aviv",
-     "entradilla": "Las calles de Tel Aviv también reúnen a miles de israelíes celebrando el cambio político tras dos décadas de Netanyahu en el poder",
-     "url": "https://www.larazon.es/internacional/cinco-detenidos-disturbios-manifestacion-gobierno-eisenkot-tel-aviv_202612126b1dc3efd217125ea39c492f.html",
-     "fecha": "2026-12-12T23:00:15+01:00",
+     "titulo": "Detenidos dos hombres en Palma por descargarse más de 140.000 archivos de pornografía infantil",
+     "entradilla": "Grupo de Delitos Tecnológicos de la Policía Nacional",
+     "url": "https://www.larazon.es/sociedad/detenidos-dos-hombres-palma-descargarse-mas-140000-archivos-pornografia-infantil_202612136b1e678eecb81f0eaeea5cae.html",
+     "fecha": "2026-12-13T10:38:22+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
@@ -540,40 +1132,129 @@
    "boe": []
   },
   {
-   "id": "6030633343",
+   "id": "76acabfb07",
    "articulos": [
     {
-     "id": "b2a85bfd5287",
-     "fuente": "elconfidencial",
-     "titulo": "Abascal, en su primer acto fuera de España, apuesta por \"un cambio político profundo pero tranquilo\"",
-     "entradilla": "El líder de Vox participa en el foro Atreju de Roma con la primera ministra italiana en primera fila y esquiva hablar de las negociaciones con el PP. Ante sus aliados, carga contra la regulación de la UE y reivindica el eje Madrid-Roma",
-     "url": "https://www.elconfidencial.com/espana/2026-12-12/abascal_4483133/",
-     "fecha": "2026-12-12T20:46:00+01:00",
-     "medio": "El Confidencial",
+     "id": "4c50c0551316",
+     "fuente": "lavanguardia",
+     "titulo": "Muere apuñalado un joven en Sevilla tras una discusión por el volumen de la música del coche",
+     "entradilla": "El autor de la agresión recriminó inicialmente el volumen del sonido; después bajó para encararse con los que estaban en el vehículo y atacó a uno de ellos con un objeto punzante",
+     "url": "https://www.lavanguardia.com/local/andalucia/20261213/11707278/muere-apunalado-joven-sevilla-discutir-volumen-musica-coche.html",
+     "fecha": "2026-12-13T10:46:01+01:00",
+     "medio": "La Vanguardia",
      "linea": "centro",
-     "nota": 7
+     "nota": 8
     },
     {
-     "id": "903a59ef2b99",
+     "id": "f5ad59f024e8",
+     "fuente": "20minutos",
+     "titulo": "Muere apuñalado un joven en Sevilla tras discutir por el volumen de la música de un coche",
+     "entradilla": "La Policía Nacional ha detenido al presunto agresor en su domicilio tras el ataque, ocurrido en el barrio de la Macarena.",
+     "url": "https://www.20minutos.es/andalucia/sevilla/muere-apunalado-un-joven-sevilla-tras-discutir-por-volumen-musica-un-coche_7072742_0.html",
+     "fecha": "2026-12-13T10:41:34+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "c41e22133fcb",
+     "fuente": "diariodesevilla",
+     "titulo": "Matan a un joven en la Macarena en una discusión por la música elevada de un coche",
+     "entradilla": "La Policía Nacional ha detenido al presunto autor del crimen, un hombre de 43 años vecino de la Carrasca El Cerezo, un estallido que se veía venir",
+     "url": "https://www.diariodesevilla.es/sevilla/matan-joven-macarena-discusion-musica_0_2008727224.html",
+     "fecha": "2026-12-13T08:50:26+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "cea74283d70e",
+     "fuente": "libertaddigital",
+     "titulo": "Muere apuñalado un joven en Sevilla tras una riña por el volumen de la música de un coche",
+     "entradilla": "La Policía Nacional arresta al presunto autor en el distrito de la Macarena después de asestar a la víctima una herida mortal en el corazón.",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-13/muere-apunalado-un-joven-en-sevilla-tras-una-rina-por-el-volumen-de-la-musica-de-un-coche-7504921/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-13T10:48:57+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "abf8b87cfa",
+   "articulos": [
+    {
+     "id": "4c78877c7c36",
+     "fuente": "elpais",
+     "titulo": "Hallado en Madrid un asentamiento alano del siglo V, el primero de la península Ibérica",
+     "entradilla": "Los arqueólogos han encontrado en El Salmoral una necrópolis, 400 estructuras y porcelana china de la Ruta de la Seda",
+     "url": "https://elpais.com/cultura/2026-12-12/hallado-en-madrid-un-asentamiento-alano-del-siglo-v-el-primero-de-la-peninsula-iberica.html",
+     "fecha": "2026-12-12T04:30:01+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "4c78877c7c36",
+     "fuente": "cincodias",
+     "titulo": "Hallado en Madrid un asentamiento alano del siglo V, el primero de la península Ibérica",
+     "entradilla": "Los arqueólogos han encontrado en El Salmoral una necrópolis, 400 estructuras y porcelana china de la Ruta de la Seda",
+     "url": "https://elpais.com/cultura/2026-12-12/hallado-en-madrid-un-asentamiento-alano-del-siglo-v-el-primero-de-la-peninsula-iberica.html",
+     "fecha": "2026-12-12T04:30:01+00:00",
+     "medio": "Cinco Días",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "8b2a625c5232",
+     "fuente": "xataka",
+     "titulo": "Hallan en Madrid un poblado alano del siglo V: es el primero descubierto en la península ibérica",
+     "entradilla": "Los alanos eran un grupo de pastores nómadas de origen étnico irano pero de diferentes procedencias. Entraron en Hispania en el año 409, junto con los vándalos y los suevos. Ahora, un estudio reciente sitúa su presencia en la Comunidad de Madrid, concretamente en Parla. Este sería el primer asentamiento alano documentado de toda la península ibérica y tenía de todo: viviendas, instalaciones produc",
+     "url": "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
+     "fecha": "2026-12-13T13:15:31+01:00",
+     "medio": "Xataka",
+     "linea": "sin-linea",
+     "nota": 7
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "a7c7442fb0",
+   "articulos": [
+    {
+     "id": "af8bd2bd3c61",
+     "fuente": "lavanguardia",
+     "titulo": "Dos jóvenes muertos y tres en estado crítico tras asistir a un festival de música en Sidney",
+     "entradilla": "“Once personas fueron acusadas de posesión de drogas prohibidas y tres de suministrarlas",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11707276/dos-jovenes-muertos-tres-critico-asistir-festival-musica-sidney.html",
+     "fecha": "2026-12-13T10:39:58+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "aa27ef7fcebd",
      "fuente": "elmundo",
-     "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
-     "entradilla": "\"¡Santiago! ¡Santiago! ¡Santiago!\". El líder de Vox, aclamado en el congreso anual del partido de Meloni, en su primer viaje fuera de España tras las elecciones Leer",
-     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
-     "fecha": "2026-12-12T20:42:20+01:00",
+     "titulo": "Dos jóvenes muertos y tres en estado critico tras asistir a un festival de música en Sídney",
+     "entradilla": "La Policía encontró diversas drogas prohibidas en el festival Leer",
+     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e3fe5e4d4d86b288b4570.html",
+     "fecha": "2026-12-13T08:03:13+01:00",
      "medio": "El Mundo",
      "linea": "centro-derecha",
      "nota": 7
     },
     {
-     "id": "8742ed2a5508",
-     "fuente": "heraldo",
-     "titulo": "Un cambio en España y en Europa",
-     "entradilla": "Cartas al director de HERALDO: Un cambio en España y en Europa",
-     "url": "https://www.heraldo.es/noticias/opinion/2026/12/12/cartas-director-heraldo-un-cambio-espana-europa-2076514.html",
-     "fecha": "2026-12-12T22:00:00+01:00",
-     "medio": "Heraldo de Aragón",
+     "id": "0d2eaa36a2cc",
+     "fuente": "20minutos",
+     "titulo": "Dos jóvenes muertos y tres en estado crítico tras asistir a un festival de música",
+     "entradilla": "Los fallecidos son dos jóvenes de 22 y 27 años, mientras que dos chicas de 18 y 20 años y otro de 22 se encuentran en estado crítico.",
+     "url": "https://www.20minutos.es/internacional/dos-jovenes-muertos-tres-estado-critico-tras-asistir-un-festival-musica-sidney_7072722_0.html",
+     "fecha": "2026-12-13T09:28:43+01:00",
+     "medio": "20minutos",
      "linea": "centro",
-     "nota": 7
+     "nota": 6
     }
    ],
    "boe": []
@@ -618,331 +1299,79 @@
    "boe": []
   },
   {
-   "id": "6a5a1a424a",
+   "id": "b2fce54dc7",
    "articulos": [
     {
-     "id": "e7d28af84c6d",
-     "fuente": "elpais",
-     "titulo": "El Barcelona líder no tiene piedad del colista Málaga",
-     "entradilla": "El mismo equipo que batió al City goleó al Málaga con Fermín de protagonista",
-     "url": "https://elpais.com/deportes/futbol/2026-12-12/el-barcelona-lider-no-tiene-piedad-del-colista-malaga.html",
-     "fecha": "2026-12-12T20:32:27+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "c4025ea3d40f",
-     "fuente": "elespanol",
-     "titulo": "Fermín lidera la goleada de un Barça que no tiene piedad del Málaga, que sigue colista y sin conocer la victoria en La Liga",
-     "entradilla": "El conjunto azulgrana sentenció en la primera parte con el doblete del mediapunta y el gol de Raphinha. Gabriel Jesús y Adeyemi se unieron a la fiesta en la segunda mitad.",
-     "url": "https://www.elespanol.com/deportes/futbol/20261212/fermin-lidera-goleada-barca-no-piedad-malaga-sigue-colista-sin-conocer-victoria-liga/1003744492540_0.html",
-     "fecha": "2026-12-12T20:24:54+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "c45f2d0f6fa6",
-     "fuente": "libertaddigital",
-     "titulo": "El Barça arrasa al colista y sigue imparable",
-     "entradilla": "Seis goles de los azulgranas en La Rosaleda (0-6), con dobletes de Fermín y Gabriel Jesus. También marcaron Raphinha y Adeyemi.",
-     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-12/el-barca-arrasa-al-colista-y-sigue-imparable-7504878/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-12T20:36:58+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "7437fd8606",
-   "articulos": [
-    {
-     "id": "0ce076c80e52",
-     "fuente": "heraldo",
-     "titulo": "El PP ve el regreso de Puigdemont como \"el último ejemplo de degradación\" del Gobierno de Sánchez",
-     "entradilla": "Los populares afirman que es \"justicia divina\" que el expresidente catalán vuelva cuando el presidente en funciones \"se va\" tras perder las elecciones",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/12/pp-ve-regreso-puigdemont-como-ultimo-ejemplo-degradacion-gobierno-sanchez-2076658.html",
-     "fecha": "2026-12-12T16:57:59+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "b02ebc6ac073",
-     "fuente": "20minutos",
-     "titulo": "El Gobierno de Ayuso culpa a Sánchez del regreso del \"golpista\" Puigdemont",
-     "entradilla": "El consejero madrileño ha calificado de \"gran traición a España y a los españoles\" la aprobación de la ley de amnistía durante la pasada legislatura.",
-     "url": "https://www.20minutos.es/madrid/gobierno-ayuso-culpa-sanchez-regreso-golpista-puigdemont-gracias-una-ley-amnistia-corrupta_7072638_0.html",
-     "fecha": "2026-12-12T16:09:55+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "30f97d57cad0",
-     "fuente": "libertaddigital",
-     "titulo": "El regreso del golpista y el \"legado\" de Sánchez",
-     "entradilla": "La vuelta del golpista es, junto a la corrupción, el asalto a los poderes del Estado y la colonización de los organismos públicos, el \"legado\" de Sánchez.",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-11/editorial-el-regreso-del-golpista-y-el-legado-de-sanchez-7504644/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-11T21:01:42+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "899a578912",
-   "articulos": [
-    {
-     "id": "4997f4fe5687",
-     "fuente": "20minutos",
-     "titulo": "Los dos síntomas específicos de Perijove, la nueva variante de covid que vigila la OMS y ha llegado a España",
-     "entradilla": "Los médicos sostienen que esta cepa es más activa y se une con mayor eficacia a nuestras células para causar la covid-19.",
-     "url": "https://www.20minutos.es/salud/sintomas-especificos-perijove-nueva-variante-covid-vigila-oms-llegado-espana_7072572_0.html",
-     "fecha": "2026-12-12T16:32:50+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "b1e87447eea3",
-     "fuente": "as",
-     "titulo": "España registra casos de ‘Perijove’, una nueva variante del coronavirus: estos son los síntomas",
-     "entradilla": "La subvariante PJ.2.1 presenta 24 mutaciones y ya se ha detectado en España, aunque su propagación todavía es minoritaria.",
-     "url": "https://as.com/actualidad/sociedad/espana-registra-casos-de-perijove-una-nueva-variante-del-coronavirus-estos-son-los-sintomas-f202612-n/",
-     "fecha": "2026-12-12T19:15:10+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "edfcb4d128af",
-     "fuente": "libertaddigital",
-     "titulo": "Perijove, la nueva variante del covid que vigila la OMS y que ya circula en España: síntomas y riesgos",
-     "entradilla": "La variante PJ.2.1, descendiente de ómicron, ya se ha extendido a una veintena de países.",
-     "url": "https://www.libertaddigital.com/ciencia-tecnologia/salud/2026-12-12/perijove-la-nueva-variante-del-covid-que-vigila-la-oms-y-que-ya-circula-en-espana-sintomas-y-riesgos-7504882/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-12T21:17:36+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "80c9465df9",
-   "articulos": [
-    {
-     "id": "b43de77c6f22",
-     "fuente": "elpais",
-     "titulo": "¿Cómo se ideó el retorno en avión de Puigdemont? Equipo conocido, Air Force Cat y la Guardia Civil en la pista",
-     "entradilla": "El expresidente catalán se encomienda al mismo grupo que ideó su repentina aparición en Barcelona en 2024 para fletar el vuelo que lo trae de vuelta a Cataluña",
-     "url": "https://elpais.com/espana/catalunya/2026-12-13/como-se-fraguo-el-retorno-en-avion-de-puigdemont-equipo-conocido-air-force-cat-y-la-guardia-civil-en-la-pista.html",
-     "fecha": "2026-12-13T04:15:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "c6cc86a2ebfd",
+     "id": "5781f2651805",
      "fuente": "lavanguardia",
-     "titulo": "El bautismo del ‘Cat Force One’ de Puigdemont",
-     "entradilla": "Los únicos políticos que acompañaron al líder de Junts en el vuelo de retorno fueron los flamencos que le han ayudado estos años",
-     "url": "https://www.lavanguardia.com/politica/20261213/11706959/bautismo-cat-force-one.html",
-     "fecha": "2026-12-13T00:05:00+01:00",
+     "titulo": "Muere Al Leong, artista marcial y célebre villano en 'La jungla de cristal' y 'Arma letal'",
+     "entradilla": "Por sus papeles como malvado recibió el apodo del “hombre más asesinado de Hollywood”",
+     "url": "https://www.lavanguardia.com/cultura/20261213/11707230/muere-leong-artista-marcial-celebre-villano-jungla-cristal-arma-letal.html",
+     "fecha": "2026-12-13T06:48:13+01:00",
      "medio": "La Vanguardia",
      "linea": "centro",
      "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "4254007719",
-   "articulos": [
-    {
-     "id": "503aab0e1c01",
-     "fuente": "elpais",
-     "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-     "entradilla": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
-     "url": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-     "fecha": "2026-12-13T04:30:01+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
     },
     {
-     "id": "503aab0e1c01",
-     "fuente": "cincodias",
-     "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-     "entradilla": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
-     "url": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-     "fecha": "2026-12-13T04:30:01+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "49d35a2682",
-   "articulos": [
-    {
-     "id": "9cc4022014ee",
-     "fuente": "elpais",
-     "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
-     "entradilla": "Los expertos piden evaluar los riesgos, además de la rentabilidad, al diseñar la respuesta política. Las grandes empresas del sector reclaman más vigilancia",
-     "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
-     "fecha": "2026-12-13T04:30:01+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "9cc4022014ee",
-     "fuente": "cincodias",
-     "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
-     "entradilla": "Los expertos piden evaluar los riesgos, además de la rentabilidad, al diseñar la respuesta política. Las grandes empresas del sector reclaman más vigilancia",
-     "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
-     "fecha": "2026-12-13T04:30:01+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "7057e63cd2",
-   "articulos": [
-    {
-     "id": "2b86babf5aa3",
-     "fuente": "elpais",
-     "titulo": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
-     "entradilla": "Enaire saca una convocatoria récord en uno de los empleos públicos mejor pagados. Candidatos, trabajadores en activo y formadores explican cómo es el proceso selectivo",
-     "url": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html",
-     "fecha": "2026-12-13T04:30:01+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "2b86babf5aa3",
-     "fuente": "cincodias",
-     "titulo": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
-     "entradilla": "Enaire saca una convocatoria récord en uno de los empleos públicos mejor pagados. Candidatos, trabajadores en activo y formadores explican cómo es el proceso selectivo",
-     "url": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html",
-     "fecha": "2026-12-13T04:30:01+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "1ce9eebe13",
-   "articulos": [
-    {
-     "id": "66d81540ab51",
-     "fuente": "elpais",
-     "titulo": "Compañías para invertir en 2027 con el gancho del dividendo",
-     "entradilla": "Los analistas señalan a Santander, Bankinter, BBVA, Enagás, Naturgy, Redeia, Aena, Inditex y Colonial entre las compañías más atractivas",
-     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-13/companias-para-invertir-en-2027-con-el-gancho-del-dividendo.html",
-     "fecha": "2026-12-13T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "66d81540ab51",
-     "fuente": "cincodias",
-     "titulo": "Compañías para invertir en 2027 con el gancho del dividendo",
-     "entradilla": "Los analistas señalan a Santander, Bankinter, BBVA, Enagás, Naturgy, Redeia, Aena, Inditex y Colonial entre las compañías más atractivas",
-     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-13/companias-para-invertir-en-2027-con-el-gancho-del-dividendo.html",
-     "fecha": "2026-12-13T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "e5a6ef984d",
-   "articulos": [
-    {
-     "id": "1e535bc7f95f",
-     "fuente": "elpais",
-     "titulo": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
-     "entradilla": "La audiencia previa aún genera dudas sobre cuánto tiempo dar al trabajador o cómo comunicar los hechos",
-     "url": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html",
-     "fecha": "2026-12-13T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "1e535bc7f95f",
-     "fuente": "cincodias",
-     "titulo": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
-     "entradilla": "La audiencia previa aún genera dudas sobre cuánto tiempo dar al trabajador o cómo comunicar los hechos",
-     "url": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html",
-     "fecha": "2026-12-13T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "afbb28c684",
-   "articulos": [
-    {
-     "id": "5e63dd44270a",
-     "fuente": "elpais",
-     "titulo": "Timur Turlov, un rey financiero que se tambalea sobre los escaques",
-     "entradilla": "La SEC acusa al presidente de la FIDE y fundador de Freedom Holding de vender a clientes acciones que nunca compró y de ocultarlo",
-     "url": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html",
-     "fecha": "2026-12-13T04:40:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "5e63dd44270a",
-     "fuente": "cincodias",
-     "titulo": "Timur Turlov, un rey financiero que se tambalea sobre los escaques",
-     "entradilla": "La SEC acusa al presidente de la FIDE y fundador de Freedom Holding de vender a clientes acciones que nunca compró y de ocultarlo",
-     "url": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html",
-     "fecha": "2026-12-13T04:40:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "11c15b03af",
-   "articulos": [
-    {
-     "id": "11c15b03af50",
-     "fuente": "as",
-     "titulo": "Diomande cae de pie",
-     "entradilla": "El marfileño ha crecido hasta ganarse un estatus de estrella de pleno derecho. Lleva 5 goles y 6 asistencias. Mourinho está encantado con su rendimiento y su trabajo.",
-     "url": "https://as.com/futbol/primera/diomande-cae-de-pie-f202612-n/",
-     "fecha": "2026-12-12T22:39:56+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
+     "id": "5eb031fc5ce4",
+     "fuente": "eldebate",
+     "titulo": "Muere el actor Al Leong, el villano de 'Jungla de cristal' al que siempre mataban en las películas",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/cine-tv-series/20261213/muere-leong-villano-jungla-cristal-siempre-mataban-peliculas_491167.html",
+     "fecha": "2026-12-13T12:19:10+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
      "nota": 6
+    },
+    {
+     "id": "5002f3036a57",
+     "fuente": "libertaddigital",
+     "titulo": "Muere Al Leong, célebre villano de 'La jungla de cristal' y 'Arma letal'",
+     "entradilla": "Debido a que sus personajes solían morir en pantalla, asumió el apodo del \"hombre más asesinado de Hollywood\".",
+     "url": "https://www.libertaddigital.com/cultura/cine/2026-12-13/muere-al-leong-celebre-villano-de-la-jungla-de-cristal-y-arma-letal-7504906/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-13T08:26:15+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "f9ab364069",
+   "articulos": [
+    {
+     "id": "986e84dd7bd2",
+     "fuente": "lavanguardia",
+     "titulo": "Madrid, otra vez elegido mejor destino de turismo de reuniones y congresos del mundo",
+     "entradilla": "Se ha impuesto a otros destinos como Las Vegas, Dubái, Hong Kong y Buenos Aires",
+     "url": "https://www.lavanguardia.com/local/madrid/20261213/11707241/madrid-vez-elegido-mejor-destino-turismo-reuniones-congresos-mundo.html",
+     "fecha": "2026-12-13T08:48:21+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "d39889644d23",
+     "fuente": "larazon",
+     "titulo": "\"Óscar del Turismo\": Madrid se proclama, por octavo año consecutivo, mejor destino mundial de turismo de congresos",
+     "entradilla": "El galardón reconoce la calidad de sus servicios, su competitividad y su apuesta por la sostenibilidad",
+     "url": "https://www.larazon.es/madrid/oscar-turismo-madrid-proclama-octavo-ano-consecutivo-mejor-destino-mundial-turismo-congresos_202612136b1e5294d217125ea39c81b5.html",
+     "fecha": "2026-12-13T09:08:52+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "199df93f4e74",
+     "fuente": "libertaddigital",
+     "titulo": "Madrid es elegida por octavo año consecutivo mejor destino de reuniones y congresos del mundo",
+     "entradilla": "La capital supera a rivales como Dubái o Las Vegas en los World Travel Awards celebrados en Tanzania tras consolidar su modelo público-privado.",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-13/madrid-es-elegida-por-octavo-ano-consecutivo-mejor-destino-de-reuniones-y-congresos-del-mundo-7504913/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-13T09:42:27+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
     }
    ],
    "boe": []
