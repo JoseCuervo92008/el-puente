@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T06:53:29+00:00",
+ "actualizado": "2026-12-13T06:55:43+00:00",
  "noticias": [
   {
    "titular": "Muere Don McLean, autor de 'American Pie', a los 81 años",
@@ -8420,6 +8420,939 @@
     "derecha": 1
    },
    "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Landaluce vence a Sakamoto y jugará este domingo la final de las Next Gen ATP Finals ante Darwin Blanch",
+   "entradilla": "El tenista madrileño se impuso este sábado al japonés Rei Sakamoto en cuatro sets en la semifinal del torneo sub-20 que se disputa en Reggio Calabria (Italia).",
+   "que_ha_pasado": [
+    "Landaluce ganó por 4-0, 3-4(4), 4-2 y 4-3(4); fue el primer set que cedía en el torneo.",
+    "Es el segundo español que llega a la final de las Next Gen ATP Finals, después de Carlos Alcaraz.",
+    "Su rival en la final es el estadounidense Darwin Blanch, con quien ya jugó en la fase de grupos.",
+    "El torneo reúne a los mejores jugadores menores de 20 años de la temporada."
+   ],
+   "por_que_importa": "Confirma a Landaluce como uno de los jóvenes con más proyección del tenis español.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "tenis",
+    "martín landaluce",
+    "next gen atp finals",
+    "darwin blanch"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia deportiva sin efectos prácticos para la mayoría de ciudadanos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo, 12-12-2026, con el resultado por sets.",
+     "url": "https://www.mundodeportivo.com/tenis/20261212/1004262329/landaluce-alcanza-final-finales-next-gen-autoridad.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS, 12-12-2026.",
+     "url": "https://as.com/tenis/landaluce-sigue-de-dulce-y-alcanza-la-final-en-italia-f202612-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "pista de tenis dura",
+   "aviso": null,
+   "id": "4201234499",
+   "fecha": "2026-12-13T06:55:36+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Landaluce mantiene su autoridad ante Sakamoto y alcanza la final de las Next Gen",
+     "url": "https://www.lavanguardia.com/deportes/tenis/20261212/11706961/landaluce-mantiene-autoridad-sakamoto-alcanza-final-next-gen.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Martín Landaluce disputará el título de las Next Gen ATP Finals después de tumbar a Rei Sakamoto",
+     "url": "https://www.20minutos.es/deportes/tenis/martin-landaluce-disputara-titulo-las-next-gen-atp-finals-despues-tumbar-rei-sakamoto_7072696_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Martín Landaluce contra Darwin Blanch: horario y dónde ver hoy la final de las Next Gen ATP Finals 2026",
+     "url": "https://www.larazon.es/deportes/tenis/martin-landaluce-darwin-blanch-horario-donde-ver-hoy-final-next-gen-atp-finals-2026_202612136b1dc74a9b69b52b4e3f2473.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Landaluce sigue de dulce y alcanza la final en Italia",
+     "url": "https://as.com/tenis/landaluce-sigue-de-dulce-y-alcanza-la-final-en-italia-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Landaluce alcanza la final de las Finales Next Gen con autoridad",
+     "url": "https://www.mundodeportivo.com/tenis/20261212/1004262329/landaluce-alcanza-final-finales-next-gen-autoridad.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 4,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Hardcourt_tennis_court_curtiss_park_saline_michigan.JPG/1280px-Hardcourt_tennis_court_curtiss_park_saline_michigan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Dwight Burdette",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Hardcourt_tennis_court_curtiss_park_saline_michigan.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Detenidos en una protesta convocada por Netanyahu en Tel Aviv contra el nuevo Gobierno de Eisenkot",
+   "entradilla": "El exprimer ministro Benjamín Netanyahu convocó este sábado a sus seguidores contra el Gobierno de Gadi Eisenkot, mientras familiares de víctimas del 7 de octubre organizaban otra concentración de apoyo al nuevo Ejecutivo.",
+   "que_ha_pasado": [
+    "Netanyahu llamó a sus seguidores a manifestarse en Tel Aviv contra el Gobierno de Gadi Eisenkot, que le ha sustituido en el poder.",
+    "A la misma hora hubo una concentración a favor del nuevo Gobierno, convocada por familiares de víctimas del 7 de octubre.",
+    "La protesta contra el Gobierno acabó con disturbios y detenidos.",
+    "Los medios no coinciden en la cifra: 20minutos habla de cinco detenidos y La Razón, de dieciséis."
+   ],
+   "por_que_importa": "Muestra la división de la sociedad israelí tras el cambio de Gobierno después de dos décadas de Netanyahu como figura dominante, en un país clave para la estabilidad de Oriente Próximo.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "gadi eisenkot",
+    "tel aviv",
+    "manifestaciones"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Efecto directo en Israel; en España su impacto es indirecto.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Ve en la salida de Netanyahu una oportunidad para cambiar la política en Gaza y Cisjordania, y considera preocupante que un exprimer ministro movilice la calle contra un Gobierno legítimo.",
+    "centro": "El relevo es democrático y las protestas en ambos sentidos son legítimas mientras sean pacíficas. Falta saber cuántos detenidos hubo realmente y si el nuevo Gobierno cambia algo de fondo.",
+    "derecha": "Una parte entiende que los votantes de Netanyahu tienen derecho a protestar contra un Gobierno que ven frágil en seguridad; otra parte pide que la oposición no recurra a la calle de forma violenta."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 13-12-2026.",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/13/medio-netanyahu-llama-sus-seguidores-manifestarse-contra-gobierno-eisenkot-tel-aviv-2076699.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 12-12-2026 (cinco detenidos).",
+     "url": "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón, 12-12-2026 (dieciséis detenidos).",
+     "url": "https://www.larazon.es/internacional/cinco-detenidos-disturbios-manifestacion-gobierno-eisenkot-tel-aviv_202612126b1dc3efd217125ea39c492f.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tel Aviv plaza Rabin",
+   "aviso": "La cifra de detenidos varía según el medio (cinco o dieciséis).",
+   "id": "84cf167850",
+   "fecha": "2026-12-13T06:55:37+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Netanyahu llama a sus seguidores a manifestarse contra el Gobierno de Eisenkot en Tel Aviv",
+     "url": "https://www.elcorreo.com/internacional/oriente-proximo/netanyahu-llama-seguidores-manifestarse-gobierno-eisenkot-tel-20261212190654-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Netanyahu llama a sus seguidores a manifestarse contra el Gobierno de Eisenkot en Tel Aviv",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/13/medio-netanyahu-llama-sus-seguidores-manifestarse-contra-gobierno-eisenkot-tel-aviv-2076699.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cinco detenidos en los disturbios producidos en una manifestación contra el nuevo Gobierno de Gadi Eisenkot en Tel Aviv",
+     "url": "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Dieciséis detenidos en los disturbios durante la manifestación contra el Gobierno de Eisenkot en Tel Aviv",
+     "url": "https://www.larazon.es/internacional/cinco-detenidos-disturbios-manifestacion-gobierno-eisenkot-tel-aviv_202612126b1dc3efd217125ea39c492f.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rabin_Squre_eco_pool.jpg/1280px-Rabin_Squre_eco_pool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ron Henzel",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Rabin_Squre_eco_pool.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Abascal defiende en Roma, ante Meloni, «un cambio político profundo pero tranquilo» para España",
+   "entradilla": "El líder de Vox intervino este sábado en Atreju, el encuentro anual del partido de Giorgia Meloni, en su primer viaje fuera de España desde las elecciones del 29 de noviembre.",
+   "que_ha_pasado": [
+    "Santiago Abascal habló en el foro Atreju, en Roma, con la primera ministra italiana en primera fila.",
+    "Pidió «un cambio político profundo pero tranquilo» en España y una Europa con «decisión».",
+    "Criticó la regulación de la Unión Europea y defendió un eje Madrid-Roma.",
+    "Evitó hablar de las negociaciones con el PP para formar Gobierno."
+   ],
+   "por_que_importa": "Vox negocia con el PP tras las generales, y su alineamiento con el Gobierno italiano anticipa qué posiciones podría defender en Europa si entra o apoya al Ejecutivo.",
+   "categoria": "politica",
+   "etiquetas": [
+    "vox",
+    "santiago abascal",
+    "giorgia meloni",
+    "atreju",
+    "unión europea"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Declaraciones de un líder político en plena negociación de Gobierno, sin decisiones concretas.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve en la alianza con Meloni la prueba de que Vox forma parte de una derecha radical europea que quiere recortar competencias de la UE, y pide al PP que aclare hasta dónde llegará con ese socio.",
+    "centro": "Es normal que un partido busque aliados en Europa. Lo relevante es qué exigirá Vox al PP para apoyar un Gobierno, algo que Abascal no aclaró.",
+    "derecha": "Considera que Italia demuestra que un Gobierno conservador puede gobernar con estabilidad, y que reducir la burocracia europea beneficia a agricultores y empresas."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "sin posición clara",
+     "argumento": "Negocia con Vox y no suele comentar sus actos internacionales; previsiblemente evitará valorarlo."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Previsiblemente lo presentará como prueba de que un Gobierno con Vox alinearía a España con la extrema derecha europea."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Defiende la alianza con Meloni como modelo de gobierno conservador estable y crítico con Bruselas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Previsiblemente critica el eje con Meloni por sus políticas migratorias y su postura ante la UE."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Previsiblemente lo interpreta como la consolidación de una internacional de extrema derecha."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial, 12-12-2026.",
+     "url": "https://www.elconfidencial.com/espana/2026-12-12/abascal_4483133/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo, 12-12-2026.",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "Abascal evita hablar de las negociaciones con el PP en su primer acto en el extranjero tras las elecciones."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Roma Palazzo Chigi",
+   "aviso": null,
+   "id": "6030633343",
+   "fecha": "2026-12-13T06:55:37+00:00",
+   "fuentes": [
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Abascal, en su primer acto fuera de España, apuesta por \"un cambio político profundo pero tranquilo\"",
+     "url": "https://www.elconfidencial.com/espana/2026-12-12/abascal_4483133/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un cambio en España y en Europa",
+     "url": "https://www.heraldo.es/noticias/opinion/2026/12/12/cartas-director-heraldo-un-cambio-espana-europa-2076514.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Palazzo_Chigi_-_esterno.jpg/1280px-Palazzo_Chigi_-_esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "DellaGherardesca",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Barcelona gana 0-6 al Málaga, colista y aún sin victorias en LaLiga",
+   "entradilla": "El líder de LaLiga goleó este sábado al Málaga en La Rosaleda con dos goles de Fermín y dos de Gabriel Jesus.",
+   "que_ha_pasado": [
+    "Resultado final: Málaga 0, Barcelona 6.",
+    "Fermín marcó dos goles y Raphinha otro en la primera parte.",
+    "En la segunda parte marcaron Gabriel Jesus (dos) y Adeyemi.",
+    "El Barcelona sigue líder; el Málaga sigue último y sin ganar ningún partido de liga."
+   ],
+   "por_que_importa": "Refuerza el liderato del Barcelona y agrava la situación del Málaga en la parte baja.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "laliga",
+    "fc barcelona",
+    "málaga cf",
+    "fermín"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Resultado deportivo sin efectos prácticos fuera del ámbito del fútbol.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital, 12-12-2026, con los goleadores.",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-12/el-barca-arrasa-al-colista-y-sigue-imparable-7504878/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español, 12-12-2026.",
+     "url": "https://www.elespanol.com/deportes/futbol/20261212/fermin-lidera-goleada-barca-no-piedad-malaga-sigue-colista-sin-conocer-victoria-liga/1003744492540_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "estadio La Rosaleda Málaga",
+   "aviso": null,
+   "id": "6a5a1a424a",
+   "fecha": "2026-12-13T06:55:38+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Barcelona líder no tiene piedad del colista Málaga",
+     "url": "https://elpais.com/deportes/futbol/2026-12-12/el-barcelona-lider-no-tiene-piedad-del-colista-malaga.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Fermín lidera la goleada de un Barça que no tiene piedad del Málaga, que sigue colista y sin conocer la victoria en La Liga",
+     "url": "https://www.elespanol.com/deportes/futbol/20261212/fermin-lidera-goleada-barca-no-piedad-malaga-sigue-colista-sin-conocer-victoria-liga/1003744492540_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Barça arrasa al colista y sigue imparable",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-12/el-barca-arrasa-al-colista-y-sigue-imparable-7504878/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 0,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Hidalgismael",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El PP y el Gobierno de Madrid responsabilizan a Sánchez y a la amnistía del regreso de Puigdemont",
+   "entradilla": "El PP calificó este sábado la vuelta de Carles Puigdemont como «el último ejemplo de degradación» del Gobierno en funciones, y el Ejecutivo de Isabel Díaz Ayuso la atribuyó a la ley de amnistía.",
+   "que_ha_pasado": [
+    "El PP vinculó el regreso del expresidente catalán a la gestión de Pedro Sánchez, presidente en funciones tras perder las elecciones.",
+    "Dirigentes populares hablaron de «justicia divina» porque Puigdemont vuelve cuando Sánchez deja el Gobierno.",
+    "Un consejero de la Comunidad de Madrid llamó a la aprobación de la ley de amnistía «gran traición a España y a los españoles».",
+    "Puigdemont puede volver porque la Ley Orgánica 1/2024 de amnistía le es de aplicación."
+   ],
+   "por_que_importa": "El regreso del expresidente catalán reabre el debate sobre la amnistía justo cuando se negocia el nuevo Gobierno.",
+   "categoria": "politica",
+   "etiquetas": [
+    "puigdemont",
+    "ley de amnistía",
+    "pp",
+    "comunidad de madrid",
+    "pedro sánchez"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta al debate político nacional y a la relación entre el Estado y Cataluña.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Sostiene que la amnistía ha servido para normalizar la convivencia en Cataluña y que el regreso de Puigdemont, con la ley aplicada por los tribunales, es la consecuencia prevista de una norma aprobada por el Parlamento.",
+    "centro": "La ley está en vigor y su aplicación corresponde a los jueces. El debate legítimo es si la amnistía ha cumplido su objetivo de rebajar la tensión; los calificativos no ayudan a evaluarlo.",
+    "derecha": "Considera que la amnistía fue un pago a cambio de apoyos parlamentarios y que la vuelta de Puigdemont sin rendir cuentas por 2017 erosiona la igualdad ante la ley."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Critica la ley de amnistía y presenta el regreso de Puigdemont como consecuencia de los pactos de Sánchez."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende la amnistía como herramienta para la convivencia y la normalización política en Cataluña."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza la amnistía y ha pedido que Puigdemont responda ante la justicia."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoyó la amnistía y la considera una vía para resolver el conflicto político catalán."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Apoyó la amnistía y defiende que el regreso es una consecuencia legal de la norma."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Ley Orgánica 1/2024, de amnistía para la normalización institucional, política y social en Cataluña (BOE).",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 12-12-2026.",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/12/pp-ve-regreso-puigdemont-como-ultimo-ejemplo-degradacion-gobierno-sanchez-2076658.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 12-12-2026.",
+     "url": "https://www.20minutos.es/madrid/gobierno-ayuso-culpa-sanchez-regreso-golpista-puigdemont-gracias-una-ley-amnistia-corrupta_7072638_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "medida-ley-amnistia",
+     "actualizacion": "El regreso de Puigdemont a España reabre las críticas de PP y Comunidad de Madrid a la ley de amnistía."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palau de la Generalitat",
+   "aviso": null,
+   "id": "7437fd8606",
+   "fecha": "2026-12-13T06:55:38+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El PP ve el regreso de Puigdemont como \"el último ejemplo de degradación\" del Gobierno de Sánchez",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/12/pp-ve-regreso-puigdemont-como-ultimo-ejemplo-degradacion-gobierno-sanchez-2076658.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno de Ayuso culpa a Sánchez del regreso del \"golpista\" Puigdemont",
+     "url": "https://www.20minutos.es/madrid/gobierno-ayuso-culpa-sanchez-regreso-golpista-puigdemont-gracias-una-ley-amnistia-corrupta_7072638_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El regreso del golpista y el \"legado\" de Sánchez",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-11/editorial-el-regreso-del-golpista-y-el-legado-de-sanchez-7504644/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg/1280px-Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Reda Kerbush",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Puigdemont regresa a Cataluña en un vuelo fletado por el mismo equipo que organizó su aparición de 2024",
+   "entradilla": "El expresidente catalán volvió en un avión fletado para la ocasión, organizado por el grupo que preparó su aparición en Barcelona en 2024, según El País y La Vanguardia.",
+   "que_ha_pasado": [
+    "Carles Puigdemont volvió a Cataluña en un vuelo fletado.",
+    "La operación la organizó el mismo equipo que preparó su aparición en Barcelona en 2024.",
+    "Según El País, la Guardia Civil estaba presente en la pista.",
+    "Según La Vanguardia, los únicos políticos que le acompañaron en el avión fueron los nacionalistas flamencos que le han ayudado durante sus años en Bélgica."
+   ],
+   "por_que_importa": "Cierra la etapa de Puigdemont fuera de España, iniciada en 2017, y abre la incógnita sobre su papel político en Cataluña.",
+   "categoria": "politica",
+   "etiquetas": [
+    "puigdemont",
+    "junts",
+    "cataluña",
+    "ley de amnistía"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Hito político con repercusión en Cataluña y en el debate nacional.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Lo ve como el cierre normalizado de una etapa excepcional, posible gracias a una ley que buscaba desactivar el conflicto judicial y devolverlo a la política.",
+    "centro": "Es un regreso amparado por una ley en vigor. Queda por ver qué papel asume Puigdemont y si su vuelta reduce o reaviva la tensión.",
+    "derecha": "Critica que vuelva sin haber sido juzgado por los hechos de 2017 y que el regreso se escenifique como un acto de triunfo."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Considera el regreso consecuencia de una amnistía que rechaza."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Lo presenta como resultado de la aplicación de la ley de amnistía."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza que Puigdemont vuelva sin responder ante la justicia."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Lo considera una consecuencia legal y un paso hacia la normalización."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Lo considera una consecuencia legal de la amnistía que apoyó."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 13-12-2026.",
+     "url": "https://elpais.com/espana/catalunya/2026-12-13/como-se-fraguo-el-retorno-en-avion-de-puigdemont-equipo-conocido-air-force-cat-y-la-guardia-civil-en-la-pista.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia, 13-12-2026.",
+     "url": "https://www.lavanguardia.com/politica/20261213/11706959/bautismo-cat-force-one.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "medida-ley-amnistia",
+     "actualizacion": "Puigdemont regresa a Cataluña en avión, al amparo de la ley de amnistía."
+    }
+   ],
+   "sugerencia_registro": {
+    "tipo": "hito",
+    "titulo": "Regreso de Carles Puigdemont a España",
+    "motivo": "Fin de su etapa fuera de España desde 2017; conviene seguir su situación judicial y su papel político."
+   },
+   "busqueda_imagen": "aeropuerto de Girona",
+   "aviso": null,
+   "id": "80c9465df9",
+   "fecha": "2026-12-13T06:55:39+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "¿Cómo se ideó el retorno en avión de Puigdemont? Equipo conocido, Air Force Cat y la Guardia Civil en la pista",
+     "url": "https://elpais.com/espana/catalunya/2026-12-13/como-se-fraguo-el-retorno-en-avion-de-puigdemont-equipo-conocido-air-force-cat-y-la-guardia-civil-en-la-pista.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El bautismo del ‘Cat Force One’ de Puigdemont",
+     "url": "https://www.lavanguardia.com/politica/20261213/11706959/bautismo-cat-force-one.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Girona-Costa_Brava_Airport_-_View_from_plane.JPG/1280px-Girona-Costa_Brava_Airport_-_View_from_plane.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Babbsack",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Girona-Costa_Brava_Airport_-_View_from_plane.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Detectada en España la variante del covid PJ.2.1, que vigila la OMS; su circulación aún es minoritaria",
+   "entradilla": "La subvariante PJ.2.1, apodada Perijove y descendiente de ómicron, ya se ha detectado en España y en una veintena de países.",
+   "que_ha_pasado": [
+    "La OMS tiene la variante PJ.2.1 bajo vigilancia.",
+    "Presenta 24 mutaciones y desciende de ómicron.",
+    "Se ha detectado en España, aunque su propagación es todavía minoritaria.",
+    "Según médicos citados por la prensa, se une con más eficacia a las células; no hay datos de mayor gravedad en el material disponible."
+   ],
+   "por_que_importa": "Puede aumentar los contagios este invierno; las autoridades sanitarias vigilan su evolución.",
+   "categoria": "salud",
+   "etiquetas": [
+    "covid-19",
+    "variante pj.2.1",
+    "oms",
+    "salud pública"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Vigilancia sanitaria sin medidas nuevas; podría afectar a más personas si se extiende.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS, 12-12-2026 (24 mutaciones, propagación minoritaria).",
+     "url": "https://as.com/actualidad/sociedad/espana-registra-casos-de-perijove-una-nueva-variante-del-coronavirus-estos-son-los-sintomas-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital, 12-12-2026 (una veintena de países).",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/salud/2026-12-12/perijove-la-nueva-variante-del-covid-que-vigila-la-oms-y-que-ya-circula-en-espana-sintomas-y-riesgos-7504882/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "coronavirus microscopio",
+   "aviso": "Datos de prensa; falta la confirmación del Ministerio de Sanidad o de la OMS en el material recibido.",
+   "id": "899a578912",
+   "fecha": "2026-12-13T06:55:41+00:00",
+   "fuentes": [
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los dos síntomas específicos de Perijove, la nueva variante de covid que vigila la OMS y ha llegado a España",
+     "url": "https://www.20minutos.es/salud/sintomas-especificos-perijove-nueva-variante-covid-vigila-oms-llegado-espana_7072572_0.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "España registra casos de ‘Perijove’, una nueva variante del coronavirus: estos son los síntomas",
+     "url": "https://as.com/actualidad/sociedad/espana-registra-casos-de-perijove-una-nueva-variante-del-coronavirus-estos-son-los-sintomas-f202612-n/"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Perijove, la nueva variante del covid que vigila la OMS y que ya circula en España: síntomas y riesgos",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/salud/2026-12-12/perijove-la-nueva-variante-del-covid-que-vigila-la-oms-y-que-ya-circula-en-espana-sintomas-y-riesgos-7504882/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Novel_Coronavirus_SARS-CoV-2.jpg/1280px-Novel_Coronavirus_SARS-CoV-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "NIAID - RML ( https://www.niaid.nih.gov/ & https://www.niaid.nih.gov/about/rocky-mountain-laboratories )",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Enaire convoca 159 plazas de controlador aéreo y recibe miles de aspirantes",
+   "entradilla": "El gestor público de navegación aérea ha abierto una convocatoria que El País califica de récord para uno de los empleos públicos mejor pagados.",
+   "que_ha_pasado": [
+    "Enaire ha convocado 159 plazas de controlador aéreo.",
+    "Miles de personas aspiran a ellas, según El País.",
+    "Profesionales en activo citados por el diario afirman que «casi siempre se cobran seis cifras».",
+    "El reportaje describe un proceso selectivo largo y exigente."
+   ],
+   "por_que_importa": "Amplía la plantilla de control aéreo, de la que depende la puntualidad de los vuelos, y abre una salida laboral bien pagada.",
+   "categoria": "economia",
+   "etiquetas": [
+    "enaire",
+    "controladores aéreos",
+    "empleo público",
+    "aviación"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta directamente a los aspirantes y de forma indirecta al tráfico aéreo.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 13-12-2026.",
+     "url": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "torre de control aeropuerto",
+   "aviso": "Una sola fuente; la convocatoria oficial debe consultarse en la web de Enaire.",
+   "id": "7057e63cd2",
+   "fecha": "2026-12-13T06:55:41+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
+     "url": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
+     "url": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Aeropuerto_de_Santander_-_Torre_de_control.jpg/1280px-Aeropuerto_de_Santander_-_Torre_de_control.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Emilio Gómez Fernández",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Santander_-_Torre_de_control.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La audiencia previa obligatoria antes de un despido disciplinario sigue generando dudas en las empresas",
+   "entradilla": "Las empresas no tienen claro cuánto tiempo dar al trabajador para defenderse ni cómo comunicarle los hechos, según un reportaje de El País.",
+   "que_ha_pasado": [
+    "Antes de un despido disciplinario, la empresa debe dar al trabajador la oportunidad de defenderse de los hechos que se le atribuyen.",
+    "El reportaje sostiene que en la práctica la obligación se cumple poco.",
+    "Las dudas se centran en el plazo que debe darse al trabajador y en la forma de comunicarle los hechos."
+   ],
+   "por_que_importa": "Afecta a cualquier asalariado que pueda ser despedido por motivos disciplinarios y a las empresas, que se arriesgan a que el despido se declare improcedente.",
+   "categoria": "economia",
+   "etiquetas": [
+    "despido",
+    "derecho laboral",
+    "audiencia previa",
+    "trabajadores"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a trabajadores y empresas en procesos de despido, un colectivo amplio pero no mayoritario en un momento dado.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Defiende que escuchar al trabajador antes de despedirlo es una garantía mínima y pide que se cumpla y se controle.",
+    "centro": "La garantía es razonable, pero sin criterios claros sobre plazos y forma genera inseguridad para todos. Una norma o doctrina que lo aclare ayudaría.",
+    "derecha": "Advierte de que una obligación ambigua añade burocracia y riesgo judicial, sobre todo para pequeñas empresas, y pide reglas sencillas."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente apoya las garantías, pero pide seguridad jurídica y menos cargas para las pymes."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Previsiblemente defiende la audiencia previa como derecho de los trabajadores."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Previsiblemente critica la inseguridad jurídica para las pequeñas empresas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Defiende reforzar los derechos del trabajador ante el despido."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Defiende reforzar los derechos del trabajador ante el despido."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 13-12-2026.",
+     "url": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "oficina trabajo despacho",
+   "aviso": "Basado en un único reportaje; el material no detalla el origen legal de la obligación.",
+   "id": "e5a6ef984d",
+   "fecha": "2026-12-13T06:55:42+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
+     "url": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
+     "url": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Leon_J._Meek_Circular_n%C2%BA_00011_10_febrero_1978_1a_pag.png/1280px-Leon_J._Meek_Circular_n%C2%BA_00011_10_febrero_1978_1a_pag.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Framemu",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Leon_J._Meek_Circular_n%C2%BA_00011_10_febrero_1978_1a_pag.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La SEC acusa a Timur Turlov, presidente de la FIDE, de vender a clientes acciones que nunca compró",
+   "entradilla": "El regulador bursátil de Estados Unidos acusa al fundador de Freedom Holding de vender a sus clientes acciones que no había adquirido y de ocultarlo.",
+   "que_ha_pasado": [
+    "Timur Turlov es fundador de Freedom Holding y presidente de la Federación Internacional de Ajedrez (FIDE).",
+    "La SEC le acusa de vender a clientes acciones que nunca compró.",
+    "También le acusa de ocultar esas operaciones.",
+    "Es una acusación; no consta en el material ninguna resolución judicial."
+   ],
+   "por_que_importa": "Afecta a los clientes de Freedom Holding y pone en cuestión al máximo dirigente del ajedrez mundial.",
+   "categoria": "economia",
+   "etiquetas": [
+    "sec",
+    "timur turlov",
+    "freedom holding",
+    "fide",
+    "mercados"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a los clientes de una firma financiera y a una federación deportiva internacional; efecto limitado en España.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días (columna de opinión), 13-12-2026.",
+     "url": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "tablero de ajedrez",
+   "aviso": "Una sola fuente, de opinión. Turlov tiene derecho a la presunción de inocencia.",
+   "id": "afbb28c684",
+   "fecha": "2026-12-13T06:55:43+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Timur Turlov, un rey financiero que se tambalea sobre los escaques",
+     "url": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Timur Turlov, un rey financiero que se tambalea sobre los escaques",
+     "url": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Tablero_de_ajedrez_gigante.jpg/1280px-Tablero_de_ajedrez_gigante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Torga Juan Manuel",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Tablero_de_ajedrez_gigante.jpg"
+   },
    "generado_por": "claude-suscripcion"
   }
  ]
