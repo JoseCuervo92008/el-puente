@@ -1,369 +1,770 @@
 {
- "3ba9e70b30": {
+ "069c2d91ac": {
+  "titular": "Sánchez y Feijóo abren el traspaso de poderes en Moncloa; Bolaños y Diego Rubio coordinarán el relevo",
+  "entradilla": "Pedro Sánchez, presidente del Gobierno en funciones, y Alberto Núñez Feijóo, ganador de las elecciones del 29N, se reunieron este lunes más de dos horas en La Moncloa para iniciar el traspaso de poderes.",
+  "que_ha_pasado": [
+   "La reunión terminó a las 12.09 del lunes 14 de diciembre, según Europa Press. Era su primera cita oficial en 21 meses y llegó quince días después de la victoria electoral del PP.",
+   "Sánchez propuso que el ministro de la Presidencia, Félix Bolaños, y su jefe de gabinete, Diego Rubio, coordinen la transición por parte del Gobierno saliente.",
+   "Feijóo planteó seis prioridades, según El País, entre ellas Gibraltar, Marruecos y los próximos Consejos de Ministros. El Español añade peticiones de información sobre las cuentas públicas, Ceuta y el Sáhara.",
+   "Sánchez se comprometió a responder a «todas las solicitudes de información» del PP siempre que sea «en el marco de la legalidad», según elDiario.es.",
+   "Moncloa describió el encuentro como de «cordialidad institucional y respeto mutuo»; Feijóo habló de «normalidad». La Razón lo describe como un ambiente «frío y distante»."
+  ],
+  "por_que_importa": "El traspaso ordena qué información recibe el nuevo Gobierno y qué decisiones toma el saliente hasta el relevo, lo que afecta a asuntos abiertos como los presupuestos, Gibraltar o la política exterior.",
+  "categoria": "politica",
+  "etiquetas": [
+   "traspaso de poderes",
+   "pedro sánchez",
+   "alberto núñez feijóo",
+   "félix bolaños",
+   "moncloa",
+   "gobierno en funciones"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Inicia el relevo en la Presidencia del Gobierno, una institución clave del Estado.",
+  "ambito": "nacional",
   "visiones": {
-   "izquierda": "Destaca al alcalde que transformó Barcelona y al presidente que rompió la hegemonía de CiU y defendió una España plural y federal. Valora también su ejemplo público al convivir con el alzhéimer.",
-   "centro": "Hay consenso en su gestión municipal y en los Juegos de 1992. Su etapa en la Generalitat y el Estatut siguen dividiendo opiniones sobre si abrieron una vía de encaje o una etapa de tensión territorial.",
-   "derecha": "Reconoce al alcalde que abrió Barcelona al mundo y que denunció el «3 %» de la corrupción convergente. Pero sostiene que el Estatut que impulsó alimentó después el proceso independentista."
+   "izquierda": "Subraya que el Gobierno saliente ofrece un traspaso ordenado y con interlocutores de peso, algo que no siempre ha ocurrido. Pide que el PP no use la transición para condicionar decisiones que aún corresponden al Ejecutivo en funciones.",
+   "centro": "Un traspaso formal y documentado es una buena práctica democrática que España apenas tiene regulada. Falta saber qué información se entregará, en qué plazos y qué decisiones aplazará el Gobierno en funciones.",
+   "derecha": "Considera razonable que el ganador de las elecciones pida conocer el estado real de las cuentas y de los asuntos exteriores antes de gobernar. Recela de que el Ejecutivo saliente tome decisiones de largo alcance en sus últimas semanas."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Pide un traspaso con información completa sobre cuentas y política exterior para gobernar desde el primer día."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defiende que ofrece un traspaso institucional y ordenado, dentro de la legalidad, como corresponde a un Gobierno en funciones."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Apoya el relevo, pero exige que el Gobierno saliente no adopte decisiones relevantes antes de irse y que se revisen sus actuaciones."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición conocida sobre el formato del traspaso."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición conocida sobre el formato del traspaso."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: Sánchez propone a Bolaños y Diego Rubio para coordinar la transición",
+    "url": "https://www.eldiario.es/politica/sanchez-confirma-feijoo-bolanos-diego-rubio-seran-coordinen-traspaso-poderes_1_13734615.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: las seis prioridades de Feijóo para el traspaso",
+    "url": "https://elpais.com/espana/2026-12-14/ultima-hora-de-la-actualidad-politica-en-directo.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: hora de fin y duración de la reunión",
+    "url": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-reunion-sanchez-feijoo-moncloa-traspaso-poderes-20261214082559.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Sánchez y Feijóo inician el traspaso de poderes con una reunión de dos horas en La Moncloa; Bolaños y Diego Rubio coordinarán el relevo."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palacio de la Moncloa",
+  "aviso": null
+ },
+ "b8f8e29a77": {
+  "titular": "El Gobierno de Israel aprueba una comisión estatal de investigación sobre el ataque de Hamás del 7 de octubre",
+  "entradilla": "El nuevo Gobierno israelí de Gadi Eisenkot aprobó este lunes por unanimidad, en su primera reunión, crear una comisión estatal que investigue los fallos de seguridad del ataque de Hamás del 7 de octubre de 2023.",
+  "que_ha_pasado": [
+   "Es la primera decisión del Gobierno de Eisenkot, que sustituyó a Benjamín Netanyahu el jueves pasado.",
+   "Netanyahu se negó durante tres años a crear esta comisión; Eisenkot la había presentado como una de sus principales promesas electorales.",
+   "Según Diario de Sevilla, tendrá cinco miembros, un presupuesto de 25 millones de séqueles y analizará también la guerra y la gestión de los rehenes.",
+   "La comisión examinará también la etapa de Eisenkot como jefe del Ejército. El primer ministro admitió que la decisión llega tarde, según Libertad Digital."
+  ],
+  "por_que_importa": "Abre la vía para depurar responsabilidades políticas y militares por el ataque más mortífero de la historia de Israel, y cumple una promesa electoral en el primer día de Gobierno.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "israel",
+   "gadi eisenkot",
+   "benjamín netanyahu",
+   "7 de octubre",
+   "hamás",
+   "comisión de investigación"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la rendición de cuentas de las instituciones de Israel; efecto indirecto en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Valora que por fin se investiguen los fallos que permitieron el ataque y que el anterior Gobierno bloqueó. Espera que la comisión examine también las decisiones tomadas durante la guerra en Gaza.",
+   "centro": "Una comisión independiente es la herramienta habitual en Israel tras grandes fallos de seguridad, y es positivo que incluya la etapa del propio Eisenkot. Su credibilidad dependerá de quién la integre y de si sus conclusiones tienen consecuencias.",
+   "derecha": "Entiende que es necesario esclarecer los errores de inteligencia y defensa ante una amenaza terrorista. Advierte del riesgo de que se use para culpar solo a los dirigentes políticos y no a los mandos militares."
   },
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: comunicado de la Fundación Pasqual Maragall sobre su fallecimiento",
-    "url": "https://www.europapress.es/catalunya/noticia-muere-85-anos-pasqual-maragall-enfermo-alzheimer-2007-20261213230307.html"
+    "descripcion": "ABC: aprobación por unanimidad en la primera reunión del Gobierno de Eisenkot",
+    "url": "https://www.abc.es/internacional/nuevo-gobierno-eisenkot-israel-aprueba-unanimidad-creacion-20261214110303-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: fallecimiento comunicado por la Fundación Catalunya Europa",
-    "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html"
+    "descripcion": "El País: la comisión que impidió Netanyahu",
+    "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: detalles del velatorio en el Palau de la Generalitat",
-    "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html"
+    "descripcion": "Diario de Sevilla: composición y presupuesto de la comisión",
+    "url": "https://www.diariodesevilla.es/mundo/eisenkot-crea-comision-estatal-7_0_2008733873.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat, a los 85 años",
-  "entradilla": "Pasqual Maragall murió el domingo 13 de diciembre en su casa de Barcelona, según la Fundación Catalunya Europa y la Fundación Pasqual Maragall. Padecía alzhéimer desde 2007.",
+  "busqueda_imagen": "Knesset Jerusalem",
+  "aviso": null
+ },
+ "a198818a54": {
+  "titular": "El Gobierno en funciones aprobará el martes la subida del 3,5 % de las pensiones para 2027",
+  "entradilla": "El Consejo de Ministros aprobará este martes 15 de diciembre la revalorización de las pensiones de 2027, el mismo día en que el INE confirma el dato de inflación de noviembre.",
   "que_ha_pasado": [
-   "Fue alcalde de Barcelona durante los Juegos Olímpicos de 1992 y presidente de la Generalitat entre 2003 y 2006, el primer socialista en ese cargo.",
-   "Impulsó la reforma del Estatuto de Autonomía de Cataluña aprobada durante su mandato.",
-   "Anunció en 2007 su diagnóstico de alzhéimer y creó una fundación para investigar la enfermedad.",
-   "Pedro Sánchez, presidente del Gobierno en funciones, lo despidió como «referente imprescindible del socialismo»; Carles Puigdemont suspendió su agenda y Junts canceló la reunión de su ejecutiva.",
-   "La despedida será en el Palau de la Generalitat; 20minutos sitúa el velatorio abierto a la ciudadanía el miércoles 16, de 9 a 21 horas."
+   "Las pensiones contributivas subirán un 3,5 %, pendiente de que el INE confirme el dato de IPC.",
+   "Las pensiones mínimas y no contributivas crecerán entre el 8,8 % y el 14,2 %, según su modalidad.",
+   "La subida de las contributivas alcanza a 9,6 millones de personas, según El Confidencial, y supondrá de media unos 774-775 euros más al año.",
+   "La ley fija la revalorización con la media de la inflación interanual de los doce meses que terminan en noviembre.",
+   "Se aprobará mediante un real decreto-ley, según El Español."
   ],
-  "por_que_importa": "Maragall fue una figura central de la Barcelona olímpica y del debate territorial de los años 2000, cuyo Estatut sigue marcando la relación entre Cataluña y el Estado.",
+  "por_que_importa": "Fija cuánto cobrarán desde enero millones de pensionistas y es uno de los mayores gastos del Estado.",
+  "categoria": "economia",
+  "etiquetas": [
+   "pensiones",
+   "revalorización",
+   "ipc",
+   "ine",
+   "consejo de ministros",
+   "seguridad social"
+  ],
+  "impacto": 8,
+  "impacto_motivo": "Afecta a la renta de más de 9,6 millones de pensionistas y al gasto público.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Destaca que la subida mantiene el poder adquisitivo de los pensionistas y que las mínimas y no contributivas crecen bastante más que la inflación, lo que reduce la pobreza en la vejez.",
+   "centro": "Revalorizar con el IPC protege a los pensionistas y cumple la ley vigente. La duda es la sostenibilidad del sistema a medio plazo, con un gasto creciente que el próximo Gobierno tendrá que financiar.",
+   "derecha": "Apoya que las pensiones no pierdan poder adquisitivo, pero advierte del peso creciente del gasto en pensiones y pide reformas que garanticen la sostenibilidad sin cargar más a los trabajadores jóvenes."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Respalda revalorizar las pensiones con el IPC, pero reclama medidas de sostenibilidad del sistema y critica la forma de legislar por decreto."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Presenta la subida como garantía del poder adquisitivo de los pensionistas, en aplicación de la reforma que aprobó."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Apoya mantener el poder adquisitivo de los pensionistas y critica el aumento de cotizaciones para financiar el sistema."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Apoya la revalorización con el IPC y la subida mayor de las pensiones mínimas y no contributivas."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Apoya la subida y suele reclamar aumentos mayores para las pensiones más bajas."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: subida del 3,5 % y hasta el 14,2 % en mínimas y no contributivas",
+    "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Confidencial: número de beneficiarios",
+    "url": "https://www.elconfidencial.com/espana/2026-12-14/subida-pensiones-contributivas-2027-1tps_4483611/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: impacto medio anual por pensionista",
+    "url": "https://www.lavanguardia.com/economia/20261214/11707947/gobierno-pensiones-subida-2027-incremento.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "medida",
+   "titulo": "Revalorización de las pensiones de 2027 (3,5 %)",
+   "motivo": "Se aprueba por real decreto-ley con un Gobierno en funciones; conviene seguir su publicación en el BOE y su tramitación en las Cortes."
+  },
+  "busqueda_imagen": "Seguridad Social oficina España",
+  "aviso": "El porcentaje definitivo depende del dato de IPC que el INE confirma el martes."
+ },
+ "2f030c85f1": {
+  "titular": "La UE aplaza a petición de España la votación sobre levantar las sanciones a Delcy Rodríguez",
+  "entradilla": "Los ministros de Exteriores de la UE pospusieron este lunes la decisión sobre las sanciones a dirigentes venezolanos, que incluía retirar las de Delcy Rodríguez, después de que el Gobierno español en funciones lo pidiera.",
+  "que_ha_pasado": [
+   "El Gobierno en funciones pidió el viernes aplazar la votación hasta que haya un nuevo Ejecutivo en España, después de que Feijóo le instara a votar en contra.",
+   "La alta representante de la UE, Kaja Kallas, aceptó la petición («respetaremos su decisión»), pero defendió levantar las sanciones a Rodríguez porque «normalmente no sancionamos a jefes de Estado».",
+   "Si no hay acuerdo, las sanciones al resto de dirigentes venezolanos caducan: El País fija la fecha en el 10 de enero; Libertad Digital cifra en 68 los afectados.",
+   "Era la decisión prevista para el Consejo de Asuntos Exteriores de este lunes."
+  ],
+  "por_que_importa": "La decisión pasará previsiblemente al próximo Gobierno español y marca la política europea hacia Venezuela.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "venezuela",
+   "delcy rodríguez",
+   "unión europea",
+   "kaja kallas",
+   "sanciones",
+   "traspaso de poderes"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la política exterior de la UE y de España hacia Venezuela, con efectos limitados para la mayoría de ciudadanos.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Considera razonable que la UE abra canales con las autoridades venezolanas si eso facilita una salida negociada, y ve en el aplazamiento una concesión al PP antes de que gobierne.",
+   "centro": "Es una práctica sensata que un Gobierno en funciones no comprometa decisiones de largo plazo que heredará el siguiente. Falta saber qué avances democráticos exigirá la UE a cambio de levantar sanciones.",
+   "derecha": "Sostiene que levantar sanciones sin avances democráticos premia al régimen chavista. Valora que la presión del PP haya frenado la decisión hasta el cambio de Gobierno."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Pidió el aplazamiento y defiende mantener las sanciones mientras no haya avances democráticos en Venezuela."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "El Gobierno en funciones aceptó aplazar la votación para no condicionar al próximo Ejecutivo."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Defiende mantener e incluso endurecer las sanciones al Gobierno venezolano."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición conocida sobre este aplazamiento."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Ha criticado de forma reiterada las sanciones europeas a Venezuela y su efecto sobre el país."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: aplazamiento y caducidad de las sanciones el 10 de enero",
+    "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: declaraciones de Kaja Kallas",
+    "url": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: el Gobierno pidió aplazar hasta el cambio de Ejecutivo",
+    "url": "https://www.eldiario.es/internacional/ue-pospone-debate-levantar-sanciones-delcy-rodriguez-cambio-gobierno-espana_1_13733891.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Consejo de la Unión Europea Bruselas",
+  "aviso": null
+ },
+ "19333a28c8": {
+  "titular": "Detenido en Talavera de la Reina por ofrecer 8.000 euros a un sicario para matar a su hermano por una herencia",
+  "entradilla": "La Guardia Civil ha detenido a un hombre en Talavera de la Reina (Toledo) acusado de encargar el asesinato de su hermano por un conflicto por la herencia de su padre.",
+  "que_ha_pasado": [
+   "El detenido habría ofrecido 8.000 euros a otra persona para matar a su hermano.",
+   "En un primer encuentro le habría entregado parte del dinero y un teléfono móvil para enviarle instrucciones e información sobre la víctima.",
+   "El patrimonio en disputa incluía una vivienda y una finca del padre.",
+   "Los agentes frustraron el plan antes de que se produjera ningún ataque."
+  ],
+  "por_que_importa": "La actuación policial evitó un posible asesinato; el caso pasa ahora a la justicia.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "guardia civil",
+   "talavera de la reina",
+   "toledo",
+   "herencia",
+   "sicario"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Suceso que afecta a una familia; sin efectos generales.",
+  "ambito": "local",
+  "visiones": {
+   "izquierda": "Destaca la eficacia de la investigación policial preventiva y la necesidad de mediación en conflictos familiares por herencias antes de que escalen.",
+   "centro": "La Guardia Civil actuó antes del ataque, lo que es la mejor noticia posible en un caso así. El detenido es presunto autor hasta que haya sentencia.",
+   "derecha": "Subraya el buen trabajo de la Guardia Civil y pide que la justicia actúe con firmeza contra quien encarga un asesinato."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: detalles de la entrega del dinero y el teléfono",
+    "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/ofrecio-8-000-euros-sicario-asesinar-hermano-disputa-herencia-familiar_1_13733942.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: patrimonio en disputa",
+    "url": "https://www.lavanguardia.com/sucesos/20261214/11707823/detenido-sicario-contratar-matar-hermano-herencia-toledo-talavera.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Talavera de la Reina",
+  "aviso": null
+ },
+ "1820a0c520": {
+  "titular": "Roban dinero y joyas en la casa del portero del Celta Ionut Radu y lo dejan maniatado",
+  "entradilla": "La Policía Nacional investiga un robo con violencia ocurrido el sábado en el chalé del guardameta del Celta Ionut Radu, en la zona de Beade (Vigo).",
+  "que_ha_pasado": [
+   "Los asaltantes se llevaron dinero y joyas y dejaron maniatado al futbolista.",
+   "Según AS y Libertad Digital, Radu estaba en casa con un amigo; ambos habrían sido maniatados y encerrados en una habitación.",
+   "La policía investiga si los ladrones pertenecen a una banda del este de Europa, según Libertad Digital.",
+   "La investigación sigue abierta para identificar a los autores."
+  ],
+  "por_que_importa": "Se suma a los robos violentos en domicilios de futbolistas y obliga a reforzar la seguridad de los deportistas.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "ionut radu",
+   "celta de vigo",
+   "vigo",
+   "policía nacional",
+   "robo"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Suceso con víctimas concretas y sin efectos generales.",
+  "ambito": "local",
+  "visiones": {
+   "izquierda": "Lo trata como un delito grave contra las personas y pide recursos suficientes para investigar a las bandas organizadas.",
+   "centro": "Lo relevante es identificar a los autores; los detalles sobre su origen aún no están confirmados.",
+   "derecha": "Pide más presencia policial y penas más duras contra los asaltos violentos a viviendas."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: la Policía investiga el asalto",
+    "url": "https://elpais.com/espana/2026-12-14/la-policia-investiga-el-asalto-a-la-vivienda-del-portero-del-celta-ionut-radu.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: lugar y fecha de los hechos",
+    "url": "https://www.20minutos.es/deportes/futbol/policia-investiga-un-robo-casa-ionut-radu-los-asaltantes-dejaron-maniatado-portero-celta-vigo_7073041_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Estadio de Balaídos Vigo",
+  "aviso": "La presencia de un amigo y la hipótesis de una banda del este de Europa proceden de medios concretos y no están confirmadas por la policía."
+ },
+ "dbe6ae1b18": {
+  "titular": "El regulador británico prohíbe la compra de la red de fibra Netomnia por Telefónica y sus socios",
+  "entradilla": "La Autoridad de Competencia y Mercados del Reino Unido (CMA) ha vetado la adquisición de Netomnia por Nexfibre, la empresa conjunta de Telefónica, Liberty e InfraVia. Telefónica estudia recurrir.",
+  "que_ha_pasado": [
+   "La operación estaba valorada en más de 2.300 millones de euros (2.000 millones de libras).",
+   "Netomnia es la segunda red de fibra más grande del Reino Unido, según elDiario.es.",
+   "La CMA sostiene que la compra «produciría un daño significativo a la competencia» en la banda ancha fija mayorista.",
+   "Telefónica discrepa y valora apelar ante el tribunal británico de apelación.",
+   "Era la primera gran compra de Marc Murtra como presidente de Telefónica."
+  ],
+  "por_que_importa": "Frena la expansión de la mayor teleco española en uno de sus mercados clave; para los clientes británicos, el regulador prioriza la competencia mayorista.",
+  "categoria": "economia",
+  "etiquetas": [
+   "telefónica",
+   "netomnia",
+   "marc murtra",
+   "reino unido",
+   "competencia",
+   "fibra óptica"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a la estrategia de una gran empresa española y a sus accionistas, no a la mayoría de ciudadanos.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Ve razonable que un regulador impida concentraciones que reducen la competencia en una infraestructura básica como la fibra.",
+   "centro": "El veto se basa en un análisis de competencia mayorista que Telefónica discute; el recurso dirá si el criterio de la CMA se sostiene.",
+   "derecha": "Lamenta un revés para una empresa española que buscaba crecer fuera y critica el exceso de intervención regulatoria en operaciones privadas."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Cinco Días: la CMA prohíbe la compra y Telefónica estudia recurrir",
+    "url": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: valor de la operación y socios",
+    "url": "https://www.abc.es/economia/reino-unido-prohibe-compra-netomnia-telefonica-problemas-20261214120036-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: argumento de la autoridad de competencia",
+    "url": "https://www.lavanguardia.com/dinero/20261214/11707837/regulador-britanico-frena-compra-netomnia-telefonica-socios.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Telefónica sede Distrito Telefónica",
+  "aviso": null
+ },
+ "74e0b2c901": {
+  "titular": "Reino Unido atribuye a Rusia un ciberataque contra su sector energético y sanciona a una unidad del FSB",
+  "entradilla": "El primer ministro británico, Andy Burnham, afirmó que es «casi seguro» que el servicio de inteligencia ruso FSB perpetró un ciberataque contra el sector energético del país en junio. Moscú lo niega.",
+  "que_ha_pasado": [
+   "Londres lo considera el primer ataque conocido de este tipo del Estado ruso contra el Reino Unido.",
+   "El Gobierno británico ha sancionado al Centro 16 del FSB con la congelación de activos y la prohibición de entrada al país de sus miembros.",
+   "Rusia niega su autoría."
+  ],
+  "por_que_importa": "Un ataque contra infraestructuras energéticas puede afectar al suministro de millones de personas y eleva la tensión entre Rusia y Europa.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "reino unido",
+   "rusia",
+   "ciberataque",
+   "fsb",
+   "andy burnham",
+   "energía"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la seguridad de infraestructuras críticas en Europa; impacto indirecto en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Pide reforzar la protección de las infraestructuras públicas y la cooperación europea, sin que la respuesta derive en una escalada militar.",
+   "centro": "La atribución se basa en inteligencia británica no publicada; la sanción es una respuesta proporcionada. Falta conocer el alcance real del daño.",
+   "derecha": "Lo ve como una prueba más de la amenaza rusa y reclama más inversión en defensa y ciberseguridad en toda Europa, también en España."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: acusación de Burnham y negativa de Moscú",
+    "url": "https://elpais.com/internacional/2026-12-14/andy-burnham-acusa-a-rusia-de-haber-perpetrado-un-ciberataque-en-junio-contra-el-sector-energetico-britanico.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: sanciones al Centro 16 del FSB",
+    "url": "https://www.20minutos.es/internacional/burnham-culpa-rusia-un-ciberataque-sector-energetico-britanico-estamos-casi-seguros-que-fue-perpetrado-por-fsb_7072975_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "10 Downing Street",
+  "aviso": "La autoría rusa es una atribución del Gobierno británico; no se han publicado las pruebas."
+ },
+ "b14ee88438": {
+  "titular": "Detenidas cinco personas, entre ellas un concejal del PSOE de Zaragoza, por permisos de renovables en Aragón",
+  "entradilla": "La Guardia Civil detuvo este lunes a cinco personas, entre ellas el concejal socialista de Zaragoza Alfonso Gómez Gámez y el exdirector del Inaga Jesús Lobera, en una investigación sobre los permisos de energías renovables en Aragón.",
+  "que_ha_pasado": [
+   "Los agentes hicieron cuatro registros en Zaragoza, Barbastro (Huesca) y Alicante, entre ellos en la vivienda de Gómez Gámez, portavoz adjunto del PSOE en el Ayuntamiento de Zaragoza.",
+   "Gómez Gámez fue director general de Energía y Minas del Gobierno de Aragón; ambos detenidos ocuparon cargos durante los gobiernos de Javier Lambán.",
+   "Los presuntos delitos son prevaricación, cohecho, blanqueo de capitales y pertenencia a organización criminal. Según El País, se les atribuye el cobro de comisiones.",
+   "La operación está coordinada por dos órganos judiciales y la investigación sigue abierta."
+  ],
+  "por_que_importa": "Pone bajo sospecha la tramitación de proyectos de renovables en Aragón, una comunidad con gran despliegue eólico y solar.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "forestalia",
+   "energías renovables",
+   "aragón",
+   "psoe",
+   "guardia civil",
+   "corrupción"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la confianza en la administración autonómica de Aragón y a un sector económico clave en la comunidad.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Pide que se investigue hasta el final y que el PSOE aparte a los implicados si se confirman los indicios, para que la corrupción no manche la transición energética.",
+   "centro": "Son detenciones, no condenas: rige la presunción de inocencia. Lo relevante es saber si hubo cobros a cambio de permisos y qué controles fallaron en la tramitación.",
+   "derecha": "Lo presenta como un caso más de corrupción en gobiernos socialistas y exige responsabilidades políticas inmediatas al PSOE aragonés."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Exige al PSOE que aparte a los detenidos y asuma responsabilidades políticas por lo ocurrido en los gobiernos de Lambán."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Defiende la colaboración con la justicia y la presunción de inocencia, y la adopción de medidas si se confirman los hechos."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Pide responsabilidades políticas y critica el modelo de adjudicación de proyectos renovables."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Reclama una investigación completa y transparencia en la tramitación de proyectos de renovables."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Pide investigar a fondo y critica la relación entre grandes empresas energéticas y la administración."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: detenidos Alfonso Gómez y Jesús Lobera",
+    "url": "https://www.heraldo.es/noticias/aragon/2026/12/14/guardia-civil-registra-zaragoza-casa-concejal-psoe-alfonso-gomez-una-operacion-por-los-permisos-las-renovables-2076966.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: cinco detenidos y unidades actuantes",
+    "url": "https://www.abc.es/espana/aragon/detenido-concejal-psoe-ayuntamiento-zaragoza-forestalia-20261214123636-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: registros y presuntos delitos",
+    "url": "https://www.eldiario.es/aragon/politica/registran-piso-portavoz-adjunto-psoe-zaragoza-nueva-operacion-renovables-aragon_1_13734376.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: cargos durante los gobiernos de Lambán",
+    "url": "https://elpais.com/clima-y-medio-ambiente/cambio-climatico/2026-12-14/detenido-un-concejal-socialista-de-zaragoza-y-un-exalto-cargo-del-gobierno-de-aragon-por-el-caso-forestalia.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Investigación por los permisos de renovables en Aragón (caso Forestalia)",
+   "motivo": "Detención de cargos públicos por presunta corrupción; conviene seguir su evolución judicial."
+  },
+  "busqueda_imagen": "parque eólico Aragón",
+  "aviso": "Los medios difieren: Heraldo, El País y ABC la sitúan en el caso Forestalia; Libertad Digital habla de una instrucción nueva y similar."
+ },
+ "808f201b15": {
+  "titular": "Silvia Intxaurrondo compara con «una multa de aparcamiento» el segundo expediente de la Junta Electoral",
+  "entradilla": "La periodista de La 1 de TVE respondió en redes sociales al segundo expediente que le abrió la Junta Electoral Central la semana pasada, tras una denuncia del PP.",
+  "que_ha_pasado": [
+   "El PP denunció a Intxaurrondo por criticar en su programa que Alberto Núñez Feijóo se negara a ser entrevistado.",
+   "La JEC le abrió la semana pasada un nuevo expediente sancionador, el segundo.",
+   "Intxaurrondo afirmó que esos expedientes le preocupan «tanto como una multa de aparcamiento».",
+   "En su mensaje comparó a la JEC con el «aparato censor franquista» y la acusó de estar dirigida por el PP, según La Vanguardia."
+  ],
+  "por_que_importa": "Enfrenta a una periodista de la televisión pública con el árbitro electoral y reabre el debate sobre la neutralidad de RTVE en campaña.",
+  "categoria": "politica",
+  "etiquetas": [
+   "silvia intxaurrondo",
+   "junta electoral central",
+   "rtve",
+   "pp",
+   "libertad de prensa"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Afecta a una periodista y al debate sobre RTVE; sin efectos prácticos amplios.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Defiende la libertad de la periodista para criticar a un candidato que rehúye las entrevistas y ve en las denuncias del PP un intento de presionar a la televisión pública.",
+   "centro": "La JEC es el órgano legal que vela por la neutralidad en campaña y sus decisiones son recurribles. Compararla con la censura franquista no ayuda a debatir si la sanción es proporcionada.",
+   "derecha": "Considera que una periodista de la televisión pública debe ser neutral en periodo electoral y que despreciar a la Junta Electoral muestra falta de respeto a las instituciones."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Denunció a la periodista por falta de neutralidad en la televisión pública durante la campaña."
+   },
+   {
+    "partido": "psoe",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición conocida sobre este expediente concreto."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Critica habitualmente la falta de neutralidad de RTVE y apoya sancionarla."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Defiende la libertad de expresión de los periodistas de RTVE frente a las denuncias del PP."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Defiende a la periodista y critica lo que considera presiones a medios públicos."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: reacción de Intxaurrondo al segundo expediente",
+    "url": "https://elpais.com/television/2026-12-14/silvia-intxaurrondo-reacciona-al-segundo-expediente-de-la-junta-electoral-central-me-preocupan-tanto-como-una-multa-de-aparcamiento.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: comparación con el «aparato censor franquista»",
+    "url": "https://www.lavanguardia.com/politica/20261214/11708040/intxaurrondo-responde-jec-expedientes-me-preocupan-multa-aparcamiento.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Torrespaña RTVE Madrid",
+  "aviso": null
+ },
+ "4e12755ac6": {
+  "titular": "Cataluña decreta cuatro días de luto oficial por Pasqual Maragall; Sánchez acudirá a despedirlo",
+  "entradilla": "El Govern de la Generalitat ha decretado cuatro días de duelo oficial en toda Cataluña desde este lunes por la muerte del expresident Pasqual Maragall.",
+  "que_ha_pasado": [
+   "El miércoles se instalará la capilla ardiente en el Palau de la Generalitat, abierta hasta el jueves, día del entierro.",
+   "Pedro Sánchez, presidente del Gobierno en funciones, viajará a Barcelona para despedirlo, según 20minutos.",
+   "Instituciones y partidos suspendieron su agenda en señal de duelo.",
+   "Llegaron condolencias de todos los ámbitos: el FC Barcelona y su presidente, Joan Laporta, o el presidente andaluz, Juanma Moreno, que recordó los Juegos Olímpicos de 1992."
+  ],
+  "por_que_importa": "Marca la agenda institucional en Cataluña esta semana y muestra el reconocimiento transversal a su figura.",
   "categoria": "politica",
   "etiquetas": [
    "pasqual maragall",
    "generalitat de cataluña",
-   "barcelona",
-   "psc",
-   "estatut",
-   "alzhéimer"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Muerte de un expresidente autonómico con legado relevante en Cataluña; no tiene efectos prácticos inmediatos.",
-  "ambito": "autonomico",
-  "busqueda_imagen": "Palau de la Generalitat Barcelona"
- },
- "40c70a6996": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: cifras del Centro de Redes Sismológicas de China",
-    "url": "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: hora, epicentro y número de atrapados",
-    "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": "El balance de víctimas puede aumentar: ha pasado de 16 a 61 muertos en pocas horas.",
-  "titular": "Un terremoto de magnitud 5,8 deja al menos 61 muertos y 121 heridos en el noroeste de China",
-  "entradilla": "El seísmo se produjo a las 5:13 (hora local) del lunes en el condado de Huining, provincia de Gansu, a diez kilómetros de profundidad, según el Centro de Redes Sismológicas de China.",
-  "que_ha_pasado": [
-   "Las cifras oficiales hablan de al menos 61 muertos, 121 heridos y 41 personas atrapadas bajo los escombros; el balance inicial era de 16 y luego de 39 muertos.",
-   "Hubo derrumbes de viviendas en Gansu y Ningxia; según AS, más de 6.000 casas quedaron derrumbadas o dañadas.",
-   "La zona tiene una altitud media de unos 2.000 metros y la nieve y el frío dificultan el rescate.",
-   "Xi Jinping ordenó intensificar la búsqueda de supervivientes y garantizar alojamiento y protección frente al frío a los damnificados."
-  ],
-  "por_que_importa": "Afecta a una de las regiones más pobres de China; el frío pone en riesgo a los atrapados y a quienes han perdido su casa.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "china",
-   "terremoto",
-   "gansu",
-   "xi jinping"
+   "luto oficial",
+   "barcelona"
   ],
   "impacto": 3,
-  "impacto_motivo": "Catástrofe grave en el extranjero sin efectos directos sobre la población española.",
-  "ambito": "internacional",
-  "busqueda_imagen": "Gansu province landscape"
- },
- "728d459399": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: fallo técnico en Meta",
-    "url": "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: Meta no ha dado explicaciones",
-    "url": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": "Información en desarrollo: el alcance y la causa del fallo no estaban confirmados al cierre.",
-  "titular": "WhatsApp, Instagram y Facebook sufren una caída mundial este lunes por un fallo técnico de Meta",
-  "entradilla": "Usuarios de todo el mundo, también en España, no podían enviar mensajes ni entrar en las aplicaciones de Meta desde la madrugada del lunes 14.",
-  "que_ha_pasado": [
-   "Los fallos afectan a WhatsApp, Instagram, Facebook y otros servicios de Meta, de forma intermitente.",
-   "Según elDiario.es, los problemas golpean especialmente a los servicios empresariales y de publicidad.",
-   "Meta no había explicado el origen del fallo a primera hora de la mañana."
-  ],
-  "por_que_importa": "WhatsApp es la vía de comunicación diaria de la mayoría de los españoles y de muchos negocios, que dependen de él para atender clientes.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "meta",
-   "whatsapp",
-   "instagram",
-   "facebook",
-   "caída"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Interrupción temporal que afecta a millones de usuarios y empresas en España, sin efectos permanentes conocidos.",
-  "ambito": "internacional",
-  "busqueda_imagen": "smartphone messaging app"
- },
- "9120a12608": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: crónica y clasificación",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262707/triunfo-facil-real-madrid-osasuna.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: goleadores",
-    "url": "https://www.libertaddigital.com/deportes/liga/2026-12-13/el-madrid-se-enchufa-a-la-liga-con-una-manita-a-osasuna-7505062/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "AS: récord de Mourinho",
-    "url": "https://as.com/futbol/la-noche-perfecta-de-mourinho-f202612-n/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "El Real Madrid gana 5-0 al Osasuna y queda a ocho puntos del Barcelona",
-  "entradilla": "El Real Madrid goleó al Osasuna el domingo en el Santiago Bernabéu, en su último partido en casa de 2026.",
-  "que_ha_pasado": [
-   "Marcaron Vinícius, con un disparo desde fuera del área, Mbappé, Bernardo, Güler y Espí.",
-   "El Madrid recorta distancia y queda a ocho puntos del Barcelona, líder; antes del partido eran once.",
-   "José Mourinho se convierte en el entrenador que menos partidos ha necesitado para lograr 100 victorias en Liga, según AS.",
-   "Tras el partido, Mourinho pidió «dejar en paz» a Vinícius, que se reconcilió con la grada."
-  ],
-  "por_que_importa": "Mantiene al Madrid en la pelea por la Liga antes del parón navideño.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "real madrid",
-   "osasuna",
-   "laliga",
-   "mourinho",
-   "vinícius"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Resultado deportivo sin efectos más allá de la clasificación.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Estadio Santiago Bernabéu"
- },
- "dfd6f45cbc": {
+  "impacto_motivo": "Acto institucional en una comunidad autónoma, sin efectos prácticos para los ciudadanos.",
+  "ambito": "autonomico",
   "visiones": {
-   "izquierda": "Ve un caso de catalanofobia que muestra cómo el discurso político contra el independentismo se traslada a la calle, y pide sanciones ejemplares.",
-   "centro": "Agredir a un periodista es inaceptable sea cual sea el motivo. Toca al club y a las autoridades identificar al agresor; atribuirlo a toda una afición sería injusto.",
-   "derecha": "Condena la agresión como un acto individual de un aficionado que no representa a nadie, y rechaza que se use para señalar a una afición o a una ideología."
+   "izquierda": "Valora la despedida como homenaje a un referente del socialismo catalán y del municipalismo.",
+   "centro": "El reconocimiento llega desde partidos e instituciones de distinto signo, lo que refleja un consenso amplio sobre su etapa como alcalde.",
+   "derecha": "Se suma al homenaje por su papel en la Barcelona olímpica, aunque mantiene sus críticas a su etapa al frente de la Generalitat."
   },
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "La Vanguardia: relato de la agresión",
-    "url": "https://www.lavanguardia.com/deportes/20261213/11707488/agredido-granada-periodista-rac1-miquel-agut-grito-puigdemont-prision.html"
+    "descripcion": "elDiario.es: el Govern decreta cuatro días de luto oficial",
+    "url": "https://www.eldiario.es/catalunya/govern-decreta-cuatro-dias-luto-oficial-muerte-pasqual-maragall_1_13733875.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: declaraciones de Miquel Agut",
-    "url": "https://www.eldiario.es/catalunya/aficionado-granada-intimida-directo-periodista-rac1-grito-puigdemont-prision_1_13733612.html"
+    "descripcion": "20minutos: Sánchez viajará a Barcelona",
+    "url": "https://www.20minutos.es/cataluna/directo-pasqual-maragall-muerte-reacciones-ultima-hora-generalitat_7072944_6.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: mensaje de Juanma Moreno",
+    "url": "https://www.diariodesevilla.es/espana/juanma-moreno-lamenta-muerte-pasqual_0_2008733361.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "Versión de la víctima y de su emisora; no consta todavía denuncia formal ni versión del club o de la policía.",
-  "titular": "Un aficionado agarra del cuello a un periodista de RAC1 en Granada al grito de «Puigdemont, a prisión»",
-  "entradilla": "Miquel Agut, narrador de los partidos del Girona en RAC1, denunció en directo que un seguidor del Granada lo agarró del cuello en el estadio Nuevo Los Cármenes el domingo.",
+  "busqueda_imagen": "Palau de la Generalitat Barcelona",
+  "aviso": null
+ },
+ "bb5fb96b22": {
+  "titular": "El 58 % de los chicos de 16 a 21 años ve muy grave la violencia machista, 30 puntos menos que las chicas",
+  "entradilla": "El VII macroestudio de la Fundación Mutua Madrileña y Antena 3 Noticias detecta que dos de cada cinco hombres jóvenes no consideran la violencia machista algo muy grave.",
   "que_ha_pasado": [
-   "El periodista se dirigía a la sala de prensa cuando un hombre con la camiseta del Granada lo cogió del cuello, según La Vanguardia.",
-   "Agut explicó que el aficionado actuó tras oírle hablar en catalán, según elDiario.es.",
-   "RAC1 retransmitió el momento y denunció la agresión."
+   "El 58 % de los varones de 16 a 21 años considera la violencia machista un problema social grave, 30 puntos menos que las mujeres de esa edad, según El País.",
+   "Uno de cada cinco jóvenes no identifica las amenazas verbales a la pareja como violencia machista.",
+   "El estudio alerta de la normalización de las conductas de control en las relaciones adolescentes.",
+   "Diario de Sevilla recuerda que la violencia machista se ha cobrado 52 vidas en 2026, el peor dato desde 2023."
   ],
-  "por_que_importa": "Es una agresión a un periodista en su trabajo motivada, según la víctima, por la lengua en que hablaba.",
+  "por_que_importa": "Señala dónde fallan la prevención y la educación afectiva entre los adolescentes, que son las parejas adultas de los próximos años.",
   "categoria": "sociedad",
   "etiquetas": [
-   "rac1",
-   "periodistas",
-   "granada cf",
-   "girona fc",
-   "catalán"
+   "violencia machista",
+   "jóvenes",
+   "encuesta",
+   "fundación mutua madrileña",
+   "igualdad"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta directamente a una persona, aunque toca la libertad de prensa y la convivencia lingüística.",
+  "impacto": 5,
+  "impacto_motivo": "Afecta a un colectivo amplio, los jóvenes, y a una política pública de prevención.",
   "ambito": "nacional",
-  "busqueda_imagen": "Estadio Nuevo Los Cármenes"
- },
- "0e452be276": {
-  "visiones": null,
+  "visiones": {
+   "izquierda": "Lo ve como prueba de que el discurso negacionista cala entre los chicos y pide reforzar la educación en igualdad y la prevención en las aulas.",
+   "centro": "La brecha de 30 puntos entre chicos y chicas es el dato clave y merece análisis. Hay que conocer la metodología y la evolución respecto a ediciones anteriores.",
+   "derecha": "Comparte la preocupación por el control y las amenazas en parejas jóvenes, pero cree que las campañas actuales no llegan a los chicos y pide un enfoque menos ideológico y más centrado en la protección de cualquier víctima."
+  },
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: ingreso en la RAE y discurso",
-    "url": "https://www.europapress.es/cultura/libros-00132/noticia-alex-grijelmo-ingresa-rae-afea-mala-costumbre-rectificar-note-20261213213028.html"
+    "tipo": "datos",
+    "descripcion": "VII macroestudio de Fundación Mutua Madrileña y Antena 3 Noticias sobre violencia de género entre jóvenes (estudio privado)",
+    "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: discurso y contestación de Juan Luis Cebrián",
-    "url": "https://www.20minutos.es/nacional/periodista-escritor-alex-grijelmo-ingresa-rae-para-ocupar-silla_7072831_0.html"
+    "descripcion": "El País: el 58 % de los varones de 16 a 21 años",
+    "url": "https://elpais.com/sociedad/2026-12-14/dos-de-cada-cinco-hombres-jovenes-creen-que-la-violencia-machista-no-es-algo-muy-grave.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: uno de cada cinco jóvenes no identifica las amenazas verbales",
+    "url": "https://www.larazon.es/sociedad/uno-cada-cinco-jovenes-identifica-amenazas-verbales-como-violencia-machista_202612146b1fcc17d217125ea39d442d.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "Álex Grijelmo ingresa en la RAE para ocupar la silla «o»",
-  "entradilla": "El periodista y escritor burgalés Álex Grijelmo ingresó el domingo en la Real Academia Española con el discurso «El libro de estilo de Aristóteles».",
+  "busqueda_imagen": "estudiantes instituto España",
+  "aviso": "Es una encuesta de una fundación privada y un medio de comunicación, no una estadística oficial."
+ },
+ "146a69312c": {
+  "titular": "Aston Martin rompe con un patrocinador de drones vinculado al Ejército israelí tras la salida de empleados",
+  "entradilla": "La escudería de Fórmula 1 Aston Martin ha puesto fin «con efecto inmediato» a su acuerdo con la empresa estadounidense Ondas, cuya filial israelí Airobotics tiene un contrato con el Ministerio de Defensa de Israel.",
   "que_ha_pasado": [
-   "Ocupa la silla «o», vacante desde la muerte de Antonio Fernández Alba el 7 de mayo de 2024.",
-   "En su discurso criticó «la mala costumbre de rectificar sin que se note».",
-   "Le contestó Juan Luis Cebrián; la reina Letizia asistió y lo felicitó al terminar el acto."
+   "The Guardian publicó que varios empleados del equipo, en el que corre Fernando Alonso, se habían marchado por negarse a promocionar a la empresa.",
+   "Aston Martin rompió el acuerdo comercial y tecnológico unas 12 horas después de esa información, según elDiario.es.",
+   "Ondas fabrica drones militares; su filial Airobotics trabaja para el Ejército israelí."
   ],
-  "por_que_importa": "La RAE fija la norma del español; Grijelmo es una voz conocida en el uso del idioma en los medios.",
-  "categoria": "cultura",
+  "por_que_importa": "Muestra la presión que ejercen empleados y opinión pública sobre los patrocinios ligados a conflictos armados en el deporte de élite.",
+  "categoria": "deportes",
   "etiquetas": [
-   "rae",
-   "álex grijelmo",
-   "lengua española",
-   "periodismo"
+   "aston martin",
+   "fórmula 1",
+   "fernando alonso",
+   "israel",
+   "patrocinio",
+   "drones"
   ],
   "impacto": 2,
-  "impacto_motivo": "Nombramiento institucional sin efectos prácticos inmediatos.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Real Academia Española sede"
- },
- "32be1249f6": {
+  "impacto_motivo": "Afecta a un equipo deportivo y su patrocinio; sin efectos generales.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "Critica que Trump use la cumbre como escaparate personal en su propio club y que excluya a Sudáfrica, debilitando el multilateralismo.",
-   "centro": "Lo relevante será si sale algún acuerdo sobre comercio o conflictos; el formato y el lugar importan menos que los resultados, que de momento se esperan escasos.",
-   "derecha": "Ve legítimo que el anfitrión marque la agenda y defiende una diplomacia centrada en los intereses nacionales y en frenar a China."
+   "izquierda": "Valora que los trabajadores se negaran a promocionar a una empresa ligada a la guerra en Gaza y que el equipo rectificara.",
+   "centro": "Es una decisión empresarial ante un daño de reputación; queda por ver si el equipo revisa cómo selecciona a sus patrocinadores.",
+   "derecha": "Considera que se castiga a una empresa legal por su relación con un aliado democrático y critica la presión activista sobre el deporte."
   },
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: contexto de la cumbre",
-    "url": "https://www.larazon.es/internacional/g20-medida-trump-guerras-rivalidad-china_202612146b1f78049b69b52b4e3fecb7.html"
+    "descripcion": "Mundo Deportivo: ruptura «con efecto inmediato»",
+    "url": "https://www.mundodeportivo.com/motor/f1/20261214/1004262706/aston-martin-rompe-efecto-inmediato-patrocinador-vinculos-militares-israel.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Vanguardia: cena en Mar-a-Lago",
-    "url": "https://www.lavanguardia.com/internacional/20261214/11706698/trump-acoge-club-golf-cumbre-g20-marcada-espionaje-chino-acercamiento-rusia.html"
+    "descripcion": "elDiario.es: cronología tras la información de The Guardian",
+    "url": "https://www.eldiario.es/internacional/theguardian/aston-martin-rompe-contrato-empresa-fabrica-drones-israel-escandalo-equipo-f1_1_13734025.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "Previa de la cumbre basada en tres medios; los resultados se conocerán el martes.",
-  "titular": "Trump recibe al G20 en Miami con una cena en su club Mar-a-Lago",
-  "entradilla": "La cumbre del G20 se celebra el lunes y martes en Florida, con Donald Trump como anfitrión y una cena de gala en su club de Palm Beach.",
-  "que_ha_pasado": [
-   "Los líderes de las principales economías se reúnen en Miami, ciudad natal del secretario de Estado, Marco Rubio.",
-   "La cumbre llega marcada por las guerras, la rivalidad con China, el boicot de Washington a Sudáfrica y las diferencias con los aliados europeos, según La Razón.",
-   "La Vanguardia prevé que no haya acuerdos relevantes."
-  ],
-  "por_que_importa": "El G20 reúne a las economías que deciden buena parte del comercio y la estabilidad mundiales, de los que depende la economía española.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "g20",
-   "donald trump",
-   "estados unidos",
-   "china",
-   "diplomacia"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Cumbre de alcance mundial, aunque sin acuerdos previstos.",
-  "ambito": "internacional",
-  "busqueda_imagen": "Miami skyline"
- },
- "dc7a2eabab": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: incendio en La Vall d'Uixó",
-    "url": "https://www.lavanguardia.com/local/valencia/20261213/11707491/hombre-fallecido-mujer-herida-incendio-vivienda-vall-d-uixo.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": "No se conocen la causa del fuego ni el estado de la herida.",
-  "titular": "Muere un hombre y una mujer resulta herida en el incendio de una vivienda en La Vall d'Uixó",
-  "entradilla": "El fuego afectó a toda la planta baja de una casa en La Vall d'Uixó (Castellón) el domingo; los bomberos lo extinguieron.",
-  "que_ha_pasado": [
-   "Un hombre murió y una mujer resultó herida.",
-   "Las llamas afectaron a la totalidad de la planta baja del domicilio."
-  ],
-  "por_que_importa": "Los incendios domésticos aumentan en invierno por el uso de calefacción, aunque no consta la causa de este.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "incendio",
-   "la vall d'uixó",
-   "castellón",
-   "bomberos"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Suceso con víctimas que afecta a una familia.",
-  "ambito": "local",
-  "busqueda_imagen": "La Vall d'Uixó"
- },
- "b3f7c359e3": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "AS: intervención de la Ertzaintza",
-    "url": "https://as.com/futbol/primera/la-ertzaintza-interviene-para-frenar-una-bronca-entre-miembros-del-getafe-f202612-n/"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: críticas previas de Bordalás",
-    "url": "https://www.libertaddigital.com/deportes/liga/2026-12-14/guerra-en-el-getafe-la-ertzaintza-interviene-para-frenar-una-bronca-entre-bordalas-y-su-secretario-tecnico-7505085/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "La Ertzaintza separa a Bordalás y al secretario técnico del Getafe tras perder en Anoeta",
-  "entradilla": "La policía vasca intervino al acabar el partido del Getafe en Anoeta para frenar una discusión entre el entrenador José Bordalás y el secretario técnico del club.",
-  "que_ha_pasado": [
-   "La discusión se produjo dentro de la expedición del Getafe tras la derrota.",
-   "El incidente llegó después de que Bordalás calificara públicamente de «nefasta» la planificación deportiva, según Libertad Digital."
-  ],
-  "por_que_importa": "Refleja una crisis interna en el Getafe que puede acabar con cambios en el cuerpo técnico o en la dirección deportiva.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "getafe",
-   "bordalás",
-   "ertzaintza",
-   "laliga"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Conflicto interno de un club sin efectos fuera del ámbito deportivo.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Estadio Anoeta San Sebastián"
+  "busqueda_imagen": "Aston Martin Formula One car",
+  "aviso": null
  }
 }
