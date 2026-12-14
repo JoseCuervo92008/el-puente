@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T06:53:30+00:00",
+ "actualizado": "2026-12-14T06:55:30+00:00",
  "noticias": [
   {
    "titular": "Inés Fernández-Ordóñez, primera mujer elegida para dirigir la RAE en sus 313 años de historia",
@@ -7595,6 +7595,950 @@
     "derecha": 0
    },
    "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat, a los 85 años",
+   "entradilla": "Pasqual Maragall murió el domingo 13 de diciembre en su casa de Barcelona, según la Fundación Catalunya Europa y la Fundación Pasqual Maragall. Padecía alzhéimer desde 2007.",
+   "que_ha_pasado": [
+    "Fue alcalde de Barcelona durante los Juegos Olímpicos de 1992 y presidente de la Generalitat entre 2003 y 2006, el primer socialista en ese cargo.",
+    "Impulsó la reforma del Estatuto de Autonomía de Cataluña aprobada durante su mandato.",
+    "Anunció en 2007 su diagnóstico de alzhéimer y creó una fundación para investigar la enfermedad.",
+    "Pedro Sánchez, presidente del Gobierno en funciones, lo despidió como «referente imprescindible del socialismo»; Carles Puigdemont suspendió su agenda y Junts canceló la reunión de su ejecutiva.",
+    "La despedida será en el Palau de la Generalitat; 20minutos sitúa el velatorio abierto a la ciudadanía el miércoles 16, de 9 a 21 horas."
+   ],
+   "por_que_importa": "Maragall fue una figura central de la Barcelona olímpica y del debate territorial de los años 2000, cuyo Estatut sigue marcando la relación entre Cataluña y el Estado.",
+   "categoria": "politica",
+   "etiquetas": [
+    "pasqual maragall",
+    "generalitat de cataluña",
+    "barcelona",
+    "psc",
+    "estatut",
+    "alzhéimer"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Muerte de un expresidente autonómico con legado relevante en Cataluña; no tiene efectos prácticos inmediatos.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Destaca al alcalde que transformó Barcelona y al presidente que rompió la hegemonía de CiU y defendió una España plural y federal. Valora también su ejemplo público al convivir con el alzhéimer.",
+    "centro": "Hay consenso en su gestión municipal y en los Juegos de 1992. Su etapa en la Generalitat y el Estatut siguen dividiendo opiniones sobre si abrieron una vía de encaje o una etapa de tensión territorial.",
+    "derecha": "Reconoce al alcalde que abrió Barcelona al mundo y que denunció el «3 %» de la corrupción convergente. Pero sostiene que el Estatut que impulsó alimentó después el proceso independentista."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: comunicado de la Fundación Pasqual Maragall sobre su fallecimiento",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: fallecimiento comunicado por la Fundación Catalunya Europa",
+     "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: detalles del velatorio en el Palau de la Generalitat",
+     "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palau de la Generalitat Barcelona",
+   "aviso": null,
+   "id": "3ba9e70b30",
+   "fecha": "2026-12-14T06:55:26+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Pasqual Maragall, el mejor alcalde de Barcelona",
+     "url": "https://elpais.com/espana/catalunya/2026-12-13/pasqual-maragall-el-mejor-alcalde-de-barcelona.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Homenaje al alcalde Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/opinion/20261213/11707532/homenaje-alcalde-pasqual-maragall.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
+     "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
+     "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1d4ebae85eced17b8b457a.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
+     "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Pasqual Maragall, mucho más que el alcalde olímpico",
+     "url": "https://www.elcorreo.com/politica/muere-pasqual-maragall-alcalde-olimpico-20261211224900-ntrc.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+     "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Pasqual Maragall a los 85 años, el alcalde de Barcelona en los Juegos y primer socialista en presidir la Generalitat",
+     "url": "https://www.elespanol.com/espana/20261213/pasqual-maragall-expresidente-cataluna-muere-anos-barcelona-sufria-alzheimer/1003744492544_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Pasqual Maragall, expresidente de la Generalitat de Cataluña",
+     "url": "https://www.larazon.es/cataluna/muere-pasqual-maragall-expresidente-generalitat-cataluna_202612136b1f12b1ecb81f0eaeeab63a.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Pasqual Maragall: de alcalde cosmopolita que logró unas Olimpiadas a rehén del independentismo",
+     "url": "https://www.eldebate.com/espana/cataluna/20261213/pasqual-maragall-alcalde-cosmopolita-logro-olimpiadas-rehen-independentismo_491053.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere Pasqual Maragall, el alcalde que transformó Barcelona con los Juegos Olímpicos",
+     "url": "https://as.com/actualidad/politica/muere-pasqual-maragall-expresidente-de-la-generalitat-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Pasqual Maragall, una vida dedicada a Barcelona, Catalunya y al deporte",
+     "url": "https://www.mundodeportivo.com/juegos-olimpicos/20261213/1004262269/pasqual-maragall-vida-dedicada-barcelona-catalunya-deporte.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El alcalde del espíritu olímpico y el \"president\" del \"Estatut\" que degeneró en el proceso separatista",
+     "url": "https://www.libertaddigital.com/cataluna/2026-12-13/el-alcalde-del-espiritu-olimpico-y-el-president-del-estatut-que-degenero-en-el-proceso-separatista-7504884/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 4,
+    "derecha": 7
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg/1280px-Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Reda Kerbush",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un terremoto de magnitud 5,8 deja al menos 61 muertos y 121 heridos en el noroeste de China",
+   "entradilla": "El seísmo se produjo a las 5:13 (hora local) del lunes en el condado de Huining, provincia de Gansu, a diez kilómetros de profundidad, según el Centro de Redes Sismológicas de China.",
+   "que_ha_pasado": [
+    "Las cifras oficiales hablan de al menos 61 muertos, 121 heridos y 41 personas atrapadas bajo los escombros; el balance inicial era de 16 y luego de 39 muertos.",
+    "Hubo derrumbes de viviendas en Gansu y Ningxia; según AS, más de 6.000 casas quedaron derrumbadas o dañadas.",
+    "La zona tiene una altitud media de unos 2.000 metros y la nieve y el frío dificultan el rescate.",
+    "Xi Jinping ordenó intensificar la búsqueda de supervivientes y garantizar alojamiento y protección frente al frío a los damnificados."
+   ],
+   "por_que_importa": "Afecta a una de las regiones más pobres de China; el frío pone en riesgo a los atrapados y a quienes han perdido su casa.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "china",
+    "terremoto",
+    "gansu",
+    "xi jinping"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Catástrofe grave en el extranjero sin efectos directos sobre la población española.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: cifras del Centro de Redes Sismológicas de China",
+     "url": "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: hora, epicentro y número de atrapados",
+     "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Gansu province landscape",
+   "aviso": "El balance de víctimas puede aumentar: ha pasado de 16 a 61 muertos en pocas horas.",
+   "id": "40c70a6996",
+   "fecha": "2026-12-14T06:55:26+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Un terremoto de magnitud 5,8 deja al menos 61 muertos y 121 heridos en el norte de China",
+     "url": "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un terremoto golpea China y deja al menos 61 muertos",
+     "url": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un terremoto en el noroeste glacial de China deja al menos 61 muertos",
+     "url": "https://www.lavanguardia.com/internacional/20261214/11707752/terremoto-noroeste-glacial-china-deja-61-muertos.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
+     "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 61 muertos y más de un centenar de heridos tras un terremoto en el noroeste de China",
+     "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un terremoto de magnitud 5,8 deja al menos 61 muertos en el noroeste de China",
+     "url": "https://www.20minutos.es/internacional/un-terremoto-magnitud-5-8-deja-menos-39-muertos-noroeste-china_7072928_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 61 muertos tras un terremoto de magnitud 5,8 registrado al noroeste de China, en la provincia de Gansu",
+     "url": "https://www.elespanol.com/mundo/asia/20261214/muertos-terremoto-magnitud-registrado-noroeste-china-provincia-gansu/1003744493235_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos a 61 muertos por el terremoto de magnitud 5,8 en el noroeste de China",
+     "url": "https://theobjective.com/internacional/2026-12-14/61-muertos-terremoto-noroeste-china/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 61 muertos y 121 heridos por un terremoto de magnitud 5,8 en el noroeste de China",
+     "url": "https://www.larazon.es/internacional/menos-16-muertos-terremoto-magnitud-58-noroeste-china_202612146b1f53d1ecb81f0eaeead15e.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 61 muertos en el noroeste de China tras un terremoto de magnitud 5,8",
+     "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261214/terremoto-magnitud-58-deja-menos-16-muertos-noroeste-china_491298.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Un terremoto de magnitud 5.8 sacude China: al menos 61 muertos",
+     "url": "https://as.com/actualidad/sociedad/un-terremoto-de-magnitud-58-sacude-china-al-menos-61-muertos-f202612-n/"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Decenas de muertos tras un terremoto de magnitud 5,8 en China",
+     "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-14/el-terremoto-de-gansu-de-magnitud-5-8-eleva-a-39-los-muertos-en-el-noroeste-de-china-7505077/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 7
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Dahedian_Village_on_the_Bank_of_the_Navigable_Jialing_Jiang_%28Jianling_River%29._Gansu_Province%2C_China%2C_1875_WDL2085.png/1280px-Dahedian_Village_on_the_Bank_of_the_Navigable_Jialing_Jiang_%28Jianling_River%29._Gansu_Province%2C_China%2C_1875_WDL2085.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Adolf Nikolay Boyarsky",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Dahedian_Village_on_the_Bank_of_the_Navigable_Jialing_Jiang_(Jianling_River)._Gansu_Province,_China,_1875_WDL2085.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "WhatsApp, Instagram y Facebook sufren una caída mundial este lunes por un fallo técnico de Meta",
+   "entradilla": "Usuarios de todo el mundo, también en España, no podían enviar mensajes ni entrar en las aplicaciones de Meta desde la madrugada del lunes 14.",
+   "que_ha_pasado": [
+    "Los fallos afectan a WhatsApp, Instagram, Facebook y otros servicios de Meta, de forma intermitente.",
+    "Según elDiario.es, los problemas golpean especialmente a los servicios empresariales y de publicidad.",
+    "Meta no había explicado el origen del fallo a primera hora de la mañana."
+   ],
+   "por_que_importa": "WhatsApp es la vía de comunicación diaria de la mayoría de los españoles y de muchos negocios, que dependen de él para atender clientes.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "meta",
+    "whatsapp",
+    "instagram",
+    "facebook",
+    "caída"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Interrupción temporal que afecta a millones de usuarios y empresas en España, sin efectos permanentes conocidos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: fallo técnico en Meta",
+     "url": "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: Meta no ha dado explicaciones",
+     "url": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "smartphone messaging app",
+   "aviso": "Información en desarrollo: el alcance y la causa del fallo no estaban confirmados al cierre.",
+   "id": "728d459399",
+   "fecha": "2026-12-14T06:55:27+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Instagram, WhatsApp y Facebook sufren una caída que afecta a miles de usuarios",
+     "url": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detectados fallos en el funcionamiento de WhatsApp, Instagram y Facebook",
+     "url": "https://www.lavanguardia.com/vida/20261214/11707768/whatsapp-instagram-facebook-caida-fallos-mensajes.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un fallo técnico en Meta provoca caídas del servicio en WhatsApp, Facebook e Instagram",
+     "url": "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Caída de WhatsApp, Instagram y Facebook: no funcionan en España",
+     "url": "https://www.20minutos.es/tecnologia/aplicaciones/caida-whatsapp-instagram-facebook-las-aplicaciones-meta-no-funcionan-espana_7072934_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Instagram, WhatsApp, Facebook y Muse no funcionan: todas las aplicaciones de Meta sufren una caída mundial",
+     "url": "https://www.elespanol.com/omicrono/software/20261214/instagram-whatsapp-facebook-muse-no-funcionan-todas-aplicaciones-meta-sufren-caida-mundial/1003744493237_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Whatsapp, Facebook, Instagram y el resto de servicios de Meta sufren una caída a nivel mundial",
+     "url": "https://www.larazon.es/tecnologia/whatsapp-facebook-instagram-resto-servicios-meta-sufren-caida-nivel-mundial_202612146b1f87a19b69b52b4e3ff3cc.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Threema.png/1280px-Threema.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "https://threema.ch/",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Threema.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Real Madrid gana 5-0 al Osasuna y queda a ocho puntos del Barcelona",
+   "entradilla": "El Real Madrid goleó al Osasuna el domingo en el Santiago Bernabéu, en su último partido en casa de 2026.",
+   "que_ha_pasado": [
+    "Marcaron Vinícius, con un disparo desde fuera del área, Mbappé, Bernardo, Güler y Espí.",
+    "El Madrid recorta distancia y queda a ocho puntos del Barcelona, líder; antes del partido eran once.",
+    "José Mourinho se convierte en el entrenador que menos partidos ha necesitado para lograr 100 victorias en Liga, según AS.",
+    "Tras el partido, Mourinho pidió «dejar en paz» a Vinícius, que se reconcilió con la grada."
+   ],
+   "por_que_importa": "Mantiene al Madrid en la pelea por la Liga antes del parón navideño.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "osasuna",
+    "laliga",
+    "mourinho",
+    "vinícius"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Resultado deportivo sin efectos más allá de la clasificación.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: crónica y clasificación",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262707/triunfo-facil-real-madrid-osasuna.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: goleadores",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-13/el-madrid-se-enchufa-a-la-liga-con-una-manita-a-osasuna-7505062/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: récord de Mourinho",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Santiago Bernabéu",
+   "aviso": null,
+   "id": "9120a12608",
+   "fecha": "2026-12-14T06:55:27+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Fiesta de fin de año en el Bernabéu con goleada del Madrid a Osasuna",
+     "url": "https://elpais.com/deportes/futbol/2026-12-13/fiesta-de-fin-de-ano-en-el-bernabeu-con-goleada-del-madrid-a-osasuna.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid cierra el año en el Bernabéu con goleada ante Osasuna y un Mourinho de récord en Liga",
+     "url": "https://www.elespanol.com/deportes/futbol/20261213/real-madrid-cierra-ano-bernabeu-goleada-osasuna-mourinho-record-liga/1003744493143_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid no tiene piedad de Osasuna y cierra el año con una convincente manita en el Bernabéu",
+     "url": "https://www.eldebate.com/deportes/futbol/la-liga/20261213/real-madrid-no-tiene-piedad-osasuna-cierra-ano-convincente-manita-bernabeu_491286.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "5-0: Triunfo fácil del Real Madrid ante Osasuna",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262707/triunfo-facil-real-madrid-osasuna.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las fotos del Real Madrid-Osasuna",
+     "url": "https://www.diariodesevilla.es/deportes/fotos-real-madrid-osasuna_3_2008732015.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Madrid responde con una manita a Osasuna",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-13/el-madrid-se-enchufa-a-la-liga-con-una-manita-a-osasuna-7505062/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Estadio_Santiago_Bernab%C3%A9u_-_01.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un aficionado agarra del cuello a un periodista de RAC1 en Granada al grito de «Puigdemont, a prisión»",
+   "entradilla": "Miquel Agut, narrador de los partidos del Girona en RAC1, denunció en directo que un seguidor del Granada lo agarró del cuello en el estadio Nuevo Los Cármenes el domingo.",
+   "que_ha_pasado": [
+    "El periodista se dirigía a la sala de prensa cuando un hombre con la camiseta del Granada lo cogió del cuello, según La Vanguardia.",
+    "Agut explicó que el aficionado actuó tras oírle hablar en catalán, según elDiario.es.",
+    "RAC1 retransmitió el momento y denunció la agresión."
+   ],
+   "por_que_importa": "Es una agresión a un periodista en su trabajo motivada, según la víctima, por la lengua en que hablaba.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "rac1",
+    "periodistas",
+    "granada cf",
+    "girona fc",
+    "catalán"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta directamente a una persona, aunque toca la libertad de prensa y la convivencia lingüística.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve un caso de catalanofobia que muestra cómo el discurso político contra el independentismo se traslada a la calle, y pide sanciones ejemplares.",
+    "centro": "Agredir a un periodista es inaceptable sea cual sea el motivo. Toca al club y a las autoridades identificar al agresor; atribuirlo a toda una afición sería injusto.",
+    "derecha": "Condena la agresión como un acto individual de un aficionado que no representa a nadie, y rechaza que se use para señalar a una afición o a una ideología."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: relato de la agresión",
+     "url": "https://www.lavanguardia.com/deportes/20261213/11707488/agredido-granada-periodista-rac1-miquel-agut-grito-puigdemont-prision.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: declaraciones de Miquel Agut",
+     "url": "https://www.eldiario.es/catalunya/aficionado-granada-intimida-directo-periodista-rac1-grito-puigdemont-prision_1_13733612.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Nuevo Los Cármenes",
+   "aviso": "Versión de la víctima y de su emisora; no consta todavía denuncia formal ni versión del club o de la policía.",
+   "id": "dfd6f45cbc",
+   "fecha": "2026-12-14T06:55:28+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "RAC1 denuncia una agresión a uno de sus periodistas durante el Granada-Girona al grito de “Puigdemont a prisión”",
+     "url": "https://elpais.com/espana/catalunya/2026-12-13/rac1-denuncia-una-agresion-a-uno-de-sus-periodistas-durante-el-granada-girona-al-grito-de-puigdemont-a-la-carcel.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Agredido en Granada el periodista de RAC1 Miquel Agut al grito de “Puigdemont, a prisión”",
+     "url": "https://www.lavanguardia.com/deportes/20261213/11707488/agredido-granada-periodista-rac1-miquel-agut-grito-puigdemont-prision.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un aficionado del Granada agrede en directo a un periodista de RAC1 al grito de \"Puigdemont a prisión\"",
+     "url": "https://www.eldiario.es/catalunya/aficionado-granada-intimida-directo-periodista-rac1-grito-puigdemont-prision_1_13733612.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Agreden en Granada al periodista de RAC1 Miquel Agut: \"Puigdemont, a prisión\"",
+     "url": "https://www.mundodeportivo.com/futbol/liga-segunda-division/20261213/1004262664/agreden-granada-periodista-rac1-miquel-agut-puigdemont-prision.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Estadio_Nuevo_Los_Carmenes.jpg/1280px-Estadio_Nuevo_Los_Carmenes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Pabloseguragarcia8",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estadio_Nuevo_Los_Carmenes.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Álex Grijelmo ingresa en la RAE para ocupar la silla «o»",
+   "entradilla": "El periodista y escritor burgalés Álex Grijelmo ingresó el domingo en la Real Academia Española con el discurso «El libro de estilo de Aristóteles».",
+   "que_ha_pasado": [
+    "Ocupa la silla «o», vacante desde la muerte de Antonio Fernández Alba el 7 de mayo de 2024.",
+    "En su discurso criticó «la mala costumbre de rectificar sin que se note».",
+    "Le contestó Juan Luis Cebrián; la reina Letizia asistió y lo felicitó al terminar el acto."
+   ],
+   "por_que_importa": "La RAE fija la norma del español; Grijelmo es una voz conocida en el uso del idioma en los medios.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "rae",
+    "álex grijelmo",
+    "lengua española",
+    "periodismo"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Nombramiento institucional sin efectos prácticos inmediatos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: ingreso en la RAE y discurso",
+     "url": "https://www.europapress.es/cultura/libros-00132/noticia-alex-grijelmo-ingresa-rae-afea-mala-costumbre-rectificar-note-20261213213028.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: discurso y contestación de Juan Luis Cebrián",
+     "url": "https://www.20minutos.es/nacional/periodista-escritor-alex-grijelmo-ingresa-rae-para-ocupar-silla_7072831_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Real Academia Española sede",
+   "aviso": null,
+   "id": "0e452be276",
+   "fecha": "2026-12-14T06:55:28+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Álex Grijelmo ingresa en la RAE y afea \"la mala costumbre de rectificar sin que se note\"",
+     "url": "https://www.europapress.es/cultura/libros-00132/noticia-alex-grijelmo-ingresa-rae-afea-mala-costumbre-rectificar-note-20261213213028.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Álex Grijelmo ingresa en la RAE para ocupar la silla 'o'",
+     "url": "https://www.20minutos.es/nacional/periodista-escritor-alex-grijelmo-ingresa-rae-para-ocupar-silla_7072831_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Letizia aparece por sorpresa en la RAE con Sonsoles Ónega: su cálido abrazo a Álex Grijelmo en su gran noche",
+     "url": "https://www.elespanol.com/mujer/royals/20261213/letizia-aparece-sorpresa-rae-sonsoles-onega-calido-abrazo-alex-grijelmo-gran-noche/1003744493146_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg/1280px-Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Sede_de_la_Real_Academia_Espa%C3%B1ola.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump recibe al G20 en Miami con una cena en su club Mar-a-Lago",
+   "entradilla": "La cumbre del G20 se celebra el lunes y martes en Florida, con Donald Trump como anfitrión y una cena de gala en su club de Palm Beach.",
+   "que_ha_pasado": [
+    "Los líderes de las principales economías se reúnen en Miami, ciudad natal del secretario de Estado, Marco Rubio.",
+    "La cumbre llega marcada por las guerras, la rivalidad con China, el boicot de Washington a Sudáfrica y las diferencias con los aliados europeos, según La Razón.",
+    "La Vanguardia prevé que no haya acuerdos relevantes."
+   ],
+   "por_que_importa": "El G20 reúne a las economías que deciden buena parte del comercio y la estabilidad mundiales, de los que depende la economía española.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "g20",
+    "donald trump",
+    "estados unidos",
+    "china",
+    "diplomacia"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Cumbre de alcance mundial, aunque sin acuerdos previstos.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Critica que Trump use la cumbre como escaparate personal en su propio club y que excluya a Sudáfrica, debilitando el multilateralismo.",
+    "centro": "Lo relevante será si sale algún acuerdo sobre comercio o conflictos; el formato y el lugar importan menos que los resultados, que de momento se esperan escasos.",
+    "derecha": "Ve legítimo que el anfitrión marque la agenda y defiende una diplomacia centrada en los intereses nacionales y en frenar a China."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: contexto de la cumbre",
+     "url": "https://www.larazon.es/internacional/g20-medida-trump-guerras-rivalidad-china_202612146b1f78049b69b52b4e3fecb7.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: cena en Mar-a-Lago",
+     "url": "https://www.lavanguardia.com/internacional/20261214/11706698/trump-acoge-club-golf-cumbre-g20-marcada-espionaje-chino-acercamiento-rusia.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Miami skyline",
+   "aviso": "Previa de la cumbre basada en tres medios; los resultados se conocerán el martes.",
+   "id": "32be1249f6",
+   "fecha": "2026-12-14T06:55:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump preside en su club de golf una cumbre del G20: reinará la pompa y no habrá acuerdos",
+     "url": "https://www.lavanguardia.com/internacional/20261214/11706698/trump-acoge-club-golf-cumbre-g20-marcada-espionaje-chino-acercamiento-rusia.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump recibe al G20 en Miami en una cumbre a su medida: en Florida, su bastión republicano, y en su propio club de golf",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261214/trump-recibe-g20-miami-cumbre-medida-florida-bastion-republicano-propio-club-golf/1003744491587_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un G20 a la medida de Trump, entre las guerras y la rivalidad con China",
+     "url": "https://www.larazon.es/internacional/g20-medida-trump-guerras-rivalidad-china_202612146b1f78049b69b52b4e3fecb7.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Downtown_Miami_skyline_20100305.jpg/1280px-Downtown_Miami_skyline_20100305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Dori",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere un hombre y una mujer resulta herida en el incendio de una vivienda en La Vall d'Uixó",
+   "entradilla": "El fuego afectó a toda la planta baja de una casa en La Vall d'Uixó (Castellón) el domingo; los bomberos lo extinguieron.",
+   "que_ha_pasado": [
+    "Un hombre murió y una mujer resultó herida.",
+    "Las llamas afectaron a la totalidad de la planta baja del domicilio."
+   ],
+   "por_que_importa": "Los incendios domésticos aumentan en invierno por el uso de calefacción, aunque no consta la causa de este.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "incendio",
+    "la vall d'uixó",
+    "castellón",
+    "bomberos"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Suceso con víctimas que afecta a una familia.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: incendio en La Vall d'Uixó",
+     "url": "https://www.lavanguardia.com/local/valencia/20261213/11707491/hombre-fallecido-mujer-herida-incendio-vivienda-vall-d-uixo.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "La Vall d'Uixó",
+   "aviso": "No se conocen la causa del fuego ni el estado de la herida.",
+   "id": "dc7a2eabab",
+   "fecha": "2026-12-14T06:55:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un hombre fallecido y una mujer herida en el incendio de una vivienda en La Vall D'Uixò",
+     "url": "https://www.lavanguardia.com/local/valencia/20261213/11707491/hombre-fallecido-mujer-herida-incendio-vivienda-vall-d-uixo.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un hombre y una mujer resulta herida en el incendio de una vivienda en la Vall d'Uixò",
+     "url": "https://www.larazon.es/comunidad-valenciana/castellon/muere-hombre-fallecido-mujer-herida-incendio-vivienda-vall-duixo_202612136b1ef7799b69b52b4e3fb418.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un hombre muere y una mujer resulta herida en un incendio en una vivienda de La Vall d'Uixó",
+     "url": "https://www.lasprovincias.es/comunitat/hombre-muere-mujer-resulta-herida-incendio-vivienda-20261213220151-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/La_Vall_d%27Uix%C3%B3_MMXIII_18.JPG/1280px-La_Vall_d%27Uix%C3%B3_MMXIII_18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "B25es",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:La_Vall_d%27Uix%C3%B3_MMXIII_18.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Ertzaintza separa a Bordalás y al secretario técnico del Getafe tras perder en Anoeta",
+   "entradilla": "La policía vasca intervino al acabar el partido del Getafe en Anoeta para frenar una discusión entre el entrenador José Bordalás y el secretario técnico del club.",
+   "que_ha_pasado": [
+    "La discusión se produjo dentro de la expedición del Getafe tras la derrota.",
+    "El incidente llegó después de que Bordalás calificara públicamente de «nefasta» la planificación deportiva, según Libertad Digital."
+   ],
+   "por_que_importa": "Refleja una crisis interna en el Getafe que puede acabar con cambios en el cuerpo técnico o en la dirección deportiva.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "getafe",
+    "bordalás",
+    "ertzaintza",
+    "laliga"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Conflicto interno de un club sin efectos fuera del ámbito deportivo.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: intervención de la Ertzaintza",
+     "url": "https://as.com/futbol/primera/la-ertzaintza-interviene-para-frenar-una-bronca-entre-miembros-del-getafe-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: críticas previas de Bordalás",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-14/guerra-en-el-getafe-la-ertzaintza-interviene-para-frenar-una-bronca-entre-bordalas-y-su-secretario-tecnico-7505085/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Anoeta San Sebastián",
+   "aviso": null,
+   "id": "b3f7c359e3",
+   "fecha": "2026-12-14T06:55:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Ertzaintza interviene en Anoeta para separar a Bordalás y a su secretario técnico",
+     "url": "https://www.elcorreo.com/deportes/futbol/ertzaintza-interviene-anoeta-separar-bordalas-secretario-tecnico-20261213234223-nt.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Ertzaintza interviene para frenar una bronca entre Bordalás y su secretario técnico",
+     "url": "https://as.com/futbol/primera/la-ertzaintza-interviene-para-frenar-una-bronca-entre-miembros-del-getafe-f202612-n/"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Guerra en el Getafe: la Ertzaintza interviene para frenar una bronca entre Bordalás y su secretario técnico",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-14/guerra-en-el-getafe-la-ertzaintza-interviene-para-frenar-una-bronca-entre-bordalas-y-su-secretario-tecnico-7505085/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/San_Sebasti%C3%A1n_-_Estadio_Anoeta_1.jpg/1280px-San_Sebasti%C3%A1n_-_Estadio_Anoeta_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Zarateman",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_-_Estadio_Anoeta_1.jpg"
+   },
    "generado_por": "claude-suscripcion"
   }
  ]
