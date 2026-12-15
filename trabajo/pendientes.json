@@ -429,639 +429,468 @@
  ],
  "grupos": [
   {
-   "id": "b29e06ca7a",
+   "id": "9f65c51613",
    "articulos": [
     {
-     "id": "a5e9c26e10bf",
-     "fuente": "elpais",
-     "titulo": "El diseño ganador para los nuevos billetes de euro incluirá aves y ríos",
-     "entradilla": "El BCE celebra el cuarto de siglo de la circulación de la moneda con una nueva temática elegida entre 10 finalistas. La propuesta española se queda a las puertas",
-     "url": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html",
-     "fecha": "2026-12-14T16:35:42+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "63e478a67af3",
-     "fuente": "lavanguardia",
-     "titulo": "El euro renueva el diseño de sus billetes con la simbología de los pájaros",
-     "entradilla": "Después de 25 años desde su introducción, Europa descarta poner figuras culturales y opta por la naturaleza",
-     "url": "https://www.lavanguardia.com/economia/20261214/11708352/euro-renueva-diseno-billetes-simbologia-pajaros.html",
-     "fecha": "2026-12-14T17:55:13+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "a5e9c26e10bf",
-     "fuente": "cincodias",
-     "titulo": "El diseño ganador para los nuevos billetes de euro incluirá aves y ríos",
-     "entradilla": "El BCE celebra el cuarto de siglo de la circulación de la moneda con una nueva temática elegida entre 10 finalistas. La propuesta española se queda a las puertas",
-     "url": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html",
-     "fecha": "2026-12-14T16:35:42+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "f17c9487b5c5",
-     "fuente": "eldiario",
-     "titulo": "Así son los nuevos billetes de euro: ríos y aves para simbolizar \"la libertad\" y la \"conexión con la naturaleza\"",
-     "entradilla": "El Banco Central Europeo (BCE) elige los nuevos diseños de este medio de pago en efectivo después de realizar una encuesta en la que han participado 10 millones de personas Los europeos ya pueden elegir el diseño de los nuevos billetes de euro que pondrá en circulación el BCE Los nuevos billetes de euro ya tienen diseño. Aves y ríos para simbolizar la “libertad” y la “conexión con la naturaleza” d",
-     "url": "https://www.eldiario.es/economia/son-nuevos-billetes-euro-rios-aves-simbolizar-libertad-conexion-naturaleza_1_13735911.html",
-     "fecha": "2026-12-14T17:06:15+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "e615bdd483a8",
-     "fuente": "elmundo",
-     "titulo": "Los nuevos billetes de euro tendrán motivos de 'Aves y Ríos' y su circulación comenzará a partir de 2030",
-     "entradilla": "El BCE descarta los rostros de figuras históricas como Cervantes o Marie Curie y apuesta por la naturaleza para su próxima serie de billetes Leer",
-     "url": "https://www.elmundo.es/economia/2026/12/14/6b2020f6e9cf4a232e8b458c.html",
-     "fecha": "2026-12-14T18:06:12+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "7847420a4298",
-     "fuente": "abc",
-     "titulo": "El BCE elige un diseño con aves y ríos para que aparezca en los nuevos billetes de euro",
-     "entradilla": "El Banco Central Europeo (BCE) ha elegido este lunes un diseño con aves y ríos para que aparezca en los nuevos billetes de euro. Se espera que entren en circulación a principios de la década de 2030, según ha informado la propia institución en un comunicado.El nuevo diseño fue creado por el estudio Atelier Goppel-Toperngpong y está basado en el tema 'Ríos y aves: resilencia en la diversidad'. «Con",
-     "url": "https://www.abc.es/economia/bce-elige-diseno-aves-rios-aparezcan-nuevos-20261214175419-nt.html",
-     "fecha": "2026-12-14T18:45:51+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "435d73053777",
-     "fuente": "elcorreo",
-     "titulo": "El BCE revela el nuevo diseño de los billetes de euro",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/economia/bce-revela-nuevo-diseno-billetes-euro-20261214174846-ntrc.html",
-     "fecha": "2026-12-14T19:59:23+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "64659afad2bf",
-     "fuente": "heraldo",
-     "titulo": "Así serán los nuevos billetes de euro: cuándo circularán",
-     "entradilla": "Los bancos centrales actualizan periódicamente sus billetes o desarrollan nuevos modelos para dificultar su falsificación.",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/14/nuevos-billetes-euro-tendra-motivos-aves-rios-circulacion-comenzara-partir-2030-2077153.html",
-     "fecha": "2026-12-14T18:18:09+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "89227db2e363",
-     "fuente": "20minutos",
-     "titulo": "Así son los nuevos billetes de euro que podrán usarse a partir del año 2030",
-     "entradilla": "El diseño ha sido escogido a través de una encuesta a millones de europeos.",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sigue-directo-presentacion-diseno-los-nuevos-billetes-euro_7073288_0.html",
-     "fecha": "2026-12-14T17:06:05+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "9cd112410eae",
-     "fuente": "elespanol",
-     "titulo": "El BCE elige el diseño de los 'ríos y aves' de Goppel-Toperngpong para sus nuevos billetes del euro a partir de 2030",
-     "entradilla": "Los nuevos billetes incorporarán elementos de seguridad mejorados y serán más sostenibles desde el punto de vista medioambiental. Los billetes de las series anteriores mantendrán su valor y seguirán circulando junto con la nueva serie. Más información: De Cos promete mano dura contra la inflación al frente del BCE: \"Defenderé la estabilidad de precios con contundencia\"",
-     "url": "https://www.elespanol.com/invertia/economia/20261214/bce-elige-diseno-rios-aves-goppel-toperngpong-nuevos-billetes-euro-partir/1003744494333_0.html",
-     "fecha": "2026-12-14T17:52:53+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "e12c6e20c5bd",
-     "fuente": "theobjective",
-     "titulo": "Los nuevos billetes de euro tendrán motivos de ‘Aves y Ríos’ y circularán a partir de 2030",
-     "entradilla": "El Banco Central Europeo (BCE) ha decidido que la próxima serie de billetes de euro contará con aves y ríos en su diseño, además de incluir […]",
-     "url": "https://theobjective.com/economia/2026-12-14/nuevos-billetes-euro-aves-rios/",
-     "fecha": "2026-12-14T17:44:09+00:00",
-     "medio": "The Objective",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "2f78b1fae433",
-     "fuente": "as",
-     "titulo": "El BCE lo confirma: los billetes de euro cambian su diseño y las aves sustituyen a los puentes",
-     "entradilla": "La presidenta del organismo europeo desvela el diseño elegido para los nuevos billetes, que podrían entrar en vigor hacia el año 2030.",
-     "url": "https://as.com/actualidad/economia/el-bce-lo-confirma-los-billetes-de-euro-cambian-su-diseno-y-las-aves-sustituyen-a-los-puentes-f202612-n/",
-     "fecha": "2026-12-14T17:28:18+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "1805d4f56819",
-     "fuente": "mundodeportivo",
-     "titulo": "La UE lo confirma: a partir de 2030, los nuevos billetes de euro tendrán aves y ríos dibujados",
-     "entradilla": "Los nuevos billetes de euro estarán protagonizados por seis pájaros : el terrapiscos, el martín pescador, el abejaruco, la cigüeña blanca, la avoceta y el alcatraz atlántico ocuparán el reverso , y el anverso quedará destinado para la reproducción de las sedes principales de las instituciones de la Unión Europea.",
-     "url": "https://www.mundodeportivo.com/actualidad/20261214/1004263094/ue-confirma-partir-2030-nuevos-billetes-euro-tendran-aves-rios-dibujados-anverso-dct.html",
-     "fecha": "2026-12-14T19:25:55+01:00",
-     "medio": "Mundo Deportivo",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "e7637c259eaf",
-     "fuente": "diariodesevilla",
-     "titulo": "Así serán los nuevos billetes de euro: diseño y fecha en la que entrarán en circulación",
-     "entradilla": "Las aves, los ríos y las instituciones europeas protagonizarán la nueva serie de billetes, que incorporará mayores medidas de seguridad y convivirá con las actuales",
-     "url": "https://www.diariodesevilla.es/economia/seran-nuevos-billetes-euro-diseno_0_2008739076.html",
-     "fecha": "2026-12-14T21:14:58+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "05b7cef60a",
-   "articulos": [
-    {
-     "id": "caf3dba2750a",
-     "fuente": "elpais",
-     "titulo": "Muere a los 74 años Javier González Ferrari, periodista que dedicó su vida a la radio",
-     "entradilla": "Vinculado a las principales cadenas del país, también desarrolló su carrera en los medios públicos y ejerció como director general de RTVE durante el Gobierno de Aznar",
-     "url": "https://elpais.com/sociedad/2026-12-14/muere-a-los-74-anos-el-periodista-de-la-ser-javier-gonzalez-ferrari.html",
-     "fecha": "2026-12-14T13:52:31+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "b657986e0dd6",
-     "fuente": "lavanguardia",
-     "titulo": "Muere Javier González Ferrari, ex director general de RTVE",
-     "entradilla": "El también expresidente de Onda Cero y de Atresmedia Radio desarrolló el grueso de su carrera en la Cadena SER",
-     "url": "https://www.lavanguardia.com/television/20261214/11708230/muere-javier-gonzalez-ferrari-ex-director-general-rtve.html",
-     "fecha": "2026-12-14T15:56:45+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "792ec378d184",
-     "fuente": "elcorreo",
-     "titulo": "Muere a los 74 años Javier González Ferrari, histórico periodista y ex director general de RTVE",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/sociedad/muere-javier-gonzalez-ferrari-exdirector-general-rtve-20261214155412-ntrc.html",
-     "fecha": "2026-12-14T20:20:04+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "1c0c6ffea5b3",
-     "fuente": "heraldo",
-     "titulo": "Muere Javier González Ferrari, ex director general de RTVE y expresidente de Onda Cero",
-     "entradilla": "El periodista ha fallecido este lunes a los 74 años de edad.",
-     "url": "https://www.heraldo.es/noticias/comunicacion/2026/12/14/muere-javier-gonzalez-ferrari-ex-director-general-rtve-expresidente-onda-cero-2077091.html",
-     "fecha": "2026-12-14T15:18:21+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "e5858c6fedf0",
-     "fuente": "infolibre",
-     "titulo": "Muere Javier González Ferrari, exdirector de RTVE e histórico de la radio española",
-     "entradilla": "El periodista Javier González Ferrari , ex director general de RTVE y expresidente de Onda Cero, que a lo largo de su dilatada trayectoria profesional pasó por las principales cadenas de radio españolas, ha fallecido este lunes a los 74 años , según ha informado la Cadena SER, en la que desarrolló buena parte de su carrera. González Ferrari trabajó en la SER, RNE, COPE, Onda Cero y Antena 3 Radio,",
-     "url": "https://www.infolibre.es/medios/muere-javier-gonzalez-ferrari-exdirector-rtve-e-historico-radio-espanola_1_2242481.html",
-     "fecha": "2026-12-14T15:56:19+00:00",
-     "medio": "infoLibre",
-     "linea": "izquierda",
-     "nota": 6
-    },
-    {
-     "id": "45ebf46b021b",
-     "fuente": "20minutos",
-     "titulo": "Muere a los 74 años Javier González Ferrari, exdirector de RTVE e histórico de la radio española",
-     "entradilla": "Muere Javier González Ferrari, exdirector de RTVE e histórico de la radio española",
-     "url": "https://www.20minutos.es/comunicacion/muere-los-74-anos-javier-gonzalez-ferrari-exdirector-rtve-historico-radio-espanola_7073246_0.html",
-     "fecha": "2026-12-14T16:17:18+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "ba2a936a88c9",
-     "fuente": "elespanol",
-     "titulo": "Muere el periodista Javier González Ferrari, exdirector de RNE, RTVE y expresidente de Onda Cero",
-     "entradilla": "En Cadena Ser dirigió espacios emblemáticos como 'Hora 14' y 'Hora 25'. Más información : Javier González Ferrari deja la presidencia de Onda Cero",
-     "url": "https://www.elespanol.com/invertia/medios/20261214/fallece-periodista-javier-gonzalez-ferrari-ex-director-rne-rtve-presidente-onda-cero/1003744493345_0.html",
-     "fecha": "2026-12-14T15:22:40+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "d00032d5a373",
-     "fuente": "larazon",
-     "titulo": "Muere Javier González Ferrari, exdirector general de RTVE y referente del periodismo radiofónico, a los 74 años",
-     "entradilla": "El periodista, cuya trayectoria comenzó en la Cadena SER en 1975, dirigió algunos de los principales espacios informativos de la emisora, como 'Hora 14' y 'Hora 25', antes de asumir responsabilidades en la radiotelevisión pública",
-     "url": "https://www.larazon.es/television/muere-javier-gonzalez-ferrari-exdirector-general-rtve-referente-periodismo-radiofonico-74-anos_202612146b1ff1bf9b69b52b4e40425e.html",
-     "fecha": "2026-12-14T14:40:15+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "ed8df2b16204",
-     "fuente": "eldebate",
-     "titulo": "Muere a los 74 años Javier González Ferrari, exdirector general de RTVE y referente de la radio española",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/cine-tv-series/20261214/muere-74-anos-javier-gonzalez-ferrari-exdirector-general-rtve-referente-radio-espanola_491539.html",
-     "fecha": "2026-12-14T15:32:10+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "9349065846bc",
-     "fuente": "as",
-     "titulo": "Muere el periodista Javier González Ferrari a los 74 años",
-     "entradilla": "El madrileño era una de las máximas figuras dentro del ámbito periodístico y radiofónico español.",
-     "url": "https://as.com/tikitakas/famosos/muere-el-periodista-javier-gonzalez-ferrari-a-los-74-anos-f202612-n/",
-     "fecha": "2026-12-14T14:51:02+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "cf537f54b4bb",
-     "fuente": "diariodesevilla",
-     "titulo": "Muere Javier González Ferrari, ex director general de RTVE y ex presidente de Onda Cero",
-     "entradilla": "El periodista madrileño, de 74 años, dirigió los Servicios Informativos de TVE y Radio Nacional antes de asumir la dirección general de la corporación pública; presidió Onda Cero durante trece años El legado de Félix Rodríguez de la Fuente se refleja",
-     "url": "https://www.diariodesevilla.es/television/muere-javier-gonzalez-ferrari-ex_0_2008737866.html",
-     "fecha": "2026-12-14T17:29:28+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "76275618b52b",
-     "fuente": "libertaddigital",
-     "titulo": "Muere a los 74 años Javier González Ferrari, expresidente de Onda Cero y exdirector general de RTVE",
-     "entradilla": "El periodista madrileño, fallecido este lunes, pasó por las principales cadenas de radio de España y presidió Onda Cero durante trece años.",
-     "url": "https://www.libertaddigital.com/espana/2026-12-14/muere-a-los-74-anos-javier-gonzalez-ferrari-expresidente-de-onda-cero-y-exdirector-general-de-rtve-7505398/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-14T17:05:01+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "61e8e93b75",
-   "articulos": [
-    {
-     "id": "eae25e6706af",
-     "fuente": "elpais",
-     "titulo": "53 horas con la mano pegada a un coche: el sufrimiento de tres mujeres en A Coruña para ganar un Fiat 500",
-     "entradilla": "El reto organizado por un centro comercial impedía a sus participantes descansar o acudir al baño. Sumar lo califica de “denigrante”. La prueba acaba con un pacto entre finalistas",
-     "url": "https://elpais.com/espana/2026-12-14/mas-de-50-horas-con-la-mano-pegada-a-un-coche-el-sufrimiento-de-tres-mujeres-en-a-coruna-para-ganarse-un-fiat-500.html",
-     "fecha": "2026-12-14T13:29:36+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "e6dcbc9392fe",
-     "fuente": "lavanguardia",
-     "titulo": "Más de 50 horas sin separar la mano de un coche para ganarlo en concurso",
-     "entradilla": "Las tres últimas finalistas pactan repartirse el importe de la venta del vehículo después de más de dos días depie, sin dormir ni poder ir al baño",
-     "url": "https://www.lavanguardia.com/vida/20261214/11708314/mas-50-horas-separar-mano-coche-ganarlo-concurso.html",
-     "fecha": "2026-12-14T18:02:21+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "fc5267cb1aea",
-     "fuente": "elmundo",
-     "titulo": "52 horas y 49 minutos sin dormir ni ir al baño por un Fiat 500: las tres finalistas pactan repartirse el premio y una se desploma al retirar la mano",
-     "entradilla": "Tres de los 35 aspirantes iniciales negocian repartirse el premio en medio de las críticas por las condiciones del desafío Leer",
-     "url": "https://www.elmundo.es/galicia/2026/12/14/6b1fe5d2fdddffe33c8b45c2.html",
-     "fecha": "2026-12-14T17:22:10+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "a6b0b5870c2d",
-     "fuente": "abc",
-     "titulo": "Más de 53 horas sin dormir por un Fiat 500: el polémico reto de La Coruña acaba en empate",
-     "entradilla": "Tras más de 53 horas con una mano pegada a un Fiat 500 en un centro comercial coruñés, tres mujeres han alcanzado un acuerdo para repartirse el premio. Nagore, Pilar y Rosalía han firmado los papeles para poner fin a un reto que arrancó este sábado a las 11.00 horas con decenas de participantes y que ha concluido en medio de la polémica y con Rosalía se desplomándose al retirar la mano del vehícul",
-     "url": "https://www.abc.es/espana/galicia/camino-horas-comer-orinar-ganar-coche-reto-20261214131650-nt.html",
-     "fecha": "2026-12-14T19:07:16+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "1c8fa3960b25",
-     "fuente": "elcorreo",
-     "titulo": "El reto extremo para ganar un Fiat 500: en pañales y más de 50 horas con la mano pegada al coche",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/sociedad/reto-extremo-ganar-fiat-500-panales-horas-20261214164141-nt.html",
-     "fecha": "2026-12-14T17:34:58+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "99a02c046d13",
-     "fuente": "20minutos",
-     "titulo": "Los organizadores del concurso para ganar un coche en A Coruña: \"No esperábamos que durasen 52 horas\"",
-     "entradilla": "Las tres vencedoras se han comprometido a hacer el Camino de Santiago juntas. \"Estamos colgadas\", han manifestado al unísono en declaraciones a los medios de comunicación.",
-     "url": "https://www.20minutos.es/galicia/coruna/los-organizadores-concurso-para-ganar-un-coche-coruna-no-esperabamos-que-durasen-52-horas_7073394_0.html",
-     "fecha": "2026-12-14T19:40:30+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "d53ed3ce9c81",
-     "fuente": "eldebate",
-     "titulo": "Tras 53 horas pegadas a un coche sin dormir las tres finalistas se reparten el premio y acuerdan vender el coche",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/galicia/20261214/53-horas-pegadas-coche-dormir-tres-finalistas-reparten-premio-acuerdan-vender-coche_491624.html",
-     "fecha": "2026-12-14T17:32:11+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "06ae9bc9688f",
-     "fuente": "diariodesevilla",
-     "titulo": "Tres mujeres pactan vender el coche y repartirse el dinero tras casi 53 horas de concurso en A Coruña",
-     "entradilla": "Nagore queda como ganadora del reto de resistencia de Culleredo, aunque compartirá el importe de la venta con Rosalía y Pilar",
-     "url": "https://www.diariodesevilla.es/sociedad/coche-aguantar-mano-reto-centro_0_2008736133.html",
-     "fecha": "2026-12-14T13:53:14+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "c7bbf236ff87",
-     "fuente": "libertaddigital",
-     "titulo": "Sumar exige cancelar el concurso en el que mujeres en pañales llevan más de 50 horas pegadas a un coche",
-     "entradilla": "La formación califica de \"indecente y denigrante\" la promoción de un Fiat 500 en Culleredo. El concurso ha terminado con un pacto entre las tres.",
-     "url": "https://www.libertaddigital.com/libremercado/2026-12-14/sumar-exige-cancelar-un-concurso-en-galicia-tras-mas-de-50-horas-de-cuatro-mujeres-pegadas-a-un-coche-7505396/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-14T17:53:35+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "72963c7182",
-   "articulos": [
-    {
-     "id": "85830376b916",
-     "fuente": "elpais",
-     "titulo": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
-     "entradilla": "La institución ha confirmado la muerte del joven, que pertenecía al campus de Ourense, durante una visita a una zona de montaña",
-     "url": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html",
-     "fecha": "2026-12-14T19:19:51+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "dd021ba9d1d6",
-     "fuente": "eldiario",
-     "titulo": "Muere en una avalancha un estudiante de la Universidade de Vigo durante su Erasmus en Bulgaria",
-     "entradilla": "La víctima era estudiante del Grado de Ingeniería Aeroespacial del campus de Ourense Aragón lanza un boletín diario para anticiparse a los aludes en el Pirineo tras los seis fallecidos del pasado invierno La Universidade de Vigo ha expresado este lunes su pesar por el fallecimiento en Bulgaria, a causa de una avalancha de nieve, de un estudiante del campus de Ourense que participaba en el programa",
-     "url": "https://www.eldiario.es/galicia/muere-avalancha-estudiante-universidade-vigo-durante-erasmus-bulgaria_1_13736349.html",
-     "fecha": "2026-12-14T20:02:18+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "5bd991ff3850",
-     "fuente": "elmundo",
-     "titulo": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
-     "entradilla": "El fallecido estudiaba Ingenieria Aeroespacial y estaba en Bulgaria con el programa Erasmus+ Leer",
-     "url": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
-     "fecha": "2026-12-14T19:32:04+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "2637f01eeb56",
-     "fuente": "abc",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha de nieve en Bulgaria",
-     "entradilla": "Un estudiante del campus de Orense de la Universidad de Vigo ha fallecido en Bulgaria a consecuencia de una avalancha de nieve. El alumno, que cursaba el Grado de Ingeniería Aeroespacial, se encontraba en el país en el marco del programa de movilidad internacional Erasmus+.Según ha informado este lunes la institución académica, el accidente se produjo durante una visita del estudiante a una zona d",
-     "url": "https://www.abc.es/espana/galicia/muere-estudiante-universidad-vigo-avalancha-nieve-bulgaria-20261214200254-nt.html",
-     "fecha": "2026-12-14T20:10:43+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "a62f71c63db6",
-     "fuente": "heraldo",
-     "titulo": "Fallece en una avalancha de nieve en Bulgaria un estudiante de la Universidad de Vigo",
-     "entradilla": "La víctima era estudiante del Grado de Ingeniería Aeroespacial en Orense y el accidente tuvo lugar durante una visita a una zona de montaña.",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/14/sucesos-fallece-avalancha-bulgaria-estudiante-campus-orense-universidad-vigo-2077201.html",
-     "fecha": "2026-12-14T20:42:07+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "31ffb93e0876",
-     "fuente": "20minutos",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha en Bulgaria",
-     "entradilla": "La víctima era estudiante del Grado de Ingeniería Aeroespacial y el accidente tuvo lugar durante una visita a una zona de montaña.",
-     "url": "https://www.20minutos.es/galicia/muere-un-estudiante-universidad-vigo-una-avalancha-bulgaria_7073399_0.html",
-     "fecha": "2026-12-14T19:51:11+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "c3437c21b788",
-     "fuente": "larazon",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha en Bulgaria",
-     "entradilla": "La víctima participaba en el programa de movilidad Erasmus+",
-     "url": "https://www.larazon.es/sociedad/muere-estudiante-universidad-vigo-avalancha-bulgaria_202612146b20407a086add055feb71e7.html",
-     "fecha": "2026-12-14T20:16:20+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "fac08e7a0cdf",
-     "fuente": "eldebate",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha de nieve en Bulgaria",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/galicia/20261214/muere-estudiante-universidad-vigo-avalancha-nieve-bulgaria_491726.html",
-     "fecha": "2026-12-14T20:30:30+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "3759719165",
-   "articulos": [
-    {
-     "id": "a91c19ae903c",
-     "fuente": "elpais",
-     "titulo": "Putin vuelve al G-20 para defender ante los líderes mundiales en Doral que la guerra en Ucrania “no es una invasión ilegal”",
-     "entradilla": "La invitación de Donald Trump, que declinó incluir a Ucrania, ha roto un aislamiento de casi cinco años del líder ruso en este foro de las principales economías mundiales",
-     "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
-     "fecha": "2026-12-14T19:24:15+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "c8b3d57385d4",
-     "fuente": "lavanguardia",
-     "titulo": "Putin intenta justificar la invasión de Ucrania ante la cumbre del G-20",
-     "entradilla": "Trump abre un encuentro del que ha excluido al ucraniano Zelenski",
-     "url": "https://www.lavanguardia.com/internacional/20261214/11708451/putin-intenta-justificar-la-invasion-de-ucrania-ante-la-cumbre-del-g20.html",
-     "fecha": "2026-12-14T20:05:21+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "693155554ca4",
-     "fuente": "eldiario",
-     "titulo": "Trump recibe reproches por su inacción ante la IA y los aranceles mientras da voz a Putin para defender la invasión de Ucrania en el G20",
-     "entradilla": "El presidente de EEUU abre la cumbre del G20 en su resort de Doral con una apología de su gestión económica, que ha hundido a su partido en las elecciones de mitad de mandato de hace cinco semanas, y reintegrando al presidente de Rusia a la comunidad internacional El Reino Unido alerta de que Putin intensificará sus ataques en Europa en 2027 “Hay una persona que podría poner fin a la matanza ahora",
-     "url": "https://www.eldiario.es/internacional/trump-recibe-reproches-inaccion-ia-aranceles-regala-tribuna-putin-defender-invasion-ucrania_1_13735909.html",
-     "fecha": "2026-12-14T17:10:52+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "25da0d486bf9",
-     "fuente": "elmundo",
-     "titulo": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
-     "entradilla": "En una cita descafeinada con más foco económico y críticas al proteccionismo, la italiana Giorgia Meloni le responde que \"la mayor contribución que Moscú puede hacer al crecimiento y la paz mundiales es poner fin a esta guerra\" Leer",
-     "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
-     "fecha": "2026-12-14T20:45:48+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "a7b772272eb5",
-     "fuente": "20minutos",
-     "titulo": "Putin niega la invasión de Ucrania ante el G20 y Von der Leyen le insta a poner fin a la guerra: \"¿Por qué no hoy?\"",
-     "entradilla": "El presidente ruso agradece los esfuerzos de Trump para poner fin a la guerra y se muestra dispuesto a seguir negociando con Ucrania, EEUU y Europa.",
-     "url": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
-     "fecha": "2026-12-14T19:45:34+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "e48607ea1e0b",
-     "fuente": "theobjective",
-     "titulo": "Von der Leyen desafía a Putin en el G20: «Usted empezó la guerra, ¿por qué no la termina hoy?»",
-     "entradilla": "La presidenta de la Comisión Europea, Ursula von der Leyen, se ha sumado a las peticiones de las potencias europeas congregadas en la cumbre del G-20 […]",
-     "url": "https://theobjective.com/internacional/2026-12-14/von-der-leyen-desafia-putin-empezo-guerra-no-termina-hoy/",
-     "fecha": "2026-12-14T19:53:11+00:00",
-     "medio": "The Objective",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "dc1ee53885e9",
-     "fuente": "eldebate",
-     "titulo": "Andy Burnham reta a Putin en la cumbre del G20 y condena «sin reservas» la «ilegal invasión rusa de Ucrania»",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/internacional/20261214/andy-burnham-reta-putin-cumbre-g20-condena-reservas-ilegal-invasion-rusa-ucrania_491648.html",
-     "fecha": "2026-12-14T18:02:58+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "8b450aa06e",
-   "articulos": [
-    {
-     "id": "55fec62b5eb9",
+     "id": "b9858df8d35b",
      "fuente": "europapress",
-     "titulo": "El BCE respalda el nombramiento de Pablo Hernández de Cos como presidente de la institución",
-     "entradilla": "El Consejo de Gobierno del Banco Central Europeo (BCE) ha emitido un dictamen favorable a la candidatura de Pablo Hernández de Cos para presidir la institución, un paso necesario que despeja el nombramiento del español por el Consejo Europeo el próximo 16 de diciembre.",
-     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-respalda-nombramiento-pablo-hernandez-cos-presidente-institucion-20261214164758.html",
-     "fecha": "2026-12-14T15:47:58+00:00",
+     "titulo": "Feijóo incluye a Vox en el traspaso de poderes y Abascal designará a un cargo para recibir esa información",
+     "entradilla": "Dice que está encontrando \"seriedad\" y \"voluntad de acuerdo\" en Vox y espera que tener avanzado el pacto antes de la ronda del Rey",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-propone-vox-forme-parte-traspaso-poderes-abascal-designara-persona-partido-20261214144616.html",
+     "fecha": "2026-12-14T13:46:16+00:00",
      "medio": "Europa Press",
      "linea": "sin-linea",
      "nota": 8
     },
     {
-     "id": "c4118aa630cf",
-     "fuente": "elpais",
-     "titulo": "El BCE avala el nombramiento de Hernández de Cos para presidirlo",
-     "entradilla": "El regulador monetario no pone objeciones a las elecciones de los líderes de la UE para renovar su cúpula",
-     "url": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html",
-     "fecha": "2026-12-14T17:06:54+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "c4118aa630cf",
-     "fuente": "cincodias",
-     "titulo": "El BCE avala el nombramiento de Hernández de Cos para presidirlo",
-     "entradilla": "El regulador monetario no pone objeciones a las elecciones de los líderes de la UE para renovar su cúpula",
-     "url": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html",
-     "fecha": "2026-12-14T17:06:54+00:00",
-     "medio": "Cinco Días",
+     "id": "6246905ae415",
+     "fuente": "lavanguardia",
+     "titulo": "Feijóo incluye a Vox en el traspaso de poderes",
+     "entradilla": "Alma Ezcurra y Marta Varela liderarán el equipo negociador del PP para el traspaso de poderes y también se incluirá una persona del partido de Abascal",
+     "url": "https://www.lavanguardia.com/politica/20261214/11708158/feijoo-pide-sanchez-informacion-sobre-europa-marruecos-gibraltar-presupuestos.html",
+     "fecha": "2026-12-14T14:01:37+01:00",
+     "medio": "La Vanguardia",
      "linea": "centro",
      "nota": 8
     },
     {
-     "id": "deae25cd0bdd",
+     "id": "5e04985ca953",
+     "fuente": "eldiario",
+     "titulo": "Feijóo empotra a Vox en el traspaso de poderes en plenas negociaciones para un Gobierno de coalición",
+     "entradilla": "El Ejecutivo en funciones asume la presencia en la comisión de transición de los ultras, que rechazan que su participación en las reuniones con el equipo de Pedro Sánchez implique necesariamente su entrada en el futuro Ejecutivo El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno El PP y Vox niegan que estén abordando la composición de un Gobierno de coalición",
+     "url": "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html",
+     "fecha": "2026-12-14T21:56:58+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "33a10924e1d9",
+     "fuente": "abc",
+     "titulo": "La presencia de Vox en el traspaso de poderes allana el camino a la coalición",
+     "entradilla": "Lo contó Alberto Núñez Feijóo en primera persona. Un nuevo gesto. El líder del PP propuso a Vox participar en el traspaso de poderes, que forme parte del equipo constituido y tenga información de primera mano. El partido de Santiago Abascal integrará a su representante en la delegación de los populares, de la que por ahora forman parte Marta Varela, la jefa de gabinete de Feijóo; y la vicesecretar",
+     "url": "https://www.abc.es/espana/presencia-vox-traspaso-poderes-allana-camino-coalicion-20261215012718-nt.html",
+     "fecha": "2026-12-15T01:28:00+01:00",
+     "medio": "ABC",
+     "linea": "derecha",
+     "nota": 7
+    },
+    {
+     "id": "ef8c3a4bc513",
+     "fuente": "elcorreo",
+     "titulo": "Feijóo oficializa su pacto con Vox al integrarlo en el traspaso de poderes con el Gobierno",
+     "entradilla": "",
+     "url": "https://www.elcorreo.com/politica/sanchez-feijoo-acuerdan-crear-equipo-conjunto-traspaso-20261214134139-ntrc.html",
+     "fecha": "2026-12-14T20:09:56+01:00",
+     "medio": "El Correo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "62c5685740ab",
+     "fuente": "infolibre",
+     "titulo": "Feijóo anticipa su alianza con Vox en el Gobierno al darle una silla en la mesa del traspaso de poderes",
+     "entradilla": "Aún no ha cerrado el acuerdo con Santiago Abascal que le abrirá las puertas de la Moncloa, pero Alberto Núñez Feijóo ya ha ofrecido a Vox una silla en la mesa del traspaso de poderes . El líder del PP anunció este lunes, tras una reunión de algo más de dos horas con Pedro Sánchez, que ha invitado al dirigente de extrema derecha a designar a un miembro de su equipo para participar en la transición ",
+     "url": "https://www.infolibre.es/politica/feijoo-anticipa-alianza-vox-gobierno-darle-silla-mesa-traspaso-poderes_1_2242497.html",
+     "fecha": "2026-12-15T05:01:33+00:00",
+     "medio": "infoLibre",
+     "linea": "izquierda",
+     "nota": 6
+    },
+    {
+     "id": "c3e8987a1621",
      "fuente": "20minutos",
-     "titulo": "El BCE respalda el nombramiento de Pablo Hernández de Cos como nuevo presidente",
-     "entradilla": "Se trata de un paso necesario para despejar el nombramiento del español por el Consejo Europeo el próximo 16 de diciembre.",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-respalda-nombramiento-cos-presidente-bce_7073308_0.html",
-     "fecha": "2026-12-14T17:44:38+01:00",
+     "titulo": "Feijóo lleva ya la negociación con Vox al terreno institucional con un traspaso de poderes a tres bandas",
+     "entradilla": "Vox acepta sumarse al equipo de traspaso, aunque advierte de que su participación “no compromete nada” sobre su entrada en el futuro Gobierno. \"Antes estamos hablando de la posibilidad o no de un programa conjunto de Gobierno\", insisten en Bambú.",
+     "url": "https://www.20minutos.es/nacional/feijoo-lleva-ya-negociacion-con-vox-terreno-institucional-con-un-traspaso-poderes-tres-bandas_7073344_0.html",
+     "fecha": "2026-12-15T05:00:00+01:00",
      "medio": "20minutos",
      "linea": "centro",
      "nota": 6
     },
     {
-     "id": "770c716d9e1b",
+     "id": "bdee7c498f8b",
+     "fuente": "elespanol",
+     "titulo": "Vox tensa la cuerda: dice que no entrará en el Gobierno si Feijóo sigue la línea del PPE pese a aceptar participar en el traspaso",
+     "entradilla": "Abascal se guarda el nombre de quién se sentará con Bolaños, Rubio, Ezcurra y Varela. Niegan haber exigido Exteriores: \"No hemos pedido ningún ministerio\". Más información: Alma Ezcurra emerge como principal interlocutora con el Gobierno y se perfila como figura clave del nuevo Gabinete",
+     "url": "https://www.elespanol.com/espana/politica/20261214/vox-tensa-cuerda-avisa-no-entrara-gobierno-feijoo-sigue-linea-ppe-aceptar-participar-traspaso/1003744494527_0.html",
+     "fecha": "2026-12-14T20:30:50+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "e588684fd475",
+     "fuente": "eldebate",
+     "titulo": "El PP y Vox actúan ya como una coalición de facto durante el traspaso de poderes",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/espana/20261215/pp-vox-actuan-como-coalicion-facto-durante-traspaso-poderes_491630.html",
+     "fecha": "2026-12-15T04:30:00+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica la séptima Adenda de modificación del Convenio entre el Ministerio de Agricultura, Pesca y Alimentación y el Instituto de Crédito Oficial, E.P.E., y la Sociedad Anónima Estatal de Caución Agraria, S.M.E., para la gestión de ayudas del MAPA en la Línea «ICO MAPA SAECA» en el marco de la Línea «ICO garantía SGR/SAECA».",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26311"
+    }
+   ]
+  },
+  {
+   "id": "6a1a8d68a5",
+   "articulos": [
+    {
+     "id": "af96263d7c73",
+     "fuente": "europapress",
+     "titulo": "Delcy Rodríguez firma indulto presidencial para más de 1.000 procesados o condenados por violencia política en Venezuela",
+     "entradilla": "Destaca que se trata del \"indulto más grande de la historia\" y admite que durante años la justicia \"no actuó con la misma balanza para todos\"",
+     "url": "https://www.europapress.es/internacional/noticia-delcy-rodriguez-firma-indulto-presidencial-mas-1000-procesados-condenados-violencia-politica-venezuela-20261215005101.html",
+     "fecha": "2026-12-14T23:51:01+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "8d8a65043a76",
+     "fuente": "elpais",
+     "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
+     "entradilla": "La presidenta encargada lo definió como “el más grande de la historia” del país sudamericano",
+     "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+     "fecha": "2026-12-15T01:07:07+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "a2b80e4e03f5",
+     "fuente": "eldiario",
+     "titulo": "Venezuela indulta a más de 1.000 personas vinculadas al \"conflicto político\"",
+     "entradilla": "Las ONG que se encargan de la atención a los presos señalan que no existen listas de presos beneficiados, por lo que todavía hay mucha incertidumbre La UE afea a Feijóo su postura sobre las sanciones a Delcy Rodríguez y defiende levantarlas para facilitar la liberación de presos La liberación de presos políticos se aceleró la noche de este lunes tras el indulto a más de 1.000 personas anunciado pr",
+     "url": "https://www.eldiario.es/internacional/venezuela-indulta-1-000-personas-vinculadas-conflicto-politico_1_13736589.html",
+     "fecha": "2026-12-15T06:29:31+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "6e35aae522a5",
+     "fuente": "elcorreo",
+     "titulo": "Delcy Rodríguez indulta a un millar de acusados de violencia política en Venezuela",
+     "entradilla": "",
+     "url": "https://www.elcorreo.com/internacional/america-latina/delcy-rodriguez-indulta-millar-acusados-violencia-politica-20261215014320-ntrc.html",
+     "fecha": "2026-12-15T01:43:41+01:00",
+     "medio": "El Correo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "a10679139ad2",
+     "fuente": "elespanol",
+     "titulo": "Delcy Rodríguez indulta a más de mil \"vinculados al conflicto político\" en Venezuela, 300 de ellos en prisión",
+     "entradilla": "Rodríguez califica la decisión como el mayor indulto de la historia del país tras recordar la ley de amnistía de febrero. Más información: La UE frena el levantamiento de las sanciones a la venezolana Delcy Rodríguez tras la presión de Feijóo sobre Sánchez",
+     "url": "https://www.elespanol.com/mundo/america/20261215/delcy-rodriguez-indulta-mil-vinculados-conflicto-politico-venezuela/1003744494705_0.html",
+     "fecha": "2026-12-15T01:41:36+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "cdbc6eca4a13",
+     "fuente": "theobjective",
+     "titulo": "Delcy indulta a más de mil personas tras dos décadas de persecución política en Venezuela",
+     "entradilla": "La presidenta encargada de Venezuela, Delcy Rodríguez, ha anunciado la firma de un decreto de indulto presidencial que beneficia a más de mil personas procesadas o […]",
+     "url": "https://theobjective.com/internacional/2026-12-15/delcy-indulta-mil-personas-venezuela/",
+     "fecha": "2026-12-15T06:25:26+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "10fb4a551d6d",
+     "fuente": "eldebate",
+     "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas y libera al abogado de María Corina Machado",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/internacional/20261215/delcy-rodriguez-anuncia-indulto-1000-personas-procesadas-condenadas-motivos-politicos_491736.html",
+     "fecha": "2026-12-15T00:39:28+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "8b200c9309",
+   "articulos": [
+    {
+     "id": "1e11c5032039",
+     "fuente": "elpais",
+     "titulo": "Real Zaragoza y Barcelona se reencuentran en Copa del Rey 19 años después: un viaje al pasado con una nueva historia por escribir",
+     "entradilla": "Los equipos se han enfrentado en 22 ocasiones en la competición, con un balance equilibrado de nueve victorias para cada uno. Desde su último enfrentamiento, nada es igual para lo blanquillos, que se encuentran fuera del fútbol profesional",
+     "url": "https://elpais.com/deportes/futbol/2026-12-15/real-zaragoza-y-barcelona-se-reencuentran-en-copa-del-rey-19-anos-despues-un-viaje-al-pasado-con-una-nueva-historia-por-escribir.html",
+     "fecha": "2026-12-15T04:30:00+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "02ee2ab88759",
+     "fuente": "heraldo",
+     "titulo": "Real Zaragoza-Barça: la Copa es sueño",
+     "entradilla": "El Zaragoza afronta un día grande dentro de su travesía deportiva recibiendo, en su torneo fetiche y como líder de su liga, al líder de Primera División, el poderoso Barça",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/15/real-zaragoza-fc-barcelona-copa-es-sueno-2077069.html",
+     "fecha": "2026-12-15T05:00:00+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "15d6c9c539fe",
      "fuente": "larazon",
-     "titulo": "El BCE respalda al nombramiento de Pablo Hernández de Cos como presidente de la institución",
-     "entradilla": "Hernández de Cos comenzará su mandato como presidente el 8 de febrero de 2027",
-     "url": "https://www.larazon.es/economia/el-bce-respalda-al-nombramiento-de-pablo-hernandez-de-cos-como-presidente-de-la-institucion_202612146b2012ceecb81f0eaeeb4dd8.html",
-     "fecha": "2026-12-14T17:01:21+01:00",
+     "titulo": "La 1 altera su parrilla este martes por el Real Zaragoza - F.C. Barcelona: así queda su 'prime time'",
+     "entradilla": "Ambos equipos se enfrentan en dieciseisavos de final de la Copa del Rey desde las 21:00 horas en el Ibercaja Estadio",
+     "url": "https://www.larazon.es/television/programas/1-parrilla-martes-zaragoza-barcelona-prime-time_202612146b203e31ecb81f0eaeeb69ce.html",
+     "fecha": "2026-12-14T22:05:13+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "6bdd63bcfa4c",
+     "fuente": "as",
+     "titulo": "Rubén Sosa: “El Real Zaragoza hace milagros en la Copa”",
+     "entradilla": "“Había cumplido 20 años el día anterior y me hice el mejor de los regalos. Señor estaba a mi lado y me preguntó si iba a patear el tiro libre desde tan lejos, y le dije que sí. Convencido. Y tuve la suerte del goleador”, señala a AS el uruguayo, autor del gol de la victoria del equipo aragonés en la final de la Copa de 1986 frente al Barcelona.",
+     "url": "https://as.com/futbol/copa_del_rey/ruben-sosa-el-real-zaragoza-hace-milagros-en-la-copa-f202612-n/",
+     "fecha": "2026-12-14T23:57:58+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "6145cc100431",
+     "fuente": "mundodeportivo",
+     "titulo": "El Barça, a por la Copa: Flick lanza un aviso antes del Zaragoza",
+     "entradilla": "El FC Barcelona afronta una semana importante con la Copa del Rey como primer gran objetivo. Los azulgranas visitan este martes al Real Zaragoza en los dieciseisavos de final, en una eliminatoria a partido único en la que Hansi Flick prepara rotaciones y pide \"máxima concentración\".",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004263009/barca-copa-flick-lanza-aviso-zaragoza.html",
+     "fecha": "2026-12-14T18:06:48+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "688e2a15d55d",
+     "fuente": "lasprovincias",
+     "titulo": "El Real Zaragoza - FC Barcelona se podrá ver gratis por TV: horario y dónde se emite en abierto el partido de Copa del Rey",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/deportes/futbol/copa-del-rey/real-zaragoza-barcelona-podra-ver-gratis-television-20261214190105-nt.html",
+     "fecha": "2026-12-14T19:01:06+01:00",
+     "medio": "Las Provincias",
+     "linea": "centro-derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "9fd702ee02",
+   "articulos": [
+    {
+     "id": "f465562b214f",
+     "fuente": "europapress",
+     "titulo": "Redsys detecta un ciberataque en 'Black Friday' que se salda con el robo de datos de 500.000 tarjetas",
+     "entradilla": "El operador de pagos Redsys detectó un ciberataque el pasado 30 de noviembre, en pleno 'Black Friday' que se saldó con la exposición de los datos de unas 500.000 tarjetas de todo tipo de entidades bancarias, según ha reconocido la propia compañía en un comunicado al que ha tenido acceso Europa Press.",
+     "url": "https://www.europapress.es/economia/finanzas-00340/noticia-redsys-detecta-ciberataque-black-friday-salda-robo-datos-500000-tarjeta-20261214224053.html",
+     "fecha": "2026-12-14T21:40:53+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "5028834475d8",
+     "fuente": "elmundo",
+     "titulo": "Un ciberataque a Redsys roba los datos de 500.000 tarjetas de bancos españoles en pleno Black Friday",
+     "entradilla": "Fuentes financieras aseguran que hasta el momento no se han identificado operaciones fraudulentas asociadas al incidente y todos los servicios de pago han continuado \"funcionando con normalidad\" Leer",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html",
+     "fecha": "2026-12-14T21:09:52+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "4e74af9075bd",
+     "fuente": "elcorreo",
+     "titulo": "Un ciberataque a Redsys compromete los datos de 500.000 tarjetas bancarias en España durante el Black Friday",
+     "entradilla": "",
+     "url": "https://www.elcorreo.com/economia/ciberataque-redsys-compromete-datos-500000-tarjetas-bancarias-20261214215402-ntrc.html",
+     "fecha": "2026-12-14T22:22:41+01:00",
+     "medio": "El Correo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "5ec716b2ecba",
+     "fuente": "heraldo",
+     "titulo": "Un ciberataque a Redsys roba los datos bancarios de 500.000 tarjetas de crédito en España",
+     "entradilla": "La intrusión se produjo el 30 de noviembre, coincidiendo con las campañas comerciales del Black Friday y el Cyber Monday.",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/14/ciberataque-redys-roba-datos-tarjetas-credito-bancos-espana-2077239.html",
+     "fecha": "2026-12-14T22:06:42+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "3cff24feafa3",
+     "fuente": "elespanol",
+     "titulo": "Un ciberataque a Redsys roba datos de 500.000 tarjetas de crédito de bancos españoles",
+     "entradilla": "Representa menos del 0,34% del parque doméstico de instrumentos de pago que operan en Redsys. Hasta ahora, no se han identificado operaciones fraudulentas asociadas al incidente. Más información: Un fallo técnico impidió a los clientes de Bankinter operar en la web y la app casi un día",
+     "url": "https://www.elespanol.com/invertia/empresas/banca/20261214/ciberataque-redsys-sustrae-datos-tarjetas-credito-bancos-espanoles/1003744494568_0.html",
+     "fecha": "2026-12-14T20:31:26+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "83e1da77aa9c",
+     "fuente": "larazon",
+     "titulo": "Un ciberataque a Redsys provoca el robo de datos de miles de tarjetas de crédito de bancos españoles",
+     "entradilla": "Los hechos tuvieron lugar entre el 27 y el 30 de noviembre, durante el Black Friday y el Cyber Monday",
+     "url": "https://www.larazon.es/economia/un-ciberataque-a-redsys-provoca-el-robo-de-datos-de-miles-de-tarjetas-de-credito-de-bancos-espanoles_202612146b204881086add055feb7681.html",
+     "fecha": "2026-12-14T20:50:34+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "0c6c1e9f6446",
+     "fuente": "libertaddigital",
+     "titulo": "Un ciberataque a Redsys en el Black Friday expone los datos de 500.000 tarjetas",
+     "entradilla": "El ataque alcanzó a \"determinadas operaciones\" de la pasarela de comercio electrónico en las que el cliente teclea a mano los datos de su tarjeta.",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-14/un-ciberataque-a-redsys-en-el-black-friday-expone-los-datos-de-500-000-tarjetas-7505548/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-14T23:17:43+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "602c79aae1",
+   "articulos": [
+    {
+     "id": "308161760ae7",
+     "fuente": "elpais",
+     "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
+     "entradilla": "La plataforma, propiedad de las propias entidades financieras, descarta que haya afectado a los pagos en comercios físicos o a las operaciones con Bizum",
+     "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+     "fecha": "2026-12-14T20:38:53+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "70948f1ff035",
+     "fuente": "lavanguardia",
+     "titulo": "Redsys reconoce un ciberataque a 500.000 tarjetas en el Cyber Monday, pero sin daños a clientes",
+     "entradilla": "El incidente en el sistema de la banca española habría expuesto los datos de la tarjeta, como el número, el CVV y la fecha de caducidad, pero no los nombres ni apellidos de los clientes",
+     "url": "https://www.lavanguardia.com/economia/20261214/11708482/redsys-reconoce-ciberataque-500-000-tarjetas-cyber-monday-danos-clientes.html",
+     "fecha": "2026-12-14T22:19:31+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "308161760ae7",
+     "fuente": "cincodias",
+     "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
+     "entradilla": "La plataforma, propiedad de las propias entidades financieras, descarta que haya afectado a los pagos en comercios físicos o a las operaciones con Bizum",
+     "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+     "fecha": "2026-12-14T20:38:53+00:00",
+     "medio": "Cinco Días",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "6574d529a5ce",
+     "fuente": "eldiario",
+     "titulo": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas",
+     "entradilla": "La información sustraída corresponde a tarjetas que se usaron para hacer compras por internet entre el Black Friday y el Cyber Monday, del 27 al 30 de noviembre Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes Los datos de al menos medio millón de tarjetas de crédito de clientes de bancos españoles están en manos de ciberdelincuentes desde finales de noviembre. Segú",
+     "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
+     "fecha": "2026-12-14T20:59:55+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "3edd1b0c0208",
+     "fuente": "xataka",
+     "titulo": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+     "entradilla": "Cuando compramos por internet, normalmente sabemos a qué comercio estamos pagando y qué entidad bancaria ha emitido nuestra tarjeta, pero no siempre conocemos a las empresas que hacen posible esa operación. Entre el momento en el que introducimos nuestros datos y aquel en el que recibimos la confirmación de la compra intervienen distintos sistemas tecnológicos encargados de gestionar el pago. En E",
+     "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
+     "fecha": "2026-12-14T22:30:00+01:00",
+     "medio": "Xataka",
+     "linea": "sin-linea",
+     "nota": 7
+    },
+    {
+     "id": "091c7e14bfaa",
+     "fuente": "20minutos",
+     "titulo": "Un ciberataque en pleno Cyber Monday afectó a 500.000 tarjetas en España",
+     "entradilla": "Redsys reconoce el incidente aunque asegura que no supuso perjuicio para los clientes.",
+     "url": "https://www.20minutos.es/lainformacion/empresas/un-ciberataque-pleno-cyber-monday-afecto-500-000-tarjetas-credito-espana_7073450_0.html",
+     "fecha": "2026-12-14T22:18:23+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "ab60d8422a",
+   "articulos": [
+    {
+     "id": "57d4641597fe",
+     "fuente": "europapress",
+     "titulo": "Vox advierte de que no entrará a un Gobierno de Feijóo si es el PPE \"quien decide sus políticas\"",
+     "entradilla": "Vox ha advertido al Partido Popular (PP) este lunes de que no entrará en un Gobierno de coalición con el líder 'popular', Alberto Núñez Feijóo, si es el Partido Popular Europeo (PPE) quien \"decide\" sus políticas, tras el acuerdo alcanzado con los socialistas en el Bruselas.",
+     "url": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
+     "fecha": "2026-12-14T18:41:58+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "f438e3d11a82",
+     "fuente": "lavanguardia",
+     "titulo": "Vox avisa que si el PP europeo “decide las políticas del PP”, no entrarán en el gobierno",
+     "entradilla": "El partido de Abascal replica que no han pedido “ningún ministerio”: “Estamos en saber si somos capaces de acordar un programa de coalición de gobierno”",
+     "url": "https://www.lavanguardia.com/politica/20261214/11708439/vox-avisa-pp-europeo-decide-politicas-pp-entraran-gobierno.html",
+     "fecha": "2026-12-14T19:37:01+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "ef295bf8e2e1",
+     "fuente": "eldiario",
+     "titulo": "Vox amenaza a Feijóo: \"Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno\"",
+     "entradilla": "La extrema derecha insiste en que no han reclamado el Ministerio de Exteriores: \"No estamos ahí. Estamos en saber si somos capaces de acordar un programa de coalición de gobierno\" Vox critica al PP sobre los acuerdos con los socialdemócratas en Bruselas: “Van en línea opuesta a la negociación” Como en todas las negociaciones entre PP y Vox, los partidos se lanzan órdagos mientras avanzan en secret",
+     "url": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
+     "fecha": "2026-12-14T18:50:33+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "d18920d76007",
+     "fuente": "larazon",
+     "titulo": "Vox amenaza con dinamitar las negociaciones con Feijóo si el PP europeo decide sus políticas: \"No estaremos en ese Gobierno\"",
+     "entradilla": "Los de Abascal han respondido al Partido Popular de Europa tras manifestar su rechazo a que puedan acceder a una hipotética cartera de Exteriores",
+     "url": "https://www.larazon.es/espana/vox-amenaza-dinamitar-negociaciones-feijoo-europeo-decide-sus-politicas-estaremos-ese-gobierno_202612146b203461ecb81f0eaeeb6357.html",
+     "fecha": "2026-12-14T19:24:33+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
@@ -1070,307 +899,193 @@
    "boe": []
   },
   {
-   "id": "016c12158a",
+   "id": "67e7886e47",
    "articulos": [
     {
-     "id": "79ffb14590d2",
+     "id": "f486751fbba2",
      "fuente": "elpais",
-     "titulo": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
-     "entradilla": "Semaf constata que los puntos con limitaciones de velocidad han bajado a una decena entre la capital y Córdoba. Adif sigue a la espera de confirmar la fecha para retomar la circulación",
-     "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html",
-     "fecha": "2026-12-14T16:17:32+00:00",
+     "titulo": "Rosalía alegrará la Navidad de sus aficionados con una película sobre el cierre de la gira ‘Lux’",
+     "entradilla": "El estreno, que llegará a España con Amazon Music el 25 de diciembre, recoge el espectáculo en Miami, con el que la catalana concluyó un año vertiginoso que sumó 57 conciertos y cosechó cinco Latin Grammy",
+     "url": "https://elpais.com/cultura/musica/2026-12-14/rosalia-alegrara-la-navidad-de-sus-aficionados-con-una-pelicula-sobre-el-cierre-de-la-gira-lux.html",
+     "fecha": "2026-12-14T14:46:28+00:00",
      "medio": "El País",
      "linea": "centro-izquierda",
      "nota": 8
     },
     {
-     "id": "df2f17e96c85",
+     "id": "545e57f62351",
      "fuente": "lavanguardia",
-     "titulo": "Los maquinistas validan las mejoras de Adif en la línea Madrid-Sevilla",
-     "entradilla": "Semaf contabiliza diez limitaciones de velocidad y prevé que durante el mes de enero quede suprimida “la mayoría” en el corredor",
-     "url": "https://www.lavanguardia.com/vida/20261214/11708396/maquinistas-validan-mejoras-adif-linea-madrid-sevilla.html",
-     "fecha": "2026-12-14T18:46:45+01:00",
+     "titulo": "Rosalía regala el vídeo de la gira ‘Lux’ por Navidad",
+     "entradilla": "La plataforma Amazon alojará a partir del 25 de diciembre el último concierto que la catalana dio en Miami",
+     "url": "https://www.lavanguardia.com/cultura/20261214/11708060/rosalia-regala-video-gira-lux-navidad.html",
+     "fecha": "2026-12-14T13:27:38+01:00",
      "medio": "La Vanguardia",
      "linea": "centro",
      "nota": 8
     },
     {
-     "id": "79ffb14590d2",
-     "fuente": "cincodias",
-     "titulo": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
-     "entradilla": "Semaf constata que los puntos con limitaciones de velocidad han bajado a una decena entre la capital y Córdoba. Adif sigue a la espera de confirmar la fecha para retomar la circulación",
-     "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html",
-     "fecha": "2026-12-14T16:17:32+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    },
+     "id": "05a7446bd7d8",
+     "fuente": "abc",
+     "titulo": "Rosalía estrenará en Amazon una película sobre su gira el día de Navidad",
+     "entradilla": "Este lunes 14 de diciembre, Amazon Music ha anunciado la programación de 'Amazon Music Presents: Rosalía - The Lux Tour - Live from Miami' , una película sobre uno de los conciertos que ha dado este año la cantante catalana, que se estrenará esta Navidad como un regalo para sus fans de todo el mundo. Disponible 'on-demand' a partir del 25 de diciembre, la película invita a los fans a disfrutar des",
+     "url": "https://www.abc.es/cultura/musica/rosalia-estrenara-pelicula-sobre-gira-amazon-dia-20261214135443-nt.html",
+     "fecha": "2026-12-15T01:32:52+01:00",
+     "medio": "ABC",
+     "linea": "derecha",
+     "nota": 7
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "f21fce295e",
+   "articulos": [
     {
-     "id": "da122358f984",
-     "fuente": "heraldo",
-     "titulo": "Los maquinistas validan las mejoras de Adif en línea Madrid-Andalucía en las pruebas de trenes sin pasajeros",
-     "entradilla": "La vía en el punto del accidente de Urda \"ha quedado restituida en su totalidad\", manteniéndose una Limitación Temporal de Velocidad (LTV) a 160 km/h.",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/14/maquinistas-validan-mejoras-adif-linea-madrid-andalucia-pruebas-trenes-sin-pasajeros-2077175.html",
-     "fecha": "2026-12-14T19:37:32+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
+     "id": "973d7cd22afd",
+     "fuente": "elmundo",
+     "titulo": "Dos presos españoles, entre el centenar de indultados por Delcy Rodríguez en una noche histórica para Venezuela",
+     "entradilla": "Más de un centenar de presos políticos, según el primer recuento del Foro Penal, fueron indultados hasta la medianoche gracias a la presión ejercida desde Washington Leer",
+     "url": "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+     "fecha": "2026-12-15T01:59:48+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
      "nota": 7
     },
     {
-     "id": "d4491be0d5bb",
+     "id": "32100264bc14",
+     "fuente": "abc",
+     "titulo": "Delcy Rodríguez indulta a unos 1.200 presos políticos venezolanos",
+     "entradilla": "Delcy Rodríguez, en su calidad de «Jefa de Estado», como ella misma se autoproclamó firmó este lunes un decreto de indulto presidencial que beneficia a unos 1.200 presos políticos condenados o procesados por «hechos de violencia y desestabilización política».El abogado Perkins Rocha, miembro del equipo de la líder María Corina Machado , fue el primero en beneficiarse del indulto. A su residencia e",
+     "url": "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
+     "fecha": "2026-12-15T02:00:12+01:00",
+     "medio": "ABC",
+     "linea": "derecha",
+     "nota": 7
+    },
+    {
+     "id": "2b992175a53f",
+     "fuente": "20minutos",
+     "titulo": "Delcy Rodríguez concede en Venezuela el \"indulto más grande de la historia\" a más de mil presos",
+     "entradilla": "Más de 300 de los indultados estaban en prisión y el resto se encontraba bajo medidas cautelares o cumplía penas alternativas.",
+     "url": "https://www.20minutos.es/internacional/delcy-rodriguez-anuncia-mas-mil-indultos-comienzan-las-liberaciones-presos-politicos-venezuela_7073465_0.html",
+     "fecha": "2026-12-15T03:36:56+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "cec8f2b120de",
+     "fuente": "larazon",
+     "titulo": "Delcy Rodríguez anuncia el \"indulto más grande de la historia\" de Venezuela",
+     "entradilla": "La medida de gracia anuncia por la presidente encargada venezolana beneficiará a más de mil personas \"vinculadas al conflicto político\"",
+     "url": "https://www.larazon.es/internacional/delcy-rodriguez-anuncia-indulto-mas-grande-historia-venezuela_202612156b2088f59b69b52b4e409c38.html",
+     "fecha": "2026-12-15T01:25:25+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "33bc968980",
+   "articulos": [
+    {
+     "id": "8d24d70d82d8",
+     "fuente": "20minutos",
+     "titulo": "Así fueron las últimas horas de José Manuel Saborido, cuñado de Joaquín Sánchez: \"Estaba en una situación complicada\"",
+     "entradilla": "Marta López ha relatado en 'La tarde se mueve' cómo transcurrió el último fin de semana del hermano de Susana Saborido, hallado sin vida este domingo.",
+     "url": "https://www.20minutos.es/gente/asi-fueron-las-ultimas-horas-jose-manuel-saborido-cunado-joaquin-sanchez-estaba-una-situacion-complicada_7073426_0.html",
+     "fecha": "2026-12-14T20:41:08+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "f555141c0a5f",
+     "fuente": "mundodeportivo",
+     "titulo": "Hallan sin vida a José Manuel, hermano de Susana Saborido y cuñado de Joaquín Sánchez",
+     "entradilla": "En 2025 conocimos por primera vez a José Manuel Saborido , hermano de Susana y cuñado de Joaquín Sánchez. El sevillano acudió a un programa de Telecinco para hablar de la relación con su familia, desvelar algunos detalles familiares y sincerarse sobre otros problemas que había arrastrado a lo largo de su vida.",
+     "url": "https://www.mundodeportivo.com/vaya-mundo/20261214/1004263017/hallan-vida-jose-manuel-hermano-susana-saborido-cunado-joaquin-sanchez-dct.html",
+     "fecha": "2026-12-14T16:49:49+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "10060ce7ab78",
+     "fuente": "diariodesevilla",
+     "titulo": "Triste final para José Manuel Saborido, el cuñado de Joaquín Sánchez fallece a los 51 años",
+     "entradilla": "El hermano de Susana Saborido se hizo conocido por sus intervenciones televisivas, especialmente por sus polémicas declaraciones sobre la relación de su hermana con el exfutbolista del Real Betis El impactante momento en el que José Manuel Saborido d",
+     "url": "https://www.diariodesevilla.es/gente/triste-final-jose-manuel-saborido_0_2008738511.html",
+     "fecha": "2026-12-14T19:16:35+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "08f4eb48c057",
      "fuente": "libertaddigital",
-     "titulo": "Los maquinistas avalan las mejoras en la alta velocidad Madrid-Andalucía tras las pruebas de trenes sin viajeros",
-     "entradilla": "Semaf asegura que la vía en Urda \"ha quedado restituida en su totalidad\" y solo se mantiene una limitación temporal de velocidad (LTV) a 160 km/h.",
-     "url": "https://www.libertaddigital.com/espana/2026-12-14/los-maquinistas-avalan-las-mejoras-en-la-alta-velocidad-madrid-andalucia-tras-las-pruebas-de-trenes-sin-viajeros-7505494/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-14T19:40:59+01:00",
+     "titulo": "Hallan muerto en Sevilla a José Manuel Saborido, hermano de la mujer de Joaquín Sánchez",
+     "entradilla": "Susana Saborido había retomado el contacto con su hermano el pasado verano tras varios años de distanciamiento familiar.",
+     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-14/hallan-muerto-en-sevilla-a-jose-manuel-saborido-hermano-de-la-mujer-de-joaquin-sanchez-7505309/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-14T15:00:07+01:00",
      "medio": "Libertad Digital",
      "linea": "derecha",
      "nota": 5
     }
    ],
-   "boe": [
-    {
-     "titulo": "Anuncio de licitación de: ADIF Alta Velocidad - Presidencia. Objeto: Servicios para la redacción y desarrollo de las actuaciones de integración urbana y ferroviaria en el ámbito de la estación de Vila- Real (Castellón). Expediente: 3.26/30830.0186.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40835"
-    },
-    {
-     "titulo": "Anuncio de formalización de contratos de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto constructivo para la supresión del paso a nivel en el pk 468/571 de la línea Madrid - Hendaya, en Manzanos, término municipal de Ribera Baja (Álava). Expediente: 3.25/27507.0296.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40836"
-    }
-   ]
-  },
-  {
-   "id": "152dd59dd3",
-   "articulos": [
-    {
-     "id": "22b9e59d73f3",
-     "fuente": "lavanguardia",
-     "titulo": "La Fiscalía pide que testifique un alto mando militar por la causa de Ceuta",
-     "entradilla": "El Ministerio Público quiere conocer de primera mano qué ocurrió en la frontera, cómo se produjo la entrada masiva, quién dio las órdenes de intervención y qué instrucciones recibieron los militares",
-     "url": "https://www.lavanguardia.com/politica/20261214/11708235/fiscalia-pide-testifique-alto-mando-militar-causa-ceuta.html",
-     "fecha": "2026-12-14T16:03:11+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "17853492449d",
-     "fuente": "eldiario",
-     "titulo": "La Fiscalía pide citar como testigo al teniente coronel que dirigió a los militares desplegados en Ceuta",
-     "entradilla": "El Ministerio Fiscal cree que su testimonio permitirá reconstruir lo sucedido y conocer tanto las decisiones adoptadas por los responsables del operativo como las circunstancias en las que se produjo la entrada La jueza que investiga la crisis de Ceuta cita a la número dos de Interior por un delito contra la paz del Estado La Fiscalía de la Audiencia Nacional ha solicitado citar como testigo al te",
-     "url": "https://www.eldiario.es/politica/fiscalia-pide-citar-testigo-teniente-coronel-dirigio-militares-desplegados-ceuta_1_13735395.html",
-     "fecha": "2026-12-14T14:30:05+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "05f7e78d1459",
-     "fuente": "elconfidencial",
-     "titulo": "La Fiscalía pide interrogar al jefe del operativo militar desplegado en la frontera de Ceuta",
-     "entradilla": "El Ministerio Público pretende esclarecer quién dio las órdenes de intervención y qué instrucciones recibieron los efectivos militares desplazados a la frontera",
-     "url": "https://www.elconfidencial.com/espana/2026-12-14/la-fiscalia-pide-interrogar-al-jefe-del-operativo-militar-desplegado-en-la-frontera-de-ceuta_4483986/",
-     "fecha": "2026-12-14T14:59:00+01:00",
-     "medio": "El Confidencial",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "9a6846ac0282",
-     "fuente": "elcorreo",
-     "titulo": "La Fiscalía pide interrogar al teniente coronel que dirigió el despliegue militar en Ceuta durante la entrada masiva",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/politica/fiscalia-pide-interrogar-teniente-coronel-dirigio-despliegue-20261214150710-ntrc.html",
-     "fecha": "2026-12-14T15:38:40+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "b8867b3575ba",
-     "fuente": "20minutos",
-     "titulo": "La Fiscalía pide a la jueza citar al jefe del dispositivo militar desplegado durante la entrada masiva en Ceuta",
-     "entradilla": "El Ministerio Público trata de reconstruir la cadena de decisiones adoptadas.",
-     "url": "https://www.20minutos.es/ceuta/fiscalia-pide-jueza-que-cite-jefe-dispositivo-militar-desplegado-durante-entrada-masiva-migrantes-ceuta_7073233_0.html",
-     "fecha": "2026-12-14T15:58:27+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    }
-   ],
    "boe": []
   },
   {
-   "id": "eeaa18424e",
+   "id": "02ce361fef",
    "articulos": [
     {
-     "id": "20f69d495269",
-     "fuente": "eldiario",
-     "titulo": "La Fiscalía ve “improcedente” la negativa del juez a investigar a Zapatero por malversación en el caso de las joyas",
-     "entradilla": "Anticorrupción invoca dos normas de 2003 y 2007 para justificar que el expresidente debería haber entregado las gemas a Patrimonio El caso de las joyas de Zapatero se debilita después de que el juez corrija a la Fiscalía y descarte la malversación La Fiscalía Anticorrupción insiste en que se investigue también por malversación a José Luis Rodríguez Zapatero en el caso de los tres valiosos juegos d",
-     "url": "https://www.eldiario.es/politica/fiscalia-ve-improcedente-negativa-juez-investigar-zapatero-malversacion-caso-joyas_1_13735871.html",
-     "fecha": "2026-12-14T16:42:15+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "fef7b2ffb257",
-     "fuente": "elcorreo",
-     "titulo": "Anticorrupción desafía al juez y seguirá acusando de malversación a Zapatero por las joyas",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/politica/anticorrupcion-desafia-juez-seguira-acusando-malversacion-zapatero-20261214164905-ntrc.html",
-     "fecha": "2026-12-14T17:20:50+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "730729a45438",
-     "fuente": "heraldo",
-     "titulo": "La Fiscalía Anticorrupción desafía al juez y seguirá acusando de malversación a Zapatero por las joyas millonarias",
-     "entradilla": "En un durísimo escrito contra el magistrado José Luis Calama, la fiscal María Elena Lorente sostiene que la decisión del instructor tiene un \"nulo alcance procesal\".",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/14/fiscalia-anticorrupcion-desafia-juez-calama-malversacion-zapatero-por-las-joyas-millonarias-2077148.html",
-     "fecha": "2026-12-14T18:12:02+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "2bd8fbcdda1f",
-     "fuente": "eldebate",
-     "titulo": "La Fiscalía Anticorrupción insiste en que se impute malversación a Zapatero por las joyas",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/20261214/fiscalia-anticorrupcion-insiste-impute-malversacion-zapatero-joyas_491725.html",
-     "fecha": "2026-12-14T20:09:03+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "376296ac2c66",
-     "fuente": "diariodesevilla",
-     "titulo": "Anticorrupción insiste en que se impute por malversación a Zapatero por las joyas",
-     "entradilla": "El Ministerio Público considera que las alhajas \"no pueden ser considerados un regalo personal\"",
-     "url": "https://www.diariodesevilla.es/espana/anticorrupcion-insiste-impute-malversacion-zapatero_0_2008738139.html",
-     "fecha": "2026-12-14T18:19:12+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "ae9924bada",
-   "articulos": [
-    {
-     "id": "fc07fa602c55",
+     "id": "efc2358b4d0d",
      "fuente": "elpais",
-     "titulo": "El Ministerio de Cultura adquiere gran parte del legado cinematográfico de Carlos Saura: desvelamos en exclusiva su contenido",
-     "entradilla": "Un paseo por los mundos creativos del director de cine, fallecido en 2023, compuesto por guiones, fotografías, dibujos, carteles de sus filmes y objetos personales, comprado por 950.000 euros por el Gobierno",
-     "url": "https://elpais.com/cultura/2026-12-14/el-ministerio-de-cultura-adquiere-gran-parte-del-legado-cinematografico-de-carlos-saura-desvelamos-en-exclusiva-su-contenido.html",
-     "fecha": "2026-12-14T12:34:33+00:00",
+     "titulo": "Taylor Swift celebra su 37º cumpleaños rodeada de estrellas y amigas como Sabrina Carpenter y Gigi Hadid",
+     "entradilla": "La cantante ha organizado una cena en el West Village de Nueva York a la que ha acudido su círculo más cercano, además de colaboradores y compañeros de profesión. No ha estado presente su marido, Travis Kelce, que disputaba un partido en Cincinnati",
+     "url": "https://elpais.com/gente/2026-12-14/taylor-swift-celebra-su-37-cumpleanos-rodeada-de-estrellas-y-amigas-como-sabrina-carpenter-y-gigi-hadid.html",
+     "fecha": "2026-12-14T08:48:46+00:00",
      "medio": "El País",
      "linea": "centro-izquierda",
      "nota": 8
     },
     {
-     "id": "cf82a443aba0",
+     "id": "a50fbf2b3b77",
      "fuente": "lavanguardia",
-     "titulo": "Cultura adquiere los archivos de Carlos Saura para la Filmoteca Española",
-     "entradilla": "Entre los fondos destacan guiones originales de todas sus películas, planos y dibujos, materiales de rodaje y fotografías realizadas y reveladas por el propio director",
-     "url": "https://www.lavanguardia.com/cultura/20261214/11708351/cultura-adquiere-archivos-carlos-saura-filmoteca-espanola.html",
-     "fecha": "2026-12-14T18:22:59+01:00",
+     "titulo": "Taylor Swift celebra su 37 cumpleaños con sus amigas famosas en medio de los rumores de embarazo",
+     "entradilla": "Karlie Kloss, Gigi Hadid o Lena Dunham son algunas de las celebridades que han asistido a la fiesta de la cantante",
+     "url": "https://www.lavanguardia.com/gente/20261214/11708182/taylor-swift-celebra-37-cumpleanos-amigas-famosas-medio-rumores-embarazo.html",
+     "fecha": "2026-12-14T14:47:25+01:00",
      "medio": "La Vanguardia",
      "linea": "centro",
      "nota": 8
     },
     {
-     "id": "8afbe97182cf",
-     "fuente": "eldiario",
-     "titulo": "El Ministerio de Cultura adquiere el fondo de Carlos Saura para las colecciones de la Filmoteca Española",
-     "entradilla": "El archivo, comprado por 950.000 euros, reúne los guiones originales, anotados e ilustrados, de todas sus películas, junto con fotografías, dibujos, carteles y otros documentos Michael Douglas, el hijo de Espartaco que superó la sombra de su padre y se convirtió en una estrella de Hollywood El Ministerio de Cultura ha adquirido por 950.000 euros el conjunto documental de Carlos Saura para las cole",
-     "url": "https://www.eldiario.es/cultura/cine/ministerio-cultura-adquiere-fondo-carlos-saura-colecciones-filmoteca-espanola_1_13734855.html",
-     "fecha": "2026-12-14T12:26:04+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "ab57a768a0ef",
-     "fuente": "elcorreo",
-     "titulo": "Cultura adquiere por 950.000 euros el archivo personal de Carlos Saura para Filmoteca Española",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/culturas/cultura-adquiere-950000-euros-archivo-personal-carlos-20261214175527-ntrc.html",
-     "fecha": "2026-12-14T17:55:28+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "32f220e110",
-   "articulos": [
-    {
-     "id": "69edf055ee25",
-     "fuente": "eldiario",
-     "titulo": "El consejero delegado de Mango insiste a la jueza que Isak Andic nunca quiso desheredar a su hijo",
-     "entradilla": "Toni Ruiz ratifica que Jonathan Andic estaba \"encantadísimo\" con la fundación que planeaba el empresario antes de su muerte en la montaña de Montserrat La Audiencia de Barcelona avala la imputación por homicidio de Jonathan Andic “sin excluir” que su padre cayera accidentalmente El consejero delegado de Mango, Toni Ruiz, ha ratificado ante la jueza que el fundador de la compañía, Isak Andic, y su ",
-     "url": "https://www.eldiario.es/catalunya/consejero-delegado-mango-insiste-jueza-isak-andic-quiso-desheredar-hijo_1_13735495.html",
-     "fecha": "2026-12-14T15:13:24+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "d6daff822b30",
+     "id": "bd4f07bd166d",
      "fuente": "20minutos",
-     "titulo": "El CEO de Mango declara ante el juez que Isak Andic nunca le habló de desheredar a su hijo",
-     "entradilla": "El responsable de la empresa afirma en el juzgado que padre e hijo mantenían una buena relación",
-     "url": "https://www.20minutos.es/cataluna/consejero-delegado-mango-afirma-que-jonathan-andic-estaba-encantadisimo-con-fundacion-solidaria_7073278_0.html",
-     "fecha": "2026-12-14T16:50:46+01:00",
+     "titulo": "Taylor Swift se viste de Frozen para celebrar su cumpleaños: minivestido celeste y diamantes",
+     "entradilla": "La cantante organizó una exclusiva cena en el West Village, Nueva York, junto a sus amigas Gigi Hadid y Sabrina Carpenter",
+     "url": "https://www.20minutos.es/theluxonomist/lujo/taylor-swift-look-lujo-37-cumpleanos-vestido-celeste-diamantes_7073013_0.html",
+     "fecha": "2026-12-14T12:43:46+01:00",
      "medio": "20minutos",
      "linea": "centro",
      "nota": 6
-    },
-    {
-     "id": "78fa7beff460",
-     "fuente": "elespanol",
-     "titulo": "El CEO de Mango declara que Isak Andic y su hijo Jonathan habían pactado su salida de la dirección de la compañía",
-     "entradilla": "Toni Ruiz, el hombre de confianza del fundador de Mango, asegura que las discrepancias entre ambos eran exclusivamente profesionales. Más información: Isak Andic pidió a su terapeuta que Jonathan se fuera de Mango mientras celebraban la boda con la 'influencer' Paula Nata",
-     "url": "https://www.elespanol.com/reportajes/20261214/ceo-mango-declara-isak-andic-hijo-jonathan-pactado-salida-direccion-compania/1003744494089_0.html",
-     "fecha": "2026-12-14T16:40:47+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "e576ee011715",
-     "fuente": "eldebate",
-     "titulo": "El presidente de Mango insiste ante la jueza en que Isak y Jonathan Andic no tenían problemas personales",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/cataluna/20261214/presidente-mango-insiste-ante-jueza-isak-jonathan-andic-no-tenian-problemas-personales_491552.html",
-     "fecha": "2026-12-14T16:02:55+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
     }
    ],
    "boe": []
   },
   {
-   "id": "b879a4c917",
+   "id": "dbf6ae4f58",
    "articulos": [
     {
-     "id": "b879a4c917c3",
+     "id": "dbf6ae4f580d",
      "fuente": "as",
-     "titulo": "El Real Madrid rompe el consenso",
-     "entradilla": "El comité ejecutivo de la Euroliga, reunido hoy en Barcelona, no aprueba todavía el cambio a un sistema de franquicias, que queda pendiente un board en enero.",
-     "url": "https://as.com/baloncesto/euroliga/el-real-madrid-rompe-la-disciplina-f202612-n/",
-     "fecha": "2026-12-14T19:22:41+00:00",
+     "titulo": "Premios AS 2026: una noche con estrella",
+     "entradilla": "La Roja, Pubill, María Pérez, Oriol Cardona y Ana Alonso, Enric Mas y Paula Blasi, Pedro, Azpilicueta y Cazorla, la rítmica... los mejores, en la 20ª Gala de AS.",
+     "url": "https://as.com/masdeporte/polideportivo/premios-as-2026-una-noche-con-estrella-f202612-n/",
+     "fecha": "2026-12-14T20:47:57+00:00",
      "medio": "AS",
      "linea": "sin-linea",
      "nota": 6
@@ -1379,15 +1094,15 @@
    "boe": []
   },
   {
-   "id": "e043b1da65",
+   "id": "3a729892e4",
    "articulos": [
     {
-     "id": "e043b1da6546",
+     "id": "3a729892e482",
      "fuente": "as",
-     "titulo": "Espanyol - Celta, en directo: LaLiga EA Sports hoy en vivo",
-     "entradilla": "Sigue en vivo y en directo el Espanyol vs Celta, partido correspondiente a la jornada 16 de LaLiga EA Sports que se disputa hoy, 14 de diciembre, en el RCDE Stadium.",
-     "url": "https://as.com/futbol/primera/espanyol-celta-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-     "fecha": "2026-12-14T20:20:42+00:00",
+     "titulo": "La Selección de nuestras vidas",
+     "entradilla": "De la Fuente recoge el Premio AS del Deporte 2026. Por un Mundial que fue el de todos. El triunfo de los valores como el motor del talento.",
+     "url": "https://as.com/futbol/la-seleccion-de-nuestras-vidas-f202612-n/",
+     "fecha": "2026-12-14T20:44:00+00:00",
      "medio": "AS",
      "linea": "sin-linea",
      "nota": 6
@@ -1396,15 +1111,15 @@
    "boe": []
   },
   {
-   "id": "abe1588af8",
+   "id": "ba5cf9a75c",
    "articulos": [
     {
-     "id": "abe1588af8f8",
+     "id": "ba5cf9a75c7a",
      "fuente": "as",
-     "titulo": "Enric Mas y Paula Blasi, una foto nunca vista en La Vuelta",
-     "entradilla": "Por vez primera, dos españoles ganaron la edición femenina y masculina, respectivamente. Los dos, juntos en el Movistar desde 2027, recogen el Premio AS.",
-     "url": "https://as.com/ciclismo/mas_ciclismo/enric-mas-y-paula-blasi-una-foto-nunca-vista-en-la-vuelta-f202612-n/",
-     "fecha": "2026-12-14T19:56:23+00:00",
+     "titulo": "Herrera: “Para ganar al Barça tienen que estar muy mal ”",
+     "entradilla": "El jugador del Zaragoza se pasó por los micrófonos de El Larguero de la Cadena SER y en el Partidazo de Cope.",
+     "url": "https://as.com/futbol/copa_del_rey/herrera-el-madrid-es-el-mas-grande-le-guste-a-la-gente-o-no-f202612-n/",
+     "fecha": "2026-12-15T06:22:30+00:00",
      "medio": "AS",
      "linea": "sin-linea",
      "nota": 6
@@ -1413,15 +1128,32 @@
    "boe": []
   },
   {
-   "id": "2393b954f1",
+   "id": "560c362645",
    "articulos": [
     {
-     "id": "2393b954f14e",
+     "id": "560c362645c7",
      "fuente": "hola",
-     "titulo": "Miss Peru 2027: Suheyn Cipriani makes history as the first mother to win the national beauty pageant",
-     "entradilla": "The 30-year-old model, television personality and mother of two will represent Peru at Miss Universe 2027 in Costa Rica after a historic coronation",
-     "url": "https://www.hola.com/us/celebrities/20261214940884/miss-peru-2027-suheyn-cipriani/",
-     "fecha": "2026-12-14T19:47:31+00:00",
+     "titulo": "Ivanka Trump smolders in red as she celebrates the season with her closest friends",
+     "entradilla": "Ivanka Trump turns heads in a red dress at a December party with friends. See her festive holiday look and the stylish night out with her inner circle.",
+     "url": "https://www.hola.com/us/celebrities/20261215940924/ivanka-trump-red-dress-december-holiday-party-friends-photos/",
+     "fecha": "2026-12-15T05:48:30+00:00",
+     "medio": "¡Hola!",
+     "linea": "sin-linea",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "8f67b8dc61",
+   "articulos": [
+    {
+     "id": "8f67b8dc6198",
+     "fuente": "hola",
+     "titulo": "Nicky Hilton's friends insist she's not entitled amid nanny salad controversy",
+     "entradilla": "Nicky Hilton is getting support from friends after her comments about a former nanny's $54 lobster salad order sparked backlash.",
+     "url": "https://www.hola.com/us/celebrities/20261214940925/nicky-hilton-lobster-salad-scandal-friends-defend/",
+     "fecha": "2026-12-15T03:34:13+00:00",
      "medio": "¡Hola!",
      "linea": "sin-linea",
      "nota": 5
