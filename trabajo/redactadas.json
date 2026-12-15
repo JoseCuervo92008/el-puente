@@ -1,758 +1,618 @@
 {
- "868896a6f6": {
+ "249b1b9f48": {
+  "titular": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz y a su número dos por Kitchen",
+  "entradilla": "La Audiencia Nacional condenó este martes a 12 años y 3 meses de prisión al exministro del Interior Jorge Fernández Díaz y a su exsecretario de Estado de Seguridad, Francisco Martínez, por la operación Kitchen contra el extesorero del PP Luis Bárcenas.",
+  "que_ha_pasado": [
+   "El tribunal da por probado que desde el Ministerio del Interior se organizó una operación para obtener información y pruebas en poder de Luis Bárcenas que podían incriminar al PP en el caso Gürtel.",
+   "Fernández Díaz y Francisco Martínez son condenados por descubrimiento y revelación de secretos, encubrimiento y malversación de caudales públicos.",
+   "Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses de prisión cada uno, según El Español.",
+   "La sentencia no es firme: según El País, el exministro y su antiguo número dos la recurrirán.",
+   "Los partidos de Frente Amplio han pedido explicaciones a Alberto Núñez Feijóo, líder del PP."
+  ],
+  "por_que_importa": "Condena a la antigua cúpula de Interior por usar medios del Estado contra una investigación judicial que afectaba a su propio partido, y afecta a la confianza en la Policía y en las instituciones.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "caso kitchen",
+   "jorge fernández díaz",
+   "audiencia nacional",
+   "luis bárcenas",
+   "villarejo",
+   "pp"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Condena por malversación y uso de la Policía con fines partidistas a la cúpula de Interior de un Gobierno anterior; afecta a una institución clave del Estado.",
+  "ambito": "nacional",
   "visiones": {
-   "izquierda": "Garantizar el poder adquisitivo de los pensionistas, y subir más las pensiones más bajas, es una obligación que no puede esperar a que haya nuevo Gobierno. Las mínimas y no contributivas son las que más protegen frente a la pobreza.",
-   "centro": "La revalorización con el IPC está fijada por ley, por lo que aprobarla en funciones tiene base. La pregunta abierta es cómo se financia un gasto adicional de más de 10.500 millones sin presupuestos nuevos.",
-   "derecha": "Nadie discute que los pensionistas cobren la subida, pero un Gobierno en funciones no debería comprometer miles de millones ni prorrogar medidas sin contar con el Ejecutivo entrante. La sostenibilidad del sistema exige reformas, no solo subidas."
+   "izquierda": "La sentencia confirma que un Gobierno del PP usó la Policía y fondos públicos para proteger al partido de la justicia. Reclama que la dirección del PP asuma responsabilidades políticas y no lo trate como un asunto de personas concretas.",
+   "centro": "Es una condena grave contra altos cargos del Estado y conviene leer la sentencia íntegra antes de extender culpas a quien no ha sido juzgado. Queda pendiente el recurso, y lo relevante es que los controles fallaron durante años sin que nadie lo detectara.",
+   "derecha": "Los hechos son de hace más de una década y los responsables han sido juzgados, lo que demuestra que la justicia funciona. El PP actual no tiene relación con aquella operación y los condenados tienen derecho a recurrir antes de que la condena sea firme."
   },
   "posturas": [
    {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Es la medida aprobada por su Gobierno y aplica la revalorización ligada al IPC que defendió en su reforma de pensiones."
-   },
-   {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Ha defendido históricamente revalorizar con el IPC, pero suele criticar que se legisle por decreto y cuestiona la sostenibilidad del sistema."
+    "argumento": "Respeta la decisión judicial, recuerda que no es firme y sostiene que la dirección actual del partido es ajena a unos hechos de hace más de una década."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Previsiblemente usará la sentencia para exigir al PP responsabilidades políticas por el uso de Interior contra la investigación de Gürtel."
    },
    {
     "partido": "vox",
     "postura": "con matices",
-    "argumento": "Apoya mejorar las pensiones, pero critica el gasto público del Gobierno saliente y su gestión del sistema."
+    "argumento": "Suele criticar la corrupción del PP y del PSOE por igual; es probable que la use para atacar a ambos partidos tradicionales."
    },
    {
     "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Respalda subir las pensiones, sobre todo las mínimas y no contributivas, y suele pedir ir más allá."
+    "postura": "en contra",
+    "argumento": "Sus partidos ya han pedido explicaciones a Feijóo por la condena, según The Objective."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Apoya la subida, aunque suele reclamar aumentos mayores para las pensiones más bajas."
+    "postura": "en contra",
+    "argumento": "Ha denunciado durante años las cloacas de Interior y probablemente reclamará depurar responsabilidades en el PP y en la Policía."
    }
   ],
   "pruebas": [
    {
-    "tipo": "oficial",
-    "descripcion": "Real decreto-ley de revalorización de pensiones aprobado por el Consejo de Ministros el 15-12-2026; se publicará en el BOE.",
+    "tipo": "judicial",
+    "descripcion": "Sentencia de la Audiencia Nacional sobre la operación Kitchen, 15-12-2026. elDiario.es la enlaza íntegra en su información.",
     "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón, 15-12-2026: el Gobierno aprueba la subida del 3,5 % para 12,8 millones de personas.",
-    "url": null
+    "descripcion": "Europa Press, 15-12-2026: condena de 12 años y 3 meses a Fernández Díaz y Francisco Martínez.",
+    "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diez-ex-numero-dos-kitchen-20261215144409.html"
    }
   ],
   "registro": [],
-  "sugerencia_registro": null,
-  "aviso": "El coste y la subida media proceden de cálculos de distintos medios, no de un documento oficial publicado.",
-  "titular": "El Gobierno en funciones aprueba subir las pensiones un 3,5 % en 2027 para 12,8 millones de personas",
-  "entradilla": "El Consejo de Ministros aprobó este martes un real decreto-ley que revaloriza las pensiones un 3,5 % desde enero de 2027. Las mínimas y no contributivas subirán entre un 8,8 % y un 14,2 %.",
-  "que_ha_pasado": [
-   "La subida general es del 3,5 % y alcanza a 12,8 millones de pensionistas desde enero.",
-   "Las pensiones mínimas y no contributivas suben entre un 8,8 % y un 14,2 %; benefician a unos 2,6 millones de personas.",
-   "La pensión media de jubilación aumenta 774,5 euros al año, según La Vanguardia; El Debate cifra la revalorización media en el 4,41 %.",
-   "El Español estima el coste en más de 10.500 millones de euros.",
-   "La portavoz Elma Saiz dejó abierta una prórroga del escudo social en el último Consejo de Ministros del Gobierno saliente, la próxima semana."
-  ],
-  "por_que_importa": "Afecta a la renta de 12,8 millones de pensionistas y a uno de los mayores gastos del Estado, aprobado por un Gobierno en funciones mientras se negocia el siguiente.",
-  "categoria": "economia",
-  "etiquetas": [
-   "pensiones",
-   "seguridad social",
-   "elma saiz",
-   "gobierno en funciones",
-   "consejo de ministros"
-  ],
-  "impacto": 8,
-  "impacto_motivo": "Afecta directamente a más de 12 millones de personas y al gasto público de 2027.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Ministerio de Inclusión Seguridad Social"
- },
- "86aa94cfee": {
-  "visiones": {
-   "izquierda": "Es una oportunidad para que el BCE tenga en cuenta el empleo y el crecimiento del sur de Europa, no solo la inflación.",
-   "centro": "El amplio respaldo refuerza su legitimidad. Habrá que ver si mantiene la independencia del banco frente a las presiones de cualquier Gobierno, incluido el español.",
-   "derecha": "Es un perfil técnico que ha prometido firmeza contra la inflación, lo que protege el ahorro. Su nombramiento es un logro para España por encima de los partidos."
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Caso Kitchen: condena a Fernández Díaz y a la cúpula policial de Interior",
+   "motivo": "La sentencia será recurrida; hay que seguir si el Supremo la confirma y si se depuran responsabilidades políticas."
   },
-  "posturas": [
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "El Gobierno español impulsó su candidatura."
-   },
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Ha valorado su perfil técnico y su paso por el Banco de España."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "Crítico con las instituciones de la UE; no consta posición específica sobre el candidato."
-   },
-   {
-    "partido": "sumar",
-    "postura": "sin posición clara",
-    "argumento": "No consta posición específica; suele pedir un BCE más atento al empleo."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "Crítico con la política monetaria del BCE; no consta posición sobre el candidato."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Resultado de la votación del pleno del Parlamento Europeo del 15-12-2026.",
-    "url": null
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "La Eurocámara avala a Pablo Hernández de Cos como presidente del BCE con 477 votos a favor",
-  "entradilla": "El Parlamento Europeo respaldó este martes al exgobernador del Banco de España para presidir el Banco Central Europeo: 477 votos a favor, 89 en contra y 37 abstenciones.",
-  "que_ha_pasado": [
-   "Votación en el pleno: 477 a favor, 89 en contra y 37 abstenciones.",
-   "Los líderes europeos formalizarán el nombramiento el miércoles en una cumbre extraordinaria en Bruselas, según El Español.",
-   "Sustituirá a Christine Lagarde el 8 de febrero para un mandato de ocho años.",
-   "El Español lo describe como el segundo mayor respaldo de la Eurocámara a un presidente del BCE."
-  ],
-  "por_que_importa": "El BCE fija los tipos de interés de la zona euro, que influyen en hipotecas, préstamos y ahorro de todos los españoles. Un español presidirá la institución.",
-  "categoria": "economia",
-  "etiquetas": [
-   "bce",
-   "pablo hernández de cos",
-   "parlamento europeo",
-   "tipos de interés",
-   "unión europea"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "La política monetaria del BCE afecta a la mayoría de ciudadanos de la zona euro.",
-  "ambito": "internacional",
-  "busqueda_imagen": "Banco Central Europeo Fráncfort"
+  "busqueda_imagen": "Audiencia Nacional Madrid sede",
+  "aviso": "La sentencia no es firme y puede recurrirse ante el Tribunal Supremo."
  },
- "b50dd8299c": {
-  "visiones": {
-   "izquierda": "La condena sigue recurrida ante el Constitucional y muchos juristas la consideran discutible; el debate de fondo no está cerrado.",
-   "centro": "Es una consecuencia ordinaria de una condena firme. Lo relevante ahora es si el Constitucional admite el recurso y si el Gobierno en funciones concede el indulto.",
-   "derecha": "Confirma que la condena tiene consecuencias reales. Un indulto aprobado por un Gobierno en funciones a su propio fiscal general sería un mal precedente."
-  },
-  "posturas": [
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Respeta la decisión, pero ha defendido la inocencia de García Ortiz y su Gobierno estudia el indulto."
-   },
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Ha exigido que la condena se cumpla y se opone al indulto."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Personado en causas contra el entorno del Gobierno, rechaza cualquier indulto."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Ha cuestionado la condena y apoya que se recurra."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Ha criticado la actuación del Supremo en este caso."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Auto de la Sala de lo Penal del Tribunal Supremo sobre la tasación de costas, 15-12-2026.",
-    "url": null
-   }
-  ],
-  "registro": [
-   {
-    "id": "juicio-fiscal-general",
-    "actualizacion": "El Supremo confirma en 39.009 euros las costas que García Ortiz debe pagar a González Amador."
-   }
-  ],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "El Supremo fija en 39.009 euros las costas que el ex fiscal general García Ortiz debe pagar a González Amador",
-  "entradilla": "La Sala de lo Penal del Tribunal Supremo rechazó el recurso de la Abogacía del Estado y confirmó la cuantía de las costas del juicio por revelación de secretos.",
+ "ff10cb541c": {
+  "titular": "Delcy Rodríguez pide a Feijóo que no ponga en riesgo la inversión española en Venezuela",
+  "entradilla": "La presidenta encargada de Venezuela, Delcy Rodríguez, advirtió este martes a Alberto Núñez Feijóo de que su postura sobre las sanciones europeas puede comprometer las inversiones de empresas españolas en el país.",
   "que_ha_pasado": [
-   "El Supremo confirma la tasación de costas en 39.009 euros, que cubren abogado y procurador de Alberto González Amador.",
-   "Desestima el recurso de la Abogacía del Estado, que representa al ex fiscal general.",
-   "Según elDiario.es, el auto no admite recurso.",
-   "La Sala considera la cuantía ajustada porque la acusación de González Amador actuó prácticamente en solitario frente a Fiscalía y Abogacía del Estado.",
-   "La decisión llega mientras el Gobierno en funciones estudia indultar a García Ortiz, y la Fiscalía ha recurrido la condena ante el Constitucional."
+   "Rodríguez habló en el acto por los 20 años del Partido Socialista Unido de Venezuela y pidió a la nueva autoridad española abandonar una política que calificó de vasallaje y chantaje.",
+   "Ha llamado a consultas a su embajador ante la UE y pide que se retiren las sanciones europeas contra ella.",
+   "Feijóo, que negocia su investidura, había pedido mantener esas sanciones hasta la liberación de más de 300 presos políticos, según El Español.",
+   "Rodríguez anunció un acuerdo con Repsol, según 20minutos; El Mundo habla de un gran contrato en preparación.",
+   "La diputada del PP Cayetana Álvarez de Toledo respondió que Rodríguez «es una experta en extorsión», según The Objective."
   ],
-  "por_que_importa": "Cierra la parte económica de la condena a quien fue el máximo responsable de la Fiscalía, en plena discusión sobre su posible indulto.",
-  "categoria": "justicia",
+  "por_que_importa": "Pone en juego los intereses de empresas españolas en Venezuela, como Repsol, y anticipa el primer choque diplomático del futuro Gobierno con Caracas y con la posición de la UE.",
+  "categoria": "internacional",
   "etiquetas": [
-   "álvaro garcía ortiz",
-   "tribunal supremo",
-   "alberto gonzález amador",
-   "fiscalía",
-   "indulto"
+   "venezuela",
+   "delcy rodríguez",
+   "feijóo",
+   "sanciones ue",
+   "repsol",
+   "presos políticos"
   ],
   "impacto": 5,
-  "impacto_motivo": "Afecta a una institución clave, pero la decisión es un trámite económico de una condena ya dictada.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Tribunal Supremo Madrid"
- },
- "d19c246508": {
+  "impacto_motivo": "Afecta a la política exterior del próximo Gobierno y a inversiones de empresas españolas, sin efecto directo inmediato sobre la mayoría de ciudadanos.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "La ley abre la puerta a reconocer derechos al embrión y a cuestionar el aborto por vía indirecta; suspenderla protege el marco legal vigente.",
-   "centro": "La suspensión es automática y no prejuzga el fondo. Falta saber qué ayudas concretas quedan paralizadas y si el TC levanta la suspensión antes de cinco meses.",
-   "derecha": "Es una ley de apoyo a la natalidad dentro de las competencias autonómicas. El Gobierno usa el Constitucional para frenar políticas de una comunidad de otro color."
+   "izquierda": "Mantener sanciones personales mientras Venezuela libera presos e inicia una transición puede frenar ese proceso, y la propia UE defiende levantarlas para facilitar liberaciones. Defender a las empresas españolas exige diplomacia, no gestos.",
+   "centro": "La UE y el PP coinciden en el objetivo, la liberación de presos políticos, pero discrepan sobre si las sanciones ayudan o estorban. La amenaza sobre inversiones españolas es una presión que conviene no premiar ni ignorar.",
+   "derecha": "Un Gobierno no debe ceder a la presión de un régimen que vincula inversiones privadas a decisiones políticas. Las sanciones deben mantenerse hasta que se libere a todos los presos políticos y haya elecciones libres."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "en contra",
-    "argumento": "Defiende la ley aprobada por el Gobierno de Ayuso como apoyo a las familias."
+    "argumento": "Sostiene que las sanciones deben mantenerse hasta la liberación de los presos políticos y rechaza lo que considera presiones del Gobierno venezolano."
    },
    {
     "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Su Gobierno presentó el recurso por considerar la ley inconstitucional."
+    "postura": "con matices",
+    "argumento": "Su Gobierno ha apostado por el diálogo con Caracas; probablemente critique la postura de Feijóo sin respaldar las palabras de Rodríguez."
    },
    {
     "partido": "vox",
     "postura": "en contra",
-    "argumento": "Apoya reconocer al concebido y critica el recurso del Gobierno."
+    "argumento": "Mantiene una línea dura contra el chavismo y respalda las sanciones."
    },
    {
     "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Considera que la ley pone en riesgo derechos reproductivos."
+    "postura": "con matices",
+    "argumento": "Probablemente apoye el diálogo y la línea de la UE de levantar sanciones a cambio de liberaciones."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Rechaza la ley por razones similares a las de Sumar."
+    "postura": "con matices",
+    "argumento": "Suele rechazar las sanciones a Venezuela y criticar la política del PP hacia el país."
    }
   ],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Nota del Tribunal Constitucional del 15-12-2026 sobre la admisión del recurso de inconstitucionalidad.",
+    "tipo": "prensa",
+    "descripcion": "El País, 15-12-2026: declaraciones de Delcy Rodríguez y llamada a consultas de su embajador ante la UE.",
+    "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Caracas Palacio de Miraflores",
+  "aviso": "Los detalles del acuerdo con Repsol solo aparecen en algunos medios y no se ha publicado documento oficial."
+ },
+ "2b935f6887": {
+  "titular": "Los bancos empiezan a bloquear tarjetas expuestas en el ciberataque a Redsys, que afecta a unas 500.000",
+  "entradilla": "Las entidades bancarias han empezado a bloquear tarjetas expuestas en el ciberataque que Redsys detectó hace dos semanas y vigilan todas las operaciones con ellas, según fuentes financieras citadas por Europa Press.",
+  "que_ha_pasado": [
+   "Alrededor de 500.000 tarjetas quedaron expuestas; unas 400.000 son de clientes en España, según La Vanguardia.",
+   "El ataque afectó a compras en internet en las que se teclearon los datos de la tarjeta; Bizum y los pagos en tiendas físicas no están afectados, según Libertad Digital.",
+   "Redsys desmiente que haya más de 500.000 tarjetas afectadas y deja a cada banco decidir cómo informa a sus clientes.",
+   "El bloqueo no afecta a recibos ni transferencias de la cuenta, pero sí a compras y suscripciones pagadas con la tarjeta; algunos bancos emiten una tarjeta virtual al momento.",
+   "Varios medios cuestionan por qué el incidente no se comunicó antes."
+  ],
+  "por_que_importa": "Afecta a cientos de miles de clientes, que pueden quedarse sin su tarjeta en plenas compras navideñas, y a la confianza en la principal red de pagos que usan los bancos españoles.",
+  "categoria": "economia",
+  "etiquetas": [
+   "redsys",
+   "ciberataque",
+   "tarjetas bancarias",
+   "banca",
+   "ciberseguridad"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta directamente a unas 400.000 personas en España y a la infraestructura de pagos que usa la mayoría de bancos.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "El caso muestra la dependencia de infraestructuras privadas críticas y la necesidad de obligar a comunicar las brechas con rapidez. Los clientes no deben pagar los costes de un fallo que no es suyo.",
+   "centro": "La prioridad es que los afectados sepan qué hacer y no pierdan dinero. Después habrá que aclarar por qué pasaron dos semanas hasta conocerse y si se cumplieron los plazos de notificación.",
+   "derecha": "El sector ha reaccionado vigilando todas las tarjetas y bloqueando las expuestas, lo que limita el fraude. Conviene evitar alarmismo y dejar que los bancos gestionen cada caso con sus clientes."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press, 15-12-2026: la banca empieza a bloquear tarjetas tras el incidente de Redsys.",
+    "url": "https://www.europapress.es/economia/finanzas-00340/noticia-banca-comienza-bloquear-tarjetas-incidente-redsys-asegura-todas-estan-hipervigiladas-20261215150324.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Ciberataque a Redsys y tarjetas expuestas",
+   "motivo": "Seguir cuántas tarjetas resultan afectadas, si hubo retraso en la comunicación y si hay sanción o cambios normativos."
+  },
+  "busqueda_imagen": "tarjeta de crédito datáfono",
+  "aviso": "La cifra de tarjetas afectadas procede de fuentes del sector y de medios; no hay un dato oficial publicado."
+ },
+ "80b97f3a8b": {
+  "titular": "'La bola negra' entra en la preselección de los Oscar en cinco categorías, entre ellas película internacional",
+  "entradilla": "La película de Javier Calvo y Javier Ambrossi ha pasado el primer corte de los Oscar en cinco categorías, anunció este martes la Academia de Hollywood. Las nominaciones se conocerán el 21 de enero.",
+  "que_ha_pasado": [
+   "Está preseleccionada en película internacional, casting, fotografía, banda sonora y canción original, por 'La nieve'.",
+   "Iguala el récord de preselecciones que logró 'Sirat' el año pasado, según El Mundo y elDiario.es.",
+   "El mismo día sumó 20 nominaciones a los Goya, igualando el récord histórico.",
+   "Tres cortometrajes con producción española también pasan el primer corte.",
+   "La gala de la 99.ª edición de los Oscar será el 14 de marzo."
+  ],
+  "por_que_importa": "Da visibilidad internacional al cine español, aunque estar en la preselección no garantiza la nominación.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "la bola negra",
+   "los javis",
+   "oscar",
+   "cine español",
+   "goya"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Logro cultural relevante sin efectos prácticos para la mayoría de ciudadanos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press, 15-12-2026: 'La bola negra' pasa el primer corte de los Oscar en cinco categorías.",
+    "url": "https://www.culturaocio.com/cine/noticia-bola-negra-pasa-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional-20261215202131.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "estatuilla premios Oscar",
+  "aviso": null
+ },
+ "375d3db45f": {
+  "titular": "El juez Calama autoriza a los peritos de Zapatero a hacer su propia valoración de las joyas",
+  "entradilla": "El juez de la Audiencia Nacional Francisco Calama ha permitido que dos peritos propuestos por el expresidente José Luis Rodríguez Zapatero examinen las joyas halladas en su caja fuerte. La Policía se las entregará el 12 de enero.",
+  "que_ha_pasado": [
+   "Los peritos podrán fotografiar, medir y analizar las piezas con rayos X, siempre que no alteren su estado, pero no revisar el análisis previo de la joyería Yanes, según El Mundo.",
+   "Las peritas designadas por el juez, de la joyería Yanes, valoraron las joyas en alrededor de un millón de euros.",
+   "La UDEF atribuye a la firma libanesa Tufenkjian los tres juegos más valiosos, según 20minutos.",
+   "La Fiscalía considera improcedente que el juez se niegue a investigar a Zapatero por malversación en esta causa, según elDiario.es."
+  ],
+  "por_que_importa": "Es una causa judicial que afecta a un expresidente del Gobierno; la tasación final de las joyas pesa en la investigación.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "zapatero",
+   "joyas",
+   "audiencia nacional",
+   "francisco calama",
+   "udef"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Trámite procesal en una causa contra un expresidente; relevancia institucional pero sin efectos directos para los ciudadanos.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Permitir una pericial de la defensa es una garantía básica del proceso. Zapatero tiene derecho a discutir una tasación que considera exagerada antes de que se saquen conclusiones.",
+   "centro": "Que la defensa pueda contrastar la tasación es normal y refuerza el resultado final. La pregunta de fondo sigue siendo el origen de las joyas y por qué no se registraron como otros obsequios.",
+   "derecha": "La defensa intenta rebajar el valor de unas joyas tasadas en un millón y cuyo origen sigue sin explicarse. Lo relevante es quién las regaló y a cambio de qué, no solo su precio."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Probablemente pida que se aclare el origen de las joyas y que la investigación avance sin trabas."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Defiende el derecho de Zapatero a su defensa y la presunción de inocencia."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Probablemente use la causa para criticar al expresidente y al PSOE."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición pública conocida en el material recibido."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición pública conocida en el material recibido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, El Mundo y elDiario.es, 15-12-2026: auto del juez Calama que autoriza la pericial de la defensa.",
     "url": null
    }
   ],
   "registro": [],
   "sugerencia_registro": {
    "tipo": "juicio",
-   "titulo": "Recurso del Gobierno contra la ley madrileña del 'concebido no nacido'",
-   "motivo": "La suspensión dura cinco meses y el TC debe resolver el fondo."
+   "titulo": "Causa de las joyas de Zapatero en la Audiencia Nacional",
+   "motivo": "Seguir la nueva tasación, el origen de las joyas y si se amplía la investigación por malversación."
   },
-  "aviso": null,
-  "titular": "El Constitucional suspende la ley madrileña del 'concebido no nacido' tras admitir el recurso del Gobierno",
-  "entradilla": "El Pleno del Tribunal Constitucional admitió el recurso de inconstitucionalidad del Gobierno contra la ley de la Comunidad de Madrid, lo que suspende su aplicación de forma cautelar.",
-  "que_ha_pasado": [
-   "El Pleno del TC admite a trámite el recurso del Gobierno central.",
-   "Al haber invocado el Gobierno el artículo 161.2 de la Constitución, la suspensión es automática por un plazo de cinco meses.",
-   "La ley reconoce al concebido como miembro de la familia para solicitar determinadas ayudas.",
-   "El tribunal estudiará después el fondo del asunto."
-  ],
-  "por_que_importa": "Deja en suspenso ayudas familiares en Madrid y abre un choque jurídico entre el Estado y una comunidad sobre competencias y sobre el estatus del no nacido.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "tribunal constitucional",
-   "comunidad de madrid",
-   "isabel díaz ayuso",
-   "concebido no nacido",
-   "ayudas a la familia"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a familias de una comunidad autónoma y a un debate de alcance nacional.",
-  "ambito": "autonomico",
-  "busqueda_imagen": "Tribunal Constitucional España"
+  "busqueda_imagen": "Audiencia Nacional fachada",
+  "aviso": null
  },
- "bb8745fc87": {
-  "visiones": {
-   "izquierda": "Condicionar ayudas al contenido ideológico es censura previa y vulnera la libertad de creación.",
-   "centro": "Es legítimo exigir que el dinero público no financie propaganda, pero definir 'adoctrinamiento' es muy subjetivo. La suspensión es cautelar y el fondo está por decidir.",
-   "derecha": "El dinero de todos no debe pagar propaganda política. La Junta tiene derecho a fijar criterios para sus subvenciones."
-  },
-  "posturas": [
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Su consejería diseñó la cláusula para evitar financiar propaganda con dinero público."
-   },
-   {
-    "partido": "pp",
-    "postura": "sin posición clara",
-    "argumento": "Gobierna en Castilla y León; no consta posición pública específica sobre la cláusula."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Su Gobierno recurrió las ayudas por considerarlas contrarias a la libertad de creación."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Ha denunciado la cláusula como censura."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Rechaza la cláusula por limitar la libertad de expresión."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Decisión del Pleno del Tribunal Constitucional del 15-12-2026 sobre el recurso del Gobierno.",
-    "url": null
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "El Constitucional suspende las ayudas al cine de Castilla y León que excluían contenidos por 'adoctrinamiento'",
-  "entradilla": "El Tribunal Constitucional admitió el recurso del Gobierno contra las convocatorias de ayudas al cine de la Consejería de Cultura de Castilla y León, dirigida por Vox, y las suspendió.",
+ "8fdeaed6a2": {
+  "titular": "Facua denuncia al centro comercial de Culleredo que tuvo a tres mujeres 52 horas con la mano en un coche",
+  "entradilla": "Facua pide al Ayuntamiento de Culleredo (A Coruña) que sancione a Coruña The Style Outlets por un concurso en el que las finalistas pasaron más de 52 horas con la mano sobre un Fiat 500 para ganarlo.",
   "que_ha_pasado": [
-   "El TC admite a trámite el recurso del Gobierno central y suspende cautelarmente la norma.",
-   "Las convocatorias incluían una cláusula para excluir de las subvenciones obras con 'propaganda partidista' o 'ideologización'.",
-   "Según The Objective, la suspensión afecta a dos convocatorias de ayudas.",
-   "La Consejería de Cultura que las aprobó está dirigida por Vox."
+   "Las participantes no podían dormir ni ir al baño sin quedar eliminadas.",
+   "Facua considera que el concurso atenta contra la dignidad humana y vulnera la ley gallega de espectáculos.",
+   "El Ayuntamiento de Culleredo ya examina el expediente, según El País.",
+   "Fiat se ha desmarcado de la iniciativa; la gerente del centro dijo que no esperaban que llegaran a 52 horas, según Libertad Digital."
   ],
-  "por_que_importa": "Afecta a la financiación del sector audiovisual en Castilla y León y al debate sobre si la Administración puede valorar el contenido ideológico de las obras que subvenciona.",
-  "categoria": "cultura",
+  "por_que_importa": "Plantea dónde están los límites legales de los concursos comerciales que ponen en riesgo la salud de los participantes.",
+  "categoria": "sociedad",
   "etiquetas": [
-   "tribunal constitucional",
-   "castilla y león",
-   "cine",
-   "subvenciones",
-   "vox"
+   "facua",
+   "culleredo",
+   "a coruña",
+   "concursos",
+   "consumo"
   ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a un sector concreto de una comunidad autónoma.",
-  "ambito": "autonomico",
-  "busqueda_imagen": "Valladolid Junta de Castilla y León"
- },
- "a5768230f8": {
+  "impacto": 2,
+  "impacto_motivo": "Caso local con pocas personas afectadas, aunque puede sentar precedente.",
+  "ambito": "local",
   "visiones": {
-   "izquierda": "Que un cargo público aparezca en una trama de narcotráfico exige explicaciones sobre cómo los partidos seleccionan a sus candidatos.",
-   "centro": "El detenido tiene derecho a la presunción de inocencia. La suspensión inmediata de militancia es la respuesta que cabe pedir a cualquier partido en un caso así.",
-   "derecha": "El PP actuó rápido suspendiéndolo y apartándolo; la responsabilidad penal es individual y la operación es un éxito policial contra el narcotráfico."
+   "izquierda": "Que alguien tenga que aguantar dos días sin dormir ni ir al baño para conseguir un coche muestra hasta dónde empuja la necesidad. Las administraciones deben prohibir estos formatos.",
+   "centro": "Las participantes aceptaron las reglas, pero la ley protege la salud incluso con consentimiento. Corresponde al Ayuntamiento decidir si se vulneró la normativa de espectáculos.",
+   "derecha": "Las participantes eran adultas y se apuntaron libremente. Sancionar requiere una infracción clara de la ley, no solo rechazo moral, aunque el organizador debió prever un límite de tiempo."
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Ha suspendido de militancia al concejal y lo apartará del gobierno local a la espera de la investigación."
-   },
-   {
-    "partido": "psoe",
-    "postura": "sin posición clara",
-    "argumento": "Previsiblemente pedirá explicaciones al PP; no consta posición."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "Apoya la lucha contra el narcotráfico; no consta posición sobre el concejal."
-   },
-   {
-    "partido": "sumar",
-    "postura": "sin posición clara",
-    "argumento": "No consta posición pública."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No consta posición pública."
-   }
-  ],
+  "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Informaciones de El País, El Mundo y ABC del 15-12-2026 sobre la nueva fase de la Operación Nemiña.",
+    "descripcion": "El País, 15-12-2026: Facua denuncia al centro comercial y el Ayuntamiento examina el expediente.",
     "url": null
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "Investigación en fase inicial; el nombre del hijastro de Oubiña difiere entre medios.",
-  "titular": "Detenido un concejal del PP de Ribeira en la operación contra el narcotráfico de Sito Miñanco",
-  "entradilla": "La Policía arrestó a Eladio Muñiz, edil del PP en Ribeira (A Coruña), y a un hijastro de Laureano Oubiña. El PP le ha suspendido de militancia.",
-  "que_ha_pasado": [
-   "Eladio Muñiz, concejal del PP en Ribeira, ha sido detenido en una nueva fase de la Operación Nemiña.",
-   "También ha sido detenido un hijastro de Laureano Oubiña; la mayoría de medios lo llama David Pérez Lago y Heraldo, Daniel.",
-   "Con estos arrestos son 17 los detenidos en una operación que intervino unas 5,5 toneladas de cocaína en Galicia.",
-   "El PP ha suspendido de militancia al concejal y lo apartará del gobierno local.",
-   "Según primeras informaciones recogidas por Libertad Digital, habría actuado como colaborador; no hay acusación formal publicada."
-  ],
-  "por_que_importa": "Afecta a la confianza en las instituciones locales de una zona marcada por el narcotráfico y muestra cómo responde un partido ante un cargo detenido.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "narcotráfico",
-   "sito miñanco",
-   "ribeira",
-   "operación nemiña",
-   "pp",
-   "galicia"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Caso grave pero de ámbito local, con efecto en un ayuntamiento.",
-  "ambito": "autonomico",
-  "busqueda_imagen": "Ribeira ría de Arousa"
+  "busqueda_imagen": "Fiat 500 coche",
+  "aviso": "Los medios dan duraciones de 52 y 53 horas."
  },
- "4c67e47542": {
-  "visiones": {
-   "izquierda": "La prioridad era garantizar la seguridad antes de reabrir; el accidente debe llevar a reforzar la inversión pública en mantenimiento.",
-   "centro": "Reabrir tras las validaciones técnicas es razonable. Queda por aclarar la causa del accidente y qué significan las anomalías detectadas fuera del tramo.",
-   "derecha": "Casi dos meses de cierre de una línea clave revelan fallos de gestión en Adif y el Ministerio; deben depurarse responsabilidades por el accidente."
-  },
-  "posturas": [
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "El Ministerio de Transportes del Gobierno en funciones defiende que se reabre con todas las garantías."
-   },
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Ha criticado la gestión ferroviaria y pide explicaciones por el accidente."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Critica la gestión de la infraestructura y exige responsabilidades."
-   },
-   {
-    "partido": "sumar",
-    "postura": "sin posición clara",
-    "argumento": "Suele defender más inversión en ferrocarril; no consta posición específica."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No consta posición específica."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Comunicado de Adif del 15-12-2026 sobre la reapertura de la línea Madrid-Sevilla.",
-    "url": null
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "hito",
-   "titulo": "Accidente ferroviario de Urda (28-10-2026) y su investigación",
-   "motivo": "Accidente con 69 fallecidos cuyas causas y responsabilidades deben seguirse."
-  },
-  "aviso": null,
-  "titular": "La alta velocidad Madrid-Sevilla reabre el jueves 17 con el 60 % de los trenes tras el accidente de Urda",
-  "entradilla": "Adif reabrirá la línea el jueves 17 de diciembre tras completar las pruebas de seguridad. La oferta de Renfe, Iryo y Ouigo se recuperará de forma escalonada en unos dos meses.",
+ "a6fd42025f": {
+  "titular": "Piragüismo, vela y marcha estarán en Brisbane 2032; waterpolo, hockey y golf aún no tienen plaza",
+  "entradilla": "La Comisión Ejecutiva del Comité Olímpico Internacional ha publicado este martes los deportes ya confirmados para los Juegos de Brisbane 2032 y ha dejado otros pendientes de una decisión posterior.",
   "que_ha_pasado": [
-   "La circulación estaba cortada desde el accidente de Urda (Toledo) del 28 de octubre, en el que murieron 69 personas, según La Razón.",
-   "La línea reabre 51 días después con el 60 % de las circulaciones previas.",
-   "El 100 % de la oferta no se alcanzará hasta dentro de unos dos meses.",
-   "Los maquinistas validaron el lunes las mejoras en la infraestructura.",
-   "Días antes, un informe de Renfe había señalado anomalías y fallos fuera del tramo del siniestro, según El Español."
+   "Piragüismo, vela y marcha, con fuerte presencia española, están confirmados.",
+   "Waterpolo, hockey, golf, hípica y aguas abiertas figuran entre los que se juegan su sitio.",
+   "El COI examinará en abril 18 disciplinas para completar el programa con nueve de ellas, según La Razón.",
+   "Fútbol sala y kárate aspiran a entrar en el programa olímpico."
   ],
-  "por_que_importa": "Devuelve la conexión ferroviaria rápida entre Madrid y Andalucía antes de Navidad, aunque con menos trenes, y afecta a miles de viajeros diarios.",
-  "categoria": "sociedad",
+  "por_que_importa": "Afecta a la planificación y financiación de federaciones y deportistas españoles de disciplinas que podrían salir del programa.",
+  "categoria": "deportes",
   "etiquetas": [
-   "adif",
-   "alta velocidad",
-   "accidente de urda",
-   "renfe",
-   "andalucía"
+   "brisbane 2032",
+   "coi",
+   "juegos olímpicos",
+   "waterpolo",
+   "hockey"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a la movilidad de una de las principales líneas del país y a varias comunidades.",
-  "ambito": "nacional",
-  "busqueda_imagen": "AVE Madrid Sevilla tren"
- },
- "98457bddcd": {
+  "impacto": 3,
+  "impacto_motivo": "Afecta a deportistas y federaciones de varias disciplinas.",
+  "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "oficial",
-    "descripcion": "Comunicado de Nuek (Minsait) del 15-12-2026 sobre el incidente de ciberseguridad.",
+    "tipo": "prensa",
+    "descripcion": "AS y El País, 15-12-2026: deportes confirmados y en riesgo para Brisbane 2032.",
     "url": null
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "Se desconoce qué clientes se han visto afectados y el origen del ataque.",
-  "titular": "Un ciberataque obliga a desconectar la plataforma de pagos Nuek, de Indra, horas después del de Redsys",
-  "entradilla": "Nuek, la empresa de pagos de Minsait (grupo Indra), sufrió un incidente de ciberseguridad en varios servidores que interrumpió el servicio a varios de sus clientes.",
+  "busqueda_imagen": "Brisbane skyline",
+  "aviso": null
+ },
+ "156983c501": {
+  "titular": "Cataluña despide a Pasqual Maragall con actos institucionales en el Parlament y la Generalitat",
+  "entradilla": "El cortejo fúnebre del expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall, fallecido el domingo a los 85 años, fue recibido este martes en el Parlament y en el Palau de la Generalitat.",
   "que_ha_pasado": [
-   "El ataque afectó a determinados servidores de la plataforma de pagos y a la disponibilidad del servicio.",
-   "La compañía activó sus protocolos de seguridad y desconectó la plataforma de forma preventiva.",
-   "Afirma que no ha detectado accesos no autorizados ni extracción de datos, aunque la investigación sigue abierta.",
-   "El servicio ya se ha restablecido para algunos clientes, según El Español.",
-   "Llega horas después del ciberataque a Redsys, en el que, según elDiario.es, se robaron datos de al menos medio millón de tarjetas."
+   "El presidente del Parlament, Josep Rull, recibió la comitiva junto a la Mesa y diputados de la legislatura actual y de la que coincidió con su presidencia.",
+   "El presidente de la Generalitat, Salvador Illa, y el alcalde de Barcelona, Jaume Collboni, recibieron el cortejo en la Generalitat.",
+   "Participaron los expresidentes de la Generalitat, entre ellos Carles Puigdemont y Jordi Pujol, según Mundo Deportivo.",
+   "La capilla ardiente se abre al público este miércoles y los actos de homenaje durarán hasta el jueves."
   ],
-  "por_que_importa": "Dos incidentes seguidos en infraestructuras de pago españolas ponen a prueba la seguridad de los cobros con tarjeta de comercios y clientes.",
+  "por_que_importa": "Maragall presidió la Generalitat y fue alcalde de Barcelona; su despedida reúne a representantes de todo el arco político catalán.",
+  "categoria": "politica",
+  "etiquetas": [
+   "pasqual maragall",
+   "generalitat",
+   "parlament",
+   "salvador illa",
+   "barcelona"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Acto institucional de homenaje con efectos simbólicos en Cataluña.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, elDiario.es y Heraldo de Aragón, 15-12-2026: actos de despedida a Pasqual Maragall.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palau de la Generalitat Barcelona",
+  "aviso": null
+ },
+ "3526b5d4db": {
+  "titular": "La UE da el visto bueno a la conducción asistida de Tesla, que podrá usarse en toda Europa desde enero",
+  "entradilla": "La Comisión Europea autorizará a Países Bajos a conceder en enero una homologación de tipo europea al sistema de conducción asistida de Tesla, lo que permitirá implantarlo después en toda la UE.",
+  "que_ha_pasado": [
+   "Un portavoz de la Comisión confirmó el paso, aunque la decisión aún debe formalizarse, según El País.",
+   "El sistema asume varias tareas de conducción, pero exige que el conductor siga vigilando, según Libertad Digital.",
+   "Las acciones de Tesla subieron en Wall Street tras conocerse la noticia.",
+   "La autorización llega tras divisiones en la UE por dudas sobre los límites de velocidad, según elDiario.es."
+  ],
+  "por_que_importa": "Abre la puerta a la conducción asistida avanzada en carreteras europeas, también españolas, y fija un precedente para otros fabricantes.",
   "categoria": "tecnologia",
   "etiquetas": [
-   "ciberseguridad",
-   "indra",
-   "nuek",
-   "minsait",
-   "redsys",
-   "pagos"
+   "tesla",
+   "comisión europea",
+   "conducción autónoma",
+   "homologación",
+   "automóvil"
   ],
   "impacto": 5,
-  "impacto_motivo": "Afecta a empresas y usuarios de medios de pago; su alcance real aún no se conoce.",
-  "ambito": "nacional",
-  "busqueda_imagen": "pago con tarjeta datáfono"
- },
- "22c74643aa": {
+  "impacto_motivo": "Afecta a la seguridad vial y al mercado del automóvil en toda la UE.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "El aumento se debe sobre todo a que suben los salarios y la recaudación, mientras la proporción que marca solo la Iglesia lleva años cayendo; el Estado aconfesional debería revisar este sistema.",
-   "centro": "Hay dos datos ciertos a la vez: récord de recaudación y más contribuyentes, y descenso a largo plazo del porcentaje que elige solo a la Iglesia. La transparencia sobre el uso del dinero es lo que más interesa al contribuyente.",
-   "derecha": "Más contribuyentes eligen libremente apoyar a la Iglesia, cuya labor social y asistencial beneficia a toda la sociedad."
+   "izquierda": "La innovación es bienvenida, pero la seguridad vial y la responsabilidad en caso de accidente deben estar claras antes de abrir las carreteras. Preocupa que la presión de una gran empresa acelere decisiones regulatorias.",
+   "centro": "Es un sistema supervisado, no un coche sin conductor, y Europa lo homologa con sus propias reglas. Lo importante será publicar los datos de accidentes y revisar la autorización con su uso real.",
+   "derecha": "Europa no puede quedarse atrás en tecnología por exceso de regulación. Homologar sistemas que pueden reducir accidentes favorece la competitividad y la seguridad."
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Defiende el sistema de asignación tributaria vigente."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Defiende la financiación de la Iglesia y su papel social."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Ha mantenido el sistema en el Gobierno, aunque sectores del partido piden revisar los acuerdos con la Santa Sede."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Pide avanzar hacia la autofinanciación de la Iglesia."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Reclama derogar los acuerdos con la Santa Sede."
-   }
-  ],
+  "posturas": [],
   "pruebas": [
    {
-    "tipo": "datos",
-    "descripcion": "Datos de la Conferencia Episcopal Española sobre la asignación tributaria de la renta de 2025, presentados el 15-12-2026.",
+    "tipo": "prensa",
+    "descripcion": "elDiario.es, 15-12-2026: declaraciones del portavoz de la Comisión Europea sobre la homologación vía Países Bajos.",
     "url": null
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "El País da la cifra como '470.000 millones', que parece una errata; el resto de medios cifra la recaudación en 470 millones.",
-  "titular": "La Iglesia recauda 470 millones con la casilla del IRPF, un 9,6 % más que el año anterior",
-  "entradilla": "La Conferencia Episcopal informó de que en la renta de 2025 más de 9,1 millones de contribuyentes marcaron la casilla de la Iglesia, 207.000 más que el año anterior.",
+  "busqueda_imagen": "Tesla Model 3",
+  "aviso": "La Comisión todavía debe formalizar la decisión."
+ },
+ "36e11041c1": {
+  "titular": "Rusia y Ucrania inician el mayor intercambio de prisioneros de la guerra, con unos 3.400 soldados",
+  "entradilla": "Rusia y Ucrania comenzaron este martes en la frontera con Bielorrusia el mayor canje de prisioneros desde el inicio de la invasión en 2022, que terminará el miércoles.",
   "que_ha_pasado": [
-   "La recaudación asciende a 470,4 millones de euros, un 9,6 % más; el año anterior fueron 429 millones.",
-   "Hubo 8.153.624 declaraciones a favor de la Iglesia, que suman más de 9,1 millones de contribuyentes contando las conjuntas.",
-   "Según El País, el porcentaje de quienes marcan solo la casilla de la Iglesia ha caído 11 puntos en 15 años.",
-   "Según elDiario.es, el 40 % de los declarantes deja en blanco tanto esta casilla como la de 'otros fines'."
+   "Serán liberados más de 3.400 militares de ambos bandos a lo largo de dos días, en la región bielorrusa de Gómel.",
+   "El primer día se liberó a unos mil combatientes, según La Razón.",
+   "El intercambio cuenta con la mediación de Estados Unidos y Emiratos Árabes Unidos, según La Razón.",
+   "Bielorrusia ha acogido unos 80 canjes desde el comienzo de la guerra, según El País."
   ],
-  "por_que_importa": "Muestra cuánto dinero público asignan los contribuyentes a la Iglesia y cómo evoluciona ese apoyo, un dato habitual en el debate sobre su financiación.",
-  "categoria": "sociedad",
+  "por_que_importa": "Devuelve a casa a miles de soldados, algunos cautivos desde 2022, y muestra un canal de negociación abierto entre ambos países.",
+  "categoria": "internacional",
   "etiquetas": [
-   "iglesia católica",
-   "irpf",
-   "conferencia episcopal",
-   "declaración de la renta"
+   "ucrania",
+   "rusia",
+   "prisioneros de guerra",
+   "bielorrusia",
+   "guerra"
   ],
   "impacto": 4,
-  "impacto_motivo": "Dato de interés general sin efectos inmediatos sobre los ciudadanos.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Conferencia Episcopal Española Madrid"
- },
- "59daad9561": {
+  "impacto_motivo": "Afecta a miles de familias en ambos países; efecto indirecto en España.",
+  "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Escrito de acusación de la Fiscalía de la Audiencia Nacional en el caso Titella.",
+    "tipo": "prensa",
+    "descripcion": "El País y 20minutos, 15-12-2026: mayor intercambio de prisioneros de la guerra.",
     "url": null
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "Es la petición de la acusación; Moreno y el resto de acusados tienen derecho a la presunción de inocencia.",
-  "titular": "La Fiscalía pide 56 años y medio de cárcel para José Luis Moreno por el caso Titella",
-  "entradilla": "La Fiscalía de la Audiencia Nacional acusa al productor de liderar una trama que obtuvo financiación fraudulenta de bancos e inversores y de defraudar a Hacienda, y pide multas de más de 15 millones.",
+  "busqueda_imagen": "Gomel Belarus",
+  "aviso": null
+ },
+ "36fe9eb5ff": {
+  "titular": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua y ordena salir a sus diplomáticos",
+  "entradilla": "El presidente de Colombia, Abelardo de la Espriella, ha roto relaciones con Cuba y Nicaragua por las violaciones de derechos humanos que atribuye a ambos Gobiernos y ha dado a su personal diplomático 24 horas para irse.",
   "que_ha_pasado": [
-   "La petición suma 56 años y medio de prisión por estafa, falsedad documental y fraude fiscal.",
-   "Reclama además multas por más de 15 millones de euros.",
-   "El escrito de acusación incluye a otras 52 personas.",
-   "La Fiscalía sostiene que su fama servía para generar confianza en las entidades financieras.",
-   "El juez de la Audiencia Nacional ha abierto juicio oral, según Diario de Sevilla."
+   "De la Espriella justificó la decisión en que ambos países están gobernados por regímenes autoritarios que, según él, dan cobijo a corruptos y criminales.",
+   "Adelantó el plazo para los diplomáticos cubanos a las 18.00 del martes tras un mensaje del embajador cubano en redes con el lema «¡Patria o muerte, venceremos!», que consideró una amenaza.",
+   "El Español enmarca la decisión en un acercamiento del Gobierno colombiano a Israel, Marruecos y Estados Unidos."
   ],
-  "por_que_importa": "Es una de las mayores causas por fraude bancario en curso y el paso previo a que se celebre el juicio.",
+  "por_que_importa": "Cambia el alineamiento de uno de los mayores países de América Latina, con quien España mantiene estrechos lazos.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "colombia",
+   "cuba",
+   "nicaragua",
+   "abelardo de la espriella",
+   "diplomacia"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Decisión diplomática en otro continente con efecto indirecto en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Romper relaciones cierra canales de diálogo útiles, también para los colombianos que viven en esos países y para los procesos de paz en los que Cuba ha mediado. Las críticas a los derechos humanos deberían aplicarse con el mismo criterio a todos los aliados.",
+   "centro": "Las denuncias de violaciones de derechos humanos en Cuba y Nicaragua están documentadas, pero expulsar diplomáticos con plazos de horas tiene costes prácticos. Habrá que ver si la decisión responde a una estrategia o a un choque puntual.",
+   "derecha": "Es coherente no mantener relaciones normales con regímenes que persiguen a opositores. Colombia se alinea con las democracias y deja de legitimar a dos dictaduras."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es y ABC, 15-12-2026: anuncio de la ruptura de relaciones por el presidente colombiano.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Casa de Nariño Bogotá",
+  "aviso": null
+ },
+ "0cc448520e": {
+  "titular": "La Guardia Civil detiene a cuatro personas en Valencia por presunta financiación de Hamás",
+  "entradilla": "La Guardia Civil detuvo este martes a cuatro personas en Valencia y Paterna en una operación contra la presunta financiación del grupo terrorista Hamás a través de organizaciones solidarias.",
+  "que_ha_pasado": [
+   "La operación la dirige la brigada de Información de la Guardia Civil de Valencia, con registros en viviendas y locales.",
+   "Entre los lugares registrados está la sede de la Fundación Comité de Apoyo al Pueblo Palestino, según La Razón y Libertad Digital.",
+   "Los investigadores sospechan que se usaba un entramado de organizaciones solidarias para hacer llegar fondos a Hamás, según Diario de Sevilla.",
+   "Los detenidos no han sido juzgados y rige la presunción de inocencia."
+  ],
+  "por_que_importa": "Afecta a la lucha contra la financiación del terrorismo y al control de las organizaciones que recaudan fondos para Palestina.",
   "categoria": "justicia",
   "etiquetas": [
-   "josé luis moreno",
-   "caso titella",
-   "audiencia nacional",
-   "fiscalía",
-   "fraude fiscal"
+   "hamás",
+   "guardia civil",
+   "valencia",
+   "financiación del terrorismo",
+   "palestina"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Causa penal relevante pero con efectos limitados a los implicados y perjudicados.",
-  "ambito": "nacional",
-  "busqueda_imagen": "Audiencia Nacional Madrid"
- },
- "13b5e1083f": {
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Informaciones de La Vanguardia y El País del 15-12-2026 sobre la prueba pericial.",
-    "url": null
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": "Jonathan Andic está investigado, no acusado ni condenado.",
-  "titular": "Los Mossos reconstruyen en Montserrat la caída mortal de Isak Andic, fundador de Mango",
-  "entradilla": "Policías, forenses y bomberos hicieron este martes, por orden judicial y a petición de la Fiscalía, una prueba pericial con drones en el camino de Collbató donde murió Andic en diciembre de 2024.",
-  "que_ha_pasado": [
-   "Isak Andic murió el 14 de diciembre de 2024 al caer en un camino de Collbató (Barcelona), en Montserrat.",
-   "La prueba, con la Unidad Científica, la Unidad de Montaña y drones, busca determinar si fue un resbalón, un tropiezo o un empujón.",
-   "Asistieron expertos de la defensa de su hijo Jonathan Andic, investigado, que no acudió.",
-   "El mismo día declaraban en los juzgados de Martorell el abogado Miquel Roca y el hermano del empresario, según El Mundo."
-  ],
-  "por_que_importa": "Es una diligencia clave para decidir si la causa contra el hijo del empresario sigue adelante.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "isak andic",
-   "mango",
-   "mossos d'esquadra",
-   "montserrat",
-   "jonathan andic"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Caso mediático con efectos limitados a los implicados.",
+  "impacto": 5,
+  "impacto_motivo": "Operación antiterrorista con posibles efectos sobre organizaciones de ámbito nacional.",
   "ambito": "autonomico",
-  "busqueda_imagen": "Montserrat montaña"
+  "visiones": {
+   "izquierda": "Hay que perseguir cualquier financiación del terrorismo, pero sin criminalizar la ayuda humanitaria a la población palestina ni a las organizaciones que la prestan legalmente.",
+   "centro": "Se trata de una investigación abierta: hay que esperar a que la justicia concrete qué fondos y qué destino se atribuyen a cada detenido antes de sacar conclusiones sobre las organizaciones.",
+   "derecha": "La operación demuestra que existen redes en España que usan la solidaridad como tapadera para financiar el terrorismo. Las fundaciones que recaudan para Palestina deben estar sometidas a un control más estricto."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia y La Razón, 15-12-2026: detenciones y registros en Valencia y Paterna.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Guardia Civil vehículo",
+  "aviso": "La información procede de fuentes de la investigación citadas por la prensa; todavía no hay comunicado judicial."
  },
- "857d15e9e7": {
+ "d5cf907e59": {
+  "titular": "El CE Europa elimina al Málaga de la Copa del Rey con un gol de Khalid (1-0)",
+  "entradilla": "El CE Europa ganó 1-0 al Málaga CF en la Copa del Rey con un gol de Khalid y pasa de ronda en el tiempo reglamentario.",
+  "que_ha_pasado": [
+   "El único gol del partido lo marcó Khalid.",
+   "El Europa resolvió la eliminatoria sin prórroga."
+  ],
+  "por_que_importa": "El Europa sigue adelante en la Copa del Rey y el Málaga queda eliminado.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "copa del rey",
+   "ce europa",
+   "málaga cf",
+   "fútbol"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
+  "ambito": "nacional",
   "visiones": null,
   "posturas": [],
-  "pruebas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS, 15-12-2026: resumen del CE Europa 1-0 Málaga CF.",
+    "url": null
+   }
+  ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": null,
-  "titular": "'La bola negra' logra 20 nominaciones a los Goya e iguala el récord de 'El buen patrón'",
-  "entradilla": "La película de Javier Calvo y Javier Ambrossi encabeza las candidaturas de la 41.ª edición, por delante de 'El ser querido', de Rodrigo Sorogoyen (14), y 'Amarga Navidad', de Pedro Almodóvar (9).",
+  "busqueda_imagen": "Nou Sardenya estadi",
+  "aviso": "Información de una sola fuente."
+ },
+ "a26f503e92": {
+  "titular": "El Betis gana al Zamora en la Copa del Rey con goles de Fidalgo, Ruibal y Losada",
+  "entradilla": "El Real Betis, con un once de suplentes, se impuso al Zamora en la Copa del Rey con goles de Fidalgo, Ruibal y Losada.",
   "que_ha_pasado": [
-   "'La bola negra' suma 20 nominaciones de las 21 a las que optaba, según ABC.",
-   "Iguala el récord que tenía en solitario 'El buen patrón' desde 2022.",
-   "'Amarga Navidad', de Almodóvar, no opta a mejor película, según El Debate.",
-   "La gala se celebrará el 6 de febrero en el Navarra Arena de Pamplona."
+   "Pellegrini alineó a jugadores menos habituales.",
+   "Fidalgo, Ruibal y Losada marcaron los goles del Betis."
   ],
-  "por_que_importa": "Los Goya marcan el reconocimiento anual del cine español y suelen influir en la taquilla y la distribución de las películas.",
-  "categoria": "cultura",
+  "por_que_importa": "El Betis sigue adelante en la Copa del Rey.",
+  "categoria": "deportes",
   "etiquetas": [
-   "premios goya",
-   "la bola negra",
-   "los javis",
-   "cine español",
-   "rodrigo sorogoyen"
+   "copa del rey",
+   "real betis",
+   "zamora cf",
+   "fútbol"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia cultural sin efectos prácticos para la mayoría.",
+  "impacto": 1,
+  "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
   "ambito": "nacional",
-  "busqueda_imagen": "Premios Goya estatuilla"
- },
- "fae9ca39bb": {
-  "visiones": {
-   "izquierda": "Que la mayor parte vaya a fines sociales es positivo, pero el destino de grandes fortunas no debería depender de la voluntad de una persona, sino de un sistema fiscal justo.",
-   "centro": "Es un ejemplo de filantropía a gran escala; el debate de fondo es qué papel deben tener los impuestos de sucesiones frente a la donación voluntaria.",
-   "derecha": "Demuestra que la riqueza generada libremente puede revertir en la sociedad sin necesidad de más impuestos."
-  },
+  "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Informaciones de El País y La Vanguardia del 15-12-2026 sobre el testamento.",
+    "descripcion": "AS, 15-12-2026: crónica del Zamora-Betis.",
     "url": null
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "aviso": "La cifra total de la herencia procede de un solo medio.",
-  "titular": "Warren Buffett deja el 99 % de su fortuna a la filantropía y 20 millones de dólares a cada hijo",
-  "entradilla": "El testamento del inversor, fallecido a principios de diciembre a los 96 años, reparte millones entre su familia y empleados de Berkshire Hathaway y destina casi todo su patrimonio a causas benéficas.",
-  "que_ha_pasado": [
-   "Su esposa recibirá 100 millones de dólares y cada uno de sus tres hijos, 20 millones.",
-   "Ejecutivos de Berkshire, trabajadores de la sede de Omaha y su asistente personal también reciben parte.",
-   "El 99 % del patrimonio irá a filantropía.",
-   "El Debate cifra la herencia en más de 150.000 millones de dólares."
-  ],
-  "por_que_importa": "Es uno de los mayores traspasos de riqueza a fines benéficos de la historia y reabre el debate sobre herencias y grandes fortunas.",
-  "categoria": "economia",
-  "etiquetas": [
-   "warren buffett",
-   "berkshire hathaway",
-   "herencia",
-   "filantropía",
-   "estados unidos"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia internacional sin efectos directos en España.",
-  "ambito": "internacional",
-  "busqueda_imagen": "Omaha Nebraska"
- },
- "5b219e4d4c": {
-  "visiones": {
-   "izquierda": "Quien dirige la policía que sanciona a los conductores debe dar ejemplo; la destitución es la respuesta coherente.",
-   "centro": "El test indiciario debe confirmarse con un análisis. Si se confirma, es difícil justificar que siga al frente del cuerpo.",
-   "derecha": "Hay que esperar a la prueba de contraste antes de decidir, pero si se confirma el consumo el Ayuntamiento debe actuar sin contemplaciones."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Informaciones de El País y elDiario.es del 15-12-2026.",
-    "url": null
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "aviso": "El test indiciario debe confirmarse con un análisis de contraste.",
-  "titular": "El jefe de la Policía Local de Badajoz da positivo en drogas tras chocar con un coche oficial",
-  "entradilla": "El superintendente Rubén Muñoz perdió el control de un vehículo camuflado del cuerpo y chocó contra un árbol. Dio positivo en el test indiciario de drogas y negativo en alcohol.",
-  "que_ha_pasado": [
-   "El accidente ocurrió en la avenida Príncipe de Asturias de Badajoz; no hubo heridos.",
-   "El test indiciario de estupefacientes fue positivo; el de alcohol, negativo.",
-   "Ese mismo día había recibido un reconocimiento por el 180 aniversario del cuerpo, según El País.",
-   "Izquierda Unida ha pedido su destitución inmediata."
-  ],
-  "por_que_importa": "Afecta a la credibilidad del responsable de la seguridad vial de una ciudad y abre la cuestión de su continuidad en el cargo.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "badajoz",
-   "policía local",
-   "rubén muñoz",
-   "seguridad vial"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta a una institución de una sola ciudad.",
-  "ambito": "local",
-  "busqueda_imagen": "Badajoz ciudad"
+  "busqueda_imagen": "Estadio Ruta de la Plata Zamora",
+  "aviso": "Información de una sola fuente; el marcador exacto no figura en el material recibido."
  }
 }
