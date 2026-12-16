@@ -1,841 +1,790 @@
 {
- "2c4d4d64f5": {
-  "titular": "La Fiscalía Europea pide al Parlamento Europeo levantar la inmunidad de Jorge Buxadé (Vox) para investigarle",
-  "entradilla": "La Fiscalía Europea (EPPO) ha solicitado retirar la inmunidad al jefe de la delegación de Vox en la Eurocámara para investigar presuntas irregularidades en contrataciones de asistentes. Lo anunció este miércoles Roberta Metsola en el pleno de Estrasburgo.",
+ "cd934ab0b4": {
+  "titular": "Detenido Nacho Vidal en Enguera (Valencia) por una presunta agresión sexual denunciada en Gavà",
+  "entradilla": "El actor y empresario Nacho Vidal, de 52 años, fue detenido este miércoles en su casa de Enguera por una supuesta agresión sexual denunciada ante los Mossos d'Esquadra en Gavà (Barcelona).",
   "que_ha_pasado": [
-   "La EPPO investiga presuntas irregularidades relacionadas con fraude en contratación pública y malversación de fondos, según su confirmación recogida por elDiario.es.",
-   "La mayoría de medios hablan de dos contrataciones de asistentes; fuentes de Vox citadas por La Razón hablan de tres personas a media jornada.",
-   "La comisión de asuntos jurídicos del Parlamento Europeo examinará la petición antes de que vote el pleno.",
-   "La Fiscalía pide también levantar la inmunidad a tres eurodiputados de Alternativa para Alemania (AfD).",
-   "Vox defiende que los contratos son legales y atribuye la solicitud a una persecución del Gobierno de Sánchez."
+   "La denuncia se presentó en la comisaría de los Mossos d'Esquadra de Gavà; la Guardia Civil lo localizó y arrestó en su vivienda de Enguera.",
+   "Según ABC y El Español, pasará a disposición judicial el viernes en los juzgados de Gavà.",
+   "En abril fue condenado por tráfico de drogas, sin entrar en prisión a condición de no delinquir en cuatro años, según El País.",
+   "Tiene pendiente otro juicio por homicidio imprudente, en el que se le piden cuatro años de prisión; El Español sitúa ese juicio en 2027."
   ],
-  "por_que_importa": "Si la Eurocámara accede, Buxadé podrá ser investigado como cualquier ciudadano. Es una prueba de cómo se controla el uso de fondos europeos por parte de los eurodiputados.",
-  "categoria": "justicia",
+  "por_que_importa": "Es una detención, no una condena: un juez decidirá el viernes su situación. La nueva causa podría pesar sobre la condena suspendida de abril.",
+  "categoria": "sucesos",
   "etiquetas": [
-   "jorge buxadé",
-   "vox",
-   "fiscalía europea",
-   "parlamento europeo",
-   "inmunidad parlamentaria"
+   "nacho vidal",
+   "agresión sexual",
+   "guardia civil",
+   "mossos d'esquadra",
+   "gavà"
   ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta al líder de un partido nacional en Europa y al control de fondos públicos europeos, aunque aún es una petición, no una imputación.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Los cargos públicos deben responder ante la justicia como cualquier ciudadano, y la inmunidad no puede servir de escudo frente a una investigación por uso de fondos públicos. Que lo pida un órgano europeo independiente refuerza la seriedad del caso.",
-   "centro": "Levantar la inmunidad no es una condena: solo permite investigar. Lo relevante será qué contratos se examinan y si hay indicios sólidos; la presunción de inocencia debe respetarse igual que la exigencia de transparencia.",
-   "derecha": "Una petición de investigación no prueba nada y Vox sostiene que los contratos son legales. Conviene vigilar que estos procedimientos se apliquen con el mismo rigor a eurodiputados de todos los grupos y no se usen políticamente."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Defendería que se respete la presunción de inocencia y que el Parlamento Europeo siga su procedimiento habitual sin prejuzgar."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Apoyaría que se levante la inmunidad para que la investigación avance y exigiría explicaciones a Vox."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Sostendría que las contrataciones son legales y que la petición responde a una persecución política."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Pediría que se levante la inmunidad y reclamaría transparencia en el uso de fondos europeos."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Exigiría que se investigue y lo enmarcaría en la crítica al uso de recursos públicos por parte de la extrema derecha."
-   }
-  ],
+  "impacto": 2,
+  "impacto_motivo": "Caso individual con relevancia mediática, sin efectos sobre la población general.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: confirmación de la Fiscalía Europea sobre los motivos de la solicitud",
-    "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html"
+    "descripcion": "El País: detención y antecedentes judiciales",
+    "url": "https://elpais.com/sociedad/2026-12-16/detenido-el-actor-porno-nacho-vidal-por-una-agresion-sexual.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Confidencial: anuncio de Metsola y paso a la comisión jurídica",
-    "url": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/"
+    "descripcion": "ABC: puesta a disposición judicial en Gavà",
+    "url": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: versión de Vox sobre las contrataciones",
-    "url": "https://www.larazon.es/espana/fiscalia-europea-pide-levantar-inmunidad-jorge-buxade_202612166b225a7c5f2d1a5f71421da7.html"
+    "descripcion": "La Vanguardia: juicio pendiente por homicidio imprudente",
+    "url": "https://www.lavanguardia.com/vida/20261216/11710224/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual.html"
    }
   ],
   "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Investigación de la Fiscalía Europea a Jorge Buxadé (Vox) por contrataciones de asistentes",
-   "motivo": "Seguir si la Eurocámara levanta la inmunidad y cómo evoluciona la investigación por presunto fraude y malversación."
-  },
-  "busqueda_imagen": "Parlamento Europeo Estrasburgo hemiciclo",
-  "aviso": "Los medios difieren en el número de contrataciones investigadas (dos según la mayoría, tres según fuentes de Vox)."
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Guardia Civil vehículo patrulla",
+  "aviso": "Se trata de una denuncia en fase inicial; rige la presunción de inocencia."
  },
- "ca4534d72c": {
-  "titular": "La compraventa de viviendas cae un 22,4 % en octubre, su mayor descenso desde septiembre de 2023",
-  "entradilla": "En octubre se firmaron 52.172 compraventas de viviendas, un 22,4 % menos que un año antes, según los datos del INE publicados este miércoles.",
+ "3afbffb281": {
+  "titular": "Rovi nombra consejera independiente a Soraya Sáenz de Santamaría para cubrir la vacante de Fátima Báñez",
+  "entradilla": "El consejo de la farmacéutica Rovi ha designado por cooptación a la exvicepresidenta del Gobierno como consejera externa independiente, según comunicó a la CNMV este miércoles.",
   "que_ha_pasado": [
-   "Es la mayor caída interanual desde septiembre de 2023.",
-   "Entre enero y octubre las operaciones acumulan un descenso del 5,7 % respecto al mismo periodo de 2025, un año de récord.",
-   "Es el segundo mes consecutivo de caída, según El Correo.",
-   "Los medios apuntan como causas los precios altos, la escasa oferta, la subida de tipos, la falta de solvencia de los compradores y la incertidumbre electoral."
+   "El nombramiento se hizo a propuesta de la Comisión de Nombramientos y Retribuciones y se comunicó a la Comisión Nacional del Mercado de Valores.",
+   "Ocupa la plaza de la exministra de Trabajo Fátima Báñez, fallecida en el accidente ferroviario de Urda (Toledo).",
+   "Formará parte también de las comisiones de Auditoría y de Nombramientos y Retribuciones, según La Razón.",
+   "Sáenz de Santamaría, abogada del Estado y vicepresidenta en los Gobiernos de Mariano Rajoy, está vinculada desde 2019 a Cuatrecasas y es consejera de Moeve."
   ],
-  "por_que_importa": "Afecta a quien quiere comprar o vender casa y a un sector clave para el empleo. Un mercado con menos operaciones pero precios altos indica que el acceso a la vivienda sigue siendo difícil.",
+  "por_que_importa": "Afecta al gobierno corporativo de una cotizada española y reabre el debate sobre el paso de excargos públicos a consejos de empresas privadas.",
   "categoria": "economia",
   "etiquetas": [
-   "vivienda",
-   "ine",
-   "compraventa",
-   "mercado inmobiliario"
+   "rovi",
+   "soraya sáenz de santamaría",
+   "fátima báñez",
+   "cnmv",
+   "consejos de administración"
   ],
-  "impacto": 6,
-  "impacto_motivo": "La vivienda afecta a un colectivo amplio y el dato marca un cambio de tendencia en todo el país.",
+  "impacto": 2,
+  "impacto_motivo": "Nombramiento en una empresa privada; interés informativo por el perfil político de la consejera.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "La caída muestra que los precios han expulsado a buena parte de los compradores. Hace falta más vivienda pública y en alquiler asequible, no esperar a que el mercado se corrija solo.",
-   "centro": "Un mes no hace tendencia, pero el acumulado anual ya es negativo. Habrá que ver si la causa principal es la falta de oferta, el crédito más caro o la pausa electoral, porque cada una pide una respuesta distinta.",
-   "derecha": "Sin oferta suficiente los precios no bajan y las compraventas se frenan. La solución pasa por liberar suelo, agilizar licencias y dar seguridad jurídica a propietarios y promotores."
+   "izquierda": "Es otro ejemplo de puertas giratorias: exdirigentes que pasan a consejos de grandes empresas, en este caso de un sector regulado como el farmacéutico. Pide reglas de incompatibilidad más largas y estrictas.",
+   "centro": "El nombramiento es legal y sigue el procedimiento de la CNMV, y la candidata tiene perfil jurídico. La cuestión de fondo es si los plazos de incompatibilidad actuales son suficientes, y afecta por igual a excargos de todos los partidos.",
+   "derecha": "Una exdirigente con experiencia como abogada del Estado aporta valor a una empresa española, y tiene derecho a desarrollar su carrera profesional. Criticarlo solo por su pasado político sería un doble rasero, pues exministros de otros partidos han hecho lo mismo."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Lo atribuiría a la falta de oferta y defendería construir más vivienda, liberar suelo y bajar impuestos a la primera vivienda."
+    "postura": "sin posición clara",
+    "argumento": "Lo trataría como una decisión privada de una empresa sobre una profesional con trayectoria propia."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Lo vincularía a los precios altos y defendería ampliar el parque público y regular los alquileres."
+    "postura": "sin posición clara",
+    "argumento": "No es previsible una posición oficial; el debate de las puertas giratorias también afecta a exministros socialistas."
    },
    {
     "partido": "vox",
     "postura": "con matices",
-    "argumento": "Culparía a la falta de suelo y a la inseguridad jurídica, y pediría bajar impuestos a la compra."
+    "argumento": "Podría usarlo para criticar la cercanía entre los dirigentes del bipartidismo y los consejos de grandes empresas."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Lo usaría para defender la intervención del mercado y limitar la compra especulativa."
+    "postura": "en contra",
+    "argumento": "Lo citaría como ejemplo de puertas giratorias y pediría endurecer las incompatibilidades de los excargos."
    },
    {
     "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Pediría limitar precios y frenar la compra de viviendas por fondos de inversión."
+    "postura": "en contra",
+    "argumento": "Lo presentaría como prueba de la relación entre la élite política y las grandes empresas."
    }
   ],
   "pruebas": [
    {
-    "tipo": "datos",
-    "descripcion": "INE, estadística de Transmisiones de Derechos de la Propiedad, octubre de 2026",
+    "tipo": "oficial",
+    "descripcion": "Comunicación de Rovi a la CNMV sobre el nombramiento (registro de información de la CNMV)",
     "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: resumen de los datos del INE",
-    "url": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html"
+    "descripcion": "Europa Press: detalle del nombramiento por cooptación",
+    "url": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: datos del INE y factores del mercado",
-    "url": "https://www.abc.es/economia/compraventa-viviendas-hunde-224-octubre-mayor-caida-20261216101228-nt.html"
+    "descripcion": "Cinco Días: trayectoria de la nueva consejera",
+    "url": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "edificio viviendas España",
+  "busqueda_imagen": "Rovi laboratorio farmacéutico",
   "aviso": null
  },
- "aece137e9e": {
-  "titular": "Las víctimas del brote de listeriosis de Magrudis pactan 5 millones en indemnizaciones y evitan el juicio",
-  "entradilla": "Los 259 afectados por la carne mechada contaminada de Magrudis en 2019 alcanzaron este miércoles un acuerdo de 5 millones de euros ante la Audiencia Provincial de Sevilla.",
+ "c866949132": {
+  "titular": "Un proyectil israelí mata a cascos azules en una base de la ONU en Siria; Israel lo atribuye a un error",
+  "entradilla": "Un ataque del ejército israelí contra una instalación de Naciones Unidas en el sur de Siria causó este miércoles la muerte de varios cascos azules. Israel reconoce el impacto y habla de un error.",
   "que_ha_pasado": [
-   "El brote de 2019, el mayor de listeriosis registrado en España, causó cuatro muertes.",
-   "2,5 millones serán para los dos gemelos nacidos con graves secuelas tras intoxicarse su madre en el embarazo; los otros 2,5 millones se repartirán entre 257 perjudicados.",
-   "El pacto, en la Sección Séptima de la Audiencia Provincial, evita un juicio previsto de más de 40 sesiones.",
-   "Los afectados habían culpado antes al Ayuntamiento de Sevilla de dificultar un acuerdo, según elDiario.es."
+   "La mayoría de medios cifra los muertos en cuatro; El País habla de dos y El Debate de tres.",
+   "Según elDiario.es, el secretario general de la ONU confirmó que dos de los fallecidos son nepalíes; ABC indica que los cuatro lo eran. Hay entre diez y quince heridos según el medio.",
+   "Las víctimas pertenecían a la Fuerza de Observación de la ONU desplegada en los Altos del Golán, según elDiario.es.",
+   "El ejército israelí admite que un proyectil de artillería impactó «por error» en la instalación y anuncia una investigación.",
+   "Desde la caída de Bashar al Asad en diciembre de 2024, Israel mantiene una zona de seguridad de facto en el sur de Siria, recuerda La Vanguardia."
   ],
-  "por_que_importa": "Cierra siete años de espera para las víctimas y sus familias. El caso es una referencia sobre la responsabilidad de empresas y controles sanitarios en la seguridad alimentaria.",
-  "categoria": "justicia",
+  "por_que_importa": "Afecta a la seguridad de las misiones de paz de la ONU, en las que participan militares de muchos países, y a la tensión en la frontera entre Israel y Siria.",
+  "categoria": "internacional",
   "etiquetas": [
-   "magrudis",
-   "listeriosis",
-   "sevilla",
-   "seguridad alimentaria",
-   "indemnizaciones"
+   "israel",
+   "siria",
+   "onu",
+   "cascos azules",
+   "altos del golán"
   ],
   "impacto": 4,
-  "impacto_motivo": "Afecta directamente a 259 personas y sus familias en Andalucía; tiene valor de precedente.",
-  "ambito": "autonomico",
+  "impacto_motivo": "Suceso grave con efectos diplomáticos, sin impacto directo en la vida de los ciudadanos españoles.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "Las víctimas han tenido que esperar siete años para cobrar. Los controles públicos de seguridad alimentaria deben reforzarse para que algo así no vuelva a pasar.",
-   "centro": "El acuerdo da certidumbre a las víctimas y ahorra un juicio largo, aunque deja sin una sentencia que fije responsabilidades. Queda pendiente revisar qué falló en los controles.",
-   "derecha": "Un acuerdo rápido protege a las víctimas mejor que un macrojuicio. La responsabilidad principal es de la empresa, y las administraciones deben responder solo por lo que les corresponde."
+   "izquierda": "Atacar una base de la ONU, sea por error o no, muestra los riesgos de las operaciones militares israelíes fuera de su territorio. Exige una investigación independiente y no solo la del propio ejército.",
+   "centro": "Israel ha reconocido el impacto y abierto una investigación, lo que debe cumplirse con transparencia. Faltan datos básicos, empezando por el número de víctimas, y conviene esperar a la versión de la ONU.",
+   "derecha": "Israel ha admitido el error y ha anunciado una investigación, algo que no hacen otros actores de la región. Su presencia en el sur de Siria responde a un vacío de seguridad tras la caída de Asad."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Lamentaría las muertes y pediría una investigación, reconociendo a la vez el derecho de Israel a su seguridad."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Condenaría el ataque y reclamaría una investigación completa y la protección de las misiones de la ONU."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Lamentaría las víctimas, pero destacaría que Israel ha reconocido el error y defendería su derecho a protegerse."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Condenaría el ataque y pediría medidas de presión de la Unión Europea sobre Israel."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Condenaría el ataque y reclamaría sanciones y la suspensión de relaciones con Israel."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: confirmación del secretario general de la ONU sobre las víctimas",
+    "url": "https://www.eldiario.es/internacional/israel-mata-cascos-azules-onu-durante-operaciones-zona-ocupa-siria_1_13741554.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: reconocimiento del error por el ejército israelí",
+    "url": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: versión de los portavoces militares israelíes",
+    "url": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "UNDOF Golan Heights",
+  "aviso": "Los medios dan cifras distintas de muertos (dos, tres o cuatro) y de heridos."
+ },
+ "2687301eac": {
+  "titular": "Aena sufre un acceso no autorizado y una filtración de documentos; los aeropuertos no se ven afectados",
+  "entradilla": "El gestor aeroportuario Aena informó este miércoles de que un agente externo accedió sin autorización a sus sistemas y filtró información de varios repositorios documentales.",
+  "que_ha_pasado": [
+   "Aena detectó el incidente el 14 de diciembre, según Diario de Sevilla, y lo comunicó en un comunicado este miércoles.",
+   "La compañía asegura que no ha afectado a la operativa de los aeropuertos de su red en España.",
+   "Aún no se ha determinado el volumen de datos comprometidos ni qué colectivos están afectados.",
+   "Ha informado a la Policía Nacional y a la Agencia Española de Protección de Datos, y dice haber adoptado medidas técnicas y organizativas para contener el incidente."
+  ],
+  "por_que_importa": "Aena gestiona infraestructuras críticas; si la filtración incluye datos personales, los afectados deberán ser informados y podrían estar expuestos a fraudes.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "aena",
+   "ciberataque",
+   "filtración de datos",
+   "aeropuertos",
+   "protección de datos"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a una infraestructura clave del Estado; el alcance real aún se desconoce.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Las empresas que gestionan servicios esenciales deben invertir más en ciberseguridad y rendir cuentas con rapidez. Los afectados tienen derecho a saber cuanto antes qué datos se han filtrado.",
+   "centro": "Aena ha comunicado el incidente y avisado a las autoridades, como exige la ley. Lo importante ahora es conocer el alcance y si hubo datos personales; sin esa información es pronto para juzgar su gestión.",
+   "derecha": "La sucesión de ciberataques a infraestructuras críticas exige reforzar la seguridad nacional y la cooperación con el sector privado. Hay que evitar el alarmismo mientras no se conozca el alcance."
   },
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: acuerdo en la Audiencia Provincial de Sevilla",
-    "url": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html"
+    "tipo": "oficial",
+    "descripcion": "Comunicado de Aena sobre el acceso no autorizado (16-12-2026)",
+    "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: reparto de las indemnizaciones",
-    "url": "https://elpais.com/sociedad/2026-12-16/las-victimas-del-mayor-brote-de-listeriosis-de-europa-cierran-un-acuerdo-de-cinco-millones-en-indemnizaciones.html"
+    "descripcion": "El Español: aviso a la Policía Nacional y a la AEPD",
+    "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: ausencia de efectos en la operativa aeroportuaria",
+    "url": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Audiencia Provincial Sevilla",
-  "aviso": null
+  "busqueda_imagen": "Aeropuerto Madrid-Barajas terminal",
+  "aviso": "Aena no ha precisado qué datos se han filtrado ni a cuántas personas afecta."
  },
- "4401a55dfa": {
-  "titular": "Largas colas en el Palau de la Generalitat para despedir a Pasqual Maragall",
-  "entradilla": "La capilla ardiente del expresidente de la Generalitat y exalcalde de Barcelona abrió este miércoles a las 9.12 en el Saló Sant Jordi y estará abierta hasta las 21.00.",
+ "ba1ca43f9e": {
+  "titular": "Centenares de personas despiden a Pasqual Maragall en la capilla ardiente del Palau de la Generalitat",
+  "entradilla": "Vecinos de Barcelona y de toda Cataluña hicieron este miércoles largas colas ante el Palau de la Generalitat para despedir al expresidente catalán y exalcalde de Barcelona.",
   "que_ha_pasado": [
-   "Maragall murió el domingo a los 85 años; fue el 127.º presidente de la Generalitat.",
-   "Cientos de personas esperaban antes de las 9.00 para entrar por la plaza Sant Jaume.",
-   "El martes el féretro fue recibido con honores en el Parlament, presidido por Josep Rull.",
-   "Se espera la asistencia de representantes institucionales y personalidades de la sociedad catalana."
+   "La capilla ardiente se instaló en el Palau de la Generalitat; antes de abrir al público la cola casi rodeaba el edificio, según elDiario.es.",
+   "El presidente del Gobierno en funciones, Pedro Sánchez, la visitó antes de viajar a Bruselas.",
+   "Asistieron también la presidenta del Congreso, Francina Armengol, y la infanta Cristina, según El Mundo.",
+   "Acudieron el arzobispo emérito de Barcelona, Joan Josep Omella, y el arzobispo electo, Octavi Vilà, según La Razón."
   ],
-  "por_que_importa": "Es la despedida institucional a una de las figuras políticas más relevantes de Cataluña en la democracia.",
+  "por_que_importa": "Maragall fue una figura central de la política catalana y municipal; su despedida reúne a representantes de distintas instituciones.",
   "categoria": "politica",
   "etiquetas": [
    "pasqual maragall",
-   "generalitat",
    "barcelona",
-   "cataluña"
+   "generalitat de catalunya",
+   "capilla ardiente"
   ],
   "impacto": 3,
-  "impacto_motivo": "Acto institucional y simbólico sin efectos prácticos más allá de Cataluña.",
+  "impacto_motivo": "Acto de duelo con relevancia institucional en Cataluña, sin efectos prácticos.",
   "ambito": "autonomico",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: apertura de la capilla ardiente",
-    "url": "https://www.europapress.es/catalunya/noticia-abre-capilla-ardiente-pasqual-maragall-palau-generalitat-20261216091939.html"
+    "descripcion": "elDiario.es: crónica de la despedida ciudadana",
+    "url": "https://www.eldiario.es/catalunya/barceloneses-despiden-pasqual-maragall-hoy-nadie-le-llega-suela-zapatos_1_13740158.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: autoridades asistentes",
+    "url": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Palau de la Generalitat",
+  "busqueda_imagen": "Palau de la Generalitat Barcelona",
   "aviso": null
  },
- "0bd981c6de": {
-  "titular": "Rajoy dice que respeta la sentencia del caso Kitchen y recuerda que aún puede recurrirse",
-  "entradilla": "El expresidente Mariano Rajoy afirmó este miércoles que respeta «las decisiones de los tribunales», le parezcan «bien o mal», un día después de la sentencia de la operación Kitchen que condena al exministro Jorge Fernández Díaz.",
+ "42257601fb": {
+  "titular": "Ada Colau será la portavoz del Frente Amplio en el Congreso y anuncia una oposición sin tregua a Feijóo",
+  "entradilla": "El Grupo Plurinacional Frente Amplio acordó este miércoles, en su primera reunión, que Ada Colau sea su portavoz en el Congreso en la nueva legislatura.",
   "que_ha_pasado": [
-   "Rajoy subrayó que «el procedimiento penal no ha terminado» y que las «responsabilidades políticas» se «sustanciaron hace unos cuantos años».",
-   "No respondió a si mantiene que desconocía la operación, según elDiario.es.",
-   "El PP sostiene que en diez años de instrucción y 486 páginas de sentencia no hay indicios contra Rajoy.",
-   "El PSOE exige a Alberto Núñez Feijóo que pida perdón por la sentencia.",
-   "Rajoy habló en un acto en Ceuta junto a su presidente, Juan Vivas."
+   "En la reunión participaron diputados electos y representantes de comunes, Más Madrid, Izquierda Unida, Movimiento Sumar, Ara Més, Chunta Aragonesista y Verdes Equo.",
+   "Colau prometió no dar «ni un minuto de tregua» al futuro Gobierno de Feijóo y lo vinculó con la sentencia de la operación Kitchen.",
+   "Calificó al PSOE de «descabezado» y anunció que buscará «alianzas fraternas» con otras fuerzas progresistas, con o sin representación.",
+   "El papel de Emilio Delgado, cabeza de lista por Madrid el 29-N, sigue sin definirse, según 20minutos."
   ],
-  "por_que_importa": "La sentencia afecta a la cúpula de Interior de un Gobierno y al uso de recursos policiales con fines partidistas, algo clave para la confianza en las instituciones.",
-  "categoria": "justicia",
+  "por_que_importa": "Define quién liderará una parte de la oposición de izquierdas en el Congreso frente al próximo Gobierno.",
+  "categoria": "politica",
   "etiquetas": [
-   "caso kitchen",
-   "mariano rajoy",
-   "jorge fernández díaz",
-   "pp",
-   "ministerio del interior"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a la credibilidad del Ministerio del Interior y del partido que ganó las últimas elecciones.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "La sentencia confirma que la cúpula de Interior usó medios del Estado para proteger al partido en el Gobierno. Rajoy y el PP deberían asumir responsabilidades políticas y pedir perdón.",
-   "centro": "Hay una condena en primera instancia contra un exministro y ninguna contra Rajoy. Es razonable exigir explicaciones políticas y, a la vez, esperar a los recursos antes de dar el caso por cerrado.",
-   "derecha": "Tras diez años de instrucción la sentencia no implica a Rajoy, lo que desmiente años de acusaciones. Quien haya cometido delitos debe pagar, pero no se puede extender la culpa a todo un partido."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Respetaría la sentencia, destacaría que no implica a Rajoy y recordaría que cabe recurso."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Exigiría a Feijóo que pida perdón y asuma responsabilidades políticas por la operación."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Criticaría el uso partidista de Interior y lo usaría para cuestionar a PP y PSOE por igual."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Lo presentaría como prueba de la 'policía patriótica' y pediría reformas en el control de Interior."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Reclamaría responsabilidades a la cúpula del PP de entonces y la depuración de las cloacas del Estado."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: declaraciones de Rajoy tras la condena a Fernández Díaz",
-    "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: posición del PP sobre la sentencia",
-    "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: declaraciones de Rajoy y preguntas sin responder",
-    "url": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Caso Kitchen: operación parapolicial de la cúpula de Interior",
-   "motivo": "Hay sentencia condenatoria contra el exministro Fernández Díaz y caben recursos; conviene seguir su evolución."
-  },
-  "busqueda_imagen": "Audiencia Nacional Madrid",
-  "aviso": "El material recibido no detalla las penas de la sentencia ni la lista completa de condenados."
- },
- "64ddb37d66": {
-  "titular": "Inditex supera a LVMH en valor bursátil por primera vez desde abril de 2017",
-  "entradilla": "El grupo dueño de Zara superó este miércoles en capitalización a LVMH, propietario de Louis Vuitton, y se convierte en la empresa de moda más valiosa en Bolsa.",
-  "que_ha_pasado": [
-   "Inditex supera los 180.000 millones de euros de capitalización frente a unos 179.000 millones de LVMH, según La Razón.",
-   "No ocurría desde abril de 2017.",
-   "En 2026 las acciones de LVMH caen más de un 40 % y las de Inditex suben un 3 %, según El Mundo.",
-   "Unos medios lo presentan como liderazgo europeo y otros como mundial."
-  ],
-  "por_que_importa": "Refleja la fortaleza de una de las mayores empresas españolas, con miles de empleos y proveedores, frente a la caída del sector del lujo.",
-  "categoria": "economia",
-  "etiquetas": [
-   "inditex",
-   "lvmh",
-   "bolsa",
-   "moda"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Dato bursátil relevante para inversores y la imagen empresarial, sin efectos directos en la mayoría de ciudadanos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: comparación de capitalización y evolución en Bolsa",
-    "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b227d5ffdddff30428b45cd.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: cifras de capitalización",
-    "url": "https://www.larazon.es/economia/inditex-destrona-a-lvmh-en-bolsa-y-se-convierte-en-el-grupo-de-moda-mas-valioso-del-mundo_202612166b227f1c13cce313d612acda.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Inditex sede Arteixo",
-  "aviso": "El adelanto se debe sobre todo a la caída de LVMH; la capitalización varía cada día y la posición puede cambiar."
- },
- "39aaaeabb4": {
-  "titular": "Louzán niega conflicto de intereses por Novanet y anuncia que la RFEF publicará más retribuciones",
-  "entradilla": "El presidente de la Federación Española de Fútbol, Rafael Louzán, defendió este miércoles ante la Junta Directiva y la Asamblea General la legalidad de su gestión en Novanet.",
-  "que_ha_pasado": [
-   "Louzán negó cualquier conflicto de intereses y dijo que «se busca debilitar a la Federación».",
-   "El órgano de cumplimiento normativo de la RFEF considera justificada la remuneración de 140.432 euros anuales que percibía su presidente.",
-   "El informe recomienda publicar los pagos a dirigentes de sociedades participadas, y Louzán anunció que se hará.",
-   "Según AS, hizo también una mención a su antecesor, Luis Rubiales."
-  ],
-  "por_que_importa": "La Federación gestiona dinero público y privado del fútbol español; más transparencia en las retribuciones permite controlar mejor a sus dirigentes.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "rfef",
-   "rafael louzán",
-   "novanet",
-   "transparencia"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta a la gobernanza de una federación deportiva, con interés público limitado.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: conclusiones del informe de cumplimiento normativo",
-    "url": "https://elpais.com/deportes/futbol/2026-12-16/el-informe-de-compliance-encargado-por-louzan-para-la-asamblea-recomienda-mas-transparencia-a-la-federacion-espanola-de-futbol.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Correo: intervención de Louzán ante la Asamblea",
-    "url": "https://www.elcorreo.com/deportes/futbol/louzan-defiende-ante-asamblea-busca-debilitar-federacion-20261216133116-ntrc.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ciudad del Fútbol Las Rozas",
-  "aviso": "El informe lo encargó el propio presidente de la Federación."
- },
- "22d9a1e1e5": {
-  "titular": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno español",
-  "entradilla": "Los Estados miembros acordaron este miércoles prorrogar tres semanas las sanciones a la presidenta interina de Venezuela y a otros 68 dirigentes chavistas.",
-  "que_ha_pasado": [
-   "La prórroga dura hasta el 31 de enero.",
-   "El objetivo es que el futuro Gobierno de España fije su posición sobre las medidas.",
-   "El debate sobre un posible levantamiento de las sanciones se celebrará el 25 de enero, según 20minutos.",
-   "El traspaso de poderes en España aún no se ha completado tras las elecciones del 29 de noviembre."
-  ],
-  "por_que_importa": "España tiene un peso especial en la política de la UE hacia Venezuela, donde viven muchos españoles, y su nuevo Gobierno marcará la posición europea.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "venezuela",
-   "delcy rodríguez",
-   "sanciones",
-   "unión europea"
+   "ada colau",
+   "frente amplio",
+   "congreso de los diputados",
+   "oposición",
+   "feijóo"
   ],
   "impacto": 4,
-  "impacto_motivo": "Afecta a la política exterior y a los españoles vinculados con Venezuela; efecto práctico limitado a corto plazo.",
-  "ambito": "internacional",
+  "impacto_motivo": "Afecta a la organización de la oposición parlamentaria, no a medidas concretas.",
+  "ambito": "nacional",
   "visiones": {
-   "izquierda": "Las sanciones apenas han cambiado al régimen y perjudican a la población; la UE debería apostar por la vía diplomática y una salida negociada.",
-   "centro": "Prorrogar unas semanas es prudente para que el nuevo Gobierno decida con criterio propio. Lo importante es fijar condiciones claras y verificables para mantener o retirar las sanciones.",
-   "derecha": "Levantar sanciones a dirigentes chavistas sin avances democráticos sería premiar al régimen. La UE debe mantener la presión hasta que haya elecciones libres y liberación de presos políticos."
+   "izquierda": "Una oposición firme es necesaria ante un Gobierno de PP y Vox, y la izquierda debe reorganizarse sin esperar a un PSOE en transición. Colau aporta experiencia de gestión y liderazgo reconocido.",
+   "centro": "Nombrar portavoz es un paso normal de cualquier grupo nuevo. Anunciar oposición total antes de conocer las propuestas del Gobierno deja poco margen para acuerdos puntuales que interesen a los ciudadanos.",
+   "derecha": "Prometer «ni un minuto de tregua» antes de que haya Gobierno muestra una oposición de bloqueo. Vincular a Feijóo con hechos juzgados de etapas anteriores busca desgastar más que fiscalizar."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "en contra",
-    "argumento": "Rechazaría levantar las sanciones sin garantías democráticas en Venezuela."
+    "argumento": "Criticaría que se anuncie una oposición frontal antes de conocer el programa de Gobierno."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Defendería el diálogo y una revisión condicionada a avances en derechos y elecciones."
+    "postura": "sin posición clara",
+    "argumento": "Inmerso en su reorganización interna, evitaría entrar en la disputa por el liderazgo de la izquierda."
    },
    {
     "partido": "vox",
     "postura": "en contra",
-    "argumento": "Exigiría mantener y endurecer las sanciones contra los dirigentes chavistas."
+    "argumento": "Presentaría al Frente Amplio como una oposición radical y de bloqueo."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Abogaría por priorizar la negociación y revisar sanciones que afecten a la población."
+    "postura": "a favor",
+    "argumento": "Defendería a Colau como portavoz y una oposición firme frente a PP y Vox."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Apoyaría levantar las sanciones por considerarlas una injerencia que perjudica a los venezolanos."
+    "postura": "sin posición clara",
+    "argumento": "Compite por el mismo electorado y marcaría distancia sin pronunciarse sobre el nombramiento."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: acuerdo de prórroga de las sanciones",
-    "url": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html"
+    "descripcion": "infoLibre: acuerdo del grupo y formaciones participantes",
+    "url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: fecha del debate sobre el levantamiento",
-    "url": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html"
+    "descripcion": "La Vanguardia: declaraciones de Colau",
+    "url": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: papel pendiente de Emilio Delgado",
+    "url": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html"
    }
   ],
   "registro": [
    {
     "id": "hito-elecciones-29n-2026",
-    "actualizacion": "La UE aplaza su decisión sobre Venezuela hasta que se forme el Gobierno salido de las elecciones."
+    "actualizacion": "El Frente Amplio constituye su grupo en el Congreso con Ada Colau como portavoz."
    }
   ],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Consejo de la Unión Europea Bruselas",
+  "busqueda_imagen": "Congreso de los Diputados hemiciclo",
   "aviso": null
  },
- "da8189056e": {
-  "titular": "EE. UU. autoriza el primer análisis de sangre para detectar varios tipos de cáncer",
-  "entradilla": "La agencia del medicamento de Estados Unidos ha autorizado comercializar Galleri, una prueba que busca en el ADN de la sangre señales de distintos tumores.",
+ "b3feeec98c": {
+  "titular": "Rajoy respeta la condena a Fernández Díaz por Kitchen y dice que la responsabilidad política ya se saldó",
+  "entradilla": "El expresidente Mariano Rajoy aseguró este miércoles que respeta la condena a su exministro del Interior Jorge Fernández Díaz por la operación Kitchen y recordó que cabe recurso.",
   "que_ha_pasado": [
-   "La prueba está destinada a adultos mayores de 50 años sin sospecha de cáncer.",
-   "Analiza el ADN presente en la sangre para detectar señales asociadas a varios tumores.",
-   "Podría ayudar a identificar cánceres para los que hoy no hay pruebas de cribado recomendadas.",
-   "Es la primera autorización de este tipo en Estados Unidos."
+   "Rajoy afirmó que respeta la sentencia «más allá de que le pueda parecer bien o mal» y que «las responsabilidades políticas se sustanciaron hace unos cuantos años».",
+   "Subrayó que el procedimiento «no ha terminado» por los recursos; El Mundo habla de recursos que se presentarán y El Español de un fallo de la Audiencia Nacional ya recurrido.",
+   "La portavoz del Gobierno en funciones, Elma Saiz, exigió responsabilidades políticas: «Era mano derecha del presidente», y reprochó a Feijóo sus «frases vacías».",
+   "El PSOE reclama a Feijóo explicaciones y que pida perdón en nombre del PP, según El Español."
   ],
-  "por_que_importa": "Abre la puerta a cribados más amplios con una sola muestra de sangre. En España no tiene efecto inmediato hasta que lo evalúen las agencias europeas.",
-  "categoria": "salud",
+  "por_que_importa": "La condena afecta a un exministro del Interior por el uso de medios del Estado; el debate es si el PP actual debe asumir responsabilidades por ello.",
+  "categoria": "politica",
   "etiquetas": [
-   "cáncer",
-   "galleri",
-   "fda",
-   "diagnóstico"
+   "operación kitchen",
+   "mariano rajoy",
+   "jorge fernández díaz",
+   "audiencia nacional",
+   "pp"
   ],
-  "impacto": 4,
-  "impacto_motivo": "Avance médico con potencial amplio, pero sin aplicación inmediata en España.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: autorización de la prueba",
-    "url": "https://elpais.com/sociedad/2026-12-16/ee-uu-aprueba-el-primer-test-de-sangre-para-la-deteccion-de-distintos-tipos-de-cancer.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Correo: funcionamiento del test",
-    "url": "https://www.elcorreo.com/sociedad/estados-unidos-autoriza-primer-test-sangre-deteccion-20261216114112-ntrc.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "análisis de sangre laboratorio",
-  "aviso": "El material recibido no incluye datos de fiabilidad de la prueba (falsos positivos y negativos)."
- },
- "f2a1ca8b02": {
-  "titular": "La Policía detiene a 16 miembros de los Dominican Don't Play en Soria, Madrid y Logroño",
-  "entradilla": "La Policía Nacional ha detenido a 16 presuntos miembros del grupo violento Dominican Don't Play, 14 de ellos en Soria, entre ellos su líder y el llamado «jefe de guerra».",
-  "que_ha_pasado": [
-   "Otros dos arrestos se produjeron en Madrid y Logroño.",
-   "Se les acusa de pertenencia a organización criminal, tenencia ilícita de armas y tráfico de estupefacientes.",
-   "El «jefe de guerra» era, según la policía, el principal encargado de los asaltos violentos.",
-   "La Vanguardia habla de tres líderes entre los detenidos."
-  ],
-  "por_que_importa": "Afecta a la seguridad en Soria, donde el grupo estaba asentado, y a la lucha contra las bandas juveniles violentas.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "dominican don't play",
-   "soria",
-   "policía nacional",
-   "bandas juveniles"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta sobre todo a la seguridad de una ciudad pequeña.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: detalle de la operación y delitos",
-    "url": "https://elpais.com/espana/2026-12-16/detenidos-14-dominican-dont-play-en-soria-entre-ellos-el-denominado-jefe-de-guerra.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: lugares de las detenciones",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/policia-nacional-detiene-16-miembros-grupo-violento-dominican-don-t-play-soria-madrid-logrono-2077615.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Soria ciudad",
-  "aviso": null
- },
- "fbc186efde": {
-  "titular": "La jueza del audio manipulado de la dana rechaza imputar a la exconsejera Salomé Pradas",
-  "entradilla": "La magistrada que investiga la filtración del audio de la Aemet ha desestimado la petición del PSPV porque el plazo de instrucción ya ha terminado.",
-  "que_ha_pasado": [
-   "El plazo de investigación de un año concluyó sin que nadie pidiera una prórroga, según Las Provincias.",
-   "El exsubsecretario autonómico de Justicia Ricardo García sigue siendo el único investigado.",
-   "La jueza ha trasladado a las partes la petición de sobreseimiento libre de García para que presenten alegaciones."
-  ],
-  "por_que_importa": "La causa sobre la gestión de la información en la dana de Valencia sigue sin responsables políticos imputados, y el caso puede archivarse.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "dana",
-   "salomé pradas",
-   "aemet",
-   "generalitat valenciana",
-   "pspv"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a la Comunitat Valenciana y a las víctimas de la dana que esperan respuestas.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Que un asunto así pueda quedar sin investigar por un plazo vencido es frustrante para las víctimas. Debió pedirse la prórroga a tiempo para aclarar quién manipuló y filtró el audio.",
-   "centro": "La jueza aplica la ley: el plazo terminó y nadie pidió ampliarlo. La pregunta pendiente es por qué ninguna parte lo solicitó y si el caso se cerrará sin respuestas.",
-   "derecha": "La decisión es una cuestión de procedimiento y frena un intento de ampliar la causa sin base suficiente. La justicia no debe usarse como arma política contra la exconsejera."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Respetaría la decisión judicial y defendería que no hay base para imputar a Pradas."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Criticaría que se cierre la puerta a investigar a Pradas y pediría responsabilidades por la filtración."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "Sin base para estimar una posición concreta."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Lamentaría la decisión y reclamaría investigar toda la gestión de la dana."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Pediría que se depuren responsabilidades políticas en el Gobierno valenciano."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: decisión de la jueza",
-    "url": "https://www.lavanguardia.com/local/valencia/20261216/11709886/jueza-instruye-filtracion-audio-aemet-rechaza-investigar-pradas.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: traslado de la petición de sobreseimiento",
-    "url": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Valencia Palau de la Generalitat",
-  "aviso": null
- },
- "4d4bd0fd51": {
-  "titular": "Bruselas lleva a España al Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público",
-  "entradilla": "Bruselas denunció este miércoles a España ante el TJUE por dos asuntos: la discriminación de los empleados públicos temporales y la falta de medidas para frenar el abuso de contratos temporales.",
-  "que_ha_pasado": [
-   "La Comisión considera insatisfactorias las explicaciones de España sobre su sistema para prevenir y sancionar estos abusos.",
-   "Afirma que España no ha adaptado su legislación al Derecho de la UE para acabar con la interinidad.",
-   "Alrededor de un millón de empleados públicos tienen contratos temporales, según La Razón."
-  ],
-  "por_que_importa": "Afecta a cientos de miles de interinos de sanidad, educación y otras administraciones, y puede obligar a cambiar la ley y a indemnizar.",
-  "categoria": "economia",
-  "etiquetas": [
-   "empleo público",
-   "interinos",
-   "comisión europea",
-   "tjue",
-   "temporalidad"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "Afecta a cerca de un millón de trabajadores públicos y a todas las administraciones.",
+  "impacto": 6,
+  "impacto_motivo": "Condena a un exministro del Interior con efectos sobre la confianza en las instituciones y el debate político.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Bruselas da la razón a los interinos que llevan años encadenando contratos. Hace falta estabilizar sus plazas y compensarles, no solo prometer procesos selectivos.",
-   "centro": "El problema viene de décadas y de Gobiernos de distinto color en Estado y autonomías. La solución exige equilibrar los derechos de los interinos con el acceso por mérito y capacidad.",
-   "derecha": "La temporalidad masiva refleja una mala gestión de la Administración. Hay que convocar oposiciones con regularidad y reformar el empleo público, sin convertir plazas en fijas sin concurso."
+   "izquierda": "Un ministro del Interior condenado por usar el aparato del Estado no se cierra con una dimisión pasada: el partido que gobernaba debe pedir perdón y aclarar quién más sabía. Decir que ya se asumieron responsabilidades es eludirlas.",
+   "centro": "La sentencia aún puede recurrirse y debe respetarse el proceso. Al mismo tiempo, la responsabilidad política no depende solo de la penal: conviene que los partidos expliquen qué controles fallaron, como se exige en casos de otros partidos.",
+   "derecha": "Rajoy respeta la sentencia y recuerda que no es firme. Los hechos corresponden a otra etapa, con dirigentes que ya no están, y el PSOE utiliza el caso para desviar la atención de sus propios procesos judiciales."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Culparía al Gobierno saliente y defendería ofertas de empleo regulares respetando el mérito y la capacidad."
+    "argumento": "Respetaría la sentencia, recordaría que es recurrible y que la actual dirección no tuvo relación con aquellos hechos."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Defendería la ley de reducción de temporalidad aprobada y pediría tiempo para que dé resultados."
+    "postura": "en contra",
+    "argumento": "Rechazaría que las responsabilidades estén saldadas y exigiría a Feijóo explicaciones y una petición de perdón."
    },
    {
     "partido": "vox",
     "postura": "con matices",
-    "argumento": "Criticaría la gestión de las administraciones y pediría reducir el tamaño del empleo público."
+    "argumento": "Lo usaría para criticar la corrupción del bipartidismo sin cuestionar al futuro Gobierno con el que negocia."
    },
    {
     "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Apoyaría la denuncia y pediría estabilizar a los interinos con fórmulas que reconozcan su experiencia."
+    "postura": "en contra",
+    "argumento": "Sostendría que el PP debe asumir responsabilidades por el uso de las cloacas del Estado."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Exigiría convertir en fijos a los interinos en abuso y compensarles económicamente."
+    "postura": "en contra",
+    "argumento": "Exigiría responsabilidades políticas y una investigación completa sobre el alcance de la trama."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: argumentos de la Comisión Europea",
-    "url": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html"
+    "descripcion": "Europa Press: declaraciones de Mariano Rajoy",
+    "url": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "The Objective: denuncia ante el TJUE",
-    "url": "https://theobjective.com/espana/tribunales/2026-12-16/bruselas-espana-justicia-europea/"
+    "descripcion": "20minutos: reacción de la portavoz del Gobierno en funciones",
+    "url": "https://www.20minutos.es/nacional/elma-saiz-exige-responsabilidades-politicas-tras-condena-fernandez-diaz-era-mano-derecha-entonces-presidente_7074417_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: estado del recurso y petición del PSOE",
+    "url": "https://www.elespanol.com/espana/politica/20261216/rajoy-sentencia-kitchen-responsabilidades-politicas-sustanciado-hace-anos/1003744496821_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": {
    "tipo": "juicio",
-   "titulo": "Comisión Europea contra España ante el TJUE por la temporalidad en el empleo público",
-   "motivo": "El fallo puede obligar a cambiar la ley y afecta a cerca de un millón de empleados públicos."
+   "titulo": "Operación Kitchen: condena al exministro Jorge Fernández Díaz",
+   "motivo": "Seguir los recursos contra la sentencia de la Audiencia Nacional y las responsabilidades políticas que se reclaman."
   },
-  "busqueda_imagen": "Tribunal de Justicia de la Unión Europea Luxemburgo",
-  "aviso": "Las 'posturas' son estimaciones; ningún partido se ha pronunciado en el material recibido."
+  "busqueda_imagen": "Audiencia Nacional Madrid sede",
+  "aviso": "Los medios difieren sobre si la sentencia ya ha sido recurrida o lo será."
  },
- "dd8c2fcc40": {
-  "titular": "La española María Jesús Lamas, elegida directora ejecutiva de la Agencia Europea de Medicamentos",
-  "entradilla": "El Consejo de Administración de la EMA ha elegido a la actual directora de la Agencia Española de Medicamentos (AEMPS) por una mayoría de dos tercios.",
+ "178aabba25": {
+  "titular": "El Banco de España pide a los emisores de tarjetas seis medidas tras el ciberataque a Redsys",
+  "entradilla": "El Banco de España instó este miércoles a las entidades emisoras de tarjetas a revisar su actuación y a informar mejor a los clientes tras el ciberataque que afectó a Redsys.",
   "que_ha_pasado": [
-   "Lamas deberá comparecer en enero ante la Comisión de Salud Pública del Parlamento Europeo.",
-   "Está previsto que tome posesión en mayo de 2027.",
-   "La EMA evalúa y supervisa los medicamentos que se autorizan en toda la UE."
+   "El supervisor ha trasladado al sector seis medidas, según El País y Cinco Días; otros medios las describen como orientaciones.",
+   "Pide evaluar los riesgos, reforzar la vigilancia antifraude y revisar las políticas de las entidades.",
+   "Cuando exista un «riesgo financiero significativo», recomienda informar a los clientes «con claridad y sin alarma innecesaria».",
+   "Reclama una respuesta «rápida y proporcionada» ante futuros incidentes."
   ],
-  "por_que_importa": "Una española dirigirá el organismo que decide qué medicamentos se aprueban en la UE, con influencia en la regulación sanitaria internacional.",
-  "categoria": "salud",
+  "por_que_importa": "Afecta a millones de usuarios de tarjetas: las medidas buscan que sepan a tiempo si su tarjeta está en riesgo y que estén protegidos frente al fraude.",
+  "categoria": "economia",
   "etiquetas": [
-   "maría jesús lamas",
-   "ema",
-   "aemps",
-   "medicamentos"
+   "banco de españa",
+   "redsys",
+   "ciberataque",
+   "tarjetas de pago",
+   "banca"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta a la seguridad de los pagos con tarjeta de una gran parte de la población.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "El supervisor hace bien en exigir a la banca que proteja y avise a los clientes, que no deben cargar con las consecuencias de fallos ajenos. Deberían ser obligaciones vinculantes y no solo recomendaciones.",
+   "centro": "Las pautas son razonables: informar sin alarmar y reaccionar rápido. Falta saber si serán de obligado cumplimiento y cómo se supervisará que las entidades las aplican.",
+   "derecha": "Es positivo que el supervisor dé criterios claros, pero sin cargar al sector con más regulación de la necesaria. La responsabilidad debe repartirse también con quien sufrió el ataque y con la ciberseguridad del Estado."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Apoyaría reforzar la protección de los clientes con criterios proporcionados para el sector."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Respaldaría la actuación del supervisor y la protección de los consumidores."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Apoyaría proteger al cliente, pero criticaría cualquier carga regulatoria excesiva."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Pediría que las medidas sean obligatorias y que la banca asuma los costes del fraude."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Exigiría que las entidades respondan económicamente ante los clientes afectados."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "oficial",
+    "descripcion": "Orientaciones del Banco de España a las entidades emisoras de tarjetas (16-12-2026)",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: las seis medidas exigidas al sector",
+    "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: recomendación de informar sin alarma",
+    "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Banco de España sede Cibeles",
+  "aviso": null
+ },
+ "68db7cbd87": {
+  "titular": "Repsol firma con PDVSA y las indias Reliance y ONGC Videsh un acuerdo para producir crudo en Venezuela",
+  "entradilla": "La petrolera estatal venezolana PDVSA firmó este miércoles un nuevo contrato de producción de gas y petróleo que operará Repsol junto a las compañías indias Reliance y ONGC Videsh.",
+  "que_ha_pasado": [
+   "Cada una de las tres empresas tendrá un tercio del bloque, según El Español, y Repsol será la operadora.",
+   "Repsol prevé elevar la producción bruta de crudo en el país un 50 % en un año y triplicarla en tres años.",
+   "El Debate cifra el objetivo en hasta 210.000 barriles diarios.",
+   "La firma la formalizó la presidenta de Venezuela, Delcy Rodríguez, según El Español."
+  ],
+  "por_que_importa": "Aumenta la exposición de una gran empresa española a Venezuela y puede influir en el suministro de crudo y en las relaciones con ese país.",
+  "categoria": "economia",
+  "etiquetas": [
+   "repsol",
+   "venezuela",
+   "pdvsa",
+   "petróleo",
+   "reliance"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Acuerdo empresarial relevante con efectos energéticos y diplomáticos, sin impacto inmediato en los ciudadanos.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Recuperar producción en Venezuela puede ayudar a la economía del país y a la seguridad energética, pero los acuerdos deben ser transparentes y beneficiar también a la población venezolana.",
+   "centro": "Es una operación empresarial con potencial económico para Repsol y riesgos políticos evidentes. Habrá que ver si se cumplen los objetivos de producción y en qué condiciones jurídicas opera la empresa.",
+   "derecha": "Defender los intereses de una empresa española es legítimo, pero hacer negocios con las autoridades venezolanas plantea dudas por su historial democrático y la seguridad jurídica en el país."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Defendería los intereses de Repsol, pero subrayaría sus reservas sobre las autoridades venezolanas."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Lo vería como una oportunidad para una empresa española y para la seguridad energética."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Criticaría cualquier acuerdo que beneficie a las autoridades venezolanas."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "Podría valorar la dimensión económica y pedir garantías sobre el uso de los ingresos."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "Sin base suficiente para estimar una posición; podría centrarse en el papel de las multinacionales energéticas."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País / Cinco Días: objetivos de producción anunciados por Repsol",
+    "url": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: reparto del bloque y firma",
+    "url": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "The Objective: contrato con PDVSA",
+    "url": "https://theobjective.com/internacional/2026-12-16/venezuela-acuerdo-petrolero-repsol/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Repsol oil platform",
+  "aviso": null
+ },
+ "b146289d04": {
+  "titular": "Nueva York investiga qué sabía Nvidia de los vínculos de su consejero delegado con una supuesta espía china",
+  "entradilla": "Letitia James envió en noviembre una citación judicial a Nvidia para saber qué conocían su consejo y sus directivos sobre la relación de su consejero delegado con una presunta espía china.",
+  "que_ha_pasado": [
+   "La fiscal general de Nueva York, Letitia James, requirió información a la compañía mediante una citación en noviembre, según El País.",
+   "Es la segunda investigación estatal conocida sobre Nvidia y se suma a las de la Comisión de Bolsa y Valores y los departamentos de Justicia y Comercio de EE. UU., según elDiario.es.",
+   "Según medios estadounidenses citados por La Razón, se piden las comunicaciones de los directivos con la Casa Blanca y los departamentos de Justicia, Comercio y Estado desde el 1 de enero de 2023."
+  ],
+  "por_que_importa": "Nvidia es una de las mayores empresas tecnológicas del mundo y clave en la inteligencia artificial; el caso toca la rivalidad tecnológica entre EE. UU. y China.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "nvidia",
+   "jensen huang",
+   "letitia james",
+   "china",
+   "inteligencia artificial"
   ],
   "impacto": 3,
-  "impacto_motivo": "Nombramiento relevante para la presencia española en la UE, sin efectos directos inmediatos.",
+  "impacto_motivo": "Investigación en EE. UU. sin efectos directos en España, aunque relevante para el sector tecnológico.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: elección y calendario",
-    "url": "https://www.eldiario.es/sociedad/agencia-europea-medicamentos-elige-espanola-maria-jesus-lamas-directora-ejecutiva_1_13740808.html"
+    "descripcion": "El País: citación de la fiscal general de Nueva York",
+    "url": "https://elpais.com/us/2026-12-16/la-fiscal-general-de-nueva-york-investiga-que-sabia-nvidia-de-la-relacion-entre-huang-y-la-supuesta-espia-china.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: mayoría obtenida en el Consejo de la EMA",
-    "url": "https://www.larazon.es/sociedad/espanola-maria-jesus-lamas-sera-proxima-directora-ejecutiva-agencia-europea-medicamentos_202612166b228522144bf17854db7756.html"
+    "descripcion": "elDiario.es: otras investigaciones federales",
+    "url": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "European Medicines Agency Amsterdam",
-  "aviso": null
+  "busqueda_imagen": "Nvidia headquarters Santa Clara",
+  "aviso": "Parte de la información procede de medios estadounidenses; el material recibido no incluye la versión de Nvidia."
  },
- "ed36509edf": {
-  "titular": "Imane Khelif gana por KO técnico su primer combate como boxeadora profesional",
-  "entradilla": "La argelina, campeona olímpica en París 2024, venció este martes en París a la francesa Elsa Hemat en el sexto asalto.",
+ "568ef6cade": {
+  "titular": "Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para avanzar en el traspaso de poderes",
+  "entradilla": "Los equipos acordados por Pedro Sánchez y Alberto Núñez Feijóo celebran el jueves 17 de diciembre su primera reunión presencial en el Palacio de la Moncloa, con presencia de Vox.",
   "que_ha_pasado": [
-   "Era su primer combate en más de dos años y su debut como profesional.",
-   "Una lesión de hombro le obligó a aplazar el debut, previsto inicialmente para abril.",
-   "Su participación en París 2024 generó un debate internacional sobre la elegibilidad en el boxeo femenino; ABC describe que tiene hiperandrogenismo.",
-   "Khelif dijo que la victoria es «un mensaje para el mundo»; la decisión de dejarla competir ha generado críticas, recogidas por La Razón."
+   "Por el Gobierno en funciones acuden Félix Bolaños y Diego Rubio; por el PP, Alma Ezcurra y Marta Varela.",
+   "Vox envía a su secretaria general adjunta, Montserrat Lluís.",
+   "El objetivo es «avanzar» en el traspaso y «ordenar la recepción de documentación», según ABC; el PP pedirá informes para preparar los Presupuestos, según 20minutos.",
+   "Vox avisa de que acudir no le compromete a entrar en el Gobierno y quiere hablar de un programa común, según El Español."
   ],
-  "por_que_importa": "Reabre el debate sobre los criterios de participación en las categorías femeninas del deporte.",
-  "categoria": "deportes",
+  "por_que_importa": "Es el primer paso formal del relevo en el Gobierno de España y marca cómo se preparan las cuentas públicas del próximo Ejecutivo.",
+  "categoria": "politica",
   "etiquetas": [
-   "imane khelif",
-   "boxeo",
-   "deporte femenino",
-   "elegibilidad"
+   "traspaso de poderes",
+   "gobierno en funciones",
+   "pp",
+   "vox",
+   "moncloa"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Resultado deportivo con debate público, sin efectos prácticos en España.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Khelif nació mujer y compite como tal; el acoso que ha sufrido muestra el riesgo de cuestionar públicamente el cuerpo de las deportistas.",
-   "centro": "El debate de fondo es legítimo y necesita criterios científicos claros y comunes para todas las federaciones, aplicados sin señalar a personas concretas.",
-   "derecha": "La equidad y la seguridad en el deporte femenino exigen criterios estrictos de elegibilidad; las ventajas físicas en un deporte de contacto no pueden ignorarse."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: resultado del combate",
-    "url": "https://www.mundodeportivo.com/boxeo/20261216/1004263665/imane-khelif-gana-ko-tecnico-primer-combate-profesional-polemica-juegos-paris.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: regreso tras la lesión",
-    "url": "https://www.heraldo.es/noticias/deportes/2026/12/16/imane-khelif-gana-ko-tecnico-primer-combate-profesional-2077594.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "guantes de boxeo ring",
-  "aviso": null
- },
- "e194082560": {
-  "titular": "Los transportistas aplazan la huelga de Navidad y convocan un paro indefinido desde el 15 de enero",
-  "entradilla": "Los sindicatos de conductores profesionales han desconvocado la huelga prevista para Navidad y llaman a una huelga indefinida a partir del 15 de enero para reclamar la jubilación anticipada.",
-  "que_ha_pasado": [
-   "CC OO cancela el paro navideño tras la primera reunión de la comisión que recomendará a la Seguridad Social si anticipar la jubilación de los conductores.",
-   "El resto de sindicatos se suman a la huelga indefinida de mediados de enero.",
-   "Reclaman aprobar coeficientes reductores para jubilarse antes sin penalización.",
-   "El conflicto quedará en manos del próximo Gobierno."
-  ],
-  "por_que_importa": "Una huelga indefinida del transporte por carretera puede afectar al abastecimiento de comercios e industria en todo el país.",
-  "categoria": "economia",
-  "etiquetas": [
-   "transporte",
-   "huelga",
-   "jubilación anticipada",
-   "seguridad social",
-   "sindicatos"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Una huelga indefinida del transporte afectaría a la cadena de suministro nacional.",
+  "impacto": 7,
+  "impacto_motivo": "Prepara el cambio de Gobierno, que afecta a todo el país.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Conducir un camión o un autobús durante décadas desgasta la salud; los coeficientes reductores son justos y existen para otras profesiones penosas.",
-   "centro": "Desconvocar en Navidad evita daños inmediatos. La comisión debe decidir con datos de siniestralidad y salud, y el coste para la Seguridad Social debe estar claro.",
-   "derecha": "Las jubilaciones anticipadas aumentan el gasto en pensiones y debe estudiarse su sostenibilidad. Una huelga indefinida dañaría a empresas y consumidores; hay que negociar antes."
+   "izquierda": "Un traspaso ordenado es una buena práctica democrática, pero la participación de Vox anticipa su influencia en el próximo Gobierno. Conviene vigilar qué compromisos se negocian fuera del Parlamento.",
+   "centro": "Que Gobierno saliente y entrante se reúnan para traspasar información es una novedad positiva que evita improvisaciones. Falta conocer el papel exacto de Vox y si habrá acuerdo de programa.",
+   "derecha": "Recibir la información a tiempo permite al nuevo Gobierno preparar los Presupuestos sin perder meses. Incluir a Vox es coherente con la mayoría salida de las urnas."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Estaría abierto a estudiar los coeficientes con criterios técnicos y garantizando la sostenibilidad de las pensiones."
+    "postura": "a favor",
+    "argumento": "Defendería un traspaso ordenado para preparar cuanto antes los Presupuestos."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Defendería el trabajo de la comisión de evaluación y una decisión basada en sus recomendaciones."
+    "postura": "a favor",
+    "argumento": "Presentaría el traspaso como un ejercicio de responsabilidad institucional del Gobierno en funciones."
    },
    {
     "partido": "vox",
     "postura": "con matices",
-    "argumento": "Mostraría apoyo a los transportistas y criticaría la gestión de la Seguridad Social."
+    "argumento": "Participa, pero vincula su apoyo a un programa común y no se compromete a entrar en el Gobierno."
    },
    {
     "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Apoyaría la jubilación anticipada para los conductores por la penosidad del trabajo."
+    "postura": "con matices",
+    "argumento": "Aceptaría el traspaso institucional, pero criticaría la influencia de Vox en el futuro Gobierno."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Respaldaría la huelga y la reivindicación de los sindicatos."
+    "postura": "sin posición clara",
+    "argumento": "Sin base suficiente para estimar su posición sobre el procedimiento."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País: aplazamiento y convocatoria de huelga indefinida",
-    "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
+    "descripcion": "Europa Press: confirmación de la asistencia de Vox",
+    "url": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: reivindicación de coeficientes reductores",
-    "url": "https://www.larazon.es/economia/los-transportistas-aplazan-al-15-de-enero-la-huelga-que-tenian-prevista-para-navidad_202612166b22898548771250f67be71b.html"
+    "descripcion": "ABC: participantes y objetivos de la reunión",
+    "url": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: petición de informes para los Presupuestos",
+    "url": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Gobierno en funciones, PP y Vox inician el traspaso de poderes con una reunión en Moncloa el 17 de diciembre."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palacio de la Moncloa",
+  "aviso": "Libertad Digital indica que en la reunión solo actuarán como observadores; no queda claro a quién se refiere."
+ },
+ "5af945dd40": {
+  "titular": "El entrenador de Isak Andic declara que tenía artrosis en una rodilla pero buena forma física",
+  "entradilla": "Dos testigos declararon ante el juzgado que Isak Andic, fundador de Mango, estaba en buena forma física; su entrenador personal precisó que sufría artrosis en la rodilla derecha.",
+  "que_ha_pasado": [
+   "El entrenador personal confirmó una «dolencia» por artrosis en la rodilla derecha, aunque gozaba de buena condición física.",
+   "Según 20minutos, el entrenador dijo que se trataba con células madre.",
+   "Un amigo del empresario declaró que la relación entre padre e hijo era buena.",
+   "El Debate interpreta que el testimonio respalda la versión de la defensa."
+  ],
+  "por_que_importa": "Son declaraciones de testigos en una causa judicial aún abierta; el juzgado deberá valorarlas junto con el resto de pruebas.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "isak andic",
+   "mango",
+   "testigos",
+   "instrucción judicial"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Causa de interés mediático sin efectos para la población general.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: declaración de dos testigos",
+    "url": "https://elpais.com/espana/catalunya/2026-12-16/dos-testigos-constatan-ante-la-jueza-que-isak-andic-estaba-en-buena-forma-fisica.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: tratamiento y relación familiar",
+    "url": "https://www.20minutos.es/cataluna/entrenador-isak-andic-asegura-que-tenia-problemas-las-rodillas-seguia-un-tratamiento-medico-con-celulas-madre_7074305_0.html"
    }
   ],
   "registro": [],
-  "sugerencia_registro": {
-   "tipo": "medida",
-   "titulo": "Jubilación anticipada para conductores profesionales",
-   "motivo": "Hay una comisión evaluándola y una huelga indefinida convocada desde el 15 de enero."
-  },
-  "busqueda_imagen": "camiones autovía España",
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Montserrat montaña Cataluña",
+  "aviso": "El material recibido no detalla el objeto de la causa; son testimonios parciales y rige la presunción de inocencia."
+ },
+ "2157ec83e7": {
+  "titular": "Huijsen sufre un esguince de rodilla y no volverá a jugar con el Real Madrid hasta enero",
+  "entradilla": "El central del Real Madrid Dean Huijsen tiene un esguince en el ligamento lateral externo de la rodilla derecha y se perderá los dos próximos partidos.",
+  "que_ha_pasado": [
+   "No jugará el partido de Copa del Rey ante el Ávila ni el de A Coruña.",
+   "Su regreso se espera ante el Getafe, en el primer partido de 2027, según AS."
+  ],
+  "por_que_importa": "El Real Madrid pierde a un central titular durante las próximas semanas.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "dean huijsen",
+   "real madrid",
+   "lesión",
+   "copa del rey"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Noticia deportiva sin efectos fuera del ámbito del club.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: diagnóstico y fecha prevista de regreso",
+    "url": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: baja ante el Ávila",
+    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263888/huijsen-lesionado-adios-enero.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Estadio Santiago Bernabéu",
   "aviso": null
  }
 }
