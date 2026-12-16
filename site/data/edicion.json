@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T06:55:44+00:00",
+ "actualizado": "2026-12-16T12:53:33+00:00",
  "noticias": [
   {
    "titular": "Sánchez y Feijóo abren el traspaso de poderes en Moncloa; Bolaños y Diego Rubio coordinarán el relevo",
@@ -4302,11 +4302,43 @@
      "mirada": "derecha",
      "titulo": "La subida de las pensiones aprobada por el Gobierno costará más de 17 millones de euros al día solo para elevar la nómina de los jubilados actuales",
      "url": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+     "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+     "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
+    },
+    {
+     "fuente": "newtral",
+     "nombre": "Newtral",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La revalorización de las pensiones para 2027: las contributivas subirán un 3,5% y las mínimas hasta un 14,2%",
+     "url": "https://www.newtral.es/consejo-ministros-revalorizacion-pensiones-2027/20261215/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El BOE publica la subida del 3,5% para las pensiones en 2027",
+     "url": "https://www.diariodesevilla.es/economia/boe-publica-subida-3-5_0_2008752904.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 5,
+    "izquierda": 1,
+    "centro": 8,
     "derecha": 5
    },
    "imagen": null,
@@ -6409,12 +6441,20 @@
      "mirada": "derecha",
      "titulo": "Fernández Díaz y la sentencia de la Kitchen",
      "url": "https://www.larazon.es/opinion/fernandez-diaz-sentencia-kitchen_202612156b21a84e29cc2071e4d25c38.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El PSOE pedirá que Fernández Díaz entre ya en prisión tras su condena por la 'Kitchen'",
+     "url": "https://www.lasprovincias.es/politica/psoe-pedira-fernandez-diaz-prision-tras-condena-20261216111223-ntrc.html"
     }
    ],
    "cobertura": {
     "izquierda": 3,
     "centro": 7,
-    "derecha": 8
+    "derecha": 9
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6607,12 +6647,20 @@
      "mirada": "centro",
      "titulo": "Delcy Rodríguez advierte a Feijóo: \"No ponga en riesgo las inversiones españolas en Venezuela\"",
      "url": "https://www.heraldo.es/noticias/internacional/2026/12/16/venezuela-delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-espanolas-venezuela-2077561.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo responde a las amenazas de Delcy Rodríguez: \"No vamos a parar hasta que haya elecciones libres en Venezuela\"",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-15/feijoo-responde-a-las-amenazas-de-delcy-rodriguez-no-vamos-a-parar-hasta-que-haya-elecciones-libres-en-venezuela-7506058/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 2,
     "centro": 7,
-    "derecha": 6
+    "derecha": 7
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Miraflores_2010.JPG/1280px-Miraflores_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6921,11 +6969,27 @@
      "mirada": "derecha",
      "titulo": "'La bola negra' continúa su camino hacia los Oscar",
      "url": "https://www.lasprovincias.es/pantallas/premios-oscar/bola-negra-continua-camino-oscars-20261215201028-ntrc.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "'La bola negra', precandidata a los premios Óscar en cinco categorías",
+     "url": "https://www.infolibre.es/cultura/bola-negra-precandidata-premios-oscar-cinco-categorias_1_2242840.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "¿Ha quedado descartada 'La bola negra' para el Óscar a mejor película? Lo que significa que el filme haya superado el primer corte en cinco categorías",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261216/1004263695/quedado-descartada-bola-negra-oscar-mejor-pelicula-significa-filme-haya-superado-primer-corte-cinco-categorias-doce-dct.html"
     }
    ],
    "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
+    "izquierda": 3,
+    "centro": 5,
     "derecha": 6
    },
    "imagen": {
@@ -7982,12 +8046,44 @@
      "mirada": "derecha",
      "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de actividad en el Mediterráneo",
      "url": "https://theobjective.com/economia/2026-12-16/ue-cuotas-pesqueras-mediterraneo/"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La UE acuerda 140 días de pesca en el Mediterráneo y deja un sabor «agridulce» para España",
+     "url": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los países de la UE acuerdan las cuotas de pesca para 2027 \"con sabor agridulce\"",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/16/paises-ue-acuerdan-cuotas-pesca-2027-sabor-agridulce-2077589.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los países de la UE acuerdan las cuotas de pesca para 2027",
+     "url": "https://www.diariodesevilla.es/economia/paises-ue-acuerdan-cuotas-pesca-2027_0_2008751351.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Planas se despide con otro hachazo \"agridulce\" a la pesca en el Mediterráneo",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-16/planas-se-despide-con-otro-hachazo-agridulce-a-la-pesca-en-el-mediterraneo-7506137/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 3,
-    "derecha": 2
+    "centro": 5,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -8398,12 +8494,36 @@
      "mirada": "derecha",
      "titulo": "Jensen Huang tuvo relaciones sexuales con más mujeres extranjeras, pese a que lo cuestionó bajo juramento",
      "url": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Jensen Huang reconoce aún más relaciones con mujeres extranjeras",
+     "url": "https://www.lavanguardia.com/economia/20261216/11709705/jensen-huang-relaciones-reconoce-nvidia.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
+     "url": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Jensen Huang, CEO de Nvidia, admite haber mantenido más relaciones con mujeres extranjeras de las que se conocían hasta ahora",
+     "url": "https://www.larazon.es/internacional/jensen-huang-ceo-nvidia-reconoce-haber-tenido-mas-relaciones-extramatrimoniales-mujeres-extranjeras_202612166b2263fd13cce313d6129667.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
+    "centro": 3,
+    "derecha": 2
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
