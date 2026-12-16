@@ -1,1505 +1,6 @@
 {
- "actualizado": "2026-12-16T20:23:13+00:00",
+ "actualizado": "2026-12-16T20:26:57+00:00",
  "noticias": [
-  {
-   "titular": "El BCE elige el tema «Ríos y aves» para los nuevos billetes de euro, que circularán a partir de 2030",
-   "entradilla": "El Banco Central Europeo eligió este lunes el diseño de su próxima serie de billetes, basado en aves y ríos, entre diez finalistas. La propuesta española no ganó.",
-   "que_ha_pasado": [
-    "El diseño ganador es del estudio Atelier Goppel-Toperngpong y se basa en el tema «Ríos y aves: resiliencia en la diversidad», según el comunicado del BCE recogido por ABC.",
-    "La elección se hizo entre diez finalistas y tras una consulta pública en la que, según elDiario.es, participaron 10 millones de personas.",
-    "El BCE descarta así las figuras históricas y culturales (El Mundo cita a Cervantes o Marie Curie) que estaban entre las opciones.",
-    "Los nuevos billetes llegarán a principios de la década de 2030 e incorporarán medidas de seguridad mejoradas. Los actuales mantendrán su valor y convivirán con la nueva serie.",
-    "Según Mundo Deportivo, seis aves ocuparán el reverso y el anverso mostrará sedes de instituciones de la UE; este detalle solo lo recoge ese medio."
-   ],
-   "por_que_importa": "Afecta a todos los usuarios de efectivo de la zona euro, aunque no hay que hacer nada: los billetes actuales seguirán siendo válidos.",
-   "categoria": "economia",
-   "etiquetas": [
-    "bce",
-    "euro",
-    "billetes",
-    "efectivo",
-    "unión europea"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Cambio visible para cientos de millones de personas, pero sin efectos económicos prácticos a corto plazo.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Valora que el diseño hable de naturaleza y biodiversidad, un mensaje común para todos los europeos. Pide que la renovación no sirva de excusa para reducir el acceso al efectivo de quienes más dependen de él.",
-    "centro": "Renovar los billetes cada cierto tiempo es necesario para dificultar la falsificación, y el tema elegido evita disputas entre países sobre qué personaje representar. Falta conocer el coste del cambio y el calendario exacto.",
-    "derecha": "Lamenta que se renuncie a figuras como Cervantes, que habrían reforzado la identidad cultural europea. Insiste en garantizar el efectivo como medio de pago frente a la digitalización."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Comunicado del BCE del 14-12-2026 recogido por ABC, El País y El Mundo.",
-     "url": "https://www.abc.es/economia/bce-elige-diseno-aves-rios-aparezcan-nuevos-20261214175419-nt.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "European Central Bank Frankfurt",
-   "aviso": null,
-   "id": "b29e06ca7a",
-   "fecha": "2026-12-14T20:26:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El diseño ganador para los nuevos billetes de euro incluirá aves y ríos",
-     "url": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El euro renueva el diseño de sus billetes con la simbología de los pájaros",
-     "url": "https://www.lavanguardia.com/economia/20261214/11708352/euro-renueva-diseno-billetes-simbologia-pajaros.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El diseño ganador para los nuevos billetes de euro incluirá aves y ríos",
-     "url": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Así son los nuevos billetes de euro: ríos y aves para simbolizar \"la libertad\" y la \"conexión con la naturaleza\"",
-     "url": "https://www.eldiario.es/economia/son-nuevos-billetes-euro-rios-aves-simbolizar-libertad-conexion-naturaleza_1_13735911.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Los nuevos billetes de euro tendrán motivos de 'Aves y Ríos' y su circulación comenzará a partir de 2030",
-     "url": "https://www.elmundo.es/economia/2026/12/14/6b2020f6e9cf4a232e8b458c.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El BCE elige un diseño con aves y ríos para que aparezca en los nuevos billetes de euro",
-     "url": "https://www.abc.es/economia/bce-elige-diseno-aves-rios-aparezcan-nuevos-20261214175419-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El BCE revela el nuevo diseño de los billetes de euro",
-     "url": "https://www.elcorreo.com/economia/bce-revela-nuevo-diseno-billetes-euro-20261214174846-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Así serán los nuevos billetes de euro: cuándo circularán",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/14/nuevos-billetes-euro-tendra-motivos-aves-rios-circulacion-comenzara-partir-2030-2077153.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Así son los nuevos billetes de euro que podrán usarse a partir del año 2030",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sigue-directo-presentacion-diseno-los-nuevos-billetes-euro_7073288_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El BCE elige el diseño de los 'ríos y aves' de Goppel-Toperngpong para sus nuevos billetes del euro a partir de 2030",
-     "url": "https://www.elespanol.com/invertia/economia/20261214/bce-elige-diseno-rios-aves-goppel-toperngpong-nuevos-billetes-euro-partir/1003744494333_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Los nuevos billetes de euro tendrán motivos de ‘Aves y Ríos’ y circularán a partir de 2030",
-     "url": "https://theobjective.com/economia/2026-12-14/nuevos-billetes-euro-aves-rios/"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El BCE lo confirma: los billetes de euro cambian su diseño y las aves sustituyen a los puentes",
-     "url": "https://as.com/actualidad/economia/el-bce-lo-confirma-los-billetes-de-euro-cambian-su-diseno-y-las-aves-sustituyen-a-los-puentes-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La UE lo confirma: a partir de 2030, los nuevos billetes de euro tendrán aves y ríos dibujados",
-     "url": "https://www.mundodeportivo.com/actualidad/20261214/1004263094/ue-confirma-partir-2030-nuevos-billetes-euro-tendran-aves-rios-dibujados-anverso-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Así serán los nuevos billetes de euro: diseño y fecha en la que entrarán en circulación",
-     "url": "https://www.diariodesevilla.es/economia/seran-nuevos-billetes-euro-diseno_0_2008739076.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Así serán los nuevos billetes de euro que comenzarán a circular en 2030",
-     "url": "https://www.libertaddigital.com/libremercado/2026-12-15/nuevos-billetes-7505466/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "xataka",
-     "nombre": "Xataka",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "A favor de que los nuevos billetes del euro sean pájaros",
-     "url": "https://www.xataka.com/opinion/a-favor-que-nuevos-billetes-euro-sean-pajaros"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 8,
-    "derecha": 6
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere a los 74 años Javier González Ferrari, periodista de radio y exdirector general de RTVE",
-   "entradilla": "El periodista madrileño Javier González Ferrari murió este lunes a los 74 años, según informó la Cadena SER, donde desarrolló buena parte de su carrera.",
-   "que_ha_pasado": [
-    "Empezó en la Cadena SER en 1975 y allí dirigió programas como «Hora 14» y «Hora 25».",
-    "Trabajó también en RNE, COPE, Onda Cero y Antena 3 Radio, y dirigió los servicios informativos de TVE y Radio Nacional.",
-    "Fue director general de RTVE durante el Gobierno de José María Aznar.",
-    "Presidió Onda Cero durante trece años y fue presidente de Atresmedia Radio."
-   ],
-   "por_que_importa": "Fue una de las figuras más conocidas de la radio informativa española durante cinco décadas.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "javier gonzález ferrari",
-    "rtve",
-    "cadena ser",
-    "onda cero",
-    "periodismo"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Obituario de una figura relevante del periodismo, sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de la Cadena SER recogida por infoLibre, El País y La Razón el 14-12-2026.",
-     "url": "https://www.infolibre.es/medios/muere-javier-gonzalez-ferrari-exdirector-rtve-e-historico-radio-espanola_1_2242481.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "radio studio microphone",
-   "aviso": null,
-   "id": "05b7cef60a",
-   "fecha": "2026-12-14T20:26:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere a los 74 años Javier González Ferrari, periodista que dedicó su vida a la radio",
-     "url": "https://elpais.com/sociedad/2026-12-14/muere-a-los-74-anos-el-periodista-de-la-ser-javier-gonzalez-ferrari.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Javier González Ferrari, ex director general de RTVE",
-     "url": "https://www.lavanguardia.com/television/20261214/11708230/muere-javier-gonzalez-ferrari-ex-director-general-rtve.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 74 años Javier González Ferrari, histórico periodista y ex director general de RTVE",
-     "url": "https://www.elcorreo.com/sociedad/muere-javier-gonzalez-ferrari-exdirector-general-rtve-20261214155412-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Javier González Ferrari, ex director general de RTVE y expresidente de Onda Cero",
-     "url": "https://www.heraldo.es/noticias/comunicacion/2026/12/14/muere-javier-gonzalez-ferrari-ex-director-general-rtve-expresidente-onda-cero-2077091.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere Javier González Ferrari, exdirector de RTVE e histórico de la radio española",
-     "url": "https://www.infolibre.es/medios/muere-javier-gonzalez-ferrari-exdirector-rtve-e-historico-radio-espanola_1_2242481.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere a los 74 años Javier González Ferrari, exdirector de RTVE e histórico de la radio española",
-     "url": "https://www.20minutos.es/comunicacion/muere-los-74-anos-javier-gonzalez-ferrari-exdirector-rtve-historico-radio-espanola_7073246_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere el periodista Javier González Ferrari, exdirector de RNE, RTVE y expresidente de Onda Cero",
-     "url": "https://www.elespanol.com/invertia/medios/20261214/fallece-periodista-javier-gonzalez-ferrari-ex-director-rne-rtve-presidente-onda-cero/1003744493345_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere Javier González Ferrari, exdirector general de RTVE y referente del periodismo radiofónico, a los 74 años",
-     "url": "https://www.larazon.es/television/muere-javier-gonzalez-ferrari-exdirector-general-rtve-referente-periodismo-radiofonico-74-anos_202612146b1ff1bf9b69b52b4e40425e.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 74 años Javier González Ferrari, exdirector general de RTVE y referente de la radio española",
-     "url": "https://www.eldebate.com/cine-tv-series/20261214/muere-74-anos-javier-gonzalez-ferrari-exdirector-general-rtve-referente-radio-espanola_491539.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Muere el periodista Javier González Ferrari a los 74 años",
-     "url": "https://as.com/tikitakas/famosos/muere-el-periodista-javier-gonzalez-ferrari-a-los-74-anos-f202612-n/"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Javier González Ferrari, ex director general de RTVE y ex presidente de Onda Cero",
-     "url": "https://www.diariodesevilla.es/television/muere-javier-gonzalez-ferrari-ex_0_2008737866.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 74 años Javier González Ferrari, expresidente de Onda Cero y exdirector general de RTVE",
-     "url": "https://www.libertaddigital.com/espana/2026-12-14/muere-a-los-74-anos-javier-gonzalez-ferrari-expresidente-de-onda-cero-y-exdirector-general-de-rtve-7505398/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 5,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Tres finalistas de un reto de resistencia en Culleredo pactan repartirse un coche tras casi 53 horas",
-   "entradilla": "Un concurso de un centro comercial de Culleredo (A Coruña) para ganar un Fiat 500 terminó este lunes con un acuerdo entre las tres últimas participantes, que llevaban más de dos días con la mano pegada al coche.",
-   "que_ha_pasado": [
-    "El reto empezó el sábado a las 11.00 con 35 aspirantes, según El Mundo. Las normas impedían descansar, dormir o ir al baño.",
-    "Las tres finalistas, Nagore, Pilar y Rosalía, firmaron un acuerdo para vender el coche y repartirse el dinero; Nagore figura como ganadora. Los medios sitúan la duración entre 52 horas y 49 minutos y más de 53 horas.",
-    "Según El Mundo y ABC, Rosalía se desplomó al retirar la mano del vehículo.",
-    "Sumar calificó el concurso de «indecente y denigrante» y pidió cancelarlo antes de que terminara.",
-    "Los organizadores declararon: «No esperábamos que durasen 52 horas»."
-   ],
-   "por_que_importa": "Reabre el debate sobre los límites de los concursos comerciales que ponen a prueba la salud de los participantes.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "culleredo",
-    "a coruña",
-    "concursos",
-    "sumar",
-    "consumo"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Afecta a pocas personas, aunque puede motivar un debate sobre la regulación de este tipo de promociones.",
-   "ambito": "local",
-   "visiones": {
-    "izquierda": "Ve una promoción que explota la necesidad económica de los participantes y pone en riesgo su salud por publicidad. Pide que la ley limite este tipo de retos.",
-    "centro": "Los participantes aceptaron las reglas libremente, pero un concurso sin descansos ni baño durante días plantea un riesgo sanitario evidente. La pregunta es si las normas actuales de consumo y seguridad bastan o hace falta fijar límites.",
-    "derecha": "Defiende que adultos informados decidan en qué concursos participan sin tutela del Estado. Admite que el organizador debe garantizar asistencia médica y responder si hay daños."
-   },
-   "posturas": [
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Calificó el concurso de «indecente y denigrante» y pidió su cancelación por las condiciones impuestas a las participantes."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Probablemente lo critique como una forma de explotar la precariedad económica con fines publicitarios."
-    },
-    {
-     "partido": "psoe",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición pública sobre este concurso."
-    },
-    {
-     "partido": "pp",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición pública sobre este concurso."
-    },
-    {
-     "partido": "vox",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición pública sobre este concurso."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Crónicas de El País, El Mundo y ABC del 14-12-2026.",
-     "url": "https://elpais.com/espana/2026-12-14/mas-de-50-horas-con-la-mano-pegada-a-un-coche-el-sufrimiento-de-tres-mujeres-en-a-coruna-para-ganarse-un-fiat-500.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Culleredo Galicia",
-   "aviso": "La duración exacta del reto varía según el medio (de 52 h 49 min a más de 53 horas).",
-   "id": "61e8e93b75",
-   "fecha": "2026-12-14T20:26:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "53 horas con la mano pegada a un coche: el sufrimiento de tres mujeres en A Coruña para ganar un Fiat 500",
-     "url": "https://elpais.com/espana/2026-12-14/mas-de-50-horas-con-la-mano-pegada-a-un-coche-el-sufrimiento-de-tres-mujeres-en-a-coruna-para-ganarse-un-fiat-500.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Más de 50 horas sin separar la mano de un coche para ganarlo en concurso",
-     "url": "https://www.lavanguardia.com/vida/20261214/11708314/mas-50-horas-separar-mano-coche-ganarlo-concurso.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "52 horas y 49 minutos sin dormir ni ir al baño por un Fiat 500: las tres finalistas pactan repartirse el premio y una se desploma al retirar la mano",
-     "url": "https://www.elmundo.es/galicia/2026/12/14/6b1fe5d2fdddffe33c8b45c2.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Más de 53 horas sin dormir por un Fiat 500: el polémico reto de La Coruña acaba en empate",
-     "url": "https://www.abc.es/espana/galicia/camino-horas-comer-orinar-ganar-coche-reto-20261214131650-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El reto extremo para ganar un Fiat 500: en pañales y más de 50 horas con la mano pegada al coche",
-     "url": "https://www.elcorreo.com/sociedad/reto-extremo-ganar-fiat-500-panales-horas-20261214164141-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los organizadores del concurso para ganar un coche en A Coruña: \"No esperábamos que durasen 52 horas\"",
-     "url": "https://www.20minutos.es/galicia/coruna/los-organizadores-concurso-para-ganar-un-coche-coruna-no-esperabamos-que-durasen-52-horas_7073394_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Tras 53 horas pegadas a un coche sin dormir las tres finalistas se reparten el premio y acuerdan vender el coche",
-     "url": "https://www.eldebate.com/espana/galicia/20261214/53-horas-pegadas-coche-dormir-tres-finalistas-reparten-premio-acuerdan-vender-coche_491624.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Tres mujeres pactan vender el coche y repartirse el dinero tras casi 53 horas de concurso en A Coruña",
-     "url": "https://www.diariodesevilla.es/sociedad/coche-aguantar-mano-reto-centro_0_2008736133.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sumar exige cancelar el concurso en el que mujeres en pañales llevan más de 50 horas pegadas a un coche",
-     "url": "https://www.libertaddigital.com/libremercado/2026-12-14/sumar-exige-cancelar-un-concurso-en-galicia-tras-mas-de-50-horas-de-cuatro-mujeres-pegadas-a-un-coche-7505396/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Termina el reto de Coruña The Style Outlets tras casi 53 horas: tres mujeres acuerdan vender el coche y repartirse el dinero",
-     "url": "https://www.elespanol.com/quincemil/vivir/20261214/mujeres-reparten-premio-fiat-coruna-the-style-outlets-horas-concurso/1003744493860_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 6
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere en una avalancha de nieve en Bulgaria un estudiante de Erasmus de la Universidade de Vigo",
-   "entradilla": "Un estudiante del campus de Ourense de la Universidade de Vigo murió en Bulgaria por una avalancha de nieve, según confirmó este lunes la universidad.",
-   "que_ha_pasado": [
-    "El joven cursaba el Grado de Ingeniería Aeroespacial en el campus de Ourense.",
-    "Estaba en Bulgaria con el programa de movilidad Erasmus+.",
-    "El accidente ocurrió durante una visita a una zona de montaña.",
-    "La Universidade de Vigo expresó su pesar por el fallecimiento."
-   ],
-   "por_que_importa": "Afecta a la comunidad universitaria de Vigo y recuerda los riesgos de la montaña invernal.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "universidade de vigo",
-    "ourense",
-    "erasmus",
-    "bulgaria",
-    "avalanchas"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Suceso trágico que afecta a una familia y a una comunidad universitaria.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Comunicado de la Universidade de Vigo del 14-12-2026, recogido por El País y elDiario.es.",
-     "url": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Bulgaria mountains snow",
-   "aviso": null,
-   "id": "72963c7182",
-   "fecha": "2026-12-14T20:26:21+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
-     "url": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere en una avalancha un estudiante de la Universidade de Vigo durante su Erasmus en Bulgaria",
-     "url": "https://www.eldiario.es/galicia/muere-avalancha-estudiante-universidade-vigo-durante-erasmus-bulgaria_1_13736349.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
-     "url": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha de nieve en Bulgaria",
-     "url": "https://www.abc.es/espana/galicia/muere-estudiante-universidad-vigo-avalancha-nieve-bulgaria-20261214200254-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Fallece en una avalancha de nieve en Bulgaria un estudiante de la Universidad de Vigo",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/14/sucesos-fallece-avalancha-bulgaria-estudiante-campus-orense-universidad-vigo-2077201.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha en Bulgaria",
-     "url": "https://www.20minutos.es/galicia/muere-un-estudiante-universidad-vigo-una-avalancha-bulgaria_7073399_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha en Bulgaria",
-     "url": "https://www.larazon.es/sociedad/muere-estudiante-universidad-vigo-avalancha-bulgaria_202612146b20407a086add055feb71e7.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere un estudiante de la Universidad de Vigo en una avalancha de nieve en Bulgaria",
-     "url": "https://www.eldebate.com/espana/galicia/20261214/muere-estudiante-universidad-vigo-avalancha-nieve-bulgaria_491726.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere en una avalancha en Bulgaria un estudiante de la Universidade de Vigo",
-     "url": "https://www.lavanguardia.com/local/galicia/20261214/11708465/muere-avalancha-bulgaria-estudiante-universidade-vigo.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere un estudiante español en una avalancha de nieve en Bulgaria",
-     "url": "https://www.diariodesevilla.es/espana/muere-estudiante-espanol-avalancha-nieve_0_2008739329.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere un estudiante español por una avalancha de nieve en Bulgaria",
-     "url": "https://www.libertaddigital.com/sucesos/2026-12-14/muere-un-estudiante-espanol-por-una-avalancha-de-nieve-en-bulgaria-7505539/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
-    "derecha": 5
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg/1280px-Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "kallerna",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Putin vuelve al G-20 invitado por Trump y niega ante los líderes que la guerra de Ucrania sea una invasión",
-   "entradilla": "Vladímir Putin participó este lunes en la cumbre del G-20 en el complejo de Trump en Doral (Florida), su primera presencia en el foro en casi cinco años. Ucrania no fue invitada.",
-   "que_ha_pasado": [
-    "Donald Trump invitó a Putin y declinó incluir a Ucrania, según El País y La Vanguardia.",
-    "Putin defendió ante los líderes que la guerra en Ucrania «no es una invasión ilegal», agradeció los esfuerzos de Trump y se dijo dispuesto a seguir negociando con Ucrania, EE UU y Europa.",
-    "Ursula von der Leyen le respondió: «Usted empezó la guerra, ¿por qué no la termina hoy?». Giorgia Meloni le pidió poner fin a la guerra, y Andy Burnham condenó la «ilegal invasión rusa».",
-    "Según elDiario.es, Trump abrió la cumbre defendiendo su gestión económica y recibió críticas por los aranceles y por su inacción ante la inteligencia artificial."
-   ],
-   "por_que_importa": "La presencia de Putin rompe su aislamiento en uno de los grandes foros mundiales y muestra la división entre EE UU y Europa sobre cómo terminar la guerra.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "g-20",
-    "putin",
-    "trump",
-    "ucrania",
-    "von der leyen",
-    "rusia"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a la seguridad europea y a la posición de España y la UE sobre la guerra de Ucrania.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Ve en la invitación una legitimación de la agresión rusa y un abandono de Ucrania por parte de Trump. Reclama que Europa tenga voz propia en cualquier negociación.",
-    "centro": "Sentar a Putin en el G-20 puede abrir una vía de diálogo, pero hacerlo sin Ucrania debilita la posición de quien fue atacado. La respuesta unánime de los líderes europeos marca la línea roja: la paz no puede premiar la invasión.",
-    "derecha": "Respalda la condena europea a la invasión y la defensa de Ucrania. Una parte valora que Trump intente forzar una negociación; otra advierte de que tratar a Putin como interlocutor normal sin concesiones previas es un error."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Defiende el apoyo a Ucrania y la posición común de la UE; probablemente critique que se dé tribuna a Putin sin Ucrania."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Mantiene el apoyo a Ucrania y probablemente rechace normalizar la presencia de Putin sin participación ucraniana."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Ha condenado la invasión, pero tiene afinidad con Trump y probablemente valore sus esfuerzos negociadores."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Probablemente critique que Trump dé voz a Putin y excluya a Ucrania, y pida una paz justa negociada con la UE."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Condena la invasión, pero suele priorizar la negociación y la desescalada frente a la vía militar; probablemente critique tanto a Putin como a Trump."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Crónicas de la cumbre del G-20 de El País, El Mundo y 20minutos del 14-12-2026.",
-     "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Trump National Doral Miami",
-   "aviso": null,
-   "id": "3759719165",
-   "fecha": "2026-12-14T20:26:21+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Putin vuelve al G-20 para defender ante los líderes mundiales en Doral que la guerra en Ucrania “no es una invasión ilegal”",
-     "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Putin intenta justificar la invasión de Ucrania ante la cumbre del G-20",
-     "url": "https://www.lavanguardia.com/internacional/20261214/11708451/putin-intenta-justificar-la-invasion-de-ucrania-ante-la-cumbre-del-g20.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Trump recibe reproches por su inacción ante la IA y los aranceles mientras da voz a Putin para defender la invasión de Ucrania en el G20",
-     "url": "https://www.eldiario.es/internacional/trump-recibe-reproches-inaccion-ia-aranceles-regala-tribuna-putin-defender-invasion-ucrania_1_13735909.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Putin niega la invasión de Ucrania ante el G20 y Von der Leyen le insta a poner fin a la guerra: \"¿Por qué no hoy?\"",
-     "url": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Von der Leyen desafía a Putin en el G20: «Usted empezó la guerra, ¿por qué no la termina hoy?»",
-     "url": "https://theobjective.com/internacional/2026-12-14/von-der-leyen-desafia-putin-empezo-guerra-no-termina-hoy/"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Andy Burnham reta a Putin en la cumbre del G20 y condena «sin reservas» la «ilegal invasión rusa de Ucrania»",
-     "url": "https://www.eldebate.com/internacional/20261214/andy-burnham-reta-putin-cumbre-g20-condena-reservas-ilegal-invasion-rusa-ucrania_491648.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Europa escenifica su desafío a Putin en el G20 de Trump",
-     "url": "https://www.larazon.es/internacional/europa-escenifica-desafio-putin-g20-miami_202612146b205264a2718e0ca321f72a.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 2,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El BCE da su visto bueno a Pablo Hernández de Cos como próximo presidente de la institución",
-   "entradilla": "El Consejo de Gobierno del Banco Central Europeo emitió este lunes un dictamen favorable a la candidatura del español Pablo Hernández de Cos para presidir la entidad.",
-   "que_ha_pasado": [
-    "El dictamen del BCE es un paso necesario antes del nombramiento formal.",
-    "El Consejo Europeo debe nombrarlo el 16 de diciembre.",
-    "Según La Razón, su mandato empezará el 8 de febrero de 2027.",
-    "El BCE no puso objeciones a las elecciones de los líderes de la UE para renovar su cúpula, según El País."
-   ],
-   "por_que_importa": "El presidente del BCE dirige la política monetaria que fija los tipos de interés de las hipotecas y préstamos en toda la zona euro, también en España.",
-   "categoria": "economia",
-   "etiquetas": [
-    "pablo hernández de cos",
-    "bce",
-    "banco de españa",
-    "consejo europeo",
-    "política monetaria"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "La presidencia del BCE influye en los tipos de interés que pagan la mayoría de hogares y empresas.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Reconoce que es un hito para España, pero recuerda sus advertencias como gobernador del Banco de España sobre el salario mínimo y las pensiones. Pide un BCE que tenga en cuenta el empleo además de la inflación.",
-    "centro": "Un español al frente del BCE es un éxito de influencia para el país y para su prestigio técnico. Habrá que ver cómo equilibra el control de la inflación con el crecimiento en una zona euro desigual.",
-    "derecha": "Valora su perfil técnico y su compromiso con la estabilidad de precios. Lo ve como garantía de rigor monetario frente al gasto público excesivo."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Probablemente valore su perfil técnico y la presencia española en la cúpula europea."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Probablemente respalde la candidatura de un español a la presidencia del BCE."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Probablemente celebre que sea español, pero mantiene su crítica a las instituciones de la UE."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Probablemente reconozca el hito, pero pida una política monetaria que no frene el empleo y los salarios."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Ha criticado en el pasado sus posiciones como gobernador del Banco de España sobre salario mínimo y pensiones."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Dictamen del Consejo de Gobierno del BCE del 14-12-2026, recogido por Europa Press y El País.",
-     "url": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "hito",
-    "titulo": "Pablo Hernández de Cos, presidente del BCE",
-    "motivo": "Nombramiento previsto el 16 de diciembre y mandato desde febrero de 2027; conviene seguir su gestión al frente de la política monetaria."
-   },
-   "busqueda_imagen": "European Central Bank building",
-   "aviso": null,
-   "id": "8b450aa06e",
-   "fecha": "2026-12-14T20:26:21+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El BCE respalda el nombramiento de Pablo Hernández de Cos como presidente de la institución",
-     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-respalda-nombramiento-pablo-hernandez-cos-presidente-institucion-20261214164758.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El BCE avala el nombramiento de Hernández de Cos para presidirlo",
-     "url": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El BCE avala el nombramiento de Hernández de Cos para presidirlo",
-     "url": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El BCE respalda el nombramiento de Pablo Hernández de Cos como nuevo presidente",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-respalda-nombramiento-cos-presidente-bce_7073308_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El BCE respalda al nombramiento de Pablo Hernández de Cos como presidente de la institución",
-     "url": "https://www.larazon.es/economia/el-bce-respalda-al-nombramiento-de-pablo-hernandez-de-cos-como-presidente-de-la-institucion_202612146b2012ceecb81f0eaeeb4dd8.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Los maquinistas validan las reparaciones de Adif en el AVE Madrid-Andalucía antes de su reapertura",
-   "entradilla": "El sindicato de maquinistas Semaf dio por buenas este lunes las mejoras de Adif en la línea de alta velocidad Madrid-Sevilla tras las pruebas con trenes sin pasajeros. Adif aún no ha fijado la fecha de reapertura.",
-   "que_ha_pasado": [
-    "Semaf contabiliza unas diez limitaciones de velocidad entre Madrid y Córdoba y prevé que la mayoría desaparezcan en enero.",
-    "La vía en el punto del accidente de Urda «ha quedado restituida en su totalidad», según Semaf, con una limitación temporal de velocidad a 160 km/h.",
-    "Las pruebas se hicieron con trenes sin viajeros.",
-    "Adif sigue a la espera de confirmar cuándo se retoma la circulación comercial."
-   ],
-   "por_que_importa": "La línea conecta Madrid con Córdoba, Sevilla y Málaga y la usan a diario miles de viajeros, que siguen sin servicio hasta la reapertura.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "adif",
-    "semaf",
-    "alta velocidad",
-    "madrid-sevilla",
-    "urda",
-    "ferrocarril"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta a un corredor ferroviario clave para Andalucía y Madrid.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Valora que se haya priorizado la seguridad antes de reabrir y pide más inversión pública en mantenimiento ferroviario frente a nuevas obras.",
-    "centro": "El aval de los maquinistas es una buena señal, pero el cierre muestra un déficit de mantenimiento. Falta saber la fecha de reapertura y cuándo se recuperarán los tiempos de viaje.",
-    "derecha": "Ve en el cierre un fallo de gestión de Adif y del Ministerio de Transportes, y pide explicaciones sobre el estado de la red antes del accidente."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Valoración de Semaf tras las pruebas, recogida por El País, La Vanguardia y Heraldo el 14-12-2026.",
-     "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "hito",
-    "titulo": "Reapertura del AVE Madrid-Andalucía tras el accidente de Urda",
-    "motivo": "Conviene seguir la fecha de reapertura y la retirada de las limitaciones de velocidad prevista para enero."
-   },
-   "busqueda_imagen": "AVE Madrid Sevilla tren",
-   "aviso": null,
-   "id": "016c12158a",
-   "fecha": "2026-12-14T20:26:21+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
-     "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los maquinistas validan las mejoras de Adif en la línea Madrid-Sevilla",
-     "url": "https://www.lavanguardia.com/vida/20261214/11708396/maquinistas-validan-mejoras-adif-linea-madrid-sevilla.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
-     "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los maquinistas validan las mejoras de Adif en línea Madrid-Andalucía en las pruebas de trenes sin pasajeros",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/14/maquinistas-validan-mejoras-adif-linea-madrid-andalucia-pruebas-trenes-sin-pasajeros-2077175.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Los maquinistas avalan las mejoras en la alta velocidad Madrid-Andalucía tras las pruebas de trenes sin viajeros",
-     "url": "https://www.libertaddigital.com/espana/2026-12-14/los-maquinistas-avalan-las-mejoras-en-la-alta-velocidad-madrid-andalucia-tras-las-pruebas-de-trenes-sin-viajeros-7505494/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Fiscalía pide citar como testigo al teniente coronel que dirigió a los militares en la crisis de Ceuta",
-   "entradilla": "La Fiscalía ha pedido a la jueza que investiga la entrada masiva en Ceuta que cite como testigo al jefe del dispositivo militar desplegado en la frontera.",
-   "que_ha_pasado": [
-    "El Ministerio Público quiere saber cómo se produjo la entrada masiva, quién dio las órdenes de intervención y qué instrucciones recibieron los militares.",
-    "El citado es el teniente coronel que dirigió a los militares desplegados en la frontera, según elDiario.es.",
-    "Según elDiario.es, la jueza ya ha citado a la número dos del Ministerio del Interior por un presunto delito contra la paz del Estado.",
-    "La decisión sobre la citación corresponde ahora a la jueza."
-   ],
-   "por_que_importa": "La investigación busca aclarar responsabilidades en la gestión de una frontera de la UE y en el uso del Ejército en ella.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "ceuta",
-    "fiscalía",
-    "ejército",
-    "frontera",
-    "ministerio del interior",
-    "inmigración"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta al control de fronteras y a posibles responsabilidades de altos cargos del Estado.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Pide aclarar si se respetaron los derechos de los migrantes y los límites del uso de militares en tareas de frontera. Advierte contra convertir la causa en un arma partidista.",
-    "centro": "La citación es lógica para reconstruir la cadena de mando. Lo importante es separar la responsabilidad política de la penal y esperar a lo que establezca la instrucción.",
-    "derecha": "Ve en la causa la prueba de un fallo grave en la protección de la frontera y exige que se depuren responsabilidades en Interior hasta el nivel que corresponda."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Probablemente apoye que se investigue hasta el final la gestión de Interior en la crisis."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Probablemente defienda la actuación de Interior y pida respetar la instrucción sin juicios paralelos."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Probablemente use la causa para exigir más control fronterizo y responsabilidades políticas."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Probablemente apoye la investigación, centrada en los derechos de los migrantes y el papel de los militares."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Probablemente pida investigar el trato a los migrantes y cuestione la militarización de la frontera."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Escrito de la Fiscalía a la jueza instructora, recogido por elDiario.es, La Vanguardia y El Confidencial el 14-12-2026.",
-     "url": "https://www.eldiario.es/politica/fiscalia-pide-citar-testigo-teniente-coronel-dirigio-militares-desplegados-ceuta_1_13735395.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Causa judicial por la entrada masiva en Ceuta",
-    "motivo": "Hay altos cargos de Interior citados y la Fiscalía amplía las diligencias; conviene seguir su evolución."
-   },
-   "busqueda_imagen": "Ceuta frontera",
-   "aviso": null,
-   "id": "152dd59dd3",
-   "fecha": "2026-12-14T20:26:22+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía pide que testifique un alto mando militar por la causa de Ceuta",
-     "url": "https://www.lavanguardia.com/politica/20261214/11708235/fiscalia-pide-testifique-alto-mando-militar-causa-ceuta.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Fiscalía pide citar como testigo al teniente coronel que dirigió a los militares desplegados en Ceuta",
-     "url": "https://www.eldiario.es/politica/fiscalia-pide-citar-testigo-teniente-coronel-dirigio-militares-desplegados-ceuta_1_13735395.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía pide interrogar al jefe del operativo militar desplegado en la frontera de Ceuta",
-     "url": "https://www.elconfidencial.com/espana/2026-12-14/la-fiscalia-pide-interrogar-al-jefe-del-operativo-militar-desplegado-en-la-frontera-de-ceuta_4483986/"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía pide interrogar al teniente coronel que dirigió el despliegue militar en Ceuta durante la entrada masiva",
-     "url": "https://www.elcorreo.com/politica/fiscalia-pide-interrogar-teniente-coronel-dirigio-despliegue-20261214150710-ntrc.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía pide a la jueza citar al jefe del dispositivo militar desplegado durante la entrada masiva en Ceuta",
-     "url": "https://www.20minutos.es/ceuta/fiscalia-pide-jueza-que-cite-jefe-dispositivo-militar-desplegado-durante-entrada-masiva-migrantes-ceuta_7073233_0.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía pide interrogar al teniente coronel que dirigió el despliegue militar en Ceuta durante la entrada masiva",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/15/fiscalia-pide-interrogar-teniente-coronel-dirigio-despliegue-militar-ceuta-durante-entrada-masiva-2077236.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía pide a Tardón la declaración como testigo del teniente coronel del ejército al mando durante la invasión",
-     "url": "https://www.libertaddigital.com/espana/2026-12-14/la-fiscalia-pide-a-tardon-la-declaracion-como-testigo-del-teniente-coronel-del-ejercito-al-mando-durante-la-invasion-7505369/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bandera_de_Ceuta_en_Chiclana.jpg/1280px-Bandera_de_Ceuta_en_Chiclana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Xemenendura",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Bandera_de_Ceuta_en_Chiclana.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Anticorrupción insiste en acusar a Zapatero de malversación por las joyas pese a que el juez lo descartó",
-   "entradilla": "La Fiscalía Anticorrupción considera «improcedente» que el juez descartara investigar al expresidente José Luis Rodríguez Zapatero por malversación y mantendrá esa acusación.",
-   "que_ha_pasado": [
-    "El juez José Luis Calama descartó la malversación y corrigió a la Fiscalía en una resolución anterior.",
-    "La fiscal María Elena Lorente sostiene en su escrito que esa decisión tiene un «nulo alcance procesal».",
-    "Anticorrupción invoca dos normas de 2003 y 2007 para defender que Zapatero debió entregar las gemas a Patrimonio Nacional.",
-    "Según la Fiscalía, las joyas «no pueden ser consideradas un regalo personal»."
-   ],
-   "por_que_importa": "Determinará si un expresidente del Gobierno debe responder penalmente por regalos recibidos durante su mandato y fija un criterio para futuros cargos públicos.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "zapatero",
-    "fiscalía anticorrupción",
-    "malversación",
-    "patrimonio nacional",
-    "caso joyas"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a un expresidente del Gobierno y a las normas sobre regalos a altos cargos.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Recuerda que el juez ya descartó la malversación y ve en la insistencia de la Fiscalía un exceso. Pide respetar la presunción de inocencia de Zapatero.",
-    "centro": "El choque entre juez y Fiscalía es una cuestión técnica: si las normas de 2003 y 2007 obligaban a entregar los regalos. Lo resolverá un tribunal superior; mientras, Zapatero no está acusado de malversación.",
-    "derecha": "Respalda a Anticorrupción y sostiene que los regalos institucionales pertenecen al Estado. Ve el caso como un ejemplo de que nadie debe estar por encima de la ley."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Probablemente apoye que se investigue a Zapatero también por malversación."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Probablemente defienda a Zapatero y se apoye en la decisión del juez de descartar la malversación."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Probablemente exija la imputación por malversación y lo enmarque en la corrupción del socialismo."
-    },
-    {
-     "partido": "sumar",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición pública sobre este punto concreto del caso."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición pública sobre este punto concreto del caso."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Escrito de la Fiscalía Anticorrupción contra la resolución del juez Calama, recogido por elDiario.es y Heraldo el 14-12-2026.",
-     "url": "https://www.eldiario.es/politica/fiscalia-ve-improcedente-negativa-juez-investigar-zapatero-malversacion-caso-joyas_1_13735871.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Caso de las joyas de Zapatero",
-    "motivo": "Causa abierta contra un expresidente del Gobierno, con un choque entre juez y Fiscalía sobre la malversación."
-   },
-   "busqueda_imagen": "Audiencia Nacional Madrid",
-   "aviso": null,
-   "id": "eeaa18424e",
-   "fecha": "2026-12-14T20:26:22+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Fiscalía ve “improcedente” la negativa del juez a investigar a Zapatero por malversación en el caso de las joyas",
-     "url": "https://www.eldiario.es/politica/fiscalia-ve-improcedente-negativa-juez-investigar-zapatero-malversacion-caso-joyas_1_13735871.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Anticorrupción desafía al juez y seguirá acusando de malversación a Zapatero por las joyas",
-     "url": "https://www.elcorreo.com/politica/anticorrupcion-desafia-juez-seguira-acusando-malversacion-zapatero-20261214164905-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía Anticorrupción desafía al juez y seguirá acusando de malversación a Zapatero por las joyas millonarias",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/14/fiscalia-anticorrupcion-desafia-juez-calama-malversacion-zapatero-por-las-joyas-millonarias-2077148.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Anticorrupción insiste en que se impute malversación a Zapatero por las joyas",
-     "url": "https://www.eldebate.com/espana/20261214/fiscalia-anticorrupcion-insiste-impute-malversacion-zapatero-joyas_491725.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Anticorrupción insiste en que se impute por malversación a Zapatero por las joyas",
-     "url": "https://www.diariodesevilla.es/espana/anticorrupcion-insiste-impute-malversacion-zapatero_0_2008738139.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Cultura compra por 950.000 euros el archivo de Carlos Saura para la Filmoteca Española",
-   "entradilla": "El Ministerio de Cultura ha adquirido por 950.000 euros gran parte del legado cinematográfico del director Carlos Saura, fallecido en 2023, que pasará a la Filmoteca Española.",
-   "que_ha_pasado": [
-    "El fondo incluye los guiones originales, anotados e ilustrados, de todas sus películas.",
-    "Contiene también fotografías realizadas y reveladas por el propio Saura, dibujos, planos, carteles y materiales de rodaje.",
-    "Incluye además objetos personales del director.",
-    "Las colecciones se incorporan a la Filmoteca Española."
-   ],
-   "por_que_importa": "Garantiza que el archivo de uno de los directores más importantes del cine español quede en manos públicas y accesible a investigadores.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "carlos saura",
-    "filmoteca española",
-    "ministerio de cultura",
-    "cine",
-    "patrimonio"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Relevante para el patrimonio cultural, sin efectos prácticos directos para los ciudadanos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de El País, La Vanguardia y elDiario.es del 14-12-2026 sobre la adquisición.",
-     "url": "https://www.eldiario.es/cultura/cine/ministerio-cultura-adquiere-fondo-carlos-saura-colecciones-filmoteca-espanola_1_13734855.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Filmoteca Española Cine Doré",
-   "aviso": null,
-   "id": "ae9924bada",
-   "fecha": "2026-12-14T20:26:22+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Ministerio de Cultura adquiere gran parte del legado cinematográfico de Carlos Saura: desvelamos en exclusiva su contenido",
-     "url": "https://elpais.com/cultura/2026-12-14/el-ministerio-de-cultura-adquiere-gran-parte-del-legado-cinematografico-de-carlos-saura-desvelamos-en-exclusiva-su-contenido.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Cultura adquiere los archivos de Carlos Saura para la Filmoteca Española",
-     "url": "https://www.lavanguardia.com/cultura/20261214/11708351/cultura-adquiere-archivos-carlos-saura-filmoteca-espanola.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Ministerio de Cultura adquiere el fondo de Carlos Saura para las colecciones de la Filmoteca Española",
-     "url": "https://www.eldiario.es/cultura/cine/ministerio-cultura-adquiere-fondo-carlos-saura-colecciones-filmoteca-espanola_1_13734855.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Cultura adquiere por 950.000 euros el archivo personal de Carlos Saura para Filmoteca Española",
-     "url": "https://www.elcorreo.com/culturas/cultura-adquiere-950000-euros-archivo-personal-carlos-20261214175527-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El consejero delegado de Mango declara que Isak Andic nunca quiso desheredar a su hijo Jonathan",
-   "entradilla": "Toni Ruiz, consejero delegado de Mango, ratificó ante la jueza que investiga la muerte de Isak Andic que el fundador no pretendía desheredar a su hijo Jonathan.",
-   "que_ha_pasado": [
-    "Ruiz afirmó que Jonathan Andic estaba «encantadísimo» con la fundación que planeaba su padre antes de morir en la montaña de Montserrat.",
-    "Según El Español, declaró que padre e hijo habían pactado la salida de Jonathan de la dirección y que sus discrepancias eran solo profesionales.",
-    "La Audiencia de Barcelona avaló la imputación de Jonathan Andic por homicidio, «sin excluir» que su padre cayera accidentalmente, según elDiario.es.",
-    "Jonathan Andic no ha sido juzgado y goza de la presunción de inocencia."
-   ],
-   "por_que_importa": "Es un caso judicial sobre la muerte del fundador de una de las mayores empresas textiles de España.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "mango",
-    "isak andic",
-    "jonathan andic",
-    "montserrat",
-    "juzgados"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Caso judicial con gran atención pública pero sin efectos para la mayoría de ciudadanos.",
-   "ambito": "autonomico",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Declaración de Toni Ruiz ante la jueza recogida por elDiario.es, 20minutos y El Español el 14-12-2026.",
-     "url": "https://www.eldiario.es/catalunya/consejero-delegado-mango-insiste-jueza-isak-andic-quiso-desheredar-hijo_1_13735495.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Montserrat mountain",
-   "aviso": "El Debate se refiere a Toni Ruiz como presidente de Mango; el resto de medios lo identifican como consejero delegado.",
-   "id": "32f220e110",
-   "fecha": "2026-12-14T20:26:22+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El consejero delegado de Mango insiste a la jueza que Isak Andic nunca quiso desheredar a su hijo",
-     "url": "https://www.eldiario.es/catalunya/consejero-delegado-mango-insiste-jueza-isak-andic-quiso-desheredar-hijo_1_13735495.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El CEO de Mango declara ante el juez que Isak Andic nunca le habló de desheredar a su hijo",
-     "url": "https://www.20minutos.es/cataluna/consejero-delegado-mango-afirma-que-jonathan-andic-estaba-encantadisimo-con-fundacion-solidaria_7073278_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El CEO de Mango declara que Isak Andic y su hijo Jonathan habían pactado su salida de la dirección de la compañía",
-     "url": "https://www.elespanol.com/reportajes/20261214/ceo-mango-declara-isak-andic-hijo-jonathan-pactado-salida-direccion-compania/1003744494089_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El presidente de Mango insiste ante la jueza en que Isak y Jonathan Andic no tenían problemas personales",
-     "url": "https://www.eldebate.com/espana/cataluna/20261214/presidente-mango-insiste-ante-jueza-isak-jonathan-andic-no-tenian-problemas-personales_491552.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Euroliga aplaza a enero la decisión sobre el sistema de franquicias",
-   "entradilla": "El comité ejecutivo de la Euroliga, reunido este lunes en Barcelona, no aprobó el cambio a un sistema de franquicias, que queda pendiente de una reunión en enero.",
-   "que_ha_pasado": [
-    "El comité ejecutivo se reunió en Barcelona.",
-    "No aprobó todavía el paso a un sistema de franquicias.",
-    "La decisión queda pendiente de una reunión del consejo en enero.",
-    "Según AS, el Real Madrid rompió el consenso entre los clubes."
-   ],
-   "por_que_importa": "El modelo de franquicias decidiría qué clubes tienen plaza fija en la competición europea de baloncesto.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "euroliga",
-    "baloncesto",
-    "real madrid",
-    "franquicias"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Afecta a clubes y aficionados del baloncesto europeo.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de AS del 14-12-2026.",
-     "url": "https://as.com/baloncesto/euroliga/el-real-madrid-rompe-la-disciplina-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Euroleague basketball",
-   "aviso": "Información de una sola fuente; no se detalla cuál fue la posición del Real Madrid.",
-   "id": "b879a4c917",
-   "fecha": "2026-12-14T20:26:22+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Real Madrid rompe el consenso",
-     "url": "https://as.com/baloncesto/euroliga/el-real-madrid-rompe-la-disciplina-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Enric Mas y Paula Blasi recogen el Premio AS tras ganar la Vuelta masculina y femenina",
-   "entradilla": "Los ciclistas Enric Mas y Paula Blasi, ganadores de la Vuelta masculina y femenina, recogieron juntos el Premio AS.",
-   "que_ha_pasado": [
-    "Es la primera vez que dos españoles ganan la edición masculina y femenina de la Vuelta, según AS.",
-    "Ambos recibieron el Premio AS.",
-    "Los dos correrán juntos en el Movistar a partir de 2027."
-   ],
-   "por_que_importa": "Es un hito para el ciclismo español, masculino y femenino a la vez.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "enric mas",
-    "paula blasi",
-    "la vuelta",
-    "ciclismo",
-    "movistar"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Reconocimiento deportivo sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de AS del 14-12-2026.",
-     "url": "https://as.com/ciclismo/mas_ciclismo/enric-mas-y-paula-blasi-una-foto-nunca-vista-en-la-vuelta-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Vuelta a España cycling",
-   "aviso": "Información de una sola fuente.",
-   "id": "abe1588af8",
-   "fecha": "2026-12-14T20:26:22+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Enric Mas y Paula Blasi, una foto nunca vista en La Vuelta",
-     "url": "https://as.com/ciclismo/mas_ciclismo/enric-mas-y-paula-blasi-una-foto-nunca-vista-en-la-vuelta-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Feijóo incorpora a un representante de Vox al equipo del PP para el traspaso de poderes",
    "entradilla": "Alberto Núñez Feijóo anunció este lunes, tras reunirse más de dos horas con Pedro Sánchez, que Vox designará a una persona para participar en el traspaso de poderes junto al equipo del PP.",
@@ -9096,6 +7597,1645 @@
     "izquierda": 2,
     "centro": 2,
     "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Detenido Nacho Vidal en Enguera (Valencia) por una presunta agresión sexual denunciada en Gavà",
+   "entradilla": "El actor y empresario Nacho Vidal, de 52 años, fue detenido este miércoles en su casa de Enguera por una supuesta agresión sexual denunciada ante los Mossos d'Esquadra en Gavà (Barcelona).",
+   "que_ha_pasado": [
+    "La denuncia se presentó en la comisaría de los Mossos d'Esquadra de Gavà; la Guardia Civil lo localizó y arrestó en su vivienda de Enguera.",
+    "Según ABC y El Español, pasará a disposición judicial el viernes en los juzgados de Gavà.",
+    "En abril fue condenado por tráfico de drogas, sin entrar en prisión a condición de no delinquir en cuatro años, según El País.",
+    "Tiene pendiente otro juicio por homicidio imprudente, en el que se le piden cuatro años de prisión; El Español sitúa ese juicio en 2027."
+   ],
+   "por_que_importa": "Es una detención, no una condena: un juez decidirá el viernes su situación. La nueva causa podría pesar sobre la condena suspendida de abril.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "nacho vidal",
+    "agresión sexual",
+    "guardia civil",
+    "mossos d'esquadra",
+    "gavà"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Caso individual con relevancia mediática, sin efectos sobre la población general.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: detención y antecedentes judiciales",
+     "url": "https://elpais.com/sociedad/2026-12-16/detenido-el-actor-porno-nacho-vidal-por-una-agresion-sexual.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: puesta a disposición judicial en Gavà",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: juicio pendiente por homicidio imprudente",
+     "url": "https://www.lavanguardia.com/vida/20261216/11710224/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Guardia Civil vehículo patrulla",
+   "aviso": "Se trata de una denuncia en fase inicial; rige la presunción de inocencia.",
+   "id": "cd934ab0b4",
+   "fecha": "2026-12-16T20:26:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Detenido el actor porno Nacho Vidal como presunto autor de una agresión sexual",
+     "url": "https://elpais.com/sociedad/2026-12-16/detenido-el-actor-porno-nacho-vidal-por-una-agresion-sexual.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual denunciada en Gavà",
+     "url": "https://www.lavanguardia.com/vida/20261216/11710224/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Detenido el actor porno Nacho Vidal por una presunta agresión sexual",
+     "url": "https://www.eldiario.es/comunitat-valenciana/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual_1_13741613.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Detienen a Nacho Vidal por un presunto delito de agresión sexual",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenido el actor porno Nacho Vidal en Enguera (Valencia) tras una denuncia por agresión sexual",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/detenido-actor-porno-nacho-vidal-enguera-valencia-denuncia-agresion-sexual-2077753.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenido Nacho Vidal por una presunta agresión sexual en Enguera",
+     "url": "https://www.20minutos.es/gente/detenido-actor-cine-para-adultos-nacho-vidal-por-una-supuesta-agresion-sexual_7074354_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido el actor porno Nacho Vidal en Enguera (Valencia) por una supuesta violación en Gavá: el viernes declara ante el juez",
+     "url": "https://www.elespanol.com/reportajes/20261216/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual-enguera-valencia/1003744497376_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual",
+     "url": "https://www.larazon.es/comunidad-valenciana/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual_202612166b22af3d13cce313d612d114.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Guardia Civil detiene a Nacho Vidal por agresión sexual",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261216/guardia-civil-detiene-nacho-vidal-agresion-sexual_492449.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Detienen a Nacho Vidal por presunta agresión sexual",
+     "url": "https://www.mundodeportivo.com/actualidad/20261216/1004263875/detienen-nacho-vidal-presunta-agresion-sexual-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual",
+     "url": "https://www.diariodesevilla.es/sociedad/detenido-actor-porno-nacho-vidal_0_2008755483.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Nuevo revés policial para Nacho Vidal tras su detención en Enguera por agresión sexual",
+     "url": "https://www.lasprovincias.es/sucesos/nuevo-reves-policial-nacho-vidal-tras-detencion-20261216150817-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Nacho Vidal, detenido por un presunto delito de agresión sexual",
+     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-16/nacho-vidal-detenido-por-un-presunto-delito-de-agresion-sexual-7506484/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 7
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg/1280px-Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "AdelfunsCastellae",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Rovi nombra consejera independiente a Soraya Sáenz de Santamaría para cubrir la vacante de Fátima Báñez",
+   "entradilla": "El consejo de la farmacéutica Rovi ha designado por cooptación a la exvicepresidenta del Gobierno como consejera externa independiente, según comunicó a la CNMV este miércoles.",
+   "que_ha_pasado": [
+    "El nombramiento se hizo a propuesta de la Comisión de Nombramientos y Retribuciones y se comunicó a la Comisión Nacional del Mercado de Valores.",
+    "Ocupa la plaza de la exministra de Trabajo Fátima Báñez, fallecida en el accidente ferroviario de Urda (Toledo).",
+    "Formará parte también de las comisiones de Auditoría y de Nombramientos y Retribuciones, según La Razón.",
+    "Sáenz de Santamaría, abogada del Estado y vicepresidenta en los Gobiernos de Mariano Rajoy, está vinculada desde 2019 a Cuatrecasas y es consejera de Moeve."
+   ],
+   "por_que_importa": "Afecta al gobierno corporativo de una cotizada española y reabre el debate sobre el paso de excargos públicos a consejos de empresas privadas.",
+   "categoria": "economia",
+   "etiquetas": [
+    "rovi",
+    "soraya sáenz de santamaría",
+    "fátima báñez",
+    "cnmv",
+    "consejos de administración"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Nombramiento en una empresa privada; interés informativo por el perfil político de la consejera.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Es otro ejemplo de puertas giratorias: exdirigentes que pasan a consejos de grandes empresas, en este caso de un sector regulado como el farmacéutico. Pide reglas de incompatibilidad más largas y estrictas.",
+    "centro": "El nombramiento es legal y sigue el procedimiento de la CNMV, y la candidata tiene perfil jurídico. La cuestión de fondo es si los plazos de incompatibilidad actuales son suficientes, y afecta por igual a excargos de todos los partidos.",
+    "derecha": "Una exdirigente con experiencia como abogada del Estado aporta valor a una empresa española, y tiene derecho a desarrollar su carrera profesional. Criticarlo solo por su pasado político sería un doble rasero, pues exministros de otros partidos han hecho lo mismo."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "sin posición clara",
+     "argumento": "Lo trataría como una decisión privada de una empresa sobre una profesional con trayectoria propia."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "No es previsible una posición oficial; el debate de las puertas giratorias también afecta a exministros socialistas."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Podría usarlo para criticar la cercanía entre los dirigentes del bipartidismo y los consejos de grandes empresas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Lo citaría como ejemplo de puertas giratorias y pediría endurecer las incompatibilidades de los excargos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Lo presentaría como prueba de la relación entre la élite política y las grandes empresas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Comunicación de Rovi a la CNMV sobre el nombramiento (registro de información de la CNMV)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: detalle del nombramiento por cooptación",
+     "url": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: trayectoria de la nueva consejera",
+     "url": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Rovi laboratorio farmacéutico",
+   "aviso": null,
+   "id": "3afbffb281",
+   "fecha": "2026-12-16T20:26:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+     "url": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+     "url": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+     "url": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rovi nombra consejera a la exvicepresidenta Soraya Saénz de Santamaría",
+     "url": "https://www.abc.es/economia/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-20261216185114-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rovi nombra consejera externa a Soraya Sáenz de Santamaría en sustitución de Fátima Báñez",
+     "url": "https://www.20minutos.es/lainformacion/empresas/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-para-sustituir-fatima-banez_7074462_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rovi nombra a Soraya Sáenz de Santamaría nueva consejera independiente en lugar de Fátima Báñez",
+     "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/rovi-nombra-soraya-saenz-santamaria-nueva-consejera-independiente/1003744497583_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rovi nombra consejera a la exvicepresidenta Soraya Saénz de Santamaría",
+     "url": "https://www.larazon.es/economia/rovi-nombra-consejera-a-la-exvicepresidenta-soraya-saenz-de-santamaria_202612166b22d2cce379b114e4dec791.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La farmacéutica Rovi nombra consejera a Soraya Sáenz de Santamaría para cubrir la vacante de Fátima Báñez",
+     "url": "https://www.eldebate.com/economia/20261216/farmaceutica-rovi-nombra-consejera-soraya-saenz-santamaria-cubrir-vacante-fatima-banez_492571.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La farmacéutica Rovi nombra a Soraya Sáenz de Santamaría como nueva consejera para cubrir la vacante de Fátima Báñez",
+     "url": "https://www.diariodesevilla.es/espana/farmaceutica-rovi-nombra-soraya-saenz_0_2008756758.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Syringe_Enoxaparin_Becat%2C_6000_I.E.%2C_Rovi-5480.jpg/1280px-Syringe_Enoxaparin_Becat%2C_6000_I.E.%2C_Rovi-5480.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Raimond Spekking",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Syringe_Enoxaparin_Becat,_6000_I.E.,_Rovi-5480.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un proyectil israelí mata a cascos azules en una base de la ONU en Siria; Israel lo atribuye a un error",
+   "entradilla": "Un ataque del ejército israelí contra una instalación de Naciones Unidas en el sur de Siria causó este miércoles la muerte de varios cascos azules. Israel reconoce el impacto y habla de un error.",
+   "que_ha_pasado": [
+    "La mayoría de medios cifra los muertos en cuatro; El País habla de dos y El Debate de tres.",
+    "Según elDiario.es, el secretario general de la ONU confirmó que dos de los fallecidos son nepalíes; ABC indica que los cuatro lo eran. Hay entre diez y quince heridos según el medio.",
+    "Las víctimas pertenecían a la Fuerza de Observación de la ONU desplegada en los Altos del Golán, según elDiario.es.",
+    "El ejército israelí admite que un proyectil de artillería impactó «por error» en la instalación y anuncia una investigación.",
+    "Desde la caída de Bashar al Asad en diciembre de 2024, Israel mantiene una zona de seguridad de facto en el sur de Siria, recuerda La Vanguardia."
+   ],
+   "por_que_importa": "Afecta a la seguridad de las misiones de paz de la ONU, en las que participan militares de muchos países, y a la tensión en la frontera entre Israel y Siria.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "israel",
+    "siria",
+    "onu",
+    "cascos azules",
+    "altos del golán"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Suceso grave con efectos diplomáticos, sin impacto directo en la vida de los ciudadanos españoles.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Atacar una base de la ONU, sea por error o no, muestra los riesgos de las operaciones militares israelíes fuera de su territorio. Exige una investigación independiente y no solo la del propio ejército.",
+    "centro": "Israel ha reconocido el impacto y abierto una investigación, lo que debe cumplirse con transparencia. Faltan datos básicos, empezando por el número de víctimas, y conviene esperar a la versión de la ONU.",
+    "derecha": "Israel ha admitido el error y ha anunciado una investigación, algo que no hacen otros actores de la región. Su presencia en el sur de Siria responde a un vacío de seguridad tras la caída de Asad."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Lamentaría las muertes y pediría una investigación, reconociendo a la vez el derecho de Israel a su seguridad."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Condenaría el ataque y reclamaría una investigación completa y la protección de las misiones de la ONU."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Lamentaría las víctimas, pero destacaría que Israel ha reconocido el error y defendería su derecho a protegerse."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Condenaría el ataque y pediría medidas de presión de la Unión Europea sobre Israel."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Condenaría el ataque y reclamaría sanciones y la suspensión de relaciones con Israel."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: confirmación del secretario general de la ONU sobre las víctimas",
+     "url": "https://www.eldiario.es/internacional/israel-mata-cascos-azules-onu-durante-operaciones-zona-ocupa-siria_1_13741554.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: reconocimiento del error por el ejército israelí",
+     "url": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: versión de los portavoces militares israelíes",
+     "url": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "UNDOF Golan Heights",
+   "aviso": "Los medios dan cifras distintas de muertos (dos, tres o cuatro) y de heridos.",
+   "id": "c866949132",
+   "fecha": "2026-12-16T20:26:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El ejército israelí mata a dos cascos azules en un ataque contra la misión de la ONU en el sur de Siria",
+     "url": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Israel mata “por error” a cuatro cascos azules de la ONU durante un operativo en Siria",
+     "url": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Israel mata a cuatro cascos azules de la ONU durante sus operaciones en Siria",
+     "url": "https://www.eldiario.es/internacional/israel-mata-cascos-azules-onu-durante-operaciones-zona-ocupa-siria_1_13741554.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un ataque del ejército israelí alcanza una posición de la ONU en Siria y mata a cuatro cascos azules",
+     "url": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos cuatro cascos azules muertos en un ataque «por error» de Israel a unas instalaciones de la ONU en Siria",
+     "url": "https://www.abc.es/internacional/dos-muertos-ataque-error-ejercito-israel-instalaciones-20261216163059-nt.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Israel mata a cuatro cascos azules de la misión de la ONU en Siria tras \"impactar accidentalmente\" con un proyectil en su base",
+     "url": "https://www.elespanol.com/mundo/oriente-proximo/20261216/israel-mata-cascos-azules-mision-onu-siria-impactar-accidentalmente-proyectil-base/1003744497428_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Mueren tres cascos azules tras un ataque israelí en una instalación de la ONU en el sur de Siria",
+     "url": "https://www.eldebate.com/internacional/20261216/tres-cascos-azules-caen-bajo-fuego-ejercito-israel-siria_492516.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/UNDOF_Golan_Heights_vehicle.JPG/1280px-UNDOF_Golan_Heights_vehicle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Spaceboyjosh",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:UNDOF_Golan_Heights_vehicle.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Aena sufre un acceso no autorizado y una filtración de documentos; los aeropuertos no se ven afectados",
+   "entradilla": "El gestor aeroportuario Aena informó este miércoles de que un agente externo accedió sin autorización a sus sistemas y filtró información de varios repositorios documentales.",
+   "que_ha_pasado": [
+    "Aena detectó el incidente el 14 de diciembre, según Diario de Sevilla, y lo comunicó en un comunicado este miércoles.",
+    "La compañía asegura que no ha afectado a la operativa de los aeropuertos de su red en España.",
+    "Aún no se ha determinado el volumen de datos comprometidos ni qué colectivos están afectados.",
+    "Ha informado a la Policía Nacional y a la Agencia Española de Protección de Datos, y dice haber adoptado medidas técnicas y organizativas para contener el incidente."
+   ],
+   "por_que_importa": "Aena gestiona infraestructuras críticas; si la filtración incluye datos personales, los afectados deberán ser informados y podrían estar expuestos a fraudes.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "aena",
+    "ciberataque",
+    "filtración de datos",
+    "aeropuertos",
+    "protección de datos"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a una infraestructura clave del Estado; el alcance real aún se desconoce.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Las empresas que gestionan servicios esenciales deben invertir más en ciberseguridad y rendir cuentas con rapidez. Los afectados tienen derecho a saber cuanto antes qué datos se han filtrado.",
+    "centro": "Aena ha comunicado el incidente y avisado a las autoridades, como exige la ley. Lo importante ahora es conocer el alcance y si hubo datos personales; sin esa información es pronto para juzgar su gestión.",
+    "derecha": "La sucesión de ciberataques a infraestructuras críticas exige reforzar la seguridad nacional y la cooperación con el sector privado. Hay que evitar el alarmismo mientras no se conozca el alcance."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Comunicado de Aena sobre el acceso no autorizado (16-12-2026)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: aviso a la Policía Nacional y a la AEPD",
+     "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: ausencia de efectos en la operativa aeroportuaria",
+     "url": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Aeropuerto Madrid-Barajas terminal",
+   "aviso": "Aena no ha precisado qué datos se han filtrado ni a cuántas personas afecta.",
+   "id": "2687301eac",
+   "fecha": "2026-12-16T20:26:54+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Aena sufre un acceso no autorizado externo y la filtración de datos",
+     "url": "https://www.eldiario.es/economia/aena-sufre-acceso-no-autorizado-externo-filtracion-datos_1_13742312.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Aena informa de un ciberataque: sufrió un acceso no autorizado y la filtración de datos",
+     "url": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Aena sufre un ciberataque y la filtración de datos",
+     "url": "https://www.20minutos.es/tecnologia/aena-sufre-un-ciberataque-filtracion-datos-diferentes-repositorios_7074499_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ciberataque a Aena: roban datos sin que por ahora \"se pueda determinar\" ni el volumen ni la cantidad de colectivos afectados",
+     "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "AENA sufre un ciberataque que provoca la filtración de información interna",
+     "url": "https://theobjective.com/economia/2026-12-16/aena-sufre-ciberataque-provoca-filtracion-informacion-interna/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Aena sufre una brecha de seguridad que deja al descubierto datos de sus repositorios",
+     "url": "https://www.eldebate.com/economia/20261216/aena-sufre-brecha-seguridad-deja-descubierto-datos-repositorios_492591.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Aena detecta un acceso externo no autorizado a sus sistemas y una filtración de datos",
+     "url": "https://www.diariodesevilla.es/espana/aena-detecta-acceso-externo-no_0_2008757050.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Centenares de personas despiden a Pasqual Maragall en la capilla ardiente del Palau de la Generalitat",
+   "entradilla": "Vecinos de Barcelona y de toda Cataluña hicieron este miércoles largas colas ante el Palau de la Generalitat para despedir al expresidente catalán y exalcalde de Barcelona.",
+   "que_ha_pasado": [
+    "La capilla ardiente se instaló en el Palau de la Generalitat; antes de abrir al público la cola casi rodeaba el edificio, según elDiario.es.",
+    "El presidente del Gobierno en funciones, Pedro Sánchez, la visitó antes de viajar a Bruselas.",
+    "Asistieron también la presidenta del Congreso, Francina Armengol, y la infanta Cristina, según El Mundo.",
+    "Acudieron el arzobispo emérito de Barcelona, Joan Josep Omella, y el arzobispo electo, Octavi Vilà, según La Razón."
+   ],
+   "por_que_importa": "Maragall fue una figura central de la política catalana y municipal; su despedida reúne a representantes de distintas instituciones.",
+   "categoria": "politica",
+   "etiquetas": [
+    "pasqual maragall",
+    "barcelona",
+    "generalitat de catalunya",
+    "capilla ardiente"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Acto de duelo con relevancia institucional en Cataluña, sin efectos prácticos.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: crónica de la despedida ciudadana",
+     "url": "https://www.eldiario.es/catalunya/barceloneses-despiden-pasqual-maragall-hoy-nadie-le-llega-suela-zapatos_1_13740158.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: autoridades asistentes",
+     "url": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palau de la Generalitat Barcelona",
+   "aviso": null,
+   "id": "ba1ca43f9e",
+   "fecha": "2026-12-16T20:26:54+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Pasqual Maragall, por Sciammarella",
+     "url": "https://elpais.com/opinion/2026-12-16/pasqual-maragall-por-sciammarella.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Elogio de Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709443/elogio-pasqual-maragall.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Los barceloneses se despiden de Pasqual Maragall: \"Hoy nadie le llega a la suela de los zapatos\"",
+     "url": "https://www.eldiario.es/catalunya/barceloneses-despiden-pasqual-maragall-hoy-nadie-le-llega-suela-zapatos_1_13740158.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
+     "url": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Pasqual Maragall y la memoria",
+     "url": "https://www.infolibre.es/opinion/vinetas/javirroyo/pasqual-maragall-memoria_131_2242787.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La curia barcelonesa se despide de Pasqual Maragall",
+     "url": "https://www.larazon.es/cataluna/curia-barcelonesa-despide-pasqual-maragall_202612166b22ac3513cce313d612ced5.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 3,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg/1280px-Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Reda Kerbush",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Ada Colau será la portavoz del Frente Amplio en el Congreso y anuncia una oposición sin tregua a Feijóo",
+   "entradilla": "El Grupo Plurinacional Frente Amplio acordó este miércoles, en su primera reunión, que Ada Colau sea su portavoz en el Congreso en la nueva legislatura.",
+   "que_ha_pasado": [
+    "En la reunión participaron diputados electos y representantes de comunes, Más Madrid, Izquierda Unida, Movimiento Sumar, Ara Més, Chunta Aragonesista y Verdes Equo.",
+    "Colau prometió no dar «ni un minuto de tregua» al futuro Gobierno de Feijóo y lo vinculó con la sentencia de la operación Kitchen.",
+    "Calificó al PSOE de «descabezado» y anunció que buscará «alianzas fraternas» con otras fuerzas progresistas, con o sin representación.",
+    "El papel de Emilio Delgado, cabeza de lista por Madrid el 29-N, sigue sin definirse, según 20minutos."
+   ],
+   "por_que_importa": "Define quién liderará una parte de la oposición de izquierdas en el Congreso frente al próximo Gobierno.",
+   "categoria": "politica",
+   "etiquetas": [
+    "ada colau",
+    "frente amplio",
+    "congreso de los diputados",
+    "oposición",
+    "feijóo"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a la organización de la oposición parlamentaria, no a medidas concretas.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Una oposición firme es necesaria ante un Gobierno de PP y Vox, y la izquierda debe reorganizarse sin esperar a un PSOE en transición. Colau aporta experiencia de gestión y liderazgo reconocido.",
+    "centro": "Nombrar portavoz es un paso normal de cualquier grupo nuevo. Anunciar oposición total antes de conocer las propuestas del Gobierno deja poco margen para acuerdos puntuales que interesen a los ciudadanos.",
+    "derecha": "Prometer «ni un minuto de tregua» antes de que haya Gobierno muestra una oposición de bloqueo. Vincular a Feijóo con hechos juzgados de etapas anteriores busca desgastar más que fiscalizar."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Criticaría que se anuncie una oposición frontal antes de conocer el programa de Gobierno."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "Inmerso en su reorganización interna, evitaría entrar en la disputa por el liderazgo de la izquierda."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Presentaría al Frente Amplio como una oposición radical y de bloqueo."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Defendería a Colau como portavoz y una oposición firme frente a PP y Vox."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "Compite por el mismo electorado y marcaría distancia sin pronunciarse sobre el nombramiento."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "infoLibre: acuerdo del grupo y formaciones participantes",
+     "url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: declaraciones de Colau",
+     "url": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: papel pendiente de Emilio Delgado",
+     "url": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "El Frente Amplio constituye su grupo en el Congreso con Ada Colau como portavoz."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados hemiciclo",
+   "aviso": null,
+   "id": "42257601fb",
+   "fecha": "2026-12-16T20:26:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Colau, designada portavoz del Frente Amplio en el Congreso, anuncia una oposición sin tregua a Feijóo",
+     "url": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Frente Amplio designa a Colau como portavoz en el Congreso y ella promete no dar \"ni un minuto de tregua\" a Feijóo",
+     "url": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Ada Colau será la portavoz de Frente Amplio en el Congreso",
+     "url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox",
+     "url": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Colau anima al Frente Amplio a ponerse a trabajar ante un PSOE \"descabezado\" del que \"no sabemos cuál va a ser su rumbo\"",
+     "url": "https://www.elespanol.com/espana/politica/20261216/colau-anima-frente-amplio-ponerse-trabajar-psoe-descabezado-no-sabemos-va-rumbo/1003744495695_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ada Colau será la portavoz por Frente Amplio en el Congreso en la próxima legislatura",
+     "url": "https://theobjective.com/espana/politica/2026-12-16/colau-portavoz-frente-amplio-congreso/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Rajoy respeta la condena a Fernández Díaz por Kitchen y dice que la responsabilidad política ya se saldó",
+   "entradilla": "El expresidente Mariano Rajoy aseguró este miércoles que respeta la condena a su exministro del Interior Jorge Fernández Díaz por la operación Kitchen y recordó que cabe recurso.",
+   "que_ha_pasado": [
+    "Rajoy afirmó que respeta la sentencia «más allá de que le pueda parecer bien o mal» y que «las responsabilidades políticas se sustanciaron hace unos cuantos años».",
+    "Subrayó que el procedimiento «no ha terminado» por los recursos; El Mundo habla de recursos que se presentarán y El Español de un fallo de la Audiencia Nacional ya recurrido.",
+    "La portavoz del Gobierno en funciones, Elma Saiz, exigió responsabilidades políticas: «Era mano derecha del presidente», y reprochó a Feijóo sus «frases vacías».",
+    "El PSOE reclama a Feijóo explicaciones y que pida perdón en nombre del PP, según El Español."
+   ],
+   "por_que_importa": "La condena afecta a un exministro del Interior por el uso de medios del Estado; el debate es si el PP actual debe asumir responsabilidades por ello.",
+   "categoria": "politica",
+   "etiquetas": [
+    "operación kitchen",
+    "mariano rajoy",
+    "jorge fernández díaz",
+    "audiencia nacional",
+    "pp"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Condena a un exministro del Interior con efectos sobre la confianza en las instituciones y el debate político.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Un ministro del Interior condenado por usar el aparato del Estado no se cierra con una dimisión pasada: el partido que gobernaba debe pedir perdón y aclarar quién más sabía. Decir que ya se asumieron responsabilidades es eludirlas.",
+    "centro": "La sentencia aún puede recurrirse y debe respetarse el proceso. Al mismo tiempo, la responsabilidad política no depende solo de la penal: conviene que los partidos expliquen qué controles fallaron, como se exige en casos de otros partidos.",
+    "derecha": "Rajoy respeta la sentencia y recuerda que no es firme. Los hechos corresponden a otra etapa, con dirigentes que ya no están, y el PSOE utiliza el caso para desviar la atención de sus propios procesos judiciales."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Respetaría la sentencia, recordaría que es recurrible y que la actual dirección no tuvo relación con aquellos hechos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Rechazaría que las responsabilidades estén saldadas y exigiría a Feijóo explicaciones y una petición de perdón."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Lo usaría para criticar la corrupción del bipartidismo sin cuestionar al futuro Gobierno con el que negocia."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Sostendría que el PP debe asumir responsabilidades por el uso de las cloacas del Estado."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Exigiría responsabilidades políticas y una investigación completa sobre el alcance de la trama."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: declaraciones de Mariano Rajoy",
+     "url": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: reacción de la portavoz del Gobierno en funciones",
+     "url": "https://www.20minutos.es/nacional/elma-saiz-exige-responsabilidades-politicas-tras-condena-fernandez-diaz-era-mano-derecha-entonces-presidente_7074417_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: estado del recurso y petición del PSOE",
+     "url": "https://www.elespanol.com/espana/politica/20261216/rajoy-sentencia-kitchen-responsabilidades-politicas-sustanciado-hace-anos/1003744496821_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Operación Kitchen: condena al exministro Jorge Fernández Díaz",
+    "motivo": "Seguir los recursos contra la sentencia de la Audiencia Nacional y las responsabilidades políticas que se reclaman."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid sede",
+   "aviso": "Los medios difieren sobre si la sentencia ya ha sido recurrida o lo será.",
+   "id": "b3feeec98c",
+   "fecha": "2026-12-16T20:26:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Rajoy respeta la condena a Fernández Díaz: \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+     "url": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rajoy dice que las responsabilidades políticas por la trama Kitchen \"se sustanciaron hace años\"",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/rajoy-responsabilidades-politicas-kitchen-sustanciaron-hace-anos-2077667.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Saiz exige responsabilidades políticas tras la condena a Fernández Díaz: \"Era mano derecha del presidente\"",
+     "url": "https://www.20minutos.es/nacional/elma-saiz-exige-responsabilidades-politicas-tras-condena-fernandez-diaz-era-mano-derecha-entonces-presidente_7074417_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rajoy, sobre la sentencia de 'Kitchen': \"Las responsabilidades políticas ya se han sustanciado hace unos cuantos años\"",
+     "url": "https://www.elespanol.com/espana/politica/20261216/rajoy-sentencia-kitchen-responsabilidades-politicas-sustanciado-hace-anos/1003744496821_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La condena a Jorge Fernández Díaz",
+     "url": "https://www.eldebate.com/opinion/20261216/condena-jorge-fernandez-diaz_492374.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rajoy se lava las manos con la Kitchen: \"La responsabilidad política ya se sustanció\"",
+     "url": "https://www.libertaddigital.com/espana/2026-12-16/mariano-rajoy-respeta-la-condena-a-fernandez-diaz-y-vuelve-a-asegurar-que-no-sabia-nada-de-la-kitchen-7506427/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Banco de España pide a los emisores de tarjetas seis medidas tras el ciberataque a Redsys",
+   "entradilla": "El Banco de España instó este miércoles a las entidades emisoras de tarjetas a revisar su actuación y a informar mejor a los clientes tras el ciberataque que afectó a Redsys.",
+   "que_ha_pasado": [
+    "El supervisor ha trasladado al sector seis medidas, según El País y Cinco Días; otros medios las describen como orientaciones.",
+    "Pide evaluar los riesgos, reforzar la vigilancia antifraude y revisar las políticas de las entidades.",
+    "Cuando exista un «riesgo financiero significativo», recomienda informar a los clientes «con claridad y sin alarma innecesaria».",
+    "Reclama una respuesta «rápida y proporcionada» ante futuros incidentes."
+   ],
+   "por_que_importa": "Afecta a millones de usuarios de tarjetas: las medidas buscan que sepan a tiempo si su tarjeta está en riesgo y que estén protegidos frente al fraude.",
+   "categoria": "economia",
+   "etiquetas": [
+    "banco de españa",
+    "redsys",
+    "ciberataque",
+    "tarjetas de pago",
+    "banca"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a la seguridad de los pagos con tarjeta de una gran parte de la población.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "El supervisor hace bien en exigir a la banca que proteja y avise a los clientes, que no deben cargar con las consecuencias de fallos ajenos. Deberían ser obligaciones vinculantes y no solo recomendaciones.",
+    "centro": "Las pautas son razonables: informar sin alarmar y reaccionar rápido. Falta saber si serán de obligado cumplimiento y cómo se supervisará que las entidades las aplican.",
+    "derecha": "Es positivo que el supervisor dé criterios claros, pero sin cargar al sector con más regulación de la necesaria. La responsabilidad debe repartirse también con quien sufrió el ataque y con la ciberseguridad del Estado."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Apoyaría reforzar la protección de los clientes con criterios proporcionados para el sector."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Respaldaría la actuación del supervisor y la protección de los consumidores."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Apoyaría proteger al cliente, pero criticaría cualquier carga regulatoria excesiva."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Pediría que las medidas sean obligatorias y que la banca asuma los costes del fraude."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Exigiría que las entidades respondan económicamente ante los clientes afectados."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Orientaciones del Banco de España a las entidades emisoras de tarjetas (16-12-2026)",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: las seis medidas exigidas al sector",
+     "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: recomendación de informar sin alarma",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Banco de España sede Cibeles",
+   "aviso": null,
+   "id": "178aabba25",
+   "fecha": "2026-12-16T20:26:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
+     "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Banco de España pide al sector que “revisen sus actuaciones” tras el ciberataque a las tarjetas",
+     "url": "https://www.lavanguardia.com/economia/20261216/11710369/banco-espana-pide-sector-revisen-actuaciones-ciberataque-tarjetas.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
+     "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Banco de España pide a la banca informar y proteger al cliente tras el ciberataque a Redsys",
+     "url": "https://theobjective.com/economia/2026-12-16/banco-espana-pide-banca-informar-proteger-cliente-ciberataque-redsys/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Banco_de_Espa%C3%B1a_%28Madrid%29_01.jpg/1280px-Banco_de_Espa%C3%B1a_%28Madrid%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Luis García ( Zaqarbal )",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "origen": "https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(Madrid)_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Repsol firma con PDVSA y las indias Reliance y ONGC Videsh un acuerdo para producir crudo en Venezuela",
+   "entradilla": "La petrolera estatal venezolana PDVSA firmó este miércoles un nuevo contrato de producción de gas y petróleo que operará Repsol junto a las compañías indias Reliance y ONGC Videsh.",
+   "que_ha_pasado": [
+    "Cada una de las tres empresas tendrá un tercio del bloque, según El Español, y Repsol será la operadora.",
+    "Repsol prevé elevar la producción bruta de crudo en el país un 50 % en un año y triplicarla en tres años.",
+    "El Debate cifra el objetivo en hasta 210.000 barriles diarios.",
+    "La firma la formalizó la presidenta de Venezuela, Delcy Rodríguez, según El Español."
+   ],
+   "por_que_importa": "Aumenta la exposición de una gran empresa española a Venezuela y puede influir en el suministro de crudo y en las relaciones con ese país.",
+   "categoria": "economia",
+   "etiquetas": [
+    "repsol",
+    "venezuela",
+    "pdvsa",
+    "petróleo",
+    "reliance"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Acuerdo empresarial relevante con efectos energéticos y diplomáticos, sin impacto inmediato en los ciudadanos.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Recuperar producción en Venezuela puede ayudar a la economía del país y a la seguridad energética, pero los acuerdos deben ser transparentes y beneficiar también a la población venezolana.",
+    "centro": "Es una operación empresarial con potencial económico para Repsol y riesgos políticos evidentes. Habrá que ver si se cumplen los objetivos de producción y en qué condiciones jurídicas opera la empresa.",
+    "derecha": "Defender los intereses de una empresa española es legítimo, pero hacer negocios con las autoridades venezolanas plantea dudas por su historial democrático y la seguridad jurídica en el país."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defendería los intereses de Repsol, pero subrayaría sus reservas sobre las autoridades venezolanas."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Lo vería como una oportunidad para una empresa española y para la seguridad energética."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Criticaría cualquier acuerdo que beneficie a las autoridades venezolanas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "Podría valorar la dimensión económica y pedir garantías sobre el uso de los ingresos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "Sin base suficiente para estimar una posición; podría centrarse en el papel de las multinacionales energéticas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País / Cinco Días: objetivos de producción anunciados por Repsol",
+     "url": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: reparto del bloque y firma",
+     "url": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: contrato con PDVSA",
+     "url": "https://theobjective.com/internacional/2026-12-16/venezuela-acuerdo-petrolero-repsol/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Repsol oil platform",
+   "aviso": null,
+   "id": "68db7cbd87",
+   "fecha": "2026-12-16T20:26:56+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Repsol se alía con las indias Reliance y ONGC Videsh para reactivar operaciones en Venezuela",
+     "url": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Repsol se alía con las indias Reliance y ONGC Videsh para reactivar operaciones en Venezuela",
+     "url": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Repsol firma un contrato con Venezuela para producir crudo en alianza con las indias ONGC y Reliance",
+     "url": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Venezuela firma un nuevo acuerdo petrolero con Repsol y las indias ONGC y Reliance",
+     "url": "https://theobjective.com/internacional/2026-12-16/venezuela-acuerdo-petrolero-repsol/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Venezuela firma un nuevo acuerdo petrolero con Repsol para producir hasta 210.000 barriles al día",
+     "url": "https://www.eldebate.com/economia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol-producir-hasta-210000-barriles-dia_492589.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Nueva York investiga qué sabía Nvidia de los vínculos de su consejero delegado con una supuesta espía china",
+   "entradilla": "Letitia James envió en noviembre una citación judicial a Nvidia para saber qué conocían su consejo y sus directivos sobre la relación de su consejero delegado con una presunta espía china.",
+   "que_ha_pasado": [
+    "La fiscal general de Nueva York, Letitia James, requirió información a la compañía mediante una citación en noviembre, según El País.",
+    "Es la segunda investigación estatal conocida sobre Nvidia y se suma a las de la Comisión de Bolsa y Valores y los departamentos de Justicia y Comercio de EE. UU., según elDiario.es.",
+    "Según medios estadounidenses citados por La Razón, se piden las comunicaciones de los directivos con la Casa Blanca y los departamentos de Justicia, Comercio y Estado desde el 1 de enero de 2023."
+   ],
+   "por_que_importa": "Nvidia es una de las mayores empresas tecnológicas del mundo y clave en la inteligencia artificial; el caso toca la rivalidad tecnológica entre EE. UU. y China.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "nvidia",
+    "jensen huang",
+    "letitia james",
+    "china",
+    "inteligencia artificial"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Investigación en EE. UU. sin efectos directos en España, aunque relevante para el sector tecnológico.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: citación de la fiscal general de Nueva York",
+     "url": "https://elpais.com/us/2026-12-16/la-fiscal-general-de-nueva-york-investiga-que-sabia-nvidia-de-la-relacion-entre-huang-y-la-supuesta-espia-china.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: otras investigaciones federales",
+     "url": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Nvidia headquarters Santa Clara",
+   "aviso": "Parte de la información procede de medios estadounidenses; el material recibido no incluye la versión de Nvidia.",
+   "id": "b146289d04",
+   "fecha": "2026-12-16T20:26:56+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La fiscal general de Nueva York investiga qué sabía Nvidia de la relación entre Huang y la supuesta espía china",
+     "url": "https://elpais.com/us/2026-12-16/la-fiscal-general-de-nueva-york-investiga-que-sabia-nvidia-de-la-relacion-entre-huang-y-la-supuesta-espia-china.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La fiscalía de Nueva York investiga qué sabía la cúpula de Nvidia sobre las relaciones de Huang con una espía china",
+     "url": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía de Nueva York abre una investigación a Nvidia por el escándalo de Jensen Huang",
+     "url": "https://www.larazon.es/internacional/fiscalia-nueva-york-abre-investigacion-nvidia-escandalo-jensen-huang_202612166b22e690182d56027db2fad3.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía de Nueva York investiga a Nvidia por el escándalo de Jensen Huang, según medios",
+     "url": "https://www.eldebate.com/internacional/20261216/fiscalia-nueva-york-investiga-nvidia-escandalo-jensen-huang-segun-medios_492594.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Nvidia, en el punto de mira de la Fiscalía de Nueva York por el escándalo de Jensen Huang",
+     "url": "https://www.diariodesevilla.es/mundo/nvidia-punto-mira-fiscalia-nueva_0_2008757122.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Gobierno en funciones, PP y Vox se reúnen este jueves en Moncloa para avanzar en el traspaso de poderes",
+   "entradilla": "Los equipos acordados por Pedro Sánchez y Alberto Núñez Feijóo celebran el jueves 17 de diciembre su primera reunión presencial en el Palacio de la Moncloa, con presencia de Vox.",
+   "que_ha_pasado": [
+    "Por el Gobierno en funciones acuden Félix Bolaños y Diego Rubio; por el PP, Alma Ezcurra y Marta Varela.",
+    "Vox envía a su secretaria general adjunta, Montserrat Lluís.",
+    "El objetivo es «avanzar» en el traspaso y «ordenar la recepción de documentación», según ABC; el PP pedirá informes para preparar los Presupuestos, según 20minutos.",
+    "Vox avisa de que acudir no le compromete a entrar en el Gobierno y quiere hablar de un programa común, según El Español."
+   ],
+   "por_que_importa": "Es el primer paso formal del relevo en el Gobierno de España y marca cómo se preparan las cuentas públicas del próximo Ejecutivo.",
+   "categoria": "politica",
+   "etiquetas": [
+    "traspaso de poderes",
+    "gobierno en funciones",
+    "pp",
+    "vox",
+    "moncloa"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Prepara el cambio de Gobierno, que afecta a todo el país.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Un traspaso ordenado es una buena práctica democrática, pero la participación de Vox anticipa su influencia en el próximo Gobierno. Conviene vigilar qué compromisos se negocian fuera del Parlamento.",
+    "centro": "Que Gobierno saliente y entrante se reúnan para traspasar información es una novedad positiva que evita improvisaciones. Falta conocer el papel exacto de Vox y si habrá acuerdo de programa.",
+    "derecha": "Recibir la información a tiempo permite al nuevo Gobierno preparar los Presupuestos sin perder meses. Incluir a Vox es coherente con la mayoría salida de las urnas."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defendería un traspaso ordenado para preparar cuanto antes los Presupuestos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Presentaría el traspaso como un ejercicio de responsabilidad institucional del Gobierno en funciones."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Participa, pero vincula su apoyo a un programa común y no se compromete a entrar en el Gobierno."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Aceptaría el traspaso institucional, pero criticaría la influencia de Vox en el futuro Gobierno."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "Sin base suficiente para estimar su posición sobre el procedimiento."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: confirmación de la asistencia de Vox",
+     "url": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: participantes y objetivos de la reunión",
+     "url": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: petición de informes para los Presupuestos",
+     "url": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "Gobierno en funciones, PP y Vox inician el traspaso de poderes con una reunión en Moncloa el 17 de diciembre."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Moncloa",
+   "aviso": "Libertad Digital indica que en la reunión solo actuarán como observadores; no queda claro a quién se refiere.",
+   "id": "568ef6cade",
+   "fecha": "2026-12-16T20:26:56+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso",
+     "url": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno se reúne con el PP y Vox este jueves para «avanzar» en el traspaso",
+     "url": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La primera reunión para el traspaso de poderes será mañana: el PP pedirá informes para preparar los Presupuestos y asistirá Vox",
+     "url": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Vox confirma que acudirá este jueves a la reunión de Moncloa para el traspaso de poderes y envía a Montse Lluis",
+     "url": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Vox elige a Montse Lluis para acudir a la reunión sobre el traspaso de poderes en Moncloa",
+     "url": "https://www.larazon.es/espana/vox-elige-montse-lluis-acudir-reunion-traspaso-poderes-moncloa_202612166b22af2d144bf17854db9608.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Vox elige a Montse Lluís, mujer de máxima confianza de Abascal, para el traspaso de poderes",
+     "url": "https://www.libertaddigital.com/espana/2026-12-16/vox-elige-a-montse-lluis-mujer-de-maxima-confianza-de-abascal-para-el-traspaso-de-poderes-7506511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El entrenador de Isak Andic declara que tenía artrosis en una rodilla pero buena forma física",
+   "entradilla": "Dos testigos declararon ante el juzgado que Isak Andic, fundador de Mango, estaba en buena forma física; su entrenador personal precisó que sufría artrosis en la rodilla derecha.",
+   "que_ha_pasado": [
+    "El entrenador personal confirmó una «dolencia» por artrosis en la rodilla derecha, aunque gozaba de buena condición física.",
+    "Según 20minutos, el entrenador dijo que se trataba con células madre.",
+    "Un amigo del empresario declaró que la relación entre padre e hijo era buena.",
+    "El Debate interpreta que el testimonio respalda la versión de la defensa."
+   ],
+   "por_que_importa": "Son declaraciones de testigos en una causa judicial aún abierta; el juzgado deberá valorarlas junto con el resto de pruebas.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "isak andic",
+    "mango",
+    "testigos",
+    "instrucción judicial"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Causa de interés mediático sin efectos para la población general.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: declaración de dos testigos",
+     "url": "https://elpais.com/espana/catalunya/2026-12-16/dos-testigos-constatan-ante-la-jueza-que-isak-andic-estaba-en-buena-forma-fisica.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: tratamiento y relación familiar",
+     "url": "https://www.20minutos.es/cataluna/entrenador-isak-andic-asegura-que-tenia-problemas-las-rodillas-seguia-un-tratamiento-medico-con-celulas-madre_7074305_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Montserrat montaña Cataluña",
+   "aviso": "El material recibido no detalla el objeto de la causa; son testimonios parciales y rige la presunción de inocencia.",
+   "id": "5af945dd40",
+   "fecha": "2026-12-16T20:26:57+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Dos testigos constatan ante la jueza que Isak Andic estaba en “buena forma” física",
+     "url": "https://elpais.com/espana/catalunya/2026-12-16/dos-testigos-constatan-ante-la-jueza-que-isak-andic-estaba-en-buena-forma-fisica.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El entrenador de Isak Andic confirma que sufría artrosis en una rodilla",
+     "url": "https://www.lavanguardia.com/sucesos/20261216/11710386/entrenador-isak-andic-confirma-sufria-artrosis-rodilla.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El entrenador de Isak Andic declara ante el juez que tenía problemas en las rodillas y se trataba con células madre",
+     "url": "https://www.20minutos.es/cataluna/entrenador-isak-andic-asegura-que-tenia-problemas-las-rodillas-seguia-un-tratamiento-medico-con-celulas-madre_7074305_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El entrenador de Isak Andic asegura que tenía problemas en las rodillas, respaldando la versión de la defensa",
+     "url": "https://www.eldebate.com/espana/cataluna/20261216/entrenador-isak-andic-asegura-tenia-problemas-rodillas-respaldando-version-defensa_492429.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Huijsen sufre un esguince de rodilla y no volverá a jugar con el Real Madrid hasta enero",
+   "entradilla": "El central del Real Madrid Dean Huijsen tiene un esguince en el ligamento lateral externo de la rodilla derecha y se perderá los dos próximos partidos.",
+   "que_ha_pasado": [
+    "No jugará el partido de Copa del Rey ante el Ávila ni el de A Coruña.",
+    "Su regreso se espera ante el Getafe, en el primer partido de 2027, según AS."
+   ],
+   "por_que_importa": "El Real Madrid pierde a un central titular durante las próximas semanas.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "dean huijsen",
+    "real madrid",
+    "lesión",
+    "copa del rey"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Noticia deportiva sin efectos fuera del ámbito del club.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: diagnóstico y fecha prevista de regreso",
+     "url": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: baja ante el Ávila",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263888/huijsen-lesionado-adios-enero.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Santiago Bernabéu",
+   "aviso": null,
+   "id": "2157ec83e7",
+   "fecha": "2026-12-16T20:26:57+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Huijsen, adiós hasta enero",
+     "url": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Huijsen, lesionado, adiós hasta enero",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263888/huijsen-lesionado-adios-enero.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
