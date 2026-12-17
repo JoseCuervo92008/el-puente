@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T20:26:57+00:00",
+ "actualizado": "2026-12-17T06:53:20+00:00",
  "noticias": [
   {
    "titular": "Feijóo incorpora a un representante de Vox al equipo del PP para el traspaso de poderes",
@@ -8080,11 +8080,27 @@
      "mirada": "derecha",
      "titulo": "Mueren tres cascos azules tras un ataque israelí en una instalación de la ONU en el sur de Siria",
      "url": "https://www.eldebate.com/internacional/20261216/tres-cascos-azules-caen-bajo-fuego-ejercito-israel-siria_492516.html"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Un bombardeo israelí a las fuerzas de la ONU en Siria mata a cuatro militares nepalíes",
+     "url": "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mueren cuatro cascos azules de la ONU en Siria por un ataque del Ejército israelí",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/16/bombardeo-israeli-fuerzas-onu-siria-mata-cuatro-cascos-azules-2077830.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 1,
+    "centro": 3,
     "derecha": 4
    },
    "imagen": {
@@ -8445,12 +8461,28 @@
      "mirada": "derecha",
      "titulo": "Ada Colau será la portavoz por Frente Amplio en el Congreso en la próxima legislatura",
      "url": "https://theobjective.com/espana/politica/2026-12-16/colau-portavoz-frente-amplio-congreso/"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Colau será la portavoz parlamentaria de Frente Amplio y se compromete a no dar “ni un minuto de tregua” al Gobierno",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-16/colau-sera-la-portavoz-parlamentaria-de-frente-amplio-y-se-compromete-a-no-dar-ni-un-minuto-de-tregua-al-gobierno.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Frente Amplio nombra portavoz a Colau para liderar la ofensiva contra el Gobierno de Feijóo",
+     "url": "https://www.libertaddigital.com/espana/2026-12-16/frente-amplio-nombra-portavoz-a-colau-para-liderar-la-ofensiva-contra-el-gobierno-de-feijoo-7506590/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
-    "izquierda": 2,
+    "izquierda": 3,
     "centro": 2,
-    "derecha": 2
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -8591,11 +8623,27 @@
      "mirada": "derecha",
      "titulo": "Rajoy se lava las manos con la Kitchen: \"La responsabilidad política ya se sustanció\"",
      "url": "https://www.libertaddigital.com/espana/2026-12-16/mariano-rajoy-respeta-la-condena-a-fernandez-diaz-y-vuelve-a-asegurar-que-no-sabia-nada-de-la-kitchen-7506427/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El exministro Jorge Fernández Díaz recurrirá la condena de 12 años",
+     "url": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El exministro del PP Fernández Díaz dedica su primera columna tras la condena por Kitchen a hablar de la Guerra Civil",
+     "url": "https://www.eldiario.es/rastreador/exministro-pp-fernandez-diaz-dedica-primera-columna-condena-kitchen-hablar-guerra-civil_132_13740358.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
+    "izquierda": 1,
+    "centro": 4,
     "derecha": 4
    },
    "imagen": {
@@ -8723,11 +8771,27 @@
      "mirada": "derecha",
      "titulo": "El Banco de España pide a la banca informar y proteger al cliente tras el ciberataque a Redsys",
      "url": "https://theobjective.com/economia/2026-12-16/banco-espana-pide-banca-informar-proteger-cliente-ciberataque-redsys/"
+    },
+    {
+     "fuente": "xataka",
+     "nombre": "Xataka",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys",
+     "url": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Banco de España exige transparencia tras el ataque a Redsys y pide sustituir las tarjetas en riesgo",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/17/banco-espana-exige-transparencia-tras-ataque-redsys-pide-sustituir-las-tarjetas-riesgo-2077847.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
+    "centro": 4,
     "derecha": 2
    },
    "imagen": {
@@ -8855,12 +8919,36 @@
      "mirada": "derecha",
      "titulo": "Venezuela firma un nuevo acuerdo petrolero con Repsol para producir hasta 210.000 barriles al día",
      "url": "https://www.eldebate.com/economia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol-producir-hasta-210000-barriles-dia_492589.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Repsol reactiva una operación en Venezuela que incrementa su producción hasta 210.000 barriles de petróleo al día",
+     "url": "https://www.lavanguardia.com/dinero/20261216/11710396/repsol-reactiva-operacion-venezuela-incrementa-produccion-210-000-barriles-petroleo-dia.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Repsol firma un nuevo acuerdo con Venezuela para reforzar su actividad en el país y avanzar en su objetivo de aumentar un 50% su producción",
+     "url": "https://www.larazon.es/economia/repsol-firma-un-nuevo-acuerdo-con-venezuela-para-reforzar-su-actividad-en-el-pais_202612166b22dfc7a7447d0a78c431ee.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Repsol firma un acuerdo petrolífero con Venezuela a pesar de las amenazas de Delcy a Feijóo",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-16/repsol-firma-un-acuerdo-petrolifero-con-venezuela-a-pesar-de-las-amenazas-de-delcy-a-feijoo-7506632/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
-    "derecha": 3
+    "centro": 2,
+    "derecha": 5
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
