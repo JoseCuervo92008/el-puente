@@ -1,344 +1,636 @@
 {
- "d63036a8ba": {
-  "titular": "Detenido el exciclista Óscar Freire por la presunta agresión a su exmujer y a un hombre en Cantabria",
-  "entradilla": "La Guardia Civil detuvo la noche del miércoles en Santillana del Mar (Cantabria) al exciclista Óscar Freire, triple campeón del mundo, por la presunta agresión a su exmujer y a un hombre que estaba con ella.",
+ "33e1e5f28c": {
+  "titular": "La Agencia Tributaria detecta consultas masivas no autorizadas de nombres y apellidos a partir del NIF",
+  "entradilla": "La Agencia Tributaria informó este jueves de que entre el 4 y el 9 de diciembre se hicieron consultas masivas no autorizadas en su sede electrónica para obtener el nombre y apellidos asociados a números de NIF.",
   "que_ha_pasado": [
-   "Los dos agredidos fueron atendidos en el Hospital Sierrallana de Torrelavega; el hombre sigue ingresado tras ser operado de un corte cerca de la yugular, según Europa Press.",
-   "Según El Mundo y 20minutos, Freire acudió a la vivienda de ella tras ver por las cámaras de seguridad que estaba acompañada.",
-   "En abril aceptó seis meses de alejamiento de su expareja por un delito leve de vejaciones, tras un juicio rápido en Torrelavega.",
-   "Está previsto que pase a disposición judicial este viernes, según La Razón."
+   "Las consultas se hicieron a través del sistema de ayuda para presentar el modelo 289, que exige autenticarse, según elDiario.es e infoLibre.",
+   "Según ABC y La Razón, se usaron certificados electrónicos que podrían haber sido sustraídos por los responsables.",
+   "Los datos obtenidos se limitan a la identidad: no se accedió a declaraciones, cuentas bancarias ni contraseñas, según El Mundo y La Razón.",
+   "Hacienda alerta de que esos datos pueden usarse para estafas por correo electrónico y SMS fraudulentos.",
+   "El incidente se suma a otros ciberataques recientes contra organismos españoles, como el de Aena citado por El Español."
   ],
-  "por_que_importa": "Es un caso de presunta violencia contra la pareja con un antecedente de condena reciente, lo que vuelve a poner el foco en el seguimiento de las órdenes de alejamiento.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "óscar freire",
-   "violencia de género",
-   "guardia civil",
-   "cantabria",
-   "ciclismo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Suceso con víctimas concretas y gran repercusión mediática, sin efectos generales.",
-  "ambito": "autonomico",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: detención, hospital y estado del hombre herido",
-    "url": "https://www.europapress.es/cantabria/noticia-detenido-exciclista-cantabro-oscar-freire-presunta-agresion-exmujer-hombre-estaba-ella-20261217101828.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: condena de abril a seis meses de alejamiento",
-    "url": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Guardia Civil Cantabria",
-  "aviso": "Hay detalles que varían entre medios: el lugar exacto (Santillana del Mar, Mijares o Torrelavega) y el delito de la condena de abril (vejaciones o injurias). Freire tiene derecho a la presunción de inocencia."
- },
- "43ff5ba470": {
-  "titular": "La Comisión Europea multa a TikTok con 1.910 millones por no mitigar el diseño adictivo de su aplicación",
-  "entradilla": "La Comisión Europea ha impuesto este jueves a TikTok una multa de 1.910 millones de euros por incumplir la Ley de Servicios Digitales (DSA) al no evaluar ni reducir los riesgos de su diseño adictivo, sobre todo para menores y adultos vulnerables.",
-  "que_ha_pasado": [
-   "Es la mayor sanción impuesta hasta ahora con la Ley de Servicios Digitales, que permite multas de hasta el 6 % de la facturación mundial anual.",
-   "La vicepresidenta de la Comisión, Henna Virkkunen, afirmó que la aplicación «funciona como una tragaperras» a la que los menores acceden 24 horas al día.",
-   "TikTok tiene hasta mayo de 2027 para presentar un plan de acción con límites de uso y salvaguardias.",
-   "La empresa considera la sanción inaceptable, la atribuye a «motivos políticos» y la recurrirá ante el Tribunal de Justicia de la UE."
-  ],
-  "por_que_importa": "Afecta a millones de usuarios europeos de la aplicación y fija un precedente sobre cómo la UE puede obligar a las plataformas a cambiar su diseño para proteger a los menores.",
+  "por_que_importa": "Cualquier contribuyente puede recibir mensajes fraudulentos que usen su nombre real para parecer creíbles. Desconfiar de correos y SMS que pidan datos o pagos en nombre de Hacienda es la principal protección.",
   "categoria": "tecnologia",
   "etiquetas": [
-   "tiktok",
-   "comisión europea",
-   "ley de servicios digitales",
-   "menores",
-   "redes sociales"
+   "agencia tributaria",
+   "ciberseguridad",
+   "protección de datos",
+   "estafas",
+   "nif"
   ],
   "impacto": 6,
-  "impacto_motivo": "Afecta a un colectivo amplio de usuarios, especialmente menores, en toda la UE.",
-  "ambito": "internacional",
+  "impacto_motivo": "Afecta potencialmente a un número amplio de contribuyentes por el riesgo de estafas, aunque los datos expuestos son limitados.",
+  "ambito": "nacional",
   "visiones": {
-   "izquierda": "Es una victoria de la regulación pública frente a modelos de negocio que lucran con la adicción de menores. Demuestra que la UE puede plantar cara a las grandes plataformas.",
-   "centro": "La sanción se apoya en una ley aprobada y la cuantía es disuasoria. Lo decisivo será si TikTok cambia de verdad su diseño y qué dicen los tribunales europeos en el recurso.",
-   "derecha": "Proteger a los menores es prioritario, aunque la responsabilidad empieza en las familias. Conviene que la UE aplique las normas por igual a todas las plataformas y no frene la innovación con exceso de burocracia."
+   "izquierda": "Lo relevante es que la Agencia Tributaria lo ha comunicado y ha avisado del riesgo de fraude. La respuesta debe ser reforzar la inversión en ciberseguridad pública y perseguir a quienes roban certificados.",
+   "centro": "El daño directo parece acotado a nombres y apellidos, pero el uso de certificados válidos muestra un fallo de control. Falta saber cuántos NIF se consultaron y por qué se tardó en detectarlo y comunicarlo.",
+   "derecha": "Es un fallo más en la seguridad de organismos públicos que custodian datos sensibles. El Gobierno debe explicar cuántos ciudadanos están afectados y qué responsabilidades hay."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Ha defendido limitar el acceso de los menores a redes sociales; respaldaría la sanción como protección de la infancia."
+    "postura": "con matices",
+    "argumento": "Previsiblemente exigirá explicaciones sobre el alcance del incidente y medidas de ciberseguridad en la Administración, sin cuestionar el aviso a los contribuyentes."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Ha apoyado la regulación europea de las plataformas digitales y la protección de menores en internet."
+    "argumento": "Defenderá la transparencia de la Agencia Tributaria al comunicar el incidente y alertar del riesgo de estafas."
    },
    {
     "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Probablemente compartiría la preocupación por los menores, con críticas al poder regulador de Bruselas."
+    "postura": "en contra",
+    "argumento": "Probablemente lo presentará como muestra de mala gestión de los datos de los ciudadanos por parte del Gobierno saliente."
    },
    {
     "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Defiende una regulación estricta de las grandes tecnológicas y de sus modelos basados en la atención."
+    "postura": "con matices",
+    "argumento": "Coherente con su programa, pedirá más medios públicos de ciberseguridad y protección de los datos personales."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Coherente con su crítica a las grandes plataformas digitales y a su impacto en la salud mental."
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar una posición específica."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Xataka: cuantía, base legal y tope del 6 % de la facturación",
-    "url": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app"
+    "descripcion": "Europa Press: comunicado de la Agencia Tributaria publicado en su web",
+    "url": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-consultas-masivas-no-autorizadas-nombres-apellidos-sede-electronica-20261217185057.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Español: plazo hasta mayo de 2027 y recurso de TikTok",
-    "url": "https://www.elespanol.com/invertia/observatorios/digital/20261217/bruselas-impone-tiktok-multa-record-diseno-adictivo-grave-riesgo-usuarios/1003744497995_0.html"
+    "descripcion": "elDiario.es: fechas del incidente y uso del modelo 289",
+    "url": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: alcance limitado a la identidad asociada al NIF",
+    "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Agencia Tributaria sede",
+  "aviso": "No se ha publicado cuántos contribuyentes se vieron afectados."
+ },
+ "d577196497": {
+  "titular": "La Fiscalía Europea registra con la UDEF la sede de Vox por los contratos de asistentes de Jorge Buxadé",
+  "entradilla": "Agentes de la UDEF, por encargo de la Fiscalía Europea, buscaron este jueves documentación y correos en la sede de Vox en la calle Bambú de Madrid, en una investigación por presunto fraude con fondos de la UE.",
+  "que_ha_pasado": [
+   "La Fiscalía Europea investiga posibles delitos de fraude al presupuesto de la UE, malversación y falsedad documental en contratos de asistentes del eurodiputado Jorge Buxadé.",
+   "El miércoles pidió al Parlamento Europeo que levante la inmunidad de Buxadé, necesaria para imputarlo.",
+   "Según La Razón, los agentes actuaron con autorización judicial en unas diligencias abiertas en 2025; El Español habla de dos asesores y una asistente.",
+   "Los medios difieren sobre la duración: infoLibre habla de ocho horas y The Objective de diez.",
+   "Según El Español, Vox lo calificó de \"coletazo final del sanchismo\"."
+  ],
+  "por_que_importa": "Afecta al tercer partido del Congreso mientras negocia con el PP la formación del nuevo Gobierno. Si la Eurocámara levanta la inmunidad, Buxadé podría ser investigado formalmente.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "vox",
+   "jorge buxadé",
+   "fiscalía europea",
+   "udef",
+   "parlamento europeo",
+   "fondos ue"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Investigación penal sobre un partido clave para la formación del próximo Gobierno.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Vox ha hecho bandera de la lucha contra la corrupción y ahora la Fiscalía Europea, independiente del Gobierno español, investiga el uso de fondos comunitarios por su líder en Bruselas. Debe aclararse antes de que entre en un Gobierno.",
+   "centro": "Es una investigación de un organismo europeo con aval judicial, no del Gobierno español, y Buxadé ni siquiera está imputado todavía. Conviene esperar a la decisión de la Eurocámara y a lo que se halle, sin dar por probados los hechos.",
+   "derecha": "La coincidencia con la negociación del nuevo Gobierno invita a sospechar de la oportunidad política. Buxadé tiene derecho a la presunción de inocencia y la investigación debe respetar las garantías."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Previsiblemente pedirá respeto a la investigación y a la presunción de inocencia, evitando que afecte a la negociación con Vox."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defenderá que la Fiscalía Europea actúe con independencia y señalará la contradicción con el discurso anticorrupción de Vox."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Ha calificado la actuación como el \"coletazo final del sanchismo\" y la presenta como persecución política."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Pedirá que se investigue a fondo el uso de fondos europeos y que Buxadé renuncie a la inmunidad."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Coherente con su discurso, exigirá depurar responsabilidades y criticará al PP por negociar con Vox."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: delitos investigados y petición de levantar la inmunidad",
+    "url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: actuación con autorización judicial y diligencias abiertas en 2025",
+    "url": "https://www.larazon.es/espana/fiscalia-europea-policia-practican-diligencias-investigacion-sede-vox_202612176b239f00a7447d0a78c48285.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: registro de la sede de Vox por la Fiscalía Europea",
+    "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": {
    "tipo": "juicio",
-   "titulo": "Recurso de TikTok ante el TJUE contra la multa de 1.910 millones por diseño adictivo",
-   "motivo": "La sanción se recurrirá y TikTok debe presentar un plan de cambios antes de mayo de 2027."
+   "titulo": "Investigación de la Fiscalía Europea a Jorge Buxadé (Vox) por los contratos de asistentes",
+   "motivo": "Pendiente de que el Parlamento Europeo decida sobre el suplicatorio y de su posible imputación."
   },
-  "busqueda_imagen": "Berlaymont Comisión Europea",
-  "aviso": null
+  "busqueda_imagen": "Parlamento Europeo Estrasburgo",
+  "aviso": "Jorge Buxadé no está imputado: la Fiscalía Europea necesita antes que el Parlamento Europeo levante su inmunidad."
  },
- "2d08e9f06c": {
-  "titular": "Muere un soldado de 21 años al volcar su vehículo en unas maniobras en Valladolid",
-  "entradilla": "Un militar del Ejército de Tierra de 21 años murió el miércoles por la noche al volcar el vehículo en el que viajaba en el campo de maniobras Renedo-Cabezón (Valladolid). Otros cuatro ocupantes iban con él.",
+ "bcd75e3ba6": {
+  "titular": "Gobierno en funciones, PP y Vox acuerdan reuniones técnicas de economía y política exterior para el traspaso",
+  "entradilla": "Los equipos del Gobierno en funciones, PP y Vox para el traspaso de poderes se reunieron este jueves 80 minutos en La Moncloa y acordaron una primera ronda técnica el próximo martes.",
   "que_ha_pasado": [
-   "El accidente ocurrió hacia las diez de la noche, según el 112 de Castilla y León citado por elDiario.es.",
-   "El soldado ocupaba el puesto de tirador, en la parte superior del todoterreno, según El País.",
-   "Estaba destinado en el Batallón «Zamora» del Regimiento de Infantería «Isabel la Católica» n.º 29, de la Brigada «Galicia» VII, con sede en Pontevedra, e ingresó en el Ejército en 2025.",
-   "La asociación ATME ha pedido apoyo a las familias, según Diario de Sevilla."
+   "Las reuniones técnicas abordarán las seis cuestiones que Alberto Núñez Feijóo planteó a Pedro Sánchez el lunes, según Europa Press.",
+   "Gobierno y PP calificaron el encuentro de \"cordial y productivo\" y acordaron intercambiar documentación.",
+   "Según El Mundo, el Gobierno prepara dosieres de expedientes pendientes y un documento que responderá a 93 peticiones.",
+   "El PP insistió en pedir que no se indulte al exfiscal general Álvaro García Ortiz; Félix Bolaños no lo aclaró.",
+   "La representante de Vox, Montserrat Lluis, apenas intervino, según El País y elDiario.es."
   ],
-  "por_que_importa": "Es un accidente mortal durante un ejercicio de instrucción, lo que obliga a revisar las condiciones de seguridad en las maniobras militares.",
-  "categoria": "sucesos",
+  "por_que_importa": "El traspaso ordenado de información define con qué datos empieza a gobernar el nuevo Ejecutivo. La cuestión del indulto al exfiscal general sigue abierta.",
+  "categoria": "politica",
   "etiquetas": [
-   "ejército de tierra",
-   "valladolid",
-   "accidente",
-   "brigada galicia vii",
-   "maniobras"
+   "traspaso de poderes",
+   "gobierno en funciones",
+   "pp",
+   "vox",
+   "félix bolaños",
+   "indulto"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Suceso con una víctima mortal; afecta directamente a una unidad militar y a su entorno.",
-  "ambito": "autonomico",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: lugar del accidente y edad del fallecido",
-    "url": "https://www.europapress.es/castilla-y-leon/noticia-fallece-militar-accidente-vehiculo-campo-maniobras-renedo-cabezon-valladolid-20261217090902.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: unidad de destino",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/17/muere-soldado-anos-durante-maniobras-valladolid-2077903.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ejército de Tierra vehículo maniobras",
-  "aviso": "Los medios no coinciden sobre los otros cuatro ocupantes: El País dice que salieron ilesos y otros medios hablan de heridos en estado estable."
- },
- "b2f89b3227": {
-  "titular": "La FundéuRAE elige «vivienda» como palabra del año 2026",
-  "entradilla": "La Fundación del Español Urgente (FundéuRAE), promovida por la RAE y la Agencia EFE, ha elegido «vivienda» como palabra del año 2026.",
-  "que_ha_pasado": [
-   "Se impuso a otras once candidatas: algoritmo, aura, cayuco, ciberataque, eclipse, elecciones, geopolítica, guerra híbrida, humano, migrante y transparencia.",
-   "La fundación justifica la elección en el peso que han tenido este año la subida de precios y la falta de oferta de vivienda.",
-   "La FundéuRAE describe el término como un «problema global» y «protagonista indiscutible de la actualidad»."
-  ],
-  "por_que_importa": "La elección refleja que el acceso a la vivienda ha sido el asunto que más ha marcado el debate público del año, incluido el político.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "fundéurae",
-   "rae",
-   "vivienda",
-   "lengua española",
-   "palabra del año"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Reconocimiento simbólico sin efectos prácticos, aunque refleja un problema que sí afecta a muchos ciudadanos.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: lista de finalistas",
-    "url": "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: motivo de la elección",
-    "url": "https://www.libertaddigital.com/sociedad/2026-12-17/la-fundeurae-elige-vivienda-como-palabra-del-ano-2026-por-delante-de-algoritmo-aura-o-cayuco-7506808/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Real Academia Española sede",
-  "aviso": null
- },
- "d50d8ea59d": {
-  "titular": "El papa León XIV recibirá a Juan Carlos I el sábado, su primera audiencia con un pontífice desde 2014",
-  "entradilla": "El papa León XIV recibirá este sábado en audiencia privada en el Vaticano al rey emérito Juan Carlos I. Será su primer encuentro con un pontífice desde su abdicación en 2014.",
-  "que_ha_pasado": [
-   "La audiencia, estrictamente privada, fue solicitada por el propio Juan Carlos I, según elDiario.es.",
-   "Será en el despacho del Palacio Apostólico; fuentes de Zarzuela confirmaron que la Casa del Rey fue informada previamente, según ABC.",
-   "El rey emérito viajó hace unos días a Roma desde Dubái, según elDiario.es.",
-   "El Español apunta que podría acompañarle una de sus hijas."
-  ],
-  "por_que_importa": "Es un gesto público de relevancia institucional para un exjefe del Estado que reside fuera de España desde 2020 y cuya situación sigue siendo objeto de debate.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "juan carlos i",
-   "león xiv",
-   "vaticano",
-   "casa real",
-   "monarquía"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Encuentro protocolario sin efectos prácticos para los ciudadanos.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "El encuentro no debe servir para blanquear la imagen de un exjefe del Estado cuya conducta fiscal y personal no se ha aclarado del todo ante los ciudadanos.",
-   "centro": "Es una audiencia privada pedida por el emérito y comunicada a Zarzuela. Su valor es sobre todo simbólico; lo relevante sigue siendo cómo se resuelve su eventual regreso a España.",
-   "derecha": "Es un gesto de normalidad hacia quien fue clave en la Transición. Recibirlo es coherente con el trato que el Vaticano da a antiguos jefes de Estado."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: lugar de la audiencia y confirmación de Zarzuela",
-    "url": "https://www.abc.es/espana/papa-leon-xiv-recibira-juan-carlos-sabado-20261217114139-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: primera visita a un papa en 12 años",
-    "url": "https://elpais.com/espana/2026-12-17/el-papa-leon-xiv-recibira-a-juan-carlos-i-el-proximo-sabado-en-audiencia-privada.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Palacio Apostólico Vaticano",
-  "aviso": null
- },
- "049650ff50": {
-  "titular": "El Constitucional avala negar la custodia compartida a padres acusados de violencia machista, con excepciones",
-  "entradilla": "El pleno del Tribunal Constitucional ha rechazado el recurso de Vox contra el artículo de la ley de protección de la infancia de 2021 que excluye la custodia compartida en casos de violencia, aunque aclara que el juez puede concederla de forma excepcional.",
-  "que_ha_pasado": [
-   "El TC declara constitucional la redacción del artículo 92.7 del Código Civil que excluye la custodia compartida cuando hay indicios de violencia.",
-   "La exclusión es la regla general, pero el juez puede mantener la custodia compartida «con carácter excepcional» si lo justifica en el interés superior del menor.",
-   "El ponente fue el magistrado Enrique Arnaldo; según El Español, el fallo contó con ocho votos de magistrados progresistas y conservadores.",
-   "La ley, conocida como «Ley Rhodes», fue aprobada en 2021."
-  ],
-  "por_que_importa": "Afecta a las familias con procesos de separación en los que hay denuncias por violencia: los jueces tendrán que motivar caso a caso la custodia en lugar de aplicar una exclusión automática.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "tribunal constitucional",
-   "custodia compartida",
-   "violencia de género",
-   "ley rhodes",
-   "vox"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Fija doctrina sobre la custodia de los hijos en un colectivo amplio de familias en conflicto.",
+  "impacto": 7,
+  "impacto_motivo": "Afecta a la transición entre Gobiernos, una pieza clave del funcionamiento del Estado.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "La sentencia confirma que un maltratador no puede ser un buen padre por defecto y protege a los menores. Preocupa que la excepción se use para mantener custodias en casos de riesgo.",
-   "centro": "El TC mantiene la protección del menor como regla y deja margen al juez para casos concretos. Habrá que ver cómo aplican los juzgados la excepción y con qué criterios.",
-   "derecha": "El fallo corrige el automatismo: una acusación no es una condena y la custodia debe decidirse caso a caso. Valora que se preserve la presunción de inocencia del progenitor."
+   "izquierda": "El Gobierno saliente está cumpliendo con un traspaso ordenado e institucional. La presencia de Vox en Moncloa para el traspaso es una novedad que muestra el peso que tendrá en el nuevo Ejecutivo.",
+   "centro": "Un traspaso con documentación y reuniones técnicas es una buena práctica que convendría institucionalizar. Queda por ver si el Gobierno entrega toda la información pedida y qué decide sobre el indulto.",
+   "derecha": "El nuevo Gobierno necesita conocer cuanto antes las cuentas y los expedientes abiertos. Que el Gobierno saliente no descarte indultar al exfiscal general condenado es un mal precedente."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Probablemente apoyaría la protección del menor y valoraría que el juez decida caso a caso."
+    "argumento": "Valora el tono de la reunión pero reclama la documentación pedida y que no se indulte al exfiscal general."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Impulsó la ley de 2021 y defendería que el TC avale su constitucionalidad."
+    "argumento": "Defiende que el Gobierno en funciones está facilitando un traspaso ordenado y prepara la documentación solicitada."
    },
    {
     "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Recurrió el artículo por considerar que vulnera la presunción de inocencia del progenitor acusado."
+    "postura": "sin posición clara",
+    "argumento": "Su representante apenas intervino; no hay base para estimar su valoración."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Respaldaría el aval a la ley, con reservas sobre el uso de la excepción."
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar su posición sobre el formato del traspaso."
    },
    {
     "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Defendería la exclusión de la custodia y criticaría que se abra la puerta a excepciones."
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar su posición."
    }
   ],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Sentencia del Pleno del Tribunal Constitucional sobre el recurso de Vox contra el art. 92.7 del Código Civil (ponente: Enrique Arnaldo)",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "Europa Press: acuerdo de reunión técnica el próximo martes",
+    "url": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: recurso de Vox y alcance del fallo",
-    "url": "https://www.eldiario.es/sociedad/constitucional-avala-padres-acusados-violencia-machista-pierdan-custodia-compartida_1_13741293.html"
+    "descripcion": "El Mundo: dosieres y documento de respuesta a 93 peticiones",
+    "url": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: ponente y posibilidad de excepción",
-    "url": "https://www.abc.es/sociedad/constitucional-rechaza-quitar-automaticamente-custodia-compartida-padres-20261217120054-nt.html"
+    "descripcion": "El País: petición del PP sobre el indulto al exfiscal general",
+    "url": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "juicio-fiscal-general",
+    "actualizacion": "El PP pide al Gobierno en funciones que no indulte a García Ortiz y Bolaños deja la posibilidad en el aire."
+   },
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Primera reunión del traspaso de poderes entre el Gobierno saliente, PP y Vox en La Moncloa."
+   }
+  ],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Traspaso de poderes al nuevo Gobierno tras el 29-N",
+   "motivo": "Seguir si el Gobierno saliente entrega la documentación pedida y en qué plazos."
+  },
+  "busqueda_imagen": "Palacio de la Moncloa",
+  "aviso": null
+ },
+ "a49d3d1fc4": {
+  "titular": "Andy Burnham propone sustituir la Cámara de los Lores británica por un Senado elegido",
+  "entradilla": "El primer ministro británico, Andy Burnham, anunció este jueves ante la Cámara de los Comunes que presentará un proyecto de ley para abolir la Cámara de los Lores y sustituirla por un Senado electo.",
+  "que_ha_pasado": [
+   "La Cámara de los Lores tiene unos 700 años de historia y sus miembros son nombrados de por vida, no elegidos en las urnas.",
+   "El nuevo órgano sería un \"Senado de Naciones y Regiones\", según El Mundo y El Español.",
+   "La propuesta forma parte de un plan a diez años que incluye más vivienda pública, más poder para los ayuntamientos y opciones para acercarse a la UE, según elDiario.es.",
+   "La Casa Real británica ha respondido con escepticismo y pide explicaciones al Gobierno, según La Vanguardia."
+  ],
+  "por_que_importa": "Sería el mayor cambio en el Parlamento británico en siglos y reabre el debate sobre la relación de Reino Unido con la UE.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "reino unido",
+   "andy burnham",
+   "cámara de los lores",
+   "brexit",
+   "reforma constitucional"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Cambio institucional relevante en otro país, con efecto indirecto en España a través de la relación UE-Reino Unido.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Que una cámara legislativa no la elija nadie es una anomalía democrática; sustituirla por un Senado electo y territorial moderniza el país, igual que la apuesta por vivienda pública.",
+   "centro": "La legitimidad democrática de una cámara electa es un argumento fuerte, pero el diseño importa: competencias, sistema de elección y encaje con los Comunes. Falta conocer el proyecto de ley.",
+   "derecha": "Desmontar una institución con siglos de historia por un plan político puede debilitar el contrapeso de una cámara de expertos. Acercarse a la UE contradice el resultado del referéndum del Brexit."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: anuncio ante la Cámara de los Comunes",
+    "url": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: contenido del plan a diez años",
+    "url": "https://www.eldiario.es/internacional/burnham-promete-cambiar-reino-unido-10-anos-vivienda-publica-trenes-baratos-revision-brexit_1_13742858.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: reacción de la Casa Real británica",
+    "url": "https://www.lavanguardia.com/internacional/20261217/11711117/burnham-anuncia-plan-sustituir-camara-lores-asamblea-electa.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Tribunal Constitucional España sede",
+  "busqueda_imagen": "House of Lords chamber",
   "aviso": null
  },
- "15460c148a": {
-  "titular": "Cataluña despide a Pasqual Maragall con un último acto institucional en el Palau de la Generalitat",
-  "entradilla": "Autoridades y familiares han celebrado este jueves en el Saló de Sant Jordi del Palau de la Generalitat el último acto de despedida a Pasqual Maragall, exalcalde de Barcelona y expresident, fallecido el domingo a los 85 años.",
+ "b1df1b8a03": {
+  "titular": "El empresario Javier Pérez Dolset niega ante el juez la reunión con Pedro Sánchez que apuntó la UCO",
+  "entradilla": "Javier Pérez Dolset, investigado en el llamado caso Leire, ha dicho al juez Santiago Pedraz que \"la reunión de Moncloa no existió\" y le pide que compruebe los registros de entrada al palacio.",
   "que_ha_pasado": [
-   "Maragall murió tras convivir casi dos décadas con el alzhéimer.",
-   "El acto cerró tres días de homenajes; el historiador Josep Maria Muñoz pronunció la glosa y lo definió como «una figura única e irrepetible».",
-   "Será enterrado en la intimidad familiar en Rupià (Girona), según El Mundo.",
-   "La Vanguardia recoge un elogio unánime al protocolo de despedida."
+   "La UCO halló mensajes de Dolset a terceros en los que decía que iba a reunirse o se había reunido con Sánchez; según El Español, ese día escribió a tres contactos mencionando la cita.",
+   "Dolset afirma que fue \"inexacto\" cuando dijo a un periodista que entraba en La Moncloa, según El País.",
+   "Sí reconoce dos reuniones en la sede del PSOE en Ferraz, en las que quería entregar audios del excomisario Villarejo y de Francisco Martínez, según Diario de Sevilla.",
+   "Pide que se requiera a Presidencia del Gobierno el registro de accesos y que se eliminen de la causa sus conversaciones con tres abogados.",
+   "La UCO ha pedido a Pedraz investigar a Sánchez como \"conocedor y beneficiario\" de la trama, según El Español."
   ],
-  "por_que_importa": "Maragall fue alcalde de Barcelona durante los Juegos Olímpicos de 1992 y presidente de la Generalitat, una de las figuras clave de la política catalana y española de las últimas décadas.",
-  "categoria": "politica",
+  "por_que_importa": "La existencia o no de esa reunión es relevante para saber si la investigación puede alcanzar al expresidente. El registro de accesos de Moncloa permitiría comprobarlo con un documento oficial.",
+  "categoria": "justicia",
   "etiquetas": [
-   "pasqual maragall",
-   "generalitat de cataluña",
-   "barcelona",
-   "obituario",
-   "psc"
+   "caso leire",
+   "pérez dolset",
+   "pedro sánchez",
+   "uco",
+   "audiencia nacional",
+   "santiago pedraz"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Acto institucional de homenaje con relevancia simbólica en Cataluña.",
-  "ambito": "autonomico",
+  "impacto": 6,
+  "impacto_motivo": "Investigación judicial que puede afectar al expresidente del Gobierno y al PSOE.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "El propio investigado desmiente la reunión y pide una prueba objetiva para comprobarlo. Buena parte de lo que apunta la UCO se basa en lo que terceros decían de Sánchez, no en hechos acreditados.",
+   "centro": "Hay una contradicción entre los mensajes de Dolset y su versión actual. El registro de accesos de Moncloa puede zanjarlo; hasta entonces, ninguna de las dos versiones está probada.",
+   "derecha": "Dolset presumió por escrito de reunirse con Sánchez y ahora lo niega cuando le perjudica. Sus reuniones reconocidas en Ferraz muestran contactos con el PSOE que el juez debe aclarar."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Previsiblemente considerará poco creíble el desmentido y pedirá que se investigue la relación de la trama con el PSOE."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defenderá que el desmentido confirma que Sánchez no tuvo relación con Dolset."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Coherente con su historial, insistirá en que Sánchez debe ser investigado."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar una posición."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar una posición."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: escrito de Dolset al juez",
+    "url": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: reuniones reconocidas en Ferraz",
+    "url": "https://www.diariodesevilla.es/espana/perez-dolset-niega-reunion-sanchez_0_2008761848.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: mensajes de Dolset y petición de la UCO",
+    "url": "https://www.elespanol.com/espana/tribunales/20261217/perez-dolset-dice-juez-reunion-moncloa-no-existio-alardeado-leire-llegaban-sanchez/1003744498065_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Caso Leire (Audiencia Nacional, juez Santiago Pedraz)",
+   "motivo": "La UCO ha pedido investigar al expresidente Sánchez; conviene seguir si el juez lo acepta."
+  },
+  "busqueda_imagen": "Audiencia Nacional Madrid",
+  "aviso": "Ni la reunión ni su inexistencia están acreditadas: dependen de pruebas que el juez aún no ha recabado."
+ },
+ "2874c93b9f": {
+  "titular": "Acciona absorberá su filial de renovables, valorada en 6.400 millones, cinco años después de sacarla a Bolsa",
+  "entradilla": "Acciona anunció este jueves que absorberá su filial de renovables, de la que ya controla el 91 %, mediante un canje de acciones que valora el 100 % de la compañía en unos 6.400 millones de euros.",
+  "que_ha_pasado": [
+   "Acciona ofrecerá 0,1067 acciones propias por cada título de Acciona Energía y prevé completar la fusión en abril de 2027, según El Mundo.",
+   "La valoración queda por debajo de los 26,7 euros por acción de la salida a Bolsa de hace cinco años; elDiario.es calcula un 26 % menos.",
+   "Antes, el grupo sondeó sin éxito vender la filial a fondos por una valoración superior, de hasta 10.000 millones según elDiario.es."
+  ],
+  "por_que_importa": "Afecta a los accionistas minoritarios de Acciona Energía, que recibirán acciones de la matriz por debajo del precio de salida a Bolsa, y a una de las grandes empresas de renovables del país.",
+  "categoria": "economia",
+  "etiquetas": [
+   "acciona",
+   "acciona energía",
+   "renovables",
+   "bolsa",
+   "fusión"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Operación corporativa relevante para accionistas y el sector energético, sin efecto directo en la mayoría de ciudadanos.",
+  "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: crónica del acto en el Palau",
-    "url": "https://www.eldiario.es/catalunya/autoridades-familiares-despiden-pasqual-maragall-ultima-ceremonia-homenaje-palau-generalitat_1_13743031.html"
+    "descripcion": "El Mundo: ecuación de canje y calendario",
+    "url": "https://www.elmundo.es/economia/empresas/2026/12/17/6b23f60be4d4d888188b45c9.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: valoración frente al precio de la OPV",
+    "url": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: intento previo de venta a fondos",
+    "url": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "parque eólico España",
+  "aviso": null
+ },
+ "c1f657808e": {
+  "titular": "La Fiscalía pide investigar a 38 personas vinculadas a la seguridad marroquí por la entrada masiva en Ceuta",
+  "entradilla": "La Fiscalía ha pedido a la jueza de la Audiencia Nacional María Tardón investigar los movimientos de 38 personas presuntamente vinculadas a los servicios de seguridad marroquíes en Ceuta antes de las entradas masivas del 30 y 31 de julio.",
+  "que_ha_pasado": [
+   "La Fiscalía señala un aumento significativo de su presencia en Ceuta en los días previos a las entradas, según infoLibre.",
+   "Pide además 13 diligencias para reconstruir la actuación de la Guardia Civil: qué información tenía desde el 25 de julio y qué decisiones se tomaron sobre los refuerzos.",
+   "Se apoya en un informe del CENIF; El Español habla de 62 agentes identificados en Ceuta 24 horas antes y Libertad Digital, de más de 200 personas.",
+   "Las cifras de personas que entraron varían según el medio; El Español habla de 100.000."
+  ],
+  "por_que_importa": "Lo que se investiga es si hubo una actuación organizada desde Marruecos y si la respuesta española fue la adecuada, dos cuestiones clave para la seguridad de la frontera.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "ceuta",
+   "marruecos",
+   "fiscalía",
+   "audiencia nacional",
+   "guardia civil",
+   "inmigración"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta a la seguridad fronteriza y a la relación con Marruecos, con efecto directo en Ceuta.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Hay que esclarecer los hechos sin convertir a los migrantes en amenaza. La relación con Marruecos exige firmeza diplomática pero también evitar una escalada.",
+   "centro": "Es razonable investigar tanto la posible implicación marroquí como la actuación de la Guardia Civil. Las cifras que circulan varían mucho y conviene esperar a lo que acrediten las diligencias.",
+   "derecha": "Si se confirma que agentes marroquíes organizaron la entrada, es un ataque a la integridad territorial y el Gobierno debe responder con firmeza. También hay que saber por qué no se reforzó antes la frontera."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Previsiblemente respaldará la investigación y pedirá explicaciones sobre la respuesta del Gobierno saliente."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Previsiblemente apoyará la investigación judicial, defendiendo la actuación de los cuerpos de seguridad y la relación con Marruecos."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Coherente con su discurso, pedirá firmeza frente a Marruecos y control de la frontera."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Probablemente apoyará investigar, poniendo el foco en los derechos de los migrantes."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Probablemente criticará la política hacia Marruecos y pedirá garantías para los migrantes."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "infoLibre: escrito de la Fiscalía a la jueza María Tardón",
+    "url": "https://www.infolibre.es/justicia/fiscalia-pide-investigar-movimientos-38-personas-seguridad-marroqui-ceuta_1_2242913.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: 13 diligencias sobre la Guardia Civil",
+    "url": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: informe del CENIF",
+    "url": "https://www.elespanol.com/espana/tribunales/20261217/fiscal-pide-investigar-cruce-ceuta-espias-marroquies-decidio-despliegue-guardia-civil-asalto/1003744498581_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Investigación en la Audiencia Nacional por la entrada masiva en Ceuta del 30 y 31 de julio de 2026",
+   "motivo": "Causa abierta con posible implicación de servicios marroquíes y revisión de la actuación de la Guardia Civil."
+  },
+  "busqueda_imagen": "frontera Ceuta",
+  "aviso": "Las cifras de agentes identificados y de personas que entraron varían entre medios y no están confirmadas oficialmente."
+ },
+ "0fa4020e2d": {
+  "titular": "El BCE sube los tipos de interés por tercera vez este año y deja la tasa de depósito en el 2,75 %",
+  "entradilla": "El Consejo de Gobierno del Banco Central Europeo subió este jueves los tipos 25 puntos básicos para frenar la inflación provocada por la crisis energética.",
+  "que_ha_pasado": [
+   "La facilidad de depósito queda en el 2,75 %, las operaciones principales de financiación en el 2,90 % y la facilidad marginal de préstamo en el 3,15 %.",
+   "Es la tercera subida de 2026; los tipos no estaban en ese nivel desde enero de 2025, según ABC.",
+   "El BCE explica que la perturbación energética que empezó en marzo ha sido más persistente de lo previsto.",
+   "Según El Español, los mercados esperan otra subida en marzo de 2027, en el estreno de Pablo Hernández de Cos como presidente."
+  ],
+  "por_que_importa": "Encarece las hipotecas a tipo variable y los créditos, y mejora algo la remuneración del ahorro. Afecta a millones de hogares y empresas.",
+  "categoria": "economia",
+  "etiquetas": [
+   "bce",
+   "tipos de interés",
+   "inflación",
+   "hipotecas",
+   "euríbor"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Afecta a la mayoría de hogares con hipoteca o crédito y al conjunto de la economía.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Subir tipos castiga a los hogares endeudados por una inflación que viene de la energía, no de un exceso de demanda. Hacen falta medidas que protejan a los hipotecados más vulnerables.",
+   "centro": "El BCE intenta evitar que la inflación energética se enquiste, a costa de enfriar la economía. El efecto en las hipotecas dependerá del euríbor y de si llega otra subida en marzo.",
+   "derecha": "La subida es la respuesta lógica para proteger el poder adquisitivo frente a la inflación. Los Gobiernos deben acompañarla con disciplina fiscal y no con más gasto."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Previsiblemente respetará la independencia del BCE y atribuirá a la política económica nacional el margen para aliviar a los hogares."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Respetará la decisión del BCE y defenderá medidas de protección para hipotecados."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Probablemente criticará el impacto en las familias y la política energética europea."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Coherente con su programa, criticará que la subida recaiga sobre los hogares endeudados."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Probablemente pedirá medidas sobre la banca y protección a los hipotecados."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: decisión del Consejo de Gobierno del BCE y nuevos tipos",
+    "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: explicación del BCE sobre la perturbación energética",
+    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-sube-los-tipos-interes-por-tercera-vez-ano-los-situa-2-75-prever-una-inflacion-mas-alta_7074822_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Banco Central Europeo Fráncfort",
+  "aviso": null
+ },
+ "51c765f1b1": {
+  "titular": "Salvador Illa recibe este viernes a Carles Puigdemont en el Palau de la Generalitat",
+  "entradilla": "El presidente de la Generalitat, Salvador Illa, recibirá este viernes a las 14:00 al líder de Junts, Carles Puigdemont, en el Palau de la Generalitat, tras el pleno del Parlament.",
+  "que_ha_pasado": [
+   "Será la segunda reunión institucional entre ambos y la primera en Cataluña tras el regreso de Puigdemont desde Bélgica, según Diario de Sevilla.",
+   "Según El País, Illa le dispensará el mismo trato que a otros expresidentes de la Generalitat."
+  ],
+  "por_que_importa": "Es un gesto de normalización institucional con el expresidente que estuvo fuera de España, y llega en plena formación del nuevo Gobierno central.",
+  "categoria": "politica",
+  "etiquetas": [
+   "salvador illa",
+   "carles puigdemont",
+   "generalitat",
+   "junts",
+   "cataluña"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Relevante para la política catalana y para la relación con un partido con peso en el Congreso.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Recibir a un expresidente con el trato institucional que le corresponde es normalizar la convivencia en Cataluña tras años de conflicto.",
+   "centro": "El trato protocolario a los expresidentes es habitual. Lo relevante será si la reunión tiene contenido político y qué acuerdos se derivan.",
+   "derecha": "Recibir con honores a quien protagonizó el proceso de 2017 legitima un desafío al Estado que no ha sido reparado."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Previsiblemente criticará el trato institucional a Puigdemont."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defenderá la reunión como parte de la normalización institucional en Cataluña."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Coherente con su historial, rechazará cualquier reconocimiento a Puigdemont."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Probablemente apoyará el diálogo institucional."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar una posición."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: hora y lugar de la recepción oficial",
+    "url": "https://www.lavanguardia.com/politica/20261217/11711165/illa-recibe-viernes-palau-generalitat-president-carles-puigdemont.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: trato equiparable al de otros expresidentes",
+    "url": "https://elpais.com/espana/catalunya/2026-12-17/salvador-illa-recibe-este-viernes-a-carles-puigdemont-en-el-palau-de-la-generalitat.html"
    }
   ],
   "registro": [],
@@ -346,337 +638,271 @@
   "busqueda_imagen": "Palau de la Generalitat",
   "aviso": null
  },
- "8137597160": {
-  "titular": "La AESAN alerta de semillas tóxicas de Abrus precatorius en patés de cuatro marcas vendidos en 15 comunidades",
-  "entradilla": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) recomienda no consumir varios patés de cuatro marcas por la presencia de semillas de la planta tóxica Abrus precatorius.",
+ "7c87ccad6b": {
+  "titular": "Ducati confirma a Raúl Fernández como sustituto de Marc Márquez en MotoGP",
+  "entradilla": "Ducati anunció este jueves que el piloto madrileño Raúl Fernández, de 26 años, ocupará durante las dos próximas temporadas la moto oficial que deja Marc Márquez, recién retirado.",
   "que_ha_pasado": [
-   "La alerta afecta a cinco tipos de paté de cuatro marcas, según La Razón.",
-   "Los productos se han distribuido en 15 comunidades autónomas, según 20minutos.",
-   "Afecta a todas las presentaciones (precortado, loncha, bandeja) con fecha de consumo preferente anterior a marzo de 2027, según la agencia citada por La Vanguardia.",
-   "Quien tenga estos productos en casa debe abstenerse de consumirlos."
+   "Será compañero de Pedro Acosta: por primera vez, el equipo oficial de Ducati en MotoGP tendrá dos pilotos españoles, según Mundo Deportivo.",
+   "Fernández deja el equipo Trackhouse Aprilia, que anunció su salida media hora antes.",
+   "Según AS, Manu González ocupará su puesto en Trackhouse."
   ],
-  "por_que_importa": "Es un riesgo directo para la salud de los consumidores en plenas compras de Navidad; conviene revisar la despensa con la lista oficial de la AESAN.",
-  "categoria": "salud",
+  "por_que_importa": "Mantiene a dos pilotos españoles en el equipo más competitivo del campeonato tras la retirada de Márquez.",
+  "categoria": "deportes",
   "etiquetas": [
-   "aesan",
-   "alerta alimentaria",
-   "seguridad alimentaria",
-   "paté",
-   "abrus precatorius"
+   "motogp",
+   "ducati",
+   "raúl fernández",
+   "marc márquez",
+   "pedro acosta"
   ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a consumidores de casi toda España y supone un riesgo sanitario directo.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Alerta de la AESAN sobre semillas de Abrus precatorius en patés (sección de alertas alimentarias de aesan.gob.es)",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: productos y fechas afectados",
-    "url": "https://www.lavanguardia.com/comer/al-dia/20261217/11710657/alerta-presencia-semillas-abrus-precatorius-pate-cuatro-conocidas-marcas-espana-recomienda-consumirlos.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Abrus precatorius semillas",
-  "aviso": "Las marcas concretas no figuran en el material recibido: consulte la lista en la web de la AESAN."
- },
- "8e2db94b94": {
-  "titular": "Una jueza suspende el proceso para extinguir la Fundación Franco hasta que resuelva la Audiencia Nacional",
-  "entradilla": "La jueza de la sección civil del Tribunal de Instancia de Madrid (plaza 58) ha suspendido el procedimiento para decidir si se extingue la Fundación Nacional Francisco Franco, a petición de la propia fundación.",
-  "que_ha_pasado": [
-   "La Audiencia Nacional suspendió cautelarmente la semana pasada la resolución del Ministerio de Cultura que instaba a extinguir la fundación.",
-   "La jueza considera que no puede continuar hasta que la Audiencia Nacional determine si la orden del ministerio, dirigido por Ernest Urtasun, es o no regular.",
-   "Quedan suspendidos tanto el procedimiento como la vista judicial prevista, según La Razón."
-  ],
-  "por_que_importa": "Retrasa sin fecha la decisión sobre la principal entidad que reivindica la figura del dictador, un asunto ligado a la aplicación de la ley de memoria democrática.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "fundación francisco franco",
-   "audiencia nacional",
-   "memoria democrática",
-   "ministerio de cultura",
-   "ernest urtasun"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Decisión procesal con alto valor simbólico, sin efectos directos sobre la mayoría de ciudadanos.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Es inaceptable que en democracia siga activa una entidad que ensalza a un dictador. La suspensión alarga una anomalía que la ley de memoria pretendía cerrar.",
-   "centro": "Esperar a que la Audiencia Nacional resuelva sobre la legalidad de la orden es lo jurídicamente prudente. La cuestión de fondo sigue abierta y debe resolverse con todas las garantías.",
-   "derecha": "La suspensión muestra que la orden del ministerio tenía problemas jurídicos. Cerrar fundaciones por decisión de un Gobierno plantea dudas sobre el derecho de asociación."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Ha defendido que se respeten los cauces judiciales y ha sido crítico con la ley de memoria democrática."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Impulsó la ley de memoria democrática y defendería la extinción de la fundación."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Se ha opuesto a la ley de memoria y a la ilegalización de la fundación."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "El ministerio de Urtasun inició el trámite; defendería continuar con la extinción."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Ha reclamado la ilegalización de la Fundación Franco."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Auto del Tribunal de Instancia de Madrid, sección civil, plaza 58, que suspende el procedimiento (citado por EFE e infoLibre)",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "infoLibre: contenido del auto",
-    "url": "https://www.infolibre.es/politica/jueza-debe-decidir-extincion-fundacion-francisco-franco-suspende-proceso-civil_1_2242895.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Procedimiento para extinguir la Fundación Nacional Francisco Franco",
-   "motivo": "Pendiente de la Audiencia Nacional y del juzgado civil de Madrid; conviene seguir su resolución."
-  },
-  "busqueda_imagen": "Audiencia Nacional Madrid",
-  "aviso": null
- },
- "b2880abe2f": {
-  "titular": "Un AVE Madrid-Sevilla se detiene 18 minutos en Adamuz el día de la reapertura de la línea",
-  "entradilla": "El AVE 2080 Madrid-Sevilla, que circulaba este jueves, día en que se restableció el servicio, hizo una parada técnica de unos 18 minutos en Adamuz (Córdoba) y después siguió hasta Sevilla.",
-  "que_ha_pasado": [
-   "El maquinista detuvo el tren para comprobar «que todo el sistema funcionaba bien», según Adif citado por Heraldo de Aragón.",
-   "La Vanguardia atribuye la parada a una alarma de caldeo; los medios cifran la detención entre 18 y 20 minutos.",
-   "El primer tren en sentido contrario salió de Sevilla-Santa Justa a las 6:05 y llegó a Madrid con 25 minutos de retraso sobre las 8:53 previstas, según Diario de Sevilla.",
-   "La línea reabrió tras el cierre por el accidente de Urda."
-  ],
-  "por_que_importa": "Tras un accidente grave, la confianza de los viajeros depende de que el servicio funcione sin incidencias; la parada no tuvo consecuencias, pero se produjo el primer día.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "adif",
-   "renfe",
-   "ave madrid-sevilla",
-   "adamuz",
-   "accidente de urda"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Incidencia puntual sin consecuencias para los viajeros más allá del retraso.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: parada técnica del AVE 2080 en Adamuz",
-    "url": "https://www.europapress.es/economia/transportes-00343/noticia-ave-destino-sevilla-sufre-parada-tecnica-adamuz-dia-restablecimiento-servicio-20261217105421.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: horarios y retraso del primer tren Sevilla-Madrid",
-    "url": "https://www.diariodesevilla.es/sevilla/parada-adamuz-primer-ave-madrid-sevilla_0_2008760182.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "hito",
-   "titulo": "Accidente ferroviario de Urda (Toledo) e investigación de sus causas",
-   "motivo": "La reapertura de la línea y sus incidencias forman parte del seguimiento del accidente."
-  },
-  "busqueda_imagen": "AVE Sevilla Santa Justa",
-  "aviso": null
- },
- "04f5cc3907": {
-  "titular": "El coste laboral sube un 3,5 % y llega a 3.219 euros por trabajador; se modera por segundo trimestre seguido",
-  "entradilla": "El coste laboral de las empresas alcanzó en el tercer trimestre 3.219 euros por trabajador, un 3,5 % más que un año antes. Es el segundo trimestre consecutivo en que el ritmo de subida se modera.",
-  "que_ha_pasado": [
-   "Las cotizaciones sociales crecen un 3,8 %, por encima de los salarios, que suben un 3,4 %.",
-   "El indicador acumula 23 trimestres consecutivos de tasas anuales positivas, según La Razón.",
-   "El dato corresponde al tercer trimestre de 2026."
-  ],
-  "por_que_importa": "El coste laboral influye en la contratación y en los precios; que las cotizaciones crezcan más que los sueldos significa que una parte mayor del aumento no llega al bolsillo del trabajador.",
-  "categoria": "economia",
-  "etiquetas": [
-   "coste laboral",
-   "salarios",
-   "cotizaciones sociales",
-   "ine",
-   "empleo"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Dato macroeconómico que afecta a empresas y asalariados de todo el país.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Los salarios siguen subiendo, pero aún hay margen para que recuperen poder adquisitivo; las cotizaciones sostienen el sistema de pensiones.",
-   "centro": "La moderación es coherente con una inflación más baja. El dato a vigilar es la brecha entre lo que paga la empresa y lo que recibe el trabajador.",
-   "derecha": "Que las cotizaciones crezcan más que los salarios confirma que el peso de las cargas sociales lastra la contratación y el sueldo neto."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Ha criticado la subida de cotizaciones y defendería aliviar las cargas sobre el empleo."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Defendería que los salarios crecen y que las cotizaciones refuerzan las pensiones."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Criticaría el aumento de la presión de las cotizaciones sobre empresas y trabajadores."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Valoraría la subida salarial y pediría que los sueldos crezcan más."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No consta una posición específica sobre este dato."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "datos",
-    "descripcion": "Encuesta Trimestral de Coste Laboral del INE, tercer trimestre de 2026",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: desglose de cotizaciones y salarios",
-    "url": "https://elpais.com/economia/2026-12-17/la-subida-del-coste-laboral-de-las-empresas-se-atenua-por-segundo-trimestre-consecutivo.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "oficina trabajadores España",
-  "aviso": null
- },
- "f0f90b294e": {
-  "titular": "PP y Vox aprueban sus terceros presupuestos en Castilla y León, sin partida propia de «prioridad nacional»",
-  "entradilla": "PP y Vox han sacado adelante en Castilla y León unos presupuestos de 16.472 millones de euros, los terceros que aprueban juntos, sin una partida específica de «prioridad nacional».",
-  "que_ha_pasado": [
-   "Las cuentas de Castilla y León ascienden a 16.472 millones de euros, según El País.",
-   "En Huesca, PP y Vox han pactado unos presupuestos que sí incorporan la «prioridad nacional» y reestructuran las ayudas de cooperación, según Heraldo de Aragón.",
-   "En Ciudad Real, Vox exige al PP la «prioridad nacional» en vivienda para apoyar los presupuestos, según El Debate."
-  ],
-  "por_que_importa": "La «prioridad nacional», que Vox plantea para dar preferencia a españoles en ayudas como la vivienda, se negocia de forma distinta en cada administración y condiciona qué servicios reciben los vecinos.",
-  "categoria": "politica",
-  "etiquetas": [
-   "pp",
-   "vox",
-   "presupuestos",
-   "castilla y león",
-   "prioridad nacional"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a los servicios públicos de una comunidad autónoma y a varias administraciones locales.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "La «prioridad nacional» discrimina por origen a vecinos que pagan impuestos y choca con la igualdad ante la ley. Preocupa que el PP la acepte en algunas instituciones.",
-   "centro": "Castilla y León tiene presupuestos, lo que da estabilidad. La «prioridad nacional» se aplica de forma desigual según el territorio y su encaje legal aún debe aclararse.",
-   "derecha": "Aprobar presupuestos garantiza la gestión. Priorizar a los residentes de larga duración en ayudas escasas como la vivienda es, para sus defensores, una cuestión de justicia con quien lleva más tiempo contribuyendo."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Defiende los presupuestos pactados como garantía de estabilidad, con matices sobre la «prioridad nacional» según el territorio."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Se opone a las cuentas y a cualquier criterio de «prioridad nacional»."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Apoya los presupuestos, pero exige la «prioridad nacional» como condición en otras instituciones."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Rechaza la «prioridad nacional» por discriminatoria."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Rechaza los pactos de PP y Vox y la «prioridad nacional»."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: presupuestos de Castilla y León",
-    "url": "https://elpais.com/espana/2026-12-17/el-pp-y-vox-aprueban-sus-terceros-presupuestos-en-castilla-y-leon-sin-una-partida-propia-de-prioridad-nacional.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: pacto en Huesca",
-    "url": "https://www.heraldo.es/noticias/aragon/huesca/2026/12/16/pp-vox-pactan-los-presupuestos-huesca-tras-29-n-para-incorporar-prioridad-nacional-2077637.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Debate: exigencia de Vox en Ciudad Real",
-    "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261217/vox-planta-ante-pp-ciudad-real-exige-prioridad-nacional-vivienda-aprobar-presupuestos_492812.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Cortes de Castilla y León",
-  "aviso": "El material no precisa si en Huesca se trata del Ayuntamiento o de la Diputación Provincial."
- },
- "db1bc13305": {
-  "titular": "Shiloh, hija de Angelina Jolie y Brad Pitt, pide anonimato: «No quiero ser una persona pública»",
-  "entradilla": "Shiloh, de 20 años, hija de Angelina Jolie y Brad Pitt, ha pedido en Instagram que los medios la aparten de la fama, días después de que se difundieran fotos suyas en una función musical.",
-  "que_ha_pasado": [
-   "El pasado fin de semana se filtraron fotos de la joven en una función musical, su debut teatral con «I Hope You Come With Me», según Heraldo de Aragón.",
-   "En su cuenta de Instagram afirma que no busca la fama y no se siente cómoda con los titulares sobre ella.",
-   "Asume que la prensa y los fotógrafos probablemente ignorarán su petición."
-  ],
-  "por_que_importa": "Plantea el debate sobre la privacidad de los hijos de personajes famosos que no han elegido la vida pública.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "shiloh jolie-pitt",
-   "angelina jolie",
-   "brad pitt",
-   "privacidad"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Asunto personal sin efectos prácticos para los ciudadanos.",
+  "impacto": 2,
+  "impacto_motivo": "Noticia deportiva sin efectos prácticos para la mayoría de ciudadanos.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País: mensaje de Shiloh en Instagram",
-    "url": "https://elpais.com/us/entretenimiento/2026-12-16/shiloh-hija-de-angelina-jolie-y-brad-pitt-habla-por-primera-vez-y-pide-anonimato-y-respeto-agradeceria-que-me-apartaran-de-ese-mundo.html"
+    "descripcion": "Mundo Deportivo: comunicado oficial de Ducati Lenovo",
+    "url": "https://www.mundodeportivo.com/motor/motogp/20261217/1004264293/concluye-protocolo-raul-fernandez-ducati-anuncia-fichaje-proximas-dos-temporadas-companero-acosta.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: fichaje y relevo en Trackhouse",
+    "url": "https://as.com/motor/motociclismo/oficial-raul-fernandez-es-el-sustituto-de-marquez-f202612-n/"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "teatro escenario Los Ángeles",
+  "busqueda_imagen": "Ducati MotoGP",
+  "aviso": null
+ },
+ "77537895d0": {
+  "titular": "Bruselas autoriza pagar 21.322 millones de fondos europeos a España y congela 1.555 por 7 hitos incumplidos",
+  "entradilla": "La Comisión Europea autorizó el último pago del fondo de recuperación a España, pero suspendió 1.555 millones al considerar incumplidos siete hitos, entre ellos la ley de lobbies.",
+  "que_ha_pasado": [
+   "España recibirá 17.192 millones en subvenciones y 4.130 millones en préstamos, según 20minutos.",
+   "Entre los incumplimientos figuran la ley de lobbies y la compra de pulseras antimaltrato; el resto afecta a inversiones en transición ecológica, servicios sociales y colectivos vulnerables, según La Razón.",
+   "España tiene dos meses para presentar alegaciones; si no aporta pruebas, la cantidad se perderá de forma definitiva.",
+   "Según El Español y Libertad Digital, España ya había perdido unos 825 millones por otros incumplimientos."
+  ],
+  "por_que_importa": "Son fondos para inversiones y reformas en todo el país. Lo que se pierda no se recupera, y el nuevo Gobierno heredará el plazo de alegaciones.",
+  "categoria": "economia",
+  "etiquetas": [
+   "fondos europeos",
+   "comisión europea",
+   "next generation",
+   "ley de lobbies",
+   "plan de recuperación"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Afecta a la financiación de inversiones públicas a escala nacional y a la credibilidad de las reformas.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "España recibe la gran mayoría del pago y aún puede justificar los hitos en dos meses. El riesgo real es que el nuevo Gobierno revierta reformas ligadas a los fondos, algo que Bruselas vigilará.",
+   "centro": "Se cobra lo esencial, pero siete hitos incumplidos son una señal de fallos de ejecución. El nuevo Gobierno debería priorizar las alegaciones para no perder el dinero.",
+   "derecha": "El Gobierno saliente deja reformas sin hacer y fondos perdidos, que se suman a los 825 millones ya perdidos. Es un problema de gestión que pagarán todos los españoles."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Previsiblemente atribuirá la congelación a la mala gestión del Gobierno saliente y se comprometerá a recuperar lo posible."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Destacará que España recibe más de 21.000 millones y que presentará alegaciones para justificar los hitos."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Probablemente criticará la gestión de los fondos y el condicionamiento de Bruselas."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Probablemente pedirá cumplir las reformas pendientes, como la ley de lobbies, para no perder fondos."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar una posición."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: evaluación de la Comisión Europea y plazo de alegaciones",
+    "url": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: desglose en subvenciones y préstamos",
+    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-suspende-1-555-millones-ultimo-pago-fondos-espana-por-incumplir-ley-lobbies-compra-pulseras-antimaltrato_7074692_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: lista de incumplimientos",
+    "url": "https://www.larazon.es/economia/la-ue-bloquea-a-espana-1-550-millones-del-ultimo-pago-de-fondos-europeos-por-incumplir-la-ley-de-lobbies-y-por-la-sospechas-sobre-las-pulseras-antimaltrato_202612176b23e410e379b114e4df532f.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "medida",
+   "titulo": "Alegaciones de España por los 1.555 millones congelados del fondo de recuperación",
+   "motivo": "Hay un plazo de dos meses; seguir si el nuevo Gobierno recupera los fondos o se pierden."
+  },
+  "busqueda_imagen": "Comisión Europea Berlaymont",
+  "aviso": "La Razón cifra la cantidad congelada en 1.550 millones y El Español en 1.500; la mayoría de medios da 1.555."
+ },
+ "5cf8942b92": {
+  "titular": "Muere Elvira Olivares, niñera de Tamara Falcó y de los hijos de Isabel Preysler",
+  "entradilla": "Tamara Falcó anunció el fallecimiento de Elvira Olivares, conocida como 'la Seño', que cuidó de ella y de sus hermanos desde finales de los años setenta.",
+  "que_ha_pasado": [
+   "Falcó la despidió en redes sociales como una \"segunda madre\".",
+   "Según La Razón, prestó 500 dólares de sus ahorros a Enrique Iglesias para grabar su primera maqueta."
+  ],
+  "por_que_importa": "Es una noticia de crónica social sin efectos para el público general.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "tamara falcó",
+   "isabel preysler",
+   "enrique iglesias",
+   "obituario"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Curiosidad sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: despedida de Tamara Falcó",
+    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/muere-elvira-olivares-ninera-tamara-falco-hermanos-hizo-sentir-parte-suyos-no-seriamos-valores-inquebrantables-2077927.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: relación con Enrique Iglesias",
+    "url": "https://www.larazon.es/gente/famosos/muere-elvira-olivares-seno-tamara-falco-segunda-madre-enrique-iglesias_202612176b237b9ba7447d0a78c47109.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "flores velas homenaje",
+  "aviso": null
+ },
+ "9db6e322bb": {
+  "titular": "El secretario de Comercio de EE UU anuncia que Alice Huang, exdirectiva de Megaspeed, será imputada pronto",
+  "entradilla": "Howard Lutnick, secretario de Comercio de Estados Unidos, afirmó que Alice Huang, exdirectiva de Megaspeed y relacionada sentimentalmente con el fundador de Nvidia según la prensa, será imputada en breve.",
+  "que_ha_pasado": [
+   "La justicia estadounidense sospecha que Huang habría hecho espionaje industrial para el Gobierno chino, según La Vanguardia.",
+   "Lutnick ha repartido responsabilidades con el secretario del Tesoro y la Oficina Comercial.",
+   "Varios senadores han cuestionado la credibilidad de Lutnick y su continuidad en el cargo."
+  ],
+  "por_que_importa": "Toca la rivalidad tecnológica entre EE UU y China en torno a los chips de inteligencia artificial, de los que Nvidia es el principal fabricante.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "estados unidos",
+   "nvidia",
+   "china",
+   "espionaje industrial",
+   "howard lutnick"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Caso judicial en EE UU con efecto indirecto en el sector tecnológico.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: sospecha de espionaje industrial",
+    "url": "https://www.lavanguardia.com/economia/20261217/11711212/secretario-comercio-trump-cree-amante-fundador-nvidia-sera-imputada-pronto.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: declaraciones de Lutnick y críticas de senadores",
+    "url": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Departamento de Comercio Estados Unidos",
+  "aviso": "Alice Huang no ha sido imputada todavía: es un anuncio de un miembro del Gobierno, no una decisión judicial."
+ },
+ "c522fb1be3": {
+  "titular": "Frente Amplio propone al PSOE a Carme Gomila para uno de los puestos de la izquierda en la Mesa del Congreso",
+  "entradilla": "Frente Amplio ha propuesto al PSOE y al resto de partidos de izquierdas una alianza para la votación de la nueva Mesa del Congreso, con su diputada Carme Gomila como candidata a uno de los cuatro puestos a los que aspiraría este bloque.",
+  "que_ha_pasado": [
+   "Gomila es diputada de Ara Més por Baleares y presidenta de ERC en las islas, un perfil con el que Frente Amplio busca el apoyo de los republicanos, según elDiario.es.",
+   "Según elDiario.es, Compromís-Front Valencià irá al grupo mixto para evitar el veto de PP y Vox a la alianza de izquierdas."
+  ],
+  "por_que_importa": "La Mesa del Congreso controla la tramitación de las leyes; su composición marca el equilibrio de poder en la nueva legislatura.",
+  "categoria": "politica",
+  "etiquetas": [
+   "mesa del congreso",
+   "frente amplio",
+   "psoe",
+   "carme gomila",
+   "erc"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta al reparto de poder en el órgano que gobierna el Congreso.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Que la izquierda vote coordinada es la forma de que su peso en la Cámara se refleje en la Mesa y no quede infrarrepresentada.",
+   "centro": "Es negociación parlamentaria habitual. La clave es si el PSOE está dispuesto a ceder un puesto y si la Mesa resultante refleja el resultado electoral.",
+   "derecha": "Proponer a una dirigente de ERC para la Mesa muestra la dependencia de la izquierda de los partidos independentistas."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Previsiblemente buscará con Vox una mayoría en la Mesa y rechazará la candidatura."
+   },
+   {
+    "partido": "psoe",
+    "postura": "sin posición clara",
+    "argumento": "No ha trascendido su respuesta a la propuesta."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Coherente con su historial, rechazará dar un puesto a una dirigente de ERC."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Frente Amplio es quien hace la propuesta."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay base para estimar su posición."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: propuesta de alianza y candidatura de Gomila",
+    "url": "https://www.europapress.es/nacional/noticia-frente-amplio-plantea-psoe-alianza-izquierdas-votacion-nueva-mesa-congreso-20261217180730.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: perfil de Gomila y paso de Compromís al grupo mixto",
+    "url": "https://www.eldiario.es/politica/frente-amplio-pide-psoe-le-ceda-cuatro-puestos-izquierda-mesa-congreso_1_13744604.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Los partidos negocian la composición de la nueva Mesa del Congreso surgida del 29-N."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Congreso de los Diputados hemiciclo",
   "aviso": null
  }
 }
