@@ -272,6 +272,20 @@
      "noticia": "568ef6cade",
      "fuente": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
      "automatico": true
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Primera reunión del traspaso de poderes entre el Gobierno saliente, PP y Vox en La Moncloa.",
+     "noticia": "bcd75e3ba6",
+     "fuente": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Los partidos negocian la composición de la nueva Mesa del Congreso surgida del 29-N.",
+     "noticia": "c522fb1be3",
+     "fuente": "https://www.europapress.es/nacional/noticia-frente-amplio-plantea-psoe-alianza-izquierdas-votacion-nueva-mesa-congreso-20261217180730.html",
+     "automatico": true
     }
    ],
    "pruebas": [
@@ -379,6 +393,13 @@
      "hecho": "El Gobierno en funciones deja la decisión sobre el indulto a García Ortiz para su último Consejo de Ministros.",
      "noticia": "61c7e26371",
      "fuente": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "El PP pide al Gobierno en funciones que no indulte a García Ortiz y Bolaños deja la posibilidad en el aire.",
+     "noticia": "bcd75e3ba6",
+     "fuente": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
      "automatico": true
     }
    ],
