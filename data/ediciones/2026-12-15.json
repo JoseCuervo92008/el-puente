@@ -2891,5 +2891,1707 @@
   },
   "imagen": null,
   "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz y a su número dos por Kitchen",
+  "entradilla": "La Audiencia Nacional condenó este martes a 12 años y 3 meses de prisión al exministro del Interior Jorge Fernández Díaz y a su exsecretario de Estado de Seguridad, Francisco Martínez, por la operación Kitchen contra el extesorero del PP Luis Bárcenas.",
+  "que_ha_pasado": [
+   "El tribunal da por probado que desde el Ministerio del Interior se organizó una operación para obtener información y pruebas en poder de Luis Bárcenas que podían incriminar al PP en el caso Gürtel.",
+   "Fernández Díaz y Francisco Martínez son condenados por descubrimiento y revelación de secretos, encubrimiento y malversación de caudales públicos.",
+   "Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses de prisión cada uno, según El Español.",
+   "La sentencia no es firme: según El País, el exministro y su antiguo número dos la recurrirán.",
+   "Los partidos de Frente Amplio han pedido explicaciones a Alberto Núñez Feijóo, líder del PP."
+  ],
+  "por_que_importa": "Condena a la antigua cúpula de Interior por usar medios del Estado contra una investigación judicial que afectaba a su propio partido, y afecta a la confianza en la Policía y en las instituciones.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "caso kitchen",
+   "jorge fernández díaz",
+   "audiencia nacional",
+   "luis bárcenas",
+   "villarejo",
+   "pp"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Condena por malversación y uso de la Policía con fines partidistas a la cúpula de Interior de un Gobierno anterior; afecta a una institución clave del Estado.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La sentencia confirma que un Gobierno del PP usó la Policía y fondos públicos para proteger al partido de la justicia. Reclama que la dirección del PP asuma responsabilidades políticas y no lo trate como un asunto de personas concretas.",
+   "centro": "Es una condena grave contra altos cargos del Estado y conviene leer la sentencia íntegra antes de extender culpas a quien no ha sido juzgado. Queda pendiente el recurso, y lo relevante es que los controles fallaron durante años sin que nadie lo detectara.",
+   "derecha": "Los hechos son de hace más de una década y los responsables han sido juzgados, lo que demuestra que la justicia funciona. El PP actual no tiene relación con aquella operación y los condenados tienen derecho a recurrir antes de que la condena sea firme."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Respeta la decisión judicial, recuerda que no es firme y sostiene que la dirección actual del partido es ajena a unos hechos de hace más de una década."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Previsiblemente usará la sentencia para exigir al PP responsabilidades políticas por el uso de Interior contra la investigación de Gürtel."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Suele criticar la corrupción del PP y del PSOE por igual; es probable que la use para atacar a ambos partidos tradicionales."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Sus partidos ya han pedido explicaciones a Feijóo por la condena, según The Objective."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Ha denunciado durante años las cloacas de Interior y probablemente reclamará depurar responsabilidades en el PP y en la Policía."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "judicial",
+    "descripcion": "Sentencia de la Audiencia Nacional sobre la operación Kitchen, 15-12-2026. elDiario.es la enlaza íntegra en su información.",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press, 15-12-2026: condena de 12 años y 3 meses a Fernández Díaz y Francisco Martínez.",
+    "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diez-ex-numero-dos-kitchen-20261215144409.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Caso Kitchen: condena a Fernández Díaz y a la cúpula policial de Interior",
+   "motivo": "La sentencia será recurrida; hay que seguir si el Supremo la confirma y si se depuran responsabilidades políticas."
+  },
+  "busqueda_imagen": "Audiencia Nacional Madrid sede",
+  "aviso": "La sentencia no es firme y puede recurrirse ante el Tribunal Supremo.",
+  "id": "249b1b9f48",
+  "fecha": "2026-12-15T20:26:06+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz y a su ex 'número dos' por 'Kitchen'",
+    "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diez-ex-numero-dos-kitchen-20261215144409.html"
+   },
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
+    "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Condenado el exministro Fernández Díaz a 12 años de prisión por la operación Kitchen",
+    "url": "https://www.lavanguardia.com/politica/20261215/11709179/condenado-exministro-fernandez-diaz-12-anos-prision-operacion-kitchen.html"
+   },
+   {
+    "fuente": "cincodias",
+    "nombre": "Cinco Días",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
+    "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen",
+    "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al ex ministro del Interior Jorge Fernández Díaz y al ex secretario de Estado Francisco Martínez por la 'operación Kitchen'",
+    "url": "https://www.elmundo.es/espana/2026/12/15/6b214383fc6c834c298b45c5.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel a Fernández Díaz por el caso Kitchen",
+    "url": "https://www.abc.es/espana/audiencia-nacional-condena-anos-carcel-exministro-fernandez-20261215144340-nt.html"
+   },
+   {
+    "fuente": "elcorreo",
+    "nombre": "El Correo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "La Audiencia Nacional condena al exministro del Interior de Rajoy y a su exsecretario de Estado a 12 años de cárcel por el caso Kitchen",
+    "url": "https://www.elcorreo.com/politica/audiencia-nacional-condena-fernandez-diaz-exsecretario-estado-20261215144221-ntrc.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La Audiencia condena a 12 años de cárcel al exministro del PP Jorge Fernández Díaz y a su ex 'número dos' por el Caso Kitchen",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/15/audiencia-nacional-condena-12-anos-carcel-exministro-pp-fernandez-diaz-su-ex-numero-dos-por-caso-kitchen-2077398.html"
+   },
+   {
+    "fuente": "infolibre",
+    "nombre": "infoLibre",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "La Audiencia Nacional condena a Fernández Díaz a 12 años de cárcel por 'Kitchen'",
+    "url": "https://www.infolibre.es/politica/audiencia-nacional-condena-fernandez-diaz-12-anos-carcel-kitchen_1_2242813.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La Audiencia condena a 12 años de cárcel al exministro Jorge Fernández Díaz y a su ex número dos en Interior por la Kitchen",
+    "url": "https://www.20minutos.es/nacional/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-su-ex-numero-dos-por-caso-kitchen_7073768_0.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Condenados a 12 años de prisión el exministro Fernández Díaz y su 'número 2' por el espionaje contra Luis Bárcenas",
+    "url": "https://www.elespanol.com/espana/tribunales/20261215/condenados-anos-prision-exministro-fernandez-diaz-numero-espionaje-barcenas/1003744495558_0.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Frente Amplio exige a Feijóo que dé explicaciones tras la condena a Fernández Díaz",
+    "url": "https://theobjective.com/espana/politica/2026-12-15/frente-amplio-exige-feijoo-explicaciones-condena-fernandez-diaz/"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz y a su exnúmero dos por Kitchen",
+    "url": "https://www.eldebate.com/espana/20261215/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diez-ex-numero-dos-kitchen_491970.html"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro del PP, Fernández Díaz",
+    "url": "https://www.mundodeportivo.com/actualidad/20261215/1004263411/audiencia-nacional-condena-12-anos-carcel-exministro-interior-pp-fernandez-diaz-caso-kitchen-jst-dct.html"
+   },
+   {
+    "fuente": "diariodesevilla",
+    "nombre": "Diario de Sevilla",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al ex ministro Fernández Díaz por el caso Kitchen",
+    "url": "https://www.diariodesevilla.es/espana/audiencia-nacional-condena-12-anos_0_2008744260.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz y su número dos por 'Kitchen'",
+    "url": "https://www.libertaddigital.com/espana/2026-12-15/la-an-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-y-a-francisco-martinez-por-su-papel-en-kitchen-7505799/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Fernández Díaz y la sentencia de la Kitchen",
+    "url": "https://www.larazon.es/opinion/fernandez-diaz-sentencia-kitchen_202612156b21a84e29cc2071e4d25c38.html"
+   },
+   {
+    "fuente": "lasprovincias",
+    "nombre": "Las Provincias",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El PSOE pedirá que Fernández Díaz entre ya en prisión tras su condena por la 'Kitchen'",
+    "url": "https://www.lasprovincias.es/politica/psoe-pedira-fernandez-diaz-prision-tras-condena-20261216111223-ntrc.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 3,
+   "centro": 7,
+   "derecha": 9
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Delcy Rodríguez pide a Feijóo que no ponga en riesgo la inversión española en Venezuela",
+  "entradilla": "La presidenta encargada de Venezuela, Delcy Rodríguez, advirtió este martes a Alberto Núñez Feijóo de que su postura sobre las sanciones europeas puede comprometer las inversiones de empresas españolas en el país.",
+  "que_ha_pasado": [
+   "Rodríguez habló en el acto por los 20 años del Partido Socialista Unido de Venezuela y pidió a la nueva autoridad española abandonar una política que calificó de vasallaje y chantaje.",
+   "Ha llamado a consultas a su embajador ante la UE y pide que se retiren las sanciones europeas contra ella.",
+   "Feijóo, que negocia su investidura, había pedido mantener esas sanciones hasta la liberación de más de 300 presos políticos, según El Español.",
+   "Rodríguez anunció un acuerdo con Repsol, según 20minutos; El Mundo habla de un gran contrato en preparación.",
+   "La diputada del PP Cayetana Álvarez de Toledo respondió que Rodríguez «es una experta en extorsión», según The Objective."
+  ],
+  "por_que_importa": "Pone en juego los intereses de empresas españolas en Venezuela, como Repsol, y anticipa el primer choque diplomático del futuro Gobierno con Caracas y con la posición de la UE.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "venezuela",
+   "delcy rodríguez",
+   "feijóo",
+   "sanciones ue",
+   "repsol",
+   "presos políticos"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la política exterior del próximo Gobierno y a inversiones de empresas españolas, sin efecto directo inmediato sobre la mayoría de ciudadanos.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Mantener sanciones personales mientras Venezuela libera presos e inicia una transición puede frenar ese proceso, y la propia UE defiende levantarlas para facilitar liberaciones. Defender a las empresas españolas exige diplomacia, no gestos.",
+   "centro": "La UE y el PP coinciden en el objetivo, la liberación de presos políticos, pero discrepan sobre si las sanciones ayudan o estorban. La amenaza sobre inversiones españolas es una presión que conviene no premiar ni ignorar.",
+   "derecha": "Un Gobierno no debe ceder a la presión de un régimen que vincula inversiones privadas a decisiones políticas. Las sanciones deben mantenerse hasta que se libere a todos los presos políticos y haya elecciones libres."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Sostiene que las sanciones deben mantenerse hasta la liberación de los presos políticos y rechaza lo que considera presiones del Gobierno venezolano."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Su Gobierno ha apostado por el diálogo con Caracas; probablemente critique la postura de Feijóo sin respaldar las palabras de Rodríguez."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Mantiene una línea dura contra el chavismo y respalda las sanciones."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Probablemente apoye el diálogo y la línea de la UE de levantar sanciones a cambio de liberaciones."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Suele rechazar las sanciones a Venezuela y criticar la política del PP hacia el país."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 15-12-2026: declaraciones de Delcy Rodríguez y llamada a consultas de su embajador ante la UE.",
+    "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Caracas Palacio de Miraflores",
+  "aviso": "Los detalles del acuerdo con Repsol solo aparecen en algunos medios y no se ha publicado documento oficial.",
+  "id": "ff10cb541c",
+  "fecha": "2026-12-15T20:26:07+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Rodríguez avisa a Feijóo que su insistencia en las sanciones hace peligrar la inversión española en Venezuela",
+    "url": "https://www.europapress.es/internacional/noticia-delcy-rodriguez-avisa-feijoo-insistencia-sanciones-pone-peligro-inversion-espanola-venezuela-20261215195732.html"
+   },
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Delcy Rodríguez advierte a Feijoó de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+    "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Delcy Rodríguez activa la transición en Venezuela",
+    "url": "https://www.lavanguardia.com/internacional/20261215/11709099/delcy-rodriguez-activa-transicion-venezuela.html"
+   },
+   {
+    "fuente": "cincodias",
+    "nombre": "Cinco Días",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Delcy Rodríguez advierte a Feijoó de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+    "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Delcy Rodríguez advierte a Feijóo: \"No ponga en riesgo las inversiones de empresas españolas en Venezuela\"",
+    "url": "https://www.eldiario.es/internacional/delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela_1_13739271.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Delcy Rodríguez advierte a Feijóo en vísperas de un gran contrato con Repsol: \"No estoy para extorsiones. No pongan en riesgo las inversiones españolas\"",
+    "url": "https://www.elmundo.es/espana/2026/12/15/6b218a70e85ececc2d8b458c.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Delcy Rodríguez amenaza a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
+    "url": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html"
+   },
+   {
+    "fuente": "elcorreo",
+    "nombre": "El Correo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Delcy Rodríguez advierte a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
+    "url": "https://www.elcorreo.com/internacional/america-latina/delcy-rodriguez-advierte-feijoo-ponga-riesgo-inversiones-20261215201833-ntrc.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Delcy Rodríguez amenaza a Feijóo por sus palabras sobre Venezuela: \"No ponga en riesgo las inversiones\"",
+    "url": "https://www.20minutos.es/internacional/delcy-rodriguez-advierte-feijoo-que-no-ponga-riesgo-las-inversiones-espanolas-venezuela_7073942_0.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Delcy amenaza a Feijóo de que \"no ponga en riesgo las inversiones de empresas españolas en Venezuela\"",
+    "url": "https://www.elespanol.com/espana/politica/20261215/delcy-amenaza-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela/1003744496269_0.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El PP responde a las amenazas de Delcy Rodríguez: «Es una experta en extorsión»",
+    "url": "https://theobjective.com/espana/politica/2026-12-15/pp-responde-amenazas-delcy-rodriguez/"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Delcy Rodríguez advierte a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
+    "url": "https://www.eldebate.com/internacional/20261215/delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-espanolas-venezuela_492129.html"
+   },
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Advertencia de Delcy Rodríguez a Feijóo sobre las empresas españolas en Venezuela",
+    "url": "https://as.com/actualidad/politica/advertencia-de-delcy-rodriguez-a-feijoo-sobre-las-empresas-espanolas-en-venezuela-f202612-n/"
+   },
+   {
+    "fuente": "diariodesevilla",
+    "nombre": "Diario de Sevilla",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Delcy Rodríguez avisa a Feijóo: \"No ponga en riesgo inversiones españolas\"",
+    "url": "https://www.diariodesevilla.es/espana/delcy-rodriguez-feijoo-no-ponga_0_2008748736.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Delcy Rodríguez advierte a Feijóo: \"No ponga en riesgo las inversiones españolas en Venezuela\"",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/16/venezuela-delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-espanolas-venezuela-2077561.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Feijóo responde a las amenazas de Delcy Rodríguez: \"No vamos a parar hasta que haya elecciones libres en Venezuela\"",
+    "url": "https://www.libertaddigital.com/espana/politica/2026-12-15/feijoo-responde-a-las-amenazas-de-delcy-rodriguez-no-vamos-a-parar-hasta-que-haya-elecciones-libres-en-venezuela-7506058/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 7,
+   "derecha": 7
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Miraflores_2010.JPG/1280px-Miraflores_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Guillermo Ramos Flamerich",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Miraflores_2010.JPG"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Los bancos empiezan a bloquear tarjetas expuestas en el ciberataque a Redsys, que afecta a unas 500.000",
+  "entradilla": "Las entidades bancarias han empezado a bloquear tarjetas expuestas en el ciberataque que Redsys detectó hace dos semanas y vigilan todas las operaciones con ellas, según fuentes financieras citadas por Europa Press.",
+  "que_ha_pasado": [
+   "Alrededor de 500.000 tarjetas quedaron expuestas; unas 400.000 son de clientes en España, según La Vanguardia.",
+   "El ataque afectó a compras en internet en las que se teclearon los datos de la tarjeta; Bizum y los pagos en tiendas físicas no están afectados, según Libertad Digital.",
+   "Redsys desmiente que haya más de 500.000 tarjetas afectadas y deja a cada banco decidir cómo informa a sus clientes.",
+   "El bloqueo no afecta a recibos ni transferencias de la cuenta, pero sí a compras y suscripciones pagadas con la tarjeta; algunos bancos emiten una tarjeta virtual al momento.",
+   "Varios medios cuestionan por qué el incidente no se comunicó antes."
+  ],
+  "por_que_importa": "Afecta a cientos de miles de clientes, que pueden quedarse sin su tarjeta en plenas compras navideñas, y a la confianza en la principal red de pagos que usan los bancos españoles.",
+  "categoria": "economia",
+  "etiquetas": [
+   "redsys",
+   "ciberataque",
+   "tarjetas bancarias",
+   "banca",
+   "ciberseguridad"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta directamente a unas 400.000 personas en España y a la infraestructura de pagos que usa la mayoría de bancos.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "El caso muestra la dependencia de infraestructuras privadas críticas y la necesidad de obligar a comunicar las brechas con rapidez. Los clientes no deben pagar los costes de un fallo que no es suyo.",
+   "centro": "La prioridad es que los afectados sepan qué hacer y no pierdan dinero. Después habrá que aclarar por qué pasaron dos semanas hasta conocerse y si se cumplieron los plazos de notificación.",
+   "derecha": "El sector ha reaccionado vigilando todas las tarjetas y bloqueando las expuestas, lo que limita el fraude. Conviene evitar alarmismo y dejar que los bancos gestionen cada caso con sus clientes."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press, 15-12-2026: la banca empieza a bloquear tarjetas tras el incidente de Redsys.",
+    "url": "https://www.europapress.es/economia/finanzas-00340/noticia-banca-comienza-bloquear-tarjetas-incidente-redsys-asegura-todas-estan-hipervigiladas-20261215150324.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Ciberataque a Redsys y tarjetas expuestas",
+   "motivo": "Seguir cuántas tarjetas resultan afectadas, si hubo retraso en la comunicación y si hay sanción o cambios normativos."
+  },
+  "busqueda_imagen": "tarjeta de crédito datáfono",
+  "aviso": "La cifra de tarjetas afectadas procede de fuentes del sector y de medios; no hay un dato oficial publicado.",
+  "id": "2b935f6887",
+  "fecha": "2026-12-15T20:26:07+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "La banca bloquea tarjetas tras el incidente de Redsys, con todas ellas \"hipervigiladas\"",
+    "url": "https://www.europapress.es/economia/finanzas-00340/noticia-banca-comienza-bloquear-tarjetas-incidente-redsys-asegura-todas-estan-hipervigiladas-20261215150324.html"
+   },
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Claves para afectados por el caso Redsys: qué hacer si el banco bloquea su tarjeta",
+    "url": "https://elpais.com/economia/2026-12-15/claves-para-afectados-por-el-caso-redsys-que-hacer-si-el-banco-bloquea-tu-tarjeta.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La banca bloquea operaciones “sospechosas” con tarjetas ante el ciberataque a Redsys",
+    "url": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html"
+   },
+   {
+    "fuente": "cincodias",
+    "nombre": "Cinco Días",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Claves para afectados por el caso Redsys: qué hacer si el banco bloquea su tarjeta",
+    "url": "https://elpais.com/economia/2026-12-15/claves-para-afectados-por-el-caso-redsys-que-hacer-si-el-banco-bloquea-tu-tarjeta.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
+    "url": "https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html"
+   },
+   {
+    "fuente": "xataka",
+    "nombre": "Xataka",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
+    "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado"
+   },
+   {
+    "fuente": "elcorreo",
+    "nombre": "El Correo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "La banca bloquea miles de tarjetas de crédito tras el ciberataque a Redsys",
+    "url": "https://www.elcorreo.com/economia/banca/banca-bloquea-miles-tarjetas-credito-tras-ciberataque-20261215133821-ntrc.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La banca bloquea tarjetas tras el ciberataque a Redsys",
+    "url": "https://www.heraldo.es/noticias/economia/2026/12/15/banca-comienza-bloquear-tarjetas-incidente-redsys-todas-ellas-hipervigiladas-2077425.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "El ciberataque a Redsys afecta a medio millón de tarjetas: cómo saber si la tuya está en riesgo",
+    "url": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-redsys-afecta-medio-millon-tarjetas-espana-como-saber-si-tuya-esta-riesgo-que-hacer_7073490_0.html"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "La banca bloquea tarjetas tras el incidente de Redsys y vigila los movimientos de cerca de 500.000 tarjetas expuestas",
+    "url": "https://www.larazon.es/economia/la-banca-bloquea-tarjetas-tras-el-incidente-de-redsys-y-vigila-los-movimientos-de-las-alrededor-de-500-000-tarjetas-expuestas_202612156b216bef9ae33011c0a8f9b6.html"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Qué hacer si me he visto afectado por el ciberataque masivo a tarjetas de crédito",
+    "url": "https://www.eldebate.com/economia/20261215/hacer-me-he-visto-afectado-ciberataque-masivo-tarjetas-credito_491769.html"
+   },
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Medio millón de españoles afectados por el hackeo a Redsys: ¿Cómo saber si tu tarjeta está afectada?",
+    "url": "https://as.com/meristation/betech/medio-millon-de-espanoles-afectados-por-el-hackeo-a-redsys-como-saber-si-tu-tarjeta-esta-afectada-f202612-n/"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "¿A quién afecta el ciberataque a Redsys? Qué tarjetas están en riesgo y qué bancos han empezado a bloquearlas",
+    "url": "https://www.libertaddigital.com/libremercado/negocios/2026-12-15/a-quien-afecta-el-ciberataque-a-redsys-que-tarjetas-estan-en-riesgo-y-que-bancos-han-empezado-a-bloquearlas-7505919/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 7,
+   "derecha": 4
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Credit_card_terminal_in_Laos.jpg/1280px-Credit_card_terminal_in_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Basile Morin",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "'La bola negra' entra en la preselección de los Oscar en cinco categorías, entre ellas película internacional",
+  "entradilla": "La película de Javier Calvo y Javier Ambrossi ha pasado el primer corte de los Oscar en cinco categorías, anunció este martes la Academia de Hollywood. Las nominaciones se conocerán el 21 de enero.",
+  "que_ha_pasado": [
+   "Está preseleccionada en película internacional, casting, fotografía, banda sonora y canción original, por 'La nieve'.",
+   "Iguala el récord de preselecciones que logró 'Sirat' el año pasado, según El Mundo y elDiario.es.",
+   "El mismo día sumó 20 nominaciones a los Goya, igualando el récord histórico.",
+   "Tres cortometrajes con producción española también pasan el primer corte.",
+   "La gala de la 99.ª edición de los Oscar será el 14 de marzo."
+  ],
+  "por_que_importa": "Da visibilidad internacional al cine español, aunque estar en la preselección no garantiza la nominación.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "la bola negra",
+   "los javis",
+   "oscar",
+   "cine español",
+   "goya"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Logro cultural relevante sin efectos prácticos para la mayoría de ciudadanos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press, 15-12-2026: 'La bola negra' pasa el primer corte de los Oscar en cinco categorías.",
+    "url": "https://www.culturaocio.com/cine/noticia-bola-negra-pasa-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional-20261215202131.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "estatuilla premios Oscar",
+  "aviso": null,
+  "id": "80b97f3a8b",
+  "fecha": "2026-12-15T20:26:08+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "'La bola negra' pasa el primer corte de los Oscar en cinco categorías, incluyendo mejor película internacional",
+    "url": "https://www.culturaocio.com/cine/noticia-bola-negra-pasa-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional-20261215202131.html"
+   },
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "‘La bola negra’ allana su camino hacia los Oscar al ser preseleccionada en cinco categorías",
+    "url": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "'La bola negra' pasa el primer corte de los Oscar en cinco categorías",
+    "url": "https://www.lavanguardia.com/cultura/20261215/11709424/bola-negra-pasa-primer-corte-oscar-cinco-categorias.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "'La bola negra’ continúa con paso firme hacia los Oscar y pasa el primer corte en cinco categorías",
+    "url": "https://www.eldiario.es/cultura/cine/bola-negra-continua-paso-firme-oscar-pasa-primer-corte-cinco-categorias_1_13739291.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Los Javis, al asalto de los Oscar: La bola negra es preseleccionada en cinco categorías e iguala el récord de Sirat",
+    "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b216c1d21efa0ee138b4574.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Día redondo para 'La bola negra': la 'shortlist' de los Oscar le da opciones en al menos cinco categorías",
+    "url": "https://www.abc.es/play/cine/noticias/dia-redondo-bola-negra-shortlist-oscar-opciones-20261215200659-nt.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "'La bola negra' pasa el primer corte en 5 categorías de los Oscar",
+    "url": "https://www.20minutos.es/cinemania/noticias/bola-negra-pasa-primer-corte-oscar-pelicula-internacional_7073617_0.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "'La bola negra' entra pisando fuerte en los Oscar: domina junto a 'La Odisea' de Nolan con cinco precandidaturas",
+    "url": "https://www.elespanol.com/el-cultural/cine/20261215/bola-negra-entra-pisando-fuerte-oscar-domina-junto-odisea-nolan-precandidaturas/1003744496061_0.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "‘La bola negra’, preseleccionada para cinco categorías de los Oscar",
+    "url": "https://theobjective.com/cultura/cine/2026-12-15/la-bola-negra-preseleccionada-oscar/"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "España hace historia en Hollywood: 'La bola negra', de Los Javis, entra en la preselección de los Oscar en cinco categorías",
+    "url": "https://www.eldebate.com/cine-tv-series/20261215/espana-hace-historia-hollywood-bola-negra-javis-entra-preseleccion-oscar-cinco-categorias_492133.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La bola negra pasa el primer corte de los Oscar en cinco categorías, incluyendo mejor película internacional",
+    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-pasa-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional-2077530.html"
+   },
+   {
+    "fuente": "lasprovincias",
+    "nombre": "Las Provincias",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "'La bola negra' continúa su camino hacia los Oscar",
+    "url": "https://www.lasprovincias.es/pantallas/premios-oscar/bola-negra-continua-camino-oscars-20261215201028-ntrc.html"
+   },
+   {
+    "fuente": "infolibre",
+    "nombre": "infoLibre",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "'La bola negra', precandidata a los premios Óscar en cinco categorías",
+    "url": "https://www.infolibre.es/cultura/bola-negra-precandidata-premios-oscar-cinco-categorias_1_2242840.html"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "¿Ha quedado descartada 'La bola negra' para el Óscar a mejor película? Lo que significa que el filme haya superado el primer corte en cinco categorías",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261216/1004263695/quedado-descartada-bola-negra-oscar-mejor-pelicula-significa-filme-haya-superado-primer-corte-cinco-categorias-doce-dct.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 3,
+   "centro": 5,
+   "derecha": 6
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Carl_Laemmle_holding_an_Oscar_trophy%2C_1930_Retouched.jpg/1280px-Carl_Laemmle_holding_an_Oscar_trophy%2C_1930_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Los Angeles Times",
+   "licencia": "Public domain",
+   "licencia_url": null,
+   "origen": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_holding_an_Oscar_trophy,_1930_Retouched.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El juez Calama autoriza a los peritos de Zapatero a hacer su propia valoración de las joyas",
+  "entradilla": "El juez de la Audiencia Nacional Francisco Calama ha permitido que dos peritos propuestos por el expresidente José Luis Rodríguez Zapatero examinen las joyas halladas en su caja fuerte. La Policía se las entregará el 12 de enero.",
+  "que_ha_pasado": [
+   "Los peritos podrán fotografiar, medir y analizar las piezas con rayos X, siempre que no alteren su estado, pero no revisar el análisis previo de la joyería Yanes, según El Mundo.",
+   "Las peritas designadas por el juez, de la joyería Yanes, valoraron las joyas en alrededor de un millón de euros.",
+   "La UDEF atribuye a la firma libanesa Tufenkjian los tres juegos más valiosos, según 20minutos.",
+   "La Fiscalía considera improcedente que el juez se niegue a investigar a Zapatero por malversación en esta causa, según elDiario.es."
+  ],
+  "por_que_importa": "Es una causa judicial que afecta a un expresidente del Gobierno; la tasación final de las joyas pesa en la investigación.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "zapatero",
+   "joyas",
+   "audiencia nacional",
+   "francisco calama",
+   "udef"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Trámite procesal en una causa contra un expresidente; relevancia institucional pero sin efectos directos para los ciudadanos.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Permitir una pericial de la defensa es una garantía básica del proceso. Zapatero tiene derecho a discutir una tasación que considera exagerada antes de que se saquen conclusiones.",
+   "centro": "Que la defensa pueda contrastar la tasación es normal y refuerza el resultado final. La pregunta de fondo sigue siendo el origen de las joyas y por qué no se registraron como otros obsequios.",
+   "derecha": "La defensa intenta rebajar el valor de unas joyas tasadas en un millón y cuyo origen sigue sin explicarse. Lo relevante es quién las regaló y a cambio de qué, no solo su precio."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Probablemente pida que se aclare el origen de las joyas y que la investigación avance sin trabas."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Defiende el derecho de Zapatero a su defensa y la presunción de inocencia."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Probablemente use la causa para criticar al expresidente y al PSOE."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición pública conocida en el material recibido."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición pública conocida en el material recibido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, El Mundo y elDiario.es, 15-12-2026: auto del juez Calama que autoriza la pericial de la defensa.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Causa de las joyas de Zapatero en la Audiencia Nacional",
+   "motivo": "Seguir la nueva tasación, el origen de las joyas y si se amplía la investigación por malversación."
+  },
+  "busqueda_imagen": "Audiencia Nacional fachada",
+  "aviso": null,
+  "id": "375d3db45f",
+  "fecha": "2026-12-15T20:26:08+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "El juez Calama autoriza a Zapatero a hacer su propio peritaje de las joyas",
+    "url": "https://elpais.com/espana/2026-12-15/el-juez-calama-autoriza-a-zapatero-a-hacer-su-propio-peritaje-de-las-joyas.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "El juez Calama autoriza la pericial solicitada por Zapatero sobre sus joyas",
+    "url": "https://www.lavanguardia.com/politica/20261215/11709145/juez-calama-autoriza-pericial-solicitada-zapatero-sobre-joyas.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "El juez Calama permite a los peritos de Zapatero hacer su propia valoración de las joyas",
+    "url": "https://www.eldiario.es/politica/juez-calama-permite-peritos-zapatero-propia-valoracion-joyas_1_13738114.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El juez Calama autoriza a los peritos de Zapatero a examinar las joyas para elaborar su propio informe",
+    "url": "https://www.elmundo.es/espana/2026/12/15/6b213cb9e4d4d8a2418b45ae.html"
+   },
+   {
+    "fuente": "elcorreo",
+    "nombre": "El Correo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El juez autoriza finalmente a Zapatero a que someta sus joyas a un peritaje propio",
+    "url": "https://www.elcorreo.com/politica/juez-autoriza-finalmente-zapatero-someta-joyas-tercera-20261215140034-ntrc.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "El juez permite que dos peritos propuestos por Zapatero realicen un tercer análisis sobre las joyas",
+    "url": "https://www.20minutos.es/nacional/juez-permite-zapatero-realizar-un-analisis-pericial-independiente-sus-joyas_7073743_0.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El juez Calama permite que peritos de Zapatero accedan a las joyas y hagan su propia valoración frente a la de Yanes",
+    "url": "https://www.elespanol.com/espana/tribunales/20261215/juez-calama-permite-peritos-zapatero-accedan-joyas-hagan-propia-valoracion-frente-yanes/1003744495442_0.html"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "El juez acepta que dos peritos designados por Zapatero tasen las joyas",
+    "url": "https://www.eldebate.com/espana/20261215/juez-acepta-dos-peritos-designados-zapatero-tasen-joyas_491954.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 2,
+   "derecha": 4
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_%2837050343021%29.jpg/1280px-CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_%2837050343021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Senado Federal",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_(37050343021).jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Facua denuncia al centro comercial de Culleredo que tuvo a tres mujeres 52 horas con la mano en un coche",
+  "entradilla": "Facua pide al Ayuntamiento de Culleredo (A Coruña) que sancione a Coruña The Style Outlets por un concurso en el que las finalistas pasaron más de 52 horas con la mano sobre un Fiat 500 para ganarlo.",
+  "que_ha_pasado": [
+   "Las participantes no podían dormir ni ir al baño sin quedar eliminadas.",
+   "Facua considera que el concurso atenta contra la dignidad humana y vulnera la ley gallega de espectáculos.",
+   "El Ayuntamiento de Culleredo ya examina el expediente, según El País.",
+   "Fiat se ha desmarcado de la iniciativa; la gerente del centro dijo que no esperaban que llegaran a 52 horas, según Libertad Digital."
+  ],
+  "por_que_importa": "Plantea dónde están los límites legales de los concursos comerciales que ponen en riesgo la salud de los participantes.",
+  "categoria": "sociedad",
+  "etiquetas": [
+   "facua",
+   "culleredo",
+   "a coruña",
+   "concursos",
+   "consumo"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Caso local con pocas personas afectadas, aunque puede sentar precedente.",
+  "ambito": "local",
+  "visiones": {
+   "izquierda": "Que alguien tenga que aguantar dos días sin dormir ni ir al baño para conseguir un coche muestra hasta dónde empuja la necesidad. Las administraciones deben prohibir estos formatos.",
+   "centro": "Las participantes aceptaron las reglas, pero la ley protege la salud incluso con consentimiento. Corresponde al Ayuntamiento decidir si se vulneró la normativa de espectáculos.",
+   "derecha": "Las participantes eran adultas y se apuntaron libremente. Sancionar requiere una infracción clara de la ley, no solo rechazo moral, aunque el organizador debió prever un límite de tiempo."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 15-12-2026: Facua denuncia al centro comercial y el Ayuntamiento examina el expediente.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Fiat 500 coche",
+  "aviso": "Los medios dan duraciones de 52 y 53 horas.",
+  "id": "8fdeaed6a2",
+  "fecha": "2026-12-15T20:26:09+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Denunciado por atentar contra la dignidad humana el centro comercial coruñés que tuvo a tres mujeres 53 horas con la mano en un Fiat",
+    "url": "https://elpais.com/sociedad/2026-12-15/denunciado-por-atentar-contra-la-dignidad-humana-el-centro-comercial-corunes-que-tuvo-a-tres-mujeres-53-horas-con-la-mano-en-un-fiat.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Denuncian al centro comercial que mantuvo a tres mujeres 53 horas pegadas a un coche",
+    "url": "https://www.lavanguardia.com/vida/20261215/11709027/facua-denuncia-centro-comercial-corunes-mantuvo-tres-mujeres-53-horas-mano-pegada-fiat-500.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Denuncian a un centro comercial coruñés por tener a varias personas 53 horas con la mano en un coche en un concurso",
+    "url": "https://www.eldiario.es/galicia/xunta-inhibe-facua-denuncia-centro-comercial-corunes-53-horas-moverse-participantes-concurso_1_13738989.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "FACUA denuncia al centro comercial de A Coruña por el concurso que mantuvo a las finalistas más de 52 horas sin dormir ni ir al baño para ganar un Fiat 500: \"Atenta contra la dignidad humana\"",
+    "url": "https://www.elmundo.es/galicia/2026/12/15/6b214436e9cf4a10678b458f.html"
+   },
+   {
+    "fuente": "elcorreo",
+    "nombre": "El Correo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Facua denunciará al centro comercial de A Coruña que tuvo a tres mujeres 53 horas con la mano pegada a un coche",
+    "url": "https://www.elcorreo.com/sociedad/facua-denunciara-centro-comercial-coruna-tres-mujeres-20261215133719-nt.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Facua pide sancionar al centro comercial donde tres mujeres compitierom 52 horas de pie por un coche",
+    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/15/facua-pide-sancionar-centro-comercial-reto-coche-52-horas-2077391.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Facua denunciará el concurso de la mano pegada a un coche por atentar \"contra la dignidad humana\"",
+    "url": "https://www.libertaddigital.com/libremercado/2026-12-15/facua-denunciara-el-concurso-de-la-mano-pegada-a-un-coche-por-atentar-contra-la-dignidad-humana-7505743/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 2,
+   "derecha": 3
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Fiat_500_%284136343360%29.jpg/1280px-Fiat_500_%284136343360%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Spanish Coches",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Fiat_500_(4136343360).jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Piragüismo, vela y marcha estarán en Brisbane 2032; waterpolo, hockey y golf aún no tienen plaza",
+  "entradilla": "La Comisión Ejecutiva del Comité Olímpico Internacional ha publicado este martes los deportes ya confirmados para los Juegos de Brisbane 2032 y ha dejado otros pendientes de una decisión posterior.",
+  "que_ha_pasado": [
+   "Piragüismo, vela y marcha, con fuerte presencia española, están confirmados.",
+   "Waterpolo, hockey, golf, hípica y aguas abiertas figuran entre los que se juegan su sitio.",
+   "El COI examinará en abril 18 disciplinas para completar el programa con nueve de ellas, según La Razón.",
+   "Fútbol sala y kárate aspiran a entrar en el programa olímpico."
+  ],
+  "por_que_importa": "Afecta a la planificación y financiación de federaciones y deportistas españoles de disciplinas que podrían salir del programa.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "brisbane 2032",
+   "coi",
+   "juegos olímpicos",
+   "waterpolo",
+   "hockey"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Afecta a deportistas y federaciones de varias disciplinas.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS y El País, 15-12-2026: deportes confirmados y en riesgo para Brisbane 2032.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Brisbane skyline",
+  "aviso": null,
+  "id": "a6fd42025f",
+  "fecha": "2026-12-15T20:26:09+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Piragüismo y marcha sí estarán en Brisbane 2032; waterpolo y hockey, quizás no",
+    "url": "https://elpais.com/deportes/2026-12-15/piraguismo-y-marcha-si-estaran-en-brisbane-2032-waterpolo-y-hockey-quizas-no.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Waterpolo y hockey, entre los deportes en riesgo de quedarse fuera de Brisbane 2032",
+    "url": "https://www.abc.es/deportes/juegos-olimpicos/hoja-ruta-brisbane-2032-pone-cuerdas-disciplinas-20261215193739-nt.html"
+   },
+   {
+    "fuente": "elcorreo",
+    "nombre": "El Correo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Brisbane 2032 pone en jaque a nueve deportes",
+    "url": "https://www.elcorreo.com/deportes/juegos-olimpicos/brisbane-2032-pone-jaque-nueve-deportes-20261215174256-ntrc.html"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Waterpolo, golf, hockey o hípica, en peligro para los Juegos de Brisbane 2032",
+    "url": "https://www.larazon.es/deportes/waterpolo-golf-hockey-hipica-peligro-juegos-brisbane-2032_202612156b21789429cc2071e4d24204.html"
+   },
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "España respira: piragüismo, vela y marcha, confirmadas para Brisbane 2032",
+    "url": "https://as.com/masdeporte/polideportivo/espana-respira-piraguismo-vela-y-marcha-confirmadas-para-brisbane-2032-f202612-n/"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "El waterpolo y las aguas abiertas se tambalean de cara a los Juegos Olímpicos de Brisbane 2032",
+    "url": "https://www.mundodeportivo.com/waterpolo/20261215/1004263474/waterpolo-aguas-abiertas-tambalean-cara-juegos-olimpicos-brisbane-2032.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 3
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Cataluña despide a Pasqual Maragall con actos institucionales en el Parlament y la Generalitat",
+  "entradilla": "El cortejo fúnebre del expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall, fallecido el domingo a los 85 años, fue recibido este martes en el Parlament y en el Palau de la Generalitat.",
+  "que_ha_pasado": [
+   "El presidente del Parlament, Josep Rull, recibió la comitiva junto a la Mesa y diputados de la legislatura actual y de la que coincidió con su presidencia.",
+   "El presidente de la Generalitat, Salvador Illa, y el alcalde de Barcelona, Jaume Collboni, recibieron el cortejo en la Generalitat.",
+   "Participaron los expresidentes de la Generalitat, entre ellos Carles Puigdemont y Jordi Pujol, según Mundo Deportivo.",
+   "La capilla ardiente se abre al público este miércoles y los actos de homenaje durarán hasta el jueves."
+  ],
+  "por_que_importa": "Maragall presidió la Generalitat y fue alcalde de Barcelona; su despedida reúne a representantes de todo el arco político catalán.",
+  "categoria": "politica",
+  "etiquetas": [
+   "pasqual maragall",
+   "generalitat",
+   "parlament",
+   "salvador illa",
+   "barcelona"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Acto institucional de homenaje con efectos simbólicos en Cataluña.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, elDiario.es y Heraldo de Aragón, 15-12-2026: actos de despedida a Pasqual Maragall.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palau de la Generalitat Barcelona",
+  "aviso": null,
+  "id": "156983c501",
+  "fecha": "2026-12-15T20:26:09+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Cataluña despide con los máximos honores a Pasqual Maragall",
+    "url": "https://elpais.com/espana/catalunya/2026-12-15/el-traslado-del-feretro-de-pasquall-maragall-del-parlament-a-la-generalitat.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Catalunya despide a Maragall con una cuidadosa ceremonia institucional y a la espera del adiós popular",
+    "url": "https://www.eldiario.es/catalunya/catalunya-despide-maragall-cuidadosa-ceremonia-institucional-espera-adios-popular_1_13739092.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "La Generalitat y el Parlament despiden con honores y carga simbólica a Pasqual Maragall",
+    "url": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Cataluña rinde homenaje a Pasqual Maragall con actos en el Parlament y la Generalitat",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/15/feretro-pasqual-maragall-llega-parlament-para-inciar-los-actos-homenaje-2077457.html"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Puigdemont, Pujol y el resto de expresidentes de la Generalitat se despiden de Pasqual Maragall: así ha sido el 'funeral de país'",
+    "url": "https://www.mundodeportivo.com/actualidad/20261215/1004263532/puigdemont-pujol-resto-expresidentes-generalitat-despiden-pasqual-maragall-asi-sido-funeral-pais-dct.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
+    "url": "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 3,
+   "derecha": 1
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "La UE da el visto bueno a la conducción asistida de Tesla, que podrá usarse en toda Europa desde enero",
+  "entradilla": "La Comisión Europea autorizará a Países Bajos a conceder en enero una homologación de tipo europea al sistema de conducción asistida de Tesla, lo que permitirá implantarlo después en toda la UE.",
+  "que_ha_pasado": [
+   "Un portavoz de la Comisión confirmó el paso, aunque la decisión aún debe formalizarse, según El País.",
+   "El sistema asume varias tareas de conducción, pero exige que el conductor siga vigilando, según Libertad Digital.",
+   "Las acciones de Tesla subieron en Wall Street tras conocerse la noticia.",
+   "La autorización llega tras divisiones en la UE por dudas sobre los límites de velocidad, según elDiario.es."
+  ],
+  "por_que_importa": "Abre la puerta a la conducción asistida avanzada en carreteras europeas, también españolas, y fija un precedente para otros fabricantes.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "tesla",
+   "comisión europea",
+   "conducción autónoma",
+   "homologación",
+   "automóvil"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la seguridad vial y al mercado del automóvil en toda la UE.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "La innovación es bienvenida, pero la seguridad vial y la responsabilidad en caso de accidente deben estar claras antes de abrir las carreteras. Preocupa que la presión de una gran empresa acelere decisiones regulatorias.",
+   "centro": "Es un sistema supervisado, no un coche sin conductor, y Europa lo homologa con sus propias reglas. Lo importante será publicar los datos de accidentes y revisar la autorización con su uso real.",
+   "derecha": "Europa no puede quedarse atrás en tecnología por exceso de regulación. Homologar sistemas que pueden reducir accidentes favorece la competitividad y la seguridad."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es, 15-12-2026: declaraciones del portavoz de la Comisión Europea sobre la homologación vía Países Bajos.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Tesla Model 3",
+  "aviso": "La Comisión todavía debe formalizar la decisión.",
+  "id": "3526b5d4db",
+  "fecha": "2026-12-15T20:26:09+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Tesla consigue la autorización de la UE para desplegar la conducción asistida en toda Europa",
+    "url": "https://elpais.com/economia/2026-12-15/tesla-consigue-la-autorizacion-previa-de-la-ue-para-desplegar-la-conduccion-asistida-en-toda-europa.html"
+   },
+   {
+    "fuente": "cincodias",
+    "nombre": "Cinco Días",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Tesla consigue la autorización de la UE para desplegar la conducción asistida en toda Europa",
+    "url": "https://elpais.com/economia/2026-12-15/tesla-consigue-la-autorizacion-previa-de-la-ue-para-desplegar-la-conduccion-asistida-en-toda-europa.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "La UE autoriza que el coche autónomo de Tesla circule en Europa",
+    "url": "https://www.eldiario.es/economia/ue-autoriza-coche-autonomo-tesla-circule-europa_1_13737371.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Tesla obtiene autorización para desplegar su sistema de conducción asistida en toda la UE",
+    "url": "https://www.heraldo.es/noticias/motor/2026/12/15/tesla-obtiene-autorizacion-desplegar-sistema-conduccion-asistida-toda-ue-motor-2077470.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "La UE da luz verde al sistema de conducción autónoma de Tesla",
+    "url": "https://www.libertaddigital.com/libremercado/negocios/2026-12-15/la-ue-da-luz-verde-al-sistema-de-conduccion-asistida-de-tesla-7505780/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 2,
+   "derecha": 1
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/1280px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Alexander-93",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Rusia y Ucrania inician el mayor intercambio de prisioneros de la guerra, con unos 3.400 soldados",
+  "entradilla": "Rusia y Ucrania comenzaron este martes en la frontera con Bielorrusia el mayor canje de prisioneros desde el inicio de la invasión en 2022, que terminará el miércoles.",
+  "que_ha_pasado": [
+   "Serán liberados más de 3.400 militares de ambos bandos a lo largo de dos días, en la región bielorrusa de Gómel.",
+   "El primer día se liberó a unos mil combatientes, según La Razón.",
+   "El intercambio cuenta con la mediación de Estados Unidos y Emiratos Árabes Unidos, según La Razón.",
+   "Bielorrusia ha acogido unos 80 canjes desde el comienzo de la guerra, según El País."
+  ],
+  "por_que_importa": "Devuelve a casa a miles de soldados, algunos cautivos desde 2022, y muestra un canal de negociación abierto entre ambos países.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "ucrania",
+   "rusia",
+   "prisioneros de guerra",
+   "bielorrusia",
+   "guerra"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a miles de familias en ambos países; efecto indirecto en España.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País y 20minutos, 15-12-2026: mayor intercambio de prisioneros de la guerra.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Gomel Belarus",
+  "aviso": null,
+  "id": "36e11041c1",
+  "fecha": "2026-12-15T20:26:10+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
+    "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html"
+   },
+   {
+    "fuente": "elcorreo",
+    "nombre": "El Correo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Ucrania y Rusia realizan el mayor canje de presos desde el inicio de la guerra",
+    "url": "https://www.elcorreo.com/internacional/europa/ucrania-rusia-realizan-mayor-canje-presos-inicio-20261215190355-ntrc.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Rusia y Ucrania ejecutan el mayor intercambio de prisioneros: más de 3.400 soldados serán liberados",
+    "url": "https://www.20minutos.es/internacional/rusia-ucrania-ejecutan-mayor-intercambio-prisioneros-guerra-mas-3-400-soldados-seran-liberados_7073769_0.html"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Rusia y Ucrania inician un canje de más de 3.000 prisioneros de guerra con la liberación de mil combatientes",
+    "url": "https://www.larazon.es/internacional/rusia-ucrania-inician-canje-mas-3000-prisioneros-guerra-liberacion-mil-combatientes_202612156b219d0c81f7a51c689ef1ec.html"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Rusia y Ucrania protagonizan el mayor intercambio de prisioneros hasta la fecha",
+    "url": "https://www.eldebate.com/internacional/20261215/rusia-ucrania-protagonizan-mayor-intercambio-prisioneros-toda-invasion_492004.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 3
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua y ordena salir a sus diplomáticos",
+  "entradilla": "El presidente de Colombia, Abelardo de la Espriella, ha roto relaciones con Cuba y Nicaragua por las violaciones de derechos humanos que atribuye a ambos Gobiernos y ha dado a su personal diplomático 24 horas para irse.",
+  "que_ha_pasado": [
+   "De la Espriella justificó la decisión en que ambos países están gobernados por regímenes autoritarios que, según él, dan cobijo a corruptos y criminales.",
+   "Adelantó el plazo para los diplomáticos cubanos a las 18.00 del martes tras un mensaje del embajador cubano en redes con el lema «¡Patria o muerte, venceremos!», que consideró una amenaza.",
+   "El Español enmarca la decisión en un acercamiento del Gobierno colombiano a Israel, Marruecos y Estados Unidos."
+  ],
+  "por_que_importa": "Cambia el alineamiento de uno de los mayores países de América Latina, con quien España mantiene estrechos lazos.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "colombia",
+   "cuba",
+   "nicaragua",
+   "abelardo de la espriella",
+   "diplomacia"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Decisión diplomática en otro continente con efecto indirecto en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Romper relaciones cierra canales de diálogo útiles, también para los colombianos que viven en esos países y para los procesos de paz en los que Cuba ha mediado. Las críticas a los derechos humanos deberían aplicarse con el mismo criterio a todos los aliados.",
+   "centro": "Las denuncias de violaciones de derechos humanos en Cuba y Nicaragua están documentadas, pero expulsar diplomáticos con plazos de horas tiene costes prácticos. Habrá que ver si la decisión responde a una estrategia o a un choque puntual.",
+   "derecha": "Es coherente no mantener relaciones normales con regímenes que persiguen a opositores. Colombia se alinea con las democracias y deja de legitimar a dos dictaduras."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es y ABC, 15-12-2026: anuncio de la ruptura de relaciones por el presidente colombiano.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Casa de Nariño Bogotá",
+  "aviso": null,
+  "id": "36fe9eb5ff",
+  "fecha": "2026-12-15T20:26:10+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Colombia urge a los diplomáticos de Cuba a salir del país con la mayor urgencia",
+    "url": "https://www.lavanguardia.com/internacional/20261215/11709266/colombia-urge-diplomaticos-cuba-salir-pais-mayor-urgencia.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Colombia rompe relaciones con Cuba y Nicaragua y pide a los diplomáticos cubanos salir del país este martes",
+    "url": "https://www.eldiario.es/internacional/colombia-rompe-relaciones-cuba-nicaragua-pide-diplomaticos-cubanos-salir-pais-martes_1_13738598.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua y expulsa a su personal en 24 horas",
+    "url": "https://www.abc.es/internacional/colombia-rompe-relaciones-diplomaticas-cuba-nicaragua-expulsa-20261215145149-nt.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua y exige a todo su personal diplomático que abandone Colombia",
+    "url": "https://www.elespanol.com/mundo/america/20261215/espriella-rompe-relaciones-cuba-nicaragua-exige-personal-diplomatico-abandone-colombia/1003744496263_0.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Nueva estocada a las dictaduras de Cuba y Nicaragua: Colombia rompe relaciones diplomáticas",
+    "url": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-15/nueva-estocada-a-las-dictaduras-de-cuba-y-nicaragua-colombia-rompe-relaciones-diplomaticas-7505711/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 3
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "La Guardia Civil detiene a cuatro personas en Valencia por presunta financiación de Hamás",
+  "entradilla": "La Guardia Civil detuvo este martes a cuatro personas en Valencia y Paterna en una operación contra la presunta financiación del grupo terrorista Hamás a través de organizaciones solidarias.",
+  "que_ha_pasado": [
+   "La operación la dirige la brigada de Información de la Guardia Civil de Valencia, con registros en viviendas y locales.",
+   "Entre los lugares registrados está la sede de la Fundación Comité de Apoyo al Pueblo Palestino, según La Razón y Libertad Digital.",
+   "Los investigadores sospechan que se usaba un entramado de organizaciones solidarias para hacer llegar fondos a Hamás, según Diario de Sevilla.",
+   "Los detenidos no han sido juzgados y rige la presunción de inocencia."
+  ],
+  "por_que_importa": "Afecta a la lucha contra la financiación del terrorismo y al control de las organizaciones que recaudan fondos para Palestina.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "hamás",
+   "guardia civil",
+   "valencia",
+   "financiación del terrorismo",
+   "palestina"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Operación antiterrorista con posibles efectos sobre organizaciones de ámbito nacional.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Hay que perseguir cualquier financiación del terrorismo, pero sin criminalizar la ayuda humanitaria a la población palestina ni a las organizaciones que la prestan legalmente.",
+   "centro": "Se trata de una investigación abierta: hay que esperar a que la justicia concrete qué fondos y qué destino se atribuyen a cada detenido antes de sacar conclusiones sobre las organizaciones.",
+   "derecha": "La operación demuestra que existen redes en España que usan la solidaridad como tapadera para financiar el terrorismo. Las fundaciones que recaudan para Palestina deben estar sometidas a un control más estricto."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia y La Razón, 15-12-2026: detenciones y registros en Valencia y Paterna.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Guardia Civil vehículo",
+  "aviso": "La información procede de fuentes de la investigación citadas por la prensa; todavía no hay comunicado judicial.",
+  "id": "0cc448520e",
+  "fecha": "2026-12-15T20:26:10+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Detenciones y registros en València contra redes de financiación del terrorismo islamista",
+    "url": "https://www.lavanguardia.com/local/valencia/20261215/11709358/detenciones-registros-valencia-redes-financiacion-terrorismo-islamista.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Cuatro detenidos en Valencia por su supuesta vinculación con la financiación de Hamás",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-15/cuatro-detenidos-valencia-supuesta-vinculacion-financiacion-hamas/"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Cuatro detenidos en València por su supuesta vinculación con la financiación de Hamás",
+    "url": "https://www.larazon.es/comunidad-valenciana/cuatro-detenidos-valencia-supuesta-vinculacion-financiacion-hamas_202612156b217b7729cc2071e4d243c7.html"
+   },
+   {
+    "fuente": "diariodesevilla",
+    "nombre": "Diario de Sevilla",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Cuatro detenidos en Valencia vinculados con la financiación de Hamas",
+    "url": "https://www.diariodesevilla.es/sociedad/cuatro-detenidos-valencia-vinculados-financiacion_0_2008747855.html"
+   },
+   {
+    "fuente": "lasprovincias",
+    "nombre": "Las Provincias",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Cuatro detenidos y varios registros en Valencia y Paterna en una operación contra la financiación de Hamás",
+    "url": "https://www.lasprovincias.es/sucesos/valencia-operacion-financiacion-hamas-20261215142357-nt.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Cuatro detenidos en Valencia por financiar a la organización terrorista Hamás a través de una ONG",
+    "url": "https://www.libertaddigital.com/sucesos/2026-12-15/cuatro-detenidos-en-valencia-por-financiar-a-la-organizacion-terrorista-hamas-a-traves-de-una-ong-7505963/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 4
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El CE Europa elimina al Málaga de la Copa del Rey con un gol de Khalid (1-0)",
+  "entradilla": "El CE Europa ganó 1-0 al Málaga CF en la Copa del Rey con un gol de Khalid y pasa de ronda en el tiempo reglamentario.",
+  "que_ha_pasado": [
+   "El único gol del partido lo marcó Khalid.",
+   "El Europa resolvió la eliminatoria sin prórroga."
+  ],
+  "por_que_importa": "El Europa sigue adelante en la Copa del Rey y el Málaga queda eliminado.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "copa del rey",
+   "ce europa",
+   "málaga cf",
+   "fútbol"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS, 15-12-2026: resumen del CE Europa 1-0 Málaga CF.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Nou Sardenya estadi",
+  "aviso": "Información de una sola fuente.",
+  "id": "d5cf907e59",
+  "fecha": "2026-12-15T20:26:10+00:00",
+  "fuentes": [
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "CE Europa 1 - 0 Málaga CF: resumen, goles y resultado",
+    "url": "https://as.com/futbol/copa_del_rey/ce-europa-malaga-cf-en-directo-tercera-ronda-de-copa-del-rey-hoy-en-vivo-f202612-d/"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El Betis gana al Zamora en la Copa del Rey con goles de Fidalgo, Ruibal y Losada",
+  "entradilla": "El Real Betis, con un once de suplentes, se impuso al Zamora en la Copa del Rey con goles de Fidalgo, Ruibal y Losada.",
+  "que_ha_pasado": [
+   "Pellegrini alineó a jugadores menos habituales.",
+   "Fidalgo, Ruibal y Losada marcaron los goles del Betis."
+  ],
+  "por_que_importa": "El Betis sigue adelante en la Copa del Rey.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "copa del rey",
+   "real betis",
+   "zamora cf",
+   "fútbol"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS, 15-12-2026: crónica del Zamora-Betis.",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Estadio Ruta de la Plata Zamora",
+  "aviso": "Información de una sola fuente; el marcador exacto no figura en el material recibido.",
+  "id": "a26f503e92",
+  "fecha": "2026-12-15T20:26:10+00:00",
+  "fuentes": [
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Demasiado Betis para el Zamora",
+    "url": "https://as.com/futbol/copa_del_rey/demasiado-betis-para-el-zamora-f202612-n/"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
  }
 ]
