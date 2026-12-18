@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T20:23:16+00:00",
+ "actualizado": "2026-12-18T20:26:36+00:00",
  "noticias": [
   {
    "titular": "Detenido Nacho Vidal en Enguera (Valencia) por una presunta agresión sexual denunciada en Gavà",
@@ -9299,6 +9299,1695 @@
     "izquierda": 0,
     "centro": 1,
     "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Renfe confirma el robo de datos de clientes de su web en un ciberataque iniciado el 11 de diciembre",
+   "entradilla": "Renfe Viajeros ha comunicado este viernes a sus usuarios registrados que un ciberataque iniciado el viernes 11 de diciembre y detectado el lunes 14 permitió sustraer datos personales como correos electrónicos y teléfonos.",
+   "que_ha_pasado": [
+    "El acceso no autorizado comenzó el 11 de diciembre y la compañía lo detectó el 14, tres días después.",
+    "Entre los datos comprometidos hay correos electrónicos, números de teléfono y números de tarjetas de fidelización; El Mundo y Heraldo de Aragón añaden contraseñas.",
+    "Renfe asegura que no consta el robo de datos de tarjetas bancarias ni de números de DNI.",
+    "Es el segundo ciberataque que la operadora reconoce en los últimos meses; en el de septiembre advirtió del posible robo de DNI y contraseñas, según El Español.",
+    "La compañía recomienda a los usuarios extremar la precaución ante posibles intentos de estafa."
+   ],
+   "por_que_importa": "Afecta a los clientes registrados en la web de Renfe Viajeros, que pueden recibir correos o llamadas fraudulentas con sus datos reales. Conviene cambiar la contraseña, sobre todo si se reutiliza en otros servicios.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "renfe",
+    "ciberseguridad",
+    "protección de datos",
+    "renfe viajeros",
+    "estafas"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a un colectivo amplio de viajeros registrados y es el segundo incidente de la empresa pública en pocos meses.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Pone el foco en la obligación de las empresas, también las públicas, de invertir en seguridad y de avisar cuanto antes. Pide que la Agencia de Protección de Datos actúe con la misma dureza que con una empresa privada.",
+    "centro": "Renfe ha informado en una semana desde el inicio del ataque y ha delimitado los datos afectados. Falta saber cuántos clientes están afectados, cómo entraron los atacantes y qué se cambió tras el incidente de septiembre.",
+    "derecha": "Subraya que un segundo ataque en pocos meses apunta a fallos de gestión en una empresa pública. Pide responsabilidades a la dirección y al ministerio del que depende."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Lo presentará como ejemplo de mala gestión del Gobierno saliente en Renfe y pedirá una auditoría de seguridad."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Defenderá que Renfe ha actuado y avisado a los clientes, y pedirá esperar a la investigación técnica."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Criticará la gestión de las empresas públicas de transporte y exigirá responsabilidades a sus directivos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Reclamará más inversión pública en ciberseguridad y que se garanticen los derechos de los usuarios afectados."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base para estimar una postura propia más allá de la protección de los usuarios."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Comunicación de Renfe a sus clientes registrados del 18-12-2026 sobre el incidente de ciberseguridad (citada por la prensa).",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes.",
+     "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: Renfe detectó el 14 de diciembre un ciberataque.",
+     "url": "https://www.abc.es/economia/renfe-detecto-diciembre-ciberataque-afecto-datos-clientes-20261218191101-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Renfe tren estación",
+   "aviso": null,
+   "id": "2702d324eb",
+   "fecha": "2026-12-18T20:26:32+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+     "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Renfe sufrió un ciberataque el pasado viernes y confirma que se robaron datos de usuarios",
+     "url": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+     "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Renfe sufre un ciberataque y confirma el robo de datos personales de sus clientes",
+     "url": "https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Renfe detectó el 14 de diciembre un ciberataque que afectó a datos de clientes registrados en su web",
+     "url": "https://www.abc.es/economia/renfe-detecto-diciembre-ciberataque-afecto-datos-clientes-20261218191101-nt.html"
+    },
+    {
+     "fuente": "xataka",
+     "nombre": "Xataka",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
+     "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Renfe reconoce un nuevo ciberataque que afecta a datos de y contraseñas de los usuarios",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/18/renfe-sufre-un-nuevo-ciberataque-que-afecta-datos-contacto-contrasenas-los-usuarios-2078422.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
+     "url": "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Renfe alerta de un nuevo ciberataque: ocurrió el viernes y se robaron datos de clientes, como sus correos y teléfonos",
+     "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261218/renfe-alerta-nuevo-ciberataque-ocurrio-viernes-robaron-datos-clientes-correos-telefonos/1003744500633_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Renfe sufrió un ciberataque el viernes y confirma el robo de datos de usuarios",
+     "url": "https://theobjective.com/economia/transporte/2026-12-18/renfe-ciberataque-robo-datos-usuarios/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Renfe informa a sus clientes de un nuevo ciberataque",
+     "url": "https://www.larazon.es/economia/renfe-informa-a-sus-clientes-de-un-nuevo-ciberataque_202612186b257163a7447d0a78c5a24e.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Renfe reconoce un ciberataque y el robo de datos de usuarios",
+     "url": "https://www.eldebate.com/economia/20261218/renfe-reconoce-ciberataque-robo-datos-usuarios_493425.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un nuevo ciberataque a Renfe confirma el robo de datos de usuarios",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-18/un-nuevo-ciberataque-a-renfe-confirma-el-robo-de-datos-de-usuarios-7507582/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 7
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Prisión provisional sin fianza para Nacho Vidal, investigado por una presunta agresión sexual",
+   "entradilla": "Una jueza de Gavà (Barcelona) ha enviado este viernes a prisión provisional, comunicada y sin fianza al exactor porno Ignacio Jordà, Nacho Vidal, detenido el miércoles por la Guardia Civil en Enguera (Valencia).",
+   "que_ha_pasado": [
+    "La jueza ha dictado una orden de protección y le prohíbe comunicarse por cualquier vía con la presunta víctima.",
+    "La Fiscalía pidió la prisión por riesgo de fuga y de destrucción de pruebas y para proteger a la víctima, según El Mundo.",
+    "La Razón añade un presunto delito de revelación de secretos; Las Provincias indica que la denunciante es una expareja.",
+    "Vidal tiene pendiente otro juicio en el que se le piden cuatro años de prisión por homicidio imprudente, según La Vanguardia."
+   ],
+   "por_que_importa": "Es una medida cautelar a la espera de juicio: no supone condena y rige la presunción de inocencia.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "nacho vidal",
+    "agresión sexual",
+    "prisión provisional",
+    "guardia civil"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Caso judicial individual sin efectos para la mayoría de la población.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: Prisión provisional para el actor porno Nacho Vidal.",
+     "url": "https://elpais.com/sociedad/2026-12-18/prision-provisional-para-el-actor-porno-nacho-vidal-acusado-de-agresion-sexual.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: la Fiscalía alegó riesgo de fuga y de destrucción de pruebas.",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b2539adfdddff8a788b458d.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Juzgado Gavà",
+   "aviso": "Los delitos que se le atribuyen difieren entre medios; el auto judicial no es público.",
+   "id": "24837bca08",
+   "fecha": "2026-12-18T20:26:32+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Prisión provisional para el actor porno Nacho Vidal acusado de agresión sexual",
+     "url": "https://elpais.com/sociedad/2026-12-18/prision-provisional-para-el-actor-porno-nacho-vidal-acusado-de-agresion-sexual.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión provisional sin fianza para el exactor porno Nacho Vidal por agresión sexual",
+     "url": "https://www.lavanguardia.com/gente/20261218/11712149/prision-provisional-fianza-exactor-porno-nacho-vidal-acusado-agresion-sexual.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Prisión provisional para el actor porno Nacho Vidal por presunta agresión sexual",
+     "url": "https://www.eldiario.es/comunitat-valenciana/prision-provisional-actor-porno-nacho-vidal-presunta-agresion-sexual_1_13746972.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión provisional sin fianza para el actor porno Nacho Vidal por presunta agresión sexual",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b2539adfdddff8a788b458d.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión provisional para Nacho Vidal por presunta agresión sexual",
+     "url": "https://www.20minutos.es/gente/prision-provisional-para-nacho-vidal-por-presunta-agresion-sexual_7075388_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión provisional y sin fianza para el actor porno Nacho Vidal tras ser detenido por una presunta agresión sexual",
+     "url": "https://www.elespanol.com/valencia/sucesos/20261218/fiscalia-pide-prision-preventiva-actor-porno-nacho-vidal-detenido-agresion-sexual/1003744500203_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión sin fianza para el detenido por la desaparición de su amigo en Mallorca",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-18/prision-detenido-desaparicion-amigo-mallorca/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Nacho Vidal entra en prisión por delitos de agresión sexual y revelación de secretos",
+     "url": "https://www.larazon.es/gente/famosos/nacho-vidal-entra-prision-delitos-agresion-sexual-revelacion-secretos_202612186b257832187d0d4959bb081f.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión provisional sin fianza para Nacho Vidal tras ser detenido por agresión sexual",
+     "url": "https://www.eldebate.com/espana/cataluna/20261218/prision-provisional-fianza-nacho-vidal-detenido-agresion-sexual_493293.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Nacho Vidal ingresa en prisión",
+     "url": "https://as.com/tikitakas/famosos/nacho-vidal-ingresa-en-prision-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Nacho Vidal ingresa en prisión provisional por un presunto delito de agresión sexual",
+     "url": "https://www.mundodeportivo.com/elotromundo/gente/20261218/1004264637/nacho-vidal-ingresa-prision-provisional-fianza-presunto-delito-agresion-sexual-dct.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Nacho Vidal ingresa en prisión por la agresión sexual a una exnovia en su mansión de Enguera",
+     "url": "https://www.lasprovincias.es/sucesos/nacho-vidal-ingresa-prision-agresion-sexual-exnovia-20261218145148-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión provisional y sin fianza para Nacho Vidal por un delito de agresión sexual",
+     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-18/prision-provisional-y-sin-fianza-para-nacho-vidal-por-un-delito-de-agresion-sexual-7507456/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 4,
+    "derecha": 7
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El PSOE entrega al juez Pedraz sus contratos con unos 200 despachos: 3,6 millones entre 2021 y 2025",
+   "entradilla": "El PSOE ha presentado este viernes en la Audiencia Nacional la documentación que le reclamaba el juez Santiago Pedraz, instructor del caso Leire Díez, sobre los abogados que contrató entre 2021 y 2025.",
+   "que_ha_pasado": [
+    "El partido aporta hojas de encargo con alrededor de 200 despachos y cifra el gasto jurídico en 3,6 millones de euros en cinco años.",
+    "La documentación recoge datos de unas 5.000 sedes territoriales y contratos firmados por la dirección federal y por las federaciones autonómicas, según infoLibre y El País.",
+    "El juez había advertido de que, si no la entregaba, podría deducir testimonio por desobediencia grave. El plazo vencía el lunes.",
+    "El PSOE sostiene que el material acredita «la completa regularidad y total trazabilidad» de cada encargo.",
+    "Pedraz ha citado a Leire Díez, Dolset y Santos Cerdán en enero, y varias defensas han recurrido para apartarlo de la causa."
+   ],
+   "por_que_importa": "El juez busca comprobar cómo se pagó a abogados desde el partido que ha gobernado hasta ahora. La documentación permitirá contrastar si los pagos fueron regulares, como defiende el PSOE.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "psoe",
+    "caso leire díez",
+    "audiencia nacional",
+    "santiago pedraz",
+    "santos cerdán"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Investigación judicial sobre las cuentas del principal partido de la izquierda y del Gobierno saliente.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Destaca que el PSOE ha entregado toda la documentación antes del plazo y con trazabilidad de los pagos. Ve en la causa un intento de convertir gastos legales ordinarios en sospecha.",
+    "centro": "El partido ha cumplido el requerimiento, pero lo hizo después de que el juez le advirtiera de un posible delito. Lo decisivo será si el análisis de los contratos encaja con los pagos investigados.",
+    "derecha": "Recuerda que el PSOE solo entregó los papeles tras la advertencia del juez. Considera llamativo el volumen del gasto y pide que se investigue si algún pago sirvió a fines ajenos a la defensa jurídica."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Señalará la resistencia inicial del PSOE a entregar la documentación y pedirá que se investigue hasta el final."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defenderá que ha colaborado con la justicia y que todos los encargos son regulares y trazables."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Lo usará para reclamar responsabilidades a la antigua dirección socialista y la personación en la causa."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Pedirá respeto a la instrucción y total transparencia, sin hacer juicios anticipados."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Exigirá que el PSOE aclare cualquier irregularidad, a la vez que criticará el uso político de las causas judiciales."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Requerimiento del juez Santiago Pedraz al PSOE en el caso Leire Díez (Audiencia Nacional); no publicado.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: el PSOE entrega al juez el listado de abogados contratados entre 2021 y 2025.",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-leire-diez-listado-abogados-contratado-2021-2025-20261218184548.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: el PSOE explica que gastó 3,6 millones en cinco años.",
+     "url": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Caso Leire Díez (Audiencia Nacional)",
+    "motivo": "Causa en instrucción con citaciones en enero a Leire Díez, Dolset y Santos Cerdán y requerimientos al PSOE."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": null,
+   "id": "2c1f2fb2a9",
+   "fecha": "2026-12-18T20:26:33+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El PSOE entrega al juez del 'caso Leire Díez' un listado con los abogados que ha contratado entre 2021 y 2025",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-leire-diez-listado-abogados-contratado-2021-2025-20261218184548.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años",
+     "url": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El PSOE contrató a cerca de 200 abogados en cinco años",
+     "url": "https://www.lavanguardia.com/politica/20261218/11712207/psoe-contrato-cerca-200-abogados-cinco-anos.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PSOE entrega al juez Pedraz las hojas de encargo con alrededor de 200 despachos de abogados",
+     "url": "https://www.eldiario.es/politica/psoe-entrega-juez-pedraz-hojas-encargo-alrededor-200-despachos-abogados_1_13747027.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PSOE entrega a Pedraz contratos con 200 abogados por valor de 3,6 millones y la trazabilidad de los pagos",
+     "url": "https://www.infolibre.es/justicia/psoe-entrega-pedraz-contratos-centenares-abogados-trazabilidad-pagos_1_2242974.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El PSOE entrega al juez del caso Leire documentación sobre los abogados contratados entre 2021 y 2025",
+     "url": "https://www.20minutos.es/nacional/psoe-entrega-juez-caso-leire-documentacion-sobre-los-abogados-contratados-entre-2021-2025_7075482_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El PSOE entrega al juez que investiga a Cerdán y Leire Díez el listado de abogados que contrató entre 2021 y 2025",
+     "url": "https://www.elespanol.com/espana/tribunales/20261218/psoe-entrega-juez-investiga-cerdan-leire-listado-abogados-contrato/1003744500367_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El PSOE entrega al juez del ‘caso Leire’ sus gastos en abogados: 3,6 millones en cinco años",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-18/psoe-juez-lista-abogados/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El PSOE entrega a Pedraz un listado de 200 despachos de abogados y cifra en 3,6 millones el gasto jurídico entre 2021 y 2025",
+     "url": "https://www.eldebate.com/espana/20261218/psoe-entrega-pedraz-listado-200-despachos-abogados-cifra-36-millones-gasto-juridico-entre-2021-2025_493341.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 3,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un perro mata a un hombre y hiere de gravedad a otro en O Corgo (Lugo)",
+   "entradilla": "Un hombre de unos 70 años ha muerto y otro de unos 55 ha resultado herido grave este viernes tras ser atacados por un perro en la parroquia de Lapío, en O Corgo (Lugo).",
+   "que_ha_pasado": [
+    "El ataque ocurrió hacia las 12.45 en el terreno anexo a una vivienda, según el 112 Galicia.",
+    "El fallecido intentó socorrer al otro hombre al ver que el animal le estaba mordiendo, según elDiario.es.",
+    "Libertad Digital identifica al perro como un mastín; los motivos del ataque se desconocen.",
+    "Ambas víctimas eran vecinas del municipio. El herido fue trasladado al hospital."
+   ],
+   "por_que_importa": "Es un suceso aislado; las autoridades investigan las circunstancias del ataque.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "o corgo",
+    "lugo",
+    "galicia",
+    "ataque de perro"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Suceso grave pero local, sin efectos generales.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Información del 112 Galicia recogida por la prensa.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: Muere un septuagenario y otro hombre resulta herido grave por el ataque de un perro en Lugo.",
+     "url": "https://www.eldiario.es/galicia/muere-septuagenario-hombre-resulta-herido-grave-ataque-perro-lugo_1_13747309.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "O Corgo Lugo",
+   "aviso": null,
+   "id": "8c4dff0a07",
+   "fecha": "2026-12-18T20:26:33+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere un hombre y otro resulta herido de gravedad tras el ataque de un perro en Lugo",
+     "url": "https://elpais.com/espana/2026-12-18/muere-una-persona-y-otra-resulta-herida-de-gravedad-tras-el-ataque-de-un-perro-en-lugo.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un hombre y otro resulta herido grave tras el ataque de un perro en Lugo",
+     "url": "https://www.lavanguardia.com/local/galicia/20261218/11712138/muerto-herido-grave-ataque-perro-corgo-lugo.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere un septuagenario y otro hombre resulta herido grave por el ataque de un perro en Lugo",
+     "url": "https://www.eldiario.es/galicia/muere-septuagenario-hombre-resulta-herido-grave-ataque-perro-lugo_1_13747309.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un hombre muerto y otro herido grave al ser atacados por un perro en O Corgo (Lugo)",
+     "url": "https://www.elmundo.es/galicia/2026/12/18/6b253410e85ecebe6b8b457b.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un hombre y otro resulta herido grave tras ser atacados por un perro",
+     "url": "https://www.abc.es/espana/galicia/muere-hombre-resulta-herido-grave-tras-atacados-20261218152058-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un hombre y otro resulta herido de gravedad tras el ataque de un perro en Lugo",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/muere-hombre-otro-resulta-herido-gravedad-tras-ataque-un-perro-lugoataque-perro-2078344.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un hombre y otro resulta herido grave tras el ataque de un perro en Lugo",
+     "url": "https://www.20minutos.es/galicia/muere-un-hombre-otro-resulta-herido-grave-tras-ataque-un-perro-lugo_7075415_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un perro mata a un hombre de 70 años en Lugo y hiere a otro de gravedad",
+     "url": "https://www.eldebate.com/espana/galicia/lugo/20261218/muere-hombre-atacado-perro-municipio-lugo_493297.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un mastín mata a un hombre y deja a otro herido de gravedad en una finca de O Corgo",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-18/un-mastin-mata-a-un-hombre-y-deja-a-otro-herido-de-gravedad-en-una-finca-de-o-corgo-7507483/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 3,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Casa_concello_O_Corgo%2C_Lugo.JPG/1280px-Casa_concello_O_Corgo%2C_Lugo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Elisardojm",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Casa_concello_O_Corgo,_Lugo.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Supremo condena a Mediaset a pagar 1,8 millones a Cayetano Rivera por vulnerar su intimidad",
+   "entradilla": "La Sala de lo Civil del Tribunal Supremo condena a Mediaset a pagar 1.835.662 euros al extorero Cayetano Rivera por el beneficio que obtuvo al difundir fotografías y especulaciones sobre una supuesta infidelidad.",
+   "que_ha_pasado": [
+    "El origen son unas fotos del torero con una mujer en una cafetería de Londres publicadas por la revista Semana, que según la sentencia vulneró su intimidad.",
+    "Programas de Telecinco y Divinity trataron durante más de un año la supuesta infidelidad a Eva González.",
+    "El Supremo reconoce a Rivera el derecho a recibir el beneficio económico que obtuvo el grupo audiovisual y eleva la indemnización.",
+    "La sentencia cierra un pleito de siete años."
+   ],
+   "por_que_importa": "Fija que un medio puede tener que entregar los beneficios obtenidos al explotar la vida privada de una persona, lo que afecta a los programas del corazón.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "cayetano rivera",
+    "mediaset",
+    "tribunal supremo",
+    "derecho a la intimidad",
+    "telecinco"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a las partes y sienta criterio para la prensa del corazón.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve un límite útil a la explotación comercial de la vida privada en televisión.",
+    "centro": "La sentencia mide la indemnización por el lucro obtenido, no solo por el daño. Habrá que ver si cambia la práctica de los programas.",
+    "derecha": "Valora la protección del honor y la intimidad frente a los grandes grupos audiovisuales, y advierte de que no debe servir para limitar la información veraz."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Sentencia de la Sala de lo Civil del Tribunal Supremo de 18-12-2026 (Rivera contra Mediaset); consultable en el CENDOJ cuando se publique.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: El Supremo condena a Mediaset a pagar 1,8 millones a Cayetano Rivera.",
+     "url": "https://elpais.com/espana/2026-12-18/el-supremo-condena-a-mediaset-a-pagar-18-millones-de-euros-a-cayetano-rivera-por-lucrar-con-su-intimidad.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tribunal Supremo Madrid",
+   "aviso": null,
+   "id": "97dbafe9ba",
+   "fecha": "2026-12-18T20:26:34+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera por lucrarse con su intimidad",
+     "url": "https://elpais.com/espana/2026-12-18/el-supremo-condena-a-mediaset-a-pagar-18-millones-de-euros-a-cayetano-rivera-por-lucrar-con-su-intimidad.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mediaset, condenada a pagar 1,8 millones de euros a Cayetano Rivera por vulnerar su derecho al honor",
+     "url": "https://www.lavanguardia.com/gente/20261218/11712250/mediaset-condenada-pagar-1-9-millones-euros-cayetano-rivera-vulnerar-derecho-honor.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Cayetano Rivera gana a Mediaset, que tendrá que pagarle 1,8 millones por lucrarse al asegurar que había sido infiel a Eva González",
+     "url": "https://www.abc.es/gente/cayetano-rivera-gana-mediaset-pagarle-millones-lucrarse-20261218163728-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/supremo-condena-mediaset-pagar-1-8-millones-cayetano-rivera-2078369.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Supremo obliga a Mediaset a pagar a Cayetano Rivera más de 1,8 millones de euros por vulnerar su intimidad y lucrarse con ello",
+     "url": "https://www.20minutos.es/television/supremo-obliga-mediaset-pagar-cayetano-rivera-mas-1-8-millones-euros-por-vulnerar-su-intimidad-lucrarse-con-ello_7075432_0.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Duro varapalo para Mediaset: condenada a pagar 1,8 millones de euros a Cayetano Rivera",
+     "url": "https://as.com/tikitakas/television/duro-varapalo-para-mediaset-condenada-a-pagar-18-millones-de-euros-a-cayetano-rivera-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Es oficial: el Tribunal Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264728/oficial-tribunal-supremo-condena-mediaset-pagar-1-8-millones-euros-cayetano-rivera-vulnerar-intimidad-dct.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera por atentar contra su honor",
+     "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-18/el-supremo-condena-a-mediaset-a-pagar-1-8-millones-de-euros-a-cayetano-rivera-por-atentar-contra-su-honor-7507515/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 5,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tribunal_Supremo%2C_Madrid.jpg/1280px-Tribunal_Supremo%2C_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Tribunal_Supremo,_Madrid.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Gobierno en funciones envía a PP y Vox 28 documentos para el traspaso de poderes, sin los informes del CNI",
+   "entradilla": "El Ejecutivo en funciones ha remitido este viernes a los equipos de PP y Vox 28 documentos, con 2.200 páginas, un día después de la primera reunión para el traspaso de poderes.",
+   "que_ha_pasado": [
+    "Los textos tratan del marco financiero plurianual europeo, los acuerdos sobre Gibraltar, la situación de Ceuta, los Presupuestos, los fondos europeos, la contabilidad del Estado y el próximo Consejo Europeo.",
+    "El Gobierno afirma que responde a todas las peticiones del equipo de Feijóo salvo los informes del CNI, que excluye por motivos de seguridad.",
+    "El PP había presentado 93 solicitudes de información y se había quejado de salir de la primera reunión sin documentos.",
+    "La próxima reunión entre ambos equipos será el martes."
+   ],
+   "por_que_importa": "Un traspaso ordenado permite que el nuevo Gobierno llegue con información sobre asuntos en curso, como Gibraltar o el Consejo Europeo.",
+   "categoria": "politica",
+   "etiquetas": [
+    "traspaso de poderes",
+    "gobierno en funciones",
+    "pp",
+    "vox",
+    "cni",
+    "feijóo"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta al relevo en el Gobierno del Estado y a la continuidad de asuntos de Estado.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Destaca que el Gobierno saliente facilita un traspaso ordenado y entrega en pocos días la información pedida. Considera razonable proteger los informes de inteligencia hasta que haya un Gobierno formado.",
+    "centro": "La entrega es un paso normal en una democracia y el volumen es amplio. La duda es qué contienen los informes del CNI y si deben compartirse antes de la toma de posesión.",
+    "derecha": "Valora que llegue la información, pero subraya que ha sido tras las quejas del PP. Considera que el futuro Gobierno necesita también la información de seguridad para preparar sus primeras decisiones."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Valorará la entrega, pero reclamará la información pendiente del CNI y más agilidad en el traspaso."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defenderá que el Gobierno en funciones cumple con todas las peticiones razonables y garantiza un relevo ordenado."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Pedirá acceso completo a la información, incluida la de inteligencia, y desconfiará de la información entregada."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No hay base pública para estimar su postura sobre la entrega concreta."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base pública para estimar su postura sobre la entrega concreta."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: el Gobierno envía a PP y Vox 2.200 páginas de datos e informes.",
+     "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: el Gobierno dice que cumple todas las peticiones salvo los informes del CNI.",
+     "url": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "El Gobierno en funciones entrega a PP y Vox 28 documentos para el traspaso de poderes tras las elecciones."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Moncloa",
+   "aviso": null,
+   "id": "bf136cc4ad",
+   "fecha": "2026-12-18T20:26:34+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+     "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno envía al PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo",
+     "url": "https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
+     "url": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno entrega a PP y Vox 28 documentos y dice que cumple \"todas las peticiones\" de Feijóo salvo informes del CNI",
+     "url": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Moncloa remite 28 documentos a PP y Vox por el traspaso de poderes, pero deja fuera al CNI",
+     "url": "https://theobjective.com/espana/politica/2026-12-18/gobierno-remite-28-documentos-ppy-vox/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno envía 2.200 páginas de documentos salvo los del CNI al PP y da por respondidas todas las peticiones de Feijóo",
+     "url": "https://www.eldebate.com/espana/20261218/gobierno-envia-2200-paginas-documentos-salvo-cni-pp-da-respondidas-todas-peticiones-feijoo_493420.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno envía 2.200 páginas de documentación al PP y Vox para el traspaso de poderes",
+     "url": "https://www.diariodesevilla.es/espana/gobierno-envia-paginas-pp-vox-traspaso-poderes_0_2008774519.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno remite 2.200 páginas a PP y Vox sobre el traspaso de poderes, pero bloquea los informes del CNI",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-18/el-gobierno-en-funciones-remite-2-200-paginas-a-pp-y-vox-sobre-el-traspaso-de-poderes-pero-bloquea-los-informes-del-cni-7507564/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Former_Palacio_de_La_Moncloa_damaged_during_Spanish_Civil_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Anonymous Unknown author",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Former_Palacio_de_La_Moncloa_damaged_during_Spanish_Civil_War.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá en el caso Azud",
+   "entradilla": "La Fiscalía Anticorrupción pide 43 años de prisión para el abogado José María Corbín, 20 para el exvicealcalde de Valencia Alfonso Grau y 25 para el empresario Jaime Febrer en el caso Azud.",
+   "que_ha_pasado": [
+    "La Fiscalía atribuye a Corbín seis presuntos delitos y el cobro de comisiones por 3,6 millones de euros de empresas ligadas a contratos públicos y operaciones urbanísticas del Ayuntamiento de Valencia.",
+    "Lo describe como un «conseguidor de contratación pública» en el Ayuntamiento y sostiene que Grau facilitaba esa labor.",
+    "Según El País, el escrito afirma que las comisiones también «beneficiaban a la alcaldesa».",
+    "elDiario.es cifra en 37 años la petición para Corbín, frente a los 43 que publican el resto de medios."
+   ],
+   "por_que_importa": "Es uno de los grandes casos de corrupción municipal en Valencia. La petición de penas abre la puerta al juicio.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "caso azud",
+    "anticorrupción",
+    "josé maría corbín",
+    "alfonso grau",
+    "ayuntamiento de valencia",
+    "pp"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Caso de corrupción en un gran ayuntamiento, con efectos sobre todo en la Comunidad Valenciana.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Ve confirmada una trama de comisiones durante los gobiernos del PP en Valencia y pide que se depuren todas las responsabilidades políticas.",
+    "centro": "Es la acusación de la Fiscalía, no una condena. Lo relevante será la prueba en el juicio y la diferencia entre lo que hicieron los acusados y lo que el partido sabía.",
+    "derecha": "Recuerda que son hechos antiguos, que el partido ha renovado sus equipos en Valencia y que rige la presunción de inocencia hasta la sentencia."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defenderá la presunción de inocencia y recordará que los hechos son de etapas anteriores ya superadas."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Lo usará como ejemplo de la corrupción del PP valenciano y pedirá responsabilidades políticas."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Pedirá castigo a cualquier corrupto, sin entrar a fondo por su relación con el PP."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Lo presentará como prueba de corrupción sistémica en la contratación pública y pedirá más controles."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Lo usará para criticar la corrupción vinculada al urbanismo y a los gobiernos del PP."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Escrito de acusación de la Fiscalía Anticorrupción en el caso Azud; no publicado.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: la fiscalía pide 43 años de cárcel para el cuñado de Rita Barberá.",
+     "url": "https://www.lavanguardia.com/local/valencia/20261218/11712254/fiscalia-pide-43-anos-carcel-cunado-rita-barbera-caso-azud.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: Anticorrupción pide 43 años al cuñado de Rita Barberá y 20 a su número dos.",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/anticorrucion-pide-43-anos-de-carcel-al-cunado-de-rita-barera-y-20-al-que-fuera-su-numero-2-por-varios-delitos.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Caso Azud: comisiones en el Ayuntamiento de Valencia",
+    "motivo": "La Fiscalía Anticorrupción ha presentado su petición de penas; queda por celebrarse el juicio."
+   },
+   "busqueda_imagen": "Ayuntamiento de Valencia",
+   "aviso": "Los medios difieren en la pena total que se pide para Corbín (43 o 37 años).",
+   "id": "b6db0a3d78",
+   "fecha": "2026-12-18T20:26:35+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Anticorrupción pide 43 años de cárcel al cuñado de Rita Barberá y 20 a su ‘número dos’ por mordidas que también “beneficiaban a la alcaldesa”",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/anticorrucion-pide-43-anos-de-carcel-al-cunado-de-rita-barera-y-20-al-que-fuera-su-numero-2-por-varios-delitos.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La fiscalía pide 43 años de cárcel para el cuñado de Rita Barberá por el caso Azud",
+     "url": "https://www.lavanguardia.com/local/valencia/20261218/11712254/fiscalia-pide-43-anos-carcel-cunado-rita-barbera-caso-azud.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Anticorrupción pide 43 años de prisión para el cuñado de Rita Barberá por el cobro de \"comisiones ilícitas\"",
+     "url": "https://www.eldiario.es/comunitat-valenciana/anticorrupcion-pide-43-anos-prision-cunado-rita-barbera-cobro-comisiones-ilicitas_1_13746936.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Anticorrupción solicita 43 años de cárcel para José Corbín, cuñado de Rita Barberá",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/anticorrupcion-solicita-43-anos-carcel-para-jose-corbin-cunado-rita-barbera-caso-azud_7075495_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Anticorrupción solicita 43 años de cárcel para el cuñado de Rita Barberá en el caso Azud",
+     "url": "https://www.larazon.es/comunidad-valenciana/anticorrupcion-solicita-43-anos-carcel-cunado-rita-barbera-caso-azud_202612186b2555f5182d56027db453d7.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Anticorrupción reclama 43 años de cárcel al cuñado de Rita Barberá por el caso Azud",
+     "url": "https://www.lasprovincias.es/politica/anticorrupcion-reclama-anos-carcel-excunado-rita-barbera-20261218135248-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ayuntamiento_de_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_119.JPG/1280px-Ayuntamiento_de_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_119.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_119.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Congreso de EE. UU. anula el veto de Trump y obliga a publicar los archivos de Epstein",
+   "entradilla": "La Cámara de Representantes y el Senado de Estados Unidos han anulado con amplias mayorías el veto de Donald Trump a la ley que obliga al Departamento de Justicia a divulgar los documentos del caso Epstein.",
+   "que_ha_pasado": [
+    "Es la primera vez que el Congreso revoca un veto de Trump en su segundo mandato; votaron a favor demócratas y republicanos.",
+    "Trump afirma que no tiene «nada que esconder» y que su veto «protege la Constitución».",
+    "El Departamento de Justicia, con el fiscal general Todd Blanche, anuncia que impugnará en los tribunales varias disposiciones de la ley.",
+    "La votación llega después de que los republicanos perdieran las elecciones legislativas de noviembre; el nuevo Congreso toma posesión en enero."
+   ],
+   "por_que_importa": "La publicación de los archivos puede aclarar quién se relacionó con Jeffrey Epstein. La batalla judicial puede retrasarla.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "estados unidos",
+    "donald trump",
+    "caso epstein",
+    "congreso de ee. uu.",
+    "transparencia"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Decisión relevante en la primera potencia mundial, sin efectos directos en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Lo ve como una victoria de la transparencia y de las víctimas, y como un freno a un presidente que intentó bloquearla.",
+    "centro": "El Congreso ejerce su control con votos de ambos partidos. Queda por ver qué deciden los tribunales sobre las partes impugnadas y qué contienen los archivos.",
+    "derecha": "Destaca que la anulación ha contado con votos republicanos y recoge el argumento de Trump sobre la separación de poderes, a la espera de los tribunales."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: el Congreso de EE. UU. anula el veto de Trump a la ley de transparencia sobre Epstein.",
+     "url": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: el Departamento de Justicia impugnará varias disposiciones de la ley.",
+     "url": "https://www.larazon.es/internacional/que-supone-trump-anulacion-veto-ley-caso-epstein_202612186b254756ca3ee244ee07541c.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Capitolio Washington",
+   "aviso": null,
+   "id": "48f85436d1",
+   "fecha": "2026-12-18T20:26:35+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump, tras la anulación de su veto a la ley Epstein: “No tengo nada que esconder”",
+     "url": "https://www.lavanguardia.com/internacional/20261218/11711820/trump-anulacion-congreso-veto-ley-epstein-esconder.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Congreso de EEUU se rebela ante Trump y anula su veto al proyecto de ley de transparencia sobre Epstein",
+     "url": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Qué es la ley Epstein y por qué es una mala noticia para Donald Trump",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/18/que-es-ley-epstein-por-que-es-una-mala-noticia-para-donald-trump-2078338.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump fracasa en su plan de ser 'Mr. Veto': no logra impedir que el Congreso de EEUU publique íntegros los archivos de Epstein",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261218/trump-fracasa-plan-mr-veto-no-logra-impedir-congreso-eeuu-publique-integros-archivos-epstein/1003744498808_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "¿Qué supone para Trump la anulación de su veto a la ley sobre el caso Epstein?",
+     "url": "https://www.larazon.es/internacional/que-supone-trump-anulacion-veto-ley-caso-epstein_202612186b254756ca3ee244ee07541c.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La ley Epstein desata una batalla judicial entre Trump y el Congreso por la publicación de los archivos",
+     "url": "https://www.diariodesevilla.es/mundo/ley-epstein-desata-batalla-judicial_0_2008772659.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/1280px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Martin Falbisoner",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Juanfran Serrano, diputado del PSOE y antiguo colaborador de Santos Cerdán, deja la política",
+   "entradilla": "El diputado socialista por Jaén Juan Francisco Serrano, que fue mano derecha del exsecretario de Organización Santos Cerdán, ha anunciado en una carta publicada en X que abandona la política para trabajar en el sector privado.",
+   "que_ha_pasado": [
+    "Serrano pone fin a doce años de dedicación pública.",
+    "El Debate informa de que renuncia a su acta de diputado; El Confidencial indica que aún conserva su escaño en la Diputación Permanente.",
+    "El PSOE ya lo había apartado de su Ejecutiva junto a Javier Alfonso Cendón, ambos del círculo de confianza de Cerdán.",
+    "En su carta habla de «momentos inolvidables» y de empezar «una nueva etapa»."
+   ],
+   "por_que_importa": "Es una salida más del entorno de Santos Cerdán, investigado por la justicia, en plena reorganización del PSOE.",
+   "categoria": "politica",
+   "etiquetas": [
+    "psoe",
+    "juanfran serrano",
+    "santos cerdán",
+    "jaén",
+    "congreso"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Salida de un diputado; efecto limitado al PSOE y a su grupo parlamentario.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Se trata de una decisión personal y el PSOE ya había tomado distancia de su entorno; no consta que esté acusado de nada.",
+    "centro": "La salida cierra un capítulo en el PSOE tras el caso Cerdán. Falta confirmar cuándo se hace efectiva la renuncia al escaño.",
+    "derecha": "Lo lee como una consecuencia más del caso Cerdán y pide al PSOE que explique el papel de su antigua cúpula organizativa."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Lo vinculará al caso Cerdán y pedirá explicaciones al PSOE sobre su antigua dirección."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "Probablemente lo tratará como una decisión personal."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Lo usará para atacar al PSOE por el entorno de Cerdán."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No hay base para estimar una postura."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base para estimar una postura."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: Juanfran Serrano deja la política.",
+     "url": "https://www.elconfidencial.com/espana/2026-12-18/juan-francisco-serrano-deja-politica-1tps_4487739/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Debate: Serrano renuncia al acta de diputado del PSOE por Jaén.",
+     "url": "https://www.eldebate.com/espana/20261218/serrano-mano-derecha-santos-cerdan-renuncia-acta-diputado-psoe-jaen_493296.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados",
+   "aviso": "Los medios difieren sobre si renuncia ya a su escaño o lo conserva por ahora en la Diputación Permanente.",
+   "id": "b5ba958010",
+   "fecha": "2026-12-18T20:26:36+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política",
+     "url": "https://www.eldiario.es/politica/diputado-psoe-juanfran-serrano-mano-derecha-santos-cerdan-anuncia-deja-politica_1_13746810.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, deja la política",
+     "url": "https://www.elconfidencial.com/espana/2026-12-18/juan-francisco-serrano-deja-politica-1tps_4487739/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Juanfran Serrano, mano derecha de Santos Cerdán, abandona la política tras doce años: “Es el momento de empezar una nueva etapa”",
+     "url": "https://www.larazon.es/espana/juanfran-serrano-mano-derecha-santos-cerdan-abandona-politica-doce-anos-momento-empezar-nueva-etapa_202612186b253b43187d0d4959bae1ab.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Serrano, mano derecha de Santos Cerdán, renuncia al acta de diputado del PSOE por Jaén",
+     "url": "https://www.eldebate.com/espana/20261218/serrano-mano-derecha-santos-cerdan-renuncia-acta-diputado-psoe-jaen_493296.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El socialista jiennense Juanfran Serrano abandona la política",
+     "url": "https://www.jaenhoy.es/jaen/socialista-jiennense-juanfra-serrano-abandona_0_2008770633.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La mano derecha de Santos Cerdán abandona la política",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-18/la-mano-derecha-de-santos-cerdan-abandona-la-politica-7507435/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Endrick pide salir del Real Madrid en enero y el club responde que se queda",
+   "entradilla": "El delantero brasileño Endrick ha pedido públicamente salir del Real Madrid en el mercado de enero; el club y el entrenador, José Mourinho, han dejado claro que seguirá.",
+   "que_ha_pasado": [
+    "El País señala que la petición obliga al club a elegir entre vender o mantener a un jugador descontento.",
+    "El Debate informa de que el club cierra la puerta a su salida.",
+    "Según el periodista Josep Pedrerol, citado por La Razón, el Madrid no lo venderá ni por 80 millones y el Milan no ha presentado ninguna oferta."
+   ],
+   "por_que_importa": "Afecta a la planificación de la plantilla del Real Madrid para la segunda mitad de la temporada.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "endrick",
+    "real madrid",
+    "mourinho",
+    "mercado de fichajes"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia deportiva sin efectos fuera del club.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: El órdago de Endrick compromete al Real Madrid.",
+     "url": "https://elpais.com/deportes/futbol/2026-12-18/el-ordago-de-endrick-compromete-al-real-madrid.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Santiago Bernabéu",
+   "aviso": "La cifra de 80 millones y la ausencia de oferta del Milan proceden de un solo periodista; el club no ha hecho comunicado oficial.",
+   "id": "84f9b1c89a",
+   "fecha": "2026-12-18T20:26:36+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El órdago de Endrick compromete al Real Madrid",
+     "url": "https://elpais.com/deportes/futbol/2026-12-18/el-ordago-de-endrick-compromete-al-real-madrid.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid no venderá a Endrick por 80 millones y el Milan no ha presentado ninguna oferta",
+     "url": "https://www.larazon.es/deportes/real-madrid-vendera-endrick-80-millones-milan-presentado-ninguna-oferta_202612186b24fbfba7447d0a78c54cb9.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid frena el órdago de Endrick tras pedir salir en enero y cierra la puerta: «Se queda»",
+     "url": "https://www.eldebate.com/deportes/futbol/20261218/real-madrid-frena-ordago-endrick-pedir-salir-enero-cierra-puerta-queda_493130.html"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La reacción de Endrick tras el gol de Espí... ¿qué presagiaban sus palabras?",
+     "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/reaccion-endrick-gol-espi-presagiaban-palabras-video.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "¿Qué postura debe tener el Real Madrid ante el pulso que le lanzó Endrick?",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261218/1004264729/postura-debe-real-madrid-pulso-le-lanzo-endrick.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Estadio_Santiago_Bernab%C3%A9u_-_01.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Ducati ficha a Raúl Fernández para sustituir a Marc Márquez en MotoGP",
+   "entradilla": "Ducati ha hecho oficial que el piloto madrileño Raúl Fernández ocupará el asiento de Marc Márquez en su equipo oficial en 2027 y 2028, junto a Pedro Acosta.",
+   "que_ha_pasado": [
+    "Márquez se retira al final de la temporada 2026, lo que obligó a Ducati a buscar un relevo.",
+    "Fernández deja el equipo Trackhouse tras alcanzar un acuerdo de salida.",
+    "Davide Tardozzi, jefe del equipo Ducati Lenovo, afirma que todavía no ha mostrado su mejor versión."
+   ],
+   "por_que_importa": "Dos españoles, Fernández y Acosta, formarán el equipo oficial de una de las marcas punteras de MotoGP.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "motogp",
+    "ducati",
+    "raúl fernández",
+    "marc márquez",
+    "pedro acosta"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia deportiva sin efectos fuera del motociclismo.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Marca: Ducati hace oficial al sustituto de Marc Márquez.",
+     "url": "https://www.marca.com/motor/motogp/2026/12/17/oficial-raul-fernandez-ducati-marc-marquez.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Ducati MotoGP",
+   "aviso": null,
+   "id": "64dc17b26b",
+   "fecha": "2026-12-18T20:26:36+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Así se gestó el fichaje de Raúl Fernández por Ducati para ocupar el lugar de Marc Márquez",
+     "url": "https://www.eldiario.es/spin/deportes/gesto-fichaje-raul-fernandez-ducati-ocupar-lugar-marc-marquez-pm_1_13746621.html"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Ducati hace oficial al sustituto de Marc Márquez",
+     "url": "https://www.marca.com/motor/motogp/2026/12/17/oficial-raul-fernandez-ducati-marc-marquez.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El ex jefe de Marc Márquez se pronuncia sobre su sustituto en Ducati",
+     "url": "https://www.mundodeportivo.com/motor/motogp/20261218/1004264502/tardozzi-aprilia-tenido-20-pilotos-extranjeros-cuatro-italianos-alguien-me-diga-dos-seleccion-italiana-llevamos-anos-demostrando-apostamos-pilotos-italianos-hay-momentos-busqueda-resultados-motogp-smd.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Oficial: Raúl Fernández releva a Márquez en Ducati",
+     "url": "https://www.libertaddigital.com/deportes/motogp/2026-12-17/oficial-raul-fernandez-releva-a-marquez-en-ducati-7507080/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Fiscalía Europea investiga contratos de Vox en el Parlamento Europeo por presunto fraude a fondos de la UE",
+   "entradilla": "Agentes de la UDEF estuvieron el jueves ocho horas en la sede de Vox en Madrid para requerir información en una investigación de la Fiscalía Europea por presunto fraude al presupuesto de la UE, que alcanza al eurodiputado Jorge Buxadé.",
+   "que_ha_pasado": [
+    "Cinco policías acudieron a la sede de la calle Bambú para recabar documentación sobre contratos de Vox en el Parlamento Europeo.",
+    "El País informa de que se investiga también a un diputado nacional y exjefe de la Oficina Técnica de Vox; El Mundo precisa que la Fiscalía Europea pedirá autorización al Congreso porque está aforado.",
+    "La UDEF guarda una copia de sus correos a la espera de esa autorización. Vox niega que el diputado esté investigado.",
+    "Buxadé sostiene que la investigación busca interferir en las negociaciones con el PP para formar gobierno."
+   ],
+   "por_que_importa": "Afecta al socio con el que el PP negocia el nuevo Gobierno y al uso de fondos europeos.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "vox",
+    "fiscalía europea",
+    "udef",
+    "jorge buxadé",
+    "parlamento europeo",
+    "fondos europeos"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Investigación a un partido clave para formar Gobierno, con fondos europeos de por medio.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Pide que la investigación llegue hasta el final y que Feijóo aclare si negociará con un partido investigado por fraude a fondos europeos.",
+    "centro": "Es una investigación, no una acusación formal, y los medios no coinciden en su alcance. Habrá que ver si el Congreso recibe y concede el suplicatorio.",
+    "derecha": "Ve sospechoso el momento elegido, en plena negociación de gobierno, y defiende la presunción de inocencia frente a una actuación que considera desproporcionada."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defenderá la presunción de inocencia y pedirá que la investigación no condicione la formación del Gobierno."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Lo usará para cuestionar a Vox como socio de gobierno del PP y exigirá transparencia sobre los fondos."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechazará la investigación como una maniobra política de burócratas europeos contra la derecha."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Pedirá que se depuren responsabilidades por el uso de fondos europeos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Lo presentará como prueba de la incoherencia de un partido que se dice contra la corrupción."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: la Fiscalía Europea pedirá al Congreso autorización para investigar a un diputado de Vox.",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "infoLibre: ocho horas en Bambú.",
+     "url": "https://www.infolibre.es/politica/ocho-horas-bambu-fiscalia-europea-investiga-contratos-vox-parlamento-europeo_1_2242889.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Investigación de la Fiscalía Europea a contratos de Vox en el Parlamento Europeo",
+    "motivo": "Puede afectar a un diputado aforado y requerir autorización del Congreso."
+   },
+   "busqueda_imagen": "Parlamento Europeo Bruselas",
+   "aviso": "El alcance de la investigación sobre el diputado nacional no está confirmado oficialmente y Vox lo niega.",
+   "id": "99a4e136e6",
+   "fecha": "2026-12-18T20:26:36+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
+     "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Ocho horas en Bambú: la Fiscalía Europea investiga contratos de Vox en el Parlamento Europeo",
+     "url": "https://www.infolibre.es/politica/ocho-horas-bambu-fiscalia-europea-investiga-contratos-vox-parlamento-europeo_1_2242889.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La investigación de la Fiscalía Europea a Buxadé sitúa a Feijóo ante su primer gran dilema para formar Gobierno con Vox",
+     "url": "https://www.elespanol.com/espana/politica/20261218/estigma-investigacion-fiscalia-europea-buxade-claro-ministrable-complica-feijoo-gobierno-vox/1003744499496_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía Europea podría estar también detrás de un diputado nacional de Vox, aunque éstos lo desmienten",
+     "url": "https://www.eldebate.com/espana/20261218/fiscalia-europea-podria-estar-tambien-detras-diputado-nacional-vox-aunque-estos-desmienten_493315.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 0,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Sanidad alerta de semillas tóxicas en un pollo precocinado de Carrefour y en pimienta rosa de cuatro marcas",
+   "entradilla": "La AESAN ha ampliado este viernes la alerta por la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en el «Pollo a las 5 pimientas» de Carrefour y en pimienta rosa y mezclas de pimienta procedentes de Brasil.",
+   "que_ha_pasado": [
+    "El pollo afectado se vende refrigerado en envases de 330 gramos, con lote L26345 o anterior. Carrefour lo ha retirado de sus tiendas.",
+    "Las especias son de las marcas Especies Teixidor, Gurmalia, Copima y Casa Plà: ocho referencias de botes y bolsas, según La Razón.",
+    "El origen es una pimienta de Brasil. Se distribuyó al principio en Andalucía, Aragón, Cataluña y País Vasco, sin descartar otras comunidades.",
+    "Las mismas semillas ya habían activado una alerta en patés vendidos en España, Andorra, Dinamarca, Alemania y Portugal.",
+    "La AESAN pide no consumir los productos afectados."
+   ],
+   "por_que_importa": "Quien tenga estos productos en casa no debe consumirlos y puede devolverlos en el punto de venta.",
+   "categoria": "salud",
+   "etiquetas": [
+    "aesan",
+    "alerta alimentaria",
+    "carrefour",
+    "abrus precatorius",
+    "seguridad alimentaria"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Alerta sanitaria con productos distribuidos en varias comunidades autónomas.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Alerta de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) de 18-12-2026 sobre Abrus precatorius; se consulta en la web de la AESAN.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: Consumo amplía la alerta sanitaria por semillas tóxicas.",
+     "url": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: lotes afectados del pollo a las 5 pimientas.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "pimienta rosa",
+   "aviso": null,
+   "id": "25cb8388d3",
+   "fecha": "2026-12-18T20:26:36+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
+     "url": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El origen de semillas venenosas descubiertas en paté y en pollo es una pimienta de Brasil",
+     "url": "https://www.lavanguardia.com/vida/20261218/11712169/origen-semillas-venenosas-descubiertas-pate-pollo-pimienta-brasil.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Alerta por presencia de semillas altamente tóxicas en 8 botes y bolsas de pimienta rosa y mezcla de pimientas de cuatro marcas",
+     "url": "https://www.larazon.es/salud/alerta-presencia-semillas-altamente-toxicas-8-botes-bolsas-pimienta-rosa-mezcla-pimientas-cuatro-marcas_202612186b25443a182d56027db44991.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
