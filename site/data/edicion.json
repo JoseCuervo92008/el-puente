@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:56:56+00:00",
+ "actualizado": "2026-12-18T20:23:16+00:00",
  "noticias": [
   {
    "titular": "Detenido Nacho Vidal en Enguera (Valencia) por una presunta agresión sexual denunciada en Gavà",
@@ -2900,12 +2900,20 @@
      "mirada": "centro",
      "titulo": "El juez prorroga la detención de Óscar Freire tras una supuesta agresión a su exmujer y a un hombre",
      "url": "https://www.marca.com/ciclismo/2026/12/17/detenido-oscar-freire-agredir-presuntamente-exmujer-hombre.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Freire asegura que le retuvieron en su casa y que las víctimas se «autoinfligieron las lesiones»",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-18/freire-casa-victimas-autoinfligieron-lesiones/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
     "centro": 8,
-    "derecha": 7
+    "derecha": 8
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7108,12 +7116,44 @@
      "mirada": "centro",
      "titulo": "Real Ávila 1-3 Real Madrid | Copa del Rey",
      "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/real-avila-1-3-real-madrid-copa-rey-video.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "CE Europa-Real Madrid, Sporting de Gijón-Barcelona y Rayo Majadahonda-Atlético, en los octavos de la Copa del Rey",
+     "url": "https://elpais.com/deportes/futbol/2026-12-18/el-sorteo-de-los-octavos-de-la-copa-del-rey-en-directo.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al Barça le toca el Sporting y el Europa se las verá con el Madrid en la Copa del Rey cien años después",
+     "url": "https://www.lavanguardia.com/deportes/futbol/20261218/11712016/europa.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Real Madrid mide la ilusión del Europa y el Barcelona visita Gijón: todos los partidos de octavos de la Copa del Rey",
+     "url": "https://www.eldiario.es/spin/deportes/real-madrid-mide-ilusion-europa-barcelona-visita-gijon-partidos-octavos-copa-rey-pm_1_13746768.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Copa teledirigida enfrenta al Majadahonda con el Atlético y al Europa con el Real Madrid",
+     "url": "https://www.abc.es/deportes/futbol/copa-teledirigida-sonrie-atletico-real-madrid-real-20261218140943-nt.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 5,
-    "derecha": 4
+    "izquierda": 2,
+    "centro": 6,
+    "derecha": 5
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7472,11 +7512,19 @@
      "mirada": "derecha",
      "titulo": "La Policía detiene a tres personas en una operación vinculada a la presunta financiación ilegal del partido de 'Alvise'",
      "url": "https://www.libertaddigital.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-vinculada-a-la-presunta-financiacion-ilegal-del-partido-de-alvise-7507377/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Tres empresarios son detenidos en la causa por la presunta financiación irregular de Alvise Pérez",
+     "url": "https://www.diariodesevilla.es/espana/tres-empresarios-son-detenidos-causa_0_2008771756.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 5,
+    "centro": 6,
     "derecha": 7
    },
    "imagen": null,
@@ -8099,12 +8147,36 @@
      "mirada": "derecha",
      "titulo": "El juez Pedraz abre una investigación contra la cónsul de México por nacionalidades fraudulentas con la Ley de Nietos",
      "url": "https://www.libertaddigital.com/espana/2026-12-18/el-juez-pedraz-abre-una-investigacion-contra-la-consul-de-mexico-por-nacionalidades-fraudulentas-con-la-ley-de-nietos-7507273/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Audiencia Nacional abre una investigación penal por las presuntas irregularidades de la ley de nietos en México",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/audiencia-nacional-abre-una-investigacion-penal-por-las-presuntas-irregularidades-ley-nietos-mexico-2078346.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Pedraz investiga irregularidades en la solicitud de nacionalidad por la 'ley de nietos' en el consulado de México",
+     "url": "https://www.elespanol.com/espana/tribunales/20261218/pedraz-investiga-irregularidades-solicitud-nacionalidad-ley-nietos-consulado-mexico/1003744500089_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Podcast | Las exclusivas de TO sobre la ‘ley de nietos’ llegan a la Audiencia Nacional",
+     "url": "https://theobjective.com/podcasts/objetivo-directo-podcast/podcast-objetivo-directo-exclusivas-nieto-audiencia-nacional/"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 4,
-    "derecha": 5
+    "centro": 5,
+    "derecha": 7
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8242,11 +8314,35 @@
      "mirada": "centro",
      "titulo": "Puigdemont renuncia a su escaño en el Parlamento de Cataluña",
      "url": "https://www.diariodesevilla.es/espana/puigdemont-renuncia-escano-parlamento-cataluna_0_2008769048.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Carles Puigdemont renuncia a su acta de diputado: “Necesito más calle que escaño”",
+     "url": "https://elpais.com/espana/catalunya/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont renuncia al acta en el Parlament: “Me conviene más calle que escaño”",
+     "url": "https://www.lavanguardia.com/politica/20261218/11711696/puigdemont-renuncia-escano-parlament.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Puigdemont vuelve a sentarse en el Parlament tras 9 años ¡y renuncia a su escaño!",
+     "url": "https://www.mundodeportivo.com/actualidad/20261218/1004264513/puigdemont-vuelve-sentarse-parlament-9-anos-renuncia-escano-me-falta-mas-calle-dct.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
+    "izquierda": 2,
+    "centro": 6,
     "derecha": 2
    },
    "imagen": {
