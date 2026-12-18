@@ -1,732 +1,1370 @@
 [
  {
-  "id": "1a1c003d08",
+  "id": "c6c2a0f07b",
   "articulos": [
    {
-    "id": "4d27cf638f3a",
-    "fuente": "heraldo",
-    "titulo": "El Real Madrid resuelve su frío estreno en Copa ante el Real Ávila (1-3)",
-    "entradilla": "Los blancos vencen (1-3) sin brillo a un buen Real Ávila y pasan a octavos de final con goles de Dumfries, Carlos Espí y Vinícius Júnior.",
-    "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/17/real-madrid-resuelve-su-frio-estreno-copa-ante-real-avila-1-3-2078176.html",
-    "fecha": "2026-12-17T23:05:15+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "b9ecbe12a16a",
-    "fuente": "20minutos",
-    "titulo": "El Real Madrid se lo toma en serio ante el Real Ávila y se mete en los octavos de Copa del Rey",
-    "entradilla": "El club blanco venció por 1-3 al Real Ávila y selló el pase a los octavos de Copa.",
-    "url": "https://www.20minutos.es/deportes/futbol/real-avila-real-madrid-copa-rey-directo-goles-resultado-ultima-hora-los-dieciseisavos-final_7074776_6.html",
-    "fecha": "2026-12-17T13:48:23+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "f468269bf6cc",
-    "fuente": "elespanol",
-    "titulo": "El Real Madrid no se deja sorprender por el Ávila y sella sin apuros el pase a los octavos de final de la Copa del Rey",
-    "entradilla": "Dumfries abrió la lata en los primeros minutos y el cuadro abulense se vino abajo físicamente a la hora de partido encajando los goles de Espí y Vinicius.",
-    "url": "https://www.elespanol.com/deportes/futbol/20261217/real-madrid-no-deja-sorprender-avila-sella-sin-apuros-pase-octavos-final-copa-rey/1003744499276_0.html",
-    "fecha": "2026-12-17T22:51:13+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "bd2e288cfae3",
-    "fuente": "larazon",
-    "titulo": "El Real Madrid, demasiado serio para el Ávila (1-3)",
-    "entradilla": "Los blancos buscan evitar cualquier tipo de susto y sellar su billete a octavos.",
-    "url": "https://www.larazon.es/deportes/futbol/real-avila-real-madrid-directo-hoy-dieciseisavos-final-copa-rey_202612176b1fc2b3d217125ea39d3c9f.html",
-    "fecha": "2026-12-17T23:30:31+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "a5dee1ff1103",
-    "fuente": "eldebate",
-    "titulo": "El Real Madrid supera el trámite de Ávila con oficio y va muy en serio a por la Copa del Rey",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/deportes/futbol/20261217/real-madrid-supera-tramite-avila-oficio-serio-copa-rey_493014.html",
-    "fecha": "2026-12-17T22:50:28+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "98c10143ec23",
-    "fuente": "mundodeportivo",
-    "titulo": "Real Ávila - Real Madrid, en directo",
-    "entradilla": "",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004262399/real-avila-real-madrid-directo-sigue-partido-copa-rey-vivo.html",
-    "fecha": "2026-12-17T22:31:47+01:00",
-    "medio": "Mundo Deportivo",
+    "id": "26dcb3be682a",
+    "fuente": "europapress",
+    "titulo": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de 'Alvise'",
+    "entradilla": "La Policía Nacional ha detenido a tres personas en una operación relacionada con la causa sobre la presunta financiación irregular del eurodiputado y líder de Se Acabó La Fiesta (SALF), Luis 'Alvise' Pérez.",
+    "url": "https://www.europapress.es/nacional/noticia-policia-detiene-tres-personas-operacion-presunta-financiacion-ilegal-alvise-20261218124515.html",
+    "fecha": "2026-12-18T11:45:15+00:00",
+    "medio": "Europa Press",
     "linea": "sin-linea",
-    "nota": 6
+    "nota": 8
    },
    {
-    "id": "36358b9d461a",
-    "fuente": "diariodesevilla",
-    "titulo": "Las fotos del Real Ávila-Real Madrid",
-    "entradilla": "El Real Madrid se impone por oficio en Ávila (1-3)",
-    "url": "https://www.diariodesevilla.es/deportes/fotos-real-avila-madrid_3_2008765967.html",
-    "fecha": "2026-12-17T23:26:17+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
+    "id": "56003f92c76f",
+    "fuente": "elpais",
+    "titulo": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
+    "entradilla": "Los arrestados figuran en un informe policial enviado al Supremo que cifra en 180.713 euros la cantidad bajo sospecha destinada a la campaña en la que SALF logró tres europarlamentarios",
+    "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
+    "fecha": "2026-12-18T11:20:29+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
    },
    {
-    "id": "319bfda8db6f",
-    "fuente": "libertaddigital",
-    "titulo": "El Real Madrid se toma en serio la Copa y supera al Ávila tirando de oficio (1-3)",
-    "entradilla": "Dumfries, Espí y Vinícius marcan los goles del pase a octavos del Madrid.",
-    "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-17/el-real-madrid-se-toma-en-serio-la-copa-y-supera-al-avila-tirando-de-oficio-1-3-7507195/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-17T23:24:46+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 4,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 10.7
- },
- {
-  "id": "5068742fc3",
-  "articulos": [
-   {
-    "id": "dea4c0a6f5f2",
+    "id": "817675e9d2f8",
     "fuente": "lavanguardia",
-    "titulo": "Endrick le echa un pulso a Mourinho: “Es un gran entrenador, pero quiero salir y jugar”",
-    "entradilla": "El brasileño sorprende tras el partido ante el Ávila después de que el día anterior el técnico portugués criticara a su representante y le cerrara la puerta a irse",
-    "url": "https://www.lavanguardia.com/deportes/real-madrid/20261217/11711548/endrick-le-echa-pulso-mourinho-gran-entrenador-quiero-salir-jugar.html",
-    "fecha": "2026-12-17T23:57:58+01:00",
+    "titulo": "La Policía Nacional detiene a tres personas por financiación ilegal del partido de Alvise Pérez",
+    "entradilla": "​Los arrestados de la operación, que sigue abierta, son tres empresarios que habrían realizado aportaciones económicas para financiar la campaña electoral por la que el activista de extrema derecha irrumpió en Europa",
+    "url": "https://www.lavanguardia.com/politica/20261218/11711991/policia-nacional-detiene-tres-personas-financiacion-ilegal-partido-alvise-perez.html",
+    "fecha": "2026-12-18T12:32:27+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "08e3787199cb",
+    "id": "ee3b7e59d517",
+    "fuente": "eldiario",
+    "titulo": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+    "entradilla": "Agentes de la Comisaría General de Información detienen a tres empresarios que supuestamente hicieron transferencias, donaciones o cubrieron gastos de la campaña que llevó al agitador ultra al Parlamento Europeo La Policía eleva a 180.000 euros la financiación supuestamente ilegal de la campaña de Alvise a las elecciones europeas La Comisaría General de Información de la Policía Nacional desplegó ",
+    "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
+    "fecha": "2026-12-18T11:07:39+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "1413589ae1d0",
+    "fuente": "elconfidencial",
+    "titulo": "La Policía detiene a tres personas en una operación sobre la presunta financiación ilegal de Alvise",
+    "entradilla": "El caso se centra en una entrega de 100.000 euros a SALF por parte del empresario Álvaro Romillo, actualmente encarcelado por otros procesos",
+    "url": "https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/",
+    "fecha": "2026-12-18T13:49:00+01:00",
+    "medio": "El Confidencial",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "15460dbd77b8",
+    "fuente": "elmundo",
+    "titulo": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
+    "entradilla": "Los arrestos se han producido en Madrid y derivan de la causa que se instruye en el Tribunal Supremo contra el europarlamentario de Se Acabó La Fiesta Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html",
+    "fecha": "2026-12-18T12:55:38+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "9876fe788d5c",
     "fuente": "abc",
-    "titulo": "Endrick desafía al Madrid y a Mourinho: «Quiero salir»",
-    "entradilla": "Endrick no se resigna. Ni se achanta. El delantero brasileño aprovechó el camino hacia el autobús del Real Madrid, después del encuentro ante el Ávila, para trasladar un mensaje que contradice la postura expresada por José Mourinho en la víspera : quiere marcharse del Madrid. El futbolista considera que necesita jugar más, tener continuidad y disfrutar de unos minutos que no está encontrando en el",
-    "url": "https://www.abc.es/deportes/real-madrid/endrick-desafia-madrid-mourinho-quiero-salir-20261218012205-nt.html",
-    "fecha": "2026-12-18T06:45:01+01:00",
+    "titulo": "Tres detenidos en una operación policial que investiga la financiación del partido Alvise",
+    "entradilla": "La Policía Nacional ha detenido a tres personas en el marco de una operación en la que se investiga la presunta financiación irregular del partido del eurodiputado Alvise Pérez, Se Acabó la Fiesta . Los primeros datos apuntan a que dos de ellos serían empresarios, según informan fuentes policiales a ABC.La investigación ha sido desarrollada por los agentes de la Comisaría General de Información (C",
+    "url": "https://www.abc.es/espana/tres-detenidos-operacion-policial-investiga-financiacion-partido-20261218123945-nt.html",
+    "fecha": "2026-12-18T12:58:00+01:00",
     "medio": "ABC",
     "linea": "derecha",
     "nota": 7
    },
    {
-    "id": "b65199ccd0ba",
+    "id": "b95feb10909a",
+    "fuente": "heraldo",
+    "titulo": "Tres detenidos por presunta financiación ilegal de Se Acabó la Fiesta, el partido de Alvise Pérez",
+    "entradilla": "Se trata de una operación en el marco de la investigación abierta en el Tribunal Supremo por un presunto delito de financiación ilegal tras recibir SALF 100.000 euros del empresario Álvaro Romillo, alias 'Cryptospain',",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/tres-detenidos-por-presunta-financiacion-ilegal-se-acabo-fiesta-partido-alvise-perez-2078290.html",
+    "fecha": "2026-12-18T13:16:50+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "5b8c58fd9807",
     "fuente": "20minutos",
-    "titulo": "Endrick pide salir del Real Madrid: \"Quiero tener minutos y jugar más\"",
-    "entradilla": "El brasileño notificó tras el pase a octavos de Copa que su deseo es salir del club blanco.",
-    "url": "https://www.20minutos.es/deportes/futbol/endrick-pide-salir-real-madrid-tener-minutos-jugar-mas_7075070_0.html",
-    "fecha": "2026-12-17T23:32:03+01:00",
+    "titulo": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de Alvise Pérez",
+    "entradilla": "Se trata de una operación en el marco de la investigación abierta por un presunto delito de financiación ilegal tras recibir Se Acabó La Fiesta (SALF) 100.000 euros del empresario Álvaro Romillo.",
+    "url": "https://www.20minutos.es/nacional/policia-detiene-tres-personas-una-operacion-sobre-presunta-financiacion-ilegal-alvise-perez_7075307_0.html",
+    "fecha": "2026-12-18T12:52:51+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "5f3fe544ec32",
+    "id": "ac1cb7a925e0",
+    "fuente": "elespanol",
+    "titulo": "La Policía detiene a tres empresarios en una operación por la financiación ilegal del partido de Alvise",
+    "entradilla": "Los tres empresarios quedaron en libertad este jueves, aunque la investigación continúa bajo secreto y la Policía no descarta nuevas detenciones. Más información: La denuncia contra Alvise: \"Me dijo que necesitaba financiar su campaña sin persecución estatal\"",
+    "url": "https://www.elespanol.com/espana/20261218/policia-detiene-empresarios-operacion-financiacion-ilegal-partido-alvise/1003744499792_0.html",
+    "fecha": "2026-12-18T12:36:10+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "090cab01222d",
     "fuente": "theobjective",
-    "titulo": "Endrick pide salir del Real Madrid en enero: «Quiero tener minutos»",
-    "entradilla": "El delantero brasileño del Real Madrid , Endrick, ha afirmado que quiere «salir» del club blanco y «tener minutos», a pesar de su protagonismo este jueves […]",
-    "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-18/endrick-real-madrid/",
-    "fecha": "2026-12-18T06:19:26+00:00",
+    "titulo": "La Policía detiene a tres empresarios que dieron dinero para la campaña de Alvise en 2024",
+    "entradilla": "La Policía Nacional ha abierto este jueves un operativo policial en el que han sido detenidos tres empresarios que aportaron dinero para la campaña de Se […]",
+    "url": "https://theobjective.com/espana/tribunales/2026-12-18/policia-empresarios-alvise/",
+    "fecha": "2026-12-18T11:44:04+00:00",
     "medio": "The Objective",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "c64c3ff53ff0",
+    "id": "0c432cd000bf",
+    "fuente": "larazon",
+    "titulo": "La Policía lanza una operación por la financiación ilegal de Alvise y detiene a tres empresarios",
+    "entradilla": "El juez del Supremo les citará a declarar próximamente",
+    "url": "https://www.larazon.es/espana/policia-lanza-operacion-financiacion-ilegal-alvise-detiene-tres-empresarios_202612186b251dd3187d0d4959bac85a.html",
+    "fecha": "2026-12-18T12:49:39+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "fdd5872729cc",
     "fuente": "eldebate",
-    "titulo": "Endrick pide marcharse del Real Madrid: «Quiero salir y tener minutos»",
+    "titulo": "La Policía detiene a tres personas en una operación contra el partido de Alvise Pérez por financiación ilegal",
     "entradilla": "",
-    "url": "https://www.eldebate.com/deportes/futbol/20261217/endrick-pide-marcharse-real-madrid-quiero-salir-tener-minutos_493026.html",
-    "fecha": "2026-12-17T23:52:11+01:00",
+    "url": "https://www.eldebate.com/espana/20261218/policia-detiene-tres-personas-operacion-contra-partido-alvise-perez-financiacion-ilegal_493204.html",
+    "fecha": "2026-12-18T12:48:11+01:00",
     "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "be7b0e82b817",
-    "fuente": "as",
-    "titulo": "Endrick: “Quiero salir”",
-    "entradilla": "El delantero brasileño del Real Madrid expresa su deseo de abandonar el club blanco y tener minutos tras el triunfo copero.",
-    "url": "https://as.com/futbol/copa_del_rey/endrick-quiero-salir-f202612-n/",
-    "fecha": "2026-12-17T22:41:46+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "d94514ad37a4",
-    "fuente": "mundodeportivo",
-    "titulo": "Endrick suelta la bomba: \"Quiero salir\"",
-    "entradilla": "El Real Madrid ganó 1-3 al Real Ávila en la Copa del Rey Mapfre, pero la noticia desde el punto de vista blanco saltó en la zona mixta del Adolfo Suárez. El protagonista de la noticia fue Endrick que no dudó en decir públicamente que quiere salir del Real Madrid.",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264448/endrick-suelta-bomba-quiero-salir.html",
-    "fecha": "2026-12-17T23:38:16+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
+    "id": "3cf39c10f272",
+    "fuente": "libertaddigital",
+    "titulo": "La Policía detiene a tres personas en una operación vinculada a la presunta financiación ilegal del partido de 'Alvise'",
+    "entradilla": "Los agentes arrestan a varios colaboradores del eurodiputado por el cobro de fondos opacos para Se Acabó la Fiesta.",
+    "url": "https://www.libertaddigital.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-vinculada-a-la-presunta-financiacion-ilegal-del-partido-de-alvise-7507377/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-18T13:05:33+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
    }
   ],
   "cobertura": {
-   "izquierda": 0,
-   "centro": 4,
-   "derecha": 3
+   "izquierda": 2,
+   "centro": 5,
+   "derecha": 7
   },
   "vertical": null,
-  "relevancia": 9.79
+  "relevancia": 18.34
  },
  {
-  "id": "5e0b1a1ec4",
+  "id": "18b6141de6",
   "articulos": [
    {
-    "id": "24163371d73f",
+    "id": "d59be63a9766",
+    "fuente": "europapress",
+    "titulo": "Subida de sueldo en Mercadona en 2027: un 6,5% adicional al IPC y una paga extra",
+    "entradilla": "El comité de dirección de Mercadona destinará 1.300 millones de euros a mejorar y consolidar el poder adquisitivo de su plantilla en España y Portugal, mediante un paquete de medidas salariales y retributivas, según informa la cadena de distribución en un comunicado.",
+    "url": "https://www.europapress.es/economia/noticia-mercadona-destinara-1300-millones-elevar-poder-adquisitivo-plantilla-2027-20261218103143.html",
+    "fecha": "2026-12-18T09:31:43+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "cfbb666d66a8",
     "fuente": "elpais",
-    "titulo": "De Merche a Ladilla Rusa: Estas son las 18 canciones del Benidorm Fest 2027",
-    "entradilla": "La sexta edición del certamen se celebrará del 26 al 30 de enero en el Palacio de los Deportes L’Illa de Benidorm",
-    "url": "https://elpais.com/television/2026-12-17/de-merche-a-ladilla-rusa-estas-son-las-18-canciones-del-benidorm-fest-2027.html",
-    "fecha": "2026-12-17T17:31:57+00:00",
+    "titulo": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
+    "entradilla": "El Comité de Dirección de la cadena valenciana de supermercados acuerda garantizar el poder adquisitivo de sus 115.000 trabajores en España y Portugal",
+    "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+    "fecha": "2026-12-18T11:17:55+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "3dd546abbab6",
+    "id": "ef358c3b4109",
+    "fuente": "lavanguardia",
+    "titulo": "Mercadona acuerda subir el salario un 6,5% a sus empleados en 2027, al margen del IPC",
+    "entradilla": "La empresa valenciana de distribución destinará unos 1.300 millones de euros a la mejora del poder adquisitivo de la plantilla",
+    "url": "https://www.lavanguardia.com/local/valencia/20261218/11711841/mercadona-acuerda-subir-salario-6-5-empleados-2027-margen-ipc.html",
+    "fecha": "2026-12-18T10:43:17+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "cfbb666d66a8",
+    "fuente": "cincodias",
+    "titulo": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
+    "entradilla": "El Comité de Dirección de la cadena valenciana de supermercados acuerda garantizar el poder adquisitivo de sus 115.000 trabajores en España y Portugal",
+    "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+    "fecha": "2026-12-18T11:17:55+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "a18737720fc2",
+    "fuente": "eldiario",
+    "titulo": "Mercadona subirá el sueldo de su plantilla un 6,5% más IPC, equivalente a 1.300 millones de euros",
+    "entradilla": "En marzo de 2027, los empleados de la cadena de supermercados también recibirán una retribución variable según antigüedad y otra por resultados Defensa vende a Mercadona un antiguo parque militar del barrio Salamanca tras una subasta que quedó desierta El Comité de Dirección de Mercadona ha acordado destinar 1.300 millones de euros para mejorar el poder adquisitivo de sus trabajadores tras los “bu",
+    "url": "https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html",
+    "fecha": "2026-12-18T10:10:29+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "772c6d9ef03b",
+    "fuente": "elmundo",
+    "titulo": "Mercadona subirá un 6,5% el sueldo de sus trabajadores, además del IPC",
+    "entradilla": "La compañía de Juan Roig repartirá 800 millones en primas y pagas extra por los buenos resultados de 2026 Leer",
+    "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b24fcaefdddff74038b45b0.html",
+    "fecha": "2026-12-18T10:31:42+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "a664586676af",
     "fuente": "heraldo",
-    "titulo": "Benidorm Fest 2027 presenta sus 18 temas con Dani Dicostas, Ladilla Rusa y Vicco",
-    "entradilla": "No ha habido comentario alguno en torno a Eurovisión, del que este festival ejercía como proceso de selección excepto en 2026.",
-    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/benidorm-fest-2027-presenta-18-temas-dani-dicostas-ladilla-rusa-vicco-2078158.html",
-    "fecha": "2026-12-17T21:56:27+01:00",
+    "titulo": "Mercadona destinará 1.300 millones a subir los sueldos de sus trabajadores y pagar primas extraordinarias en 2027",
+    "entradilla": "La compañía incrementará los salarios conforme al IPC y aplicará una subida adicional del 6,5 %. También abonará una mensualidad extraordinaria en marzo por los buenos resultados de la empresa.",
+    "url": "https://www.heraldo.es/noticias/economia/2026/12/18/mercadona-destinara-1-300-millones-subir-los-sueldos-sus-trabajadores-pagar-primas-extraordinarias-2027-2078217.html",
+    "fecha": "2026-12-18T10:32:23+01:00",
     "medio": "Heraldo de Aragón",
     "linea": "centro",
     "nota": 7
    },
    {
-    "id": "46d38e8afd9c",
+    "id": "1940566955ca",
     "fuente": "20minutos",
-    "titulo": "Merche, Vicco, Ladilla Rusa... El certamen musical 2027 publica las canciones de sus 18 artistas",
-    "entradilla": "Esta sexta edición se celebrará los días 26, 28 y 30 de enero desde el Palacio de Deportes l’Illa de Benidorm.",
-    "url": "https://www.20minutos.es/television/merche-vicco-ladilla-rusa-benidorm-fest-2027-publica-las-canciones-sus-18-artistas_7074871_0.html",
-    "fecha": "2026-12-17T17:35:19+01:00",
+    "titulo": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+    "entradilla": "A esta medida se sumará el pago de una retribución variable (1 o 2 primas por resultados) en marzo de 2027, según la antigüedad de cada trabajador, así como el abono de una gratificación extraordinaria",
+    "url": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html",
+    "fecha": "2026-12-18T10:01:08+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "4ddbfdd3f079",
+    "id": "a80a7e96b9da",
     "fuente": "larazon",
-    "titulo": "Benidorm Fest 2027: así suenan las 18 canciones que aspiran a ganar el festival de RTVE",
-    "entradilla": "De la tecnorumba de Ladilla Rusa al K-pop de Tami Tamako, pasando por el regreso de Vicco y la apuesta folclórica de Isabel Aaiún, RTVE ha desvelado las propuestas que competirán por la Sirenita de Oro el próximo mes de enero",
-    "url": "https://www.larazon.es/television/benidorm-fest-2027-asi-suenan-18-canciones-que-aspiran-ganar-festival-rtve_202612176b242285a7447d0a78c4ea17.html",
-    "fecha": "2026-12-17T18:58:21+01:00",
+    "titulo": "Mercadona destina 1.300 millones a sus trabajadores: así quedarán sus sueldos en 2027",
+    "entradilla": "La cadena de supermercados está formada por más de 115.000 empleados",
+    "url": "https://www.larazon.es/economia/mercadona-destina-1-300-millones-a-sus-trabajadores-asi-quedaran-sus-sueldos-en-2027_202612186b250be5a7447d0a78c55854.html",
+    "fecha": "2026-12-18T12:12:35+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "aad72a91ca19",
-    "fuente": "diariodesevilla",
-    "titulo": "Así son las 18 canciones que lucharán por ganar el Benidorm Fest",
-    "entradilla": "Los andaluces Chema Rivas, Merche, ROSSA y Tami Tamako competirán junto a artistas como Vicco, Ladilla Rusa y Dani Dicostas en una edición que celebrará sus semifinales los días 26 y 28 de enero y la final el 30 La revista 'Time' encumbra a Bad Bunny",
-    "url": "https://www.diariodesevilla.es/television/son-18-canciones-lucharan-ganar_0_2008765469.html",
-    "fecha": "2026-12-17T22:31:35+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 3,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 9.32
- },
- {
-  "id": "6cf337da6a",
-  "articulos": [
-   {
-    "id": "913d35c0a0c9",
-    "fuente": "heraldo",
-    "titulo": "Horario y dódne ver gratis el partido Casademont Zaragoza-Baxi Ferrol",
-    "entradilla": "El conjunto aragonés se mide este sábado con las gallegas en la decimotercera jornada de la Liga Femenina.",
-    "url": "https://www.heraldo.es/noticias/deportes/baloncesto/2026/12/18/horario-dodne-ver-gratis-partido-casademont-zaragoza-baxi-ferrol-2078128.html",
-    "fecha": "2026-12-18T05:00:00+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "8d77dadb19cf",
-    "fuente": "eldebate",
-    "titulo": "Horario y dónde ver por TV el sorteo de octavos de final de Copa del Rey con Real Madrid y Barcelona",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/deportes/futbol/20261217/horario-donde-ver-tv-sorteo-octavos-final-copa-rey-real-madrid-barcelona_492935.html",
-    "fecha": "2026-12-17T22:52:13+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "e4f17313e4e8",
+    "id": "e8848a24db76",
     "fuente": "as",
-    "titulo": "Sorteo de Copa del Rey 2026-27, octavos de final: equipos, normas, formato, condicionantes y cómo funciona",
-    "entradilla": "Los bombos se completarán con cuatros equipos de la Supercopa, seis de Primera, tres de Segunda y tres de Primera RFEF. El sorteo, a las 13:00 horas.",
-    "url": "https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-octavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/",
-    "fecha": "2026-12-17T22:39:32+00:00",
+    "titulo": "El sueldo que cobrarán los trabajadores de Mercadona en 2027: anunciada una subida del 6,5%",
+    "entradilla": "La cadena de supermercados invertirá 1.300 millones de euros en mejorar las nóminas de su plantilla en España y Portugal.",
+    "url": "https://as.com/actualidad/sociedad/el-sueldo-que-cobraran-los-trabajadores-de-mercadona-en-2027-anunciada-una-subida-del-65-f202612-n/",
+    "fecha": "2026-12-18T11:33:01+00:00",
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
    },
    {
-    "id": "e1d758b2d179",
-    "fuente": "mundodeportivo",
-    "titulo": "Estos son los 16 equipos clasificados para los octavos de final de la Copa del Rey",
-    "entradilla": "El Salón Luis Aragonés de la Ciudad del Fútbol de Las Rozas acogerá hoy ( 13.00 horas , TDP, Esport3 y Movistar +) el sorteo de los octavos de final de la Copa del Rey Mapfre , que se disputarán entre el 5, el 6 y el 7 de enero en una eliminatoria que volverá a ser a partido único.",
-    "url": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261217/1004264355/son-16-equipos-clasificados-octavos-final-copa-rey.html",
-    "fecha": "2026-12-17T22:55:02+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "757986219103",
-    "fuente": "lasprovincias",
-    "titulo": "El Sevilla FC - Real Racing se emite gratis en TV: horario y dónde ver el partido en abierto de la jornada 17",
-    "entradilla": "",
-    "url": "https://www.lasprovincias.es/deportes/futbol/la-liga/sevilla-real-racing-emite-gratis-television-horario-20261216015141-nt.html",
-    "fecha": "2026-12-17T01:51:42+01:00",
-    "medio": "Las Provincias",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "41be91b9a1cd",
-    "fuente": "libertaddigital",
-    "titulo": "Fútbol esRadio: La situación de Endrick, la Copa del Rey y el Real Madrid",
-    "entradilla": "Tertulia presentada por Sergio Valentín. Hoy junto a Juanma Rodríguez, Jaime Ugarte e Isidoro San José.",
-    "url": "https://esradio.libertaddigital.com/futbol-es-radio/2026-12-17/futbol-esradio-la-situacion-de-endrick-la-copa-del-rey-y-el-real-madrid-7506991/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-17T16:56:52+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 3,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 8.7
- },
- {
-  "id": "134d740a93",
-  "articulos": [
-   {
-    "id": "6f0e1f9037cd",
-    "fuente": "elpais",
-    "titulo": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
-    "entradilla": "Los abogados del exmandatario de Venezuela y su esposa han pedido que se les reconozca como jefes de Estado en funciones al momento de su detención y que se desestimen los cargos, pero la jueza se mostró escéptica",
-    "url": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
-    "fecha": "2026-12-17T18:05:22+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "617c62300c88",
-    "fuente": "lavanguardia",
-    "titulo": "Maduro defiende en Nueva York su inmunidad presidencial para evitar ser juzgado en EE.UU.",
-    "entradilla": "La nueva jueza del caso se muestra escéptica sobre el recurso del presidente venezolano secuestrado el 3 de enero y debe decidir si mantiene el juicio para el 14 de junio de 2027",
-    "url": "https://www.lavanguardia.com/internacional/20261217/11711265/maduro-defiende-nueva-york-inmunidad-presidencial-evitar-juzgado-ee-uu.html",
-    "fecha": "2026-12-17T18:38:44+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "1d68806b485a",
-    "fuente": "larazon",
-    "titulo": "Nicolás Maduro y su mujer, Cilia Flores, no logran sellar su inmunidad ante la jueza",
-    "entradilla": "La magistrada Analisa Torres concluye la audiencia de Nueva York sin precisar una decisión",
-    "url": "https://www.larazon.es/internacional/nicolas-maduro-mujer-cilia-flores-logran-sellar-inmunidad-jueza_202612176b244543182d56027db3bc0e.html",
-    "fecha": "2026-12-17T21:25:39+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 7.47
- },
- {
-  "id": "8c60c8bff5",
-  "articulos": [
-   {
-    "id": "d4aba2a0a391",
-    "fuente": "elpais",
-    "titulo": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-    "entradilla": "Se trata de productos de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu que incluyen simientes tóxicas",
-    "url": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
-    "fecha": "2026-12-17T15:27:15+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "ad8085352eff",
-    "fuente": "heraldo",
-    "titulo": "Consumo alerta del potencial venenoso de patés vendidos en casi todo el país, también en Aragón",
-    "entradilla": "Están contaminados con semillas de la planta Abrus precatorius, que son altamente tóxicas.",
-    "url": "https://www.heraldo.es/noticias/aragon/2026/12/17/consumo-alerta-potencial-venenoso-pates-vendidos-casi-todo-pais-tambien-aragon-2078044.html",
-    "fecha": "2026-12-17T16:33:01+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "4357164a805b",
-    "fuente": "libertaddigital",
-    "titulo": "Consumo alerta de patés con una toxina mortal que se venden en media España y otros cuatro países",
-    "entradilla": "Aesan advierte de que contienen semillas altamente tóxicas que pueden provocar vómitos con sangre, convulsiones y daños neurológicos.",
-    "url": "https://www.libertaddigital.com/sociedad/2026-12-17/consumo-alerta-de-pates-con-una-toxina-mortal-que-se-venden-en-media-espana-y-otros-cuatro-paises-7506999/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-17T17:04:45+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 7.33
- },
- {
-  "id": "d87820d317",
-  "articulos": [
-   {
-    "id": "aa2dabdb8fe6",
-    "fuente": "elpais",
-    "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
-    "entradilla": "La mayoría de los pasajeros viajó sin miedo, a pesar de que el tren se detuvo, por un problema técnico, a la altura de Adamuz, donde ocurrió el primer accidente en enero",
-    "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
-    "fecha": "2026-12-17T18:31:05+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "aa2dabdb8fe6",
-    "fuente": "cincodias",
-    "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
-    "entradilla": "La mayoría de los pasajeros viajó sin miedo, a pesar de que el tren se detuvo, por un problema técnico, a la altura de Adamuz, donde ocurrió el primer accidente en enero",
-    "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
-    "fecha": "2026-12-17T18:31:05+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "d079a8dccf8f",
+    "id": "81a168feca80",
     "fuente": "diariodesevilla",
-    "titulo": "Sevilla recupera el AVE con Madrid tras 50 días sin servicio",
-    "entradilla": "El AVE vuelve a unir Sevilla y Madrid en un viaje marcado por la calma: \"El primero o el segundo son los más seguros\" Reapertura del AVE Sevilla-Madrid: “Parezco el conejillo de Indias, pero el primero o el segundo son los más seguros”",
-    "url": "https://www.diariodesevilla.es/videos/video-sevilla-recupera-ave-madrid-50_8_2008759214.html",
-    "fecha": "2026-12-17T09:20:28+01:00",
+    "titulo": "Mercadona destina 1.300 millones a mejorar el poder adquisitivo de su plantilla",
+    "entradilla": "La compañía subirá el salario de sus trabajadores un 6,5 % a lo que se sumará el incremento del IPC de cierre de año Mercadona despliega Atenea, una IA propia capaz de ejecutar tareas de forma autónoma",
+    "url": "https://www.elconciso.es/empresas/mercadona-mejora-poder-adquisitivo-plantilla_0_2008769151.html",
+    "fecha": "2026-12-18T10:15:08+01:00",
     "medio": "Diario de Sevilla",
     "linea": "centro",
     "nota": 6
    }
   ],
   "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 0
+   "izquierda": 2,
+   "centro": 7,
+   "derecha": 2
   },
   "vertical": null,
-  "relevancia": 5.97
+  "relevancia": 15.4
  },
  {
-  "id": "d93de4d4a2",
+  "id": "f51e9ffdd6",
   "articulos": [
    {
-    "id": "5ab90a0b7b25",
+    "id": "60fcbb1b0a0a",
+    "fuente": "europapress",
+    "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
+    "entradilla": "El Banco de España ha mantenido sus previsiones de crecimiento para el Producto Interior Bruto (PIB) español en el 2,6% para 2026 y en el 2,2% para 2027, al tiempo que ha mejorado sus perspectivas para el índice de precios al consumo (IPC), que terminará este año con una media del 3,6% y del 3,1% el próximo.",
+    "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+    "fecha": "2026-12-18T11:00:52+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "b494060ef054",
+    "fuente": "elpais",
+    "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+    "entradilla": "La entidad rebaja medio punto sus expectativas sobre subidas de precios pero mantiene el pronóstico para el PIB en un incremento del 2,2% el año próximo",
+    "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+    "fecha": "2026-12-18T11:00:22+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "12c5102d856e",
     "fuente": "lavanguardia",
-    "titulo": "Francia entrega a España al último preso de ETA en prisiones galas, Mikel Karrera ‘Ata’",
-    "entradilla": "La justicia española deberá determinar ahora en qué términos cumplirá el resto de las penas impuestas en Francia",
-    "url": "https://www.lavanguardia.com/local/paisvasco/20261217/11711038/francia-entrega-espana-ultimo-preso-eta-prisiones-galas-mikel-karrera-ata.html",
-    "fecha": "2026-12-17T13:29:23+01:00",
+    "titulo": "La inflación se moderará al 3,1% en 2027, según el Banco de España",
+    "entradilla": "El regulador mantiene la previsión de crecimiento del PIB del 2,2% para el próximo año",
+    "url": "https://www.lavanguardia.com/economia/20261218/11711761/inflacion-moderara-3-1-2027-banco-espana.html",
+    "fecha": "2026-12-18T12:00:00+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "0a134fd6ca50",
+    "id": "b494060ef054",
+    "fuente": "cincodias",
+    "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+    "entradilla": "La entidad rebaja medio punto sus expectativas sobre subidas de precios pero mantiene el pronóstico para el PIB en un incremento del 2,2% el año próximo",
+    "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+    "fecha": "2026-12-18T11:00:22+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "b658eef56a5f",
+    "fuente": "eldiario",
+    "titulo": "El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027",
+    "entradilla": "El supervisor mantiene en el 2,6% y 2,2% la proyección de crecimiento para 2026 y 2027 y anticipa un menor mordisco de los precios en el bolsillo para el próximo año El Gobierno valora prorrogar el escudo antiopas y las ayudas por la guerra en Irán en su último Consejo de Ministros El Banco de España anticipa que la inflación se frenará en 2027 más de lo estimado con anterioridad gracias a la caíd",
+    "url": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
+    "fecha": "2026-12-18T11:00:03+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "7a341e3080c1",
+    "fuente": "abc",
+    "titulo": "El Banco de España cambia su opinión de los últimos dos años y dice ahora que la tasa de paro no bajará del 10% en 2027",
+    "entradilla": "El Banco de España ha modificado de forma repentina la percepción asentada que desde hace cerca de dos años venía trasladando respecto a que 2027 sería el año en que la tasa media de paro anual de la economía española volvería a situarse por debajo del 10%, después de 20 años por encima de ese umbral, y ha corregido este viernes al alza en nada menos que cuatro décimas la previsión que difundió el",
+    "url": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html",
+    "fecha": "2026-12-18T12:47:07+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "97cd69a0b39a",
+    "fuente": "elespanol",
+    "titulo": "El Banco de España rebaja el impacto del combustible en la inflación y recorta medio punto su previsión en 2027, al 3,2%",
+    "entradilla": "Cuenta con que se mantendrá el descuento al transporte público todo el año. Eleva el déficit al 2,3% por las últimas medidas de gasto del Gobierno saliente. Más información: La OCDE estima que España necesita un ajuste de 28.000M en dos años para cumplir con las reglas fiscales de la UE",
+    "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html",
+    "fecha": "2026-12-18T12:01:05+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "66087e441a04",
+    "fuente": "theobjective",
+    "titulo": "El Banco de España prevé un PIB del 2,2% en 2027 y una caída de la inflación",
+    "entradilla": "El Banco de España ha mantenido sus previsiones de crecimiento para el Producto Interior Bruto (PIB) español en el 2,6% para 2026 y en el 2,2% […]",
+    "url": "https://theobjective.com/economia/2026-12-18/banco-espana-rebaja-inflacion-2027/",
+    "fecha": "2026-12-18T11:09:05+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "72252458ec9d",
+    "fuente": "larazon",
+    "titulo": "El Banco de España confirma la desaceleración económica, una tasa de paro en dos dígitos y una inflación por encima del 3%",
+    "entradilla": "El supervisor bancario revisa al alza la previsión de déficit y deuda por la revisión a la baja del PIB nominal y al aumento del déficit proyectado",
+    "url": "https://www.larazon.es/economia/el-banco-de-espana-confirma-la-desaceleracion-economica-una-tasa-de-paro-en-dos-digitos-y-una-inflacion-por-encima-del-3_202612186b2512e6a7447d0a78c55d6e.html",
+    "fecha": "2026-12-18T12:03:05+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "22d93c1081be",
+    "fuente": "diariodesevilla",
+    "titulo": "El Banco de España mantiene sus previsiones de PIB y revisa al alza la inflación",
+    "entradilla": "La institución estima que la economía crecerá un 2,6% en 2026 y un 2,2% en 2027, mientras que el IPC se situará en el 3,6% y el 3,1%, respectivamente La deuda pública marca un nuevo récord de 1,767 billones en noviembre, aunque baja al 100,3% del PIB",
+    "url": "https://www.elconciso.es/coyuntura/banco-espana-previsiones-pib-inflacion_0_2008770192.html",
+    "fecha": "2026-12-18T12:32:02+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 4,
+   "derecha": 4
+  },
+  "vertical": null,
+  "relevancia": 14.4
+ },
+ {
+  "id": "dbe6ddd1c8",
+  "articulos": [
+   {
+    "id": "e3ee66bcf531",
+    "fuente": "elpais",
+    "titulo": "CE Europa-Real Madrid, Sporting de Gijón-Barcelona y Rayo Majadahonda-Atlético, en los octavos de la Copa del Rey",
+    "entradilla": "Antequera-Real Sociedad, Tenerife-Sevilla, Castellón-Betis, Valencia-Alavés y Athletic-Deportivo completan una ronda que se jugará el 5, 6 y 7 de enero, con diez equipos de Primera, tres de Segunda y tres de 1ª RFEF",
+    "url": "https://elpais.com/deportes/futbol/2026-12-18/el-sorteo-de-los-octavos-de-la-copa-del-rey-en-directo.html",
+    "fecha": "2026-12-18T12:42:24+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "e1857b1e3579",
     "fuente": "elcorreo",
-    "titulo": "La entrega de 'Ata', el fin de un ciclo de ETA en Francia",
+    "titulo": "Athletic-Deportivo de La Coruña, en los octavos de final de la Copa del Rey",
     "entradilla": "",
-    "url": "https://www.elcorreo.com/politica/entrega-ata-fin-ciclo-eta-francia-20261217004152-nt.html",
-    "fecha": "2026-12-18T00:42:45+01:00",
+    "url": "https://www.elcorreo.com/deportes/futbol/copa-del-rey/sorteo-octavos-final-copa-rey-directo-20261218120605-di.html",
+    "fecha": "2026-12-18T13:35:41+01:00",
     "medio": "El Correo",
     "linea": "centro-derecha",
     "nota": 7
    },
    {
-    "id": "52b2dcf7c162",
-    "fuente": "diariodesevilla",
-    "titulo": "Francia entrega a España al ex jefe de ETA Mikel Karrera para cumplir prisión permanente",
-    "entradilla": "Con dos cadenas perpetuas, era uno de los dos únicos presos de la banda terroristas que quedaban en las cárceles galas",
-    "url": "https://www.diariodesevilla.es/espana/francia-entrega-espana-ex-jefe_0_2008761959.html",
-    "fecha": "2026-12-17T13:53:42+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 5.9
- },
- {
-  "id": "91f97da2c6",
-  "articulos": [
-   {
-    "id": "9a016d40d17c",
-    "fuente": "lavanguardia",
-    "titulo": "Los mejores planes para hacer en Barcelona este fin de semana",
-    "entradilla": "Una selección de actividades para disfrutar al máximo de la cultura, el arte, la naturaleza y la gastronomía con la pareja, la familia, solo o con amigos",
-    "url": "https://www.lavanguardia.com/qf/planes/20261218/11710833/mejores-planes-barcelona-semana.html",
-    "fecha": "2026-12-18T06:00:00+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "27c91b54829b",
-    "fuente": "diariodesevilla",
-    "titulo": "Qué hacer en Sevilla este fin de semana: Raya Real celebra la Navidad, Pastora Soler canta en la Maestranza y Miriam Díaz-Aroca muestra las sombras de la fama",
-    "entradilla": "Agenda cultural en Sevilla del 17 de diciembre al 20 de diciembre de 2026",
-    "url": "https://www.diariodesevilla.es/vivirensevilla/sevilla-semana-raya-real-celebra_0_2008752511.html",
-    "fecha": "2026-12-17T05:01:04+01:00",
-    "medio": "Diario de Sevilla",
+    "id": "8a588b76fff7",
+    "fuente": "20minutos",
+    "titulo": "Sorteo de los octavos de final de la Copa del Rey: los cruces del Real Madrid, Barça, Atlético de Madrid...",
+    "entradilla": "Real Madrid, FC Barcelona, Atlético de Madrid o Real Sociedad se enfrentarán a los equipos de menor categoría clasificados.",
+    "url": "https://www.20minutos.es/deportes/futbol/sorteo-copa-rey-2026-2027-directo-cruces-enfrentamientos-partidos-los-octavos-final_7075176_6.html",
+    "fecha": "2026-12-18T11:08:28+01:00",
+    "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "1beb02450678",
-    "fuente": "lasprovincias",
-    "titulo": "Qué hacer con niños este fin de semana en Valencia: de la entrega de cartas a Papá Noel a un tiovivo y danza infantil",
+    "id": "2faae7450016",
+    "fuente": "elespanol",
+    "titulo": "Europa-Real Madrid, Sporting -Barça y Rayo Majadahonda-Atlético, los grandes partidos de los octavos de la Copa del Rey",
+    "entradilla": "Los ocho encuentros de esta eliminatoria se disputarán a partido único los días 5, 6 y 7 de enero. Más información: El Real Madrid no se deja sorprender por el Ávila y sella sin apuros el pase a los octavos de final de la Copa del Rey",
+    "url": "https://www.elespanol.com/deportes/futbol/20261218/europa-real-madrid-sporting-rayo-majadahonda-atletico-grandes-partidos-octavos-copa-rey/1003744499781_0.html",
+    "fecha": "2026-12-18T13:35:04+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "1b8e127b594c",
+    "fuente": "theobjective",
+    "titulo": "Rayo Majadahonda, CE Europa y Sporting se llevan los ‘Gordos’ en los octavos de la Copa",
+    "entradilla": "Fase decisiva para el comienzo de 2027. Ya se conocen los cruces de los octavos de final de la Copa del Rey. El sorteo se celebró […]",
+    "url": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-18/sorteo-copa-rey-octavos-final-2026/",
+    "fecha": "2026-12-18T12:31:21+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "e89568862b79",
+    "fuente": "eldebate",
+    "titulo": "La Copa adelanta el regalo de Reyes al Europa y al Sporting, que se enfrentarán a Real Madrid y Barcelona",
     "entradilla": "",
-    "url": "https://www.lasprovincias.es/planes/ninos-fin-semana-valencia-diciembre-entrega-cartas-20261216163924-nt.html",
-    "fecha": "2026-12-17T16:40:27+01:00",
+    "url": "https://www.eldebate.com/deportes/futbol/20261218/copa-adelanta-regalo-reyes-europa-sporting-enfrentaran-real-madrid-barcelona_493243.html",
+    "fecha": "2026-12-18T13:38:39+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "7a9df51f058e",
+    "fuente": "marca",
+    "titulo": "Cádiz 2-4 Real Sporting | Copa del Rey",
+    "entradilla": "",
+    "url": "https://www.marca.com/futbol/copa-rey/2026/12/17/cadiz-2-4-real-sporting-copa-rey-video.html",
+    "fecha": "2026-12-17T22:23:24+01:00",
+    "medio": "Marca",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "f134ec5df9d6",
+    "fuente": "mundodeportivo",
+    "titulo": "El sorteo de los octavos de final, en directo",
+    "entradilla": "",
+    "url": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264020/sorteo-copa-rey-octavos-final-dial-madrid.html",
+    "fecha": "2026-12-18T12:45:47+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "9ed8360708b7",
+    "fuente": "diariodesevilla",
+    "titulo": "El Betis se medirá al Castellón en octavos de final de la Copa del Rey",
+    "entradilla": "El encuentro se disputará en Castalia el próximo jueves 7 de enero · Los blanquinegros son líderes en Segunda División",
+    "url": "https://www.diariodesevilla.es/realbetis/betis-medira-castellon-octavos-final_0_2008771100.html",
+    "fecha": "2026-12-18T13:43:01+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "e641c832ac83",
+    "fuente": "lasprovincias",
+    "titulo": "El Valencia, a cinco partidos de volver a Europa con la Copa del Rey",
+    "entradilla": "",
+    "url": "https://www.lasprovincias.es/valenciacf/valencia-cinco-partidos-volver-europa-via-copa-20261217120117-nt.html",
+    "fecha": "2026-12-17T12:03:22+01:00",
     "medio": "Las Provincias",
     "linea": "centro-derecha",
     "nota": 6
    }
   ],
   "cobertura": {
+   "izquierda": 1,
+   "centro": 4,
+   "derecha": 5
+  },
+  "vertical": null,
+  "relevancia": 14.26
+ },
+ {
+  "id": "a111d95755",
+  "articulos": [
+   {
+    "id": "1b007d57f5af",
+    "fuente": "europapress",
+    "titulo": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+    "entradilla": "La Audiencia Nacional ha acordado investigar presuntas irregularidades en el Consulado de España en Ciudad de México al conceder la nacionalidad española con la 'ley de nietos'.",
+    "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos-20261218100124.html",
+    "fecha": "2026-12-18T09:01:24+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "ed376987961e",
+    "fuente": "lavanguardia",
+    "titulo": "El juez Pedraz abre una investigación por presunta prevaricación por la 'ley de nietos'",
+    "entradilla": "El magistrado quiere averiguar si los trabajadores de la embajada española en México recibieron órdenes para alterar documentos con tipex",
+    "url": "https://www.lavanguardia.com/politica/20261218/11711842/juez-pedraz-abre-investigacion-presunta-prevaricacion-ley-nietos.html",
+    "fecha": "2026-12-18T11:10:20+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "22cb1ca8068e",
+    "fuente": "elmundo",
+    "titulo": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
+    "entradilla": "La Fiscalía aprecia en los hechos denunciados presuntos delitos de falsedad en documento público, prevaricación administrativa e infidelidad en la custodia de documentos Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
+    "fecha": "2026-12-18T10:03:35+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "507531ac3c64",
+    "fuente": "abc",
+    "titulo": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+    "entradilla": "La Audiencia Nacional acaba de abrir una investigación en la que abordará presuntas irregularidades en el proceso para la concesión de nacionalidad española a través de la 'ley de nietos' en el Consulado de España en Ciudad de México.El titular del Juzgado Central 5, Santiago Pedraz, ha confirmado la competencia de los juzgados centrales para investigar los hechos denunciados por Iustitia Europa, ",
+    "url": "https://www.abc.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-20261218101609-nt.html",
+    "fecha": "2026-12-18T11:52:25+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "cbd341bd590c",
+    "fuente": "20minutos",
+    "titulo": "El juez Pedraz investiga si hubo irregularidades en México en la concesión de la nacionalidad española por la 'ley de nietos'",
+    "entradilla": "El magistrado abre causa a raíz de las denuncias y querellas presentas por Vox, Iustitia Europa y la Asociación Eleuteria Libertades y Derechos Fundamentales.",
+    "url": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
+    "fecha": "2026-12-18T10:29:54+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "6603989386e0",
+    "fuente": "larazon",
+    "titulo": "La Audiencia Nacional investiga presuntas irregularidades en México con la \"ley de nietos\"",
+    "entradilla": "El juez Pedraz asume la competencia para indagar en presuntos delitos de prevaricación administrativa y falsedad en documento público",
+    "url": "https://www.larazon.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos_202612186b24fdb9ca3ee244ee0718da.html",
+    "fecha": "2026-12-18T10:32:41+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "03e6f2ecb5e6",
+    "fuente": "eldebate",
+    "titulo": "La Audiencia Nacional investiga irregularidades en México con la ley de nietos",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/espana/20261218/audiencia-nacional-investiga-irregularidades-mexico-ley-nietos_493095.html",
+    "fecha": "2026-12-18T10:20:12+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "b91a4f3247cb",
+    "fuente": "diariodesevilla",
+    "titulo": "La Audiencia Nacional investiga presuntas irregularidades en el Consulado de España en Ciudad de México por la ley de nietos",
+    "entradilla": "La Audiencia Nacional abre diligencias por presunto uso de típex en fechas de solicitudes de nacionalidad El Supremo confirma que 11.283 'nietos' nacionalizados que viven en España no pueden votar",
+    "url": "https://www.diariodesevilla.es/espana/audiencia-nacional-investiga-presuntas-irregularidades_0_2008770046.html",
+    "fecha": "2026-12-18T11:52:53+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "3afa94b1be7a",
+    "fuente": "libertaddigital",
+    "titulo": "El juez Pedraz abre una investigación contra la cónsul de México por nacionalidades fraudulentas con la Ley de Nietos",
+    "entradilla": "La Fiscalía ve indicios de delito, por lo que el magistrado se abre a investigar el caso y pide a las acusaciones populares que se agrupen.",
+    "url": "https://www.libertaddigital.com/espana/2026-12-18/el-juez-pedraz-abre-una-investigacion-contra-la-consul-de-mexico-por-nacionalidades-fraudulentas-con-la-ley-de-nietos-7507273/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-18T10:53:51+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
    "izquierda": 0,
+   "centro": 4,
+   "derecha": 5
+  },
+  "vertical": null,
+  "relevancia": 11.81
+ },
+ {
+  "id": "a6643086ca",
+  "articulos": [
+   {
+    "id": "a2f533bb1a26",
+    "fuente": "europapress",
+    "titulo": "Puigdemont renuncia a su escaño en el Parlament: \"Se ha cerrado el ciclo que me llevó al exilio\"",
+    "entradilla": "El expresidente de la Generalitat de Cataluña y líder de Junts, Carles Puigdemont, ha anunciado que renuncia a su escaño en el Parlament tras haberlo ocupado este viernes por primera vez desde 2017: \"Se ha cerrado el ciclo que me llevó al exilio\".",
+    "url": "https://www.europapress.es/catalunya/noticia-puigdemont-renuncia-escano-parlament-cerrado-ciclo-me-llevo-exilio-20261218092614.html",
+    "fecha": "2026-12-18T08:26:14+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "1655f4ad91ac",
+    "fuente": "eldiario",
+    "titulo": "Puigdemont deja su escaño en el Parlament: \"Hoy damos por cerrado el ciclo de la represión\"",
+    "entradilla": "El líder de Junts se dirige por última vez a los diputados para anunciar que no ejercerá como jefe de la oposición: \"Necesito más calle que escaño\" Puigdemont regresa a Catalunya nueve años después: “El referéndum y la proclamación de independencia fueron actos legítimos” Carles Puigdemont ha intervenido en un pleno de Parlament por primera vez en más de nueve años para anunciar que deja su escaño",
+    "url": "https://www.eldiario.es/catalunya/puigdemont-deja-escano-parlament-hoy-damos-cerrado-ciclo-represion_1_13745573.html",
+    "fecha": "2026-12-18T08:17:37+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "a2f443c0d3ee",
+    "fuente": "elconfidencial",
+    "titulo": "Puigdemont renuncia a su escaño en el Parlament sin designar líder de la oposición",
+    "entradilla": "El expresidente de la Generalitat deja su acta en la Cámara catalana en un movimiento que reordena el liderazgo y la estrategia de la formación",
+    "url": "https://www.elconfidencial.com/espana/2026-12-18/puigdemont-renuncia-a-su-escano-en-el-parlamento-de-cataluna_4487317/",
+    "fecha": "2026-12-18T09:23:00+01:00",
+    "medio": "El Confidencial",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "ae445b27fdb0",
+    "fuente": "elmundo",
+    "titulo": "Puigdemont deja su acta de diputado y abandona el Parlament",
+    "entradilla": "El ex presidente de la Generalitat y líder de Junts inicia una etapa de reflexión para gestar \"una alternativa de enderezamiento nacional\" Leer",
+    "url": "https://www.elmundo.es/cataluna/2026/12/18/6b24edcce85ece5e618b4590.html",
+    "fecha": "2026-12-18T09:35:08+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "73c05fa216e2",
+    "fuente": "heraldo",
+    "titulo": "Puigdemont renuncia a su escaño en el Parlamento de Cataluña: \"Se ha cerrado el ciclo que me llevó al exilio\"",
+    "entradilla": "Tras regresar el pasado sábado a España, el expresidente de la Generalitat ha participado por primera vez en nueve años en un pleno de la cámara catalana.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/puigdemont-renuncia-su-escano-parlamento-cataluna-2078205.html",
+    "fecha": "2026-12-18T10:01:23+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "cea0a2c11449",
+    "fuente": "theobjective",
+    "titulo": "VÍDEO | Puigdemont renuncia a su escaño en el Parlament: «Se ha cerrado el ciclo que me llevó al exilio»",
+    "entradilla": "",
+    "url": "https://theobjective.com/videos/espana/2026-12-18/puigdemont-renuncia-escano-parlament/",
+    "fecha": "2026-12-18T12:20:15+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "0fa1517018e5",
+    "fuente": "diariodesevilla",
+    "titulo": "Puigdemont renuncia a su escaño en el Parlamento de Cataluña",
+    "entradilla": "El líder de Junts anuncia su decisión en su primer pleno desde 2017, antes de la sesión de control a Illa y de su reunión con el presidente en el Palau de la Generalitat Puigdemont reivindica en el 'Parlament' la \"legalidad\" del 1-O y llama a reactiv",
+    "url": "https://www.diariodesevilla.es/espana/puigdemont-renuncia-escano-parlamento-cataluna_0_2008769048.html",
+    "fecha": "2026-12-18T09:45:08+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 4,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 11.37
+ },
+ {
+  "id": "4b96d66c23",
+  "articulos": [
+   {
+    "id": "af783b7837be",
+    "fuente": "europapress",
+    "titulo": "Rusia denuncia un ataque de Ucrania contra el puente de Crimea y corta el tráfico en la infraestructura",
+    "entradilla": "Las autoridades de Rusia han denunciado este viernes un nuevo ataque por parte del Ejército de Ucrania contra el puente de Crimea, que conecta la península --anexionada por Moscú en 2014-- con la Rusia continental, y han afirmado que el tráfico ha sido suspendido, sin que por ahora haya informaciones sobre víctimas.",
+    "url": "https://www.europapress.es/internacional/noticia-rusia-denuncia-nuevo-ataque-ucrania-contra-puente-crimea-corta-trafico-infraestructura-20261218085800.html",
+    "fecha": "2026-12-18T07:58:00+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "4ad41542f8c7",
+    "fuente": "lavanguardia",
+    "titulo": "Ucrania vuelve a atacar el puente de Crimea",
+    "entradilla": "La ofensiva obliga a suspender temporalmente el tráfico ferroviario que conecta esta península con la Rusia continental sobre el estrecho de Kerch",
+    "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+    "fecha": "2026-12-18T09:08:25+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "89aba3bda738",
+    "fuente": "eldiario",
+    "titulo": "Ucrania vuelve a atacar el puente que conecta Rusia con Crimea",
+    "entradilla": "Es la cuarta ocasión desde noviembre en que las fuerzas ucranianas golpean la infraestructura Ucrania ataca y destruye parte del puente que une Crimea con Rusia Las fuerzas ucranianas han vuelto a atacar esta madrugada el puente de Crimea, que une Rusia con la península anexionada, lo que ha provocado una suspensión del tráfico. “El tráfico está suspendido temporalmente y (representantes de) todos",
+    "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html",
+    "fecha": "2026-12-18T08:56:47+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "08254a8f7065",
+    "fuente": "20minutos",
+    "titulo": "Rusia denuncia una nueva ofensiva de Ucrania sobre el puente de Crimea: \"El enemigo ha atacado de nuevo\"",
+    "entradilla": "Las autoridades rusas no han informado de víctimas ni han detallado los daños sufridos por la infraestructura.",
+    "url": "https://www.20minutos.es/internacional/rusia-denuncia-una-nueva-ofensiva-ucrania-sobre-puente-crimea-enemigo-ha-atacado-nuevo_7075164_0.html",
+    "fecha": "2026-12-18T12:39:02+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "791454fa47eb",
+    "fuente": "elespanol",
+    "titulo": "Ucrania vuelve a bombardear el puente de Crimea pero no logra derribar el último arco en pie del tramo ferroviario",
+    "entradilla": "El ataque interrumpe durante unas horas el tránsito de los trenes y Kremlin garantiza que los daños se repararán lo antes posible. Más información: 'Legoland', la operación secreta de los servicios de espionaje de Europa para sabotear la maquinaria militar rusa",
+    "url": "https://www.elespanol.com/mundo/europa/20261218/ucrania-vuelve-bombardear-puente-crimea-no-logra-derribar-ultimo-arco-pie-tramo-ferroviario/1003744499694_0.html",
+    "fecha": "2026-12-18T12:18:31+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "76bc7ff56979",
+    "fuente": "theobjective",
+    "titulo": "Rusia denuncia un ataque de Ucrania contra el puente de Crimea y corta el tráfico",
+    "entradilla": "Las autoridades de Rusia han denunciado este viernes un nuevo ataque por parte del Ejército de Ucrania contra el puente de Crimea, que conecta la península […]",
+    "url": "https://theobjective.com/internacional/2026-12-18/rusia-ataque-ucrania-puente-crimea-2/",
+    "fecha": "2026-12-18T11:29:13+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "079e015c9689",
+    "fuente": "larazon",
+    "titulo": "Rusia denuncia un nuevo ataque de Ucrania contra el puente de Crimea y corta el tráfico en la infraestructura",
+    "entradilla": "Desde el inicio de la invasión rusa de Ucrania, en febrero de 2022, el puente ha sido objeto de varios ataques",
+    "url": "https://www.larazon.es/internacional/rusia-denuncia-nuevo-ataque-ucrania-puente-crimea-corta-trafico-infraestructura_202612186b24ecece379b114e4dfdca0.html",
+    "fecha": "2026-12-18T09:21:00+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 3,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 11.34
+ },
+ {
+  "id": "ebc6add647",
+  "articulos": [
+   {
+    "id": "0b0b0858a006",
+    "fuente": "elpais",
+    "titulo": "Ayuso aprueba sus últimos presupuestos antes de las elecciones tras ausentarse del debate para firmar ejemplares de su libro",
+    "entradilla": "Las cuentas de la Comunidad de Madrid alcanzan casi los 33.000 millones de euros, con un especial aumento en políticas de natalidad y los conciertos educativos con centros privados, y un 22% menos destinado a vivienda",
+    "url": "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html",
+    "fecha": "2026-12-18T12:01:32+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "62564796a073",
+    "fuente": "lavanguardia",
+    "titulo": "El Gobierno de Ayuso aprueba los últimos presupuestos de la legislatura",
+    "entradilla": "Estas cifras se incrementan en 5.350 millones frente al ejercicio del 2024",
+    "url": "https://www.lavanguardia.com/local/madrid/20261218/11711650/gobierno-ayuso-aprueba-ultimos-presupuestos-legislatura-33-000-millones.html",
+    "fecha": "2026-12-18T07:41:48+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "3e32ab947db3",
+    "fuente": "eldiario",
+    "titulo": "Ayuso aprueba unos presupuestos que refuerzan la educación privada y concertada en pleno conflicto con la pública",
+    "entradilla": "La mayoría del PP saca adelante sus últimas cuentas de la legislatura con una apuesta por las políticas de natalidad y un impulso para la educación concertada, que consigue 1.526 millones de euros de las arcas públicas La mayoría absoluta de Ayuso tumba las enmiendas a la totalidad a sus presupuestos Este viernes, el Gobierno de Isabel Díaz Ayuso saca adelante con el rodillo de la mayoría del PP e",
+    "url": "https://www.eldiario.es/madrid/ayuso-aprueba-presupuestos-refuerzan-educacion-privada-concertada-pleno-conflicto-publica_1_13744974.html",
+    "fecha": "2026-12-18T10:55:39+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "9de814acaa34",
+    "fuente": "elmundo",
+    "titulo": "Ayuso impone su mayoría y aprueba los cuartos Presupuestos de la legislatura, que rozan los 33.000 millones",
+    "entradilla": "Las cuentas crecen un 7,3% respecto al año anterior, con nueve de cada diez euros destinados a políticas sociales y 20.000 millones exclusivamente a Sanidad y Educación. La oposición acusa al PP de usar su \"rodillo\" y no aceptar sus enmiendas Leer",
+    "url": "https://www.elmundo.es/madrid/2026/12/18/6b250eca21efa0422e8b457e.html",
+    "fecha": "2026-12-18T12:11:08+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "957379817146",
+    "fuente": "larazon",
+    "titulo": "Ayuso cierra la legislatura con 5.350 millones más de presupuesto que en 2024",
+    "entradilla": "Sanidad y Educación acaparan ya seis de cada diez euros de las cuentas regionales, que alcanzan los 32.911 millones",
+    "url": "https://www.larazon.es/madrid/ayuso-cierra-legislatura-5350-millones-mas-presupuesto-que-2024_202612186b2518e2182d56027db42501.html",
+    "fecha": "2026-12-18T12:28:34+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "f15e6cd0b6e4",
+    "fuente": "libertaddigital",
+    "titulo": "Ayuso pone el broche a su legislatura de mayoría absoluta con la aprobación de sus cuartos Presupuestos",
+    "entradilla": "La presidenta logra aprobar sus Cuentas mientras España sigue con las suyas prorrogadas desde 2023, toda una anomalía democrática.",
+    "url": "https://www.libertaddigital.com/madrid/2026-12-18/ayuso-pone-el-broche-a-su-legislatura-de-mayoria-absoluta-con-la-aprobacion-de-sus-cuartos-presupuestos-7507356/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-18T12:47:27+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 1,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 10.37
+ },
+ {
+  "id": "64eebd410d",
+  "articulos": [
+   {
+    "id": "c40e61a0a6d6",
+    "fuente": "lavanguardia",
+    "titulo": "Justin Timberlake confiesa que sufrió abusos sexuales a los 3 años en la guardería",
+    "entradilla": "El artista asegura que aún recuerda “de forma borrosa” estos hechos que afectaron profundamente a su familia",
+    "url": "https://www.lavanguardia.com/gente/20261218/11711737/justin-timberlake-confiesa-sufrio-abusos-sexuales-3-anos-guarderia.html",
+    "fecha": "2026-12-18T09:38:35+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "8acdc1d0421f",
+    "fuente": "eldiario",
+    "titulo": "Justin Timberlake revela que sufrió abusos sexuales cuando era un niño de tres años",
+    "entradilla": "El actor y cantante afirma, junto a su familia, que los hechos ocurrieron en \"una guardería en una iglesia bautista\" en Tennessee Ana Kiro: un documental repasa la vida de la diva kitsch del fraguismo que vendió mas de 100.000 casetes El cantante y actor Justin Timberlake ha revelado, en el tercero de los cuatro capítulos de su serie documental que actualmente emite Apple TV, que sufrió abusos sex",
+    "url": "https://www.eldiario.es/cultura/musica/justin-timberlake-revela-sufrio-abusos-sexuales-nino-tres-anos_1_13746148.html",
+    "fecha": "2026-12-18T11:07:02+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "4787d056a378",
+    "fuente": "elcorreo",
+    "titulo": "«Sufrí abusos con 3 años»: la confesión más dura de Justin Timberlake",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/gente-estilo/sufri-abusos-anos-confesion-dura-justin-timberlake-20261218073615-nt.html",
+    "fecha": "2026-12-18T11:11:50+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "d4ca09b57172",
+    "fuente": "heraldo",
+    "titulo": "Justin Timberlake revela que sufrió abusos sexuales cuando era un niño de tres años",
+    "entradilla": "Así lo ha confesado el cantante y actor en el tercero de los cuatro capítulos de su serie documental que actualmente emite Apple TV.",
+    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/justin-timberlake-revela-que-sufrio-abusos-sexuales-cuando-era-un-nino-tres-anos-2078186.html",
+    "fecha": "2026-12-18T08:58:49+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "7a75f4bb8cd1",
+    "fuente": "larazon",
+    "titulo": "Justin Timberlake revela que sufrió abusos sexuales cuando tenía tres años",
+    "entradilla": "Justin Timberlake revela que sufrió abusos sexuales cuando era un niño de tres años",
+    "url": "https://www.larazon.es/cultura/justin-timberlake-revela-que-sufrio-abusos-sexuales-cuando-era-un-nino-de-tres-anos_202612186b24f763ca3ee244ee07149a.html",
+    "fecha": "2026-12-18T10:05:41+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "521418a5de03",
+    "fuente": "libertaddigital",
+    "titulo": "Justin Timberlake cuenta en su documental que sufrió abusos sexuales con tres años",
+    "entradilla": "El cantante relata en el tercer capítulo de su serie documental de Apple TV un episodio de su infancia que marcó a toda su familia.",
+    "url": "https://www.libertaddigital.com/chic/corazon/2026-12-18/justin-timberlake-cuenta-en-su-documental-que-sufrio-abusos-sexuales-con-tres-anos-7507245/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-18T09:42:53+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
    "centro": 2,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 10.33
+ },
+ {
+  "id": "3905d3c563",
+  "articulos": [
+   {
+    "id": "bf7c8dbd8d8c",
+    "fuente": "eldiario",
+    "titulo": "La Cámara Alta alemana abre la puerta a estudiar una posible ilegalización de la ultraderechista AfD",
+    "entradilla": "El Bundesrat ha aprobado una iniciativa de diez estados federados para crear, junto al Gobierno, un grupo de trabajo de expertos que examine las posibilidades de iniciar un procedimiento para ilegalizar al partido ultra AfD da el primer paso en el Parlamento de Sajonia-Anhalt para romper con el sistema de radiotelevisión pública La Cámara Alta del Parlamento alemán o Bundesrat ha aprobado este vie",
+    "url": "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html",
+    "fecha": "2026-12-18T11:47:07+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "8fca171b1d3c",
+    "fuente": "heraldo",
+    "titulo": "Alemania abre la puerta a examinar una posible prohibición del partido ultraderechista AfD",
+    "entradilla": "Es una iniciativa de diez estados federados para crear, junto al Gobierno.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/18/alemania-abre-puerta-examinar-una-posible-prohibicion-partido-ultraderechista-afd-2078294.html",
+    "fecha": "2026-12-18T13:26:59+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "92c5bfbb3005",
+    "fuente": "20minutos",
+    "titulo": "La Cámara Alta alemana abre la puerta a estudiar la ilegalización de Alternativa para Alemania",
+    "entradilla": "El Bundesrat ha aprobado la creación de un grupo de expertos que examinará las posibilidades de iniciar un procedimiento para prohibir la formación ultraderechista.",
+    "url": "https://www.20minutos.es/internacional/camara-alta-alemana-abre-puerta-estudiar-ilegalizacion-alternativa-para-alemania_7075320_0.html",
+    "fecha": "2026-12-18T13:09:55+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "4567a78f0e80",
+    "fuente": "theobjective",
+    "titulo": "La Cámara Alta de Alemania aprueba estudiar la posible ilegalización de AfD",
+    "entradilla": "La Cámara Alta del Parlamento alemán o Bundesrat aprobó este viernes una iniciativa de diez estados federados para crear, junto al Gobierno, un grupo de trabajo […]",
+    "url": "https://theobjective.com/internacional/2026-12-18/camara-alta-alemania-ilegalizacion-afd/",
+    "fecha": "2026-12-18T11:51:21+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "d2075ae8f3e8",
+    "fuente": "larazon",
+    "titulo": "La Cámara Alta alemana abre la puerta a estudiar una posible ilegalización del partido ultraderechista AfD",
+    "entradilla": "El Consejo Federal ha dado luz verde a la resolución para ilegalizar el partido",
+    "url": "https://www.larazon.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-partido-ultraderechista-afd_202612186b251b89187d0d4959bac627.html",
+    "fecha": "2026-12-18T12:39:53+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "617cade93c3e",
+    "fuente": "diariodesevilla",
+    "titulo": "Alemania da un primer paso para la posible prohibición de la ultraderechista AfD",
+    "entradilla": "La Cámara Alta del Parlamento aprueba una iniciativa de diez estados federados para crear un grupo de trabajo de expertos que examine esta posibilidad Alemania estudia prohibir a la AfD tras lograr su primer Gobierno",
+    "url": "https://www.diariodesevilla.es/mundo/alemania-da-primer-paso-posible_0_2008770493.html",
+    "fecha": "2026-12-18T12:49:12+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 3,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 10.27
+ },
+ {
+  "id": "f137f433fc",
+  "articulos": [
+   {
+    "id": "c0bc240f3a5a",
+    "fuente": "elpais",
+    "titulo": "Mark Zuckerberg y su esposa, Priscilla Chan, dan la bienvenida a su cuarto hijo una semana después de anunciar el embarazo",
+    "entradilla": "“Bienvenido, bebé Leo”, ha escrito el fundador y presidente de Meta en su Instagram para anunciar el nacimiento. La pareja, que se casó en 2011, tiene otras tres hijas de 11, 9 y 3 años",
+    "url": "https://elpais.com/gente/2026-12-18/mark-zuckerberg-y-su-esposa-priscilla-chan-dan-la-bienvenida-a-su-cuarto-hijo-una-semana-despues-de-anunciar-el-embarazo.html",
+    "fecha": "2026-12-18T08:17:27+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "e8468e5394ed",
+    "fuente": "lavanguardia",
+    "titulo": "Mark Zuckerberg y Priscilla Chan dan la bienvenida a su cuarto hijo: el clásico nombre elegido y su presentación desde el hospital",
+    "entradilla": "El empresario comparte las primeras fotografías del recién nacido y de su esposa después del parto",
+    "url": "https://www.lavanguardia.com/gente/20261218/11711898/mark-zuckerberg-priscilla-chan-dan-bienvenida-cuarto-hijo-clasico-nombre-elegido-presentacion-hospital.html",
+    "fecha": "2026-12-18T11:26:37+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "874e772d0bad",
+    "fuente": "heraldo",
+    "titulo": "Mark Zuckerberg y Priscilla Chan tienen a su cuarto hijo: \"Bienvenido, pequeño Leo\"",
+    "entradilla": "El fundador de Meta ha publicado en redes las primeras fotografías del bebé, el primer varón de la pareja, una semana después de desvelar el embarazo.",
+    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/mark-zuckerberg-priscilla-chan-tienen-cuarto-hijo-bienvenido-pequeno-leo-2078270.html",
+    "fecha": "2026-12-18T13:09:09+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "1c90135657ff",
+    "fuente": "20minutos",
+    "titulo": "Mark Zuckerberg y Priscilla Chan dan la bienvenida a Leo, su cuarto hijo",
+    "entradilla": "El fundador de Meta ha compartido las primeras imágenes del recién nacido apenas una semana después de anunciar el embarazo de su mujer.",
+    "url": "https://www.20minutos.es/gente/mark-zuckerberg-priscilla-chan-dan-bienvenida-leo-su-cuarto-hijo-primer-varon_7075079_0.html",
+    "fecha": "2026-12-18T05:25:18+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "1a27ccf1abd4",
+    "fuente": "larazon",
+    "titulo": "Mark Zuckerberg y Priscilla Chan presentan a Leo, su cuarto hijo y primer varón",
+    "entradilla": "El fundador de Facebook y su mujer han compartido las primeras imágenes del recién nacido desde el hospital. El pequeño llega a una casa en la que le esperan tres hermanas de once, nueve y tres años",
+    "url": "https://www.larazon.es/gente/famosos/mark-zuckerberg-priscilla-chan-presentan-leo-cuarto-hijo-primer-varon_202612186b24d353a7447d0a78c53710.html",
+    "fecha": "2026-12-18T08:15:13+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 3,
    "derecha": 1
   },
   "vertical": null,
-  "relevancia": 5.83
+  "relevancia": 9.4
  },
  {
-  "id": "30563581f7",
+  "id": "1fd7414561",
   "articulos": [
    {
-    "id": "88d13576226a",
+    "id": "57d17eb168f0",
     "fuente": "elpais",
-    "titulo": "El libro que ninguna gran editorial quería y hoy es uno de los ‘best sellers’ del año: “La industria literaria dice buscar la diversidad y la inclusión. Es mentira”",
-    "entradilla": "Conversamos con Josh Silver, autor de la novela ‘Una más’, que ha sido el gran éxito editorial en el mundo anglosajón. Ha obsesionado a celebridades, ‘influencers’ y artistas, de Alexandra de Hannover a Jonathan Anderson",
-    "url": "https://elpais.com/eps/2026-12-18/el-libro-que-ninguna-gran-editorial-queria-y-hoy-es-uno-de-los-best-sellers-del-ano-la-industria-literaria-dice-defender-la-diversidad-y-la-inclusion-es-mentira.html",
-    "fecha": "2026-12-18T04:30:01+00:00",
+    "titulo": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+    "entradilla": "Se concedieron 41.626 préstamos para vivienda, con un tipo de interés medio del 3,03% y un importe de 177.093 euros",
+    "url": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+    "fecha": "2026-12-18T08:11:59+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "88d13576226a",
+    "id": "57d17eb168f0",
     "fuente": "cincodias",
-    "titulo": "El libro que ninguna gran editorial quería y hoy es uno de los ‘best sellers’ del año: “La industria literaria dice buscar la diversidad y la inclusión. Es mentira”",
-    "entradilla": "Conversamos con Josh Silver, autor de la novela ‘Una más’, que ha sido el gran éxito editorial en el mundo anglosajón. Ha obsesionado a celebridades, ‘influencers’ y artistas, de Alexandra de Hannover a Jonathan Anderson",
-    "url": "https://elpais.com/eps/2026-12-18/el-libro-que-ninguna-gran-editorial-queria-y-hoy-es-uno-de-los-best-sellers-del-ano-la-industria-literaria-dice-defender-la-diversidad-y-la-inclusion-es-mentira.html",
-    "fecha": "2026-12-18T04:30:01+00:00",
+    "titulo": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+    "entradilla": "Se concedieron 41.626 préstamos para vivienda, con un tipo de interés medio del 3,03% y un importe de 177.093 euros",
+    "url": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+    "fecha": "2026-12-18T08:11:59+00:00",
     "medio": "Cinco Días",
     "linea": "centro",
     "nota": 8
+   },
+   {
+    "id": "7fca055b43ec",
+    "fuente": "eldiario",
+    "titulo": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones",
+    "entradilla": "El importe medio es de 177.000 euros, un 4,7% más que el año pasado Casi la mitad de las ejecuciones hipotecarias corresponden a firmas previas a la burbuja El número de hipotecas constituidas sobre viviendas alcanzó en octubre las 41.626 operaciones, lo que supone una caída del 19,6 % respecto a un año antes y que se produce tras reanudarse en agosto y septiembre las subidas que se vieron interru",
+    "url": "https://www.eldiario.es/economia/firma-hipotecas-cae-20-octubre-41-626-operaciones_1_13745829.html",
+    "fecha": "2026-12-18T09:35:45+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "a8988fa804b0",
+    "fuente": "elcorreo",
+    "titulo": "El mercado hipotecario confirma su desaceleración al caer un 24%",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/economia/mercado-hipotecario-confirma-desaceleracion-caer-20261218092929-nt.html",
+    "fecha": "2026-12-18T10:38:05+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
    }
   ],
   "cobertura": {
-   "izquierda": 1,
+   "izquierda": 2,
    "centro": 1,
-   "derecha": 0
+   "derecha": 1
   },
   "vertical": null,
-  "relevancia": 5.1
+  "relevancia": 8.5
  },
  {
-  "id": "2ea91230fa",
+  "id": "37ed23c669",
   "articulos": [
    {
-    "id": "88072e69b408",
+    "id": "fbca338ff547",
     "fuente": "elpais",
-    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
-    "entradilla": "La Comisión Europea apunta a reutilizar la junta de resolución y su fondo para articular estos blindajes paneuropeos",
-    "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
-    "fecha": "2026-12-18T04:30:01+00:00",
+    "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+    "entradilla": "El proyecto en el campo del Valencia CF cuenta también con zonas comerciales y terciarios",
+    "url": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
+    "fecha": "2026-12-18T12:03:03+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "88072e69b408",
+    "id": "fbca338ff547",
     "fuente": "cincodias",
-    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
-    "entradilla": "La Comisión Europea apunta a reutilizar la junta de resolución y su fondo para articular estos blindajes paneuropeos",
-    "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
-    "fecha": "2026-12-18T04:30:01+00:00",
+    "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+    "entradilla": "El proyecto en el campo del Valencia CF cuenta también con zonas comerciales y terciarios",
+    "url": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
+    "fecha": "2026-12-18T12:03:03+00:00",
     "medio": "Cinco Días",
     "linea": "centro",
     "nota": 8
+   },
+   {
+    "id": "a471384bc5c9",
+    "fuente": "elespanol",
+    "titulo": "Acciona firma la compra del solar de Mestalla: pagará 150 millones al Valencia CF y se hará cargo de derribar el estadio",
+    "entradilla": "La operación supondrá el derribo del estadio más antiguo de los que siguen en pie de la primera división española, con 104 años de antigüedad. Más información : La FIFA visita Valencia para evaluar su capacidad de ser sede del Mundial 2030: \"La impresión general es buena\"",
+    "url": "https://www.elespanol.com/valencia/deportes/20261218/acciona-firma-compra-solar-mestalla-pagara-millones-valencia-cf-hara-cargo-derribar-estadio/1003744499805_0.html",
+    "fecha": "2026-12-18T12:40:23+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "866f83bd03b4",
+    "fuente": "lasprovincias",
+    "titulo": "El Valencia hace oficial la venta del solar de Mestalla a Acciona",
+    "entradilla": "",
+    "url": "https://www.lasprovincias.es/valenciacf/valencia-oficial-venta-solar-mestalla-acciona-20261218124111-nt.html",
+    "fecha": "2026-12-18T13:20:27+01:00",
+    "medio": "Las Provincias",
+    "linea": "centro-derecha",
+    "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 1,
    "centro": 1,
-   "derecha": 0
+   "derecha": 2
   },
   "vertical": null,
-  "relevancia": 5.1
+  "relevancia": 8.4
  },
  {
-  "id": "c31e46ea6b",
+  "id": "1dff517cdf",
   "articulos": [
    {
-    "id": "085666985fcf",
-    "fuente": "as",
-    "titulo": "Lalachus habla claro sobre el futuro de ‘La Revuelta’: “No tengo miedo”",
-    "entradilla": "La colaboradora del programa de David Broncano ha reconocido que el equipo de programa trabaja con normalidad pese a la incertidumbre por el futuro.",
-    "url": "https://as.com/tikitakas/television/lalachus-habla-claro-sobre-el-futuro-de-la-revuelta-no-tengo-miedo-f202612-n/",
-    "fecha": "2026-12-17T20:38:05+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
+    "id": "6a55274090cc",
+    "fuente": "elpais",
+    "titulo": "Muere un hombre de 73 años tras ser atropellado por un camión de la basura en Madrid",
+    "entradilla": "La víctima presentaba una parada cardiorrespiratoria y “lesiones irreversibles” cuando el equipo médico de Samur-PC acudió al lugar del incidente, en el distrito de Latina",
+    "url": "https://elpais.com/espana/madrid/2026-12-18/muere-un-hombre-de-73-anos-tras-ser-atropellado-por-un-camion-de-la-basura-en-madrid.html",
+    "fecha": "2026-12-18T10:21:23+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "25d5565c2563",
+    "fuente": "20minutos",
+    "titulo": "Muere un hombre de 73 años atropellado por un camión de la basura en la Latina",
+    "entradilla": "Los hechos han ocurrido a las 8.30 de la mañana de este viernes en un área alejada del paso de peatones.",
+    "url": "https://www.20minutos.es/madrid/muere-un-hombre-73-anos-atropellado-por-un-camion-basura-latina_7075190_0.html",
+    "fecha": "2026-12-18T10:39:53+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
     "nota": 6
    },
    {
-    "id": "9ffbfbacc4ac",
-    "fuente": "mundodeportivo",
-    "titulo": "Lalachus habla claro sobre el futuro de 'La Revuelta' en RTVE con PP y Vox en el gobierno: \"Da miedo\"",
-    "entradilla": "El futuro de algunos programas de RTVE está en el centro de las miradas tras las elecciones generales del pasado 29 de noviembre. La victoria del Partido Popular y la posibilidad de que alcance un acuerdo de gobierno con Vox han abierto interrogantes sobre el rumbo que podría tomar la corporación pública. Una situación que tampoco ha pasado desapercibida para el equipo de ' La Revuelta' .",
-    "url": "https://www.mundodeportivo.com/elotromundo/television/20261217/1004264401/lalachus-habla-claro-sobre-futuro-revuelta-rtve-pp-vox-gobierno-da-miedo-dct.html",
-    "fecha": "2026-12-17T21:04:09+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
+    "id": "9b1f32f994a7",
+    "fuente": "larazon",
+    "titulo": "Muere un hombre de 73 años atropellado por un camión de la basura en Madrid",
+    "entradilla": "En la calle Illescas del distrito madrileño de Latina",
+    "url": "https://www.larazon.es/madrid/muere-hombre-73-anos-atropellado-camion-basura-madrid_202612186b24fdf0e379b114e4dfe7ce.html",
+    "fecha": "2026-12-18T10:33:36+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
     "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 0
-  },
-  "vertical": "deportes",
-  "relevancia": 3.2
- },
- {
-  "id": "732255bba9",
-  "articulos": [
+   },
    {
-    "id": "732255bba9ca",
-    "fuente": "as",
-    "titulo": "El Madrid considera un pecado de juventud el acto de rebeldía de Endrick",
-    "entradilla": "El brasileño asegura tras el partido de Ávila que quiere “salir”, pero la postura del Madrid es definitiva: Mourinho cuenta con él.",
-    "url": "https://as.com/futbol/el-madrid-considera-un-pecado-de-juventud-el-acto-de-rebeldia-de-endrick-f202612-n/",
-    "fecha": "2026-12-17T22:54:20+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
+    "id": "6fda247cb412",
+    "fuente": "libertaddigital",
+    "titulo": "Muere un hombre de 73 años atropellado por un camión de la basura en Madrid",
+    "entradilla": "Cuando los sanitarios del Samur-PC han llegado, el hombre estaba en parada cardiorrespiratoria, de la que han tratado de reanimarle sin éxito.",
+    "url": "https://www.libertaddigital.com/madrid/2026-12-18/muere-un-hombre-de-73-anos-atropellado-por-un-camion-de-la-basura-en-madrid-7507282/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-18T10:56:50+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
    }
   ],
   "cobertura": {
-   "izquierda": 0,
+   "izquierda": 1,
    "centro": 1,
-   "derecha": 0
+   "derecha": 2
   },
-  "vertical": "deportes",
-  "relevancia": 2.2
+  "vertical": null,
+  "relevancia": 8.25
  },
  {
-  "id": "dde0315dfe",
+  "id": "e4b1af811e",
   "articulos": [
    {
-    "id": "dde0315dfee9",
-    "fuente": "as",
-    "titulo": "Ojo a lo que pasó justo antes de que Endrick soltara la bomba de que se quiere ir",
-    "entradilla": "El jugador del Real Madrid atendió a los medios tras su buen partido contra el Ávila y las palabras de Mourinho. Expresó su deseo de esta manera en las entrañas del estadio abulense, pero sorprendió cómo se iba ya y reculó para soltar el anuncio.",
-    "url": "https://as.com/futbol/videos/endrick-quiero-salir-f202612-v/",
-    "fecha": "2026-12-17T22:30:50+00:00",
-    "medio": "AS",
+    "id": "9f3ead1998ae",
+    "fuente": "europapress",
+    "titulo": "Última hora política, en directo: La fragata española 'Santa María' aborda un petrolero de la 'flota fantasma' rusa",
+    "entradilla": "La fragata española 'Santa María', en el marco de la misión naval de la Unión Europea de lucha contra la piratería 'Atalanta', ha abordado en aguas del golfo de Adén un petrolero sospechoso de formar parte de la 'flota fantasma' rusa e incluido en la lista de sanciones de los Veintisiete, constatando que el buque navegaba sin pabellón, es decir, sin nacionalidad.",
+    "url": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-puigdemont-vuelve-parlament-numero-dos-marlaska-declara-ceuta-20261218080139.html",
+    "fecha": "2026-12-18T07:01:39+00:00",
+    "medio": "Europa Press",
     "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "535dc8048cc2",
+    "fuente": "elmundo",
+    "titulo": "La fragata 'Santa María' aborda un nuevo petrolero ruso de la 'flota fantasma' de Putin",
+    "entradilla": "El barco navegaba por el Golfo de Adén hacia a Omá, y estaba dentro de la lista de sancionados de la UE Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/18/6b251d29fc6c83fa2e8b457b.html",
+    "fecha": "2026-12-18T13:31:54+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "df6f0ee30803",
+    "fuente": "larazon",
+    "titulo": "La fragata española 'Santa María' intercepta otro petrolero vinculado a la flota fantasma rusa en el golfo de Adén",
+    "entradilla": "Según ha informado Atalanta en un comunicado, el abordaje se llevó a cabo sin heridos ni daños materiales",
+    "url": "https://www.larazon.es/espana/defensa/fragata-espanola-santa-maria-intercepta-otro-petrolero-vinculado-flota-fantasma-rusa-golfo-aden_202612186b2514e1e379b114e4dff8f8.html",
+    "fecha": "2026-12-18T12:11:29+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
     "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": "deportes",
-  "relevancia": 2.2
- },
- {
-  "id": "f0cb0bbd9e",
-  "articulos": [
+   },
    {
-    "id": "f0cb0bbd9e4b",
-    "fuente": "hola",
-    "titulo": "Shakira’s sons Milan and Sasha make their first solo red carpet debut at ‘Avengers: Doomsday’ premiere",
-    "entradilla": "Shakira's sons Milan and Sasha Piqué attended the 'Avengers: Doomsday' premiere in Miami without their famous mom for a special red carpet appearance.",
-    "url": "https://www.hola.com/us/celebrities/20261218941702/shakira-sons-milan-sasha-avengers-doomsday-premiere/",
-    "fecha": "2026-12-18T06:06:30+00:00",
-    "medio": "¡Hola!",
-    "linea": "sin-linea",
+    "id": "34213e484067",
+    "fuente": "eldebate",
+    "titulo": "Una fragata española efectúa un control de bandera en un buque cisterna vinculado a la flota rusa en la sombra",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/espana/defensa/20261218/fragata-espanola-efectua-control-bandera-buque-cisterna-vinculado-flota-rusa-sombra_493254.html",
+    "fecha": "2026-12-18T13:34:43+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "052a446788dd",
+    "fuente": "libertaddigital",
+    "titulo": "Golpe de la Armada en el Índico: aborda en el golfo de Adén a otro petrolero sin bandera de la flota fantasma rusa",
+    "entradilla": "La inspección confirmó que el buque carecía de nacionalidad y abre la puerta a posibles actuaciones de las autoridades de Omán.",
+    "url": "https://www.libertaddigital.com/defensa/2026-12-18/golpe-de-la-armada-en-el-indico-aborda-en-el-golfo-de-aden-a-otro-petrolero-sin-bandera-de-la-flota-fantasma-rusa-7507335/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-18T12:08:17+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
     "nota": 5
    }
   ],
   "cobertura": {
    "izquierda": 0,
    "centro": 1,
-   "derecha": 0
+   "derecha": 4
   },
-  "vertical": "corazon",
-  "relevancia": 2.0
+  "vertical": null,
+  "relevancia": 7.78
  }
 ]
