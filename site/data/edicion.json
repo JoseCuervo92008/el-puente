@@ -1,2046 +1,6 @@
 {
- "actualizado": "2026-12-18T12:53:26+00:00",
+ "actualizado": "2026-12-18T12:56:56+00:00",
  "noticias": [
-  {
-   "titular": "La Fiscalía Europea pide al Parlamento Europeo levantar la inmunidad de Jorge Buxadé (Vox) para investigarle",
-   "entradilla": "La Fiscalía Europea (EPPO) ha solicitado retirar la inmunidad al jefe de la delegación de Vox en la Eurocámara para investigar presuntas irregularidades en contrataciones de asistentes. Lo anunció este miércoles Roberta Metsola en el pleno de Estrasburgo.",
-   "que_ha_pasado": [
-    "La EPPO investiga presuntas irregularidades relacionadas con fraude en contratación pública y malversación de fondos, según su confirmación recogida por elDiario.es.",
-    "La mayoría de medios hablan de dos contrataciones de asistentes; fuentes de Vox citadas por La Razón hablan de tres personas a media jornada.",
-    "La comisión de asuntos jurídicos del Parlamento Europeo examinará la petición antes de que vote el pleno.",
-    "La Fiscalía pide también levantar la inmunidad a tres eurodiputados de Alternativa para Alemania (AfD).",
-    "Vox defiende que los contratos son legales y atribuye la solicitud a una persecución del Gobierno de Sánchez."
-   ],
-   "por_que_importa": "Si la Eurocámara accede, Buxadé podrá ser investigado como cualquier ciudadano. Es una prueba de cómo se controla el uso de fondos europeos por parte de los eurodiputados.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "jorge buxadé",
-    "vox",
-    "fiscalía europea",
-    "parlamento europeo",
-    "inmunidad parlamentaria"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta al líder de un partido nacional en Europa y al control de fondos públicos europeos, aunque aún es una petición, no una imputación.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Los cargos públicos deben responder ante la justicia como cualquier ciudadano, y la inmunidad no puede servir de escudo frente a una investigación por uso de fondos públicos. Que lo pida un órgano europeo independiente refuerza la seriedad del caso.",
-    "centro": "Levantar la inmunidad no es una condena: solo permite investigar. Lo relevante será qué contratos se examinan y si hay indicios sólidos; la presunción de inocencia debe respetarse igual que la exigencia de transparencia.",
-    "derecha": "Una petición de investigación no prueba nada y Vox sostiene que los contratos son legales. Conviene vigilar que estos procedimientos se apliquen con el mismo rigor a eurodiputados de todos los grupos y no se usen políticamente."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Defendería que se respete la presunción de inocencia y que el Parlamento Europeo siga su procedimiento habitual sin prejuzgar."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Apoyaría que se levante la inmunidad para que la investigación avance y exigiría explicaciones a Vox."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Sostendría que las contrataciones son legales y que la petición responde a una persecución política."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Pediría que se levante la inmunidad y reclamaría transparencia en el uso de fondos europeos."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Exigiría que se investigue y lo enmarcaría en la crítica al uso de recursos públicos por parte de la extrema derecha."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: confirmación de la Fiscalía Europea sobre los motivos de la solicitud",
-     "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Confidencial: anuncio de Metsola y paso a la comisión jurídica",
-     "url": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: versión de Vox sobre las contrataciones",
-     "url": "https://www.larazon.es/espana/fiscalia-europea-pide-levantar-inmunidad-jorge-buxade_202612166b225a7c5f2d1a5f71421da7.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Investigación de la Fiscalía Europea a Jorge Buxadé (Vox) por contrataciones de asistentes",
-    "motivo": "Seguir si la Eurocámara levanta la inmunidad y cómo evoluciona la investigación por presunto fraude y malversación."
-   },
-   "busqueda_imagen": "Parlamento Europeo Estrasburgo hemiciclo",
-   "aviso": "Los medios difieren en el número de contrataciones investigadas (dos según la mayoría, tres según fuentes de Vox).",
-   "id": "2c4d4d64f5",
-   "fecha": "2026-12-16T12:56:50+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
-     "url": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé",
-     "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía Europea contra el Fraude pide levantar la inmunidad de Buxadé",
-     "url": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé",
-     "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
-     "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía Europea contra el Fraude pide retirar la inmunidad a Jorge Buxadé por irregularidades en dos contrataciones",
-     "url": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/"
-    },
-    {
-     "fuente": "newtral",
-     "nombre": "Newtral",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Por qué la Fiscalía Europea ha pedido retirar la inmunidad a Buxadé (Vox) y qué implica",
-     "url": "https://www.newtral.es/inmunidad-buxade-parlamento-europeo/20261216/"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
-     "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
-     "url": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Europea contra el Fraude pide retirar la inmunidad al eurodiputado de Vox Jorge Buxadé",
-     "url": "https://www.elcorreo.com/politica/fiscalia-europea-fraude-pide-levantar-inmunidad-eurodiputado-20261216102705-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía Europea pide levantar la inmunidad a Jorge Buxadé de Vox para investigarlo",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/fiscalia-europea-pide-levantar-inmunidad-buxade-investigacion-2077617.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía pide levantar la inmunidad de Buxadé para investigar sus presuntos contratos irregulares",
-     "url": "https://www.20minutos.es/internacional/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-para-ser-investigado_7074079_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé",
-     "url": "https://www.larazon.es/espana/fiscalia-europea-pide-levantar-inmunidad-jorge-buxade_202612166b225a7c5f2d1a5f71421da7.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Europea pide al Parlamento que suspenda la inmunidad de Buxadé para investigar unos contratos de asistentes",
-     "url": "https://www.eldebate.com/espana/20261216/fiscalia-europea-pide-parlamento-suspenda-inmunidad-buxade-abrir-investigacion_492203.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
-     "url": "https://www.diariodesevilla.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-vox_0_2008751894.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Europea contra el Fraude pide retirar la inmunidad al eurodiputado de Vox Jorge Buxadé",
-     "url": "https://www.lasprovincias.es/politica/fiscalia-europea-fraude-pide-levantar-inmunidad-eurodiputado-20261216102705-ntrc.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Europea pide retirar la inmunidad a Buxadé por una investigación sobre dos contratos de Vox",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-16/la-fiscalia-europea-pide-retirar-la-inmunidad-a-buxade-por-una-investigacion-sobre-dos-contratos-de-vox-7506180/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Fiscalía antifraude de la UE pide retirar la inmunidad de Jorge Buxadé para investigarlo",
-     "url": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía Antifraude Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
-     "url": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 3,
-    "centro": 8,
-    "derecha": 8
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La compraventa de viviendas cae un 22,4 % en octubre, su mayor descenso desde septiembre de 2023",
-   "entradilla": "En octubre se firmaron 52.172 compraventas de viviendas, un 22,4 % menos que un año antes, según los datos del INE publicados este miércoles.",
-   "que_ha_pasado": [
-    "Es la mayor caída interanual desde septiembre de 2023.",
-    "Entre enero y octubre las operaciones acumulan un descenso del 5,7 % respecto al mismo periodo de 2025, un año de récord.",
-    "Es el segundo mes consecutivo de caída, según El Correo.",
-    "Los medios apuntan como causas los precios altos, la escasa oferta, la subida de tipos, la falta de solvencia de los compradores y la incertidumbre electoral."
-   ],
-   "por_que_importa": "Afecta a quien quiere comprar o vender casa y a un sector clave para el empleo. Un mercado con menos operaciones pero precios altos indica que el acceso a la vivienda sigue siendo difícil.",
-   "categoria": "economia",
-   "etiquetas": [
-    "vivienda",
-    "ine",
-    "compraventa",
-    "mercado inmobiliario"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "La vivienda afecta a un colectivo amplio y el dato marca un cambio de tendencia en todo el país.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La caída muestra que los precios han expulsado a buena parte de los compradores. Hace falta más vivienda pública y en alquiler asequible, no esperar a que el mercado se corrija solo.",
-    "centro": "Un mes no hace tendencia, pero el acumulado anual ya es negativo. Habrá que ver si la causa principal es la falta de oferta, el crédito más caro o la pausa electoral, porque cada una pide una respuesta distinta.",
-    "derecha": "Sin oferta suficiente los precios no bajan y las compraventas se frenan. La solución pasa por liberar suelo, agilizar licencias y dar seguridad jurídica a propietarios y promotores."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Lo atribuiría a la falta de oferta y defendería construir más vivienda, liberar suelo y bajar impuestos a la primera vivienda."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Lo vincularía a los precios altos y defendería ampliar el parque público y regular los alquileres."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Culparía a la falta de suelo y a la inseguridad jurídica, y pediría bajar impuestos a la compra."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Lo usaría para defender la intervención del mercado y limitar la compra especulativa."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Pediría limitar precios y frenar la compra de viviendas por fondos de inversión."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "datos",
-     "descripcion": "INE, estadística de Transmisiones de Derechos de la Propiedad, octubre de 2026",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: resumen de los datos del INE",
-     "url": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: datos del INE y factores del mercado",
-     "url": "https://www.abc.es/economia/compraventa-viviendas-hunde-224-octubre-mayor-caida-20261216101228-nt.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "edificio viviendas España",
-   "aviso": null,
-   "id": "ca4534d72c",
-   "fecha": "2026-12-16T12:56:50+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
-     "url": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La compraventa de viviendas se hunde un 22,4% en octubre",
-     "url": "https://www.lavanguardia.com/economia/20261216/11709786/compraventa-viviendas-hunde-22-4-octubre.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años",
-     "url": "https://www.eldiario.es/economia/compra-viviendas-hunde-22-4-octubre-mayor-caida-tres-anos_1_13739973.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La compraventa de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años",
-     "url": "https://www.abc.es/economia/compraventa-viviendas-hunde-224-octubre-mayor-caida-20261216101228-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La compra de vivienda se desploma un 22,4%, su mayor caída en tres años",
-     "url": "https://www.elcorreo.com/economia/vivienda/compra-vivienda-desploma-segundo-mes-consecutivo-retrocede-20261216095108-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La compraventa de viviendas cae un 22,4%, su mayor descenso en 3 años",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/16/compraventa-viviendas-cae-octubre-mayor-caida-tres-anos-2077614.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La compra de vivienda en Madrid cae un 9% en el tercer trimestre y marca su mínimo en tres años",
-     "url": "https://www.larazon.es/madrid/compra-vivienda-madrid-cae-9-tercer-trimestre-marca-minimo-tres-anos_202612166b2253eb144bf17854db5069.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La compraventa de viviendas se desploma un 22,4 % en octubre, su mayor caída en tres años",
-     "url": "https://www.eldebate.com/economia/20261216/compraventa-viviendas-desploma-224-octubre-mayor-caida-tres-anos_492191.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La compra de vivienda se desploma un 22,4%, su mayor caída en tres años",
-     "url": "https://www.lasprovincias.es/economia/vivienda/compra-vivienda-desploma-segundo-mes-consecutivo-retrocede-20261216095108-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 2,
-    "derecha": 5
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Edificio_de_viviendas_01040130202_001.jpg/1280px-Edificio_de_viviendas_01040130202_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Ismael Olea",
-    "licencia": "CC BY 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Edificio_de_viviendas_01040130202_001.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Las víctimas del brote de listeriosis de Magrudis pactan 5 millones en indemnizaciones y evitan el juicio",
-   "entradilla": "Los 259 afectados por la carne mechada contaminada de Magrudis en 2019 alcanzaron este miércoles un acuerdo de 5 millones de euros ante la Audiencia Provincial de Sevilla.",
-   "que_ha_pasado": [
-    "El brote de 2019, el mayor de listeriosis registrado en España, causó cuatro muertes.",
-    "2,5 millones serán para los dos gemelos nacidos con graves secuelas tras intoxicarse su madre en el embarazo; los otros 2,5 millones se repartirán entre 257 perjudicados.",
-    "El pacto, en la Sección Séptima de la Audiencia Provincial, evita un juicio previsto de más de 40 sesiones.",
-    "Los afectados habían culpado antes al Ayuntamiento de Sevilla de dificultar un acuerdo, según elDiario.es."
-   ],
-   "por_que_importa": "Cierra siete años de espera para las víctimas y sus familias. El caso es una referencia sobre la responsabilidad de empresas y controles sanitarios en la seguridad alimentaria.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "magrudis",
-    "listeriosis",
-    "sevilla",
-    "seguridad alimentaria",
-    "indemnizaciones"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta directamente a 259 personas y sus familias en Andalucía; tiene valor de precedente.",
-   "ambito": "autonomico",
-   "visiones": {
-    "izquierda": "Las víctimas han tenido que esperar siete años para cobrar. Los controles públicos de seguridad alimentaria deben reforzarse para que algo así no vuelva a pasar.",
-    "centro": "El acuerdo da certidumbre a las víctimas y ahorra un juicio largo, aunque deja sin una sentencia que fije responsabilidades. Queda pendiente revisar qué falló en los controles.",
-    "derecha": "Un acuerdo rápido protege a las víctimas mejor que un macrojuicio. La responsabilidad principal es de la empresa, y las administraciones deben responder solo por lo que les corresponde."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: acuerdo en la Audiencia Provincial de Sevilla",
-     "url": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: reparto de las indemnizaciones",
-     "url": "https://elpais.com/sociedad/2026-12-16/las-victimas-del-mayor-brote-de-listeriosis-de-europa-cierran-un-acuerdo-de-cinco-millones-en-indemnizaciones.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Audiencia Provincial Sevilla",
-   "aviso": null,
-   "id": "aece137e9e",
-   "fecha": "2026-12-16T12:56:51+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Las víctimas del brote de la carne mechada de Magrudis cierran un acuerdo de 5 millones en indemnizaciones",
-     "url": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Las víctimas del brote de listeriosis de la cárnica Magrudis en Sevilla, el mayor de Europa, pactan indemnizaciones por cinco millones",
-     "url": "https://elpais.com/sociedad/2026-12-16/las-victimas-del-mayor-brote-de-listeriosis-de-europa-cierran-un-acuerdo-de-cinco-millones-en-indemnizaciones.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Cinco millones para las víctimas del brote de listeriosis de Magrudis que dejó cuatro muertos",
-     "url": "https://www.lavanguardia.com/local/andalucia/20261216/11709974/cinco-millones-victimas-brote-listeriosis-magrudis-dejo-cuatro-muertos.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El mayor brote de listeriosis de España se cierra con cinco millones en indemnizaciones a 259 víctimas en Sevilla",
-     "url": "https://www.eldiario.es/sevilla/mayor-brote-listeriosis-espana-cierra-cinco-millones-indemnizaciones-259-victimas-sevilla_1_13740108.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las víctimas del brote de listeriosis de 2019 cierran un acuerdo de 5 millones en indemnizaciones",
-     "url": "https://www.elconfidencial.com/espana/2026-12-16/indemnizaciones-brote-listeriosis-magrudis-1tps_4485514/"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Las víctimas de la intoxicación por la carne mechada de Magrudis recibirán indemnizaciones por valor de 5 millones de euros",
-     "url": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las víctimas de listeriosis por la carne mechada de Magrudis cierran un acuerdo de cinco millones en indemnizaciones",
-     "url": "https://www.20minutos.es/andalucia/sevilla/las-victimas-listeriosis-por-carne-mechada-magrudis-cierran-un-acuerdo-cinco-millones-indemnizaciones_7074156_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Las víctimas del brote de Magrudis cierran un acuerdo de 5 millones en indemnizaciones",
-     "url": "https://www.larazon.es/andalucia/sevilla/victimas-brote-magrudis-cierran-acuerdo-5-millones-indemnizaciones_202612166b22626b5ea92e27763ecc54.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Largas colas en el Palau de la Generalitat para despedir a Pasqual Maragall",
-   "entradilla": "La capilla ardiente del expresidente de la Generalitat y exalcalde de Barcelona abrió este miércoles a las 9.12 en el Saló Sant Jordi y estará abierta hasta las 21.00.",
-   "que_ha_pasado": [
-    "Maragall murió el domingo a los 85 años; fue el 127.º presidente de la Generalitat.",
-    "Cientos de personas esperaban antes de las 9.00 para entrar por la plaza Sant Jaume.",
-    "El martes el féretro fue recibido con honores en el Parlament, presidido por Josep Rull.",
-    "Se espera la asistencia de representantes institucionales y personalidades de la sociedad catalana."
-   ],
-   "por_que_importa": "Es la despedida institucional a una de las figuras políticas más relevantes de Cataluña en la democracia.",
-   "categoria": "politica",
-   "etiquetas": [
-    "pasqual maragall",
-    "generalitat",
-    "barcelona",
-    "cataluña"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Acto institucional y simbólico sin efectos prácticos más allá de Cataluña.",
-   "ambito": "autonomico",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: apertura de la capilla ardiente",
-     "url": "https://www.europapress.es/catalunya/noticia-abre-capilla-ardiente-pasqual-maragall-palau-generalitat-20261216091939.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palau de la Generalitat",
-   "aviso": null,
-   "id": "4401a55dfa",
-   "fecha": "2026-12-16T12:56:51+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Abre la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat",
-     "url": "https://www.europapress.es/catalunya/noticia-abre-capilla-ardiente-pasqual-maragall-palau-generalitat-20261216091939.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
-     "url": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "En las colas de la capilla ardiente de Maragall: “La mañana de la despedida”",
-     "url": "https://www.lavanguardia.com/politica/20261216/11709824/manana-despedida.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Cientos de catalanes acuden a la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat",
-     "url": "https://www.abc.es/espana/cataluna/cientos-catalanes-acuden-capilla-ardiente-pasqual-maragall-20261216100616-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en su capilla ardiente",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/cola-capilla-ardiente-pasqual-maragall-barcelona-2077612.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Colas de ciudadanos para darle el último adiós: abre la capilla ardiente de Maragall en la Generalitat",
-     "url": "https://www.larazon.es/cataluna/colas-ciudadanos-darle-ultimo-adios-abre-capilla-ardiente-maragall-generalitat_202612166b224c4f5ea92e27763ebbee.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Colas kilométricas para dar su adiós a Pasqual Maragall: cientos de personas esperan para entrar a la capilla ardiente",
-     "url": "https://www.mundodeportivo.com/actualidad/20261216/1004263765/colas-kilometricas-dar-ultimo-adios-pasqual-maragall-cientos-personas-esperan-entrar-capilla-ardiente-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sánchez llega a la capilla ardiente de Maragall",
-     "url": "https://www.diariodesevilla.es/espana/video-sanchez-llega-capilla-ardiente-maragall_8_2008755628.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 5,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg/1280px-Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Reda Kerbush",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Portal_of_Palau_de_la_Generalitat_at_Carrer_del_Bisbe.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Rajoy dice que respeta la sentencia del caso Kitchen y recuerda que aún puede recurrirse",
-   "entradilla": "El expresidente Mariano Rajoy afirmó este miércoles que respeta «las decisiones de los tribunales», le parezcan «bien o mal», un día después de la sentencia de la operación Kitchen que condena al exministro Jorge Fernández Díaz.",
-   "que_ha_pasado": [
-    "Rajoy subrayó que «el procedimiento penal no ha terminado» y que las «responsabilidades políticas» se «sustanciaron hace unos cuantos años».",
-    "No respondió a si mantiene que desconocía la operación, según elDiario.es.",
-    "El PP sostiene que en diez años de instrucción y 486 páginas de sentencia no hay indicios contra Rajoy.",
-    "El PSOE exige a Alberto Núñez Feijóo que pida perdón por la sentencia.",
-    "Rajoy habló en un acto en Ceuta junto a su presidente, Juan Vivas."
-   ],
-   "por_que_importa": "La sentencia afecta a la cúpula de Interior de un Gobierno y al uso de recursos policiales con fines partidistas, algo clave para la confianza en las instituciones.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "caso kitchen",
-    "mariano rajoy",
-    "jorge fernández díaz",
-    "pp",
-    "ministerio del interior"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a la credibilidad del Ministerio del Interior y del partido que ganó las últimas elecciones.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La sentencia confirma que la cúpula de Interior usó medios del Estado para proteger al partido en el Gobierno. Rajoy y el PP deberían asumir responsabilidades políticas y pedir perdón.",
-    "centro": "Hay una condena en primera instancia contra un exministro y ninguna contra Rajoy. Es razonable exigir explicaciones políticas y, a la vez, esperar a los recursos antes de dar el caso por cerrado.",
-    "derecha": "Tras diez años de instrucción la sentencia no implica a Rajoy, lo que desmiente años de acusaciones. Quien haya cometido delitos debe pagar, pero no se puede extender la culpa a todo un partido."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Respetaría la sentencia, destacaría que no implica a Rajoy y recordaría que cabe recurso."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Exigiría a Feijóo que pida perdón y asuma responsabilidades políticas por la operación."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Criticaría el uso partidista de Interior y lo usaría para cuestionar a PP y PSOE por igual."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Lo presentaría como prueba de la 'policía patriótica' y pediría reformas en el control de Interior."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Reclamaría responsabilidades a la cúpula del PP de entonces y la depuración de las cloacas del Estado."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: declaraciones de Rajoy tras la condena a Fernández Díaz",
-     "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: posición del PP sobre la sentencia",
-     "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: declaraciones de Rajoy y preguntas sin responder",
-     "url": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Caso Kitchen: operación parapolicial de la cúpula de Interior",
-    "motivo": "Hay sentencia condenatoria contra el exministro Fernández Díaz y caben recursos; conviene seguir su evolución."
-   },
-   "busqueda_imagen": "Audiencia Nacional Madrid",
-   "aviso": "El material recibido no detalla las penas de la sentencia ni la lista completa de condenados.",
-   "id": "0bd981c6de",
-   "fecha": "2026-12-16T12:56:52+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Última hora de la actualidad política, en directo | Rajoy: “Respeto las decisiones de los tribunales, me parezcan bien o me parezcan mal”",
-     "url": "https://elpais.com/espana/2026-12-16/ultima-hora-de-la-actualidad-politica-en-directo.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rajoy, sobre la Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-     "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Rajoy afirma que \"respeta\" la sentencia contra la operación Kitchen le parezca \"bien o mal\"",
-     "url": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Rajoy, tras la condena a Fernández Díaz: «Respeto las decisiones judiciales, me parezcan bien o mal»",
-     "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rajoy, sobre la sentencia del 'caso Kitchen': «Respeto las decisiones de los tribunales, me parezcan bien o mal»",
-     "url": "https://www.elcorreo.com/politica/rajoy-sobre-sentencia-kitchen-respeto-decisiones-tribunales-20261216130359-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rajoy respeta el fallo de la Kitchen más allá de que lo vea \"bien o mal\" y dice que el proceso no ha terminado",
-     "url": "https://www.20minutos.es/nacional/rajoy-respeta-sentencia-caso-kitchen-mas-alla-que-le-parezca-bien-mal-dice-que-procedimiento-no-ha-terminado_7074194_0.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rajoy \"respeta\" la sentencia de Kitchen le parezca \"bien o mal\"",
-     "url": "https://www.diariodesevilla.es/espana/rajoy-respeta-sentencia-kitchen-le_0_2008752988.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 3,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "FDV",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Inditex supera a LVMH en valor bursátil por primera vez desde abril de 2017",
-   "entradilla": "El grupo dueño de Zara superó este miércoles en capitalización a LVMH, propietario de Louis Vuitton, y se convierte en la empresa de moda más valiosa en Bolsa.",
-   "que_ha_pasado": [
-    "Inditex supera los 180.000 millones de euros de capitalización frente a unos 179.000 millones de LVMH, según La Razón.",
-    "No ocurría desde abril de 2017.",
-    "En 2026 las acciones de LVMH caen más de un 40 % y las de Inditex suben un 3 %, según El Mundo.",
-    "Unos medios lo presentan como liderazgo europeo y otros como mundial."
-   ],
-   "por_que_importa": "Refleja la fortaleza de una de las mayores empresas españolas, con miles de empleos y proveedores, frente a la caída del sector del lujo.",
-   "categoria": "economia",
-   "etiquetas": [
-    "inditex",
-    "lvmh",
-    "bolsa",
-    "moda"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Dato bursátil relevante para inversores y la imagen empresarial, sin efectos directos en la mayoría de ciudadanos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: comparación de capitalización y evolución en Bolsa",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b227d5ffdddff30428b45cd.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: cifras de capitalización",
-     "url": "https://www.larazon.es/economia/inditex-destrona-a-lvmh-en-bolsa-y-se-convierte-en-el-grupo-de-moda-mas-valioso-del-mundo_202612166b227f1c13cce313d612acda.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Inditex sede Arteixo",
-   "aviso": "El adelanto se debe sobre todo a la caída de LVMH; la capitalización varía cada día y la posición puede cambiar.",
-   "id": "64ddb37d66",
-   "fecha": "2026-12-16T12:56:52+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
-     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/inditex-destrona-a-lvmh-y-recupera-el-liderazgo-de-la-moda-europea-en-bolsa.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
-     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/inditex-destrona-a-lvmh-y-recupera-el-liderazgo-de-la-moda-europea-en-bolsa.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Inditex destrona a LVMH, el dueño de Louis Vuitton, y se convierte en la empresa de moda más valiosa de Europa",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b227d5ffdddff30428b45cd.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Inditex supera a LVMH en Bolsa y se convierte en el líder mundial de la moda",
-     "url": "https://theobjective.com/economia/2026-12-16/inditex-lvmh-bolsa-lider-mundial/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Inditex destrona a LVMH en bolsa y se convierte en el grupo de moda más valioso del mundo",
-     "url": "https://www.larazon.es/economia/inditex-destrona-a-lvmh-en-bolsa-y-se-convierte-en-el-grupo-de-moda-mas-valioso-del-mundo_202612166b227f1c13cce313d612acda.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Inditex supera en Bolsa al gigante del lujo Louis Vuitton y se convierte en el líder mundial de la moda",
-     "url": "https://www.eldebate.com/economia/20261216/inditex-supera-bolsa-gigante-lujo-louis-vuitton-convierte-lider-mundial-moda_492355.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Inditex destrona a LVMH en bolsa tras casi una década",
-     "url": "https://www.lavanguardia.com/economia/20261216/11710126/inditex-destrona-lvmh-bolsa-decada.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Louzán niega conflicto de intereses por Novanet y anuncia que la RFEF publicará más retribuciones",
-   "entradilla": "El presidente de la Federación Española de Fútbol, Rafael Louzán, defendió este miércoles ante la Junta Directiva y la Asamblea General la legalidad de su gestión en Novanet.",
-   "que_ha_pasado": [
-    "Louzán negó cualquier conflicto de intereses y dijo que «se busca debilitar a la Federación».",
-    "El órgano de cumplimiento normativo de la RFEF considera justificada la remuneración de 140.432 euros anuales que percibía su presidente.",
-    "El informe recomienda publicar los pagos a dirigentes de sociedades participadas, y Louzán anunció que se hará.",
-    "Según AS, hizo también una mención a su antecesor, Luis Rubiales."
-   ],
-   "por_que_importa": "La Federación gestiona dinero público y privado del fútbol español; más transparencia en las retribuciones permite controlar mejor a sus dirigentes.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "rfef",
-    "rafael louzán",
-    "novanet",
-    "transparencia"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Afecta a la gobernanza de una federación deportiva, con interés público limitado.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: conclusiones del informe de cumplimiento normativo",
-     "url": "https://elpais.com/deportes/futbol/2026-12-16/el-informe-de-compliance-encargado-por-louzan-para-la-asamblea-recomienda-mas-transparencia-a-la-federacion-espanola-de-futbol.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo: intervención de Louzán ante la Asamblea",
-     "url": "https://www.elcorreo.com/deportes/futbol/louzan-defiende-ante-asamblea-busca-debilitar-federacion-20261216133116-ntrc.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Ciudad del Fútbol Las Rozas",
-   "aviso": "El informe lo encargó el propio presidente de la Federación.",
-   "id": "39aaaeabb4",
-   "fecha": "2026-12-16T12:56:53+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El informe de compliance encargado por Louzán para la Asamblea recomienda más transparencia a la Federación Española de Fútbol",
-     "url": "https://elpais.com/deportes/futbol/2026-12-16/el-informe-de-compliance-encargado-por-louzan-para-la-asamblea-recomienda-mas-transparencia-a-la-federacion-espanola-de-futbol.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Louzán se defiende ante la Asamblea: «Se busca debilitar a la Federación»",
-     "url": "https://www.elcorreo.com/deportes/futbol/louzan-defiende-ante-asamblea-busca-debilitar-federacion-20261216133116-ntrc.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Louzán defiende su gestión en Novanet y niega «conflicto de intereses» con la RFEF",
-     "url": "https://theobjective.com/deportes/futbol/2026-12-16/louzan-novanet-rfef/"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Louzán defiende su gestión, anuncia más transparencia y mención a Rubiales",
-     "url": "https://as.com/futbol/louzan-a-la-asamblea-defiende-su-gestion-anuncia-mas-transparencia-y-mencion-velada-a-rubiales-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Rafael Louzán se defiende: \"No hay conflicto de intereses\"",
-     "url": "https://www.mundodeportivo.com/futbol/20261216/1004263800/rafael-louzan-defiende-no-hay-conflicto-intereses.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Louzán se defiende ante la Asamblea: «Se busca debilitar a la Federación»",
-     "url": "https://www.lasprovincias.es/deportes/futbol/louzan-defiende-ante-asamblea-busca-debilitar-federacion-20261216133116-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 3
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ciudad_del_F%C3%BAtbol.jpg/1280px-Ciudad_del_F%C3%BAtbol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Roberto",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Ciudad_del_F%C3%BAtbol.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno español",
-   "entradilla": "Los Estados miembros acordaron este miércoles prorrogar tres semanas las sanciones a la presidenta interina de Venezuela y a otros 68 dirigentes chavistas.",
-   "que_ha_pasado": [
-    "La prórroga dura hasta el 31 de enero.",
-    "El objetivo es que el futuro Gobierno de España fije su posición sobre las medidas.",
-    "El debate sobre un posible levantamiento de las sanciones se celebrará el 25 de enero, según 20minutos.",
-    "El traspaso de poderes en España aún no se ha completado tras las elecciones del 29 de noviembre."
-   ],
-   "por_que_importa": "España tiene un peso especial en la política de la UE hacia Venezuela, donde viven muchos españoles, y su nuevo Gobierno marcará la posición europea.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "venezuela",
-    "delcy rodríguez",
-    "sanciones",
-    "unión europea"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a la política exterior y a los españoles vinculados con Venezuela; efecto práctico limitado a corto plazo.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Las sanciones apenas han cambiado al régimen y perjudican a la población; la UE debería apostar por la vía diplomática y una salida negociada.",
-    "centro": "Prorrogar unas semanas es prudente para que el nuevo Gobierno decida con criterio propio. Lo importante es fijar condiciones claras y verificables para mantener o retirar las sanciones.",
-    "derecha": "Levantar sanciones a dirigentes chavistas sin avances democráticos sería premiar al régimen. La UE debe mantener la presión hasta que haya elecciones libres y liberación de presos políticos."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Rechazaría levantar las sanciones sin garantías democráticas en Venezuela."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Defendería el diálogo y una revisión condicionada a avances en derechos y elecciones."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Exigiría mantener y endurecer las sanciones contra los dirigentes chavistas."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Abogaría por priorizar la negociación y revisar sanciones que afecten a la población."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Apoyaría levantar las sanciones por considerarlas una injerencia que perjudica a los venezolanos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: acuerdo de prórroga de las sanciones",
-     "url": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: fecha del debate sobre el levantamiento",
-     "url": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html"
-    }
-   ],
-   "registro": [
-    {
-     "id": "hito-elecciones-29n-2026",
-     "actualizacion": "La UE aplaza su decisión sobre Venezuela hasta que se forme el Gobierno salido de las elecciones."
-    }
-   ],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Consejo de la Unión Europea Bruselas",
-   "aviso": null,
-   "id": "22d9a1e1e5",
-   "fecha": "2026-12-16T12:56:53+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
-     "url": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La UE prorroga las sanciones a los dirigentes venezolanos hasta el 31 de enero",
-     "url": "https://www.lavanguardia.com/politica/20261216/11710021/ue-prorroga-sanciones-dirigentes-venezolanos-31-enero.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
-     "url": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno de España",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/16/ue-prorroga-sanciones-delcy-rodriguez-31-enero-2077682.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
-     "url": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez",
-     "url": "https://theobjective.com/internacional/2026-12-16/ue-prorrogar-sanciones-delcy-rodriguez/"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Bruselas mantendrá hasta el 31 de enero, con Feijóo presidente, las sanciones al régimen de Delcy Rodríguez",
-     "url": "https://www.eldebate.com/internacional/20261216/bruselas-mantendra-hasta-31-enero-feijoo-presidente-sanciones-regimen-delcy-rodriguez_492344.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez a la espera de que gobierne Feijóo",
-     "url": "https://www.eldiario.es/internacional/ue-prorroga-31-enero-sanciones-delcy-rodriguez-pidio-feijoo_1_13740961.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez a la espera del nuevo Gobierno de Feijóo",
-     "url": "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La UE prorroga las sanciones a Venezuela hasta el 31 de enero a la espera del nuevo Gobierno",
-     "url": "https://www.larazon.es/internacional/prorroga-sanciones-venezuela-31-enero-espera-nuevo-gobierno_202612166b22976c13cce313d612c0e0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 5
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bruselas%2C_barrio_europeo_2.jpg/1280px-Bruselas%2C_barrio_europeo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "LBM1948",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Bruselas,_barrio_europeo_2.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "EE. UU. autoriza el primer análisis de sangre para detectar varios tipos de cáncer",
-   "entradilla": "La agencia del medicamento de Estados Unidos ha autorizado comercializar Galleri, una prueba que busca en el ADN de la sangre señales de distintos tumores.",
-   "que_ha_pasado": [
-    "La prueba está destinada a adultos mayores de 50 años sin sospecha de cáncer.",
-    "Analiza el ADN presente en la sangre para detectar señales asociadas a varios tumores.",
-    "Podría ayudar a identificar cánceres para los que hoy no hay pruebas de cribado recomendadas.",
-    "Es la primera autorización de este tipo en Estados Unidos."
-   ],
-   "por_que_importa": "Abre la puerta a cribados más amplios con una sola muestra de sangre. En España no tiene efecto inmediato hasta que lo evalúen las agencias europeas.",
-   "categoria": "salud",
-   "etiquetas": [
-    "cáncer",
-    "galleri",
-    "fda",
-    "diagnóstico"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Avance médico con potencial amplio, pero sin aplicación inmediata en España.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: autorización de la prueba",
-     "url": "https://elpais.com/sociedad/2026-12-16/ee-uu-aprueba-el-primer-test-de-sangre-para-la-deteccion-de-distintos-tipos-de-cancer.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo: funcionamiento del test",
-     "url": "https://www.elcorreo.com/sociedad/estados-unidos-autoriza-primer-test-sangre-deteccion-20261216114112-ntrc.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "análisis de sangre laboratorio",
-   "aviso": "El material recibido no incluye datos de fiabilidad de la prueba (falsos positivos y negativos).",
-   "id": "da8189056e",
-   "fecha": "2026-12-16T12:56:54+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "EE UU aprueba el primer test de sangre para la detección de distintos tipos de cáncer",
-     "url": "https://elpais.com/sociedad/2026-12-16/ee-uu-aprueba-el-primer-test-de-sangre-para-la-deteccion-de-distintos-tipos-de-cancer.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detectar múltiples tipos de cáncer con una sola muestra de sangre ya es posible: EE.UU. aprueba Galleri",
-     "url": "https://www.lavanguardia.com/vida/20261216/11709903/detectar-multiples-tipos-cancer-sola-muestra-sangre-posible-estados-unidos-aprueba-galleri.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Estados Unidos autoriza el primer test de sangre para la detección de distintos tipos de cáncer",
-     "url": "https://www.elcorreo.com/sociedad/estados-unidos-autoriza-primer-test-sangre-deteccion-20261216114112-ntrc.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Avance histórico contra el cáncer: aprobado un test para detectar múltiples tipos con una muestra de sangre",
-     "url": "https://www.20minutos.es/salud/avance-historico-investigacion-contra-cancer-aprobado-un-test-para-detectar-multiples-tipos-con-solo-una-muestra-sangre_7074118_0.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Estados Unidos autoriza el primer test de sangre para la detección de distintos tipos de cáncer",
-     "url": "https://www.lasprovincias.es/sociedad/estados-unidos-autoriza-primer-test-sangre-deteccion-20261216114112-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "EE.UU. autoriza una prueba de detección en sangre de múltiples tipos de cáncer",
-     "url": "https://www.heraldo.es/noticias/salud/2026/12/16/eeuu-autoriza-prueba-deteccion-sangre-multiples-tipos-cancer-2077747.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La FDA aprueba el primer análisis de sangre que permite detectar cerca de 100 tipos de cáncer",
-     "url": "https://www.larazon.es/salud/fda-aprueba-primer-analisis-sangre-que-permite-detectar-cerca-100-tipos-cancer_202612166b22bc955ea92e27763f0fb0.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "EEUU aprueba el primer test de sangre para detectar múltiples tipos de cáncer",
-     "url": "https://www.diariodesevilla.es/sociedad/eeuu-aprueba-primer-test-sangre_0_2008755393.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 3
-   },
-   "imagen": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2026_-_Blood_test_samples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "autor": "Oleg Yunakov",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:2026_-_Blood_test_samples.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Policía detiene a 16 miembros de los Dominican Don't Play en Soria, Madrid y Logroño",
-   "entradilla": "La Policía Nacional ha detenido a 16 presuntos miembros del grupo violento Dominican Don't Play, 14 de ellos en Soria, entre ellos su líder y el llamado «jefe de guerra».",
-   "que_ha_pasado": [
-    "Otros dos arrestos se produjeron en Madrid y Logroño.",
-    "Se les acusa de pertenencia a organización criminal, tenencia ilícita de armas y tráfico de estupefacientes.",
-    "El «jefe de guerra» era, según la policía, el principal encargado de los asaltos violentos.",
-    "La Vanguardia habla de tres líderes entre los detenidos."
-   ],
-   "por_que_importa": "Afecta a la seguridad en Soria, donde el grupo estaba asentado, y a la lucha contra las bandas juveniles violentas.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "dominican don't play",
-    "soria",
-    "policía nacional",
-    "bandas juveniles"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Afecta sobre todo a la seguridad de una ciudad pequeña.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: detalle de la operación y delitos",
-     "url": "https://elpais.com/espana/2026-12-16/detenidos-14-dominican-dont-play-en-soria-entre-ellos-el-denominado-jefe-de-guerra.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: lugares de las detenciones",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/policia-nacional-detiene-16-miembros-grupo-violento-dominican-don-t-play-soria-madrid-logrono-2077615.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Soria ciudad",
-   "aviso": null,
-   "id": "f2a1ca8b02",
-   "fecha": "2026-12-16T12:56:54+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Detenidos 14 ‘Dominican Don’t Play’ en Soria, entre ellos el denominado “jefe de guerra”",
-     "url": "https://elpais.com/espana/2026-12-16/detenidos-14-dominican-dont-play-en-soria-entre-ellos-el-denominado-jefe-de-guerra.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Golpe policial a los 'Dominical Don't Play': 16 detenidos, entre los que figuran tres líderes",
-     "url": "https://www.lavanguardia.com/local/madrid/20261216/11709801/golpe-policial-dominical-don-t-play-16-detenidos-figuran-tres-lideres.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Policía detiene a 16 miembros del grupo Dominican Don't Play en Soria, Madrid y Logroño",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/policia-nacional-detiene-16-miembros-grupo-violento-dominican-don-t-play-soria-madrid-logrono-2077615.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Golpe a los Dominican Don't Play con 16 detenidos en Soria, Madrid y Logroño",
-     "url": "https://www.20minutos.es/nacional/policia-golpea-grupo-violento-dominican-don-t-play-con-16-detenidos-soria-madrid-logrono_7074098_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Policía detiene a 16 miembros de los Dominican Don’t Play en Soria",
-     "url": "https://www.larazon.es/espana/policia-detiene-16-miembros-dominican-dont-play-soria_202612166b2259ec5f2d1a5f71421ce2.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La jueza del audio manipulado de la dana rechaza imputar a la exconsejera Salomé Pradas",
-   "entradilla": "La magistrada que investiga la filtración del audio de la Aemet ha desestimado la petición del PSPV porque el plazo de instrucción ya ha terminado.",
-   "que_ha_pasado": [
-    "El plazo de investigación de un año concluyó sin que nadie pidiera una prórroga, según Las Provincias.",
-    "El exsubsecretario autonómico de Justicia Ricardo García sigue siendo el único investigado.",
-    "La jueza ha trasladado a las partes la petición de sobreseimiento libre de García para que presenten alegaciones."
-   ],
-   "por_que_importa": "La causa sobre la gestión de la información en la dana de Valencia sigue sin responsables políticos imputados, y el caso puede archivarse.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "dana",
-    "salomé pradas",
-    "aemet",
-    "generalitat valenciana",
-    "pspv"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a la Comunitat Valenciana y a las víctimas de la dana que esperan respuestas.",
-   "ambito": "autonomico",
-   "visiones": {
-    "izquierda": "Que un asunto así pueda quedar sin investigar por un plazo vencido es frustrante para las víctimas. Debió pedirse la prórroga a tiempo para aclarar quién manipuló y filtró el audio.",
-    "centro": "La jueza aplica la ley: el plazo terminó y nadie pidió ampliarlo. La pregunta pendiente es por qué ninguna parte lo solicitó y si el caso se cerrará sin respuestas.",
-    "derecha": "La decisión es una cuestión de procedimiento y frena un intento de ampliar la causa sin base suficiente. La justicia no debe usarse como arma política contra la exconsejera."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Respetaría la decisión judicial y defendería que no hay base para imputar a Pradas."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Criticaría que se cierre la puerta a investigar a Pradas y pediría responsabilidades por la filtración."
-    },
-    {
-     "partido": "vox",
-     "postura": "sin posición clara",
-     "argumento": "Sin base para estimar una posición concreta."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Lamentaría la decisión y reclamaría investigar toda la gestión de la dana."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Pediría que se depuren responsabilidades políticas en el Gobierno valenciano."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: decisión de la jueza",
-     "url": "https://www.lavanguardia.com/local/valencia/20261216/11709886/jueza-instruye-filtracion-audio-aemet-rechaza-investigar-pradas.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: traslado de la petición de sobreseimiento",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Valencia Palau de la Generalitat",
-   "aviso": null,
-   "id": "fbc186efde",
-   "fecha": "2026-12-16T12:56:55+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La jueza que investiga la filtración del audio manipulado de la dana rechaza imputar a la exconsejera Pradas",
-     "url": "https://elpais.com/espana/2026-12-16/la-jueza-que-investiga-la-filtracion-del-audio-de-la-dana-rechaza-imputar-a-la-exconsejera-pradas.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La jueza que instruye el caso de la filtración del audio de la Aemet rechaza investigar a Pradas",
-     "url": "https://www.lavanguardia.com/local/valencia/20261216/11709886/jueza-instruye-filtracion-audio-aemet-rechaza-investigar-pradas.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La magistrada del audio de la DANA rechaza imputar a la exconsellera Pradas porque la instrucción ha finalizado",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La jueza frena el intento del PSOE de imputar también a Salomé Pradas por la filtración del audio de la dana",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261216/jueza-frena-intento-psoe-imputar-tambien-salome-pradas-filtracion-audio-dana_492233.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La jueza del audio manipulado de la dana rechaza la declaración de Pradas porque la instrucción ha terminado",
-     "url": "https://www.lasprovincias.es/comunitat/jueza-audio-manipulado-dana-declaracion-pradas-20261216104857-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Bruselas lleva a España al Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público",
-   "entradilla": "Bruselas denunció este miércoles a España ante el TJUE por dos asuntos: la discriminación de los empleados públicos temporales y la falta de medidas para frenar el abuso de contratos temporales.",
-   "que_ha_pasado": [
-    "La Comisión considera insatisfactorias las explicaciones de España sobre su sistema para prevenir y sancionar estos abusos.",
-    "Afirma que España no ha adaptado su legislación al Derecho de la UE para acabar con la interinidad.",
-    "Alrededor de un millón de empleados públicos tienen contratos temporales, según La Razón."
-   ],
-   "por_que_importa": "Afecta a cientos de miles de interinos de sanidad, educación y otras administraciones, y puede obligar a cambiar la ley y a indemnizar.",
-   "categoria": "economia",
-   "etiquetas": [
-    "empleo público",
-    "interinos",
-    "comisión europea",
-    "tjue",
-    "temporalidad"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Afecta a cerca de un millón de trabajadores públicos y a todas las administraciones.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Bruselas da la razón a los interinos que llevan años encadenando contratos. Hace falta estabilizar sus plazas y compensarles, no solo prometer procesos selectivos.",
-    "centro": "El problema viene de décadas y de Gobiernos de distinto color en Estado y autonomías. La solución exige equilibrar los derechos de los interinos con el acceso por mérito y capacidad.",
-    "derecha": "La temporalidad masiva refleja una mala gestión de la Administración. Hay que convocar oposiciones con regularidad y reformar el empleo público, sin convertir plazas en fijas sin concurso."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Culparía al Gobierno saliente y defendería ofertas de empleo regulares respetando el mérito y la capacidad."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Defendería la ley de reducción de temporalidad aprobada y pediría tiempo para que dé resultados."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Criticaría la gestión de las administraciones y pediría reducir el tamaño del empleo público."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Apoyaría la denuncia y pediría estabilizar a los interinos con fórmulas que reconozcan su experiencia."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Exigiría convertir en fijos a los interinos en abuso y compensarles económicamente."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: argumentos de la Comisión Europea",
-     "url": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "The Objective: denuncia ante el TJUE",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-16/bruselas-espana-justicia-europea/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Comisión Europea contra España ante el TJUE por la temporalidad en el empleo público",
-    "motivo": "El fallo puede obligar a cambiar la ley y afecta a cerca de un millón de empleados públicos."
-   },
-   "busqueda_imagen": "Tribunal de Justicia de la Unión Europea Luxemburgo",
-   "aviso": "Las 'posturas' son estimaciones; ningún partido se ha pronunciado en el material recibido.",
-   "id": "4d4bd0fd51",
-   "fecha": "2026-12-16T12:56:55+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Bruselas lleva a España al Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público",
-     "url": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Bruselas lleva a España ante el Tribunal de Justicia de la UE por el empleo temporal público",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/16/bruselas-lleva-espana-tribunal-justicia-ue-empleo-temporal-sector-publico-2077678.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Bruselas lleva a España ante la Justicia europea por el empleo temporal del sector público",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-16/bruselas-espana-justicia-europea/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Bruselas lleva a España ante la Justicia europea por la discriminación y el abuso de la temporalidad en el empleo público",
-     "url": "https://www.larazon.es/economia/bruselas-lleva-a-espana-ante-la-justicia-europea-por-la-discriminacion-y-el-abuso-de-la-temporalidad-en-el-empleo-publico_202612166b2288b3144bf17854db7a8f.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Bruselas denuncia a España ante la Justicia europea por abusar del empleo público temporal",
-     "url": "https://www.eldebate.com/economia/20261216/bruselas-denuncia-espana-ante-justicia-europea-abusar-empleo-publico-temporal_492330.html"
-    },
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Bruselas denuncia a España ante el TJUE por la temporalidad en el sector público",
-     "url": "https://www.europapress.es/economia/laboral-00346/noticia-bruselas-denuncia-espana-tjue-temporalidad-sector-publico-20261216133247.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Bruselas lleva a España ante la justicia europea por el abuso de temporalidad en el sector público",
-     "url": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Bruselas denuncia ante la Justicia europea a España por abusar de la temporalidad en el sector público",
-     "url": "https://www.lavanguardia.com/economia/20261216/11710141/bruselas-denuncia-espana-justicia-europea-abuso-temporalidad-sector-publico.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Bruselas lleva a España ante la justicia europea por el abuso de temporalidad en el sector público",
-     "url": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Bruselas lleva a España ante la Justicia europea por el abuso de la temporalidad en el sector público",
-     "url": "https://www.abc.es/economia/bruselas-lleva-espana-ante-justicia-europea-abuso-20261216150535-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La UE denuncia a España por discriminar a los interinos y por abusar de su temporalidad",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-denuncia-espana-ante-justicia-europea-por-discriminar-los-empleados-publicos-por-abuso-con-los-interinos_7074235_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Bruselas lleva a España al TJUE por el fracaso de Sánchez en combatir la temporalidad en el sector público",
-     "url": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Bruselas lleva a España ante la Justicia europea por el abuso de la temporalidad en el empleo público",
-     "url": "https://www.elconciso.es/coyuntura/bruselas-espana-justicia-europea-temporalidad-empleo-publico_0_2008753952.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 6,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La española María Jesús Lamas, elegida directora ejecutiva de la Agencia Europea de Medicamentos",
-   "entradilla": "El Consejo de Administración de la EMA ha elegido a la actual directora de la Agencia Española de Medicamentos (AEMPS) por una mayoría de dos tercios.",
-   "que_ha_pasado": [
-    "Lamas deberá comparecer en enero ante la Comisión de Salud Pública del Parlamento Europeo.",
-    "Está previsto que tome posesión en mayo de 2027.",
-    "La EMA evalúa y supervisa los medicamentos que se autorizan en toda la UE."
-   ],
-   "por_que_importa": "Una española dirigirá el organismo que decide qué medicamentos se aprueban en la UE, con influencia en la regulación sanitaria internacional.",
-   "categoria": "salud",
-   "etiquetas": [
-    "maría jesús lamas",
-    "ema",
-    "aemps",
-    "medicamentos"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Nombramiento relevante para la presencia española en la UE, sin efectos directos inmediatos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: elección y calendario",
-     "url": "https://www.eldiario.es/sociedad/agencia-europea-medicamentos-elige-espanola-maria-jesus-lamas-directora-ejecutiva_1_13740808.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: mayoría obtenida en el Consejo de la EMA",
-     "url": "https://www.larazon.es/sociedad/espanola-maria-jesus-lamas-sera-proxima-directora-ejecutiva-agencia-europea-medicamentos_202612166b228522144bf17854db7756.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "European Medicines Agency Amsterdam",
-   "aviso": null,
-   "id": "dd8c2fcc40",
-   "fecha": "2026-12-16T12:56:55+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
-     "url": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Agencia Europea de Medicamentos elige a la española María Jesús Lamas como directora ejecutiva",
-     "url": "https://www.eldiario.es/sociedad/agencia-europea-medicamentos-elige-espanola-maria-jesus-lamas-directora-ejecutiva_1_13740808.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
-     "url": "https://www.elmundo.es/salud/2026/12/16/6b22824021efa080078b45af.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "María Jesús Lamas, nueva directora ejecutiva de la Agencia Europea de Medicamentos",
-     "url": "https://theobjective.com/sanidad/2026-12-16/maria-jesus-lamas-agencia-europea-medicamentos/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La española María Jesús Lamas será la nueva directora ejecutiva de la Agencia Europea de Medicamentos",
-     "url": "https://www.larazon.es/sociedad/espanola-maria-jesus-lamas-sera-proxima-directora-ejecutiva-agencia-europea-medicamentos_202612166b228522144bf17854db7756.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La española María Jesús Lamas, nueva directora de la Agencia Europea del Medicamento",
-     "url": "https://www.eldebate.com/sociedad/20261216/espanola-maria-jesus-lamas-nueva-directora-agencia-europea-medicamento_492378.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La española María Jesús Lamas será la nueva directora ejecutiva de la Agencia Europea de Medicamentos",
-     "url": "https://www.lavanguardia.com/vida/20261216/11710112/espanola-maria-jesus-lamas-sera-nueva-directora-ejecutiva-agencia-europea-medicamentos.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
-     "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/espanola-maria-jesus-lamas-dirigira-agencia-europea-medicamento/1003744496983_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 1,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Imane Khelif gana por KO técnico su primer combate como boxeadora profesional",
-   "entradilla": "La argelina, campeona olímpica en París 2024, venció este martes en París a la francesa Elsa Hemat en el sexto asalto.",
-   "que_ha_pasado": [
-    "Era su primer combate en más de dos años y su debut como profesional.",
-    "Una lesión de hombro le obligó a aplazar el debut, previsto inicialmente para abril.",
-    "Su participación en París 2024 generó un debate internacional sobre la elegibilidad en el boxeo femenino; ABC describe que tiene hiperandrogenismo.",
-    "Khelif dijo que la victoria es «un mensaje para el mundo»; la decisión de dejarla competir ha generado críticas, recogidas por La Razón."
-   ],
-   "por_que_importa": "Reabre el debate sobre los criterios de participación en las categorías femeninas del deporte.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "imane khelif",
-    "boxeo",
-    "deporte femenino",
-    "elegibilidad"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Resultado deportivo con debate público, sin efectos prácticos en España.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Khelif nació mujer y compite como tal; el acoso que ha sufrido muestra el riesgo de cuestionar públicamente el cuerpo de las deportistas.",
-    "centro": "El debate de fondo es legítimo y necesita criterios científicos claros y comunes para todas las federaciones, aplicados sin señalar a personas concretas.",
-    "derecha": "La equidad y la seguridad en el deporte femenino exigen criterios estrictos de elegibilidad; las ventajas físicas en un deporte de contacto no pueden ignorarse."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: resultado del combate",
-     "url": "https://www.mundodeportivo.com/boxeo/20261216/1004263665/imane-khelif-gana-ko-tecnico-primer-combate-profesional-polemica-juegos-paris.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: regreso tras la lesión",
-     "url": "https://www.heraldo.es/noticias/deportes/2026/12/16/imane-khelif-gana-ko-tecnico-primer-combate-profesional-2077594.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "guantes de boxeo ring",
-   "aviso": null,
-   "id": "ed36509edf",
-   "fecha": "2026-12-16T12:56:55+00:00",
-   "fuentes": [
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La boxeadora intersexual Imane Khelif gana su primer combate profesional: «Es un mensaje para el mundo»",
-     "url": "https://www.abc.es/deportes/argelina-imane-khelif-gana-primer-combate-profesional-20261216095631-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Imane Khelif gana por KO técnico su primer combate como profesional de boxeo",
-     "url": "https://www.heraldo.es/noticias/deportes/2026/12/16/imane-khelif-gana-ko-tecnico-primer-combate-profesional-2077594.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Imane Khelif gana por KO técnico su primer combate como profesional más de dos años después de su polémico paso por París 2024",
-     "url": "https://www.20minutos.es/deportes/imane-khelif-gana-por-ko-tecnico-su-primer-combate-como-profesional-mas-dos-anos-despues-su-polemico-paso-por-paris-2024_7074036_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Indignación tras el KO de Imane Khelif en su primer combate profesional: \"Esto no es deporte, es la vergüenza del deporte\"",
-     "url": "https://www.larazon.es/deportes/indignacion-imane-khlelif-primer-combate-profesional-esto-deporte-verguenza-deporte_202612166b2258645f2d1a5f71421c0f.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Imane Khelif gana por KO técnico su primer combate como profesional tras la polémica de los Juegos de París",
-     "url": "https://www.mundodeportivo.com/boxeo/20261216/1004263665/imane-khelif-gana-ko-tecnico-primer-combate-profesional-polemica-juegos-paris.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Imane Khelif, la boxeadora acusada de ser trans, gana por KO técnico su primer combate como profesional",
-     "url": "https://www.libertaddigital.com/deportes/boxeo/2026-12-16/imane-khelif-la-boxeadora-acusada-de-ser-trans-gana-por-ko-tecnico-su-primer-combate-como-profesional-7506152/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Los transportistas aplazan la huelga de Navidad y convocan un paro indefinido desde el 15 de enero",
-   "entradilla": "Los sindicatos de conductores profesionales han desconvocado la huelga prevista para Navidad y llaman a una huelga indefinida a partir del 15 de enero para reclamar la jubilación anticipada.",
-   "que_ha_pasado": [
-    "CC OO cancela el paro navideño tras la primera reunión de la comisión que recomendará a la Seguridad Social si anticipar la jubilación de los conductores.",
-    "El resto de sindicatos se suman a la huelga indefinida de mediados de enero.",
-    "Reclaman aprobar coeficientes reductores para jubilarse antes sin penalización.",
-    "El conflicto quedará en manos del próximo Gobierno."
-   ],
-   "por_que_importa": "Una huelga indefinida del transporte por carretera puede afectar al abastecimiento de comercios e industria en todo el país.",
-   "categoria": "economia",
-   "etiquetas": [
-    "transporte",
-    "huelga",
-    "jubilación anticipada",
-    "seguridad social",
-    "sindicatos"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Una huelga indefinida del transporte afectaría a la cadena de suministro nacional.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Conducir un camión o un autobús durante décadas desgasta la salud; los coeficientes reductores son justos y existen para otras profesiones penosas.",
-    "centro": "Desconvocar en Navidad evita daños inmediatos. La comisión debe decidir con datos de siniestralidad y salud, y el coste para la Seguridad Social debe estar claro.",
-    "derecha": "Las jubilaciones anticipadas aumentan el gasto en pensiones y debe estudiarse su sostenibilidad. Una huelga indefinida dañaría a empresas y consumidores; hay que negociar antes."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Estaría abierto a estudiar los coeficientes con criterios técnicos y garantizando la sostenibilidad de las pensiones."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Defendería el trabajo de la comisión de evaluación y una decisión basada en sus recomendaciones."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Mostraría apoyo a los transportistas y criticaría la gestión de la Seguridad Social."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Apoyaría la jubilación anticipada para los conductores por la penosidad del trabajo."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Respaldaría la huelga y la reivindicación de los sindicatos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: aplazamiento y convocatoria de huelga indefinida",
-     "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: reivindicación de coeficientes reductores",
-     "url": "https://www.larazon.es/economia/los-transportistas-aplazan-al-15-de-enero-la-huelga-que-tenian-prevista-para-navidad_202612166b22898548771250f67be71b.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "medida",
-    "titulo": "Jubilación anticipada para conductores profesionales",
-    "motivo": "Hay una comisión evaluándola y una huelga indefinida convocada desde el 15 de enero."
-   },
-   "busqueda_imagen": "camiones autovía España",
-   "aviso": null,
-   "id": "e194082560",
-   "fecha": "2026-12-16T12:56:55+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
-     "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
-     "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
-     "url": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Los transportistas aplazan al 15 de enero la huelga que tenían prevista para Navidad",
-     "url": "https://www.larazon.es/economia/los-transportistas-aplazan-al-15-de-enero-la-huelga-que-tenian-prevista-para-navidad_202612166b22898548771250f67be71b.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los transportistas convocan una huelga indefinida desde el 15 de enero",
-     "url": "https://www.lavanguardia.com/economia/20261216/11710305/transportistas-convocan-huelga-indefinida-mercancias-pasajeros-15-enero.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Los transportistas anuncian huelga desde el 15 de enero por el retraso del dictamen sobre su jubilación anticipada",
-     "url": "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 2,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Detenido Nacho Vidal en Enguera (Valencia) por una presunta agresión sexual denunciada en Gavà",
    "entradilla": "El actor y empresario Nacho Vidal, de 52 años, fue detenido este miércoles en su casa de Enguera por una supuesta agresión sexual denunciada ante los Mossos d'Esquadra en Gavà (Barcelona).",
@@ -9323,6 +7283,1928 @@
     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
    },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Policía detiene a tres empresarios en la investigación sobre la financiación del partido de Alvise Pérez",
+   "entradilla": "La Policía Nacional ha detenido a tres empresarios en Madrid dentro de la causa que instruye el Tribunal Supremo por la presunta financiación ilegal de Se Acabó La Fiesta (SALF), el partido del eurodiputado Luis 'Alvise' Pérez.",
+   "que_ha_pasado": [
+    "La operación la ha llevado a cabo la Comisaría General de Información y deriva de la causa abierta en el Tribunal Supremo contra el eurodiputado.",
+    "Los detenidos habrían hecho transferencias, donaciones o pagado gastos de la campaña de las elecciones europeas de 2024, en la que SALF logró tres escaños.",
+    "Un informe policial enviado al Supremo cifra en 180.713 euros el dinero bajo sospecha, según El País. El origen de la causa es una entrega de 100.000 euros del empresario Álvaro Romillo, hoy en prisión por otros procesos.",
+    "Según El Español, los tres quedaron en libertad; la investigación sigue bajo secreto y no se descartan más detenciones. La Razón indica que el juez del Supremo les citará a declarar."
+   ],
+   "por_que_importa": "La financiación de las campañas electorales está limitada por ley para garantizar que todos los partidos compiten en igualdad. Afecta a un partido con representación en el Parlamento Europeo.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "alvise pérez",
+    "se acabó la fiesta",
+    "financiación ilegal",
+    "tribunal supremo",
+    "policía nacional"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Investigación penal sobre la financiación de un partido con tres eurodiputados; afecta a la limpieza de los procesos electorales.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve confirmadas las sospechas sobre un partido que se presentó como azote de la corrupción y considera que su discurso antisistema encubría las mismas prácticas que denunciaba. Pide que se investigue a fondo quién financia a estas formaciones.",
+    "centro": "Los detenidos no han sido acusados formalmente y la causa está bajo secreto. Lo relevante es si el dinero superó los límites legales o no se declaró; eso lo decidirá el Supremo, y conviene esperar a la declaración de los investigados.",
+    "derecha": "Reclama que la ley se aplique con el mismo rigor a todos los partidos y recuerda que la presunción de inocencia vale también para SALF. Algunos sectores ven desproporción en el despliegue policial frente a otros casos de financiación."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defenderá la actuación de la justicia y la policía, y la necesidad de transparencia en la financiación de todos los partidos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Apoyará la investigación y la usará para cuestionar a los partidos que llegaron con un discurso contra la corrupción."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Pedirá respeto a la presunción de inocencia y evitará pronunciarse sobre un partido que compite por su mismo electorado."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Respaldará la investigación y pedirá reforzar el control del Tribunal de Cuentas sobre las donaciones electorales."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Respaldará la investigación y vinculará el caso a la financiación de la extrema derecha por intereses privados."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Causa por presunta financiación ilegal de SALF que instruye el Tribunal Supremo (bajo secreto de sumario).",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, El País, El Mundo, ABC, El Español, La Razón y otros medios, 18-12-2026.",
+     "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Causa en el Supremo por la presunta financiación ilegal de Se Acabó La Fiesta (Alvise Pérez)",
+    "motivo": "Hay detenidos, un informe policial con cifras y un aforado investigado: la causa tendrá recorrido en los próximos meses."
+   },
+   "busqueda_imagen": "Tribunal Supremo Madrid",
+   "aviso": "Los medios difieren en el día de la operación (jueves o viernes) y en la cifra: 100.000 euros de Romillo o 180.713 euros según el informe policial citado por El País.",
+   "id": "c6c2a0f07b",
+   "fecha": "2026-12-18T12:56:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de 'Alvise'",
+     "url": "https://www.europapress.es/nacional/noticia-policia-detiene-tres-personas-operacion-presunta-financiacion-ilegal-alvise-20261218124515.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
+     "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Policía Nacional detiene a tres personas por financiación ilegal del partido de Alvise Pérez",
+     "url": "https://www.lavanguardia.com/politica/20261218/11711991/policia-nacional-detiene-tres-personas-financiacion-ilegal-partido-alvise-perez.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+     "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Policía detiene a tres personas en una operación sobre la presunta financiación ilegal de Alvise",
+     "url": "https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Tres detenidos en una operación policial que investiga la financiación del partido Alvise",
+     "url": "https://www.abc.es/espana/tres-detenidos-operacion-policial-investiga-financiacion-partido-20261218123945-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Tres detenidos por presunta financiación ilegal de Se Acabó la Fiesta, el partido de Alvise Pérez",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/tres-detenidos-por-presunta-financiacion-ilegal-se-acabo-fiesta-partido-alvise-perez-2078290.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de Alvise Pérez",
+     "url": "https://www.20minutos.es/nacional/policia-detiene-tres-personas-una-operacion-sobre-presunta-financiacion-ilegal-alvise-perez_7075307_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía detiene a tres empresarios en una operación por la financiación ilegal del partido de Alvise",
+     "url": "https://www.elespanol.com/espana/20261218/policia-detiene-empresarios-operacion-financiacion-ilegal-partido-alvise/1003744499792_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía detiene a tres empresarios que dieron dinero para la campaña de Alvise en 2024",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-18/policia-empresarios-alvise/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía lanza una operación por la financiación ilegal de Alvise y detiene a tres empresarios",
+     "url": "https://www.larazon.es/espana/policia-lanza-operacion-financiacion-ilegal-alvise-detiene-tres-empresarios_202612186b251dd3187d0d4959bac85a.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía detiene a tres personas en una operación contra el partido de Alvise Pérez por financiación ilegal",
+     "url": "https://www.eldebate.com/espana/20261218/policia-detiene-tres-personas-operacion-contra-partido-alvise-perez-financiacion-ilegal_493204.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía detiene a tres personas en una operación vinculada a la presunta financiación ilegal del partido de 'Alvise'",
+     "url": "https://www.libertaddigital.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-vinculada-a-la-presunta-financiacion-ilegal-del-partido-de-alvise-7507377/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 7
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Mercadona subirá en 2027 el sueldo de su plantilla el IPC más un 6,5 % y pagará primas por resultados",
+   "entradilla": "El comité de dirección de Mercadona anunció el 18 de diciembre que destinará 1.300 millones de euros a mejorar los salarios de sus más de 115.000 trabajadores en España y Portugal.",
+   "que_ha_pasado": [
+    "Los sueldos subirán en 2027 lo que marque el IPC de cierre de 2026 y, además, un 6,5 %.",
+    "En marzo de 2027 la plantilla cobrará una retribución variable de una o dos primas por resultados, según su antigüedad, y una gratificación extraordinaria.",
+    "El Mundo cifra en 800 millones la parte destinada a primas y pagas extra por los resultados de 2026.",
+    "La empresa lo justifica en los buenos resultados del ejercicio, según su comunicado."
+   ],
+   "por_que_importa": "Es una de las mayores plantillas privadas del país y su subida, por encima de la inflación, puede servir de referencia en otras negociaciones salariales del sector.",
+   "categoria": "economia",
+   "etiquetas": [
+    "mercadona",
+    "salarios",
+    "ipc",
+    "empleo",
+    "distribución"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta directamente a más de 115.000 trabajadores y puede influir en la negociación salarial del comercio.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Demuestra que las empresas con beneficios pueden subir salarios por encima de la inflación, y debería ser la norma en todo el sector para recuperar el poder adquisitivo perdido.",
+    "centro": "Es una buena noticia para la plantilla y está ligada a resultados concretos. No es extrapolable sin más a empresas con márgenes menores; conviene ver si arrastra a la competencia.",
+    "derecha": "Prueba que la mejora salarial llega de la productividad y del éxito empresarial, no de imposiciones legales. Una empresa bien gestionada reparte beneficios sin necesidad de intervención."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Lo presentará como ejemplo de que la iniciativa privada y el crecimiento económico se traducen en mejores sueldos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Valorará la subida y la usará para defender que los salarios deben crecer al ritmo de los beneficios empresariales."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Destacará el papel de una empresa nacional que crea empleo y mejora salarios sin depender del Estado."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Celebrará la subida, pero insistirá en que debe extenderse por convenio y ley a todo el sector, no depender de cada empresa."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Reconocerá la mejora, pero la contrastará con los beneficios de la compañía y los precios de los alimentos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Comunicado de Mercadona sobre las medidas salariales para 2027, 18-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, El País, Cinco Días, El Mundo y elDiario.es, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Mercadona supermarket",
+   "aviso": null,
+   "id": "18b6141de6",
+   "fecha": "2026-12-18T12:56:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Subida de sueldo en Mercadona en 2027: un 6,5% adicional al IPC y una paga extra",
+     "url": "https://www.europapress.es/economia/noticia-mercadona-destinara-1300-millones-elevar-poder-adquisitivo-plantilla-2027-20261218103143.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mercadona acuerda subir el salario un 6,5% a sus empleados en 2027, al margen del IPC",
+     "url": "https://www.lavanguardia.com/local/valencia/20261218/11711841/mercadona-acuerda-subir-salario-6-5-empleados-2027-margen-ipc.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Mercadona subirá el sueldo de su plantilla un 6,5% más IPC, equivalente a 1.300 millones de euros",
+     "url": "https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Mercadona subirá un 6,5% el sueldo de sus trabajadores, además del IPC",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b24fcaefdddff74038b45b0.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mercadona destinará 1.300 millones a subir los sueldos de sus trabajadores y pagar primas extraordinarias en 2027",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/18/mercadona-destinara-1-300-millones-subir-los-sueldos-sus-trabajadores-pagar-primas-extraordinarias-2027-2078217.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+     "url": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Mercadona destina 1.300 millones a sus trabajadores: así quedarán sus sueldos en 2027",
+     "url": "https://www.larazon.es/economia/mercadona-destina-1-300-millones-a-sus-trabajadores-asi-quedaran-sus-sueldos-en-2027_202612186b250be5a7447d0a78c55854.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El sueldo que cobrarán los trabajadores de Mercadona en 2027: anunciada una subida del 6,5%",
+     "url": "https://as.com/actualidad/sociedad/el-sueldo-que-cobraran-los-trabajadores-de-mercadona-en-2027-anunciada-una-subida-del-65-f202612-n/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mercadona destina 1.300 millones a mejorar el poder adquisitivo de su plantilla",
+     "url": "https://www.elconciso.es/empresas/mercadona-mejora-poder-adquisitivo-plantilla_0_2008769151.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 7,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mercadona_Nuevo_Modelo_de_Tienda4.jpg/1280px-Mercadona_Nuevo_Modelo_de_Tienda4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Carloss",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Mercadona_Nuevo_Modelo_de_Tienda4.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Banco de España mantiene el crecimiento del 2,2 % para 2027 y rebaja su previsión de inflación",
+   "entradilla": "El Banco de España publicó el 18 de diciembre sus nuevas proyecciones: el PIB crecerá un 2,6 % en 2026 y un 2,2 % en 2027, y la inflación se moderará el próximo año, aunque seguirá por encima del 3 %.",
+   "que_ha_pasado": [
+    "La previsión de crecimiento no cambia: 2,6 % en 2026 y 2,2 % en 2027.",
+    "La inflación media cerrará 2026 en el 3,6 %. Para 2027 rebaja medio punto su previsión, hasta el 3,1 % según Europa Press o el 3,2 % según El País; la atribuye sobre todo a la caída del petróleo.",
+    "Según ABC, sube cuatro décimas su previsión de paro y ya no espera que la tasa media baje del 10 % en 2027.",
+    "Según El Español, eleva el déficit previsto al 2,3 % por las últimas medidas de gasto del Gobierno saliente y da por hecho que se mantendrá el descuento al transporte público."
+   ],
+   "por_que_importa": "Estas previsiones marcan el margen del nuevo Gobierno para sus presupuestos y anticipan cuánto subirán los precios y cuánto empleo habrá el próximo año.",
+   "categoria": "economia",
+   "etiquetas": [
+    "banco de españa",
+    "pib",
+    "inflación",
+    "paro",
+    "déficit",
+    "previsiones"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Previsiones oficiales sobre precios, empleo y cuentas públicas que afectan a todos los hogares.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Subraya que España sigue creciendo por encima de la media europea y que la inflación baja. Advierte de que recortar gasto ahora para cumplir reglas fiscales podría frenar el empleo.",
+    "centro": "Crecimiento sólido pero en desaceleración, inflación aún alta y paro que no baja del 10 %: un cuadro mixto. El dato clave para 2027 será el déficit y cómo se corrija sin dañar la actividad.",
+    "derecha": "Ve en el paro de dos dígitos y en el aumento del déficit la herencia de un gasto expansivo. Reclama ajustes y reformas para cumplir las reglas fiscales europeas y bajar impuestos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Destacará el aumento del déficit y la falta de presupuestos como herencia del Gobierno saliente y defenderá reformas para reducir el paro."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Resaltará el crecimiento y la bajada de la inflación como resultado de su gestión y pedirá no recortar el gasto social."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Pondrá el foco en el paro por encima del 10 % y en el récord de deuda como prueba de mala gestión."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Pedirá que el crecimiento llegue a los salarios y que no se use el déficit como excusa para recortes."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Insistirá en que la inflación sigue por encima del 3 % y en medidas sobre vivienda y alimentos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "datos",
+     "descripcion": "Proyecciones macroeconómicas del Banco de España para la economía española, diciembre de 2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, El País, ABC, El Español y elDiario.es, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Banco de España edificio",
+   "aviso": "Los medios difieren en la previsión de inflación para 2027: 3,1 % (Europa Press, La Vanguardia) o 3,2 % (El País, Cinco Días, El Español). Consulte el informe oficial.",
+   "id": "f51e9ffdd6",
+   "fecha": "2026-12-18T12:56:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
+     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+     "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La inflación se moderará al 3,1% en 2027, según el Banco de España",
+     "url": "https://www.lavanguardia.com/economia/20261218/11711761/inflacion-moderara-3-1-2027-banco-espana.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+     "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027",
+     "url": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Banco de España cambia su opinión de los últimos dos años y dice ahora que la tasa de paro no bajará del 10% en 2027",
+     "url": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Banco de España rebaja el impacto del combustible en la inflación y recorta medio punto su previsión en 2027, al 3,2%",
+     "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Banco de España prevé un PIB del 2,2% en 2027 y una caída de la inflación",
+     "url": "https://theobjective.com/economia/2026-12-18/banco-espana-rebaja-inflacion-2027/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Banco de España confirma la desaceleración económica, una tasa de paro en dos dígitos y una inflación por encima del 3%",
+     "url": "https://www.larazon.es/economia/el-banco-de-espana-confirma-la-desaceleracion-economica-una-tasa-de-paro-en-dos-digitos-y-una-inflacion-por-encima-del-3_202612186b2512e6a7447d0a78c55d6e.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Banco de España mantiene sus previsiones de PIB y revisa al alza la inflación",
+     "url": "https://www.elconciso.es/coyuntura/banco-espana-previsiones-pib-inflacion_0_2008770192.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 4,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "CE Europa-Real Madrid, Sporting-Barcelona y Rayo Majadahonda-Atlético, en octavos de la Copa del Rey",
+   "entradilla": "El sorteo celebrado el 18 de diciembre emparejó a los equipos de los octavos de final de la Copa del Rey, que se jugarán a partido único el 5, 6 y 7 de enero.",
+   "que_ha_pasado": [
+    "Cruces: CE Europa-Real Madrid, Sporting de Gijón-Barcelona, Rayo Majadahonda-Atlético de Madrid y Antequera-Real Sociedad.",
+    "Completan la ronda Tenerife-Sevilla, Castellón-Betis, Valencia-Alavés y Athletic-Deportivo de La Coruña.",
+    "Quedan diez equipos de Primera, tres de Segunda y tres de Primera RFEF.",
+    "El Castellón-Betis se jugará en Castalia el jueves 7 de enero, según Diario de Sevilla."
+   ],
+   "por_que_importa": "Fija el calendario de la Copa a la vuelta de Navidad y da a varios equipos modestos un partido en casa ante un grande.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "copa del rey",
+    "fútbol",
+    "real madrid",
+    "barcelona",
+    "atlético de madrid"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Información deportiva sin efectos prácticos más allá de los aficionados.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 20minutos, El Español y Diario de Sevilla, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Copa del Rey trofeo",
+   "aviso": null,
+   "id": "dbe6ddd1c8",
+   "fecha": "2026-12-18T12:56:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "CE Europa-Real Madrid, Sporting de Gijón-Barcelona y Rayo Majadahonda-Atlético, en los octavos de la Copa del Rey",
+     "url": "https://elpais.com/deportes/futbol/2026-12-18/el-sorteo-de-los-octavos-de-la-copa-del-rey-en-directo.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Athletic-Deportivo de La Coruña, en los octavos de final de la Copa del Rey",
+     "url": "https://www.elcorreo.com/deportes/futbol/copa-del-rey/sorteo-octavos-final-copa-rey-directo-20261218120605-di.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Sorteo de los octavos de final de la Copa del Rey: los cruces del Real Madrid, Barça, Atlético de Madrid...",
+     "url": "https://www.20minutos.es/deportes/futbol/sorteo-copa-rey-2026-2027-directo-cruces-enfrentamientos-partidos-los-octavos-final_7075176_6.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Europa-Real Madrid, Sporting -Barça y Rayo Majadahonda-Atlético, los grandes partidos de los octavos de la Copa del Rey",
+     "url": "https://www.elespanol.com/deportes/futbol/20261218/europa-real-madrid-sporting-rayo-majadahonda-atletico-grandes-partidos-octavos-copa-rey/1003744499781_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rayo Majadahonda, CE Europa y Sporting se llevan los ‘Gordos’ en los octavos de la Copa",
+     "url": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-18/sorteo-copa-rey-octavos-final-2026/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Copa adelanta el regalo de Reyes al Europa y al Sporting, que se enfrentarán a Real Madrid y Barcelona",
+     "url": "https://www.eldebate.com/deportes/futbol/20261218/copa-adelanta-regalo-reyes-europa-sporting-enfrentaran-real-madrid-barcelona_493243.html"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Cádiz 2-4 Real Sporting | Copa del Rey",
+     "url": "https://www.marca.com/futbol/copa-rey/2026/12/17/cadiz-2-4-real-sporting-copa-rey-video.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El sorteo de los octavos de final, en directo",
+     "url": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264020/sorteo-copa-rey-octavos-final-dial-madrid.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Betis se medirá al Castellón en octavos de final de la Copa del Rey",
+     "url": "https://www.diariodesevilla.es/realbetis/betis-medira-castellon-octavos-final_0_2008771100.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Valencia, a cinco partidos de volver a Europa con la Copa del Rey",
+     "url": "https://www.lasprovincias.es/valenciacf/valencia-cinco-partidos-volver-europa-via-copa-20261217120117-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Copa_del_Rey_de_f%C3%BAtbol_2018-19_-_Entrega_del_trofeo.jpeg/1280px-Copa_del_Rey_de_f%C3%BAtbol_2018-19_-_Entrega_del_trofeo.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Junta de Andalucía",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Copa_del_Rey_de_f%C3%BAtbol_2018-19_-_Entrega_del_trofeo.jpeg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Audiencia Nacional investiga posibles irregularidades del consulado en México al aplicar la 'ley de nietos'",
+   "entradilla": "El juez Santiago Pedraz, de la Audiencia Nacional, ha abierto una causa penal por presuntas irregularidades en la concesión de la nacionalidad española a través de la 'ley de nietos' en el Consulado de España en Ciudad de México.",
+   "que_ha_pasado": [
+    "El juez asume la competencia tras denuncias y querellas de Vox, Iustitia Europa y la Asociación Eleuteria Libertades y Derechos Fundamentales.",
+    "La Fiscalía ve indicios de falsedad en documento público, prevaricación administrativa e infidelidad en la custodia de documentos.",
+    "Se investiga si trabajadores de la sede diplomática recibieron órdenes de alterar con típex las fechas de algunas solicitudes, según La Vanguardia y Diario de Sevilla.",
+    "El magistrado pide a las acusaciones populares que actúen agrupadas. Libertad Digital sitúa a la cónsul en el centro de la investigación."
+   ],
+   "por_que_importa": "La ley de nietos permite obtener la nacionalidad a descendientes de españoles; si hubo manipulación de plazos, afecta a la validez de nacionalidades concedidas y a la confianza en el sistema.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "ley de nietos",
+    "audiencia nacional",
+    "santiago pedraz",
+    "nacionalidad",
+    "méxico",
+    "consulado"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Puede afectar a numerosos expedientes de nacionalidad y a la gestión consular; por ahora es una investigación en fase inicial.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Defiende la ley de nietos como reparación a los descendientes del exilio y pide que posibles fallos administrativos no se usen para desacreditarla. Señala que parte de las querellas vienen de entornos políticos contrarios a la ley.",
+    "centro": "Una ley legítima debe aplicarse con plazos y documentos limpios. Si se alteraron fechas, hay que depurar responsabilidades y revisar expedientes sin perjudicar a quienes cumplieron las normas.",
+    "derecha": "Ve indicios de que se forzaron los plazos para conceder nacionalidades de forma masiva y pide aclarar si hubo instrucciones políticas. Reclama revisar los expedientes afectados."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Pedirá transparencia al Ministerio de Exteriores y que se aclare si hubo instrucciones para alterar los plazos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Defenderá la ley de nietos y su aplicación, y pedirá esperar a la investigación judicial."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Como querellante, respaldará la investigación y pedirá revisar las nacionalidades concedidas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Defenderá la ley como reparación histórica y pedirá que no se criminalice a los solicitantes."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Defenderá la ley de memoria y advertirá contra el uso político de la causa contra los descendientes del exilio."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Auto del Juzgado Central de Instrucción n.º 5 de la Audiencia Nacional (juez Santiago Pedraz) por el que asume la investigación.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, El Mundo, ABC, La Vanguardia y 20minutos, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Investigación de la Audiencia Nacional sobre la 'ley de nietos' en el consulado de México",
+    "motivo": "Causa penal recién abierta que puede afectar a miles de expedientes de nacionalidad."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": null,
+   "id": "a111d95755",
+   "fecha": "2026-12-18T12:56:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+     "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos-20261218100124.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El juez Pedraz abre una investigación por presunta prevaricación por la 'ley de nietos'",
+     "url": "https://www.lavanguardia.com/politica/20261218/11711842/juez-pedraz-abre-investigacion-presunta-prevaricacion-ley-nietos.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+     "url": "https://www.abc.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-20261218101609-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El juez Pedraz investiga si hubo irregularidades en México en la concesión de la nacionalidad española por la 'ley de nietos'",
+     "url": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional investiga presuntas irregularidades en México con la \"ley de nietos\"",
+     "url": "https://www.larazon.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos_202612186b24fdb9ca3ee244ee0718da.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional investiga irregularidades en México con la ley de nietos",
+     "url": "https://www.eldebate.com/espana/20261218/audiencia-nacional-investiga-irregularidades-mexico-ley-nietos_493095.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Audiencia Nacional investiga presuntas irregularidades en el Consulado de España en Ciudad de México por la ley de nietos",
+     "url": "https://www.diariodesevilla.es/espana/audiencia-nacional-investiga-presuntas-irregularidades_0_2008770046.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El juez Pedraz abre una investigación contra la cónsul de México por nacionalidades fraudulentas con la Ley de Nietos",
+     "url": "https://www.libertaddigital.com/espana/2026-12-18/el-juez-pedraz-abre-una-investigacion-contra-la-consul-de-mexico-por-nacionalidades-fraudulentas-con-la-ley-de-nietos-7507273/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 4,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Puigdemont renuncia a su escaño en el Parlament el día que lo ocupa por primera vez desde 2017",
+   "entradilla": "El expresidente de la Generalitat y líder de Junts, Carles Puigdemont, anunció el 18 de diciembre en el pleno del Parlament que deja su acta de diputado, días después de regresar a España.",
+   "que_ha_pasado": [
+    "Puigdemont intervino en un pleno por primera vez en más de nueve años y anunció que renuncia al escaño: «Se ha cerrado el ciclo que me llevó al exilio».",
+    "No ejercerá como jefe de la oposición ni ha designado a quién lo hará, según El Confidencial. Afirmó que necesita «más calle que escaño».",
+    "En su intervención defendió como legítimos el referéndum del 1-O y la declaración de independencia.",
+    "Había regresado a España el sábado anterior. Tenía prevista una reunión con el president Salvador Illa en el Palau de la Generalitat."
+   ],
+   "por_que_importa": "Cierra la etapa de Puigdemont como diputado y obliga a Junts a reordenar su liderazgo en Cataluña, con efectos en la política catalana y en los apoyos parlamentarios en Madrid.",
+   "categoria": "politica",
+   "etiquetas": [
+    "carles puigdemont",
+    "junts",
+    "parlament",
+    "cataluña",
+    "salvador illa"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Cambio en el liderazgo de uno de los principales partidos catalanes con influencia en la política nacional.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Interpreta su regreso y su renuncia como señal de que la vía política ha sustituido al conflicto judicial, y como resultado de las medidas de desjudicialización. Ve una oportunidad para normalizar la relación con Cataluña.",
+    "centro": "Su salida del escaño abre una fase nueva en Junts sin un liderazgo parlamentario claro. Lo relevante será hacia dónde orienta el partido y si su presencia en la calle reactiva la tensión o la rebaja.",
+    "derecha": "Critica que vuelva sin haber respondido ante la justicia y que reivindique como legítimos el 1-O y la declaración de independencia. Considera que no hay arrepentimiento y que el desafío sigue abierto."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Criticará que reivindique la legitimidad del 1-O tras volver sin rendir cuentas y lo atribuirá a las cesiones del anterior Gobierno."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Lo presentará como prueba de normalización en Cataluña, aunque rechazará que defienda la unilateralidad."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechazará frontalmente su regreso y su discurso, y exigirá que responda ante los tribunales."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Valorará el fin de la etapa judicial y pedirá diálogo, sin compartir la vía unilateral."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Defenderá el fin de la represión judicial y el derecho a decidir, sin respaldar a Junts."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Diario de sesiones del Parlament de Catalunya, pleno del 18-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, elDiario.es, El Confidencial, El Mundo y Heraldo de Aragón, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Parlament de Catalunya",
+   "aviso": null,
+   "id": "a6643086ca",
+   "fecha": "2026-12-18T12:56:54+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Puigdemont renuncia a su escaño en el Parlament: \"Se ha cerrado el ciclo que me llevó al exilio\"",
+     "url": "https://www.europapress.es/catalunya/noticia-puigdemont-renuncia-escano-parlament-cerrado-ciclo-me-llevo-exilio-20261218092614.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Puigdemont deja su escaño en el Parlament: \"Hoy damos por cerrado el ciclo de la represión\"",
+     "url": "https://www.eldiario.es/catalunya/puigdemont-deja-escano-parlament-hoy-damos-cerrado-ciclo-represion_1_13745573.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont renuncia a su escaño en el Parlament sin designar líder de la oposición",
+     "url": "https://www.elconfidencial.com/espana/2026-12-18/puigdemont-renuncia-a-su-escano-en-el-parlamento-de-cataluna_4487317/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Puigdemont deja su acta de diputado y abandona el Parlament",
+     "url": "https://www.elmundo.es/cataluna/2026/12/18/6b24edcce85ece5e618b4590.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont renuncia a su escaño en el Parlamento de Cataluña: \"Se ha cerrado el ciclo que me llevó al exilio\"",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/puigdemont-renuncia-su-escano-parlamento-cataluna-2078205.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "VÍDEO | Puigdemont renuncia a su escaño en el Parlament: «Se ha cerrado el ciclo que me llevó al exilio»",
+     "url": "https://theobjective.com/videos/espana/2026-12-18/puigdemont-renuncia-escano-parlament/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Puigdemont renuncia a su escaño en el Parlamento de Cataluña",
+     "url": "https://www.diariodesevilla.es/espana/puigdemont-renuncia-escano-parlamento-cataluna_0_2008769048.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Parlament_Catalunya_Vista.JPG/1280px-Parlament_Catalunya_Vista.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Autor desconocido",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "origen": "https://commons.wikimedia.org/wiki/File:Parlament_Catalunya_Vista.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Ucrania vuelve a atacar el puente de Crimea y Rusia suspende el tráfico",
+   "entradilla": "Las autoridades rusas denunciaron el 18 de diciembre un nuevo ataque ucraniano contra el puente de Crimea, que une la península anexionada en 2014 con Rusia, y suspendieron temporalmente el tráfico.",
+   "que_ha_pasado": [
+    "El ataque se produjo de madrugada y obligó a interrumpir durante unas horas el tráfico, también el ferroviario.",
+    "Las autoridades rusas no han informado de víctimas ni han detallado los daños; el Kremlin asegura que se repararán lo antes posible.",
+    "Es la cuarta vez desde noviembre que Ucrania golpea esta infraestructura, según elDiario.es.",
+    "Según El Español, el ataque no logró derribar el último arco en pie del tramo ferroviario."
+   ],
+   "por_que_importa": "El puente es la principal vía de suministro terrestre de Rusia hacia Crimea, por lo que su estado influye en la logística militar de la guerra.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "crimea",
+    "guerra",
+    "puente de kerch"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Episodio militar relevante en la guerra, sin efectos directos inmediatos en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Una parte pide más esfuerzo diplomático para acabar la guerra y advierte del riesgo de escalada; otra respalda el derecho de Ucrania a defenderse de la invasión.",
+    "centro": "Ataque a un objetivo de valor militar dentro de una guerra de desgaste. Los datos sobre daños proceden de una sola parte; habrá que ver su efecto real en la logística rusa.",
+    "derecha": "Lo ve como prueba de que Ucrania puede golpear puntos estratégicos con apoyo occidental y pide mantener la ayuda militar y las sanciones a Rusia."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, La Vanguardia, elDiario.es y El Español, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Crimean Bridge Kerch",
+   "aviso": "La información sobre el ataque procede de las autoridades rusas; Ucrania no ha detallado su versión en el material recibido.",
+   "id": "4b96d66c23",
+   "fecha": "2026-12-18T12:56:54+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Rusia denuncia un ataque de Ucrania contra el puente de Crimea y corta el tráfico en la infraestructura",
+     "url": "https://www.europapress.es/internacional/noticia-rusia-denuncia-nuevo-ataque-ucrania-contra-puente-crimea-corta-trafico-infraestructura-20261218085800.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ucrania vuelve a atacar el puente de Crimea",
+     "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Ucrania vuelve a atacar el puente que conecta Rusia con Crimea",
+     "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rusia denuncia una nueva ofensiva de Ucrania sobre el puente de Crimea: \"El enemigo ha atacado de nuevo\"",
+     "url": "https://www.20minutos.es/internacional/rusia-denuncia-una-nueva-ofensiva-ucrania-sobre-puente-crimea-enemigo-ha-atacado-nuevo_7075164_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ucrania vuelve a bombardear el puente de Crimea pero no logra derribar el último arco en pie del tramo ferroviario",
+     "url": "https://www.elespanol.com/mundo/europa/20261218/ucrania-vuelve-bombardear-puente-crimea-no-logra-derribar-ultimo-arco-pie-tramo-ferroviario/1003744499694_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rusia denuncia un ataque de Ucrania contra el puente de Crimea y corta el tráfico",
+     "url": "https://theobjective.com/internacional/2026-12-18/rusia-ataque-ucrania-puente-crimea-2/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rusia denuncia un nuevo ataque de Ucrania contra el puente de Crimea y corta el tráfico en la infraestructura",
+     "url": "https://www.larazon.es/internacional/rusia-denuncia-nuevo-ataque-ucrania-puente-crimea-corta-trafico-infraestructura_202612186b24ecece379b114e4dfdca0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kerch._Crimean_Bridge_P5020707_2350.jpg/1280px-Kerch._Crimean_Bridge_P5020707_2350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Alexxx1979",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5020707_2350.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Asamblea de Madrid aprueba los últimos presupuestos de Ayuso antes de las elecciones, de 32.911 millones",
+   "entradilla": "La mayoría absoluta del PP aprobó el 18 de diciembre en la Asamblea de Madrid los presupuestos regionales de 2027, los cuartos y últimos de la legislatura.",
+   "que_ha_pasado": [
+    "Las cuentas suman 32.911 millones, un 7,3 % más que el año anterior y 5.350 millones más que en 2024.",
+    "Sanidad y Educación reciben unos 20.000 millones; crecen las partidas de natalidad y los conciertos educativos, que alcanzan 1.526 millones.",
+    "La partida de vivienda baja un 22 %, según El País.",
+    "La oposición criticó que el PP rechazara sus enmiendas. Según El País, Ayuso se ausentó del debate para firmar ejemplares de su libro."
+   ],
+   "por_que_importa": "Fija el gasto en sanidad, educación y vivienda de la Comunidad de Madrid para el año de las próximas elecciones autonómicas.",
+   "categoria": "politica",
+   "etiquetas": [
+    "isabel díaz ayuso",
+    "comunidad de madrid",
+    "presupuestos",
+    "educación concertada",
+    "vivienda"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Presupuesto de una comunidad autónoma que afecta a millones de habitantes.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Critica que se refuerce la concertada mientras la pública está en conflicto y que baje la inversión en vivienda en plena crisis de acceso. Reprocha al PP no haber aceptado ninguna enmienda.",
+    "centro": "Madrid aprueba presupuesto cada año, algo que no ocurre en el Estado. El debate de fondo es el reparto: más natalidad y concertada, menos vivienda. Conviene ver la ejecución real de cada partida.",
+    "derecha": "Destaca que Madrid tiene cuentas aprobadas mientras el Estado arrastra presupuestos prorrogados desde 2023, y que nueve de cada diez euros van a políticas sociales. Defiende la libertad de elección educativa."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defenderá unas cuentas que crecen en gasto social y natalidad y que contrastan con la prórroga de los Presupuestos del Estado."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Criticará el recorte en vivienda y el apoyo a la concertada frente a la educación pública."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Puede compartir el impulso a la natalidad, pero criticará el gasto que considere superfluo."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechazará la reducción en vivienda y la transferencia de fondos a la educación concertada y privada."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Denunciará la falta de inversión en vivienda pública y en sanidad y educación públicas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Proyecto de Ley de Presupuestos Generales de la Comunidad de Madrid para 2027, aprobado por la Asamblea de Madrid el 18-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, El Mundo, La Razón, elDiario.es y Libertad Digital, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Asamblea de Madrid",
+   "aviso": null,
+   "id": "ebc6add647",
+   "fecha": "2026-12-18T12:56:54+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Ayuso aprueba sus últimos presupuestos antes de las elecciones tras ausentarse del debate para firmar ejemplares de su libro",
+     "url": "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno de Ayuso aprueba los últimos presupuestos de la legislatura",
+     "url": "https://www.lavanguardia.com/local/madrid/20261218/11711650/gobierno-ayuso-aprueba-ultimos-presupuestos-legislatura-33-000-millones.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Ayuso aprueba unos presupuestos que refuerzan la educación privada y concertada en pleno conflicto con la pública",
+     "url": "https://www.eldiario.es/madrid/ayuso-aprueba-presupuestos-refuerzan-educacion-privada-concertada-pleno-conflicto-publica_1_13744974.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ayuso impone su mayoría y aprueba los cuartos Presupuestos de la legislatura, que rozan los 33.000 millones",
+     "url": "https://www.elmundo.es/madrid/2026/12/18/6b250eca21efa0422e8b457e.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Ayuso cierra la legislatura con 5.350 millones más de presupuesto que en 2024",
+     "url": "https://www.larazon.es/madrid/ayuso-cierra-legislatura-5350-millones-mas-presupuesto-que-2024_202612186b2518e2182d56027db42501.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Ayuso pone el broche a su legislatura de mayoría absoluta con la aprobación de sus cuartos Presupuestos",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-18/ayuso-pone-el-broche-a-su-legislatura-de-mayoria-absoluta-con-la-aprobacion-de-sus-cuartos-presupuestos-7507356/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Justin Timberlake revela que sufrió abusos sexuales a los tres años en una guardería",
+   "entradilla": "El cantante y actor estadounidense Justin Timberlake contó en su serie documental de Apple TV que sufrió abusos sexuales cuando tenía tres años.",
+   "que_ha_pasado": [
+    "Lo relata en el tercero de los cuatro capítulos de la serie documental que emite Apple TV.",
+    "Según explica junto a su familia, los hechos ocurrieron en una guardería de una iglesia bautista en Tennessee.",
+    "Asegura que los recuerda «de forma borrosa» y que afectaron profundamente a su familia."
+   ],
+   "por_que_importa": "Da visibilidad a los abusos sexuales en la infancia, un problema que a menudo se calla durante décadas.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "justin timberlake",
+    "abusos sexuales",
+    "infancia",
+    "apple tv",
+    "documental"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Testimonio personal de un famoso sin efectos prácticos directos, aunque con valor de sensibilización.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia, elDiario.es, Heraldo de Aragón y Libertad Digital, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tennessee",
+   "aviso": null,
+   "id": "64eebd410d",
+   "fecha": "2026-12-18T12:56:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Justin Timberlake confiesa que sufrió abusos sexuales a los 3 años en la guardería",
+     "url": "https://www.lavanguardia.com/gente/20261218/11711737/justin-timberlake-confiesa-sufrio-abusos-sexuales-3-anos-guarderia.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Justin Timberlake revela que sufrió abusos sexuales cuando era un niño de tres años",
+     "url": "https://www.eldiario.es/cultura/musica/justin-timberlake-revela-sufrio-abusos-sexuales-nino-tres-anos_1_13746148.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "«Sufrí abusos con 3 años»: la confesión más dura de Justin Timberlake",
+     "url": "https://www.elcorreo.com/gente-estilo/sufri-abusos-anos-confesion-dura-justin-timberlake-20261218073615-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Justin Timberlake revela que sufrió abusos sexuales cuando era un niño de tres años",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/justin-timberlake-revela-que-sufrio-abusos-sexuales-cuando-era-un-nino-tres-anos-2078186.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Justin Timberlake revela que sufrió abusos sexuales cuando tenía tres años",
+     "url": "https://www.larazon.es/cultura/justin-timberlake-revela-que-sufrio-abusos-sexuales-cuando-era-un-nino-de-tres-anos_202612186b24f763ca3ee244ee07149a.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Justin Timberlake cuenta en su documental que sufrió abusos sexuales con tres años",
+     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-18/justin-timberlake-cuenta-en-su-documental-que-sufrio-abusos-sexuales-con-tres-anos-7507245/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lake_Lindsey_in_David_Crockett_State_Park_%28June_2005%29.jpg/1280px-Lake_Lindsey_in_David_Crockett_State_Park_%28June_2005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Christopher Hollis",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Lake_Lindsey_in_David_Crockett_State_Park_(June_2005).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Bundesrat alemán aprueba crear un grupo de expertos que estudie la posible ilegalización de AfD",
+   "entradilla": "La Cámara Alta del Parlamento alemán aprobó el 18 de diciembre una iniciativa de diez estados federados para examinar, junto al Gobierno federal, si se inicia un procedimiento para prohibir el partido de extrema derecha Alternativa para Alemania (AfD).",
+   "que_ha_pasado": [
+    "La iniciativa crea un grupo de trabajo de expertos con el Gobierno federal.",
+    "Ese grupo analizará las posibilidades de iniciar un procedimiento de ilegalización; no supone todavía abrirlo.",
+    "La propuesta la impulsaron diez de los dieciséis estados federados."
+   ],
+   "por_que_importa": "La ilegalización de un partido con amplia representación sería una decisión excepcional en una democracia europea y afectaría a millones de votantes alemanes.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "alemania",
+    "afd",
+    "bundesrat",
+    "ilegalización",
+    "extrema derecha"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Paso preliminar en un debate de gran calado en Alemania, sin efectos directos en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Considera legítimo que una democracia se defienda de partidos que consideran contrarios a su orden constitucional, como prevé la ley alemana. Estudiarlo con expertos es una forma prudente de hacerlo.",
+    "centro": "Es solo un estudio preliminar; la decisión final correspondería al Tribunal Constitucional alemán con requisitos muy exigentes. El riesgo es reforzar el victimismo del partido si el proceso fracasa.",
+    "derecha": "Ve peligroso intentar prohibir a un partido con millones de votos en lugar de vencerlo en las urnas, y teme que se use la ley para apartar a rivales políticos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defenderá los mecanismos de protección de la democracia, pero con cautela ante prohibir a un partido votado."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Apoyará que la democracia alemana se defienda de la extrema derecha con los instrumentos legales."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Lo considerará un ataque a la libertad política y al voto de millones de ciudadanos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Respaldará estudiar la ilegalización de un partido que considera antidemocrático."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Apoyará frenar a la extrema derecha, aunque insistirá en combatir también sus causas sociales."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es, 20minutos, The Objective, La Razón y Diario de Sevilla, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Bundesrat Berlin",
+   "aviso": "La Razón habla de «luz verde a la resolución para ilegalizar el partido», pero el resto de medios precisa que solo se aprueba estudiar esa posibilidad.",
+   "id": "3905d3c563",
+   "fecha": "2026-12-18T12:56:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Cámara Alta alemana abre la puerta a estudiar una posible ilegalización de la ultraderechista AfD",
+     "url": "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Alemania abre la puerta a examinar una posible prohibición del partido ultraderechista AfD",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/18/alemania-abre-puerta-examinar-una-posible-prohibicion-partido-ultraderechista-afd-2078294.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Cámara Alta alemana abre la puerta a estudiar la ilegalización de Alternativa para Alemania",
+     "url": "https://www.20minutos.es/internacional/camara-alta-alemana-abre-puerta-estudiar-ilegalizacion-alternativa-para-alemania_7075320_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Cámara Alta de Alemania aprueba estudiar la posible ilegalización de AfD",
+     "url": "https://theobjective.com/internacional/2026-12-18/camara-alta-alemania-ilegalizacion-afd/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Cámara Alta alemana abre la puerta a estudiar una posible ilegalización del partido ultraderechista AfD",
+     "url": "https://www.larazon.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-partido-ultraderechista-afd_202612186b251b89187d0d4959bac627.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Alemania da un primer paso para la posible prohibición de la ultraderechista AfD",
+     "url": "https://www.diariodesevilla.es/mundo/alemania-da-primer-paso-posible_0_2008770493.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Flocci Nivis",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Mark Zuckerberg y Priscilla Chan anuncian el nacimiento de su cuarto hijo, Leo",
+   "entradilla": "El fundador y presidente de Meta, Mark Zuckerberg, anunció en Instagram el nacimiento de su cuarto hijo con Priscilla Chan, una semana después de hacer público el embarazo.",
+   "que_ha_pasado": [
+    "Zuckerberg compartió las primeras imágenes del recién nacido desde el hospital con el mensaje «Bienvenido, bebé Leo».",
+    "Es el primer hijo varón de la pareja, que tiene tres hijas de 11, 9 y 3 años.",
+    "La pareja se casó en 2011."
+   ],
+   "por_que_importa": "Noticia de la vida privada de uno de los empresarios tecnológicos más influyentes, sin efectos prácticos.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "mark zuckerberg",
+    "priscilla chan",
+    "meta",
+    "nacimiento"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, La Vanguardia, 20minutos y La Razón, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Meta headquarters Menlo Park",
+   "aviso": null,
+   "id": "f137f433fc",
+   "fecha": "2026-12-18T12:56:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Mark Zuckerberg y su esposa, Priscilla Chan, dan la bienvenida a su cuarto hijo una semana después de anunciar el embarazo",
+     "url": "https://elpais.com/gente/2026-12-18/mark-zuckerberg-y-su-esposa-priscilla-chan-dan-la-bienvenida-a-su-cuarto-hijo-una-semana-despues-de-anunciar-el-embarazo.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mark Zuckerberg y Priscilla Chan dan la bienvenida a su cuarto hijo: el clásico nombre elegido y su presentación desde el hospital",
+     "url": "https://www.lavanguardia.com/gente/20261218/11711898/mark-zuckerberg-priscilla-chan-dan-bienvenida-cuarto-hijo-clasico-nombre-elegido-presentacion-hospital.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mark Zuckerberg y Priscilla Chan tienen a su cuarto hijo: \"Bienvenido, pequeño Leo\"",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/mark-zuckerberg-priscilla-chan-tienen-cuarto-hijo-bienvenido-pequeno-leo-2078270.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mark Zuckerberg y Priscilla Chan dan la bienvenida a Leo, su cuarto hijo",
+     "url": "https://www.20minutos.es/gente/mark-zuckerberg-priscilla-chan-dan-bienvenida-leo-su-cuarto-hijo-primer-varon_7075079_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Mark Zuckerberg y Priscilla Chan presentan a Leo, su cuarto hijo y primer varón",
+     "url": "https://www.larazon.es/gente/famosos/mark-zuckerberg-priscilla-chan-presentan-leo-cuarto-hijo-primer-varon_202612186b24d353a7447d0a78c53710.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La firma de hipotecas sobre viviendas cae un 19,6 % en octubre, hasta 41.626",
+   "entradilla": "Las hipotecas firmadas sobre viviendas en octubre fueron 41.626, un 19,6 % menos que un año antes, según los datos publicados el 18 de diciembre.",
+   "que_ha_pasado": [
+    "Se constituyeron 41.626 hipotecas sobre viviendas, un 19,6 % menos que en octubre del año anterior.",
+    "El importe medio fue de 177.093 euros, un 4,7 % más que hace un año.",
+    "El tipo de interés medio se situó en el 3,03 %.",
+    "La caída llega tras las subidas de agosto y septiembre."
+   ],
+   "por_que_importa": "Indica que menos familias están comprando vivienda con préstamo y que los préstamos son cada vez más caros, en plena crisis de acceso a la vivienda.",
+   "categoria": "economia",
+   "etiquetas": [
+    "hipotecas",
+    "vivienda",
+    "mercado inmobiliario",
+    "tipos de interés"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Dato que refleja el acceso a la vivienda en propiedad para un colectivo amplio.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ve en el dato la prueba de que la vivienda se ha vuelto inaccesible: menos operaciones y préstamos más altos. Reclama más vivienda pública y medidas contra la especulación.",
+    "centro": "Un mes no hace tendencia, sobre todo tras dos meses de subidas. El dato a vigilar es si continúa la caída mientras sube el importe medio, señal de precios cada vez más altos.",
+    "derecha": "Atribuye el frenazo a la falta de oferta y a la inseguridad jurídica, y defiende liberar suelo y bajar impuestos a la compra de primera vivienda."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Lo usará para defender su plan de más oferta de vivienda y rebaja fiscal a la compra de primera vivienda."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Achacará el dato a los tipos de interés y defenderá su política de vivienda pública y protección al inquilino."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Lo presentará como fracaso de las políticas de vivienda de los últimos años."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Insistirá en que el problema es el precio y en la necesidad de un parque público de alquiler."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Reclamará intervenir los precios y limitar la compra especulativa."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "datos",
+     "descripcion": "Estadística de Hipotecas del Instituto Nacional de Estadística (INE), octubre de 2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, Cinco Días, elDiario.es y El Correo, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "edificio viviendas España",
+   "aviso": "El Correo cifra la caída en un 24 %; el resto de medios da un 19,6 %.",
+   "id": "1fd7414561",
+   "fecha": "2026-12-18T12:56:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+     "url": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+     "url": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones",
+     "url": "https://www.eldiario.es/economia/firma-hipotecas-cae-20-octubre-41-626-operaciones_1_13745829.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El mercado hipotecario confirma su desaceleración al caer un 24%",
+     "url": "https://www.elcorreo.com/economia/mercado-hipotecario-confirma-desaceleracion-caer-20261218092929-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Valencia vende a Acciona el solar de Mestalla por 150 millones para construir viviendas",
+   "entradilla": "El Valencia CF ha hecho oficial la venta de los terrenos del estadio de Mestalla a Acciona por 150 millones de euros, para levantar viviendas y zonas comerciales.",
+   "que_ha_pasado": [
+    "Acciona pagará 150 millones al club y se encargará de derribar el estadio.",
+    "El proyecto incluye viviendas, zonas comerciales y terciarias.",
+    "Mestalla, con 104 años, es el estadio más antiguo de los que siguen en uso en Primera División, según El Español."
+   ],
+   "por_que_importa": "Aporta suelo para vivienda en el centro de Valencia y financiación al club para su nuevo estadio; cambia un espacio simbólico de la ciudad.",
+   "categoria": "economia",
+   "etiquetas": [
+    "valencia cf",
+    "mestalla",
+    "acciona",
+    "vivienda",
+    "urbanismo"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Operación urbanística que afecta sobre todo a la ciudad de Valencia.",
+   "ambito": "local",
+   "visiones": {
+    "izquierda": "Pregunta qué parte de las viviendas será asequible o protegida y advierte del riesgo de que un suelo céntrico se destine a vivienda de precio alto.",
+    "centro": "La operación da liquidez al club y suelo a la ciudad. Lo decisivo será el tipo de vivienda y los plazos del nuevo estadio, que no detalla el material recibido.",
+    "derecha": "La ve como una operación privada que libera suelo para vivienda sin coste para el contribuyente y ayuda a sanear el club."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Comunicado del Valencia CF sobre la venta del solar de Mestalla, 18-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, Cinco Días, El Español y Las Provincias, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio de Mestalla",
+   "aviso": "El material recibido no detalla cuántas viviendas se construirán ni cuántas serán protegidas.",
+   "id": "37ed23c669",
+   "fecha": "2026-12-18T12:56:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+     "url": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+     "url": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Acciona firma la compra del solar de Mestalla: pagará 150 millones al Valencia CF y se hará cargo de derribar el estadio",
+     "url": "https://www.elespanol.com/valencia/deportes/20261218/acciona-firma-compra-solar-mestalla-pagara-millones-valencia-cf-hara-cargo-derribar-estadio/1003744499805_0.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Valencia hace oficial la venta del solar de Mestalla a Acciona",
+     "url": "https://www.lasprovincias.es/valenciacf/valencia-oficial-venta-solar-mestalla-acciona-20261218124111-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere un hombre de 73 años atropellado por un camión de la basura en Madrid",
+   "entradilla": "Un hombre de 73 años murió en la mañana del 18 de diciembre tras ser atropellado por un camión de recogida de basura en la calle Illescas, en el distrito madrileño de Latina.",
+   "que_ha_pasado": [
+    "El atropello ocurrió hacia las 8.30 en una zona alejada del paso de peatones.",
+    "Cuando llegó el Samur-Protección Civil, la víctima estaba en parada cardiorrespiratoria y tenía lesiones irreversibles.",
+    "Los sanitarios intentaron reanimarle sin éxito."
+   ],
+   "por_que_importa": "Recuerda los riesgos para los peatones mayores en el tráfico urbano y en las maniobras de vehículos pesados.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "madrid",
+    "latina",
+    "atropello",
+    "samur",
+    "seguridad vial"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Suceso grave pero individual, sin efectos más allá de los afectados.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 20minutos, La Razón y Libertad Digital, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Latina Madrid calle",
+   "aviso": null,
+   "id": "1dff517cdf",
+   "fecha": "2026-12-18T12:56:56+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere un hombre de 73 años tras ser atropellado por un camión de la basura en Madrid",
+     "url": "https://elpais.com/espana/madrid/2026-12-18/muere-un-hombre-de-73-anos-tras-ser-atropellado-por-un-camion-de-la-basura-en-madrid.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un hombre de 73 años atropellado por un camión de la basura en la Latina",
+     "url": "https://www.20minutos.es/madrid/muere-un-hombre-73-anos-atropellado-por-un-camion-basura-latina_7075190_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un hombre de 73 años atropellado por un camión de la basura en Madrid",
+     "url": "https://www.larazon.es/madrid/muere-hombre-73-anos-atropellado-camion-basura-madrid_202612186b24fdf0e379b114e4dfe7ce.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un hombre de 73 años atropellado por un camión de la basura en Madrid",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-18/muere-un-hombre-de-73-anos-atropellado-por-un-camion-de-la-basura-en-madrid-7507282/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La fragata 'Santa María' aborda en el golfo de Adén un petrolero sin bandera de la 'flota fantasma' rusa",
+   "entradilla": "La fragata española 'Santa María', integrada en la misión europea Atalanta, abordó en el golfo de Adén un petrolero incluido en la lista de sanciones de la UE y sospechoso de formar parte de la 'flota fantasma' rusa.",
+   "que_ha_pasado": [
+    "La inspección confirmó que el buque navegaba sin pabellón, es decir, sin nacionalidad.",
+    "El petrolero figura en la lista de buques sancionados por la Unión Europea y se dirigía a Omán.",
+    "Según el comunicado de Atalanta, el abordaje se hizo sin heridos ni daños materiales.",
+    "Libertad Digital señala que la inspección abre la puerta a posibles actuaciones de las autoridades de Omán."
+   ],
+   "por_que_importa": "La 'flota fantasma' permite a Rusia vender petróleo esquivando las sanciones europeas; estos controles buscan hacerlas efectivas.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "armada",
+    "fragata santa maría",
+    "operación atalanta",
+    "flota fantasma",
+    "sanciones a rusia"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Acción militar puntual en aplicación de sanciones, sin efectos directos para la mayoría de ciudadanos.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Apoya aplicar las sanciones aprobadas por la UE, aunque pide que la participación militar española se limite a misiones con mandato claro y legal.",
+    "centro": "Es una actuación dentro del mandato de una misión europea y sin incidentes. Su efecto depende de lo que hagan después las autoridades de Omán con el buque.",
+    "derecha": "Lo valora como muestra de la capacidad de la Armada y del compromiso de España con sus aliados frente a Rusia."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Respaldará a la Armada y la aplicación de las sanciones europeas contra Rusia."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Destacará el papel de España en las misiones de la UE y en el cumplimiento de las sanciones."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Valorará la actuación de la Armada en defensa de la seguridad marítima."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Apoyará las sanciones, pero pedirá priorizar la vía diplomática y limitar la escalada militar."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Expresará reservas sobre la participación militar en operaciones vinculadas a la guerra."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Comunicado de la Operación Atalanta (EU NAVFOR) sobre el abordaje del petrolero en el golfo de Adén.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, El Mundo, La Razón, El Debate y Libertad Digital, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "fragata Santa María F81",
+   "aviso": null,
+   "id": "e4b1af811e",
+   "fecha": "2026-12-18T12:56:56+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Última hora política, en directo: La fragata española 'Santa María' aborda un petrolero de la 'flota fantasma' rusa",
+     "url": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-puigdemont-vuelve-parlament-numero-dos-marlaska-declara-ceuta-20261218080139.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La fragata 'Santa María' aborda un nuevo petrolero ruso de la 'flota fantasma' de Putin",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b251d29fc6c83fa2e8b457b.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La fragata española 'Santa María' intercepta otro petrolero vinculado a la flota fantasma rusa en el golfo de Adén",
+     "url": "https://www.larazon.es/espana/defensa/fragata-espanola-santa-maria-intercepta-otro-petrolero-vinculado-flota-fantasma-rusa-golfo-aden_202612186b2514e1e379b114e4dff8f8.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Una fragata española efectúa un control de bandera en un buque cisterna vinculado a la flota rusa en la sombra",
+     "url": "https://www.eldebate.com/espana/defensa/20261218/fragata-espanola-efectua-control-bandera-buque-cisterna-vinculado-flota-rusa-sombra_493254.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Golpe de la Armada en el Índico: aborda en el golfo de Adén a otro petrolero sin bandera de la flota fantasma rusa",
+     "url": "https://www.libertaddigital.com/defensa/2026-12-18/golpe-de-la-armada-en-el-indico-aborda-en-el-golfo-de-aden-a-otro-petrolero-sin-bandera-de-la-flota-fantasma-rusa-7507335/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 4
+   },
+   "imagen": null,
    "generado_por": "claude-suscripcion"
   }
  ]
