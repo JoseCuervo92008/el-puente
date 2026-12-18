@@ -1,971 +1,6 @@
 {
- "actualizado": "2026-12-17T20:26:35+00:00",
+ "actualizado": "2026-12-18T06:55:47+00:00",
  "noticias": [
-  {
-   "titular": "La UE fija 140 días de pesca en el Mediterráneo para 2027, tres menos que este año",
-   "entradilla": "Los ministros de Pesca de la UE cerraron en la madrugada de este miércoles las cuotas para 2027. España apoyó el acuerdo del Mediterráneo y votó en contra del del Atlántico.",
-   "que_ha_pasado": [
-    "La flota de arrastre del Mediterráneo podrá faenar unos 140 días en 2027, tres menos que en 2026.",
-    "La Comisión Europea había propuesto inicialmente un recorte del 32 %, según La Vanguardia.",
-    "España logró suavizar el recorte de la merluza sur, pero votó en contra de la propuesta para el Atlántico.",
-    "Varios medios coinciden en calificar el resultado de «agridulce» para España."
-   ],
-   "por_que_importa": "Afecta a los ingresos de las flotas pesqueras del Mediterráneo y del Atlántico y a los puertos que dependen de ellas durante todo 2027.",
-   "categoria": "economia",
-   "etiquetas": [
-    "pesca",
-    "unión europea",
-    "mediterráneo",
-    "merluza",
-    "cuotas pesqueras"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta a un sector concreto pero amplio, con peso en varias comunidades costeras.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "La reducción gradual de días busca recuperar caladeros sobreexplotados, condición para que la pesca tenga futuro. Haber evitado el recorte del 32 % muestra que se puede proteger el empleo sin renunciar a la sostenibilidad.",
-    "centro": "El resultado limita el daño respecto a la propuesta inicial, pero sigue reduciendo la actividad y España no logró apoyos en el Atlántico. Falta conocer el detalle de las cuotas por especie y los datos científicos que justifican cada recorte.",
-    "derecha": "Cada año se recortan días a una flota que ya opera al límite de su rentabilidad. Votar en contra del Atlántico evidencia que la negociación española no consiguió defender a sus pescadores en Bruselas."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Valoraría que se evitara el recorte inicial, pero criticaría que el Gobierno no frenara la pérdida de días ni lograra un acuerdo aceptable en el Atlántico."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defendería que la negociación española redujo de forma importante el recorte propuesto por la Comisión y protegió a la flota."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Rechazaría nuevos recortes y culparía a la política pesquera europea de asfixiar al sector."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Apoyaría combinar la recuperación de los caladeros con ayudas a los pescadores afectados."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente para estimar su posición concreta sobre este acuerdo."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: acuerdo de cuotas pesqueras para 2027",
-     "url": "https://www.europapress.es/economia/noticia-ue-acuerda-cuotas-pesqueras-2027-140-dias-faena-mediterraneo-20261216035712.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: 140 días en 2027, tres menos que este año",
-     "url": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: España amortigua el recorte del 32 % propuesto por la Comisión",
-     "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "barcos pesqueros puerto Mediterráneo",
-   "aviso": null,
-   "id": "d91b3b6bc9",
-   "fecha": "2026-12-16T06:55:41+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo",
-     "url": "https://www.europapress.es/economia/noticia-ue-acuerda-cuotas-pesqueras-2027-140-dias-faena-mediterraneo-20261216035712.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres menos que este año",
-     "url": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
-     "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres menos que este año",
-     "url": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La UE acuerda las cuotas de pesca para 2027 \"con sabor agridulce\" para España",
-     "url": "https://www.elmundo.es/economia/2026/12/16/6b222d46e4d4d84f788b45a2.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de actividad en el Mediterráneo",
-     "url": "https://theobjective.com/economia/2026-12-16/ue-cuotas-pesqueras-mediterraneo/"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La UE acuerda 140 días de pesca en el Mediterráneo y deja un sabor «agridulce» para España",
-     "url": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los países de la UE acuerdan las cuotas de pesca para 2027 \"con sabor agridulce\"",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/16/paises-ue-acuerdan-cuotas-pesca-2027-sabor-agridulce-2077589.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los países de la UE acuerdan las cuotas de pesca para 2027",
-     "url": "https://www.diariodesevilla.es/economia/paises-ue-acuerdan-cuotas-pesca-2027_0_2008751351.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Planas se despide con otro hachazo \"agridulce\" a la pesca en el Mediterráneo",
-     "url": "https://www.libertaddigital.com/libremercado/2026-12-16/planas-se-despide-con-otro-hachazo-agridulce-a-la-pesca-en-el-mediterraneo-7506137/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 5,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Cuba anuncia el indulto de 709 presos por Navidad y lo comunica al papa León XIV",
-   "entradilla": "El Gobierno cubano anunció este martes un indulto presidencial a 709 personas condenadas, antes de que cumplan su pena, con motivo de la Navidad.",
-   "que_ha_pasado": [
-    "El Gobierno de Cuba concederá un «indulto presidencial» a 709 personas «sancionadas», según su comunicado.",
-    "Afirma haber trasladado la decisión al papa León XIV en el marco de sus «relaciones respetuosas y fluidas» con la Santa Sede.",
-    "El Español lo describe como la tercera excarcelación del año en Cuba.",
-    "El anuncio coincide con el indulto de más de 1.000 presos decretado en Venezuela.",
-    "El Gobierno no ha detallado quiénes son los beneficiarios ni si incluye presos políticos."
-   ],
-   "por_que_importa": "Puede afectar a cientos de familias cubanas y se lee como un gesto ante el Vaticano y la comunidad internacional, aunque su alcance real es desconocido.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "cuba",
-    "indulto",
-    "presos",
-    "santa sede",
-    "león xiv"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta directamente a cientos de personas en otro país; efecto indirecto limitado en España.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Cualquier excarcelación es positiva y el diálogo con la Santa Sede demuestra que la vía diplomática da resultados. Debería animar a reducir las sanciones que agravan la situación de la población.",
-    "centro": "Es una buena noticia para los liberados, pero sin la lista de beneficiarios no se puede saber si hay presos políticos ni si es algo más que un gesto. La transparencia sobre los nombres es la clave para valorarlo.",
-    "derecha": "Un régimen que encarcela por motivos políticos usa los indultos como propaganda y moneda de cambio. Mientras no haya liberaciones verificables de presos políticos, la presión internacional debe mantenerse."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Exigiría que el indulto incluya a presos políticos y sea verificable, sin relajar la presión sobre el régimen cubano."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Valoraría el gesto y el papel del Vaticano, y pediría que se amplíe a todos los presos por motivos políticos."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Lo consideraría propaganda de una dictadura y rechazaría cualquier concesión al Gobierno cubano."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Lo vería como un paso positivo del diálogo y defendería levantar sanciones que afectan a la población."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Lo presentaría como un gesto humanitario y criticaría el bloqueo de Estados Unidos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: comunicado del Gobierno cubano sobre el indulto a 709 personas",
-     "url": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: indulto navideño para más de 700 personas",
-     "url": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "La Habana Capitolio",
-   "aviso": "El Gobierno cubano no ha publicado la lista de beneficiarios; el alcance del indulto no se puede verificar.",
-   "id": "9c712e7622",
-   "fecha": "2026-12-16T06:55:41+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Cuba anuncia un indulto navideño para más de 700 personas",
-     "url": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Cuba sigue la estela venezolana y anuncia el indulto, de alcance desconocido, de 700 'sancionados'",
-     "url": "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
-     "url": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno de Cuba anuncia la tercera excarcelación del año: indultará a 709 presos tras hablar con el Papa León XIV",
-     "url": "https://www.elespanol.com/mundo/america/20261216/gobierno-cuba-anuncia-tercera-excarcelacion-ano-indultara-presos-hablar-papa-leon-xiv/1003744496417_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en el marco del diálogo con el Vaticano",
-     "url": "https://theobjective.com/internacional/2026-12-16/cuba-indulto-presos-navidad/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
-     "url": "https://www.larazon.es/internacional/gobierno-cuba-anuncia-indulto-709-presos-motivo-navidad_202612166b21e6b6240ec7200c5aca8f.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Barcelona gana 0-3 al Zaragoza y pasa a octavos de la Copa del Rey",
-   "entradilla": "El Barcelona venció 0-3 al Real Zaragoza el martes en Zaragoza y se clasificó para los octavos de final de la Copa del Rey.",
-   "que_ha_pasado": [
-    "Los tres goles llegaron de cabeza en la primera parte: dos de Gabriel Jesus y uno de Karim Adeyemi.",
-    "Joao Cancelo dio las tres asistencias y después fue expulsado.",
-    "El Zaragoza no logró acercarse en el marcador pese al ambiente de su estadio.",
-    "El Barcelona llegaba como líder de Primera División."
-   ],
-   "por_que_importa": "El Barcelona sigue vivo en la Copa y el Zaragoza queda eliminado.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "fútbol",
-    "copa del rey",
-    "fc barcelona",
-    "real zaragoza",
-    "gabriel jesus"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos para la mayoría.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: crónica del Zaragoza-Barcelona",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263599/barca-no-entiende-sorpresas-gana-zaragoza-octavos-copa.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: crónica del partido",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/15/partido-copa-real-zaragoza-barcelona-cronica-resultado-goles-2077526.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Zaragoza estadio fútbol",
-   "aviso": null,
-   "id": "9cb2251a99",
-   "fecha": "2026-12-16T06:55:41+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La cabeza del Barça puede con el corazón del Zaragoza",
-     "url": "https://elpais.com/deportes/futbol/2026-12-15/la-cabeza-del-barca-tumba-al-zaragoza.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Gabriel Jesus fulmina los sueños del Zaragoza con un doblete de cabeza y mete al Barça en octavos",
-     "url": "https://www.elmundo.es/deportes/futbol/2026/12/15/6b21b99b21efa0c60b8b4594.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Con la cabeza alta: el Real Zaragoza no puede con un gran Barça (0-3)",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/15/partido-copa-real-zaragoza-barcelona-cronica-resultado-goles-2077526.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Barça no entiende de sorpresas, gana en Zaragoza y ya está en octavos de Copa",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263599/barca-no-entiende-sorpresas-gana-zaragoza-octavos-copa.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Gobierno en funciones deja el indulto al exfiscal general para su último Consejo de Ministros",
-   "entradilla": "Pedro Sánchez dejó pendiente para su último Consejo de Ministros la decisión sobre el indulto al exfiscal general Álvaro García Ortiz, condenado por el Tribunal Supremo.",
-   "que_ha_pasado": [
-    "El Gobierno en funciones aplaza al último Consejo de Ministros antes del traspaso de poderes la decisión sobre el indulto.",
-    "Sánchez ya dijo en campaña que «no descartaba» el indulto y el ministro Félix Bolaños situó el debate en cuándo hacerlo.",
-    "García Ortiz tiene recurrido ante el Tribunal Constitucional la sentencia del Supremo que lo condenó.",
-    "Compromís ha expresado su apoyo al indulto.",
-    "El Gobierno evitó cuestionar que Feijóo incorpore a Vox al traspaso de poderes."
-   ],
-   "por_que_importa": "Sería un indulto del Gobierno saliente a quien dirigió la Fiscalía bajo su mandato, una decisión que afecta a la confianza en la separación entre Gobierno, Fiscalía y tribunales.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "indulto",
-    "álvaro garcía ortiz",
-    "fiscalía general",
-    "gobierno en funciones",
-    "tribunal supremo"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Afecta a una institución clave del Estado y al uso del derecho de gracia.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La condena del Supremo fue muy discutida desde el punto de vista de los derechos fundamentales, y el indulto corrige lo que se ve como un castigo desproporcionado. Además, el Constitucional aún no ha resuelto el recurso.",
-    "centro": "El indulto es legal, pero que lo conceda un Gobierno en funciones a su propio fiscal general en su último Consejo plantea un problema de apariencia. Lo más limpio sería esperar al Constitucional o justificarlo con detalle.",
-    "derecha": "Indultar al fiscal general nombrado por el mismo Gobierno, condenado por el Supremo y en el último día de mandato, es usar el derecho de gracia en beneficio propio. Debilita la autoridad de los tribunales."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Lo consideraría un abuso del indulto por parte de un Gobierno saliente para proteger a alguien de su confianza."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defendería que la condena fue injusta y que el indulto es una herramienta legal para corregirla."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Lo calificaría de autoindulto y exigiría responsabilidades al Gobierno saliente."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Apoyaría el indulto al entender que la condena vulneró derechos fundamentales del exfiscal."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Presentaría la condena como un caso de persecución judicial y respaldaría el indulto."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: el indulto queda pendiente del último Consejo de Ministros",
-     "url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: cronología de la posición del Gobierno sobre el indulto",
-     "url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: artículo de opinión a favor del indulto",
-     "url": "https://www.eldiario.es/contracorriente/indulto-fiscal-general_132_13738472.html"
-    }
-   ],
-   "registro": [
-    {
-     "id": "juicio-fiscal-general",
-     "actualizacion": "El Gobierno en funciones deja la decisión sobre el indulto a García Ortiz para su último Consejo de Ministros."
-    }
-   ],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Fiscalía General del Estado Madrid",
-   "aviso": null,
-   "id": "61c7e26371",
-   "fecha": "2026-12-16T06:55:41+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
-     "url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Sobre el indulto del fiscal general del Estado",
-     "url": "https://www.eldiario.es/contracorriente/indulto-fiscal-general_132_13738472.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno lleva al límite el indulto al ex fiscal general del Estado",
-     "url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Compromís, siempre que sí a Sánchez: también apoya el indulto del exfiscal general del Estado",
-     "url": "https://www.lasprovincias.es/politica/compromis-siempre-sanchez-apoya-indulto-exfiscal-general-20261215120733-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Jensen Huang, jefe de Nvidia, admite ante el Congreso de EE UU relaciones con más mujeres extranjeras",
-   "entradilla": "El consejero delegado de Nvidia reconoció la semana pasada, en una reunión a puerta cerrada en el Congreso de EE UU, haber mantenido relaciones sexuales con más mujeres extranjeras, según The New York Times.",
-   "que_ha_pasado": [
-    "La información procede de The New York Times y la recogen El País y ABC.",
-    "Según ABC, Huang dijo que hubo más mujeres extranjeras además de una presunta espía china investigada por contrabando de chips avanzados a China.",
-    "ABC añade que en una comparecencia anterior, bajo juramento, Huang lo había cuestionado.",
-    "La reunión fue a puerta cerrada, sin transcripción pública."
-   ],
-   "por_que_importa": "Nvidia fabrica los chips clave de la inteligencia artificial, y el caso toca el control de exportaciones de tecnología a China y la credibilidad del testimonio de su máximo responsable.",
-   "categoria": "tecnologia",
-   "etiquetas": [
-    "nvidia",
-    "jensen huang",
-    "congreso de ee uu",
-    "chips",
-    "china"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a una empresa global clave, sin efectos directos inmediatos para los ciudadanos españoles.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "El caso muestra que los grandes directivos tecnológicos tienen un poder enorme con poca rendición de cuentas. Si mintió bajo juramento, debe responder como cualquier ciudadano.",
-    "centro": "Lo relevante no es la vida privada de Huang, sino si hubo riesgo de fuga de tecnología y si sus declaraciones bajo juramento fueron exactas. Hay que esperar a lo que concluya el Congreso.",
-    "derecha": "La preocupación central es la seguridad nacional: China busca acceso a chips avanzados por cualquier vía. El Congreso hace bien en investigar a fondo, sea quien sea el directivo."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, citando a The New York Times",
-     "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: contexto de la investigación por contrabando de chips",
-     "url": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Nvidia sede Santa Clara",
-   "aviso": "La información procede de una reunión a puerta cerrada y la publica un único medio original (The New York Times).",
-   "id": "409a0d4d4f",
-   "fecha": "2026-12-16T06:55:41+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
-     "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
-     "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Jensen Huang tuvo relaciones sexuales con más mujeres extranjeras, pese a que lo cuestionó bajo juramento",
-     "url": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Jensen Huang reconoce aún más relaciones con mujeres extranjeras",
-     "url": "https://www.lavanguardia.com/economia/20261216/11709705/jensen-huang-relaciones-reconoce-nvidia.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
-     "url": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Jensen Huang, CEO de Nvidia, admite haber mantenido más relaciones con mujeres extranjeras de las que se conocían hasta ahora",
-     "url": "https://www.larazon.es/internacional/jensen-huang-ceo-nvidia-reconoce-haber-tenido-mas-relaciones-extramatrimoniales-mujeres-extranjeras_202612166b2263fd13cce313d6129667.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El nuevo Gobierno de Israel reconoce los abusos de colonos y devolverá a su embajadora a España",
-   "entradilla": "El Gobierno de Gadi Eisenkot admite que su predecesor no hizo lo suficiente contra la violencia de colonos extremistas y busca recomponer la relación con la UE.",
-   "que_ha_pasado": [
-    "El nuevo ministro de Exteriores israelí dijo que quienes reprochaban la violencia de colonos contra palestinos «tienen razón».",
-    "Israel devolverá a su embajadora a España y reabrirá su delegación en Irlanda, según elDiario.es.",
-    "Von der Leyen felicitó a Eisenkot y dijo que la UE está dispuesta a «resetear» la relación con Israel.",
-    "Eisenkot viajará la próxima semana a Mar-a-Lago para reunirse con Trump y negocia una visita posterior a Mohamed VI en Rabat."
-   ],
-   "por_que_importa": "Reabre la relación diplomática entre España e Israel y puede cambiar la posición de la UE en Oriente Medio.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "israel",
-    "gadi eisenkot",
-    "unión europea",
-    "colonos",
-    "cisjordania"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Cambio diplomático relevante que afecta a la relación bilateral de España y a la política exterior europea.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Reconocer la violencia de los colonos es un paso necesario, pero las palabras deben ir acompañadas de hechos sobre el terreno. La presión europea ha servido y no debe levantarse antes de ver cambios.",
-    "centro": "Es un giro de tono claro y la vuelta de la embajadora normaliza un canal que estaba roto. Falta saber si habrá medidas concretas en Cisjordania y Gaza.",
-    "derecha": "Un Gobierno israelí que tiende la mano merece respuesta: romper relaciones solo aisló a España. Hay que aprovechar la ocasión para recuperar influencia en la región."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Defendería normalizar la relación con Israel y criticaría que España se aislara durante la etapa anterior."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Valoraría el reconocimiento de los abusos, pero condicionaría la normalización a hechos verificables."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Apoyaría restablecer plenamente las relaciones con Israel."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Exigiría medidas concretas contra la ocupación antes de relajar la presión diplomática."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Rechazaría normalizar relaciones mientras continúe la ocupación de los territorios palestinos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: el nuevo Gobierno de Israel admite los abusos de los colonos",
-     "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-admite-abusos-colonos-e-normalizar-relacion-ue_1_13736829.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español: agenda de Eisenkot con Trump y Mohamed VI",
-     "url": "https://www.elespanol.com/mundo/africa/20261216/marruecos-prioridad-absoluta-nuevo-gobierno-israel-eisenkot-visitara-trump-justo-despues-mohamed-vi/1003744494974_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "hito",
-    "titulo": "Normalización de relaciones diplomáticas entre España e Israel",
-    "motivo": "El nuevo Gobierno israelí anuncia la vuelta de su embajadora; conviene seguir si se completa y en qué condiciones."
-   },
-   "busqueda_imagen": "Knéset Jerusalén",
-   "aviso": null,
-   "id": "92d8a932db",
-   "fecha": "2026-12-16T06:55:41+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Encuesta: ¿El nuevo gobierno de Israel contribuirá a la paz?",
-     "url": "https://www.lavanguardia.com/participacion/debates/20261215/11705687/encuesta-nuevo-gobierno-israel-contribuira-paz.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El nuevo Gobierno de Israel admite los abusos de los colonos e intenta normalizar la relación con la UE",
-     "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-admite-abusos-colonos-e-normalizar-relacion-ue_1_13736829.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Marruecos, prioridad absoluta del nuevo Gobierno de Israel: Eisenkot visitará a Trump y justo después a Mohamed VI",
-     "url": "https://www.elespanol.com/mundo/africa/20261216/marruecos-prioridad-absoluta-nuevo-gobierno-israel-eisenkot-visitara-trump-justo-despues-mohamed-vi/1003744494974_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Knesset_Menorah_P5200006.JPG/1280px-Knesset_Menorah_P5200006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Deror avi",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Knesset_Menorah_P5200006.JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "National Geographic elige Teror, en Gran Canaria, como pueblo para visitar en diciembre",
-   "entradilla": "La revista destaca el casco histórico de Teror, su Basílica de Nuestra Señora del Pino y la decoración navideña con 800 flores de Pascua.",
-   "que_ha_pasado": [
-    "National Geographic ha señalado Teror como el pueblo más bonito de España para visitar en diciembre.",
-    "El municipio está en el interior de Gran Canaria.",
-    "La revista destaca su casco histórico y la Basílica de Nuestra Señora del Pino.",
-    "Durante estas semanas sus calles se decoran con 800 flores de Pascua."
-   ],
-   "por_que_importa": "Da visibilidad turística a un municipio del interior canario en temporada navideña.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "teror",
-    "gran canaria",
-    "turismo",
-    "national geographic",
-    "navidad"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Curiosidad con efecto local en el turismo.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: Teror, elegido por National Geographic",
-     "url": "https://www.eldiario.es/viajes/teror-escogido-national-geographic-pueblo-bonito-espana-visitar-diciembre-pm_1_13737289.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Basílica del Pino Teror",
-   "aviso": null,
-   "id": "2fe0fc1ff1",
-   "fecha": "2026-12-16T06:55:42+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Teror, escogido por 'National Geographic' como el pueblo más bonito de España para visitar en diciembre",
-     "url": "https://www.eldiario.es/viajes/teror-escogido-national-geographic-pueblo-bonito-espana-visitar-diciembre-pm_1_13737289.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Este es el pueblo más bonito de España para viajar en diciembre: leyendas que sorprendieron a Unamuno",
-     "url": "https://www.20minutos.es/viajes/destinos/teror-pueblo-mas-bonito-espana-viajar-diciembre-repleto-tesoros-leyendas-sorprendieron-unamuno_7069043_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El pueblo más bonito de España para visitar en diciembre, según 'National Geographic'",
-     "url": "https://www.eldebate.com/estilo-vida/viajar/20261216/pueblo-bonito-espana-visitar-diciembre-segun-national-geographic_491919.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Los clubes de LaLiga se dividen en dos bloques para elegir vicepresidente",
-   "entradilla": "Los clubes de Primera División están divididos en dos bloques ante la elección de la vicepresidencia de LaLiga, según el diario AS.",
-   "que_ha_pasado": [
-    "Los clubes de Primera se reparten en dos bloques para elegir al vicepresidente de LaLiga.",
-    "AS interpreta la votación como un pulso para medir apoyos ante las elecciones a la presidencia, previstas en un año."
-   ],
-   "por_que_importa": "Anticipa quién puede dirigir LaLiga y, con ello, el reparto de derechos televisivos y la relación con los clubes.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "laliga",
-    "fútbol",
-    "elecciones",
-    "clubes"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Asunto interno del fútbol profesional sin efectos directos en la mayoría.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: los clubes miden fuerzas y apoyos",
-     "url": "https://as.com/futbol/primera/juego-de-tronos-en-laliga-los-clubes-miden-fuerzas-y-apoyos-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "balón fútbol estadio",
-   "aviso": "Información de una sola fuente; no se detallan los candidatos ni la fecha de la votación.",
-   "id": "f573836524",
-   "fecha": "2026-12-16T06:55:42+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Juego de Tronos en LaLiga: los clubes miden fuerzas y apoyos",
-     "url": "https://as.com/futbol/primera/juego-de-tronos-en-laliga-los-clubes-miden-fuerzas-y-apoyos-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Historia_del_f%C3%BAtbol_en_Cartagena_%2820250307_101925%29.jpg/1280px-Historia_del_f%C3%BAtbol_en_Cartagena_%2820250307_101925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "P4K1T0",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "origen": "https://commons.wikimedia.org/wiki/File:Historia_del_f%C3%BAtbol_en_Cartagena_(20250307_101925).jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Laporte dice que vivió «episodios desagradables» con Francia y se declara orgulloso de elegir España",
-   "entradilla": "El central de la selección española Aymeric Laporte habló en Francia de su paso por las categorías francesas y de su decisión de jugar con España.",
-   "que_ha_pasado": [
-    "Laporte afirmó que con Francia «hubo episodios desagradables».",
-    "Dijo estar orgulloso de haber elegido jugar con España.",
-    "Señaló al seleccionador Didier Deschamps y elogió a Zinédine Zidane, según AS."
-   ],
-   "por_que_importa": "Aporta contexto sobre la decisión de uno de los centrales de la selección española de cambiar de selección.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "aymeric laporte",
-    "selección española",
-    "francia",
-    "deschamps",
-    "zidane"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Declaraciones de un futbolista sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: entrevista a Laporte en Francia",
-     "url": "https://as.com/futbol/internacional/laporte-se-sincera-en-francia-hubo-episodios-desagradables-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "selección española fútbol",
-   "aviso": null,
-   "id": "3b8ed1fd88",
-   "fecha": "2026-12-16T06:55:43+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Laporte se sincera en Francia: “Hubo episodios desagradables”",
-     "url": "https://as.com/futbol/internacional/laporte-se-sincera-en-francia-hubo-episodios-desagradables-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Selecci%C3%B3n_espa%C3%B1ola_de_f%C3%BAtbol_%281980%29.jpg/1280px-Selecci%C3%B3n_espa%C3%B1ola_de_f%C3%BAtbol_%281980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Iberia Airlines",
-    "licencia": "CC BY 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Selecci%C3%B3n_espa%C3%B1ola_de_f%C3%BAtbol_(1980).jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Chris Hemsworth y Elsa Pataky acuden juntos al estreno de «Avengers: Doomsday» en Los Ángeles",
-   "entradilla": "El actor australiano y la actriz española posaron juntos en la alfombra roja del estreno de «Avengers: Doomsday» en Los Ángeles.",
-   "que_ha_pasado": [
-    "Chris Hemsworth asistió al estreno de «Avengers: Doomsday» en Los Ángeles.",
-    "Le acompañó su pareja, la actriz española Elsa Pataky.",
-    "La pareja posó junta en la alfombra roja."
-   ],
-   "por_que_importa": "Es una noticia de sociedad sin efectos prácticos.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "elsa pataky",
-    "chris hemsworth",
-    "marvel",
-    "cine"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Curiosidad sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "¡Hola! (edición EE UU)",
-     "url": "https://www.hola.com/us/celebrities/20261215941142/chris-hemsworth-elsa-pataky-reunite-avengers-doomsday-premiere/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Los Ángeles alfombra roja",
-   "aviso": null,
-   "id": "2f9ecc3d87",
-   "fecha": "2026-12-16T06:55:44+00:00",
-   "fuentes": [
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Chris Hemsworth keeps Elsa Pataky close at the Avengers: Doomsday premiere",
-     "url": "https://www.hola.com/us/celebrities/20261215941142/chris-hemsworth-elsa-pataky-reunite-avengers-doomsday-premiere/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Premios_Goya_2026_-_%C3%81ngeles_Gonz%C3%A1lez_Sinde.jpg/1280px-Premios_Goya_2026_-_%C3%81ngeles_Gonz%C3%A1lez_Sinde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Pedro J Pacheco",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_%C3%81ngeles_Gonz%C3%A1lez_Sinde.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "La Fiscalía Europea pide al Parlamento Europeo levantar la inmunidad de Jorge Buxadé (Vox) para investigarle",
    "entradilla": "La Fiscalía Europea (EPPO) ha solicitado retirar la inmunidad al jefe de la delegación de Vox en la Eurocámara para investigar presuntas irregularidades en contrataciones de asistentes. Lo anunció este miércoles Roberta Metsola en el pleno de Estrasburgo.",
@@ -7812,11 +6847,27 @@
      "mirada": "derecha",
      "titulo": "La Fiscalía Europea acude a la sede de Vox para investigar un presunto fraude contra la UE",
      "url": "https://www.libertaddigital.com/espana/2026-12-17/la-fiscalia-europea-acude-a-la-sede-de-vox-para-investigar-un-presunto-fraude-contra-la-ue-7506738/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La UDEF concluye las pesquisas en la sede de Vox por la investigación por presunto fraude",
+     "url": "https://www.europapress.es/nacional/noticia-udef-concluye-pesquisas-sede-vox-investigacion-presunto-fraude-20261217203522.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Buxadé acusa a la Fiscalía Europea de intentar interferir en las negociaciones entre Vox y el PP",
+     "url": "https://www.diariodesevilla.es/espana/buxade-acusa-fiscalia-europea-interferir_0_2008765525.html"
     }
    ],
    "cobertura": {
     "izquierda": 3,
-    "centro": 3,
+    "centro": 5,
     "derecha": 6
    },
    "imagen": {
@@ -9317,6 +8368,921 @@
     "derecha": 2
    },
    "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Consumo alerta de patés de cuatro marcas con semillas tóxicas vendidos en España y otros cuatro países",
+   "entradilla": "La Agencia Española de Seguridad Alimentaria y Nutrición (Aesan) alertó este miércoles de varios patés contaminados con semillas de Abrus precatorius, una planta altamente tóxica.",
+   "que_ha_pasado": [
+    "Los productos afectados son de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu, según El País.",
+    "Las semillas pertenecen a la planta Abrus precatorius y son altamente tóxicas.",
+    "Según la Aesan, citada por Libertad Digital, pueden provocar vómitos con sangre, convulsiones y daños neurológicos.",
+    "Los patés se han distribuido en buena parte de España, también en Aragón, y en otros cuatro países europeos."
+   ],
+   "por_que_importa": "Quien tenga en casa patés de estas marcas debe comprobar la alerta de la Aesan y no consumirlos. Afecta a consumidores de casi todo el país.",
+   "categoria": "salud",
+   "etiquetas": [
+    "aesan",
+    "seguridad alimentaria",
+    "alerta sanitaria",
+    "consumo",
+    "abrus precatorius"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Riesgo grave para la salud con distribución en casi toda España y en otros países.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Alerta de la Agencia Española de Seguridad Alimentaria y Nutrición (Aesan) sobre patés con semillas de Abrus precatorius, publicada en su web.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, Heraldo de Aragón y Libertad Digital, 17-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "pâté jar",
+   "aviso": "Los medios no detallan los lotes concretos ni los cuatro países afectados. Consulte la alerta oficial de la Aesan antes de desechar un producto.",
+   "id": "8c60c8bff5",
+   "fecha": "2026-12-18T06:55:45+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+     "url": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Consumo alerta del potencial venenoso de patés vendidos en casi todo el país, también en Aragón",
+     "url": "https://www.heraldo.es/noticias/aragon/2026/12/17/consumo-alerta-potencial-venenoso-pates-vendidos-casi-todo-pais-tambien-aragon-2078044.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Consumo alerta de patés con una toxina mortal que se venden en media España y otros cuatro países",
+     "url": "https://www.libertaddigital.com/sociedad/2026-12-17/consumo-alerta-de-pates-con-una-toxina-mortal-que-se-venden-en-media-espana-y-otros-cuatro-paises-7506999/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El AVE Madrid-Sevilla vuelve a circular tras 50 días sin servicio por el accidente de Urda",
+   "entradilla": "El primer AVE entre Madrid y Sevilla desde el accidente de Urda circuló este miércoles, tras 50 días sin servicio.",
+   "que_ha_pasado": [
+    "Sevilla recupera la conexión de alta velocidad con Madrid después de 50 días cortada, según Diario de Sevilla.",
+    "El tren se detuvo durante el trayecto por un problema técnico a la altura de Adamuz, donde se produjo un primer accidente en enero, según El País.",
+    "La mayoría de los pasajeros viajó sin miedo, según la crónica de El País a bordo.",
+    "Los medios consultados no detallan qué obras o comprobaciones se han hecho en la línea antes de reabrirla."
+   ],
+   "por_que_importa": "Restablece la principal conexión ferroviaria entre Andalucía occidental y Madrid, usada a diario por miles de viajeros.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "ave",
+    "adif",
+    "renfe",
+    "sevilla",
+    "alta velocidad",
+    "accidente de urda"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a la movilidad de una comunidad autónoma entera y a la confianza en la red de alta velocidad.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La reapertura no cierra el asunto: la seguridad ferroviaria exige inversión pública sostenida en mantenimiento, y hay que saber por qué una línea troncal ha sufrido dos accidentes en un año.",
+    "centro": "Es una buena noticia para los viajeros que la línea vuelva a funcionar. Falta conocer el resultado de las investigaciones y si el parón del tren en Adamuz fue algo menor o un aviso.",
+    "derecha": "Cincuenta días sin AVE entre Madrid y Sevilla son un coste enorme para Andalucía. Debe depurarse la gestión de la red y pedir cuentas a los responsables del Ministerio de Transportes y Adif."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Probablemente celebre la reapertura, pero exija explicaciones sobre la gestión de la red y los accidentes."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Previsiblemente destaque la reapertura y la seguridad de la línea tras las comprobaciones."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Probablemente critique el tiempo sin servicio y reclame responsabilidades por el estado de la red."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Previsiblemente apoye la reapertura y pida más inversión pública en mantenimiento ferroviario."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente para estimar su postura sobre la reapertura."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País y Cinco Días (17-12-2026), crónica a bordo del primer AVE Madrid-Sevilla.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla, 17-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "AVE Sevilla Santa Justa",
+   "aviso": null,
+   "id": "d87820d317",
+   "fecha": "2026-12-18T06:55:45+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
+     "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
+     "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Sevilla recupera el AVE con Madrid tras 50 días sin servicio",
+     "url": "https://www.diariodesevilla.es/videos/video-sevilla-recupera-ave-madrid-50_8_2008759214.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Francia entrega a España a Mikel Karrera 'Ata', exjefe de ETA condenado a dos cadenas perpetuas",
+   "entradilla": "Francia entregó este miércoles a España a Mikel Karrera, 'Ata', antiguo dirigente de ETA que cumplía dos cadenas perpetuas en cárceles francesas.",
+   "que_ha_pasado": [
+    "Karrera tenía dos condenas a cadena perpetua en Francia, según Diario de Sevilla.",
+    "La justicia española deberá decidir en qué términos cumple el resto de las penas impuestas en Francia, según La Vanguardia.",
+    "La Vanguardia lo describe como el último preso de ETA en prisiones francesas; Diario de Sevilla dice que era uno de los dos últimos.",
+    "El Correo presenta la entrega como el cierre de un ciclo de ETA en Francia."
+   ],
+   "por_que_importa": "Cierra prácticamente la etapa de presos de ETA en Francia y abre la decisión de cómo cumplirá su condena en España.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "eta",
+    "mikel karrera",
+    "francia",
+    "terrorismo",
+    "política penitenciaria"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a las víctimas del terrorismo y a la política penitenciaria del Estado.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Que los últimos presos de ETA cumplan en España aplica la legalidad penitenciaria ordinaria y la cooperación entre Estados. La justicia debe fijar la pena sin excepciones ni privilegios.",
+    "centro": "La entrega es una muestra de cooperación judicial entre Francia y España. Lo relevante ahora es cómo adapta la justicia española dos cadenas perpetuas francesas a la legislación española.",
+    "derecha": "Las víctimas reclaman que la condena se cumpla íntegra. La adaptación de penas no debería convertirse en una vía para reducir el castigo a un dirigente de ETA."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente valore la entrega y exija el cumplimiento íntegro de las penas."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Probablemente destaque la cooperación con Francia y el respeto a la legalidad penitenciaria."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Previsiblemente exija que no haya beneficios penitenciarios ni acercamientos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente para estimar su postura."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente para estimar su postura."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia y Diario de Sevilla (17-12-2026); El Correo (18-12-2026).",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": "Los medios difieren sobre si era el último preso de ETA en Francia o uno de los dos últimos.",
+   "id": "d93de4d4a2",
+   "fecha": "2026-12-18T06:55:45+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Francia entrega a España al último preso de ETA en prisiones galas, Mikel Karrera ‘Ata’",
+     "url": "https://www.lavanguardia.com/local/paisvasco/20261217/11711038/francia-entrega-espana-ultimo-preso-eta-prisiones-galas-mikel-karrera-ata.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La entrega de 'Ata', el fin de un ciclo de ETA en Francia",
+     "url": "https://www.elcorreo.com/politica/entrega-ata-fin-ciclo-eta-francia-20261217004152-nt.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Francia entrega a España al ex jefe de ETA Mikel Karrera para cumplir prisión permanente",
+     "url": "https://www.diariodesevilla.es/espana/francia-entrega-espana-ex-jefe_0_2008761959.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Maduro pide en Nueva York que se le reconozca inmunidad como jefe de Estado; la jueza no decide aún",
+   "entradilla": "Los abogados de Nicolás Maduro y de su esposa, Cilia Flores, pidieron este miércoles a una corte federal de Nueva York que desestime los cargos alegando inmunidad soberana.",
+   "que_ha_pasado": [
+    "La defensa pidió que se les reconozca como jefes de Estado en funciones en el momento de su detención, el 3 de enero.",
+    "La jueza Analisa Torres, nueva en el caso, se mostró escéptica, según El País y La Vanguardia.",
+    "La audiencia terminó sin una decisión, según La Razón.",
+    "La jueza debe decidir si mantiene el juicio previsto para el 14 de junio de 2027, según La Vanguardia."
+   ],
+   "por_que_importa": "Decidirá si el expresidente venezolano es juzgado en Estados Unidos, con efectos en la relación con Venezuela, país con una gran comunidad en España.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "nicolás maduro",
+    "cilia flores",
+    "venezuela",
+    "estados unidos",
+    "inmunidad"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Proceso de alcance internacional con efecto en la política venezolana y en su diáspora.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Más allá de los cargos, preocupa el precedente de que un país detenga y juzgue a un jefe de Estado extranjero. La inmunidad existe para proteger la soberanía de todos los Estados.",
+    "centro": "La cuestión jurídica es si Maduro era jefe de Estado reconocido cuando fue detenido. La decisión de la jueza marcará si hay juicio en junio.",
+    "derecha": "Maduro carecía de legitimidad democrática y no debería escudarse en la inmunidad para eludir los cargos. Que se le juzgue es una oportunidad de justicia para los venezolanos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Previsiblemente rechace la inmunidad, coherente con su no reconocimiento de Maduro como presidente legítimo."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente para estimar su postura sobre este recurso."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Previsiblemente apoye que Maduro sea juzgado en Estados Unidos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente para estimar su postura."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Probablemente cuestione la legalidad de la detención y del proceso en Estados Unidos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Audiencia ante la jueza federal Analisa Torres en Nueva York, 17-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, La Vanguardia y La Razón, 17-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Juicio a Nicolás Maduro y Cilia Flores en Nueva York",
+    "motivo": "Proceso con fecha prevista de juicio el 14 de junio de 2027 y relevancia para la comunidad venezolana en España."
+   },
+   "busqueda_imagen": "Manhattan federal courthouse",
+   "aviso": "La Vanguardia describe la detención del 3 de enero como un secuestro; otros medios hablan de detención.",
+   "id": "134d740a93",
+   "fecha": "2026-12-18T06:55:45+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
+     "url": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Maduro defiende en Nueva York su inmunidad presidencial para evitar ser juzgado en EE.UU.",
+     "url": "https://www.lavanguardia.com/internacional/20261217/11711265/maduro-defiende-nueva-york-inmunidad-presidencial-evitar-juzgado-ee-uu.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Nicolás Maduro y su mujer, Cilia Flores, no logran sellar su inmunidad ante la jueza",
+     "url": "https://www.larazon.es/internacional/nicolas-maduro-mujer-cilia-flores-logran-sellar-inmunidad-jueza_202612176b244543182d56027db3bc0e.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg/1280px-Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ken Lund from Reno, Nevada, USA",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Bruselas propone un fondo común de garantía de depósitos solo para los bancos más grandes",
+   "entradilla": "La Comisión Europea plantea un fondo de garantía de depósitos europeo limitado a las entidades de mayor tamaño, según El País y Cinco Días.",
+   "que_ha_pasado": [
+    "La propuesta cubriría solo a los bancos más grandes, no a todo el sistema bancario.",
+    "La Comisión apunta a reutilizar la Junta Única de Resolución y su fondo para articular esta protección paneuropea.",
+    "Es una propuesta: no está aprobada."
+   ],
+   "por_que_importa": "Afecta a la protección de los ahorros en bancos grandes, incluidos los españoles con presencia europea, y avanza la unión bancaria.",
+   "categoria": "economia",
+   "etiquetas": [
+    "unión bancaria",
+    "comisión europea",
+    "garantía de depósitos",
+    "bancos",
+    "ahorro"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta al marco de protección de los depositantes en toda la UE, aunque aún es una propuesta.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Un seguro de depósitos común protege a los ahorradores de crisis que un solo país no puede absorber. Limitarlo a los grandes bancos es un avance, pero deja fuera a la banca más cercana.",
+    "centro": "Es un paso pragmático para desbloquear una unión bancaria estancada durante años. Falta saber quién financiaría el fondo y qué umbral define a un banco grande.",
+    "derecha": "Mutualizar riesgos puede hacer que los ahorradores de países con bancos saneados paguen los errores de otros. Cualquier fondo común debe ir con reglas estrictas de solvencia."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Probablemente apoye completar la unión bancaria, con garantías para la banca española."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Previsiblemente respalde avanzar en la unión bancaria europea."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Previsiblemente rechace mutualizar riesgos y ceder competencias a Bruselas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Probablemente apoye la protección común, pero critique que solo cubra a los grandes bancos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente para estimar su postura."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País y Cinco Días, 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "European Commission Berlaymont",
+   "aviso": "Información de una sola fuente editorial (El País y Cinco Días pertenecen al mismo grupo).",
+   "id": "2ea91230fa",
+   "fecha": "2026-12-18T06:55:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
+     "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
+     "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Lalachus habla sobre el futuro de 'La Revuelta' en RTVE tras las elecciones del 29 de noviembre",
+   "entradilla": "La colaboradora de 'La Revuelta', Lalachus, se pronunció este miércoles sobre la incertidumbre del programa de David Broncano en RTVE tras las elecciones generales.",
+   "que_ha_pasado": [
+    "Lalachus afirmó que el equipo trabaja con normalidad pese a la incertidumbre, según AS.",
+    "La victoria del PP el 29 de noviembre y un posible acuerdo de gobierno con Vox han abierto dudas sobre el rumbo de RTVE, según Mundo Deportivo.",
+    "Los titulares difieren: AS cita «No tengo miedo» y Mundo Deportivo, «Da miedo»."
+   ],
+   "por_que_importa": "Refleja el debate sobre la independencia de la televisión pública ante un cambio de gobierno.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "rtve",
+    "la revuelta",
+    "lalachus",
+    "david broncano",
+    "televisión pública"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a un programa concreto, aunque enlaza con el debate sobre RTVE.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Un cambio de gobierno no debería traducirse en purgas en la televisión pública. Programas con audiencia deben juzgarse por su servicio, no por su línea.",
+    "centro": "RTVE cambia de dirección con cada mayoría, gobierne quien gobierne. Hasta que el nuevo gobierno actúe, no hay decisión que juzgar.",
+    "derecha": "RTVE fichó el programa con un contrato muy criticado por su coste. Revisarlo sería una decisión de gestión, no de censura."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS y Mundo Deportivo, 17-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "El resultado electoral abre dudas sobre la programación de RTVE, como 'La Revuelta'."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Torrespaña RTVE",
+   "aviso": "Los dos medios recogen frases distintas de Lalachus («No tengo miedo» y «Da miedo»); no está claro cuál es literal.",
+   "id": "c31e46ea6b",
+   "fecha": "2026-12-18T06:55:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Lalachus habla claro sobre el futuro de ‘La Revuelta’: “No tengo miedo”",
+     "url": "https://as.com/tikitakas/television/lalachus-habla-claro-sobre-el-futuro-de-la-revuelta-no-tengo-miedo-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Lalachus habla claro sobre el futuro de 'La Revuelta' en RTVE con PP y Vox en el gobierno: \"Da miedo\"",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261217/1004264401/lalachus-habla-claro-sobre-futuro-revuelta-rtve-pp-vox-gobierno-da-miedo-dct.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "RTVE presenta las 18 canciones del Benidorm Fest 2027, que se celebrará del 26 al 30 de enero",
+   "entradilla": "RTVE ha desvelado los 18 temas que competirán en la sexta edición del Benidorm Fest, con semifinales el 26 y 28 de enero y final el 30.",
+   "que_ha_pasado": [
+    "El certamen se celebrará en el Palacio de Deportes L'Illa de Benidorm.",
+    "Entre los participantes están Merche, Ladilla Rusa, Vicco, Dani Dicostas, Chema Rivas, ROSSA, Tami Tamako e Isabel Aaiún.",
+    "El premio es la Sirenita de Oro, según La Razón.",
+    "En la presentación no hubo comentarios sobre Eurovisión, según Heraldo de Aragón."
+   ],
+   "por_que_importa": "Interesa a los seguidores del festival y de la música española; está por aclarar su relación con Eurovisión.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "benidorm fest",
+    "rtve",
+    "música",
+    "eurovisión"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Evento cultural sin efectos prácticos amplios.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 20minutos, La Razón, Heraldo de Aragón y Diario de Sevilla, 17-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Benidorm Palau d'Esports L'Illa",
+   "aviso": null,
+   "id": "5e0b1a1ec4",
+   "fecha": "2026-12-18T06:55:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "De Merche a Ladilla Rusa: Estas son las 18 canciones del Benidorm Fest 2027",
+     "url": "https://elpais.com/television/2026-12-17/de-merche-a-ladilla-rusa-estas-son-las-18-canciones-del-benidorm-fest-2027.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Benidorm Fest 2027 presenta sus 18 temas con Dani Dicostas, Ladilla Rusa y Vicco",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/benidorm-fest-2027-presenta-18-temas-dani-dicostas-ladilla-rusa-vicco-2078158.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Merche, Vicco, Ladilla Rusa... El certamen musical 2027 publica las canciones de sus 18 artistas",
+     "url": "https://www.20minutos.es/television/merche-vicco-ladilla-rusa-benidorm-fest-2027-publica-las-canciones-sus-18-artistas_7074871_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Benidorm Fest 2027: así suenan las 18 canciones que aspiran a ganar el festival de RTVE",
+     "url": "https://www.larazon.es/television/benidorm-fest-2027-asi-suenan-18-canciones-que-aspiran-ganar-festival-rtve_202612176b242285a7447d0a78c4ea17.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Así son las 18 canciones que lucharán por ganar el Benidorm Fest",
+     "url": "https://www.diariodesevilla.es/television/son-18-canciones-lucharan-ganar_0_2008765469.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Real Madrid gana 1-3 al Real Ávila y pasa a octavos de la Copa del Rey",
+   "entradilla": "El Real Madrid venció 1-3 al Real Ávila este miércoles en dieciseisavos de la Copa del Rey y se clasificó para octavos.",
+   "que_ha_pasado": [
+    "Marcaron Dumfries, Carlos Espí y Vinícius Júnior.",
+    "Dumfries abrió el marcador en los primeros minutos, según El Español.",
+    "El sorteo de octavos es este jueves a las 13:00 en Las Rozas; la eliminatoria se jugará a partido único entre el 5 y el 7 de enero, según Mundo Deportivo."
+   ],
+   "por_que_importa": "Interesa a los aficionados del fútbol; el sorteo fija los cruces de enero.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "real ávila",
+    "copa del rey",
+    "fútbol"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Resultado deportivo sin efectos prácticos amplios.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, El Español, Libertad Digital y Mundo Deportivo, 17-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Copa del Rey trophy",
+   "aviso": null,
+   "id": "1a1c003d08",
+   "fecha": "2026-12-18T06:55:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Real Madrid resuelve su frío estreno en Copa ante el Real Ávila (1-3)",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/17/real-madrid-resuelve-su-frio-estreno-copa-ante-real-avila-1-3-2078176.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Real Madrid se lo toma en serio ante el Real Ávila y se mete en los octavos de Copa del Rey",
+     "url": "https://www.20minutos.es/deportes/futbol/real-avila-real-madrid-copa-rey-directo-goles-resultado-ultima-hora-los-dieciseisavos-final_7074776_6.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid no se deja sorprender por el Ávila y sella sin apuros el pase a los octavos de final de la Copa del Rey",
+     "url": "https://www.elespanol.com/deportes/futbol/20261217/real-madrid-no-deja-sorprender-avila-sella-sin-apuros-pase-octavos-final-copa-rey/1003744499276_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid, demasiado serio para el Ávila (1-3)",
+     "url": "https://www.larazon.es/deportes/futbol/real-avila-real-madrid-directo-hoy-dieciseisavos-final-copa-rey_202612176b1fc2b3d217125ea39d3c9f.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid supera el trámite de Ávila con oficio y va muy en serio a por la Copa del Rey",
+     "url": "https://www.eldebate.com/deportes/futbol/20261217/real-madrid-supera-tramite-avila-oficio-serio-copa-rey_493014.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Real Ávila - Real Madrid, en directo",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004262399/real-avila-real-madrid-directo-sigue-partido-copa-rey-vivo.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las fotos del Real Ávila-Real Madrid",
+     "url": "https://www.diariodesevilla.es/deportes/fotos-real-avila-madrid_3_2008765967.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid se toma en serio la Copa y supera al Ávila tirando de oficio (1-3)",
+     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-17/el-real-madrid-se-toma-en-serio-la-copa-y-supera-al-avila-tirando-de-oficio-1-3-7507195/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 4,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Endrick dice que quiere salir del Real Madrid para tener minutos, un día después de que Mourinho se lo negara",
+   "entradilla": "El delantero brasileño Endrick afirmó tras el partido de Copa en Ávila que quiere salir del Real Madrid para jugar más.",
+   "que_ha_pasado": [
+    "Endrick declaró: «Quiero salir» y que quiere «tener minutos», según AS, 20minutos y The Objective.",
+    "El día anterior, José Mourinho había criticado a su representante y descartado su salida, según La Vanguardia.",
+    "The Objective sitúa la salida deseada en el mercado de enero.",
+    "Según AS, el club lo considera un error de juventud y mantiene que Mourinho cuenta con él."
+   ],
+   "por_que_importa": "Afecta a la planificación del Real Madrid de cara al mercado de invierno.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "endrick",
+    "real madrid",
+    "josé mourinho",
+    "fichajes"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Asunto interno de un club sin efectos prácticos amplios.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS, 20minutos, La Vanguardia, El Debate y Mundo Deportivo (17-12-2026); ABC y The Objective (18-12-2026).",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Santiago Bernabéu",
+   "aviso": null,
+   "id": "5068742fc3",
+   "fecha": "2026-12-18T06:55:46+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Endrick le echa un pulso a Mourinho: “Es un gran entrenador, pero quiero salir y jugar”",
+     "url": "https://www.lavanguardia.com/deportes/real-madrid/20261217/11711548/endrick-le-echa-pulso-mourinho-gran-entrenador-quiero-salir-jugar.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Endrick desafía al Madrid y a Mourinho: «Quiero salir»",
+     "url": "https://www.abc.es/deportes/real-madrid/endrick-desafia-madrid-mourinho-quiero-salir-20261218012205-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Endrick pide salir del Real Madrid: \"Quiero tener minutos y jugar más\"",
+     "url": "https://www.20minutos.es/deportes/futbol/endrick-pide-salir-real-madrid-tener-minutos-jugar-mas_7075070_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Endrick pide salir del Real Madrid en enero: «Quiero tener minutos»",
+     "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-18/endrick-real-madrid/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Endrick pide marcharse del Real Madrid: «Quiero salir y tener minutos»",
+     "url": "https://www.eldebate.com/deportes/futbol/20261217/endrick-pide-marcharse-real-madrid-quiero-salir-tener-minutos_493026.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Endrick: “Quiero salir”",
+     "url": "https://as.com/futbol/copa_del_rey/endrick-quiero-salir-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Endrick suelta la bomba: \"Quiero salir\"",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264448/endrick-suelta-bomba-quiero-salir.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 4,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Los hijos de Shakira acuden solos al estreno de 'Avengers: Doomsday' en Miami",
+   "entradilla": "Milan y Sasha Piqué, hijos de Shakira, asistieron sin su madre al estreno de 'Avengers: Doomsday' en Miami, según ¡Hola!.",
+   "que_ha_pasado": [
+    "Es su primera aparición en una alfombra roja sin Shakira, según la revista.",
+    "El estreno de la película se celebró en Miami.",
+    "No hay más detalles en el material recibido."
+   ],
+   "por_que_importa": "Noticia de interés para seguidores de la prensa del corazón; no tiene efectos prácticos.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "shakira",
+    "milan piqué",
+    "sasha piqué",
+    "avengers"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola! (edición en inglés), 18-12-2026.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Miami skyline",
+   "aviso": "Información de una sola fuente.",
+   "id": "f0cb0bbd9e",
+   "fecha": "2026-12-18T06:55:47+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Shakira’s sons Milan and Sasha make their first solo red carpet debut at ‘Avengers: Doomsday’ premiere",
+     "url": "https://www.hola.com/us/celebrities/20261218941702/shakira-sons-milan-sasha-avengers-doomsday-premiere/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Downtown_Miami_skyline_20100305.jpg/1280px-Downtown_Miami_skyline_20100305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Dori",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
+   },
    "generado_por": "claude-suscripcion"
   }
  ]

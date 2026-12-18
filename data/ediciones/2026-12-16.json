@@ -1,0 +1,967 @@
+[
+ {
+  "titular": "La UE fija 140 días de pesca en el Mediterráneo para 2027, tres menos que este año",
+  "entradilla": "Los ministros de Pesca de la UE cerraron en la madrugada de este miércoles las cuotas para 2027. España apoyó el acuerdo del Mediterráneo y votó en contra del del Atlántico.",
+  "que_ha_pasado": [
+   "La flota de arrastre del Mediterráneo podrá faenar unos 140 días en 2027, tres menos que en 2026.",
+   "La Comisión Europea había propuesto inicialmente un recorte del 32 %, según La Vanguardia.",
+   "España logró suavizar el recorte de la merluza sur, pero votó en contra de la propuesta para el Atlántico.",
+   "Varios medios coinciden en calificar el resultado de «agridulce» para España."
+  ],
+  "por_que_importa": "Afecta a los ingresos de las flotas pesqueras del Mediterráneo y del Atlántico y a los puertos que dependen de ellas durante todo 2027.",
+  "categoria": "economia",
+  "etiquetas": [
+   "pesca",
+   "unión europea",
+   "mediterráneo",
+   "merluza",
+   "cuotas pesqueras"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a un sector concreto pero amplio, con peso en varias comunidades costeras.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "La reducción gradual de días busca recuperar caladeros sobreexplotados, condición para que la pesca tenga futuro. Haber evitado el recorte del 32 % muestra que se puede proteger el empleo sin renunciar a la sostenibilidad.",
+   "centro": "El resultado limita el daño respecto a la propuesta inicial, pero sigue reduciendo la actividad y España no logró apoyos en el Atlántico. Falta conocer el detalle de las cuotas por especie y los datos científicos que justifican cada recorte.",
+   "derecha": "Cada año se recortan días a una flota que ya opera al límite de su rentabilidad. Votar en contra del Atlántico evidencia que la negociación española no consiguió defender a sus pescadores en Bruselas."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Valoraría que se evitara el recorte inicial, pero criticaría que el Gobierno no frenara la pérdida de días ni lograra un acuerdo aceptable en el Atlántico."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defendería que la negociación española redujo de forma importante el recorte propuesto por la Comisión y protegió a la flota."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechazaría nuevos recortes y culparía a la política pesquera europea de asfixiar al sector."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Apoyaría combinar la recuperación de los caladeros con ayudas a los pescadores afectados."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay base suficiente para estimar su posición concreta sobre este acuerdo."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: acuerdo de cuotas pesqueras para 2027",
+    "url": "https://www.europapress.es/economia/noticia-ue-acuerda-cuotas-pesqueras-2027-140-dias-faena-mediterraneo-20261216035712.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: 140 días en 2027, tres menos que este año",
+    "url": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: España amortigua el recorte del 32 % propuesto por la Comisión",
+    "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "barcos pesqueros puerto Mediterráneo",
+  "aviso": null,
+  "id": "d91b3b6bc9",
+  "fecha": "2026-12-16T06:55:41+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo",
+    "url": "https://www.europapress.es/economia/noticia-ue-acuerda-cuotas-pesqueras-2027-140-dias-faena-mediterraneo-20261216035712.html"
+   },
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres menos que este año",
+    "url": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
+    "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html"
+   },
+   {
+    "fuente": "cincodias",
+    "nombre": "Cinco Días",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres menos que este año",
+    "url": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "La UE acuerda las cuotas de pesca para 2027 \"con sabor agridulce\" para España",
+    "url": "https://www.elmundo.es/economia/2026/12/16/6b222d46e4d4d84f788b45a2.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de actividad en el Mediterráneo",
+    "url": "https://theobjective.com/economia/2026-12-16/ue-cuotas-pesqueras-mediterraneo/"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "La UE acuerda 140 días de pesca en el Mediterráneo y deja un sabor «agridulce» para España",
+    "url": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Los países de la UE acuerdan las cuotas de pesca para 2027 \"con sabor agridulce\"",
+    "url": "https://www.heraldo.es/noticias/economia/2026/12/16/paises-ue-acuerdan-cuotas-pesca-2027-sabor-agridulce-2077589.html"
+   },
+   {
+    "fuente": "diariodesevilla",
+    "nombre": "Diario de Sevilla",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Los países de la UE acuerdan las cuotas de pesca para 2027",
+    "url": "https://www.diariodesevilla.es/economia/paises-ue-acuerdan-cuotas-pesca-2027_0_2008751351.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Planas se despide con otro hachazo \"agridulce\" a la pesca en el Mediterráneo",
+    "url": "https://www.libertaddigital.com/libremercado/2026-12-16/planas-se-despide-con-otro-hachazo-agridulce-a-la-pesca-en-el-mediterraneo-7506137/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 5,
+   "derecha": 4
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Cuba anuncia el indulto de 709 presos por Navidad y lo comunica al papa León XIV",
+  "entradilla": "El Gobierno cubano anunció este martes un indulto presidencial a 709 personas condenadas, antes de que cumplan su pena, con motivo de la Navidad.",
+  "que_ha_pasado": [
+   "El Gobierno de Cuba concederá un «indulto presidencial» a 709 personas «sancionadas», según su comunicado.",
+   "Afirma haber trasladado la decisión al papa León XIV en el marco de sus «relaciones respetuosas y fluidas» con la Santa Sede.",
+   "El Español lo describe como la tercera excarcelación del año en Cuba.",
+   "El anuncio coincide con el indulto de más de 1.000 presos decretado en Venezuela.",
+   "El Gobierno no ha detallado quiénes son los beneficiarios ni si incluye presos políticos."
+  ],
+  "por_que_importa": "Puede afectar a cientos de familias cubanas y se lee como un gesto ante el Vaticano y la comunidad internacional, aunque su alcance real es desconocido.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "cuba",
+   "indulto",
+   "presos",
+   "santa sede",
+   "león xiv"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta directamente a cientos de personas en otro país; efecto indirecto limitado en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Cualquier excarcelación es positiva y el diálogo con la Santa Sede demuestra que la vía diplomática da resultados. Debería animar a reducir las sanciones que agravan la situación de la población.",
+   "centro": "Es una buena noticia para los liberados, pero sin la lista de beneficiarios no se puede saber si hay presos políticos ni si es algo más que un gesto. La transparencia sobre los nombres es la clave para valorarlo.",
+   "derecha": "Un régimen que encarcela por motivos políticos usa los indultos como propaganda y moneda de cambio. Mientras no haya liberaciones verificables de presos políticos, la presión internacional debe mantenerse."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Exigiría que el indulto incluya a presos políticos y sea verificable, sin relajar la presión sobre el régimen cubano."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Valoraría el gesto y el papel del Vaticano, y pediría que se amplíe a todos los presos por motivos políticos."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Lo consideraría propaganda de una dictadura y rechazaría cualquier concesión al Gobierno cubano."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Lo vería como un paso positivo del diálogo y defendería levantar sanciones que afectan a la población."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Lo presentaría como un gesto humanitario y criticaría el bloqueo de Estados Unidos."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: comunicado del Gobierno cubano sobre el indulto a 709 personas",
+    "url": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: indulto navideño para más de 700 personas",
+    "url": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "La Habana Capitolio",
+  "aviso": "El Gobierno cubano no ha publicado la lista de beneficiarios; el alcance del indulto no se puede verificar.",
+  "id": "9c712e7622",
+  "fecha": "2026-12-16T06:55:41+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Cuba anuncia un indulto navideño para más de 700 personas",
+    "url": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Cuba sigue la estela venezolana y anuncia el indulto, de alcance desconocido, de 700 'sancionados'",
+    "url": "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+    "url": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El Gobierno de Cuba anuncia la tercera excarcelación del año: indultará a 709 presos tras hablar con el Papa León XIV",
+    "url": "https://www.elespanol.com/mundo/america/20261216/gobierno-cuba-anuncia-tercera-excarcelacion-ano-indultara-presos-hablar-papa-leon-xiv/1003744496417_0.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en el marco del diálogo con el Vaticano",
+    "url": "https://theobjective.com/internacional/2026-12-16/cuba-indulto-presos-navidad/"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+    "url": "https://www.larazon.es/internacional/gobierno-cuba-anuncia-indulto-709-presos-motivo-navidad_202612166b21e6b6240ec7200c5aca8f.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 5
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El Barcelona gana 0-3 al Zaragoza y pasa a octavos de la Copa del Rey",
+  "entradilla": "El Barcelona venció 0-3 al Real Zaragoza el martes en Zaragoza y se clasificó para los octavos de final de la Copa del Rey.",
+  "que_ha_pasado": [
+   "Los tres goles llegaron de cabeza en la primera parte: dos de Gabriel Jesus y uno de Karim Adeyemi.",
+   "Joao Cancelo dio las tres asistencias y después fue expulsado.",
+   "El Zaragoza no logró acercarse en el marcador pese al ambiente de su estadio.",
+   "El Barcelona llegaba como líder de Primera División."
+  ],
+  "por_que_importa": "El Barcelona sigue vivo en la Copa y el Zaragoza queda eliminado.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "fútbol",
+   "copa del rey",
+   "fc barcelona",
+   "real zaragoza",
+   "gabriel jesus"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Resultado deportivo sin efectos prácticos para la mayoría.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: crónica del Zaragoza-Barcelona",
+    "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263599/barca-no-entiende-sorpresas-gana-zaragoza-octavos-copa.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: crónica del partido",
+    "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/15/partido-copa-real-zaragoza-barcelona-cronica-resultado-goles-2077526.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Zaragoza estadio fútbol",
+  "aviso": null,
+  "id": "9cb2251a99",
+  "fecha": "2026-12-16T06:55:41+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "La cabeza del Barça puede con el corazón del Zaragoza",
+    "url": "https://elpais.com/deportes/futbol/2026-12-15/la-cabeza-del-barca-tumba-al-zaragoza.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Gabriel Jesus fulmina los sueños del Zaragoza con un doblete de cabeza y mete al Barça en octavos",
+    "url": "https://www.elmundo.es/deportes/futbol/2026/12/15/6b21b99b21efa0c60b8b4594.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Con la cabeza alta: el Real Zaragoza no puede con un gran Barça (0-3)",
+    "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/15/partido-copa-real-zaragoza-barcelona-cronica-resultado-goles-2077526.html"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "El Barça no entiende de sorpresas, gana en Zaragoza y ya está en octavos de Copa",
+    "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263599/barca-no-entiende-sorpresas-gana-zaragoza-octavos-copa.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 1
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El Gobierno en funciones deja el indulto al exfiscal general para su último Consejo de Ministros",
+  "entradilla": "Pedro Sánchez dejó pendiente para su último Consejo de Ministros la decisión sobre el indulto al exfiscal general Álvaro García Ortiz, condenado por el Tribunal Supremo.",
+  "que_ha_pasado": [
+   "El Gobierno en funciones aplaza al último Consejo de Ministros antes del traspaso de poderes la decisión sobre el indulto.",
+   "Sánchez ya dijo en campaña que «no descartaba» el indulto y el ministro Félix Bolaños situó el debate en cuándo hacerlo.",
+   "García Ortiz tiene recurrido ante el Tribunal Constitucional la sentencia del Supremo que lo condenó.",
+   "Compromís ha expresado su apoyo al indulto.",
+   "El Gobierno evitó cuestionar que Feijóo incorpore a Vox al traspaso de poderes."
+  ],
+  "por_que_importa": "Sería un indulto del Gobierno saliente a quien dirigió la Fiscalía bajo su mandato, una decisión que afecta a la confianza en la separación entre Gobierno, Fiscalía y tribunales.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "indulto",
+   "álvaro garcía ortiz",
+   "fiscalía general",
+   "gobierno en funciones",
+   "tribunal supremo"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Afecta a una institución clave del Estado y al uso del derecho de gracia.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La condena del Supremo fue muy discutida desde el punto de vista de los derechos fundamentales, y el indulto corrige lo que se ve como un castigo desproporcionado. Además, el Constitucional aún no ha resuelto el recurso.",
+   "centro": "El indulto es legal, pero que lo conceda un Gobierno en funciones a su propio fiscal general en su último Consejo plantea un problema de apariencia. Lo más limpio sería esperar al Constitucional o justificarlo con detalle.",
+   "derecha": "Indultar al fiscal general nombrado por el mismo Gobierno, condenado por el Supremo y en el último día de mandato, es usar el derecho de gracia en beneficio propio. Debilita la autoridad de los tribunales."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Lo consideraría un abuso del indulto por parte de un Gobierno saliente para proteger a alguien de su confianza."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defendería que la condena fue injusta y que el indulto es una herramienta legal para corregirla."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Lo calificaría de autoindulto y exigiría responsabilidades al Gobierno saliente."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Apoyaría el indulto al entender que la condena vulneró derechos fundamentales del exfiscal."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Presentaría la condena como un caso de persecución judicial y respaldaría el indulto."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: el indulto queda pendiente del último Consejo de Ministros",
+    "url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: cronología de la posición del Gobierno sobre el indulto",
+    "url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: artículo de opinión a favor del indulto",
+    "url": "https://www.eldiario.es/contracorriente/indulto-fiscal-general_132_13738472.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "juicio-fiscal-general",
+    "actualizacion": "El Gobierno en funciones deja la decisión sobre el indulto a García Ortiz para su último Consejo de Ministros."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Fiscalía General del Estado Madrid",
+  "aviso": null,
+  "id": "61c7e26371",
+  "fecha": "2026-12-16T06:55:41+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
+    "url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Sobre el indulto del fiscal general del Estado",
+    "url": "https://www.eldiario.es/contracorriente/indulto-fiscal-general_132_13738472.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "El Gobierno lleva al límite el indulto al ex fiscal general del Estado",
+    "url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html"
+   },
+   {
+    "fuente": "lasprovincias",
+    "nombre": "Las Provincias",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Compromís, siempre que sí a Sánchez: también apoya el indulto del exfiscal general del Estado",
+    "url": "https://www.lasprovincias.es/politica/compromis-siempre-sanchez-apoya-indulto-exfiscal-general-20261215120733-nt.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 2
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Jensen Huang, jefe de Nvidia, admite ante el Congreso de EE UU relaciones con más mujeres extranjeras",
+  "entradilla": "El consejero delegado de Nvidia reconoció la semana pasada, en una reunión a puerta cerrada en el Congreso de EE UU, haber mantenido relaciones sexuales con más mujeres extranjeras, según The New York Times.",
+  "que_ha_pasado": [
+   "La información procede de The New York Times y la recogen El País y ABC.",
+   "Según ABC, Huang dijo que hubo más mujeres extranjeras además de una presunta espía china investigada por contrabando de chips avanzados a China.",
+   "ABC añade que en una comparecencia anterior, bajo juramento, Huang lo había cuestionado.",
+   "La reunión fue a puerta cerrada, sin transcripción pública."
+  ],
+  "por_que_importa": "Nvidia fabrica los chips clave de la inteligencia artificial, y el caso toca el control de exportaciones de tecnología a China y la credibilidad del testimonio de su máximo responsable.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "nvidia",
+   "jensen huang",
+   "congreso de ee uu",
+   "chips",
+   "china"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a una empresa global clave, sin efectos directos inmediatos para los ciudadanos españoles.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "El caso muestra que los grandes directivos tecnológicos tienen un poder enorme con poca rendición de cuentas. Si mintió bajo juramento, debe responder como cualquier ciudadano.",
+   "centro": "Lo relevante no es la vida privada de Huang, sino si hubo riesgo de fuga de tecnología y si sus declaraciones bajo juramento fueron exactas. Hay que esperar a lo que concluya el Congreso.",
+   "derecha": "La preocupación central es la seguridad nacional: China busca acceso a chips avanzados por cualquier vía. El Congreso hace bien en investigar a fondo, sea quien sea el directivo."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, citando a The New York Times",
+    "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: contexto de la investigación por contrabando de chips",
+    "url": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Nvidia sede Santa Clara",
+  "aviso": "La información procede de una reunión a puerta cerrada y la publica un único medio original (The New York Times).",
+  "id": "409a0d4d4f",
+  "fecha": "2026-12-16T06:55:41+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
+    "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html"
+   },
+   {
+    "fuente": "cincodias",
+    "nombre": "Cinco Días",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
+    "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Jensen Huang tuvo relaciones sexuales con más mujeres extranjeras, pese a que lo cuestionó bajo juramento",
+    "url": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Jensen Huang reconoce aún más relaciones con mujeres extranjeras",
+    "url": "https://www.lavanguardia.com/economia/20261216/11709705/jensen-huang-relaciones-reconoce-nvidia.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Jensen Huang, CEO de Nvidia, admite ante el Congreso más relaciones con mujeres extranjeras",
+    "url": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Jensen Huang, CEO de Nvidia, admite haber mantenido más relaciones con mujeres extranjeras de las que se conocían hasta ahora",
+    "url": "https://www.larazon.es/internacional/jensen-huang-ceo-nvidia-reconoce-haber-tenido-mas-relaciones-extramatrimoniales-mujeres-extranjeras_202612166b2263fd13cce313d6129667.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 3,
+   "derecha": 2
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El nuevo Gobierno de Israel reconoce los abusos de colonos y devolverá a su embajadora a España",
+  "entradilla": "El Gobierno de Gadi Eisenkot admite que su predecesor no hizo lo suficiente contra la violencia de colonos extremistas y busca recomponer la relación con la UE.",
+  "que_ha_pasado": [
+   "El nuevo ministro de Exteriores israelí dijo que quienes reprochaban la violencia de colonos contra palestinos «tienen razón».",
+   "Israel devolverá a su embajadora a España y reabrirá su delegación en Irlanda, según elDiario.es.",
+   "Von der Leyen felicitó a Eisenkot y dijo que la UE está dispuesta a «resetear» la relación con Israel.",
+   "Eisenkot viajará la próxima semana a Mar-a-Lago para reunirse con Trump y negocia una visita posterior a Mohamed VI en Rabat."
+  ],
+  "por_que_importa": "Reabre la relación diplomática entre España e Israel y puede cambiar la posición de la UE en Oriente Medio.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "israel",
+   "gadi eisenkot",
+   "unión europea",
+   "colonos",
+   "cisjordania"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Cambio diplomático relevante que afecta a la relación bilateral de España y a la política exterior europea.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Reconocer la violencia de los colonos es un paso necesario, pero las palabras deben ir acompañadas de hechos sobre el terreno. La presión europea ha servido y no debe levantarse antes de ver cambios.",
+   "centro": "Es un giro de tono claro y la vuelta de la embajadora normaliza un canal que estaba roto. Falta saber si habrá medidas concretas en Cisjordania y Gaza.",
+   "derecha": "Un Gobierno israelí que tiende la mano merece respuesta: romper relaciones solo aisló a España. Hay que aprovechar la ocasión para recuperar influencia en la región."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Defendería normalizar la relación con Israel y criticaría que España se aislara durante la etapa anterior."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Valoraría el reconocimiento de los abusos, pero condicionaría la normalización a hechos verificables."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Apoyaría restablecer plenamente las relaciones con Israel."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Exigiría medidas concretas contra la ocupación antes de relajar la presión diplomática."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Rechazaría normalizar relaciones mientras continúe la ocupación de los territorios palestinos."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: el nuevo Gobierno de Israel admite los abusos de los colonos",
+    "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-admite-abusos-colonos-e-normalizar-relacion-ue_1_13736829.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: agenda de Eisenkot con Trump y Mohamed VI",
+    "url": "https://www.elespanol.com/mundo/africa/20261216/marruecos-prioridad-absoluta-nuevo-gobierno-israel-eisenkot-visitara-trump-justo-despues-mohamed-vi/1003744494974_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Normalización de relaciones diplomáticas entre España e Israel",
+   "motivo": "El nuevo Gobierno israelí anuncia la vuelta de su embajadora; conviene seguir si se completa y en qué condiciones."
+  },
+  "busqueda_imagen": "Knéset Jerusalén",
+  "aviso": null,
+  "id": "92d8a932db",
+  "fecha": "2026-12-16T06:55:41+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Encuesta: ¿El nuevo gobierno de Israel contribuirá a la paz?",
+    "url": "https://www.lavanguardia.com/participacion/debates/20261215/11705687/encuesta-nuevo-gobierno-israel-contribuira-paz.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "El nuevo Gobierno de Israel admite los abusos de los colonos e intenta normalizar la relación con la UE",
+    "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-admite-abusos-colonos-e-normalizar-relacion-ue_1_13736829.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Marruecos, prioridad absoluta del nuevo Gobierno de Israel: Eisenkot visitará a Trump y justo después a Mohamed VI",
+    "url": "https://www.elespanol.com/mundo/africa/20261216/marruecos-prioridad-absoluta-nuevo-gobierno-israel-eisenkot-visitara-trump-justo-despues-mohamed-vi/1003744494974_0.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Knesset_Menorah_P5200006.JPG/1280px-Knesset_Menorah_P5200006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Deror avi",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Knesset_Menorah_P5200006.JPG"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "National Geographic elige Teror, en Gran Canaria, como pueblo para visitar en diciembre",
+  "entradilla": "La revista destaca el casco histórico de Teror, su Basílica de Nuestra Señora del Pino y la decoración navideña con 800 flores de Pascua.",
+  "que_ha_pasado": [
+   "National Geographic ha señalado Teror como el pueblo más bonito de España para visitar en diciembre.",
+   "El municipio está en el interior de Gran Canaria.",
+   "La revista destaca su casco histórico y la Basílica de Nuestra Señora del Pino.",
+   "Durante estas semanas sus calles se decoran con 800 flores de Pascua."
+  ],
+  "por_que_importa": "Da visibilidad turística a un municipio del interior canario en temporada navideña.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "teror",
+   "gran canaria",
+   "turismo",
+   "national geographic",
+   "navidad"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Curiosidad con efecto local en el turismo.",
+  "ambito": "local",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: Teror, elegido por National Geographic",
+    "url": "https://www.eldiario.es/viajes/teror-escogido-national-geographic-pueblo-bonito-espana-visitar-diciembre-pm_1_13737289.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Basílica del Pino Teror",
+  "aviso": null,
+  "id": "2fe0fc1ff1",
+  "fecha": "2026-12-16T06:55:42+00:00",
+  "fuentes": [
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Teror, escogido por 'National Geographic' como el pueblo más bonito de España para visitar en diciembre",
+    "url": "https://www.eldiario.es/viajes/teror-escogido-national-geographic-pueblo-bonito-espana-visitar-diciembre-pm_1_13737289.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Este es el pueblo más bonito de España para viajar en diciembre: leyendas que sorprendieron a Unamuno",
+    "url": "https://www.20minutos.es/viajes/destinos/teror-pueblo-mas-bonito-espana-viajar-diciembre-repleto-tesoros-leyendas-sorprendieron-unamuno_7069043_0.html"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "El pueblo más bonito de España para visitar en diciembre, según 'National Geographic'",
+    "url": "https://www.eldebate.com/estilo-vida/viajar/20261216/pueblo-bonito-espana-visitar-diciembre-segun-national-geographic_491919.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Los clubes de LaLiga se dividen en dos bloques para elegir vicepresidente",
+  "entradilla": "Los clubes de Primera División están divididos en dos bloques ante la elección de la vicepresidencia de LaLiga, según el diario AS.",
+  "que_ha_pasado": [
+   "Los clubes de Primera se reparten en dos bloques para elegir al vicepresidente de LaLiga.",
+   "AS interpreta la votación como un pulso para medir apoyos ante las elecciones a la presidencia, previstas en un año."
+  ],
+  "por_que_importa": "Anticipa quién puede dirigir LaLiga y, con ello, el reparto de derechos televisivos y la relación con los clubes.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "laliga",
+   "fútbol",
+   "elecciones",
+   "clubes"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Asunto interno del fútbol profesional sin efectos directos en la mayoría.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: los clubes miden fuerzas y apoyos",
+    "url": "https://as.com/futbol/primera/juego-de-tronos-en-laliga-los-clubes-miden-fuerzas-y-apoyos-f202612-n/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "balón fútbol estadio",
+  "aviso": "Información de una sola fuente; no se detallan los candidatos ni la fecha de la votación.",
+  "id": "f573836524",
+  "fecha": "2026-12-16T06:55:42+00:00",
+  "fuentes": [
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Juego de Tronos en LaLiga: los clubes miden fuerzas y apoyos",
+    "url": "https://as.com/futbol/primera/juego-de-tronos-en-laliga-los-clubes-miden-fuerzas-y-apoyos-f202612-n/"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Historia_del_f%C3%BAtbol_en_Cartagena_%2820250307_101925%29.jpg/1280px-Historia_del_f%C3%BAtbol_en_Cartagena_%2820250307_101925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "P4K1T0",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "origen": "https://commons.wikimedia.org/wiki/File:Historia_del_f%C3%BAtbol_en_Cartagena_(20250307_101925).jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Laporte dice que vivió «episodios desagradables» con Francia y se declara orgulloso de elegir España",
+  "entradilla": "El central de la selección española Aymeric Laporte habló en Francia de su paso por las categorías francesas y de su decisión de jugar con España.",
+  "que_ha_pasado": [
+   "Laporte afirmó que con Francia «hubo episodios desagradables».",
+   "Dijo estar orgulloso de haber elegido jugar con España.",
+   "Señaló al seleccionador Didier Deschamps y elogió a Zinédine Zidane, según AS."
+  ],
+  "por_que_importa": "Aporta contexto sobre la decisión de uno de los centrales de la selección española de cambiar de selección.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "aymeric laporte",
+   "selección española",
+   "francia",
+   "deschamps",
+   "zidane"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Declaraciones de un futbolista sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: entrevista a Laporte en Francia",
+    "url": "https://as.com/futbol/internacional/laporte-se-sincera-en-francia-hubo-episodios-desagradables-f202612-n/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "selección española fútbol",
+  "aviso": null,
+  "id": "3b8ed1fd88",
+  "fecha": "2026-12-16T06:55:43+00:00",
+  "fuentes": [
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Laporte se sincera en Francia: “Hubo episodios desagradables”",
+    "url": "https://as.com/futbol/internacional/laporte-se-sincera-en-francia-hubo-episodios-desagradables-f202612-n/"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Selecci%C3%B3n_espa%C3%B1ola_de_f%C3%BAtbol_%281980%29.jpg/1280px-Selecci%C3%B3n_espa%C3%B1ola_de_f%C3%BAtbol_%281980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Iberia Airlines",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Selecci%C3%B3n_espa%C3%B1ola_de_f%C3%BAtbol_(1980).jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Chris Hemsworth y Elsa Pataky acuden juntos al estreno de «Avengers: Doomsday» en Los Ángeles",
+  "entradilla": "El actor australiano y la actriz española posaron juntos en la alfombra roja del estreno de «Avengers: Doomsday» en Los Ángeles.",
+  "que_ha_pasado": [
+   "Chris Hemsworth asistió al estreno de «Avengers: Doomsday» en Los Ángeles.",
+   "Le acompañó su pareja, la actriz española Elsa Pataky.",
+   "La pareja posó junta en la alfombra roja."
+  ],
+  "por_que_importa": "Es una noticia de sociedad sin efectos prácticos.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "elsa pataky",
+   "chris hemsworth",
+   "marvel",
+   "cine"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Curiosidad sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "¡Hola! (edición EE UU)",
+    "url": "https://www.hola.com/us/celebrities/20261215941142/chris-hemsworth-elsa-pataky-reunite-avengers-doomsday-premiere/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Los Ángeles alfombra roja",
+  "aviso": null,
+  "id": "2f9ecc3d87",
+  "fecha": "2026-12-16T06:55:44+00:00",
+  "fuentes": [
+   {
+    "fuente": "hola",
+    "nombre": "¡Hola!",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Chris Hemsworth keeps Elsa Pataky close at the Avengers: Doomsday premiere",
+    "url": "https://www.hola.com/us/celebrities/20261215941142/chris-hemsworth-elsa-pataky-reunite-avengers-doomsday-premiere/"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Premios_Goya_2026_-_%C3%81ngeles_Gonz%C3%A1lez_Sinde.jpg/1280px-Premios_Goya_2026_-_%C3%81ngeles_Gonz%C3%A1lez_Sinde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Pedro J Pacheco",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_%C3%81ngeles_Gonz%C3%A1lez_Sinde.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ }
+]
