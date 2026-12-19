@@ -429,787 +429,425 @@
  ],
  "grupos": [
   {
-   "id": "2702d324eb",
+   "id": "ba376108d3",
    "articulos": [
     {
-     "id": "20aee9f9c5bf",
-     "fuente": "elpais",
-     "titulo": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
-     "entradilla": "El incidente afecta a usuarios registrados en la web de Renfe Viajeros, que ven comprometidos teléfonos móviles, correos electrónicos y números de tarjetas de fidelización",
-     "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-     "fecha": "2026-12-18T17:11:44+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "0b48f8baca16",
-     "fuente": "lavanguardia",
-     "titulo": "Renfe sufrió un ciberataque el pasado viernes y confirma que se robaron datos de usuarios",
-     "entradilla": "No consta que se hayan visto afectados datos de tarjetas bancarias ni números de documentos oficiales de identidad de los clientes",
-     "url": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html",
-     "fecha": "2026-12-18T19:07:18+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "20aee9f9c5bf",
-     "fuente": "cincodias",
-     "titulo": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
-     "entradilla": "El incidente afecta a usuarios registrados en la web de Renfe Viajeros, que ven comprometidos teléfonos móviles, correos electrónicos y números de tarjetas de fidelización",
-     "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-     "fecha": "2026-12-18T17:11:44+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "c9591e15d891",
-     "fuente": "eldiario",
-     "titulo": "Renfe sufre un ciberataque y confirma el robo de datos personales de sus clientes",
-     "entradilla": "La operadora ha anunciado que el incidente se produjo el pasado viernes 11 de diciembre, pero no lo detectaron hasta el lunes 14; entre la información comprometida hay direcciones de correo electrónico y números de teléfono La Fundación Jiménez Díaz pide a sus pacientes cambiar contraseñas tras el ciberataque con IA a Quirónsalud Renfe ha anunciado este viernes que ha sufrido un ciberataque en el ",
-     "url": "https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html",
-     "fecha": "2026-12-18T17:50:46+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "db937e13c406",
-     "fuente": "elmundo",
-     "titulo": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
-     "entradilla": "Hasta la fecha, Renfe asegura que no se han visto afectados datos de tarjetas bancarias ni números de DNI de los clientes, como sí sucedió la última vez Leer",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
-     "fecha": "2026-12-18T18:59:47+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "e4fca710f5b4",
-     "fuente": "abc",
-     "titulo": "Renfe detectó el 14 de diciembre un ciberataque que afectó a datos de clientes registrados en su web",
-     "entradilla": "Renfe detectó el pasado 14 de diciembre un ciberataque que ha vulnerado sistemas de información de la compañía. Según ha notificado este viernes a los usuarios, las investigaciones realizadas han determinado que el incidente de ciberseguridad se inició el pasado 11 de diciembre y que, a pesar de activar de forma inmediata «los procedimientos de repuesta y contención, limitando el acceso detectado ",
-     "url": "https://www.abc.es/economia/renfe-detecto-diciembre-ciberataque-afecto-datos-clientes-20261218191101-nt.html",
-     "fecha": "2026-12-18T19:56:43+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "3f1b29843501",
-     "fuente": "xataka",
-     "titulo": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
-     "entradilla": "Cuando hablamos de proteger nuestros datos en Internet , solemos poner el foco en lo que podemos hacer nosotros mismos. Utilizar contraseñas robustas, evitar reutilizarlas, activar la autenticación en dos factores y aprender a identificar los intentos de estafa son hábitos que nos ayudan a reducir los riesgos. El problema es que nuestra información personal también está en manos de numerosos servi",
-     "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
-     "fecha": "2026-12-18T19:59:00+01:00",
-     "medio": "Xataka",
-     "linea": "sin-linea",
-     "nota": 7
-    },
-    {
-     "id": "9b1cc667573a",
-     "fuente": "heraldo",
-     "titulo": "Renfe reconoce un nuevo ciberataque que afecta a datos de y contraseñas de los usuarios",
-     "entradilla": "La entidad ferroviaria descarta la extracción de datos de tarjetas bancarias y números de documentos oficiales de identidad.",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/18/renfe-sufre-un-nuevo-ciberataque-que-afecta-datos-contacto-contrasenas-los-usuarios-2078422.html",
-     "fecha": "2026-12-18T19:43:43+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "92f167302d83",
-     "fuente": "20minutos",
-     "titulo": "Renfe confirma haber sufrido un ciberataque el pasado 11 de diciembre con robo de datos de los usuarios",
-     "entradilla": "Los datos afectados son, entre otros, la dirección de correo electrónico o número de teléfono, pero no consta que se hayan filtrado datos de tarjetas bancarias ni DNI de clientes.",
-     "url": "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
-     "fecha": "2026-12-18T19:11:53+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "cd6c4a806a97",
-     "fuente": "elespanol",
-     "titulo": "Renfe alerta de un nuevo ciberataque: ocurrió el viernes y se robaron datos de clientes, como sus correos y teléfonos",
-     "entradilla": "La compañía no detectó el acceso no autorizado hasta el lunes. Más información: Renfe advierte del posible robo de datos personales, contraseñas y DNIs en el ciberataque de septiembre",
-     "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261218/renfe-alerta-nuevo-ciberataque-ocurrio-viernes-robaron-datos-clientes-correos-telefonos/1003744500633_0.html",
-     "fecha": "2026-12-18T19:02:17+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "bf4a285f628f",
-     "fuente": "theobjective",
-     "titulo": "Renfe sufrió un ciberataque el viernes y confirma el robo de datos de usuarios",
-     "entradilla": "La división de transporte de pasajeros de Renfe, Renfe Viajeros, sufrió un ciberataque el pasado viernes 11 de diciembre, que comportó el robo de información relativa […]",
-     "url": "https://theobjective.com/economia/transporte/2026-12-18/renfe-ciberataque-robo-datos-usuarios/",
-     "fecha": "2026-12-18T18:09:59+00:00",
-     "medio": "The Objective",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "bc60f6b9da2f",
-     "fuente": "larazon",
-     "titulo": "Renfe informa a sus clientes de un nuevo ciberataque",
-     "entradilla": "El incidente se produjo el lunes y, según la operadora, los hackers no han conseguido datos de tarjetas de crédito",
-     "url": "https://www.larazon.es/economia/renfe-informa-a-sus-clientes-de-un-nuevo-ciberataque_202612186b257163a7447d0a78c5a24e.html",
-     "fecha": "2026-12-18T18:46:36+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "1424789c1ab5",
-     "fuente": "eldebate",
-     "titulo": "Renfe reconoce un ciberataque y el robo de datos de usuarios",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/economia/20261218/renfe-reconoce-ciberataque-robo-datos-usuarios_493425.html",
-     "fecha": "2026-12-18T19:11:26+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "f277f3771ad7",
-     "fuente": "libertaddigital",
-     "titulo": "Un nuevo ciberataque a Renfe confirma el robo de datos de usuarios",
-     "entradilla": "Es el segundo ciberataque que sufre Renfe en los últimos meses y la compañía recomienda a los usuarios extremar la precaución.",
-     "url": "https://www.libertaddigital.com/libremercado/2026-12-18/un-nuevo-ciberataque-a-renfe-confirma-el-robo-de-datos-de-usuarios-7507582/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-18T20:49:29+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "24837bca08",
-   "articulos": [
-    {
-     "id": "3dc3a1875de2",
-     "fuente": "elpais",
-     "titulo": "Prisión provisional para el actor porno Nacho Vidal acusado de agresión sexual",
-     "entradilla": "La magistrada ha acordado una orden de protección y la prohibición de comunicación por cualquier vía con la víctima",
-     "url": "https://elpais.com/sociedad/2026-12-18/prision-provisional-para-el-actor-porno-nacho-vidal-acusado-de-agresion-sexual.html",
-     "fecha": "2026-12-18T13:41:13+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "19c6bc5a3523",
-     "fuente": "lavanguardia",
-     "titulo": "Prisión provisional sin fianza para el exactor porno Nacho Vidal por agresión sexual",
-     "entradilla": "Tiene pendiente otro juicio en el que se enfrenta a una petición de condena de cuatro años de prisión como supuesto responsable de un delito de homicidio imprudente",
-     "url": "https://www.lavanguardia.com/gente/20261218/11712149/prision-provisional-fianza-exactor-porno-nacho-vidal-acusado-agresion-sexual.html",
-     "fecha": "2026-12-18T14:41:09+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "ecb82ec27784",
-     "fuente": "eldiario",
-     "titulo": "Prisión provisional para el actor porno Nacho Vidal por presunta agresión sexual",
-     "entradilla": "Vidal fue detenido el pasado miércoles por la Guardia Civil en Enguera, Valencia. La jueza ha decretado una orden de protección y la prohibición de comunicación, por cualquier vía, con la víctima Detenido el actor porno Nacho Vidal por una presunta agresión sexual El actor porno Ignacio Jordà, conocido como Nacho Vidal, ha ingresado en prisión provisional comunicada y sin fianza por un presunto de",
-     "url": "https://www.eldiario.es/comunitat-valenciana/prision-provisional-actor-porno-nacho-vidal-presunta-agresion-sexual_1_13746972.html",
-     "fecha": "2026-12-18T13:54:10+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "ccd4a78e060a",
-     "fuente": "elmundo",
-     "titulo": "Prisión provisional sin fianza para el actor porno Nacho Vidal por presunta agresión sexual",
-     "entradilla": "La Fiscalía solicitó el ingreso en prisión al considerar que existe riesgo de fuga y de destrucción de pruebas y también para proteger a la víctima Leer",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b2539adfdddff8a788b458d.html",
-     "fecha": "2026-12-18T16:59:05+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "36cec5f060bb",
-     "fuente": "20minutos",
-     "titulo": "Prisión provisional para Nacho Vidal por presunta agresión sexual",
-     "entradilla": "La jueza ha acordado una orden de protección y la prohibición de comunicación, por cualquier vía, con la supuesta víctima.",
-     "url": "https://www.20minutos.es/gente/prision-provisional-para-nacho-vidal-por-presunta-agresion-sexual_7075388_0.html",
-     "fecha": "2026-12-18T14:35:26+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "daa8a332dab3",
-     "fuente": "elespanol",
-     "titulo": "Prisión provisional y sin fianza para el actor porno Nacho Vidal tras ser detenido por una presunta agresión sexual",
-     "entradilla": "La jueza impone a Ignacio Jordà una orden de protección y la prohibición de comunicarse con la víctima por cualquier vía. Más información: Nacho Vidal, condenado a tres años de prisión por traficar con 'cocaína rosa' en una zona de ocio de Valencia",
-     "url": "https://www.elespanol.com/valencia/sucesos/20261218/fiscalia-pide-prision-preventiva-actor-porno-nacho-vidal-detenido-agresion-sexual/1003744500203_0.html",
-     "fecha": "2026-12-18T14:43:51+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "cd37d13a9007",
-     "fuente": "theobjective",
-     "titulo": "Prisión sin fianza para el detenido por la desaparición de su amigo en Mallorca",
-     "entradilla": "La jueza de guardia de Manacor (Mallorca) ha decretado este viernes el ingreso en prisión provisional, comunicada y sin fianza del hombre detenido el pasado martes […]",
-     "url": "https://theobjective.com/sociedad/suceso/2026-12-18/prision-detenido-desaparicion-amigo-mallorca/",
-     "fecha": "2026-12-18T17:38:19+00:00",
-     "medio": "The Objective",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "8938d0a58313",
-     "fuente": "larazon",
-     "titulo": "Nacho Vidal entra en prisión por delitos de agresión sexual y revelación de secretos",
-     "entradilla": "El actor de cine para adultos fue detenido esta semana y ya ha entrado en la cárcel de manera provisional y sin fianza hasta el juicio",
-     "url": "https://www.larazon.es/gente/famosos/nacho-vidal-entra-prision-delitos-agresion-sexual-revelacion-secretos_202612186b257832187d0d4959bb081f.html",
-     "fecha": "2026-12-18T19:15:14+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "bbf41aea2a1f",
-     "fuente": "eldebate",
-     "titulo": "Prisión provisional sin fianza para Nacho Vidal tras ser detenido por agresión sexual",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/cataluna/20261218/prision-provisional-fianza-nacho-vidal-detenido-agresion-sexual_493293.html",
-     "fecha": "2026-12-18T15:06:41+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "de6382217e3a",
-     "fuente": "as",
-     "titulo": "Nacho Vidal ingresa en prisión",
-     "entradilla": "La magistrada ha acordado una orden de protección y, además, la prohibición de comunicación de Ignacio Jordá con el denunciante.",
-     "url": "https://as.com/tikitakas/famosos/nacho-vidal-ingresa-en-prision-f202612-n/",
-     "fecha": "2026-12-18T13:52:09+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "8febc7335c04",
-     "fuente": "mundodeportivo",
-     "titulo": "Nacho Vidal ingresa en prisión provisional por un presunto delito de agresión sexual",
-     "entradilla": "El actor porno Ignacio Jordà, conocido como Nacho Vidal , ha ingresado en prisión provisional comunicada y sin fianza por un presunto delito de agresión sexual tras pasar a disposición judicial este viernes en Gavà (Barcelona), después de que fuera detenido este miércoles por la Guardia Civil en Enguera (Valencia), según ha podido saber Europa Press de fuentes cercanas al caso.",
-     "url": "https://www.mundodeportivo.com/elotromundo/gente/20261218/1004264637/nacho-vidal-ingresa-prision-provisional-fianza-presunto-delito-agresion-sexual-dct.html",
-     "fecha": "2026-12-18T14:46:40+01:00",
-     "medio": "Mundo Deportivo",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "023ae2fa7664",
-     "fuente": "lasprovincias",
-     "titulo": "Nacho Vidal ingresa en prisión por la agresión sexual a una exnovia en su mansión de Enguera",
-     "entradilla": "",
-     "url": "https://www.lasprovincias.es/sucesos/nacho-vidal-ingresa-prision-agresion-sexual-exnovia-20261218145148-nt.html",
-     "fecha": "2026-12-18T18:18:10+01:00",
-     "medio": "Las Provincias",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "de0f9d6c3bf8",
-     "fuente": "libertaddigital",
-     "titulo": "Prisión provisional y sin fianza para Nacho Vidal por un delito de agresión sexual",
-     "entradilla": "El juez decreta el ingreso en la cárcel del exactor del cine adulto tras declarar ante la magistratura como investigado.",
-     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-18/prision-provisional-y-sin-fianza-para-nacho-vidal-por-un-delito-de-agresion-sexual-7507456/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-18T15:29:00+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "2c1f2fb2a9",
-   "articulos": [
-    {
-     "id": "b36683793ef6",
+     "id": "f0f9a37bf6d8",
      "fuente": "europapress",
-     "titulo": "El PSOE entrega al juez del 'caso Leire Díez' un listado con los abogados que ha contratado entre 2021 y 2025",
-     "entradilla": "El PSOE ha entregado al juez de la Audiencia Nacional que investiga el 'caso Leire Díez', Santiago Pedraz, un listado con la identificación de los abogados contratados entre 2021 y 2025 por la formación.",
-     "url": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-leire-diez-listado-abogados-contratado-2021-2025-20261218184548.html",
-     "fecha": "2026-12-18T17:45:48+00:00",
+     "titulo": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
+     "entradilla": "Un tribunal federal de Estados Unidos ha condenado este viernes a 35 años y cuatro meses de cárcel a Luigi Mangione por el asesinato en 2024 del CEO de la aseguradora UnitedHealthCare Brian Thompson.",
+     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+     "fecha": "2026-12-18T21:29:13+00:00",
      "medio": "Europa Press",
      "linea": "sin-linea",
      "nota": 8
     },
     {
-     "id": "116512b331b4",
+     "id": "06399a76335b",
      "fuente": "elpais",
-     "titulo": "El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años",
-     "entradilla": "El partido ha recopilado datos de unas 5.000 sedes territoriales y asegura al magistrado del ‘caso Leire Díez’ que todo tiene “completa regularidad y trazabilidad”",
-     "url": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html",
-     "fecha": "2026-12-18T15:02:27+00:00",
+     "titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+     "entradilla": "El joven recibió su sentencia en una corte federal de Nueva York dos años después del asesinato del ejecutivo. “La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea”, dijo Mangione en la audiencia",
+     "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+     "fecha": "2026-12-18T21:27:57+00:00",
      "medio": "El País",
      "linea": "centro-izquierda",
      "nota": 8
     },
     {
-     "id": "98e1adf0a7ac",
+     "id": "4a7f5289925e",
      "fuente": "lavanguardia",
-     "titulo": "El PSOE contrató a cerca de 200 abogados en cinco años",
-     "entradilla": "El partido aporta la documentación reclamada por el juez de la Audiencia Nacional Santiago Pedraz",
-     "url": "https://www.lavanguardia.com/politica/20261218/11712207/psoe-contrato-cerca-200-abogados-cinco-anos.html",
-     "fecha": "2026-12-18T16:10:33+01:00",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
+     "entradilla": "El acusado disparó a quemarropa a Brian Thompson para llamar la atención sobre las compañías de seguros médicos",
+     "url": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
+     "fecha": "2026-12-18T22:35:22+01:00",
      "medio": "La Vanguardia",
      "linea": "centro",
      "nota": 8
     },
     {
-     "id": "7c5326929e66",
+     "id": "21f9ff90a531",
      "fuente": "eldiario",
-     "titulo": "El PSOE entrega al juez Pedraz las hojas de encargo con alrededor de 200 despachos de abogados",
-     "entradilla": "El partido destaca que en el material aportado se plasma \"la completa regularidad y total trazabilidad de cada encomienda profesional\" Defensas del caso Leire Díez recurren para intentar apartar al juez Pedraz de la causa El PSOE ha presentado este viernes al juez Santiago Pedraz, que instruye el caso Leire Díez, toda la documentación que le requirió sobre los abogados que contrató el partido entr",
-     "url": "https://www.eldiario.es/politica/psoe-entrega-juez-pedraz-hojas-encargo-alrededor-200-despachos-abogados_1_13747027.html",
-     "fecha": "2026-12-18T14:57:18+00:00",
+     "titulo": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
+     "entradilla": "Mangione ha sido condenado este viernes a 425 meses en prisión, unos 35 años y medio, en un tribunal federal mientras espera un juicio previsto para el 9 de febrero próximo en un tribunal estatal El juez rechaza el argumento de la doble incriminación y permite que siga el juicio en el estado de Nueva York contra Luigi Mangione por asesinato La jueza del juzgado federal de Manhattan ha dictado sent",
+     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+     "fecha": "2026-12-18T21:27:15+00:00",
      "medio": "elDiario.es",
      "linea": "izquierda",
      "nota": 7
     },
     {
-     "id": "45df5afb4a89",
-     "fuente": "infolibre",
-     "titulo": "El PSOE entrega a Pedraz contratos con 200 abogados por valor de 3,6 millones y la trazabilidad de los pagos",
-     "entradilla": "Dos días antes de que venciera el ultimátum dado al PSOE para que entregara al instructor del caso Leire Díez , Santiago Pedraz, las hojas de encargo a abogados del partido entre 2021 y 2025, el PSOE ha entregado contratos con 200 despachos de abogados firmados no solo por su dirección federal, sino también por sus diversas federaciones autonómicas y provinciales. El pasado 10 de diciembre, en el ",
-     "url": "https://www.infolibre.es/justicia/psoe-entrega-pedraz-contratos-centenares-abogados-trazabilidad-pagos_1_2242974.html",
-     "fecha": "2026-12-18T15:49:43+00:00",
-     "medio": "infoLibre",
-     "linea": "izquierda",
-     "nota": 6
-    },
-    {
-     "id": "0807e1efff85",
-     "fuente": "20minutos",
-     "titulo": "El PSOE entrega al juez del caso Leire documentación sobre los abogados contratados entre 2021 y 2025",
-     "entradilla": "El magistrado advirtió de que, en caso de no hacerlo, podría deducir testimonio por un presunto delito de desobediencia grave a la autoridad.",
-     "url": "https://www.20minutos.es/nacional/psoe-entrega-juez-caso-leire-documentacion-sobre-los-abogados-contratados-entre-2021-2025_7075482_0.html",
-     "fecha": "2026-12-18T17:47:29+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "fdf912221a14",
-     "fuente": "elespanol",
-     "titulo": "El PSOE entrega al juez que investiga a Cerdán y Leire Díez el listado de abogados que contrató entre 2021 y 2025",
-     "entradilla": "El partido tenía de plazo hasta este lunes para aportarlo, después de que Pedraz le advirtiese de que cometía un delito si seguía excusándose para no entregarlo. Más información: El juez advierte al PSOE de que comete un delito si sigue sin entregar documentación y cita a Leire, Dolset y Cerdán en enero",
-     "url": "https://www.elespanol.com/espana/tribunales/20261218/psoe-entrega-juez-investiga-cerdan-leire-listado-abogados-contrato/1003744500367_0.html",
-     "fecha": "2026-12-18T16:26:42+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "14142235cc84",
-     "fuente": "theobjective",
-     "titulo": "El PSOE entrega al juez del ‘caso Leire’ sus gastos en abogados: 3,6 millones en cinco años",
-     "entradilla": "El PSOE ha presentado este viernes a la Audiencia Nacional la documentación solicitada por el juez Santiago Pedraz referente a los abogados que fueron contratados por […]",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-18/psoe-juez-lista-abogados/",
-     "fecha": "2026-12-18T17:04:31+00:00",
-     "medio": "The Objective",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "33590d02f3e6",
-     "fuente": "eldebate",
-     "titulo": "El PSOE entrega a Pedraz un listado de 200 despachos de abogados y cifra en 3,6 millones el gasto jurídico entre 2021 y 2025",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/20261218/psoe-entrega-pedraz-listado-200-despachos-abogados-cifra-36-millones-gasto-juridico-entre-2021-2025_493341.html",
-     "fecha": "2026-12-18T16:40:25+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    }
-   ],
-   "boe": [
-    {
-     "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Suministro de las medallas al Mérito en las Bellas Artes -categoría oro- para su entrega a los galardonados en la edición de 2025. Expediente: NS260043.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41475"
-    }
-   ]
-  },
-  {
-   "id": "8c4dff0a07",
-   "articulos": [
-    {
-     "id": "f9d7b61c7faf",
-     "fuente": "elpais",
-     "titulo": "Muere un hombre y otro resulta herido de gravedad tras el ataque de un perro en Lugo",
-     "entradilla": "Ambas personas se encontraban en el terreno anexo a una vivienda cuando fueron atacadas por el animal",
-     "url": "https://elpais.com/espana/2026-12-18/muere-una-persona-y-otra-resulta-herida-de-gravedad-tras-el-ataque-de-un-perro-en-lugo.html",
-     "fecha": "2026-12-18T14:16:48+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "d171b84a3569",
-     "fuente": "lavanguardia",
-     "titulo": "Muere un hombre y otro resulta herido grave tras el ataque de un perro en Lugo",
-     "entradilla": "El suceso tuvo lugar en la era de una vivienda situada en la parroquia de Lapío",
-     "url": "https://www.lavanguardia.com/local/galicia/20261218/11712138/muerto-herido-grave-ataque-perro-corgo-lugo.html",
-     "fecha": "2026-12-18T14:35:38+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "afe8b5c506b3",
-     "fuente": "eldiario",
-     "titulo": "Muere un septuagenario y otro hombre resulta herido grave por el ataque de un perro en Lugo",
-     "entradilla": "El fallecido trató de auxiliar al herido al ver que el animal le estaba mordiendo cuando se encontraban en el terreno de una casa del municipio de O Corgo Un septuagenario ha fallecido y otro varón de alrededor de 55 años ha resultado herido de gravedad tras ser atacados este viernes por un perro en O Corgo (Lugo). El herido ha sido trasladado al Hospital Universitario Lucus Augusti (HULA). Según ",
-     "url": "https://www.eldiario.es/galicia/muere-septuagenario-hombre-resulta-herido-grave-ataque-perro-lugo_1_13747309.html",
-     "fecha": "2026-12-18T16:12:39+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "b8b0a6ee92d8",
+     "id": "118cb4b72c3c",
      "fuente": "elmundo",
-     "titulo": "Un hombre muerto y otro herido grave al ser atacados por un perro en O Corgo (Lugo)",
-     "entradilla": "El ataque ha ocurrido en el terreno de una vivienda en la parroquia de Lapío Leer",
-     "url": "https://www.elmundo.es/galicia/2026/12/18/6b253410e85ecebe6b8b457b.html",
-     "fecha": "2026-12-18T17:48:04+01:00",
+     "titulo": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
+     "entradilla": "El joven de 28 años que disparó hace dos al ejecutivo sanitario ya había reconocido su culpabilidad por acoso, pero el juicio estatal por el crimen, con acusaciones de asesinato y riesgo de perpetua, se celebrará en febrero Leer",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
+     "fecha": "2026-12-18T22:30:42+01:00",
      "medio": "El Mundo",
      "linea": "centro-derecha",
      "nota": 7
     },
     {
-     "id": "fbd020ef496c",
-     "fuente": "abc",
-     "titulo": "Muere un hombre y otro resulta herido grave tras ser atacados por un perro",
-     "entradilla": "Un hombre falleció y otro está herido grave tras ser atacados por un perro en O Corgo (Lugo). Según informaron fuentes del 112 Galicia, el suceso tuvo lugar sobre las 12.45 horas cerca de una vivienda situada en la parroquia de Lapío, en el concello lucense, por motivos que aún se desconocen. El primer aviso llegó a través de Urxencias Sanitarias de Galicia-061, que había sido alertado previamente",
-     "url": "https://www.abc.es/espana/galicia/muere-hombre-resulta-herido-grave-tras-atacados-20261218152058-nt.html",
-     "fecha": "2026-12-18T18:44:54+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "acc2a482d588",
-     "fuente": "heraldo",
-     "titulo": "Muere un hombre y otro resulta herido de gravedad tras el ataque de un perro en Lugo",
-     "entradilla": "El suceso se produjo en el terreno de una vivienda particular en el municipio de O Corgo.",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/muere-hombre-otro-resulta-herido-gravedad-tras-ataque-un-perro-lugoataque-perro-2078344.html",
-     "fecha": "2026-12-18T15:56:15+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "d0c0f3658c35",
-     "fuente": "20minutos",
-     "titulo": "Muere un hombre y otro resulta herido grave tras el ataque de un perro en Lugo",
-     "entradilla": "Fuentes municipales han confirmado que ambas víctimas son vecinas de la localidad lucense de O Corgo.",
-     "url": "https://www.20minutos.es/galicia/muere-un-hombre-otro-resulta-herido-grave-tras-ataque-un-perro-lugo_7075415_0.html",
-     "fecha": "2026-12-18T15:30:21+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "a83c75ed6792",
-     "fuente": "eldebate",
-     "titulo": "Un perro mata a un hombre de 70 años en Lugo y hiere a otro de gravedad",
+     "id": "642089eb4cf9",
+     "fuente": "elcorreo",
+     "titulo": "Condenan a 35 años de cárcel al asesino del CEO de la mayor aseguradora médica de EE UU",
      "entradilla": "",
-     "url": "https://www.eldebate.com/espana/galicia/lugo/20261218/muere-hombre-atacado-perro-municipio-lugo_493297.html",
-     "fecha": "2026-12-18T15:10:52+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "02631aaa7989",
-     "fuente": "libertaddigital",
-     "titulo": "Un mastín mata a un hombre y deja a otro herido de gravedad en una finca de O Corgo",
-     "entradilla": "Las dos víctimas, vecinas del municipio, se encontraban en el terreno anexo a una vivienda de la parroquia de Lapío cuando fueron atacadas.",
-     "url": "https://www.libertaddigital.com/sucesos/2026-12-18/un-mastin-mata-a-un-hombre-y-deja-a-otro-herido-de-gravedad-en-una-finca-de-o-corgo-7507483/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-18T15:51:57+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "97dbafe9ba",
-   "articulos": [
-    {
-     "id": "dbe9a82a3544",
-     "fuente": "elpais",
-     "titulo": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera por lucrarse con su intimidad",
-     "entradilla": "La compensación económica es por la difusión de unas fotografías del torero acompañado de una mujer en una cafetería en Londres",
-     "url": "https://elpais.com/espana/2026-12-18/el-supremo-condena-a-mediaset-a-pagar-18-millones-de-euros-a-cayetano-rivera-por-lucrar-con-su-intimidad.html",
-     "fecha": "2026-12-18T17:26:23+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "41b65e4996b2",
-     "fuente": "lavanguardia",
-     "titulo": "Mediaset, condenada a pagar 1,8 millones de euros a Cayetano Rivera por vulnerar su derecho al honor",
-     "entradilla": "El alto tribunal reconoce el derecho del torero a percibir los beneficios económicos obtenidos por el grupo audiovisual al abordar durante más de un año su supuesta infidelidad matrimonial a Eva González",
-     "url": "https://www.lavanguardia.com/gente/20261218/11712250/mediaset-condenada-pagar-1-9-millones-euros-cayetano-rivera-vulnerar-derecho-honor.html",
-     "fecha": "2026-12-18T16:51:55+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "b0f201a70e52",
-     "fuente": "abc",
-     "titulo": "Cayetano Rivera gana a Mediaset, que tendrá que pagarle 1,8 millones por lucrarse al asegurar que había sido infiel a Eva González",
-     "entradilla": "Cayetano Rivera Ordoñez ha salido triunfante en su juicio contra los medios. La Sala Civil del Tribunal Supremo condena a Mediaset a pagar al extorero 1.835.662 euros por la emisión de imágenes y teorías sobre su supuesta infidelidad. La sentencia explica que la revista 'Semana' vulneró el derecho a la intimidad del demandante al publicar unas fotografías suyas con una mujer en el interior de una ",
-     "url": "https://www.abc.es/gente/cayetano-rivera-gana-mediaset-pagarle-millones-lucrarse-20261218163728-nt.html",
-     "fecha": "2026-12-18T17:41:58+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
+     "url": "https://www.elcorreo.com/internacional/eeuu/condenan-anos-carcel-asesino-ceo-mayor-aseguradora-20261218232033-ntrc.html",
+     "fecha": "2026-12-18T23:21:23+01:00",
+     "medio": "El Correo",
+     "linea": "centro-derecha",
      "nota": 7
     },
     {
-     "id": "5031d8eb4779",
+     "id": "dd1f56c688a1",
      "fuente": "heraldo",
-     "titulo": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera",
-     "entradilla": "Deberá indemnizar al torero por el lucro obtenido con una serie de programas y tertulias en los que vulneró sus derechos al honor e intimidad.",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/supremo-condena-mediaset-pagar-1-8-millones-cayetano-rivera-2078369.html",
-     "fecha": "2026-12-18T17:16:52+01:00",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por matar al CEO de la mayor aseguradora médica de EE. UU.",
+     "entradilla": "El joven de 28 años atribuyó el crimen a sus problemas crónicos de espalda y a su frustración con la industria de los seguros médicos. Volvió a pedir perdón y subrayó: \"La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea\".",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/18/luigi-mangione-condenado-35-anos-prision-por-matar-ejecutivo-unitedhealthcare-idea-que-yo-pudiera-ser-un-heroe-es-erronea-2078479.html",
+     "fecha": "2026-12-18T22:58:30+01:00",
      "medio": "Heraldo de Aragón",
      "linea": "centro",
      "nota": 7
     },
     {
-     "id": "81fb974c78d3",
+     "id": "2853bc0d5d05",
      "fuente": "20minutos",
-     "titulo": "El Supremo obliga a Mediaset a pagar a Cayetano Rivera más de 1,8 millones de euros por vulnerar su intimidad y lucrarse con ello",
-     "entradilla": "El Supremo obliga a Mediaset a pagar a Cayetano Rivera más de 1,8 millones de euros por vulnerar su intimidad y lucrarse con ello",
-     "url": "https://www.20minutos.es/television/supremo-obliga-mediaset-pagar-cayetano-rivera-mas-1-8-millones-euros-por-vulnerar-su-intimidad-lucrarse-con-ello_7075432_0.html",
-     "fecha": "2026-12-18T16:00:10+01:00",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato del CEO de UnitedHealthCare",
+     "entradilla": "Mangione, de 28 años, se declaró culpable de matar a tiros a Thompson, de 50 años, frente al hotel Hilton Midtown de Manhattan el 4 de diciembre de 2024.",
+     "url": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html",
+     "fecha": "2026-12-18T22:37:18+01:00",
      "medio": "20minutos",
      "linea": "centro",
      "nota": 6
     },
     {
-     "id": "8ade0d94d213",
-     "fuente": "as",
-     "titulo": "Duro varapalo para Mediaset: condenada a pagar 1,8 millones de euros a Cayetano Rivera",
-     "entradilla": "El grupo audiovisual ha recibido la condena del Tribunal Supremo, la cual le obligará a indemnizar al extorero por la publicación de unas fotografías.",
-     "url": "https://as.com/tikitakas/television/duro-varapalo-para-mediaset-condenada-a-pagar-18-millones-de-euros-a-cayetano-rivera-f202612-n/",
-     "fecha": "2026-12-18T18:39:35+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "6e929c0057c8",
-     "fuente": "mundodeportivo",
-     "titulo": "Es oficial: el Tribunal Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera",
-     "entradilla": "El Tribunal Supremo ha puesto punto final a una batalla judicial de siete años entre Cayetano Rivera y Mediase t con una sentencia que supone un importante revés para el grupo audiovisual. El alto tribunal ha elevado hasta los 1.835.662 euros la indemnización que deberá recibir el torero por la vulneración de sus derechos al honor y a la intimidad en distintos programas de televisión.",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264728/oficial-tribunal-supremo-condena-mediaset-pagar-1-8-millones-euros-cayetano-rivera-vulnerar-intimidad-dct.html",
-     "fecha": "2026-12-18T19:26:21+01:00",
-     "medio": "Mundo Deportivo",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "14969f7c3b28",
-     "fuente": "libertaddigital",
-     "titulo": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera por atentar contra su honor",
-     "entradilla": "En programas de Telecinco y Divinity se habló sobre una posible relación extramatrimonial.",
-     "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-18/el-supremo-condena-a-mediaset-a-pagar-1-8-millones-de-euros-a-cayetano-rivera-por-atentar-contra-su-honor-7507515/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-18T17:31:38+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "bf136cc4ad",
-   "articulos": [
-    {
-     "id": "1ba46ef9b454",
-     "fuente": "elpais",
-     "titulo": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
-     "entradilla": "Los textos incluyen información sobre el marco financiero plurianual europeo, los acuerdos sobre Gibraltar o Ceuta",
-     "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
-     "fecha": "2026-12-18T18:08:39+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "d6199f66e760",
-     "fuente": "abc",
-     "titulo": "El Gobierno envía al PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo",
-     "entradilla": "El Gobierno mueve ficha un día después de que las delegaciones encargadas de gestionar el traspaso de poderes se sentaran a la mesa. Y después de que el PP volviera a reprochar a Moncloa que sus representantes salían de la reunión sin un solo papel en la mano. En concreto, el Ejecutivo en funciones ha hecho llegar a PP y Vox «28 documentos con 2.200 páginas» que darían respuesta a todas las exigen",
-     "url": "https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html",
-     "fecha": "2026-12-18T19:17:06+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "2b1a8943f4a4",
-     "fuente": "20minutos",
-     "titulo": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
-     "entradilla": "El Ejecutivo saliente ha remitido información del Consejo Europeo, acuerdos sobre Gibraltar, el próximo Consejo de Ministros, la situación en Ceuta, o la contabilidad estatal.",
-     "url": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
-     "fecha": "2026-12-18T19:23:06+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "cca223b152ca",
+     "id": "ca21d8e3ba04",
      "fuente": "elespanol",
-     "titulo": "El Gobierno entrega a PP y Vox 28 documentos y dice que cumple \"todas las peticiones\" de Feijóo salvo informes del CNI",
-     "entradilla": "El equipo de Feijóo había planteado 93 solicitudes de información en el proceso de traspaso de poder. Más información: PP y Vox salen de Moncloa \"sin información para preparar el Consejo Europeo\" ni garantías de que no habrá indulto al fiscal",
-     "url": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html",
-     "fecha": "2026-12-18T18:56:33+01:00",
+     "titulo": "Condenado Luigi Mangione a 35 años de cárcel por el asesinato de Brian Thompson, CEO de UnitedHealthcare",
+     "entradilla": "La familia de la víctima pedía la pena máxima mientras los allegados de Mangione solicitaban clemencia al tribunal federal. Más información: Mangione se declara culpable del asesinato del CEO de la mayor aseguradora sanitaria de EEUU: \"Yo disparé a Thompson\"",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html",
+     "fecha": "2026-12-18T22:29:22+01:00",
      "medio": "El Español",
      "linea": "centro-derecha",
      "nota": 6
     },
     {
-     "id": "174e78c0dbf5",
-     "fuente": "theobjective",
-     "titulo": "Moncloa remite 28 documentos a PP y Vox por el traspaso de poderes, pero deja fuera al CNI",
-     "entradilla": "El Gobierno en funciones ha remitido este viernes a sus interlocutoras del Partido Popular y Vox 28 documentos con una extensión total de 2.200 páginas, según […]",
-     "url": "https://theobjective.com/espana/politica/2026-12-18/gobierno-remite-28-documentos-ppy-vox/",
-     "fecha": "2026-12-18T18:01:03+00:00",
-     "medio": "The Objective",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "31798df6b881",
-     "fuente": "eldebate",
-     "titulo": "El Gobierno envía 2.200 páginas de documentos salvo los del CNI al PP y da por respondidas todas las peticiones de Feijóo",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/20261218/gobierno-envia-2200-paginas-documentos-salvo-cni-pp-da-respondidas-todas-peticiones-feijoo_493420.html",
-     "fecha": "2026-12-18T19:09:50+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "163a13f7b046",
-     "fuente": "diariodesevilla",
-     "titulo": "El Gobierno envía 2.200 páginas de documentación al PP y Vox para el traspaso de poderes",
-     "entradilla": "El Ejecutivo remite 28 documentos sobre los Presupuestos, Gibraltar y la situación de Ceuta, pero excluye los informes del CNI por motivos de seguridad. La próxima reunión será el martes Moncloa acoge la primera reunión entre los equipos designados p",
-     "url": "https://www.diariodesevilla.es/espana/gobierno-envia-paginas-pp-vox-traspaso-poderes_0_2008774519.html",
-     "fecha": "2026-12-18T21:13:27+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "cbac84e644af",
-     "fuente": "libertaddigital",
-     "titulo": "El Gobierno remite 2.200 páginas a PP y Vox sobre el traspaso de poderes, pero bloquea los informes del CNI",
-     "entradilla": "Moncloa envía 28 documentos con información sobre Gibraltar, Ceuta, los Presupuestos y los fondos europeos un día después de una primera reunión.",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-18/el-gobierno-en-funciones-remite-2-200-paginas-a-pp-y-vox-sobre-el-traspaso-de-poderes-pero-bloquea-los-informes-del-cni-7507564/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-18T19:14:31+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": [
-    {
-     "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Declaración de Impacto Ambiental y Autorización Administrativa Previa del proyecto PFot-ALM-084-EOL Hibridación Eólica Los Belos, de 34 MW de potencia instalada, para su hibridación con el parque fotovoltaico existente Los Belos, de 41,6 MWins y un módulo de almacenamiento por baterías de 26,74 MWins, y su infraestructura de evacuación, en el término municipal de Muel, en la provincia de Zaragoza.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41500"
-    }
-   ]
-  },
-  {
-   "id": "b6db0a3d78",
-   "articulos": [
-    {
-     "id": "09b733c0dbd0",
-     "fuente": "elpais",
-     "titulo": "Anticorrupción pide 43 años de cárcel al cuñado de Rita Barberá y 20 a su ‘número dos’ por mordidas que también “beneficiaban a la alcaldesa”",
-     "entradilla": "El ministerio público sostiene que el abogado José María Corbín era un “conseguidor de contratación pública en el Ayuntamiento de Valencia” y el vicealcalde, Alfonso Grau, la facilitaba",
-     "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/anticorrucion-pide-43-anos-de-carcel-al-cunado-de-rita-barera-y-20-al-que-fuera-su-numero-2-por-varios-delitos.html",
-     "fecha": "2026-12-18T16:32:01+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "2721b1185069",
-     "fuente": "lavanguardia",
-     "titulo": "La fiscalía pide 43 años de cárcel para el cuñado de Rita Barberá por el caso Azud",
-     "entradilla": "Anticorrupción atribuye a José María Corbín comisiones por 3,6 millones de euros de empresas vinculadas a contratos públicos y operaciones urbanísticas del Ayuntamiento de València",
-     "url": "https://www.lavanguardia.com/local/valencia/20261218/11712254/fiscalia-pide-43-anos-carcel-cunado-rita-barbera-caso-azud.html",
-     "fecha": "2026-12-18T17:01:30+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "ff1ff472b0fe",
-     "fuente": "eldiario",
-     "titulo": "Anticorrupción pide 43 años de prisión para el cuñado de Rita Barberá por el cobro de \"comisiones ilícitas\"",
-     "entradilla": "El fiscal también solicita 20 años de cárcel para Alfonso Grau, ex vicealcalde de València La Fiscalía Anticorrupción pide un total de 37 años de prisión para el cuñado de Rita Barberá, el abogado José María Corbín, por el presunto cobro de mordidas investigado en el marco del 'caso Azud'. Anticorrupción considera a Corbín autor de seis presuntos delitos de cohecho; cuatro contra la hacienda públi",
-     "url": "https://www.eldiario.es/comunitat-valenciana/anticorrupcion-pide-43-anos-prision-cunado-rita-barbera-cobro-comisiones-ilicitas_1_13746936.html",
-     "fecha": "2026-12-18T14:08:00+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "5d93da778dd5",
-     "fuente": "20minutos",
-     "titulo": "Anticorrupción solicita 43 años de cárcel para José Corbín, cuñado de Rita Barberá",
-     "entradilla": "Anticorrupción también pide 20 años de cárcel para el exvicealcalde Alfonso Grau y otros 25 para el empresario Jaime Febrer.",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/anticorrupcion-solicita-43-anos-carcel-para-jose-corbin-cunado-rita-barbera-caso-azud_7075495_0.html",
-     "fecha": "2026-12-18T17:35:30+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "c4268931424c",
+     "id": "b5a702570d4f",
      "fuente": "larazon",
-     "titulo": "Anticorrupción solicita 43 años de cárcel para el cuñado de Rita Barberá en el caso Azud",
-     "entradilla": "Anticorrupción también solicita 20 años de prisión para el exvicealcalde de Valencia, Alfonso Grau",
-     "url": "https://www.larazon.es/comunidad-valenciana/anticorrupcion-solicita-43-anos-carcel-cunado-rita-barbera-caso-azud_202612186b2555f5182d56027db453d7.html",
-     "fecha": "2026-12-18T16:49:09+01:00",
+     "titulo": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare Brian Thompson",
+     "entradilla": "La defensa del joven, de 28 años, solicitaba una condena de 25 años, mientras que la Fiscalía reclamaba la cadena perpetua",
+     "url": "https://www.larazon.es/internacional/luigi-mangione-regresa-corte-escuchar-sentencia-causa-federal_202612186b259213a7447d0a78c5b340.html",
+     "fecha": "2026-12-18T21:05:39+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
     },
     {
-     "id": "8f8a31e02919",
-     "fuente": "lasprovincias",
-     "titulo": "Anticorrupción reclama 43 años de cárcel al cuñado de Rita Barberá por el caso Azud",
+     "id": "54cf2f71584e",
+     "fuente": "eldebate",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
      "entradilla": "",
-     "url": "https://www.lasprovincias.es/politica/anticorrupcion-reclama-anos-carcel-excunado-rita-barbera-20261218135248-nt.html",
-     "fecha": "2026-12-18T16:58:14+01:00",
+     "url": "https://www.eldebate.com/sociedad/20261219/luigi-mangione-condenado-35-anos-prision-asesinato-ceo-unitedhealthcare_493467.html",
+     "fecha": "2026-12-19T04:55:28+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "8bca4da8b0",
+   "articulos": [
+    {
+     "id": "d1d2cc528f2b",
+     "fuente": "elpais",
+     "titulo": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
+     "entradilla": "Los participantes no sueñan con dejar de trabajar, sino con una casa propia. La vivienda se ha encarecido un 80% en la última década, mientras que el mayor premio de la lotería se ha mantenido igual desde 2011",
+     "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
+     "fecha": "2026-12-19T05:09:18+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "ed58d3733ceb",
+     "fuente": "maldita",
+     "titulo": "Jugar todos los años el mismo número en la lotería de Navidad o la del Niño no afecta a la probabilidad de que te toque el gordo",
+     "entradilla": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=swap'); /* Todo escopado bajo .mld-chatbot-banner para no afectar al resto de la pagina */ .mld-chatbot-banner{display:block;width:100%;max-width:808px;aspect-ratio:808 / 160;margin:20px auto;background:transparent;line-height:0;text-decoration:none} .mld-chatbot-banner svg{display:block;width:100%;height:100%} .mld",
+     "url": "https://maldita.es/malditateexplica/20261218/loteria-ni%C3%B1o-probabilidad-jugar-mismo-numero-a%C3%B1o/",
+     "fecha": "2026-12-18T08:31:00+01:00",
+     "medio": "Maldita.es",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "6f5b52e25d0a",
+     "fuente": "heraldo",
+     "titulo": "Cuánto toca con el tercer premio de la Lotería de Navidad",
+     "entradilla": "Este premio del Sorteo Extraordinario navideño, ubicado en el tercer escalón de la repartición, contempla una cantidad importante de dinero para el afortunado.",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/19/cuanto-toca-tercer-premio-loteria-navidad-2026-2078318.html",
+     "fecha": "2026-12-19T05:00:00+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "754a00d3f5f5",
+     "fuente": "20minutos",
+     "titulo": "Inma, ganadora de la Lotería de Navidad: \"Tardé tres meses en cobrar el Gordo y al final solo cambié el baño\"",
+     "entradilla": "La vecina del municipio leonés ha vuelto a comprar una participación de la Lotería de Navidad que ha tenido que ser anulada por un error de imprenta.",
+     "url": "https://www.20minutos.es/nacional/inma-ganadora-loteria-navidad-villamanin-tarde-tres-meses-cobrar-gordo-final-solo-he-cambiado-bano_7075429_0.html",
+     "fecha": "2026-12-18T17:12:03+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "28780188be94",
+     "fuente": "theobjective",
+     "titulo": "¿Cuándo es la Lotería de Navidad 2026: a qué hora y dónde ver en TV el Sorteo Extraordinario?",
+     "entradilla": "El Sorteo Extraordinario de la Lotería de Navidad de este año tendrá lugar el 22 de diciembre. Millones de personas estarán pendientes de los niños de […]",
+     "url": "https://theobjective.com/loterias/loteria-navidad/2026-12-19/cuando-es-la-loteria-de-navidad-2026-a-que-hora-y-donde-ver-en-tv-el-sorteo-extraordinario/",
+     "fecha": "2026-12-19T04:25:00+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "d74e1f00f0d9",
+     "fuente": "larazon",
+     "titulo": "Qué ventajas ofrecen los bancos a los afortunados que ganan un premio de la Lotería de Navidad",
+     "entradilla": "Una victoria en la lotería puede venir de la mano de diferentes propuestas con las que gestionar el dinero recibido",
+     "url": "https://www.larazon.es/loteria/loteria-de-navidad/que-ventajas-ofrecen-bancos-afortunados-ganan-premio-loteria-navidad-p7m_202612196b261c41a7447d0a78c5e775.html",
+     "fecha": "2026-12-19T06:55:13+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "65ca2fd954",
+   "articulos": [
+    {
+     "id": "c15e78c5e49d",
+     "fuente": "europapress",
+     "titulo": "Prisión provisional sin fianza para Óscar Freire por la agresión a su mujer y a otro hombre",
+     "entradilla": "El titular de la Plaza número 5 del Tribunal de Instancia de Torrelavega, a cargo de la Sección de Violencia sobre la Mujer, ha acordado este viernes el ingreso en prisión comunicada y sin fianza del exciclista Óscar Freire, detenido el jueves de madrugada por presuntamente agredir a su mujer -están en proceso de divorcio- y a un hombre que se encontraba con ella y que sería su actual pareja.",
+     "url": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html",
+     "fecha": "2026-12-18T12:38:39+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "92813cfaf83e",
+     "fuente": "eldiario",
+     "titulo": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género",
+     "entradilla": "El juez toma la decisión para asegurar la \"adecuada protección de la víctima\" y aludiendo a la gravedad de los presuntos delitos de lesiones, amenazas, contra la intimidad y allanamiento de morada Antecedentes - El exciclista Óscar Freire, detenido de nuevo por una presunta agresión a su exmujer y a otra persona El titular de la plaza n.º 5 del Tribunal de Instancia de Torrelavega, a cargo de la S",
+     "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html",
+     "fecha": "2026-12-18T13:06:21+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "f918dfdf7fe6",
+     "fuente": "heraldo",
+     "titulo": "Óscar Freire ingresa en prisión por la presunta agresión a su ex y al hombre que estaba con ella",
+     "entradilla": "En los dos últimos días, tanto el Gobierno de Cantabria como el Ayuntamiento de Torrelavega -su ciudad natal- han dado pasos para retirar los honores y reconocimientos al exciclista.",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/oscar-freire-ingresa-prision-por-presunta-agresion-su-ex-hombre-que-estaba-con-ella-2078413.html",
+     "fecha": "2026-12-18T19:23:54+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "2cac33590fec",
+     "fuente": "20minutos",
+     "titulo": "Patricia Pardo, tras la detención de Óscar Freire por la supuesta agresión a su mujer y a otro hombre: \"Es que es gravísimo\"",
+     "entradilla": "El exciclista fue detenido en su domicilio de Torrelavega, Cantabria, por agentes de la Policía Nacional en la madrugada del miércoles al jueves.",
+     "url": "https://www.20minutos.es/television/patricia-pardo-tras-detencion-oscar-freire-por-supuesta-agresion-su-mujer-otro-hombre-es-que-es-gravisimo_7075473_0.html",
+     "fecha": "2026-12-18T18:06:44+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "a5bdc34be025",
+     "fuente": "libertaddigital",
+     "titulo": "Óscar Freire, a prisión sin fianza por la presunta agresión a su mujer",
+     "entradilla": "El exciclista cántabro asegura ante el juez que las víctimas se autoinfligieron las lesiones.",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-18/oscar-freire-a-prision-sin-fianza-por-la-presunta-agresion-a-su-mujer-7507510/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-18T17:05:00+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "9906810e34",
+   "articulos": [
+    {
+     "id": "36f42d88e342",
+     "fuente": "cincodias",
+     "titulo": "Amancio Ortega ultima la compra del 10% de Exolum a la gestora de ‘private equity’ CVC",
+     "entradilla": "El fondo británico es el primer accionista de la antigua CLH con cerca del 25%. Las últimas operaciones arrojan una valoración para la compañía de infraestructuras energéticas de 6.000 millones",
+     "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html",
+     "fecha": "2026-12-18T17:17:35+00:00",
+     "medio": "Cinco Días",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "1676d8c549d1",
+     "fuente": "eldiario",
+     "titulo": "Amancio Ortega ultima la compra de un 10% de la dueña de los oleoductos españoles a CVC",
+     "entradilla": "La operación está valorada en unos 700 millones y, de cerrarse, permitiría al multimillonario estar presente en los dueños de las redes de hidrocarburos, electricidad y gas en España La CNMC abre expediente sancionador a la dueña de los oleoductos por tres posibles abusos de posición dominante Pontegadea, brazo inversor del fundador de Inditex, Amancio Ortega, ultima un acuerdo para adquirir una p",
+     "url": "https://www.eldiario.es/economia/amancio-ortega-ultima-compra-10-duena-oleoductos-espanoles-cvc_1_13747464.html",
+     "fecha": "2026-12-18T16:48:28+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "53b57fd3e890",
+     "fuente": "larazon",
+     "titulo": "Amancio Ortega ultima la compra de un 10% de Exolum a CVC por 700 millones de euros",
+     "entradilla": "El fundador de Inditex ya posee un 5% del capital de Redeia (matriz de Red Eléctrica) y otro 5% de Enagás",
+     "url": "https://www.larazon.es/economia/amancio-ortega-ultima-la-compra-de-un-10-de-exolum-a-cvc-por-700-millones-de-euros_202612186b256b04182d56027db4607b.html",
+     "fecha": "2026-12-18T18:19:04+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "c51b3fac7d",
+   "articulos": [
+    {
+     "id": "3a9f6def0f92",
+     "fuente": "heraldo",
+     "titulo": "Real Zaragoza-Hércules: pulso entre históricos",
+     "entradilla": "El Real Zaragoza busca el campeonato de invierno contra el Hércules, en un partido con aroma a otros tiempos. Peña en la portería será la gran novedad de Ibai Gómez",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/19/real-zaragoza-hercules-pulso-entre-historicos-2078365.html",
+     "fecha": "2026-12-19T05:00:00+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "48b7401c5371",
+     "fuente": "larazon",
+     "titulo": "Cuándo juega el Barcelona contra la Real Sociedad: horario y dónde ver hoy por TV y online el partido de LaLiga EA Sports",
+     "entradilla": "El conjunto culé quiere mantener las distancias antes del parón navideño ante un equipo donostiarra que quiere confirmar su recuperación tras una racha terrible. Fin de año sin Lamine Yamal",
+     "url": "https://www.larazon.es/deportes/futbol/uando-juega-barcelona-real-sociedad-horario-donde-ver-hoy-online-partido-laliga-sports-p7m_202612196b261669ca3ee244ee07acc0.html",
+     "fecha": "2026-12-19T06:30:17+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "80e74ffc0911",
+     "fuente": "mundodeportivo",
+     "titulo": "Horario y dónde ver por TV el Barça - Real Sociedad de LaLiga EA Sports",
+     "entradilla": "El Fútbol Club Barcelona recibe a la Real Sociedad en la decimoséptima jornada de LaLiga EA Sports en el Spotify Camp Nou . Se trata de un encuentro en el que el equipo azulgrana intenta ampliar su liderato en la tabla, mientras que la Real tratará de seguir enganchado a los puestos europeos.",
+     "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html",
+     "fecha": "2026-12-19T00:44:47+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "6285e60a683d",
+     "fuente": "diariodesevilla",
+     "titulo": "Athletic-Betis: Horario y dónde ver por TV en directo el partido de la jornada 17 de LaLiga",
+     "entradilla": "El conjunto verdiblanco cerrará el año 2026 en Bilbao con la idea de llevarse tres puntos importantes para la carrera por la Champions Posibles rivales de Betis y Sevilla en los octavos de final de la Copa del Rey",
+     "url": "https://www.diariodesevilla.es/realbetis/athletic-betis-horario-ver-tv_0_2008769142.html",
+     "fecha": "2026-12-19T07:01:45+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "74a69e6127",
+   "articulos": [
+    {
+     "id": "5c75a27dadc5",
+     "fuente": "elpais",
+     "titulo": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+     "entradilla": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
+     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+     "fecha": "2026-12-19T04:30:00+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "16c44550b635",
+     "fuente": "eldiario",
+     "titulo": "La rebelión en el Congreso por los archivos de Epstein y el caso Nvidia evidencian la pérdida de control de Trump sobre los republicanos",
+     "entradilla": "La Cámara de Representantes y el Senado se movilizaron para anular en tiempo récord el veto de Trump a mayor transparencia con los archivos del depredador sexual, en la semana en la que la Cámara Alta ha redoblado su presión a la Administración por los riesgos para la seguridad nacional de la falta de control en el contrabando de chips a China El Congreso de EEUU se rebela ante Trump y anula su ve",
+     "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html",
+     "fecha": "2026-12-18T20:42:09+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "add7422994ab",
+     "fuente": "heraldo",
+     "titulo": "Del escándalo de Epstein al de Nvidia: Trump empieza a perder el control de los republicanos",
+     "entradilla": "Las derrotas en el Congreso y el revés de las legislativas alimentan las discrepancias internas y llevan a antiguos aliados a marcar distancias con el presidente.",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/19/epstein-nvidia-donald-trump-empieza-perder-control-los-republicanos-2078451.html",
+     "fecha": "2026-12-19T05:00:00+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "837192adbb",
+   "articulos": [
+    {
+     "id": "1c6f05838f95",
+     "fuente": "lavanguardia",
+     "titulo": "La Aemet alerta de la llegada de la borrasca Diane: temporal “extraordinario” de viento, nieve y mar este fin de semana",
+     "entradilla": "Aemet advierte de que será “muy peligroso” acercarse a primera línea de costa a causa del fuerte oleaje y podrían producirse daños en infraestructuras litorales",
+     "url": "https://www.lavanguardia.com/natural/20261218/11711870/aemet-alerta-llegada-borrasca-diane-temporal-extraordinario-viento-nieve-mar-semana.html",
+     "fecha": "2026-12-18T11:09:06+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "c0cf26b01f32",
+     "fuente": "larazon",
+     "titulo": "Llega el día del aviso especial de la AEMET por viento, lluvia, nieve y temporal marítimo con la entrada de la borrasca Diane este sábado 19 de diciembre en España",
+     "entradilla": "La profunda borrasca, situada sobre el Reino Unido, enviará varios frentes hacia la Península y dejará lluvias persistentes en Galicia y Grazalema, nevadas con cota a 1.000 metros en el norte y rachas muy fuertes en amplias zonas del país",
+     "url": "https://www.larazon.es/el-tiempo/llega-dia-aviso-especial-aemet-viento-lluvia-nieve-temporal-maritimo-entrada-borrasca-diane-sabado-19-diciembre-espanab50m_202612196b26108ea7447d0a78c5e38a.html",
+     "fecha": "2026-12-19T06:05:18+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "c78b47e1d138",
+     "fuente": "lasprovincias",
+     "titulo": "La borrasca Diane pone a la Comunitat en aviso este sábado por fuertes rachas de viento y lluvias",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/comunitat/el-tiempo/borrasca-diane-pone-comunitat-aviso-sabado-fuertes-20261218174509-nt.html",
+     "fecha": "2026-12-18T17:45:10+01:00",
      "medio": "Las Provincias",
      "linea": "centro-derecha",
      "nota": 6
@@ -1218,467 +856,175 @@
    "boe": []
   },
   {
-   "id": "48f85436d1",
+   "id": "053c63c23e",
    "articulos": [
     {
-     "id": "e56e8b8ba0e7",
-     "fuente": "lavanguardia",
-     "titulo": "Trump, tras la anulación de su veto a la ley Epstein: “No tengo nada que esconder”",
-     "entradilla": "El presidente de EE.UU. insiste en que su bloqueo “protege la Constitución” del país",
-     "url": "https://www.lavanguardia.com/internacional/20261218/11711820/trump-anulacion-congreso-veto-ley-epstein-esconder.html",
-     "fecha": "2026-12-18T10:36:31+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "e6d89f7c6a3d",
-     "fuente": "eldiario",
-     "titulo": "El Congreso de EEUU se rebela ante Trump y anula su veto al proyecto de ley de transparencia sobre Epstein",
-     "entradilla": "Es la primera vez que la Cámara de Representantes y el Senado revocan un veto de Trump en su segundo mandato, lo que supone una notable reprimenda política al presidente, en un momento en que los republicanos se preparan para perder el control del Congreso a partir de que entren en enero los congresistas elegidos en las midterms de noviembre El Congreso de EEUU se planta ante Trump. La Cámara de R",
-     "url": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html",
-     "fecha": "2026-12-17T15:53:04+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "36f4a9c51f32",
-     "fuente": "heraldo",
-     "titulo": "Qué es la ley Epstein y por qué es una mala noticia para Donald Trump",
-     "entradilla": "La norma fuerza al Departamento de Justicia de EE.UU. a divulgar documentos del caso entra en vigor después de que la Cámara de Representantes y el Senado anularan el veto del mandatario con mayorías abrumadoras.",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/18/que-es-ley-epstein-por-que-es-una-mala-noticia-para-donald-trump-2078338.html",
-     "fecha": "2026-12-18T15:35:16+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "acf0af492a92",
-     "fuente": "elespanol",
-     "titulo": "Trump fracasa en su plan de ser 'Mr. Veto': no logra impedir que el Congreso de EEUU publique íntegros los archivos de Epstein",
-     "entradilla": "El primer veto que firma el presidente de EEUU desde su derrota en las legislativas ha sido tumbado por demócratas y republicanos. Más información: Reino Unido se disculpa por el memorándum filtrado en pleno G20 en el que comparaban a Trump con un 'angry bird'",
-     "url": "https://www.elespanol.com/mundo/america/eeuu/20261218/trump-fracasa-plan-mr-veto-no-logra-impedir-congreso-eeuu-publique-integros-archivos-epstein/1003744498808_0.html",
-     "fecha": "2026-12-18T05:00:00+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "e9ce6db46870",
-     "fuente": "larazon",
-     "titulo": "¿Qué supone para Trump la anulación de su veto a la ley sobre el caso Epstein?",
-     "entradilla": "El Departamento de Justicia anuncia que impugnará en los tribunales varias disposiciones de la ley después de que el Congreso anulara el veto presidencial con amplias mayorías",
-     "url": "https://www.larazon.es/internacional/que-supone-trump-anulacion-veto-ley-caso-epstein_202612186b254756ca3ee244ee07541c.html",
-     "fecha": "2026-12-18T15:46:46+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "d1775f5b582e",
-     "fuente": "diariodesevilla",
-     "titulo": "La ley Epstein desata una batalla judicial entre Trump y el Congreso por la publicación de los archivos",
-     "entradilla": "El Congreso anula el veto de Trump a la norma que obliga al Departamento de Justicia divulgar los archivos de Epstein, y el fiscal general Todd Blanche anuncia litigios La ley de los archivos de Epstein entrará en vigor: la Cámara de Representantes y",
-     "url": "https://www.diariodesevilla.es/mundo/ley-epstein-desata-batalla-judicial_0_2008772659.html",
-     "fecha": "2026-12-18T16:40:07+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "b5ba958010",
-   "articulos": [
-    {
-     "id": "7310b5362d46",
-     "fuente": "eldiario",
-     "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política",
-     "entradilla": "\"Es el momento de empezar una nueva etapa, esta vez enfocada en proyectos en el sector privado\", asegura el diputado electo en una carta publicada en X El PSOE saca de su Ejecutiva a Juan Francisco Serrano y Javier Alfonso Cendón, del círculo de confianza de Santos Cerdán El diputado socialista Juan Francisco Serrano, que fue mano derecha del exsecretario de Organización, Santos Cerdán, y había co",
-     "url": "https://www.eldiario.es/politica/diputado-psoe-juanfran-serrano-mano-derecha-santos-cerdan-anuncia-deja-politica_1_13746810.html",
-     "fecha": "2026-12-18T13:19:26+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "ce8276f3b35c",
-     "fuente": "elconfidencial",
-     "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, deja la política",
-     "entradilla": "El jiennense pone fin a doce años de dedicación pública tras la crisis por las acusaciones contra Santos Cerdán, aunque aún conserva su escaño en la Diputación Permanente",
-     "url": "https://www.elconfidencial.com/espana/2026-12-18/juan-francisco-serrano-deja-politica-1tps_4487739/",
-     "fecha": "2026-12-18T14:19:00+01:00",
-     "medio": "El Confidencial",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "324e69858e1c",
-     "fuente": "larazon",
-     "titulo": "Juanfran Serrano, mano derecha de Santos Cerdán, abandona la política tras doce años: “Es el momento de empezar una nueva etapa”",
-     "entradilla": "El diputado socialista por Jaén anuncia su marcha al sector privado después de formar parte del círculo de confianza del exsecretario de Organización del PSOE",
-     "url": "https://www.larazon.es/espana/juanfran-serrano-mano-derecha-santos-cerdan-abandona-politica-doce-anos-momento-empezar-nueva-etapa_202612186b253b43187d0d4959bae1ab.html",
-     "fecha": "2026-12-18T14:55:15+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "4be088891580",
-     "fuente": "eldebate",
-     "titulo": "Serrano, mano derecha de Santos Cerdán, renuncia al acta de diputado del PSOE por Jaén",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/20261218/serrano-mano-derecha-santos-cerdan-renuncia-acta-diputado-psoe-jaen_493296.html",
-     "fecha": "2026-12-18T15:11:31+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "d325e51cbe2e",
-     "fuente": "diariodesevilla",
-     "titulo": "El socialista jiennense Juanfran Serrano abandona la política",
-     "entradilla": "En una carta de despedida compartida en redes sociales sostiene que comienza una nueva etapa en el sector privado",
-     "url": "https://www.jaenhoy.es/jaen/socialista-jiennense-juanfra-serrano-abandona_0_2008770633.html",
-     "fecha": "2026-12-18T13:10:01+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "3624f54658a1",
-     "fuente": "libertaddigital",
-     "titulo": "La mano derecha de Santos Cerdán abandona la política",
-     "entradilla": "Serrano ha reivindicado una etapa que, según sus propias palabras, ha estado llena de \"momentos inolvidables\" que \"jamás creí que iba a vivir\".",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-18/la-mano-derecha-de-santos-cerdan-abandona-la-politica-7507435/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-18T14:46:12+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "84f9b1c89a",
-   "articulos": [
-    {
-     "id": "55989a292227",
-     "fuente": "elpais",
-     "titulo": "El órdago de Endrick compromete al Real Madrid",
-     "entradilla": "La petición pública del brasileño de salir en enero obliga al club a decidir entre hacer caja o mantener la planificación deportiva con un jugador a disgusto",
-     "url": "https://elpais.com/deportes/futbol/2026-12-18/el-ordago-de-endrick-compromete-al-real-madrid.html",
-     "fecha": "2026-12-18T17:10:30+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "5eadaf6b2576",
-     "fuente": "larazon",
-     "titulo": "El Real Madrid no venderá a Endrick por 80 millones y el Milan no ha presentado ninguna oferta",
-     "entradilla": "Josep Pedrerol desvela que el conjunto italiano no ha presentado ninguna oferta por el delantero brasileño y asegura que el club no está dispuesto a desprenderse de su joven estrella ni siquiera por 80 millones de euros",
-     "url": "https://www.larazon.es/deportes/real-madrid-vendera-endrick-80-millones-milan-presentado-ninguna-oferta_202612186b24fbfba7447d0a78c54cb9.html",
-     "fecha": "2026-12-18T10:25:15+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "91802d0c578c",
-     "fuente": "eldebate",
-     "titulo": "El Real Madrid frena el órdago de Endrick tras pedir salir en enero y cierra la puerta: «Se queda»",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/deportes/futbol/20261218/real-madrid-frena-ordago-endrick-pedir-salir-enero-cierra-puerta-queda_493130.html",
-     "fecha": "2026-12-18T11:45:43+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "1c7ae8fa8426",
-     "fuente": "marca",
-     "titulo": "La reacción de Endrick tras el gol de Espí... ¿qué presagiaban sus palabras?",
-     "entradilla": "",
-     "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/reaccion-endrick-gol-espi-presagiaban-palabras-video.html",
-     "fecha": "2026-12-18T00:13:33+01:00",
-     "medio": "Marca",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "315f5d4f012b",
-     "fuente": "mundodeportivo",
-     "titulo": "¿Qué postura debe tener el Real Madrid ante el pulso que le lanzó Endrick?",
-     "entradilla": "El Real Madrid ha hecho muy bien mostrándose inflexible con Hendrik. Hendrik no se mueve de aquí, lo ha dejado claro Mourinho. El brasileño continuará, le guste o no le guste la situación actual en el Real Madrid.",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261218/1004264729/postura-debe-real-madrid-pulso-le-lanzo-endrick.html",
-     "fecha": "2026-12-18T19:34:52+01:00",
-     "medio": "Mundo Deportivo",
-     "linea": "sin-linea",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "37054fde4a",
-   "articulos": [
-    {
-     "id": "b7f535c42fc7",
-     "fuente": "elpais",
-     "titulo": "¿Cuánto sabes de la Lotería de Navidad?",
-     "entradilla": "Pon a prueba tus conocimientos del sorteo con un test de 13 preguntas",
-     "url": "https://elpais.com/loteria-de-navidad/2026-12-18/cuanto-sabes-de-la-loteria-de-navidad.html",
-     "fecha": "2026-12-18T17:26:42+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "1c0de7640516",
-     "fuente": "heraldo",
-     "titulo": "Cuánto toca con el segundo premio de la Lotería de Navidad 2026",
-     "entradilla": "Los premios de Loterías y Apuestas del Estado están sujetos a un gravamen especial del 20 % sobre la cantidad que exceda los 40.000 euros, puesto que los primeros 40.000 euros están exentos de tributación.",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/cuanto-toca-segundo-premio-loteria-navidad-2026-2078073.html",
-     "fecha": "2026-12-18T05:00:00+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "c69289c46f49",
-     "fuente": "larazon",
-     "titulo": "María Cristina Clemente, notaria, explica cómo compartir un décimo de la Lotería de Navidad para evitar que Hacienda considere el reparto una donación: “¿Cuánto jugamos cada uno?”",
-     "entradilla": "De producirse esta situación, los receptores podrían tener que hacer frente al correspondiente impuesto sobre donacione",
-     "url": "https://www.larazon.es/loteria/loteria-de-navidad/maria-cristina-clemente-notaria-explica-como-compartir-decimo-loteria-navidad-evitar-que-hacienda-considere-reparto-donacion-cuanto-jugamos-cada-uno_202612176b23fe62e379b114e4df64b6.html",
-     "fecha": "2026-12-17T16:23:14+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "18badf8c7fad",
-     "fuente": "mundodeportivo",
-     "titulo": "Décimo compartido: cómo repartir el premio sin pagar de más a Hacienda",
-     "entradilla": "Compartir un décimo de la Lotería de Navidad es una tradición habitual entre familiares, amigos y compañeros de trabajo. Sin embargo, si el número resulta premiado el próximo 22 de diciembre, conviene conocer cómo cobrar y repartir el dinero correctamente. Un descuido en este procedimiento podría provocar problemas con Hacienda e incluso obligar a pagar impuestos adicionales.",
-     "url": "https://www.mundodeportivo.com/actualidad/20261218/1004264411/decimo-compartido-loteria-navidad-como-repartir-premio-pagar-mas-hacienda-dct.html",
-     "fecha": "2026-12-18T08:00:00+01:00",
-     "medio": "Mundo Deportivo",
-     "linea": "sin-linea",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "64dc17b26b",
-   "articulos": [
-    {
-     "id": "7b49ad6de3f0",
-     "fuente": "eldiario",
-     "titulo": "Así se gestó el fichaje de Raúl Fernández por Ducati para ocupar el lugar de Marc Márquez",
-     "entradilla": "Tras dejar el equipo de Trackhouse, el piloto madrileño compartirá box con Pedro Acosta durante las temporadas 2027 y 2028 Marc Márquez se despide por todo lo alto en Valencia: “Estoy orgulloso porque lo he dado todo” La retirada de Marc Márquez al final de la temporada 2026 obligó a Ducati a buscar con rapidez un relevo para uno de los asientos más deseados de MotoGP . La solución llegó desde un ",
-     "url": "https://www.eldiario.es/spin/deportes/gesto-fichaje-raul-fernandez-ducati-ocupar-lugar-marc-marquez-pm_1_13746621.html",
-     "fecha": "2026-12-18T14:00:55+00:00",
-     "medio": "elDiario.es",
-     "linea": "izquierda",
-     "nota": 7
-    },
-    {
-     "id": "4d19f830aa1d",
-     "fuente": "marca",
-     "titulo": "Ducati hace oficial al sustituto de Marc Márquez",
-     "entradilla": "Compañero de Pedro Acosta",
-     "url": "https://www.marca.com/motor/motogp/2026/12/17/oficial-raul-fernandez-ducati-marc-marquez.html",
-     "fecha": "2026-12-17T16:07:28+01:00",
-     "medio": "Marca",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "11d02f8af50b",
-     "fuente": "mundodeportivo",
-     "titulo": "El ex jefe de Marc Márquez se pronuncia sobre su sustituto en Ducati",
-     "entradilla": "Davide Tardozzi, team manager del Ducati Lenovo, ha valorado el fichaje de Raúl Fernández como sustituto de Marc Márquez en el equipo oficial de los de Borgo Panigale en MotoGP. En una conversación con 'GPOne', el italiano apunta que \"estamos encantados con Raúl Fernández y sabemos perfectamente que todavía no ha mostrado su mejor versión , a pesar de que ya lleva cuatro temporadas en la categoría",
-     "url": "https://www.mundodeportivo.com/motor/motogp/20261218/1004264502/tardozzi-aprilia-tenido-20-pilotos-extranjeros-cuatro-italianos-alguien-me-diga-dos-seleccion-italiana-llevamos-anos-demostrando-apostamos-pilotos-italianos-hay-momentos-busqueda-resultados-motogp-smd.html",
-     "fecha": "2026-12-18T08:59:34+01:00",
-     "medio": "Mundo Deportivo",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "e8aec517a308",
-     "fuente": "libertaddigital",
-     "titulo": "Oficial: Raúl Fernández releva a Márquez en Ducati",
-     "entradilla": "El piloto madrileño ocupará la plaza de Marc Márquez en el equipo oficial de Borgo Panigale tras alcanzar un acuerdo para abandonar Trackhouse.",
-     "url": "https://www.libertaddigital.com/deportes/motogp/2026-12-17/oficial-raul-fernandez-releva-a-marquez-en-ducati-7507080/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-17T18:37:50+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "99a4e136e6",
-   "articulos": [
-    {
-     "id": "1c9da6a485f2",
-     "fuente": "elpais",
-     "titulo": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
-     "entradilla": "La UDEF no pudo descargar el correo electrónico del antiguo asesor de Vox porque está aforado",
-     "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
-     "fecha": "2026-12-18T19:36:20+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "67ad83c205e2",
+     "id": "cdd18f0b2d14",
      "fuente": "elmundo",
-     "titulo": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
-     "entradilla": "La Udef guarda una copia de los correos electrónicos del aforado a la espera de examinarlos cuando se obtenga la luz verde Leer",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-     "fecha": "2026-12-18T20:09:29+01:00",
+     "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+     "entradilla": "Envían al juez facturas por 1.081.740€ entre 2020 y 2026 de las firmas que habrían pagado comisiones por el rescate de Plus Ultra Leer",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
+     "fecha": "2026-12-18T22:53:59+01:00",
      "medio": "El Mundo",
      "linea": "centro-derecha",
      "nota": 7
     },
     {
-     "id": "9a08405d6605",
-     "fuente": "infolibre",
-     "titulo": "Ocho horas en Bambú: la Fiscalía Europea investiga contratos de Vox en el Parlamento Europeo",
-     "entradilla": "Agentes de la Unidad de Delincuencia Económica y Fiscal de la Policía Nacional (UDEF) permanecieron este jueves ocho horas en la sede nacional de Vox, en la calle Bambú de Madrid, para requerir información en el marco de una investigación por un presunto fraude al presupuesto de la Unión Europea . La decisión de enviar a cinco policías al cuartel general del partido de Santiago Abascal partió de l",
-     "url": "https://www.infolibre.es/politica/ocho-horas-bambu-fiscalia-europea-investiga-contratos-vox-parlamento-europeo_1_2242889.html",
-     "fecha": "2026-12-17T08:50:59+00:00",
-     "medio": "infoLibre",
-     "linea": "izquierda",
-     "nota": 6
-    },
-    {
-     "id": "5d8048e3b4c6",
-     "fuente": "elespanol",
-     "titulo": "La investigación de la Fiscalía Europea a Buxadé sitúa a Feijóo ante su primer gran dilema para formar Gobierno con Vox",
-     "entradilla": "Los de Abascal ven los \"últimos coletazos del sanchismo\" en el caso, y Buxadé señala a los \"burócratas europeos\" que atacan a la derecha conservadora. Más información: Buxadé afirma que la investigación contra él pretende interferir en las negociaciones con el PP para formar gobierno",
-     "url": "https://www.elespanol.com/espana/politica/20261218/estigma-investigacion-fiscalia-europea-buxade-claro-ministrable-complica-feijoo-gobierno-vox/1003744499496_0.html",
-     "fecha": "2026-12-18T10:38:44+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "817096cb4810",
-     "fuente": "eldebate",
-     "titulo": "La Fiscalía Europea podría estar también detrás de un diputado nacional de Vox, aunque éstos lo desmienten",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/20261218/fiscalia-europea-podria-estar-tambien-detras-diputado-nacional-vox-aunque-estos-desmienten_493315.html",
-     "fecha": "2026-12-18T16:19:33+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "fdd987781d",
-   "articulos": [
-    {
-     "id": "aa4858e8fb04",
-     "fuente": "elconfidencial",
-     "titulo": "Retiran de Carrefour el pollo a las 5 pimientas por sospecha de semillas tóxicas: AESAN pide no consumirlo y cuáles son los lotes afectados",
-     "entradilla": "La medida afecta a envases refrigerados de 330 gramos y a referencias con código L26345 o anterior, distribuidas en España",
-     "url": "https://www.elconfidencial.com/espana/2026-12-18/carrefour-retira-pollo-semillas-toxicas-1tps_4487693/",
-     "fecha": "2026-12-18T13:38:00+01:00",
-     "medio": "El Confidencial",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "8f8fa7ec6652",
-     "fuente": "elmundo",
-     "titulo": "Carrefour retira lotes de pollo a las 5 pimientas por sospecha de tener semillas tóxicas",
-     "entradilla": "Se trata de las mismas semillas que han activado otra alerta al detectarse en patés de varias marcas vendidos en España, Andorra, Dinamarca, Alemania y Portugal Leer",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b253700fc6c83565b8b4576.html",
-     "fecha": "2026-12-18T14:37:57+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "7de3e25d6a29",
+     "id": "bd863bc5d691",
      "fuente": "heraldo",
-     "titulo": "Aragón detecta la posible presencia de semillas \"altamente tóxicas\" en lotes de pollo a las 5 pimientas de Carrefour",
-     "entradilla": "La firma de supermercados ha retirado el producto de sus establecimientos.",
-     "url": "https://www.heraldo.es/noticias/aragon/2026/12/18/aragon-detecta-posible-presencia-semillas-altamente-toxicas-lotes-pollo-las-5-pimientas-carrefour-2078341.html",
-     "fecha": "2026-12-18T15:35:57+01:00",
+     "titulo": "Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra",
+     "entradilla": "Entregaron al juez facturas emitidas por su empresa What the Fav entre junio de 2020 y abril de 2026 a Análisis Relevante e Inteligencia Prospectiva.",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/las-hijas-zapatero-cobraron-un-millon-euros-dos-empresas-caso-plus-ultra-2078468.html",
+     "fecha": "2026-12-18T22:08:26+01:00",
      "medio": "Heraldo de Aragón",
      "linea": "centro",
      "nota": 7
     },
     {
-     "id": "42fbf69e9cf3",
+     "id": "6c14bb7c2439",
      "fuente": "20minutos",
-     "titulo": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
-     "entradilla": "La AESAN ha advertido de la posible presencia de 'Abrus precatorius' en productos de cuatro marcas de especias y en el 'Pollo a las 5 pimientas'.",
-     "url": "https://www.20minutos.es/salud/alertan-presencia-semillas-altamente-toxicas-lotes-pimienta-un-plato-que-vende-un-supermercado_7075472_0.html",
-     "fecha": "2026-12-18T17:14:24+01:00",
+     "titulo": "Las hijas de Zapatero cobraron un millón a dos empresas del caso Plus Ultra",
+     "entradilla": "Ambas han han entregado al juez de la Audiencia Nacional José Calama las facturas emitidas por su empresa entre junio de 2020 y abril de 2026.",
+     "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html",
+     "fecha": "2026-12-18T22:11:47+01:00",
      "medio": "20minutos",
      "linea": "centro",
      "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "a27da70380",
+   "articulos": [
+    {
+     "id": "b81adc24ae05",
+     "fuente": "as",
+     "titulo": "“Quizás había algo de psicológico en la maldición del Madrid en Riazor”",
+     "entradilla": "En los cuatro años que estuvo en el Depor, el Madrid no asaltó A Coruña. Luego, hizo a Casillas el gol más rápido de la historia. Roy Makaay charla con AS: Olise, Mbappé, Valerón...",
+     "url": "https://as.com/futbol/primera/quizas-habia-algo-de-psicologico-en-la-maldicion-del-madrid-en-riazor-f202612-n/",
+     "fecha": "2026-12-19T06:50:43+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
+     "nota": 6
     },
     {
-     "id": "b47fd7a0f895",
-     "fuente": "eldebate",
-     "titulo": "Sanidad ordena retirar un pollo de un reconocido supermercado por la posible presencia de semillas muy tóxicas",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/sociedad/20261218/sanidad-ordena-retirar-pollo-reconocido-supermercado-posible-presencia-semillas-toxicas_493316.html",
-     "fecha": "2026-12-18T16:30:17+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
+     "id": "35cb5c27d5be",
+     "fuente": "mundodeportivo",
+     "titulo": "Riazor, una maldición para el Madrid que duró 18 años",
+     "entradilla": "El Real Madrid volverá a pisar Riazor este domingo en el último partido de 2026 (21.00 horas, DAZN) más de nueves años después de su última visita oficial y sin ninguno de los futbolistas que estuvieron presentes en aquel duelo. El equipo entrenado entonces por Zinedine Zidane se impuso 0-3 con goles de Gareth Bale , Casemiro y Toni Kroos .",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html",
+     "fecha": "2026-12-19T07:00:00+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
      "nota": 6
     }
    ],
    "boe": []
   },
   {
-   "id": "25cb8388d3",
+   "id": "cf19386530",
    "articulos": [
     {
-     "id": "53aa043e755e",
-     "fuente": "elpais",
-     "titulo": "Consumo amplía la alerta sanitaria por la presencia de semillas tóxicas en un pollo envasado, en pimienta rosa y en una mezcla de Brasil",
-     "entradilla": "Se trata de productos de la marcas Carrefour, Especies Teixidor, Gurmalia, Copima y Casa Plà",
-     "url": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html",
-     "fecha": "2026-12-18T16:00:12+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "14a4b1539697",
-     "fuente": "lavanguardia",
-     "titulo": "El origen de semillas venenosas descubiertas en paté y en pollo es una pimienta de Brasil",
-     "entradilla": "La Aesan ha lanzado este viernes una alerta alimentaria ante la presencia de semillas de Abrus precatorius, altamente tóxicas, en un plato precocinado de pollo",
-     "url": "https://www.lavanguardia.com/vida/20261218/11712169/origen-semillas-venenosas-descubiertas-pate-pollo-pimienta-brasil.html",
-     "fecha": "2026-12-18T14:59:09+01:00",
-     "medio": "La Vanguardia",
-     "linea": "centro",
-     "nota": 8
-    },
-    {
-     "id": "3695a4e420b4",
-     "fuente": "larazon",
-     "titulo": "Alerta por presencia de semillas altamente tóxicas en 8 botes y bolsas de pimienta rosa y mezcla de pimientas de cuatro marcas",
-     "entradilla": "Los productos afectados provienen de Brasil y su distribución inicial ha sido en Andalucía, Aragón, Cataluña y País Vasco, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas",
-     "url": "https://www.larazon.es/salud/alerta-presencia-semillas-altamente-toxicas-8-botes-bolsas-pimienta-rosa-mezcla-pimientas-cuatro-marcas_202612186b25443a182d56027db44991.html",
-     "fecha": "2026-12-18T15:33:30+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
+     "id": "8d7d7aec4cba",
+     "fuente": "as",
+     "titulo": "Posible alineación del Barça ante la Real Sociedad: Flick no se guardará nada",
+     "entradilla": "Rodri, Raphinha, Cubarsí, Fermín, Gerard Martín y Gordon regresarán al once titular, con Pedri esperando en el banquillo.",
+     "url": "https://as.com/futbol/primera/posible-alineacion-del-barca-ante-la-real-sociedad-flick-no-se-guardara-nada-f202612-n/",
+     "fecha": "2026-12-18T21:27:29+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
      "nota": 6
+    },
+    {
+     "id": "b933880a8c8f",
+     "fuente": "mundodeportivo",
+     "titulo": "El probable once del Barça ante la Real Sociedad",
+     "entradilla": "Hansi Flick sumará dos nuevos efectivos para afrontar el último partido del 2026. Xavi Espar t, que se ejercitó por tercera vez, y Pedri , que repitió trabajo con el grupo por segundo día consecutivo, recibirán hoy el alta médica y entrarán en la convocatoria para recibir esta noche a la Real Sociedad en el Spotify Camp Nou (21 horas. Movistar LaLiga). El técnico azulgrana confirmó en la rueda de ",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264732/probable-once-barca-real-sociedad.html",
+     "fecha": "2026-12-19T06:45:00+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "516fba9833",
+   "articulos": [
+    {
+     "id": "c94f8d503e1f",
+     "fuente": "as",
+     "titulo": "La nueva vida de Gonzo, sustituto de El Gran Wyoming en ‘El Intermedio’, de ordeñar vacas a triunfar en televisión",
+     "entradilla": "El periodista gallego pone fin a su etapa de siete años al frente de ‘Salvados’ para regresar al programa en el que trabajó por casi una década.",
+     "url": "https://as.com/tikitakas/famosos/la-nueva-vida-de-gonzo-sustituto-de-el-gran-wyoming-en-el-intermedio-de-ordenar-vacas-a-triunfar-en-television-f202612-n/",
+     "fecha": "2026-12-18T17:45:35+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "d117c0c51cd8",
+     "fuente": "mundodeportivo",
+     "titulo": "Esta será la última entrevista de Gonzo en 'Salvados' antes de sustituir a Wyoming",
+     "entradilla": "' Salvados ' cierra su temporada este domingo en laSexta adentrándose en las entrañas de ' Pasapalabra ', uno de los grandes fenómenos de la televisión en España. Una entrega doblemente especial que supone, además, la despedida de Gonzo al frente de 'Salvados' antes de su incorporación en enero a ' El Intermedio '.",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264623/sera-ultima-entrevista-gonzo-salvados-sustituir-gran-wyoming-intermedio-dct.html",
+     "fecha": "2026-12-18T14:06:20+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "0a2c321339",
+   "articulos": [
+    {
+     "id": "0a2c321339ed",
+     "fuente": "hola",
+     "titulo": "Matt Damon has a hilarious reason for claiming he's a better actor than Ben Affleck",
+     "entradilla": "The response was apparently not what Affleck expected.",
+     "url": "https://www.hola.com/us/celebrities/20261218941984/matt-damon-better-actor-ben-affleck/",
+     "fecha": "2026-12-19T02:31:00+00:00",
+     "medio": "¡Hola!",
+     "linea": "sin-linea",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "bf419940d5",
+   "articulos": [
+    {
+     "id": "bf419940d50c",
+     "fuente": "hola",
+     "titulo": "What to Watch: 7 best movies and TV shows to stream this week — Dec 18",
+     "entradilla": "Read our weekly round-up of the best movies and TV shows streaming across platforms",
+     "url": "https://www.hola.com/us/entertainment/20261218941983/what-to-watch-7-dec-18/",
+     "fecha": "2026-12-19T02:17:01+00:00",
+     "medio": "¡Hola!",
+     "linea": "sin-linea",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "0dc7687a61",
+   "articulos": [
+    {
+     "id": "0dc7687a61db",
+     "fuente": "hola",
+     "titulo": "Will Smith calls Jada Pinkett Smith his 'greatest partner' — while admitting it hasn't always been easy",
+     "entradilla": "Will Smith opens up about the challenges in his marriage to Jada Pinkett Smith and reveals why she's still his greatest partner after nearly 29 years together.",
+     "url": "https://www.hola.com/us/celebrities/20261218941980/will-smith-jada-pinkett-smith-greatest-partner-interview/",
+     "fecha": "2026-12-19T01:35:25+00:00",
+     "medio": "¡Hola!",
+     "linea": "sin-linea",
+     "nota": 5
     }
    ],
    "boe": []
