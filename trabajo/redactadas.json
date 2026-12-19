@@ -1,482 +1,576 @@
 {
- "ba376108d3": {
-  "titular": "Un tribunal federal de EE UU condena a Luigi Mangione a 35 años de cárcel por matar al CEO de UnitedHealthcare",
-  "entradilla": "Un tribunal federal de Manhattan condenó este viernes 18 de diciembre a Luigi Mangione, de 28 años, a 425 meses de prisión (unos 35 años) por el asesinato de Brian Thompson, consejero delegado de la aseguradora UnitedHealthcare, en diciembre de 2024.",
+ "ccbb1436a8": {
+  "titular": "Mourinho, sobre la petición de salida de Endrick: «Si la puerta estaba cerrada, ahora más todavía»",
+  "entradilla": "El entrenador del Real Madrid, José Mourinho, respondió este sábado en rueda de prensa al delantero brasileño Endrick, que días antes había dicho públicamente que quiere dejar el club en enero.",
   "que_ha_pasado": [
-   "Mangione se había declarado culpable de matar a tiros a Thompson, de 50 años, frente al hotel Hilton Midtown de Manhattan el 4 de diciembre de 2024.",
-   "La Fiscalía pedía cadena perpetua y la defensa, 25 años, según La Razón; la familia de la víctima reclamaba la pena máxima.",
-   "En la audiencia, Mangione pidió perdón y dijo que la idea de que él fuera un héroe y Thompson un villano «es totalmente errónea».",
-   "Queda pendiente el juicio estatal en Nueva York por asesinato, previsto para el 9 de febrero, en el que se arriesga a cadena perpetua; el juez rechazó el argumento de la doble incriminación."
+   "Endrick pidió salir del Real Madrid el pasado jueves en Ávila para tener más minutos, según Mundo Deportivo y La Vanguardia.",
+   "Mourinho dijo en Valdebebas: «No he hablado, no voy a hablar, y si la puerta estaba cerrada, ahora está más cerrada todavía».",
+   "El técnico insistió en que «no hay caso» y dijo tener «mucha confianza» en la profesionalidad del jugador, según El País y 20minutos.",
+   "La comparecencia fue la previa del partido ante el Deportivo de este domingo a las 21.00."
   ],
-  "por_que_importa": "El caso abrió en EE UU un debate sobre el sistema de seguros médicos privados y sobre la simpatía que el autor despertó en redes sociales; la condena federal no cierra el proceso.",
-  "categoria": "justicia",
+  "por_que_importa": "Aclara que el club no contempla, por ahora, la salida del jugador en el mercado de invierno.",
+  "categoria": "deportes",
   "etiquetas": [
-   "luigi mangione",
-   "unitedhealthcare",
+   "real madrid",
+   "mourinho",
+   "endrick",
+   "mercado de fichajes"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Asunto deportivo interno de un club, sin efectos para la mayoría de ciudadanos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: declaraciones de Mourinho en rueda de prensa",
+    "url": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: cita completa y contexto del partido ante el Deportivo",
+    "url": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Ciudad Real Madrid Valdebebas",
+  "aviso": null
+ },
+ "ce1fa2c2db": {
+  "titular": "Un juez federal de EE UU reconoce inmunidad a Delcy Rodríguez y desestima una demanda por torturas",
+  "entradilla": "Un tribunal federal de Miami ha desestimado las demandas presentadas contra Delcy Rodríguez, presidenta encargada de Venezuela, al considerar que está amparada por la inmunidad soberana.",
+  "que_ha_pasado": [
+   "La demanda la presentaron tres ciudadanos estadounidenses que denuncian haber sido secuestrados y retenidos como rehenes durante casi dos años por el Gobierno de Nicolás Maduro.",
+   "La inmunidad soberana impide juzgar a jefes de Estado extranjeros en tribunales estadounidenses sin su consentimiento.",
+   "Según Libertad Digital, el reconocimiento de Rodríguez como líder de Venezuela por parte del Gobierno de EE UU es lo que la protege frente a reclamaciones civiles.",
+   "La decisión llega un día después de que Maduro solicitara esa misma condición para no ser juzgado en Nueva York, según El País."
+  ],
+  "por_que_importa": "Deja sin vía judicial civil en EE UU a las presuntas víctimas y anticipa el debate jurídico sobre la inmunidad que ha pedido Maduro.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "delcy rodríguez",
+   "venezuela",
    "estados unidos",
-   "sanidad privada",
-   "justicia federal"
+   "inmunidad soberana",
+   "nicolás maduro"
   ],
   "impacto": 3,
-  "impacto_motivo": "Caso judicial extranjero de gran eco mediático, sin efectos directos en España.",
+  "impacto_motivo": "Decisión judicial extranjera sin efectos directos en España, aunque con interés por la relación con Venezuela.",
   "ambito": "internacional",
   "visiones": {
-   "izquierda": "El crimen es injustificable, pero el caso refleja el malestar real de millones de estadounidenses con aseguradoras que deniegan tratamientos; el debate sobre la sanidad privada no debería cerrarse con la sentencia.",
-   "centro": "La justicia ha actuado con garantías: hubo confesión, defensa y una pena intermedia entre lo que pedían las partes. Conviene separar el debate legítimo sobre los seguros médicos de cualquier justificación de la violencia.",
-   "derecha": "Un asesinato premeditado merece la máxima firmeza, y preocupa que parte de la opinión pública haya convertido al autor en un símbolo. La pena debe servir de mensaje de que la violencia política no tiene excusa."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: condena federal a 35 años y cuatro meses",
-    "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: 425 meses de prisión y juicio estatal previsto el 9 de febrero",
-    "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Manhattan federal courthouse",
-  "aviso": null
- },
- "8bca4da8b0": {
-  "titular": "El sorteo de Navidad se celebra el 22 de diciembre con el Gordo sin cambios desde 2011",
-  "entradilla": "El Sorteo Extraordinario de la Lotería de Navidad se celebra el martes 22 de diciembre. El País recuerda que el mayor premio se mantiene igual desde 2011, mientras la vivienda se ha encarecido un 80 % en la última década.",
-  "que_ha_pasado": [
-   "El sorteo será el 22 de diciembre, con la retransmisión habitual de los niños de San Ildefonso.",
-   "Según El País, el importe del Gordo no ha cambiado desde 2011 y los participantes sueñan más con comprar una casa que con dejar de trabajar.",
-   "Maldita.es recuerda que jugar cada año el mismo número no cambia la probabilidad de que toque el premio.",
-   "Una ganadora del Gordo del año pasado en Villamanín (León) cuenta que tardó tres meses en cobrarlo; su participación de este año tuvo que anularse por un error de imprenta."
-  ],
-  "por_que_importa": "Es el sorteo con más participación del país; la pérdida de poder adquisitivo del premio frente a la vivienda muestra cuánto ha subido su precio.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "lotería de navidad",
-   "vivienda",
-   "sorteo extraordinario",
-   "loterías y apuestas del estado"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Participa una gran parte de la población, pero el efecto práctico se limita a los premiados.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: el Gordo sin cambios desde 2011 y la vivienda un 80 % más cara",
-    "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html"
-   },
-   {
-    "tipo": "experto",
-    "descripcion": "Maldita.es: repetir número no altera la probabilidad",
-    "url": "https://maldita.es/malditateexplica/20261218/loteria-ni%C3%B1o-probabilidad-jugar-mismo-numero-a%C3%B1o/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Lotería de Navidad bombo",
-  "aviso": null
- },
- "65ca2fd954": {
-  "titular": "Prisión provisional sin fianza para Óscar Freire por la presunta agresión a su mujer y a otro hombre",
-  "entradilla": "El juzgado de Violencia sobre la Mujer de Torrelavega (Cantabria) acordó este viernes 18 de diciembre la prisión comunicada y sin fianza para Óscar Freire, detenido el jueves de madrugada.",
-  "que_ha_pasado": [
-   "Freire está acusado de agredir a su mujer, de la que se está divorciando, y a un hombre que estaba con ella y que sería su pareja actual.",
-   "El juez investiga presuntos delitos de lesiones, amenazas, contra la intimidad y allanamiento de morada, y justifica la prisión en la protección de la víctima.",
-   "Según Libertad Digital, Freire sostuvo ante el juez que las víctimas se autoinfligieron las lesiones.",
-   "El Gobierno de Cantabria y el Ayuntamiento de Torrelavega han dado pasos para retirarle honores y reconocimientos.",
-   "Rige la presunción de inocencia hasta que haya sentencia."
-  ],
-  "por_que_importa": "Afecta a una figura deportiva muy conocida y a la aplicación de la ley de violencia de género, que prioriza la protección cautelar de la víctima.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "óscar freire",
-   "violencia de género",
-   "torrelavega",
-   "cantabria",
-   "ciclismo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Caso individual con eco mediático; afecta directamente a pocas personas.",
-  "ambito": "autonomico",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: auto de prisión del Tribunal de Instancia de Torrelavega",
-    "url": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: delitos investigados y motivo de la prisión",
-    "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Torrelavega Cantabria",
-  "aviso": "La versión del acusado sobre las lesiones solo la recoge un medio."
- },
- "9906810e34": {
-  "titular": "Amancio Ortega negocia comprar a CVC un 10 % de Exolum, dueña de los oleoductos, por unos 700 millones",
-  "entradilla": "Pontegadea, la sociedad inversora de Amancio Ortega, ultima la compra de un 10 % de Exolum (antigua CLH) al fondo CVC, en una operación valorada en unos 700 millones de euros.",
-  "que_ha_pasado": [
-   "CVC es el primer accionista de Exolum, con cerca del 25 %.",
-   "Las últimas operaciones valoran la compañía en unos 6.000 millones de euros, según Cinco Días.",
-   "Ortega ya tiene un 5 % de Redeia (matriz de Red Eléctrica) y otro 5 % de Enagás.",
-   "La CNMC tiene abierto un expediente sancionador a Exolum por tres posibles abusos de posición dominante, recuerda elDiario.es.",
-   "La operación no está cerrada."
-  ],
-  "por_que_importa": "Exolum gestiona la red de oleoductos y almacenamiento de combustibles; con esta compra, Ortega estaría presente en las redes de hidrocarburos, electricidad y gas.",
-  "categoria": "economia",
-  "etiquetas": [
-   "amancio ortega",
-   "pontegadea",
-   "exolum",
-   "cvc",
-   "infraestructuras energéticas"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Cambio accionarial en una infraestructura estratégica, sin efecto inmediato en precios.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Que una sola fortuna acumule participaciones en las redes eléctrica, gasista y de hidrocarburos merece vigilancia pública, sobre todo cuando Exolum está bajo expediente de la CNMC por posible abuso de posición dominante.",
-   "centro": "Un inversor estable y nacional en infraestructuras reguladas puede ser positivo frente a fondos de corto plazo; lo relevante es que el regulador mantenga el control de tarifas y competencia.",
-   "derecha": "Es una buena noticia que capital español con vocación de largo plazo invierta en infraestructuras estratégicas, en lugar de dejarlas solo en manos de fondos extranjeros."
+   "izquierda": "La inmunidad soberana es una regla del derecho internacional que protege también a los gobiernos democráticos; aplicarla no equivale a absolver a nadie, y las denuncias de torturas deben investigarse por otras vías internacionales.",
+   "centro": "El juez aplica una norma clara que depende de que Washington reconozca a Rodríguez como jefa de Estado. Lo relevante es si esa misma lógica se aplicará a Maduro y qué otras vías quedan a las víctimas.",
+   "derecha": "Es una mala noticia para las víctimas del régimen chavista: una figura central de ese Gobierno queda protegida por un tecnicismo mientras quienes denuncian torturas no obtienen reparación."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Suele valorar la inversión privada española a largo plazo en infraestructuras."
+    "postura": "en contra",
+    "argumento": "Probablemente lamentaría que un alto cargo del chavismo eluda la demanda, en línea con su crítica habitual al régimen venezolano."
    },
    {
     "partido": "psoe",
     "postura": "sin posición clara",
-    "argumento": "Defiende la supervisión regulatoria de las redes, pero no ha cuestionado las inversiones de Pontegadea en Redeia o Enagás."
+    "argumento": "Es una decisión de un tribunal extranjero sobre la que no suele pronunciarse; su política hacia Venezuela ha priorizado la vía diplomática."
    },
    {
     "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Prefiere capital nacional a fondos extranjeros en sectores estratégicos."
+    "postura": "en contra",
+    "argumento": "Previsiblemente lo presentaría como impunidad para el chavismo, coherente con su oposición frontal al régimen venezolano."
    },
    {
     "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Defiende mayor control público de las infraestructuras energéticas y critica la concentración de riqueza."
+    "postura": "sin posición clara",
+    "argumento": "Sin base pública para estimar su posición sobre esta resolución concreta."
    },
    {
     "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Propone que las redes energéticas sean públicas y critica la concentración de poder económico."
+    "postura": "sin posición clara",
+    "argumento": "Sin base pública para estimar su posición sobre esta resolución concreta."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Cinco Días: Ortega ultima la compra del 10 % de Exolum",
-    "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html"
+    "descripcion": "The Objective: el tribunal federal de Miami desestima las demandas por inmunidad soberana",
+    "url": "https://theobjective.com/internacional/2026-12-19/tribunal-eeuu-demandas-delcy-inmunidad/"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: importe de 700 millones y participaciones en Redeia y Enagás",
-    "url": "https://www.larazon.es/economia/amancio-ortega-ultima-la-compra-de-un-10-de-exolum-a-cvc-por-700-millones-de-euros_202612186b256b04182d56027db4607b.html"
+    "descripcion": "La Vanguardia: demanda de tres ciudadanos estadounidenses retenidos casi dos años",
+    "url": "https://www.lavanguardia.com/internacional/20261219/11712684/juez-ee-uu-reconoce-inmunidad-delcy-rodriguez-desestima-demanda-torturas.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "oleoducto depósitos combustible",
-  "aviso": "La operación está en negociación y no se ha confirmado oficialmente."
+  "busqueda_imagen": "Miami federal courthouse",
+  "aviso": null
  },
- "c51b3fac7d": {
-  "titular": "El Barcelona recibe este sábado a la Real Sociedad en el último partido de LaLiga antes del parón navideño",
-  "entradilla": "El líder, el FC Barcelona, juega este sábado 19 de diciembre a las 21:00 ante la Real Sociedad en el Spotify Camp Nou, en la jornada 17 de LaLiga. La jornada incluye también el Athletic-Betis.",
+ "cce2cf3304": {
+  "titular": "Muere un joven de 22 años apuñalado en una reyerta en Bolbaite (Valencia); buscan a un menor de 15",
+  "entradilla": "Un joven de 22 años murió de madrugada este sábado tras ser apuñalado en el pecho durante una pelea entre dos grupos junto a un pub de Bolbaite (Valencia).",
   "que_ha_pasado": [
-   "El Barcelona busca ampliar su ventaja en cabeza antes de las vacaciones y jugará sin Lamine Yamal.",
-   "Según Mundo Deportivo, Pedri y Xavi Espart recibirán el alta médica y entrarán en la convocatoria; Flick devolverá al once a varios titulares.",
-   "La Real Sociedad intenta confirmar su recuperación tras una mala racha y mantenerse cerca de los puestos europeos.",
-   "El Betis cierra 2026 en Bilbao ante el Athletic, con la vista en los puestos de Champions.",
-   "En Segunda, el Real Zaragoza recibe al Hércules con opciones de ser campeón de invierno."
+   "La agresión se produjo sobre las 2.30 horas durante una presunta pelea entre dos grupos, según 20minutos.",
+   "El presunto autor es un adolescente de 15 años que huyó y está en búsqueda y captura, según El Correo y Las Provincias.",
+   "La Guardia Civil investiga las circunstancias de los hechos."
   ],
-  "por_que_importa": "Es la última jornada del año y puede dejar fijada la clasificación del líder durante el parón navideño.",
-  "categoria": "deportes",
+  "por_que_importa": "Es un homicidio con un menor como presunto autor, lo que activa la Ley del Menor y suele reabrir el debate sobre la violencia juvenil.",
+  "categoria": "sucesos",
   "etiquetas": [
-   "laliga",
-   "fc barcelona",
-   "real sociedad",
-   "real betis",
-   "real zaragoza"
+   "bolbaite",
+   "valencia",
+   "guardia civil",
+   "arma blanca",
+   "menores"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Información deportiva sin efectos prácticos.",
-  "ambito": "nacional",
+  "impacto": 3,
+  "impacto_motivo": "Suceso grave pero local, con efectos sobre una familia y un municipio pequeño.",
+  "ambito": "local",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: horario y previa del Barça-Real Sociedad",
-    "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Camp Nou estadio",
-  "aviso": null
- },
- "74a69e6127": {
-  "titular": "El Congreso de EE UU anula el veto de Trump a la publicación de los archivos de Epstein",
-  "entradilla": "La Cámara de Representantes y el Senado de EE UU anularon el veto de Donald Trump a una mayor transparencia sobre los archivos de Jeffrey Epstein, con apoyo de congresistas republicanos, tras el mal resultado del partido en las elecciones de medio mandato.",
-  "que_ha_pasado": [
-   "Ambas cámaras se movilizaron para levantar en poco tiempo el veto presidencial sobre la publicación de los archivos de Epstein.",
-   "Esta semana el Senado ha aumentado la presión sobre la Administración por los riesgos para la seguridad nacional del contrabando de chips de Nvidia a China.",
-   "El País, elDiario.es y Heraldo coinciden en que antiguos aliados republicanos marcan distancias con el presidente tras la derrota en las legislativas."
-  ],
-  "por_que_importa": "Muestra que el presidente de EE UU ha perdido parte del control sobre su propio partido en el Congreso, lo que puede afectar a su agenda en lo que queda de mandato.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "donald trump",
-   "congreso de ee uu",
-   "jeffrey epstein",
-   "nvidia",
-   "partido republicano"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Cambio en el equilibrio de poder en EE UU, con efectos indirectos en política internacional y comercio tecnológico.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Es una victoria de la transparencia y del control parlamentario: ni un presidente puede bloquear información de interés público sobre una red de abusos sexuales.",
-   "centro": "El Congreso ejerce su función de contrapeso, y que lo haga con votos de ambos partidos es una señal de salud institucional. Falta ver qué contienen los archivos y si la ruptura republicana es duradera.",
-   "derecha": "Una parte de los conservadores defiende desde hace tiempo publicar los archivos de Epstein y controlar las exportaciones de chips a China; votar contra el presidente en esos asuntos es coherente con sus principios."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: el Congreso anula el veto de Trump",
-    "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html"
+    "descripcion": "Las Provincias: edad de la víctima y búsqueda del menor",
+    "url": "https://www.lasprovincias.es/sucesos/joven-muerte-bolbaite-pelea-20261219102654-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: rebelión republicana tras las elecciones de medio mandato",
-    "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
+    "descripcion": "20minutos: hora de la agresión e investigación de la Guardia Civil",
+    "url": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-joven-tras-ser-apunalado-una-reyerta-bolbaite_7075643_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "United States Capitol",
-  "aviso": null
+  "busqueda_imagen": "Bolbaite Valencia",
+  "aviso": "La edad del presunto autor y su huida solo las publican El Correo y Las Provincias, con el mismo texto; no hay confirmación oficial."
  },
- "837192adbb": {
-  "titular": "La Aemet activa un aviso especial por la borrasca Diane: viento, nieve y temporal marítimo este fin de semana",
-  "entradilla": "La borrasca Diane, situada sobre el Reino Unido, deja desde este sábado 19 de diciembre un temporal que la Aemet califica de «extraordinario» de viento, nieve y oleaje en buena parte de España.",
+ "7eb65198ff": {
+  "titular": "Aviso rojo por temporal marítimo en Galicia, Asturias y Cantabria; Sánchez pide prudencia",
+  "entradilla": "La Aemet activó este sábado el aviso rojo por temporal costero en Galicia, Asturias y Cantabria, y el presidente del Gobierno en funciones, Pedro Sánchez, pidió prudencia a la población.",
   "que_ha_pasado": [
-   "La Aemet advierte de que será «muy peligroso» acercarse a la primera línea de costa por el oleaje, que podría dañar infraestructuras litorales.",
-   "Se esperan lluvias persistentes en Galicia y Grazalema, nevadas con cota de 1.000 metros en el norte y rachas muy fuertes en amplias zonas.",
-   "La Comunitat Valenciana también está en aviso por viento y lluvia."
+   "El aviso rojo, el nivel máximo, afecta a la costa de Galicia, Asturias y Cantabria, según elDiario.es.",
+   "Euskadi está en aviso naranja por olas de 5 a 6 metros y fuerte viento; Europa Press la incluye en el llamamiento de Sánchez.",
+   "Los servicios de emergencias de Asturias enviaron un mensaje Es-Alert a los municipios costeros.",
+   "El temporal lo provoca la borrasca Diane, con olas de más de 10 metros en mar abierto."
   ],
-  "por_que_importa": "Afecta a desplazamientos y actividades al aire libre en la mayor parte del país en pleno inicio de las vacaciones de Navidad.",
+  "por_que_importa": "Afecta a la población de toda la costa cantábrica y gallega: se recomienda evitar paseos marítimos, puertos y playas mientras dure el aviso.",
   "categoria": "medioambiente",
   "etiquetas": [
    "aemet",
    "borrasca diane",
-   "temporal",
-   "avisos meteorológicos"
+   "temporal marítimo",
+   "es-alert",
+   "cantábrico"
   ],
   "impacto": 6,
-  "impacto_motivo": "Fenómeno meteorológico adverso que afecta a varias comunidades y a la seguridad en la costa.",
+  "impacto_motivo": "Riesgo para la seguridad en cuatro comunidades autónomas durante el fin de semana.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "oficial",
-    "descripcion": "Aviso especial de la Aemet por la borrasca Diane (consultable en aemet.es), recogido por La Vanguardia",
-    "url": "https://www.lavanguardia.com/natural/20261218/11711870/aemet-alerta-llegada-borrasca-diane-temporal-extraordinario-viento-nieve-mar-semana.html"
+    "descripcion": "Avisos meteorológicos de la Aemet (aemet.es), nivel rojo por fenómenos costeros",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: aviso rojo y Es-Alert en Asturias",
+    "url": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: llamamiento de Pedro Sánchez",
+    "url": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "temporal oleaje costa",
-  "aviso": null
+  "busqueda_imagen": "temporal costa cantábrica olas",
+  "aviso": "Los medios difieren sobre si Euskadi está en aviso rojo o naranja."
  },
- "053c63c23e": {
-  "titular": "Las hijas de Zapatero entregan al juez facturas por un millón de euros a dos empresas del caso Plus Ultra",
-  "entradilla": "Las hijas del expresidente José Luis Rodríguez Zapatero han entregado al juez de la Audiencia Nacional José Calama facturas por 1.081.740 euros emitidas por su empresa a dos sociedades investigadas en el caso Plus Ultra.",
+ "4bca2a43db": {
+  "titular": "La borrasca Diane deja viento, nieve y olas de 10 metros; el temporal remitirá antes de Nochebuena",
+  "entradilla": "La borrasca Diane trae este fin de semana lluvias en gran parte de la península, nevadas, viento fuerte y oleaje de más de 10 metros en el norte. Las previsiones apuntan a una mejora desde el lunes.",
   "que_ha_pasado": [
-   "Las facturas las emitió su empresa, What the Fav, entre junio de 2020 y abril de 2026.",
-   "Las destinatarias fueron Análisis Relevante e Inteligencia Prospectiva, firmas que, según la investigación, habrían pagado comisiones por el rescate público de la aerolínea Plus Ultra.",
-   "El Mundo describe una de ellas como empresa fantasma, cifra los pagos en unos 15.000 euros mensuales y sitúa el último días antes de la imputación del expresidente.",
-   "La entrega de las facturas al juez no implica por sí sola ningún delito."
+   "El sábado habrá lluvias en buena parte de la península; el domingo se concentrarán en el norte, según 20minutos.",
+   "La Aemet prevé nevadas de más de 20 centímetros en algunas zonas.",
+   "Los avisos rojos por oleaje se concentran en Galicia y el Cantábrico.",
+   "La situación empezará a mejorar el lunes y las previsiones apuntan a una Nochebuena y una Navidad estables, según elDiario.es."
   ],
-  "por_que_importa": "El rescate de Plus Ultra se hizo con dinero público; el caso pone bajo escrutinio el entorno de un expresidente del Gobierno.",
-  "categoria": "justicia",
+  "por_que_importa": "Coincide con los desplazamientos previos a las fiestas: conviene revisar el estado de las carreteras y los avisos antes de viajar.",
+  "categoria": "medioambiente",
   "etiquetas": [
-   "josé luis rodríguez zapatero",
-   "plus ultra",
-   "audiencia nacional",
-   "josé calama",
-   "corrupción"
+   "borrasca diane",
+   "aemet",
+   "nieve",
+   "navidad",
+   "tiempo"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Investigación judicial sobre un rescate con fondos públicos que alcanza a un expresidente del Gobierno.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Hay que respetar la presunción de inocencia: cobrar por servicios profesionales no es delito, y el juez debe determinar si hubo contraprestación real antes de extraer conclusiones políticas.",
-   "centro": "Las cifras son relevantes y merecen explicación, pero lo decisivo es si los pagos tuvieron relación con el rescate. Falta saber qué servicios se prestaron y qué concluye el juez.",
-   "derecha": "Un millón de euros cobrado de empresas vinculadas a un rescate público exige explicaciones inmediatas del expresidente; la coincidencia temporal con su imputación agrava las sospechas."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Ha cuestionado desde el principio el rescate de Plus Ultra y exigirá explicaciones a Zapatero y al PSOE."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Previsiblemente defenderá la presunción de inocencia y la legalidad del rescate, aprobado por la SEPI."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Lleva tiempo presentando el rescate de Plus Ultra como un caso de corrupción y ejerce acciones judiciales en causas similares."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Suele pedir que se investigue cualquier indicio de corrupción, respetando la presunción de inocencia."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No hay una posición conocida sobre esta pieza."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: facturas entregadas al juez José Calama",
-    "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: importe de 1.081.740 euros entre 2020 y 2026",
-    "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Caso Plus Ultra en la Audiencia Nacional",
-   "motivo": "Investigación sobre presuntas comisiones por el rescate público de Plus Ultra que afecta al entorno de un expresidente del Gobierno."
-  },
-  "busqueda_imagen": "Audiencia Nacional Madrid",
-  "aviso": "Solo El Mundo califica de «fantasma» a una de las empresas y relaciona las fechas con la imputación del expresidente."
- },
- "a27da70380": {
-  "titular": "El Real Madrid vuelve a Riazor este domingo, más de nueve años después de su última visita oficial",
-  "entradilla": "El Real Madrid juega en Riazor ante el Deportivo el domingo 21 de diciembre a las 21:00, en su último partido de 2026 y más de nueve años después de su última visita oficial.",
-  "que_ha_pasado": [
-   "En su última visita, con Zidane en el banquillo, el Madrid ganó 0-3 con goles de Bale, Casemiro y Kroos; ningún jugador de aquel partido sigue en la plantilla.",
-   "Mundo Deportivo recuerda que Riazor fue durante 18 años un campo sin victorias para el Madrid.",
-   "Roy Makaay, exdelantero del Deportivo, atribuye en AS esa racha en parte a un factor psicológico."
-  ],
-  "por_que_importa": "Es el último partido del año para el Madrid, en un estadio donde históricamente le ha costado ganar.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "real madrid",
-   "deportivo de la coruña",
-   "riazor",
-   "laliga"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Información deportiva sin efectos prácticos.",
+  "impacto": 5,
+  "impacto_motivo": "Afecta a varias comunidades y a los viajes del fin de semana previo a Navidad.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: horario y antecedentes del partido",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio Riazor A Coruña",
-  "aviso": null
- },
- "516fba9833": {
-  "titular": "Gonzo se despide de «Salvados» este domingo y se incorpora en enero a «El Intermedio» en lugar de Wyoming",
-  "entradilla": "El periodista Gonzo presenta este domingo en laSexta su último «Salvados», dedicado a «Pasapalabra», tras siete años al frente del programa. En enero sustituirá a El Gran Wyoming en «El Intermedio».",
-  "que_ha_pasado": [
-   "Gonzo cierra una etapa de siete años al frente de «Salvados».",
-   "El último programa se adentra en «Pasapalabra», uno de los formatos de más audiencia de la televisión española.",
-   "Vuelve a «El Intermedio», donde ya trabajó casi una década, ahora como presentador en sustitución de El Gran Wyoming."
-  ],
-  "por_que_importa": "Supone un relevo al frente de dos programas veteranos de laSexta.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "gonzo",
-   "salvados",
-   "el intermedio",
-   "el gran wyoming",
-   "lasexta"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Cambio en la programación televisiva sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
+    "tipo": "oficial",
+    "descripcion": "Predicción y avisos de la Aemet (aemet.es)",
+    "url": null
+   },
    {
     "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: última entrevista de Gonzo en Salvados",
-    "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264623/sera-ultima-entrevista-gonzo-salvados-sustituir-gran-wyoming-intermedio-dct.html"
+    "descripcion": "20minutos: lluvias, nieve y mejora antes de Nochebuena",
+    "url": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "laSexta logotipo",
+  "busqueda_imagen": "nevada carretera España",
   "aviso": null
  },
- "0dc7687a61": {
-  "titular": "Will Smith define a Jada Pinkett Smith como su «mejor compañera» y admite que su matrimonio no ha sido fácil",
-  "entradilla": "El actor Will Smith ha hablado en una entrevista de las dificultades de su matrimonio con Jada Pinkett Smith, con quien lleva casi 29 años.",
+ "dbbb2435b5": {
+  "titular": "Alejandro Sanz celebra sus 58 años con una fiesta inspirada en «Las mil y una noches» en Madrid",
+  "entradilla": "El cantante Alejandro Sanz, que cumplió 58 años el viernes 18 de diciembre, organizó en Madrid una fiesta de disfraces temática junto a su pareja, la actriz Stephanie Cayo.",
   "que_ha_pasado": [
-   "Smith reconoce que la relación ha atravesado momentos difíciles.",
-   "Aun así, explica por qué sigue considerándola su mejor compañera.",
-   "La pareja lleva casi 29 años junta."
+   "Entre los invitados estuvieron su exmujer, Raquel Perera, y Eugenia Martínez de Irujo, según El País y ABC.",
+   "También acudió la exvicepresidenta del Gobierno Soraya Sáenz de Santamaría.",
+   "Sanz mantiene la costumbre de celebrar su cumpleaños con fiestas temáticas."
   ],
-  "por_que_importa": "Noticia de entretenimiento sin efectos prácticos para el lector.",
+  "por_que_importa": "Es una noticia de sociedad sin efectos prácticos para los lectores.",
   "categoria": "corazon",
   "etiquetas": [
-   "will smith",
-   "jada pinkett smith",
-   "hollywood"
+   "alejandro sanz",
+   "stephanie cayo",
+   "raquel perera",
+   "soraya sáenz de santamaría"
   ],
   "impacto": 1,
-  "impacto_motivo": "Información de famosos sin efectos prácticos.",
+  "impacto_motivo": "Curiosidad sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: crónica de la celebración",
+    "url": "https://elpais.com/gente/2026-12-19/alejandro-sanz-celebra-un-cumpleanos-inspirado-en-las-mil-y-unas-noches-y-rodeado-de-amigos-como-su-exmujer-y-la-exministra-soraya-saenz-de-santamaria.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Alejandro Sanz concierto",
+  "aviso": null
+ },
+ "feffd7522c": {
+  "titular": "El PP de Galicia publica su vídeo navideño con Rueda, Feijóo, Rajoy y Almeida",
+  "entradilla": "El PP gallego estrenó este sábado su tradicional felicitación navideña en vídeo, en la que Alfonso Rueda trata de resolver el «misterio» de la desaparición del botafumeiro de la catedral de Santiago.",
+  "que_ha_pasado": [
+   "En el vídeo aparecen Alberto Núñez Feijóo, Mariano Rajoy y el alcalde de Madrid, José Luis Martínez-Almeida.",
+   "Según 20minutos, la pieza incluye guiños al «caso Zapatero» y a las encuestas del CIS, a las puertas del Xacobeo 2027.",
+   "Es una tradición anual del partido; elDiario.es lo describe como un vídeo «pretendidamente divertido» en el que el Gobierno de Rueda aparece como una familia."
+  ],
+  "por_que_importa": "Es comunicación de partido, sin efectos prácticos; muestra el tono con el que el PP afronta la Navidad tras las elecciones del 29 de noviembre.",
+  "categoria": "politica",
+  "etiquetas": [
+   "pp de galicia",
+   "alfonso rueda",
+   "feijóo",
+   "rajoy",
+   "botafumeiro"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Pieza de comunicación política sin consecuencias para los ciudadanos.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Usar la felicitación navideña para hacer guiños a causas judiciales de rivales políticos convierte un gesto amable en propaganda partidista.",
+   "centro": "Los vídeos navideños de partidos son comunicación legítima y habitual; su interés informativo es escaso más allá de los mensajes políticos que deslizan.",
+   "derecha": "Es una tradición desenfadada que muestra cercanía y unidad interna del PP, con humor sobre la actualidad como hacen otros partidos."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: contenido del vídeo y guiños a la actualidad",
+    "url": "https://www.20minutos.es/galicia/feijoo-rajoy-almeida-ayudan-rueda-resolver-misterio-botafumeiro-video-navideno-pp-gallego_7075663_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "botafumeiro catedral Santiago",
+  "aviso": null
+ },
+ "2008f0f692": {
+  "titular": "Mueren dos jóvenes y tres menores resultan heridas al chocar su coche contra un árbol en Porreres (Mallorca)",
+  "entradilla": "Dos jóvenes de 19 y 18 años murieron y tres menores resultaron heridas el viernes por la noche cuando el coche en el que viajaban se salió de la carretera y chocó contra un árbol en Porreres (Mallorca).",
+  "que_ha_pasado": [
+   "El accidente ocurrió hacia las 22.15 horas en el kilómetro 4 de una carretera del municipio, según ABC.",
+   "Murieron el conductor y la joven que viajaba de copiloto, según La Vanguardia.",
+   "Las otras tres ocupantes, menores de edad, resultaron heridas.",
+   "Varios medios indican que el vehículo era un Porsche."
+  ],
+  "por_que_importa": "Se suma a la siniestralidad de jóvenes en carretera, uno de los grupos de edad con más víctimas en accidentes de tráfico.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "accidente de tráfico",
+   "porreres",
+   "mallorca",
+   "seguridad vial"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Suceso trágico de alcance local.",
+  "ambito": "local",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: hora y lugar del accidente",
+    "url": "https://www.abc.es/espana/baleares/mueren-dos-jovenes-mallorca-tras-empotrarse-porsche-20261219093656-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: edades de las víctimas y municipio",
+    "url": "https://www.20minutos.es/baleares/mueren-jovenes-anos-menores-resultan-heridas-accidente-trafico-mallorca_7075601_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "carretera Mallorca Porreres",
+  "aviso": null
+ },
+ "2be90c3357": {
+  "titular": "Muere a los 84 años Geneviève Bujold, actriz nominada al Oscar por «Ana de los mil días»",
+  "entradilla": "La actriz canadiense Geneviève Bujold ha muerto a los 84 años en Los Ángeles, según informó su familia en un comunicado.",
+  "que_ha_pasado": [
+   "Bujold logró reconocimiento internacional con su papel de Ana Bolena en «Ana de los mil días», que le valió una nominación al Oscar.",
+   "Desarrolló una carrera de cinco décadas con cineastas como Alain Resnais y Brian De Palma, según El País.",
+   "También protagonizó «Coma», entre otros títulos."
+  ],
+  "por_que_importa": "Fallece una intérprete destacada del cine de los años sesenta y setenta.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "geneviève bujold",
+   "cine",
+   "obituario",
+   "canadá"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Obituario cultural sin efectos prácticos.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "¡Hola! (edición EE UU): entrevista a Will Smith",
-    "url": "https://www.hola.com/us/celebrities/20261218941980/will-smith-jada-pinkett-smith-greatest-partner-interview/"
+    "descripcion": "La Vanguardia: comunicado de la familia",
+    "url": "https://www.lavanguardia.com/cultura/cine/20261219/11712694/fallece-actriz-canadiense-genevieve-bujold-84-anos.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Hollywood Walk of Fame",
-  "aviso": "Información de una sola fuente."
+  "busqueda_imagen": "Geneviève Bujold",
+  "aviso": null
+ },
+ "59228bc4b9": {
+  "titular": "Dimite el investigador de Google DeepMind Neel Nanda y advierte del riesgo de un «Chernóbil» de la IA",
+  "entradilla": "Neel Nanda, uno de los responsables de investigación en inteligencia artificial de Google DeepMind, dejó la empresa el viernes y advirtió de que el sector avanza demasiado rápido.",
+  "que_ha_pasado": [
+   "Nanda considera que las empresas compiten de forma extrema y desarrollan la tecnología sin terminar de entenderla, según El Mundo.",
+   "Avisa de que, sin controles, habrá «algún incidente grande y dramático» que pondrá a la opinión pública en contra de la IA, según 20minutos.",
+   "elDiario.es publica la información a partir de The Guardian."
+  ],
+  "por_que_importa": "Se suma a las advertencias de expertos del propio sector sobre la seguridad de la IA, en pleno debate sobre cómo regularla.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "inteligencia artificial",
+   "google deepmind",
+   "neel nanda",
+   "seguridad de la ia"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "No tiene efectos inmediatos, pero alimenta un debate regulatorio que afecta a toda la población.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Confirma que la carrera comercial entre grandes tecnológicas pone el beneficio por delante de la seguridad, y refuerza la necesidad de una regulación pública fuerte como la europea.",
+   "centro": "Es una advertencia seria de alguien con conocimiento interno, pero es una opinión individual; lo útil es concretar qué controles propone y cómo encajan con las normas ya aprobadas.",
+   "derecha": "Los riesgos merecen atención, pero un exceso de regulación puede dejar a Europa fuera de una tecnología clave; la respuesta debe equilibrar seguridad e innovación."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: motivos de la salida de Nanda",
+    "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: advertencia sobre un posible incidente grave",
+    "url": "https://www.20minutos.es/tecnologia/actualidad/un-chernobil-ia-advertencia-un-jefe-inteligencia-artificial-google-tras-dimitir-su-cargo_7075673_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "centro de datos servidores",
+  "aviso": null
+ },
+ "6185d39fd2": {
+  "titular": "Los presidentes autonómicos piden a Feijóo reformar la financiación y aprobar Presupuestos",
+  "entradilla": "Los presidentes de las comunidades autónomas han empezado a plantear sus peticiones al próximo Gobierno central, que previsiblemente encabezará el líder del PP, Alberto Núñez Feijóo.",
+  "que_ha_pasado": [
+   "Las principales demandas son la reforma del sistema de financiación autonómica y la aprobación de los Presupuestos Generales del Estado, según Europa Press.",
+   "También piden concretar nuevas infraestructuras en sus territorios.",
+   "Según La Razón, los presidentes prometen la misma «firmeza» que mostraron con el Gobierno de Pedro Sánchez.",
+   "El Debate centra la información en las exigencias de los presidentes autonómicos del PP."
+  ],
+  "por_que_importa": "La financiación autonómica determina cuánto dinero tienen las comunidades para sanidad, educación y servicios sociales, que gestionan ellas.",
+  "categoria": "politica",
+  "etiquetas": [
+   "financiación autonómica",
+   "feijóo",
+   "presupuestos generales",
+   "comunidades autónomas"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta a la financiación de los servicios públicos de todas las comunidades autónomas.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Las comunidades del PP que exigían al Gobierno anterior deberán mantener las mismas peticiones con Feijóo; la prueba será si la reforma refuerza los servicios públicos y no solo rebaja impuestos autonómicos.",
+   "centro": "La financiación lleva años caducada con gobiernos de ambos signos. Un nuevo Gobierno tiene la oportunidad de un acuerdo amplio, pero falta saber qué modelo propone y con qué apoyos parlamentarios.",
+   "derecha": "Es lógico que las comunidades planteen sus necesidades al nuevo Gobierno; un sistema común y sin privilegios bilaterales y unos Presupuestos aprobados devolverían estabilidad tras años de prórrogas."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Ha defendido una reforma multilateral de la financiación y aprobar Presupuestos en plazo; sus presidentes autonómicos lideran las peticiones."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Previsiblemente reclamaría que Feijóo cumpla con las comunidades lo que exigió como oposición y criticaría cualquier trato desigual."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Coherente con su programa, cuestionaría el modelo autonómico y su gasto, más que apoyar más fondos para las comunidades."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Probablemente defendería una financiación que garantice los servicios públicos y criticaría una competencia fiscal a la baja entre comunidades."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Previsiblemente exigiría más recursos para sanidad y educación públicas y desconfiaría de las prioridades de un Gobierno del PP."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: peticiones de los presidentes autonómicos",
+    "url": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: compromiso de mantener la misma «firmeza»",
+    "url": "https://www.larazon.es/espana/presidentes-autonomicos-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-presupuestos_202612196b2663eb182d56027db4c35b.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Los presidentes autonómicos trasladan sus peticiones al previsible Gobierno de Feijóo: financiación, Presupuestos e infraestructuras."
+   }
+  ],
+  "sugerencia_registro": {
+   "tipo": "promesa",
+   "titulo": "Reforma de la financiación autonómica en la nueva legislatura",
+   "motivo": "Es la principal demanda de las comunidades al nuevo Gobierno y conviene seguir si se aprueba y cuándo."
+  },
+  "busqueda_imagen": "Palacio de la Moncloa",
+  "aviso": null
+ },
+ "5a3d77a810": {
+  "titular": "Consumo amplía a nueve productos la alerta por semillas tóxicas en pimientas, patés y platos precocinados",
+  "entradilla": "La alerta alimentaria grave por la presencia de semillas tóxicas, detectada primero en patés, se ha ampliado a varias marcas de pimienta y platos precocinados, hasta un total de nueve productos.",
+  "que_ha_pasado": [
+   "Entre los productos afectados hay bolsas de pimienta de El Corte Inglés, según Heraldo de Aragón.",
+   "20minutos cifra en nueve los productos incluidos en la alerta.",
+   "Las autoridades recomiendan no consumir estos productos si se tienen en casa.",
+   "Según la Aesan, los síntomas pueden aparecer a partir de seis horas tras la ingesta, aunque suelen tardar de uno a tres días."
+  ],
+  "por_que_importa": "Afecta a productos de consumo habitual en supermercados de toda España: conviene revisar la despensa.",
+  "categoria": "salud",
+  "etiquetas": [
+   "aesan",
+   "alerta alimentaria",
+   "semillas tóxicas",
+   "pimienta",
+   "consumo"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Riesgo para la salud de consumidores en todo el país, aunque limitado a productos concretos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "oficial",
+    "descripcion": "Red de alertas de la Agencia Española de Seguridad Alimentaria y Nutrición (aesan.gob.es)",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: lista de nueve productos y síntomas",
+    "url": "https://www.20minutos.es/salud/amplian-nueve-productos-semillas-toxicas-pimientas-venta-espana-sintomas-tras-consumo_7075591_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: ampliación a bolsas de pimienta",
+    "url": "https://www.heraldo.es/noticias/salud/2026/12/18/consumo-amplia-alerta-sobre-semillas-toxicas-bolsas-pimienta-corte-ingles-2078470.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "granos de pimienta",
+  "aviso": "El material recibido no detalla el tipo de semilla ni la lista completa de marcas; consulte la web de la Aesan."
+ },
+ "b8b6bb9130": {
+  "titular": "El piloto Joey Mawson, condenado en apelación por agresión sexual a una enfermera de Michael Schumacher",
+  "entradilla": "El piloto Joey Mawson, absuelto inicialmente de violar a una enfermera que cuidaba de Michael Schumacher, ha sido declarado culpable de agresión sexual en la apelación.",
+  "que_ha_pasado": [
+   "Mawson había sido absuelto de la acusación de violación en primera instancia.",
+   "En apelación, el tribunal lo ha declarado culpable de agresión sexual, según Marca.",
+   "La víctima trabajaba como enfermera al cuidado del expiloto Michael Schumacher."
+  ],
+  "por_que_importa": "Cambia el resultado de un proceso judicial por violencia sexual con amplio eco en el mundo del motor.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "joey mawson",
+   "michael schumacher",
+   "agresión sexual",
+   "automovilismo"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Caso judicial extranjero sin efectos directos en España.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Marca: condena en apelación",
+    "url": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "circuito de carreras monoplaza",
+  "aviso": "Noticia de una sola fuente; no se conocen la pena impuesta ni el tribunal."
  }
 }
