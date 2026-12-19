@@ -1,738 +1,482 @@
 {
- "2702d324eb": {
-  "titular": "Renfe confirma el robo de datos de clientes de su web en un ciberataque iniciado el 11 de diciembre",
-  "entradilla": "Renfe Viajeros ha comunicado este viernes a sus usuarios registrados que un ciberataque iniciado el viernes 11 de diciembre y detectado el lunes 14 permitió sustraer datos personales como correos electrónicos y teléfonos.",
+ "ba376108d3": {
+  "titular": "Un tribunal federal de EE UU condena a Luigi Mangione a 35 años de cárcel por matar al CEO de UnitedHealthcare",
+  "entradilla": "Un tribunal federal de Manhattan condenó este viernes 18 de diciembre a Luigi Mangione, de 28 años, a 425 meses de prisión (unos 35 años) por el asesinato de Brian Thompson, consejero delegado de la aseguradora UnitedHealthcare, en diciembre de 2024.",
   "que_ha_pasado": [
-   "El acceso no autorizado comenzó el 11 de diciembre y la compañía lo detectó el 14, tres días después.",
-   "Entre los datos comprometidos hay correos electrónicos, números de teléfono y números de tarjetas de fidelización; El Mundo y Heraldo de Aragón añaden contraseñas.",
-   "Renfe asegura que no consta el robo de datos de tarjetas bancarias ni de números de DNI.",
-   "Es el segundo ciberataque que la operadora reconoce en los últimos meses; en el de septiembre advirtió del posible robo de DNI y contraseñas, según El Español.",
-   "La compañía recomienda a los usuarios extremar la precaución ante posibles intentos de estafa."
+   "Mangione se había declarado culpable de matar a tiros a Thompson, de 50 años, frente al hotel Hilton Midtown de Manhattan el 4 de diciembre de 2024.",
+   "La Fiscalía pedía cadena perpetua y la defensa, 25 años, según La Razón; la familia de la víctima reclamaba la pena máxima.",
+   "En la audiencia, Mangione pidió perdón y dijo que la idea de que él fuera un héroe y Thompson un villano «es totalmente errónea».",
+   "Queda pendiente el juicio estatal en Nueva York por asesinato, previsto para el 9 de febrero, en el que se arriesga a cadena perpetua; el juez rechazó el argumento de la doble incriminación."
   ],
-  "por_que_importa": "Afecta a los clientes registrados en la web de Renfe Viajeros, que pueden recibir correos o llamadas fraudulentas con sus datos reales. Conviene cambiar la contraseña, sobre todo si se reutiliza en otros servicios.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "renfe",
-   "ciberseguridad",
-   "protección de datos",
-   "renfe viajeros",
-   "estafas"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a un colectivo amplio de viajeros registrados y es el segundo incidente de la empresa pública en pocos meses.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Pone el foco en la obligación de las empresas, también las públicas, de invertir en seguridad y de avisar cuanto antes. Pide que la Agencia de Protección de Datos actúe con la misma dureza que con una empresa privada.",
-   "centro": "Renfe ha informado en una semana desde el inicio del ataque y ha delimitado los datos afectados. Falta saber cuántos clientes están afectados, cómo entraron los atacantes y qué se cambió tras el incidente de septiembre.",
-   "derecha": "Subraya que un segundo ataque en pocos meses apunta a fallos de gestión en una empresa pública. Pide responsabilidades a la dirección y al ministerio del que depende."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Lo presentará como ejemplo de mala gestión del Gobierno saliente en Renfe y pedirá una auditoría de seguridad."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Defenderá que Renfe ha actuado y avisado a los clientes, y pedirá esperar a la investigación técnica."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Criticará la gestión de las empresas públicas de transporte y exigirá responsabilidades a sus directivos."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Reclamará más inversión pública en ciberseguridad y que se garanticen los derechos de los usuarios afectados."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No hay base para estimar una postura propia más allá de la protección de los usuarios."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Comunicación de Renfe a sus clientes registrados del 18-12-2026 sobre el incidente de ciberseguridad (citada por la prensa).",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes.",
-    "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: Renfe detectó el 14 de diciembre un ciberataque.",
-    "url": "https://www.abc.es/economia/renfe-detecto-diciembre-ciberataque-afecto-datos-clientes-20261218191101-nt.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Renfe tren estación",
-  "aviso": null
- },
- "24837bca08": {
-  "titular": "Prisión provisional sin fianza para Nacho Vidal, investigado por una presunta agresión sexual",
-  "entradilla": "Una jueza de Gavà (Barcelona) ha enviado este viernes a prisión provisional, comunicada y sin fianza al exactor porno Ignacio Jordà, Nacho Vidal, detenido el miércoles por la Guardia Civil en Enguera (Valencia).",
-  "que_ha_pasado": [
-   "La jueza ha dictado una orden de protección y le prohíbe comunicarse por cualquier vía con la presunta víctima.",
-   "La Fiscalía pidió la prisión por riesgo de fuga y de destrucción de pruebas y para proteger a la víctima, según El Mundo.",
-   "La Razón añade un presunto delito de revelación de secretos; Las Provincias indica que la denunciante es una expareja.",
-   "Vidal tiene pendiente otro juicio en el que se le piden cuatro años de prisión por homicidio imprudente, según La Vanguardia."
-  ],
-  "por_que_importa": "Es una medida cautelar a la espera de juicio: no supone condena y rige la presunción de inocencia.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "nacho vidal",
-   "agresión sexual",
-   "prisión provisional",
-   "guardia civil"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Caso judicial individual sin efectos para la mayoría de la población.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: Prisión provisional para el actor porno Nacho Vidal.",
-    "url": "https://elpais.com/sociedad/2026-12-18/prision-provisional-para-el-actor-porno-nacho-vidal-acusado-de-agresion-sexual.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: la Fiscalía alegó riesgo de fuga y de destrucción de pruebas.",
-    "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b2539adfdddff8a788b458d.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Juzgado Gavà",
-  "aviso": "Los delitos que se le atribuyen difieren entre medios; el auto judicial no es público."
- },
- "2c1f2fb2a9": {
-  "titular": "El PSOE entrega al juez Pedraz sus contratos con unos 200 despachos: 3,6 millones entre 2021 y 2025",
-  "entradilla": "El PSOE ha presentado este viernes en la Audiencia Nacional la documentación que le reclamaba el juez Santiago Pedraz, instructor del caso Leire Díez, sobre los abogados que contrató entre 2021 y 2025.",
-  "que_ha_pasado": [
-   "El partido aporta hojas de encargo con alrededor de 200 despachos y cifra el gasto jurídico en 3,6 millones de euros en cinco años.",
-   "La documentación recoge datos de unas 5.000 sedes territoriales y contratos firmados por la dirección federal y por las federaciones autonómicas, según infoLibre y El País.",
-   "El juez había advertido de que, si no la entregaba, podría deducir testimonio por desobediencia grave. El plazo vencía el lunes.",
-   "El PSOE sostiene que el material acredita «la completa regularidad y total trazabilidad» de cada encargo.",
-   "Pedraz ha citado a Leire Díez, Dolset y Santos Cerdán en enero, y varias defensas han recurrido para apartarlo de la causa."
-  ],
-  "por_que_importa": "El juez busca comprobar cómo se pagó a abogados desde el partido que ha gobernado hasta ahora. La documentación permitirá contrastar si los pagos fueron regulares, como defiende el PSOE.",
+  "por_que_importa": "El caso abrió en EE UU un debate sobre el sistema de seguros médicos privados y sobre la simpatía que el autor despertó en redes sociales; la condena federal no cierra el proceso.",
   "categoria": "justicia",
   "etiquetas": [
-   "psoe",
-   "caso leire díez",
-   "audiencia nacional",
-   "santiago pedraz",
-   "santos cerdán"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Investigación judicial sobre las cuentas del principal partido de la izquierda y del Gobierno saliente.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Destaca que el PSOE ha entregado toda la documentación antes del plazo y con trazabilidad de los pagos. Ve en la causa un intento de convertir gastos legales ordinarios en sospecha.",
-   "centro": "El partido ha cumplido el requerimiento, pero lo hizo después de que el juez le advirtiera de un posible delito. Lo decisivo será si el análisis de los contratos encaja con los pagos investigados.",
-   "derecha": "Recuerda que el PSOE solo entregó los papeles tras la advertencia del juez. Considera llamativo el volumen del gasto y pide que se investigue si algún pago sirvió a fines ajenos a la defensa jurídica."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Señalará la resistencia inicial del PSOE a entregar la documentación y pedirá que se investigue hasta el final."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Defenderá que ha colaborado con la justicia y que todos los encargos son regulares y trazables."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Lo usará para reclamar responsabilidades a la antigua dirección socialista y la personación en la causa."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Pedirá respeto a la instrucción y total transparencia, sin hacer juicios anticipados."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Exigirá que el PSOE aclare cualquier irregularidad, a la vez que criticará el uso político de las causas judiciales."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Requerimiento del juez Santiago Pedraz al PSOE en el caso Leire Díez (Audiencia Nacional); no publicado.",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: el PSOE entrega al juez el listado de abogados contratados entre 2021 y 2025.",
-    "url": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-leire-diez-listado-abogados-contratado-2021-2025-20261218184548.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: el PSOE explica que gastó 3,6 millones en cinco años.",
-    "url": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Caso Leire Díez (Audiencia Nacional)",
-   "motivo": "Causa en instrucción con citaciones en enero a Leire Díez, Dolset y Santos Cerdán y requerimientos al PSOE."
-  },
-  "busqueda_imagen": "Audiencia Nacional Madrid",
-  "aviso": null
- },
- "8c4dff0a07": {
-  "titular": "Un perro mata a un hombre y hiere de gravedad a otro en O Corgo (Lugo)",
-  "entradilla": "Un hombre de unos 70 años ha muerto y otro de unos 55 ha resultado herido grave este viernes tras ser atacados por un perro en la parroquia de Lapío, en O Corgo (Lugo).",
-  "que_ha_pasado": [
-   "El ataque ocurrió hacia las 12.45 en el terreno anexo a una vivienda, según el 112 Galicia.",
-   "El fallecido intentó socorrer al otro hombre al ver que el animal le estaba mordiendo, según elDiario.es.",
-   "Libertad Digital identifica al perro como un mastín; los motivos del ataque se desconocen.",
-   "Ambas víctimas eran vecinas del municipio. El herido fue trasladado al hospital."
-  ],
-  "por_que_importa": "Es un suceso aislado; las autoridades investigan las circunstancias del ataque.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "o corgo",
-   "lugo",
-   "galicia",
-   "ataque de perro"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Suceso grave pero local, sin efectos generales.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Información del 112 Galicia recogida por la prensa.",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: Muere un septuagenario y otro hombre resulta herido grave por el ataque de un perro en Lugo.",
-    "url": "https://www.eldiario.es/galicia/muere-septuagenario-hombre-resulta-herido-grave-ataque-perro-lugo_1_13747309.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "O Corgo Lugo",
-  "aviso": null
- },
- "97dbafe9ba": {
-  "titular": "El Supremo condena a Mediaset a pagar 1,8 millones a Cayetano Rivera por vulnerar su intimidad",
-  "entradilla": "La Sala de lo Civil del Tribunal Supremo condena a Mediaset a pagar 1.835.662 euros al extorero Cayetano Rivera por el beneficio que obtuvo al difundir fotografías y especulaciones sobre una supuesta infidelidad.",
-  "que_ha_pasado": [
-   "El origen son unas fotos del torero con una mujer en una cafetería de Londres publicadas por la revista Semana, que según la sentencia vulneró su intimidad.",
-   "Programas de Telecinco y Divinity trataron durante más de un año la supuesta infidelidad a Eva González.",
-   "El Supremo reconoce a Rivera el derecho a recibir el beneficio económico que obtuvo el grupo audiovisual y eleva la indemnización.",
-   "La sentencia cierra un pleito de siete años."
-  ],
-  "por_que_importa": "Fija que un medio puede tener que entregar los beneficios obtenidos al explotar la vida privada de una persona, lo que afecta a los programas del corazón.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "cayetano rivera",
-   "mediaset",
-   "tribunal supremo",
-   "derecho a la intimidad",
-   "telecinco"
+   "luigi mangione",
+   "unitedhealthcare",
+   "estados unidos",
+   "sanidad privada",
+   "justicia federal"
   ],
   "impacto": 3,
-  "impacto_motivo": "Afecta a las partes y sienta criterio para la prensa del corazón.",
-  "ambito": "nacional",
+  "impacto_motivo": "Caso judicial extranjero de gran eco mediático, sin efectos directos en España.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "Ve un límite útil a la explotación comercial de la vida privada en televisión.",
-   "centro": "La sentencia mide la indemnización por el lucro obtenido, no solo por el daño. Habrá que ver si cambia la práctica de los programas.",
-   "derecha": "Valora la protección del honor y la intimidad frente a los grandes grupos audiovisuales, y advierte de que no debe servir para limitar la información veraz."
+   "izquierda": "El crimen es injustificable, pero el caso refleja el malestar real de millones de estadounidenses con aseguradoras que deniegan tratamientos; el debate sobre la sanidad privada no debería cerrarse con la sentencia.",
+   "centro": "La justicia ha actuado con garantías: hubo confesión, defensa y una pena intermedia entre lo que pedían las partes. Conviene separar el debate legítimo sobre los seguros médicos de cualquier justificación de la violencia.",
+   "derecha": "Un asesinato premeditado merece la máxima firmeza, y preocupa que parte de la opinión pública haya convertido al autor en un símbolo. La pena debe servir de mensaje de que la violencia política no tiene excusa."
   },
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Sentencia de la Sala de lo Civil del Tribunal Supremo de 18-12-2026 (Rivera contra Mediaset); consultable en el CENDOJ cuando se publique.",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "Europa Press: condena federal a 35 años y cuatro meses",
+    "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: El Supremo condena a Mediaset a pagar 1,8 millones a Cayetano Rivera.",
-    "url": "https://elpais.com/espana/2026-12-18/el-supremo-condena-a-mediaset-a-pagar-18-millones-de-euros-a-cayetano-rivera-por-lucrar-con-su-intimidad.html"
+    "descripcion": "elDiario.es: 425 meses de prisión y juicio estatal previsto el 9 de febrero",
+    "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Tribunal Supremo Madrid",
+  "busqueda_imagen": "Manhattan federal courthouse",
   "aviso": null
  },
- "bf136cc4ad": {
-  "titular": "El Gobierno en funciones envía a PP y Vox 28 documentos para el traspaso de poderes, sin los informes del CNI",
-  "entradilla": "El Ejecutivo en funciones ha remitido este viernes a los equipos de PP y Vox 28 documentos, con 2.200 páginas, un día después de la primera reunión para el traspaso de poderes.",
+ "8bca4da8b0": {
+  "titular": "El sorteo de Navidad se celebra el 22 de diciembre con el Gordo sin cambios desde 2011",
+  "entradilla": "El Sorteo Extraordinario de la Lotería de Navidad se celebra el martes 22 de diciembre. El País recuerda que el mayor premio se mantiene igual desde 2011, mientras la vivienda se ha encarecido un 80 % en la última década.",
   "que_ha_pasado": [
-   "Los textos tratan del marco financiero plurianual europeo, los acuerdos sobre Gibraltar, la situación de Ceuta, los Presupuestos, los fondos europeos, la contabilidad del Estado y el próximo Consejo Europeo.",
-   "El Gobierno afirma que responde a todas las peticiones del equipo de Feijóo salvo los informes del CNI, que excluye por motivos de seguridad.",
-   "El PP había presentado 93 solicitudes de información y se había quejado de salir de la primera reunión sin documentos.",
-   "La próxima reunión entre ambos equipos será el martes."
+   "El sorteo será el 22 de diciembre, con la retransmisión habitual de los niños de San Ildefonso.",
+   "Según El País, el importe del Gordo no ha cambiado desde 2011 y los participantes sueñan más con comprar una casa que con dejar de trabajar.",
+   "Maldita.es recuerda que jugar cada año el mismo número no cambia la probabilidad de que toque el premio.",
+   "Una ganadora del Gordo del año pasado en Villamanín (León) cuenta que tardó tres meses en cobrarlo; su participación de este año tuvo que anularse por un error de imprenta."
   ],
-  "por_que_importa": "Un traspaso ordenado permite que el nuevo Gobierno llegue con información sobre asuntos en curso, como Gibraltar o el Consejo Europeo.",
-  "categoria": "politica",
+  "por_que_importa": "Es el sorteo con más participación del país; la pérdida de poder adquisitivo del premio frente a la vivienda muestra cuánto ha subido su precio.",
+  "categoria": "sociedad",
   "etiquetas": [
-   "traspaso de poderes",
-   "gobierno en funciones",
-   "pp",
-   "vox",
-   "cni",
-   "feijóo"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta al relevo en el Gobierno del Estado y a la continuidad de asuntos de Estado.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Destaca que el Gobierno saliente facilita un traspaso ordenado y entrega en pocos días la información pedida. Considera razonable proteger los informes de inteligencia hasta que haya un Gobierno formado.",
-   "centro": "La entrega es un paso normal en una democracia y el volumen es amplio. La duda es qué contienen los informes del CNI y si deben compartirse antes de la toma de posesión.",
-   "derecha": "Valora que llegue la información, pero subraya que ha sido tras las quejas del PP. Considera que el futuro Gobierno necesita también la información de seguridad para preparar sus primeras decisiones."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Valorará la entrega, pero reclamará la información pendiente del CNI y más agilidad en el traspaso."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Defenderá que el Gobierno en funciones cumple con todas las peticiones razonables y garantiza un relevo ordenado."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Pedirá acceso completo a la información, incluida la de inteligencia, y desconfiará de la información entregada."
-   },
-   {
-    "partido": "sumar",
-    "postura": "sin posición clara",
-    "argumento": "No hay base pública para estimar su postura sobre la entrega concreta."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No hay base pública para estimar su postura sobre la entrega concreta."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: el Gobierno envía a PP y Vox 2.200 páginas de datos e informes.",
-    "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español: el Gobierno dice que cumple todas las peticiones salvo los informes del CNI.",
-    "url": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html"
-   }
-  ],
-  "registro": [
-   {
-    "id": "hito-elecciones-29n-2026",
-    "actualizacion": "El Gobierno en funciones entrega a PP y Vox 28 documentos para el traspaso de poderes tras las elecciones."
-   }
-  ],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Palacio de la Moncloa",
-  "aviso": null
- },
- "b6db0a3d78": {
-  "titular": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá en el caso Azud",
-  "entradilla": "La Fiscalía Anticorrupción pide 43 años de prisión para el abogado José María Corbín, 20 para el exvicealcalde de Valencia Alfonso Grau y 25 para el empresario Jaime Febrer en el caso Azud.",
-  "que_ha_pasado": [
-   "La Fiscalía atribuye a Corbín seis presuntos delitos y el cobro de comisiones por 3,6 millones de euros de empresas ligadas a contratos públicos y operaciones urbanísticas del Ayuntamiento de Valencia.",
-   "Lo describe como un «conseguidor de contratación pública» en el Ayuntamiento y sostiene que Grau facilitaba esa labor.",
-   "Según El País, el escrito afirma que las comisiones también «beneficiaban a la alcaldesa».",
-   "elDiario.es cifra en 37 años la petición para Corbín, frente a los 43 que publican el resto de medios."
-  ],
-  "por_que_importa": "Es uno de los grandes casos de corrupción municipal en Valencia. La petición de penas abre la puerta al juicio.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "caso azud",
-   "anticorrupción",
-   "josé maría corbín",
-   "alfonso grau",
-   "ayuntamiento de valencia",
-   "pp"
+   "lotería de navidad",
+   "vivienda",
+   "sorteo extraordinario",
+   "loterías y apuestas del estado"
   ],
   "impacto": 4,
-  "impacto_motivo": "Caso de corrupción en un gran ayuntamiento, con efectos sobre todo en la Comunidad Valenciana.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Ve confirmada una trama de comisiones durante los gobiernos del PP en Valencia y pide que se depuren todas las responsabilidades políticas.",
-   "centro": "Es la acusación de la Fiscalía, no una condena. Lo relevante será la prueba en el juicio y la diferencia entre lo que hicieron los acusados y lo que el partido sabía.",
-   "derecha": "Recuerda que son hechos antiguos, que el partido ha renovado sus equipos en Valencia y que rige la presunción de inocencia hasta la sentencia."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Defenderá la presunción de inocencia y recordará que los hechos son de etapas anteriores ya superadas."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Lo usará como ejemplo de la corrupción del PP valenciano y pedirá responsabilidades políticas."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Pedirá castigo a cualquier corrupto, sin entrar a fondo por su relación con el PP."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Lo presentará como prueba de corrupción sistémica en la contratación pública y pedirá más controles."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Lo usará para criticar la corrupción vinculada al urbanismo y a los gobiernos del PP."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Escrito de acusación de la Fiscalía Anticorrupción en el caso Azud; no publicado.",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: la fiscalía pide 43 años de cárcel para el cuñado de Rita Barberá.",
-    "url": "https://www.lavanguardia.com/local/valencia/20261218/11712254/fiscalia-pide-43-anos-carcel-cunado-rita-barbera-caso-azud.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: Anticorrupción pide 43 años al cuñado de Rita Barberá y 20 a su número dos.",
-    "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/anticorrucion-pide-43-anos-de-carcel-al-cunado-de-rita-barera-y-20-al-que-fuera-su-numero-2-por-varios-delitos.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Caso Azud: comisiones en el Ayuntamiento de Valencia",
-   "motivo": "La Fiscalía Anticorrupción ha presentado su petición de penas; queda por celebrarse el juicio."
-  },
-  "busqueda_imagen": "Ayuntamiento de Valencia",
-  "aviso": "Los medios difieren en la pena total que se pide para Corbín (43 o 37 años)."
- },
- "48f85436d1": {
-  "titular": "El Congreso de EE. UU. anula el veto de Trump y obliga a publicar los archivos de Epstein",
-  "entradilla": "La Cámara de Representantes y el Senado de Estados Unidos han anulado con amplias mayorías el veto de Donald Trump a la ley que obliga al Departamento de Justicia a divulgar los documentos del caso Epstein.",
-  "que_ha_pasado": [
-   "Es la primera vez que el Congreso revoca un veto de Trump en su segundo mandato; votaron a favor demócratas y republicanos.",
-   "Trump afirma que no tiene «nada que esconder» y que su veto «protege la Constitución».",
-   "El Departamento de Justicia, con el fiscal general Todd Blanche, anuncia que impugnará en los tribunales varias disposiciones de la ley.",
-   "La votación llega después de que los republicanos perdieran las elecciones legislativas de noviembre; el nuevo Congreso toma posesión en enero."
-  ],
-  "por_que_importa": "La publicación de los archivos puede aclarar quién se relacionó con Jeffrey Epstein. La batalla judicial puede retrasarla.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "estados unidos",
-   "donald trump",
-   "caso epstein",
-   "congreso de ee. uu.",
-   "transparencia"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Decisión relevante en la primera potencia mundial, sin efectos directos en España.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Lo ve como una victoria de la transparencia y de las víctimas, y como un freno a un presidente que intentó bloquearla.",
-   "centro": "El Congreso ejerce su control con votos de ambos partidos. Queda por ver qué deciden los tribunales sobre las partes impugnadas y qué contienen los archivos.",
-   "derecha": "Destaca que la anulación ha contado con votos republicanos y recoge el argumento de Trump sobre la separación de poderes, a la espera de los tribunales."
-  },
+  "impacto_motivo": "Participa una gran parte de la población, pero el efecto práctico se limita a los premiados.",
+  "ambito": "nacional",
+  "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: el Congreso de EE. UU. anula el veto de Trump a la ley de transparencia sobre Epstein.",
-    "url": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html"
+    "descripcion": "El País: el Gordo sin cambios desde 2011 y la vivienda un 80 % más cara",
+    "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html"
    },
    {
-    "tipo": "prensa",
-    "descripcion": "La Razón: el Departamento de Justicia impugnará varias disposiciones de la ley.",
-    "url": "https://www.larazon.es/internacional/que-supone-trump-anulacion-veto-ley-caso-epstein_202612186b254756ca3ee244ee07541c.html"
+    "tipo": "experto",
+    "descripcion": "Maldita.es: repetir número no altera la probabilidad",
+    "url": "https://maldita.es/malditateexplica/20261218/loteria-ni%C3%B1o-probabilidad-jugar-mismo-numero-a%C3%B1o/"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Capitolio Washington",
+  "busqueda_imagen": "Lotería de Navidad bombo",
   "aviso": null
  },
- "b5ba958010": {
-  "titular": "Juanfran Serrano, diputado del PSOE y antiguo colaborador de Santos Cerdán, deja la política",
-  "entradilla": "El diputado socialista por Jaén Juan Francisco Serrano, que fue mano derecha del exsecretario de Organización Santos Cerdán, ha anunciado en una carta publicada en X que abandona la política para trabajar en el sector privado.",
+ "65ca2fd954": {
+  "titular": "Prisión provisional sin fianza para Óscar Freire por la presunta agresión a su mujer y a otro hombre",
+  "entradilla": "El juzgado de Violencia sobre la Mujer de Torrelavega (Cantabria) acordó este viernes 18 de diciembre la prisión comunicada y sin fianza para Óscar Freire, detenido el jueves de madrugada.",
   "que_ha_pasado": [
-   "Serrano pone fin a doce años de dedicación pública.",
-   "El Debate informa de que renuncia a su acta de diputado; El Confidencial indica que aún conserva su escaño en la Diputación Permanente.",
-   "El PSOE ya lo había apartado de su Ejecutiva junto a Javier Alfonso Cendón, ambos del círculo de confianza de Cerdán.",
-   "En su carta habla de «momentos inolvidables» y de empezar «una nueva etapa»."
+   "Freire está acusado de agredir a su mujer, de la que se está divorciando, y a un hombre que estaba con ella y que sería su pareja actual.",
+   "El juez investiga presuntos delitos de lesiones, amenazas, contra la intimidad y allanamiento de morada, y justifica la prisión en la protección de la víctima.",
+   "Según Libertad Digital, Freire sostuvo ante el juez que las víctimas se autoinfligieron las lesiones.",
+   "El Gobierno de Cantabria y el Ayuntamiento de Torrelavega han dado pasos para retirarle honores y reconocimientos.",
+   "Rige la presunción de inocencia hasta que haya sentencia."
   ],
-  "por_que_importa": "Es una salida más del entorno de Santos Cerdán, investigado por la justicia, en plena reorganización del PSOE.",
-  "categoria": "politica",
+  "por_que_importa": "Afecta a una figura deportiva muy conocida y a la aplicación de la ley de violencia de género, que prioriza la protección cautelar de la víctima.",
+  "categoria": "sucesos",
   "etiquetas": [
-   "psoe",
-   "juanfran serrano",
-   "santos cerdán",
-   "jaén",
-   "congreso"
+   "óscar freire",
+   "violencia de género",
+   "torrelavega",
+   "cantabria",
+   "ciclismo"
   ],
   "impacto": 3,
-  "impacto_motivo": "Salida de un diputado; efecto limitado al PSOE y a su grupo parlamentario.",
+  "impacto_motivo": "Caso individual con eco mediático; afecta directamente a pocas personas.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: auto de prisión del Tribunal de Instancia de Torrelavega",
+    "url": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: delitos investigados y motivo de la prisión",
+    "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Torrelavega Cantabria",
+  "aviso": "La versión del acusado sobre las lesiones solo la recoge un medio."
+ },
+ "9906810e34": {
+  "titular": "Amancio Ortega negocia comprar a CVC un 10 % de Exolum, dueña de los oleoductos, por unos 700 millones",
+  "entradilla": "Pontegadea, la sociedad inversora de Amancio Ortega, ultima la compra de un 10 % de Exolum (antigua CLH) al fondo CVC, en una operación valorada en unos 700 millones de euros.",
+  "que_ha_pasado": [
+   "CVC es el primer accionista de Exolum, con cerca del 25 %.",
+   "Las últimas operaciones valoran la compañía en unos 6.000 millones de euros, según Cinco Días.",
+   "Ortega ya tiene un 5 % de Redeia (matriz de Red Eléctrica) y otro 5 % de Enagás.",
+   "La CNMC tiene abierto un expediente sancionador a Exolum por tres posibles abusos de posición dominante, recuerda elDiario.es.",
+   "La operación no está cerrada."
+  ],
+  "por_que_importa": "Exolum gestiona la red de oleoductos y almacenamiento de combustibles; con esta compra, Ortega estaría presente en las redes de hidrocarburos, electricidad y gas.",
+  "categoria": "economia",
+  "etiquetas": [
+   "amancio ortega",
+   "pontegadea",
+   "exolum",
+   "cvc",
+   "infraestructuras energéticas"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Cambio accionarial en una infraestructura estratégica, sin efecto inmediato en precios.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Se trata de una decisión personal y el PSOE ya había tomado distancia de su entorno; no consta que esté acusado de nada.",
-   "centro": "La salida cierra un capítulo en el PSOE tras el caso Cerdán. Falta confirmar cuándo se hace efectiva la renuncia al escaño.",
-   "derecha": "Lo lee como una consecuencia más del caso Cerdán y pide al PSOE que explique el papel de su antigua cúpula organizativa."
+   "izquierda": "Que una sola fortuna acumule participaciones en las redes eléctrica, gasista y de hidrocarburos merece vigilancia pública, sobre todo cuando Exolum está bajo expediente de la CNMC por posible abuso de posición dominante.",
+   "centro": "Un inversor estable y nacional en infraestructuras reguladas puede ser positivo frente a fondos de corto plazo; lo relevante es que el regulador mantenga el control de tarifas y competencia.",
+   "derecha": "Es una buena noticia que capital español con vocación de largo plazo invierta en infraestructuras estratégicas, en lugar de dejarlas solo en manos de fondos extranjeros."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Lo vinculará al caso Cerdán y pedirá explicaciones al PSOE sobre su antigua dirección."
+    "postura": "a favor",
+    "argumento": "Suele valorar la inversión privada española a largo plazo en infraestructuras."
    },
    {
     "partido": "psoe",
     "postura": "sin posición clara",
-    "argumento": "Probablemente lo tratará como una decisión personal."
+    "argumento": "Defiende la supervisión regulatoria de las redes, pero no ha cuestionado las inversiones de Pontegadea en Redeia o Enagás."
    },
    {
     "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Lo usará para atacar al PSOE por el entorno de Cerdán."
+    "postura": "a favor",
+    "argumento": "Prefiere capital nacional a fondos extranjeros en sectores estratégicos."
    },
    {
     "partido": "sumar",
-    "postura": "sin posición clara",
-    "argumento": "No hay base para estimar una postura."
+    "postura": "en contra",
+    "argumento": "Defiende mayor control público de las infraestructuras energéticas y critica la concentración de riqueza."
    },
    {
     "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No hay base para estimar una postura."
+    "postura": "en contra",
+    "argumento": "Propone que las redes energéticas sean públicas y critica la concentración de poder económico."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El Confidencial: Juanfran Serrano deja la política.",
-    "url": "https://www.elconfidencial.com/espana/2026-12-18/juan-francisco-serrano-deja-politica-1tps_4487739/"
+    "descripcion": "Cinco Días: Ortega ultima la compra del 10 % de Exolum",
+    "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Debate: Serrano renuncia al acta de diputado del PSOE por Jaén.",
-    "url": "https://www.eldebate.com/espana/20261218/serrano-mano-derecha-santos-cerdan-renuncia-acta-diputado-psoe-jaen_493296.html"
+    "descripcion": "La Razón: importe de 700 millones y participaciones en Redeia y Enagás",
+    "url": "https://www.larazon.es/economia/amancio-ortega-ultima-la-compra-de-un-10-de-exolum-a-cvc-por-700-millones-de-euros_202612186b256b04182d56027db4607b.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Congreso de los Diputados",
-  "aviso": "Los medios difieren sobre si renuncia ya a su escaño o lo conserva por ahora en la Diputación Permanente."
+  "busqueda_imagen": "oleoducto depósitos combustible",
+  "aviso": "La operación está en negociación y no se ha confirmado oficialmente."
  },
- "84f9b1c89a": {
-  "titular": "Endrick pide salir del Real Madrid en enero y el club responde que se queda",
-  "entradilla": "El delantero brasileño Endrick ha pedido públicamente salir del Real Madrid en el mercado de enero; el club y el entrenador, José Mourinho, han dejado claro que seguirá.",
+ "c51b3fac7d": {
+  "titular": "El Barcelona recibe este sábado a la Real Sociedad en el último partido de LaLiga antes del parón navideño",
+  "entradilla": "El líder, el FC Barcelona, juega este sábado 19 de diciembre a las 21:00 ante la Real Sociedad en el Spotify Camp Nou, en la jornada 17 de LaLiga. La jornada incluye también el Athletic-Betis.",
   "que_ha_pasado": [
-   "El País señala que la petición obliga al club a elegir entre vender o mantener a un jugador descontento.",
-   "El Debate informa de que el club cierra la puerta a su salida.",
-   "Según el periodista Josep Pedrerol, citado por La Razón, el Madrid no lo venderá ni por 80 millones y el Milan no ha presentado ninguna oferta."
+   "El Barcelona busca ampliar su ventaja en cabeza antes de las vacaciones y jugará sin Lamine Yamal.",
+   "Según Mundo Deportivo, Pedri y Xavi Espart recibirán el alta médica y entrarán en la convocatoria; Flick devolverá al once a varios titulares.",
+   "La Real Sociedad intenta confirmar su recuperación tras una mala racha y mantenerse cerca de los puestos europeos.",
+   "El Betis cierra 2026 en Bilbao ante el Athletic, con la vista en los puestos de Champions.",
+   "En Segunda, el Real Zaragoza recibe al Hércules con opciones de ser campeón de invierno."
   ],
-  "por_que_importa": "Afecta a la planificación de la plantilla del Real Madrid para la segunda mitad de la temporada.",
+  "por_que_importa": "Es la última jornada del año y puede dejar fijada la clasificación del líder durante el parón navideño.",
   "categoria": "deportes",
   "etiquetas": [
-   "endrick",
-   "real madrid",
-   "mourinho",
-   "mercado de fichajes"
+   "laliga",
+   "fc barcelona",
+   "real sociedad",
+   "real betis",
+   "real zaragoza"
   ],
   "impacto": 2,
-  "impacto_motivo": "Noticia deportiva sin efectos fuera del club.",
+  "impacto_motivo": "Información deportiva sin efectos prácticos.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País: El órdago de Endrick compromete al Real Madrid.",
-    "url": "https://elpais.com/deportes/futbol/2026-12-18/el-ordago-de-endrick-compromete-al-real-madrid.html"
+    "descripcion": "Mundo Deportivo: horario y previa del Barça-Real Sociedad",
+    "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio Santiago Bernabéu",
-  "aviso": "La cifra de 80 millones y la ausencia de oferta del Milan proceden de un solo periodista; el club no ha hecho comunicado oficial."
- },
- "64dc17b26b": {
-  "titular": "Ducati ficha a Raúl Fernández para sustituir a Marc Márquez en MotoGP",
-  "entradilla": "Ducati ha hecho oficial que el piloto madrileño Raúl Fernández ocupará el asiento de Marc Márquez en su equipo oficial en 2027 y 2028, junto a Pedro Acosta.",
-  "que_ha_pasado": [
-   "Márquez se retira al final de la temporada 2026, lo que obligó a Ducati a buscar un relevo.",
-   "Fernández deja el equipo Trackhouse tras alcanzar un acuerdo de salida.",
-   "Davide Tardozzi, jefe del equipo Ducati Lenovo, afirma que todavía no ha mostrado su mejor versión."
-  ],
-  "por_que_importa": "Dos españoles, Fernández y Acosta, formarán el equipo oficial de una de las marcas punteras de MotoGP.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "motogp",
-   "ducati",
-   "raúl fernández",
-   "marc márquez",
-   "pedro acosta"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Noticia deportiva sin efectos fuera del motociclismo.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Marca: Ducati hace oficial al sustituto de Marc Márquez.",
-    "url": "https://www.marca.com/motor/motogp/2026/12/17/oficial-raul-fernandez-ducati-marc-marquez.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ducati MotoGP",
+  "busqueda_imagen": "Camp Nou estadio",
   "aviso": null
  },
- "99a4e136e6": {
-  "titular": "La Fiscalía Europea investiga contratos de Vox en el Parlamento Europeo por presunto fraude a fondos de la UE",
-  "entradilla": "Agentes de la UDEF estuvieron el jueves ocho horas en la sede de Vox en Madrid para requerir información en una investigación de la Fiscalía Europea por presunto fraude al presupuesto de la UE, que alcanza al eurodiputado Jorge Buxadé.",
+ "74a69e6127": {
+  "titular": "El Congreso de EE UU anula el veto de Trump a la publicación de los archivos de Epstein",
+  "entradilla": "La Cámara de Representantes y el Senado de EE UU anularon el veto de Donald Trump a una mayor transparencia sobre los archivos de Jeffrey Epstein, con apoyo de congresistas republicanos, tras el mal resultado del partido en las elecciones de medio mandato.",
   "que_ha_pasado": [
-   "Cinco policías acudieron a la sede de la calle Bambú para recabar documentación sobre contratos de Vox en el Parlamento Europeo.",
-   "El País informa de que se investiga también a un diputado nacional y exjefe de la Oficina Técnica de Vox; El Mundo precisa que la Fiscalía Europea pedirá autorización al Congreso porque está aforado.",
-   "La UDEF guarda una copia de sus correos a la espera de esa autorización. Vox niega que el diputado esté investigado.",
-   "Buxadé sostiene que la investigación busca interferir en las negociaciones con el PP para formar gobierno."
+   "Ambas cámaras se movilizaron para levantar en poco tiempo el veto presidencial sobre la publicación de los archivos de Epstein.",
+   "Esta semana el Senado ha aumentado la presión sobre la Administración por los riesgos para la seguridad nacional del contrabando de chips de Nvidia a China.",
+   "El País, elDiario.es y Heraldo coinciden en que antiguos aliados republicanos marcan distancias con el presidente tras la derrota en las legislativas."
   ],
-  "por_que_importa": "Afecta al socio con el que el PP negocia el nuevo Gobierno y al uso de fondos europeos.",
-  "categoria": "justicia",
+  "por_que_importa": "Muestra que el presidente de EE UU ha perdido parte del control sobre su propio partido en el Congreso, lo que puede afectar a su agenda en lo que queda de mandato.",
+  "categoria": "internacional",
   "etiquetas": [
-   "vox",
-   "fiscalía europea",
-   "udef",
-   "jorge buxadé",
-   "parlamento europeo",
-   "fondos europeos"
+   "donald trump",
+   "congreso de ee uu",
+   "jeffrey epstein",
+   "nvidia",
+   "partido republicano"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Investigación a un partido clave para formar Gobierno, con fondos europeos de por medio.",
-  "ambito": "nacional",
+  "impacto": 5,
+  "impacto_motivo": "Cambio en el equilibrio de poder en EE UU, con efectos indirectos en política internacional y comercio tecnológico.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "Pide que la investigación llegue hasta el final y que Feijóo aclare si negociará con un partido investigado por fraude a fondos europeos.",
-   "centro": "Es una investigación, no una acusación formal, y los medios no coinciden en su alcance. Habrá que ver si el Congreso recibe y concede el suplicatorio.",
-   "derecha": "Ve sospechoso el momento elegido, en plena negociación de gobierno, y defiende la presunción de inocencia frente a una actuación que considera desproporcionada."
+   "izquierda": "Es una victoria de la transparencia y del control parlamentario: ni un presidente puede bloquear información de interés público sobre una red de abusos sexuales.",
+   "centro": "El Congreso ejerce su función de contrapeso, y que lo haga con votos de ambos partidos es una señal de salud institucional. Falta ver qué contienen los archivos y si la ruptura republicana es duradera.",
+   "derecha": "Una parte de los conservadores defiende desde hace tiempo publicar los archivos de Epstein y controlar las exportaciones de chips a China; votar contra el presidente en esos asuntos es coherente con sus principios."
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Defenderá la presunción de inocencia y pedirá que la investigación no condicione la formación del Gobierno."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Lo usará para cuestionar a Vox como socio de gobierno del PP y exigirá transparencia sobre los fondos."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Rechazará la investigación como una maniobra política de burócratas europeos contra la derecha."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Pedirá que se depuren responsabilidades por el uso de fondos europeos."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Lo presentará como prueba de la incoherencia de un partido que se dice contra la corrupción."
-   }
-  ],
+  "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo: la Fiscalía Europea pedirá al Congreso autorización para investigar a un diputado de Vox.",
-    "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html"
+    "descripcion": "elDiario.es: el Congreso anula el veto de Trump",
+    "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "infoLibre: ocho horas en Bambú.",
-    "url": "https://www.infolibre.es/politica/ocho-horas-bambu-fiscalia-europea-investiga-contratos-vox-parlamento-europeo_1_2242889.html"
+    "descripcion": "El País: rebelión republicana tras las elecciones de medio mandato",
+    "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
    }
   ],
   "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Investigación de la Fiscalía Europea a contratos de Vox en el Parlamento Europeo",
-   "motivo": "Puede afectar a un diputado aforado y requerir autorización del Congreso."
-  },
-  "busqueda_imagen": "Parlamento Europeo Bruselas",
-  "aviso": "El alcance de la investigación sobre el diputado nacional no está confirmado oficialmente y Vox lo niega."
+  "sugerencia_registro": null,
+  "busqueda_imagen": "United States Capitol",
+  "aviso": null
  },
- "25cb8388d3": {
-  "titular": "Sanidad alerta de semillas tóxicas en un pollo precocinado de Carrefour y en pimienta rosa de cuatro marcas",
-  "entradilla": "La AESAN ha ampliado este viernes la alerta por la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en el «Pollo a las 5 pimientas» de Carrefour y en pimienta rosa y mezclas de pimienta procedentes de Brasil.",
+ "837192adbb": {
+  "titular": "La Aemet activa un aviso especial por la borrasca Diane: viento, nieve y temporal marítimo este fin de semana",
+  "entradilla": "La borrasca Diane, situada sobre el Reino Unido, deja desde este sábado 19 de diciembre un temporal que la Aemet califica de «extraordinario» de viento, nieve y oleaje en buena parte de España.",
   "que_ha_pasado": [
-   "El pollo afectado se vende refrigerado en envases de 330 gramos, con lote L26345 o anterior. Carrefour lo ha retirado de sus tiendas.",
-   "Las especias son de las marcas Especies Teixidor, Gurmalia, Copima y Casa Plà: ocho referencias de botes y bolsas, según La Razón.",
-   "El origen es una pimienta de Brasil. Se distribuyó al principio en Andalucía, Aragón, Cataluña y País Vasco, sin descartar otras comunidades.",
-   "Las mismas semillas ya habían activado una alerta en patés vendidos en España, Andorra, Dinamarca, Alemania y Portugal.",
-   "La AESAN pide no consumir los productos afectados."
+   "La Aemet advierte de que será «muy peligroso» acercarse a la primera línea de costa por el oleaje, que podría dañar infraestructuras litorales.",
+   "Se esperan lluvias persistentes en Galicia y Grazalema, nevadas con cota de 1.000 metros en el norte y rachas muy fuertes en amplias zonas.",
+   "La Comunitat Valenciana también está en aviso por viento y lluvia."
   ],
-  "por_que_importa": "Quien tenga estos productos en casa no debe consumirlos y puede devolverlos en el punto de venta.",
-  "categoria": "salud",
+  "por_que_importa": "Afecta a desplazamientos y actividades al aire libre en la mayor parte del país en pleno inicio de las vacaciones de Navidad.",
+  "categoria": "medioambiente",
   "etiquetas": [
-   "aesan",
-   "alerta alimentaria",
-   "carrefour",
-   "abrus precatorius",
-   "seguridad alimentaria"
+   "aemet",
+   "borrasca diane",
+   "temporal",
+   "avisos meteorológicos"
   ],
-  "impacto": 5,
-  "impacto_motivo": "Alerta sanitaria con productos distribuidos en varias comunidades autónomas.",
+  "impacto": 6,
+  "impacto_motivo": "Fenómeno meteorológico adverso que afecta a varias comunidades y a la seguridad en la costa.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "oficial",
-    "descripcion": "Alerta de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) de 18-12-2026 sobre Abrus precatorius; se consulta en la web de la AESAN.",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: Consumo amplía la alerta sanitaria por semillas tóxicas.",
-    "url": "https://elpais.com/sociedad/2026-12-18/consumo-amplia-la-alerta-sanitaria-por-la-presencia-de-semillas-toxicas-en-un-pollo-envasado-en-pimienta-rosa-y-en-una-mezcla-de-brasil.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Confidencial: lotes afectados del pollo a las 5 pimientas.",
-    "url": "https://www.elconfidencial.com/espana/2026-12-18/carrefour-retira-pollo-semillas-toxicas-1tps_4487693/"
+    "descripcion": "Aviso especial de la Aemet por la borrasca Diane (consultable en aemet.es), recogido por La Vanguardia",
+    "url": "https://www.lavanguardia.com/natural/20261218/11711870/aemet-alerta-llegada-borrasca-diane-temporal-extraordinario-viento-nieve-mar-semana.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "pimienta rosa",
+  "busqueda_imagen": "temporal oleaje costa",
   "aviso": null
+ },
+ "053c63c23e": {
+  "titular": "Las hijas de Zapatero entregan al juez facturas por un millón de euros a dos empresas del caso Plus Ultra",
+  "entradilla": "Las hijas del expresidente José Luis Rodríguez Zapatero han entregado al juez de la Audiencia Nacional José Calama facturas por 1.081.740 euros emitidas por su empresa a dos sociedades investigadas en el caso Plus Ultra.",
+  "que_ha_pasado": [
+   "Las facturas las emitió su empresa, What the Fav, entre junio de 2020 y abril de 2026.",
+   "Las destinatarias fueron Análisis Relevante e Inteligencia Prospectiva, firmas que, según la investigación, habrían pagado comisiones por el rescate público de la aerolínea Plus Ultra.",
+   "El Mundo describe una de ellas como empresa fantasma, cifra los pagos en unos 15.000 euros mensuales y sitúa el último días antes de la imputación del expresidente.",
+   "La entrega de las facturas al juez no implica por sí sola ningún delito."
+  ],
+  "por_que_importa": "El rescate de Plus Ultra se hizo con dinero público; el caso pone bajo escrutinio el entorno de un expresidente del Gobierno.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "josé luis rodríguez zapatero",
+   "plus ultra",
+   "audiencia nacional",
+   "josé calama",
+   "corrupción"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Investigación judicial sobre un rescate con fondos públicos que alcanza a un expresidente del Gobierno.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Hay que respetar la presunción de inocencia: cobrar por servicios profesionales no es delito, y el juez debe determinar si hubo contraprestación real antes de extraer conclusiones políticas.",
+   "centro": "Las cifras son relevantes y merecen explicación, pero lo decisivo es si los pagos tuvieron relación con el rescate. Falta saber qué servicios se prestaron y qué concluye el juez.",
+   "derecha": "Un millón de euros cobrado de empresas vinculadas a un rescate público exige explicaciones inmediatas del expresidente; la coincidencia temporal con su imputación agrava las sospechas."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Ha cuestionado desde el principio el rescate de Plus Ultra y exigirá explicaciones a Zapatero y al PSOE."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Previsiblemente defenderá la presunción de inocencia y la legalidad del rescate, aprobado por la SEPI."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Lleva tiempo presentando el rescate de Plus Ultra como un caso de corrupción y ejerce acciones judiciales en causas similares."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Suele pedir que se investigue cualquier indicio de corrupción, respetando la presunción de inocencia."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No hay una posición conocida sobre esta pieza."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: facturas entregadas al juez José Calama",
+    "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: importe de 1.081.740 euros entre 2020 y 2026",
+    "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Caso Plus Ultra en la Audiencia Nacional",
+   "motivo": "Investigación sobre presuntas comisiones por el rescate público de Plus Ultra que afecta al entorno de un expresidente del Gobierno."
+  },
+  "busqueda_imagen": "Audiencia Nacional Madrid",
+  "aviso": "Solo El Mundo califica de «fantasma» a una de las empresas y relaciona las fechas con la imputación del expresidente."
+ },
+ "a27da70380": {
+  "titular": "El Real Madrid vuelve a Riazor este domingo, más de nueve años después de su última visita oficial",
+  "entradilla": "El Real Madrid juega en Riazor ante el Deportivo el domingo 21 de diciembre a las 21:00, en su último partido de 2026 y más de nueve años después de su última visita oficial.",
+  "que_ha_pasado": [
+   "En su última visita, con Zidane en el banquillo, el Madrid ganó 0-3 con goles de Bale, Casemiro y Kroos; ningún jugador de aquel partido sigue en la plantilla.",
+   "Mundo Deportivo recuerda que Riazor fue durante 18 años un campo sin victorias para el Madrid.",
+   "Roy Makaay, exdelantero del Deportivo, atribuye en AS esa racha en parte a un factor psicológico."
+  ],
+  "por_que_importa": "Es el último partido del año para el Madrid, en un estadio donde históricamente le ha costado ganar.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "real madrid",
+   "deportivo de la coruña",
+   "riazor",
+   "laliga"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Información deportiva sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: horario y antecedentes del partido",
+    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Estadio Riazor A Coruña",
+  "aviso": null
+ },
+ "516fba9833": {
+  "titular": "Gonzo se despide de «Salvados» este domingo y se incorpora en enero a «El Intermedio» en lugar de Wyoming",
+  "entradilla": "El periodista Gonzo presenta este domingo en laSexta su último «Salvados», dedicado a «Pasapalabra», tras siete años al frente del programa. En enero sustituirá a El Gran Wyoming en «El Intermedio».",
+  "que_ha_pasado": [
+   "Gonzo cierra una etapa de siete años al frente de «Salvados».",
+   "El último programa se adentra en «Pasapalabra», uno de los formatos de más audiencia de la televisión española.",
+   "Vuelve a «El Intermedio», donde ya trabajó casi una década, ahora como presentador en sustitución de El Gran Wyoming."
+  ],
+  "por_que_importa": "Supone un relevo al frente de dos programas veteranos de laSexta.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "gonzo",
+   "salvados",
+   "el intermedio",
+   "el gran wyoming",
+   "lasexta"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Cambio en la programación televisiva sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: última entrevista de Gonzo en Salvados",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264623/sera-ultima-entrevista-gonzo-salvados-sustituir-gran-wyoming-intermedio-dct.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "laSexta logotipo",
+  "aviso": null
+ },
+ "0dc7687a61": {
+  "titular": "Will Smith define a Jada Pinkett Smith como su «mejor compañera» y admite que su matrimonio no ha sido fácil",
+  "entradilla": "El actor Will Smith ha hablado en una entrevista de las dificultades de su matrimonio con Jada Pinkett Smith, con quien lleva casi 29 años.",
+  "que_ha_pasado": [
+   "Smith reconoce que la relación ha atravesado momentos difíciles.",
+   "Aun así, explica por qué sigue considerándola su mejor compañera.",
+   "La pareja lleva casi 29 años junta."
+  ],
+  "por_que_importa": "Noticia de entretenimiento sin efectos prácticos para el lector.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "will smith",
+   "jada pinkett smith",
+   "hollywood"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Información de famosos sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "¡Hola! (edición EE UU): entrevista a Will Smith",
+    "url": "https://www.hola.com/us/celebrities/20261218941980/will-smith-jada-pinkett-smith-greatest-partner-interview/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Hollywood Walk of Fame",
+  "aviso": "Información de una sola fuente."
  }
 }
