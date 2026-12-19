@@ -1,1001 +1,6 @@
 {
- "actualizado": "2026-12-19T06:53:28+00:00",
+ "actualizado": "2026-12-19T06:56:20+00:00",
  "noticias": [
-  {
-   "titular": "Trump veta la ley que obligaba a publicar más archivos de Epstein; la Cámara votará el jueves para anularlo",
-   "entradilla": "El presidente de EE. UU., Donald Trump, vetó el miércoles, minutos antes de que entrara en vigor de forma automática, una ley bipartidista que obligaba al Departamento de Justicia a publicar más documentos del caso Epstein.",
-   "que_ha_pasado": [
-    "La ley había sido aprobada por el Congreso con apoyo de demócratas y republicanos.",
-    "Según The Objective, Trump justifica el veto en que la norma es «inconstitucional».",
-    "El republicano Thomas Massie, principal impulsor de la ley, ha anunciado que la Cámara de Representantes votará este jueves para intentar anular el veto.",
-    "El veto también ha recibido críticas desde las filas republicanas, según 20minutos.",
-    "El Departamento de Justicia ya publicó 3,5 millones de páginas en enero, según Diario de Sevilla."
-   ],
-   "por_que_importa": "Enfrenta al presidente con una mayoría bipartidista del Congreso sobre la transparencia de una investigación por delitos sexuales contra menores. Anular un veto en EE. UU. exige dos tercios de cada cámara.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "donald trump",
-    "jeffrey epstein",
-    "congreso de ee. uu.",
-    "transparencia",
-    "thomas massie"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Decisión institucional de alcance internacional, sin efectos directos sobre los ciudadanos españoles.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "El veto refuerza la sospecha de que el presidente quiere ocultar información sobre su relación con Epstein. Las víctimas tienen derecho a conocer la investigación completa.",
-    "centro": "El Congreso aprobó la ley con apoyo de ambos partidos, lo que pesa en contra del veto. Falta conocer el argumento jurídico concreto de inconstitucionalidad y si la Cámara reúne los dos tercios necesarios.",
-    "derecha": "El veto es una facultad constitucional del presidente, y ya se publicaron millones de páginas en enero. Hay que evaluar el argumento sobre la separación de poderes, aunque parte del propio Partido Republicano no lo comparte."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: anuncio de votación en la Cámara para anular el veto",
-     "url": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "The Objective: el veto se justifica por inconstitucionalidad",
-     "url": "https://theobjective.com/internacional/2026-12-17/trump-archivos-epstein-inconstitucional/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Diario de Sevilla: 3,5 millones de páginas publicadas en enero",
-     "url": "https://www.diariodesevilla.es/mundo/trump-veta-ley-transparencia-archivos_0_2008758897.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "United States Capitol",
-   "aviso": null,
-   "id": "5c177de16b",
-   "fecha": "2026-12-17T06:55:28+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Trump veta in extremis la ley que le obligaba a desvelar más archivos de Epstein",
-     "url": "https://www.eldiario.es/internacional/trump-veta-ley-transparencia-archivos-caso-epstein-minutos-entrara-vigor_1_13742641.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump veta la ley de transparencia de archivos Epstein minutos antes de vencer el plazo",
-     "url": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Trump veta ley de transparencia en el caso Epstein",
-     "url": "https://www.abc.es/internacional/trump-enfrenta-republicanos-congreso-veta-nueva-ley-20261217071534-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump veta a última hora la ley que obliga a publicar archivos del caso Epstein",
-     "url": "https://www.20minutos.es/internacional/trump-veta-ultima-hora-ley-que-obliga-publicar-mas-archivos-caso-epstein-abre-un-pulso-con-congreso_7074561_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump veta la ley que obligaría al Departamento de Justicia a publicar más archivos del 'caso Epstein' en el último minuto",
-     "url": "https://www.elespanol.com/mundo/america/eeuu/20261217/trump-veta-ley-obligaria-departamento-justicia-publicar-archivos-caso-epstein-ultimo-minuto/1003744497889_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump veta la nueva ley de los archivos Epstein por ser «inconstitucional»",
-     "url": "https://theobjective.com/internacional/2026-12-17/trump-archivos-epstein-inconstitucional/"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump veta la ley de transparencia de archivos Epstein",
-     "url": "https://www.diariodesevilla.es/mundo/trump-veta-ley-transparencia-archivos_0_2008758897.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-     "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump veta sobre la bocina la ley Epstein que obligaba a publicar los archivos censurados",
-     "url": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump se enfrenta a los republicanos y veta una nueva ley de transparencia sobre Epstein",
-     "url": "https://www.elcorreo.com/internacional/trump-enfrenta-republicanos-veta-nueva-ley-transparencia-20261217074901-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump veta la nueva ley para desclasificar más archivos de Epstein a falta de minutos para que entre en vigor",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/17/trump-veta-nueva-ley-para-desclasificar-mas-archivos-epstein-falta-minutos-para-que-entre-vigor-2077905.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Trump veta la nueva ley de los archivos de Epstein minutos antes de que entrara en vigor",
-     "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-17/trump-veta-la-nueva-ley-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor-7506709/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Congreso de EEUU anula el veto de Trump contra nuevas desclasificaciones del caso Epstein",
-     "url": "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La ley de los archivos de Epstein entra en vigor tras tumbar las Cámaras el veto de Trump",
-     "url": "https://www.larazon.es/internacional/camara-representantes-revoca-veto-trump-archivos-epstein-mayoria-historica_202612176b24244fe379b114e4df844f.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 5,
-    "derecha": 7
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Martin Falbisoner",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Reabre el AVE entre Madrid y Andalucía 50 días después del accidente de Urda, con el 60 % de los trenes",
-   "entradilla": "El primer AVE salió de Sevilla-Santa Justa hacia Madrid-Atocha a las 6:05 de este jueves, tras 50 días de corte de la línea por el choque de trenes de Urda (Toledo) del 28 de octubre, en el que murieron 69 personas.",
-   "que_ha_pasado": [
-    "La línea de alta velocidad Madrid-Sevilla estaba cerrada desde el 28 de octubre.",
-    "El servicio arranca con el 60 % de los trenes que circulaban antes del accidente, según anunció Adif el martes.",
-    "Renfe ha programado unas 117 circulaciones semanales en ambos sentidos, según El Mundo.",
-    "Renfe e Iryo reanudan sus trayectos comerciales; las frecuencias se recuperarán de forma gradual."
-   ],
-   "por_que_importa": "El corredor une Madrid con Córdoba, Sevilla, Málaga y Granada y es uno de los más usados del país; durante mes y medio los viajeros han tenido que usar alternativas más lentas.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "adif",
-    "renfe",
-    "alta velocidad",
-    "accidente de urda",
-    "andalucía"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a un colectivo amplio de viajeros y a la conexión de Andalucía con Madrid.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La reapertura es una buena noticia, pero lo prioritario es aclarar las causas del accidente y si hubo fallos de inversión o mantenimiento, para que no se repita.",
-    "centro": "Recuperar el servicio en 50 días tras un accidente con 69 muertos es relevante. Falta saber cuándo se alcanzará el 100 % de frecuencias y qué concluye la investigación técnica.",
-    "derecha": "La línea ha estado cerrada mes y medio y vuelve a medio gas. Las responsabilidades por el accidente y por la gestión de la red deben depurarse."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Valoraría la reapertura, pero exigiría explicaciones sobre el accidente y la gestión de Adif bajo el Gobierno saliente."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defendería la recuperación del servicio como resultado del trabajo técnico de Adif y Renfe."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Criticaría el tiempo de cierre y pediría responsabilidades por el estado de la infraestructura."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Apoyaría la reapertura y reclamaría más inversión pública en mantenimiento ferroviario."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición específica sobre la reapertura."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "BOE: contrato de Adif de mantenimiento de energía de tracción de la LAV Sur (Madrid-Sevilla y otros tramos), expediente 2.24/21506.0064",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41340"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: 60 % de los trenes y 117 circulaciones semanales",
-     "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: 50 días de cierre y 69 fallecidos",
-     "url": "https://www.abc.es/sevilla/ciudad/sevilla-recupera-ave-madrid-tras-accidente-urda-20261217070105-nts.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "hito",
-    "titulo": "Accidente ferroviario de Urda (Toledo) e investigación de sus causas",
-    "motivo": "69 fallecidos y 50 días de corte de la línea; conviene seguir la investigación técnica y las posibles responsabilidades."
-   },
-   "busqueda_imagen": "Estación Sevilla Santa Justa",
-   "aviso": null,
-   "id": "7b42825e31",
-   "fecha": "2026-12-17T06:55:28+00:00",
-   "fuentes": [
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
-     "url": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sale el primer tren AVE desde Madrid a Andalucía tras el accidente de Urda (Toledo)",
-     "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Adif recupera la alta velocidad entre Madrid y Sevilla tras el accidente de Urda: «Da impresión montarse en el primer tren»",
-     "url": "https://www.abc.es/sevilla/ciudad/sevilla-recupera-ave-madrid-tras-accidente-urda-20261217070105-nts.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sale el primer tren AVE desde Andalucía a Madrid casi dos meses después del accidente de Urda",
-     "url": "https://www.20minutos.es/nacional/sale-primer-tren-ave-desde-andalucia-madrid-casi-dos-meses-despues-accidente-urda_7074566_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El AVE entre Madrid y Andalucía reabre tras mes y medio de cierre por el accidente de Urda",
-     "url": "https://theobjective.com/economia/transporte/2026-12-17/ave-madrid-andalucia-urda/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sale el primer AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
-     "url": "https://www.larazon.es/andalucia/sale-primer-ave-andalucia-madrid-accidente-urda-toledo_202612176b237a15a7447d0a78c47050.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sale el primer AVE entre Andalucía y Madrid tras el accidente de Urda",
-     "url": "https://www.libertaddigital.com/espana/2026-12-17/sale-el-primer-ave-entre-andalucia-y-madrid-tras-el-accidente-de-urda-7506684/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Una avería obliga a detener el primer AVE cerca de Adamuz en el regreso de la alta velocidad",
-     "url": "https://www.mundodeportivo.com/actualidad/20261217/1004264155/averia-tecnica-obliga-detener-primer-ave-cerca-adamuz-regreso-alta-velocidad-madrid-andalucia-dos-meses-tragedia-urda-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Junta y Gobierno se reúnen hoy para analizar la reapertura de la línea Andalucía-Madrid",
-     "url": "https://www.diariodesevilla.es/andalucia/junta-gobierno-reunen-hoy-analizar_0_2008760970.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 4,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Abre al tráfico el túnel de 571 metros bajo la Castellana, primera fase de una obra de 110 millones",
-   "entradilla": "El túnel de Parque Castellana, en el norte de Madrid, abre al tráfico desde las 6:00 de este jueves. Soterra la Castellana a la altura de las Cinco Torres.",
-   "que_ha_pasado": [
-    "El túnel tiene 571 metros soterrados; El Debate cifra la obra en 1.994 pilotes y 208.000 m³ de tierra.",
-    "Es la primera fase de una reforma de 110 millones de euros, según El País.",
-    "ABC calcula que pasarán por él 90.000 coches al día; La Razón habla de capacidad para 100.000.",
-    "En superficie se abrirá el Parque Castellana en primavera de 2027; ese año empezarán también las obras de la Colonia San Cristóbal.",
-    "El soterramiento de la A-5 será el siguiente, previsto en una semana según La Razón."
-   ],
-   "por_que_importa": "Cambia la circulación en uno de los ejes más transitados de Madrid y prepara el desarrollo de Madrid Nuevo Norte y una nueva conexión peatonal con el hospital de La Paz.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "madrid",
-    "castellana",
-    "josé luis martínez-almeida",
-    "madrid nuevo norte",
-    "urbanismo"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a la movilidad de una parte de la ciudad de Madrid.",
-   "ambito": "local",
-   "visiones": {
-    "izquierda": "Ganar espacio verde y peatonal es positivo, pero soterrar tráfico no reduce el número de coches; la prioridad debería ser el transporte público.",
-    "centro": "La obra se ha entregado y libera superficie para un parque. Queda por ver el efecto real sobre los atascos y si el coste final se ajusta a lo presupuestado.",
-    "derecha": "Es una infraestructura que Madrid llevaba dos décadas sin acometer, cumple un compromiso del alcalde y mejora tráfico y espacio urbano a la vez."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: presupuesto de 110 millones y obras asociadas",
-     "url": "https://elpais.com/espana/madrid/2026-12-16/el-nuevo-tunel-al-norte-de-la-castellana-abre-al-trafico-este-jueves.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Debate: datos técnicos del túnel",
-     "url": "https://www.eldebate.com/espana/madrid/20261217/571-metros-1994-pilotes-208000-m3-tierra-asi-nuevo-tunel-castellana-abre-hoy-trafico_492286.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Paseo de la Castellana Cuatro Torres",
-   "aviso": "Las cifras de tráfico previsto varían entre medios (90.000 y 100.000 vehículos al día).",
-   "id": "1fcb014e89",
-   "fecha": "2026-12-17T06:55:29+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El nuevo túnel al norte de la Castellana abre al tráfico este jueves",
-     "url": "https://elpais.com/espana/madrid/2026-12-16/el-nuevo-tunel-al-norte-de-la-castellana-abre-al-trafico-este-jueves.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El túnel de la Castellana abre este jueves para meter bajo tierra 90.000 coches al día",
-     "url": "https://www.abc.es/espana/madrid/tunel-castellana-norte-abre-jueves-tras-meses-20261216182038-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El túnel de Castellana permite transformar la antesala de Nuevo Norte con un gran parque y la reforma de San Cristóbal",
-     "url": "https://www.20minutos.es/madrid/tunel-castellana-permite-transformar-antesala-nuevo-norte-con-un-gran-parque-reforma-colonia-san-cristobal_7074414_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El nuevo túnel de la Castellana abre mañana jueves: listo para recibir 100.000 vehículos al día",
-     "url": "https://www.larazon.es/madrid/nuevo-tunel-castellana-abre-manana-miercoles-listo-recibir-100000-vehiculos-dia_202612166b22923e144bf17854db82b0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "571 metros, 1.994 pilotes y 208.000 m3 de tierra: así es el nuevo túnel de Castellana que abre hoy al tráfico",
-     "url": "https://www.eldebate.com/espana/madrid/20261217/571-metros-1994-pilotes-208000-m3-tierra-asi-nuevo-tunel-castellana-abre-hoy-trafico_492286.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Almeida abre el gran túnel de Castellana tras dos décadas sin grandes soterramientos",
-     "url": "https://www.libertaddigital.com/madrid/2026-12-16/almeida-abre-el-gran-tunel-de-castellana-tras-dos-decadas-sin-grandes-soterramientos-7506372/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El escritor David Uclés denuncia amenazas de muerte y suma cinco denuncias en un año",
-   "entradilla": "El autor de «La península de las casas vacías» ha presentado cinco denuncias ante la Policía Nacional en un año por amenazas de muerte y mensajes de odio, que vincula a su novela sobre la Guerra Civil.",
-   "que_ha_pasado": [
-    "Uclés ha hecho pública una nueva amenaza de muerte a través de Instagram, según El País.",
-    "Ha presentado cinco denuncias en un año ante la Policía Nacional.",
-    "Según El País, la policía le ha advertido de un posible riesgo en Úbeda (Jaén), su localidad natal, donde se han registrado actos de lgtbifobia.",
-    "El escritor, abiertamente homosexual, atribuye el odio a su novela, que narra la Guerra Civil en clave de realismo mágico, y afirma que seguirá defendiendo sus valores."
-   ],
-   "por_que_importa": "Las amenazas a creadores por el contenido de sus obras afectan a la libertad de expresión; las denuncias están en manos de la policía.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "david uclés",
-    "amenazas",
-    "libertad de expresión",
-    "úbeda",
-    "delitos de odio"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Caso individual con relevancia pública por afectar a la libertad de creación.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Las amenazas reflejan un auge de la intolerancia contra quienes revisan la memoria de la Guerra Civil y contra el colectivo LGTBI; deben investigarse como delitos de odio.",
-    "centro": "Las amenazas de muerte son inaceptables sea cual sea la ideología de la víctima o del autor. Lo relevante es que la policía identifique a los responsables.",
-    "derecha": "Amenazar a un escritor es un delito que debe perseguirse; el debate sobre la memoria histórica debe hacerse con argumentos, nunca con intimidación."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: amenazas y aviso policial",
-     "url": "https://elpais.com/cultura/2026-12-16/david-ucles-denuncia-en-instagram-que-ha-recibido-una-nueva-amenaza-de-muerte.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Diario de Sevilla: cinco denuncias ante la Policía Nacional",
-     "url": "https://www.diariodesevilla.es/sociedad/david-ucles-denuncia-odio-recibido_0_2008757317.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Úbeda plaza Vázquez de Molina",
-   "aviso": "Los hechos proceden del relato del propio escritor; las denuncias están en investigación.",
-   "id": "272bde2d74",
-   "fecha": "2026-12-17T06:55:29+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El escritor David Uclés denuncia amenazas de muerte: “Seguiré defendiendo los valores antifascistas”",
-     "url": "https://elpais.com/cultura/2026-12-16/david-ucles-denuncia-en-instagram-que-ha-recibido-una-nueva-amenaza-de-muerte.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El escritor David Uclés presenta cinco denuncias en un año por amenazas de muerte",
-     "url": "https://www.elcorreo.com/gente-estilo/escritor-david-ucles-presenta-cinco-denuncias-ano-20261216202035-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "David Uclés denuncia amenazas de muerte: \"Aunque a mí me pasara algo, todo está aquí\"",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/16/david-ucles-denuncia-amenazas-muerte-aunque-mi-me-pasara-algo-todo-esta-aqui-2077856.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El escritor David Uclés denuncia amenazas de muerte \"fascistas\"",
-     "url": "https://www.20minutos.es/gente/escritor-david-ucles-denuncia-amenazas-muerte-fascistas_7074362_0.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "David Uclés denuncia el odio recibido en Úbeda por \"defender los valores democráticos\": \"No tengo miedo\"",
-     "url": "https://www.diariodesevilla.es/sociedad/david-ucles-denuncia-odio-recibido_0_2008757317.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/%C3%9Abeda_Spain_Church-of-El-Salvador-01.jpg/1280px-%C3%9Abeda_Spain_Church-of-El-Salvador-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "CEphoto, Uwe Aranas",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:%C3%9Abeda_Spain_Church-of-El-Salvador-01.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El PSG gana la Copa Intercontinental al Mamelodi Sundowns (2-0) con un gol de Ferran Torres",
-   "entradilla": "El PSG de Luis Enrique venció 2-0 al Mamelodi Sundowns sudafricano el miércoles en Al Rayyan (Catar) y revalidó la Copa Intercontinental que ganó en 2025.",
-   "que_ha_pasado": [
-    "Ferran Torres abrió el marcador y Quentin Ndjantou marcó el segundo gol.",
-    "Es la segunda Copa Intercontinental consecutiva del club parisino.",
-    "Ferran Torres fue también autor del gol que dio a España el Mundial en 2026, según Mundo Deportivo."
-   ],
-   "por_que_importa": "Cierra el año del PSG con otro título internacional bajo la dirección de un entrenador español.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "psg",
-    "luis enrique",
-    "ferran torres",
-    "copa intercontinental",
-    "fútbol"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos para la población.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: crónica de la final",
-     "url": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263899/psg.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Parc des Princes",
-   "aviso": null,
-   "id": "a834c5ecbc",
-   "fecha": "2026-12-17T06:55:29+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El PSG derrota al Mamelodi Sundowns y consigue su segunda Copa Intercontinental",
-     "url": "https://elpais.com/deportes/futbol/2026-12-16/el-psg-derrota-al-mamelodi-sundowns-y-consigue-su-segunda-copa-intercontinental.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Torres vuelve a ser decisivo: el PSG vence al Mamelodi Sundowns y se corona en la Copa Intercontinental",
-     "url": "https://www.20minutos.es/deportes/futbol/ferran-decisivo-como-mundial-psg-vence-mamelodi-sundowns-sudafricano-se-corona-copa-intercontinental_7074475_0.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "2-0: El PSG completa otro año espectacular con la Copa Intercontinental",
-     "url": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263899/psg.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Ferran Torres le da al PSG de Luis Enrique su segunda Copa Intercontinental",
-     "url": "https://www.diariodesevilla.es/deportes/ferran-torres-le-da-psg_0_2008756697.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El PSG extiende su imperio y gana su segunda Copa Intercontinental consecutiva (2-0)",
-     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/el-psg-extiende-su-imperio-y-gana-su-segunda-copa-intercontinental-consecutiva-2-0-7506580/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Atlético gana 0-5 al Arosa en la Copa del Rey con cuatro goles de Arnau Ortiz",
-   "entradilla": "El Atlético de Madrid goleó 0-5 al Arosa gallego el miércoles en la Copa del Rey y pasa de ronda.",
-   "que_ha_pasado": [
-    "Cuti Romero abrió el marcador.",
-    "Arnau Ortiz, de 25 años, marcó los otros cuatro goles; la temporada pasada jugaba en el filial."
-   ],
-   "por_que_importa": "El Atlético evita la sorpresa en una eliminatoria a partido único ante un rival modesto.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "atlético de madrid",
-    "copa del rey",
-    "arnau ortiz",
-    "arosa",
-    "fútbol"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: crónica del partido",
-     "url": "https://www.larazon.es/deportes/futbol/cuatro-goles-arnau-ortiz-dan-victoria-atletico-frente-arosa-05-copa_202612166b2310d0182d56027db30f64.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio Metropolitano Madrid",
-   "aviso": null,
-   "id": "bdb84cafc9",
-   "fecha": "2026-12-17T06:55:30+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Arnau Ortiz destroza al Arosa con cuatro goles y alivia la tensión en el Atlético",
-     "url": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Cuatro goles de Arnau Ortiz dan la victoria al Atlético frente al Arosa (0-5) en Copa",
-     "url": "https://www.larazon.es/deportes/futbol/cuatro-goles-arnau-ortiz-dan-victoria-atletico-frente-arosa-05-copa_202612166b2310d0182d56027db30f64.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "0-5: El 'Cuti' y un estratosférico Arnau Ortiz, invitan al Atlético a otra ronda de Copa",
-     "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261216/1004263980/cuti-estratosferico-arnau-ortiz-invitan-atletico-ronda-copa.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Arnau le enseña a los delanteros del Atlético cómo marcar goles (0-5)",
-     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Simeone, sobre Arnau Ortiz, autor de cuatro goles contra el Arosa: \"Ojalá que en Champions pueda tener la misma valoración\"",
-     "url": "https://www.20minutos.es/deportes/futbol/simeone-sobre-arnau-ortiz-autor-cuatro-goles-contra-arosa-ojala-que-champions-pueda-tener-misma-valoracion_7074574_0.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Arosa-Atlético: el póquer de Arnau en imágenes",
-     "url": "https://as.com/futbol/fotorrelato/arosa-atletico-el-poquer-de-arnau-en-imagenes-f202612-f/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Sánchez se despide de la UE en su último Consejo Europeo tras ocho años; Feijóo debutará el 21 de enero",
-   "entradilla": "El presidente del Gobierno en funciones, Pedro Sánchez, participó el miércoles en su último Consejo Europeo. La cumbre duró apenas una hora después de que España forzara el aplazamiento de la negociación del próximo presupuesto de la UE.",
-   "que_ha_pasado": [
-    "Los líderes despidieron a Sánchez con un vídeo sobre sus ocho años en las cumbres y una foto firmada por el presidente del Consejo, António Costa.",
-    "La cumbre, prevista como una negociación de varios días sobre el presupuesto de la UE, quedó reducida a una hora al forzar España su aplazamiento, según Europa Press.",
-    "Alberto Núñez Feijóo se estrenará en una cumbre presupuestaria que empezará el 21 de enero, según El Español.",
-    "El Español describe la etapa final de Sánchez en Bruselas como marcada por reproches y aislamiento; otros medios destacan las muestras de cariño."
-   ],
-   "por_que_importa": "El aplazamiento deja la negociación del presupuesto europeo, del que dependen fondos para España, en manos del próximo Gobierno.",
-   "categoria": "politica",
-   "etiquetas": [
-    "pedro sánchez",
-    "consejo europeo",
-    "unión europea",
-    "presupuesto de la ue",
-    "alberto núñez feijóo"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Relevo en la representación de España en la UE y aplazamiento de una negociación presupuestaria clave.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Sánchez deja una imagen de España influyente en Europa, reconocida por sus colegas; aplazar el presupuesto evita que un Gobierno en funciones cierre un acuerdo que no gestionará.",
-    "centro": "Aplazar la negociación a enero es razonable con un relevo en marcha. Lo importante es que el nuevo Gobierno llegue preparado para defender los fondos de España.",
-    "derecha": "El final de Sánchez en Bruselas estuvo marcado por el aislamiento; el nuevo Gobierno tendrá que recomponer alianzas y negociar el presupuesto desde el primer día."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Vería lógico el aplazamiento para que el nuevo Gobierno negocie, y criticaría la situación en que Sánchez deja la posición española."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Destacaría el reconocimiento europeo a Sánchez y su papel en la UE durante ocho años."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Criticaría la gestión europea de Sánchez y reclamaría una posición más soberanista en la negociación presupuestaria."
-    },
-    {
-     "partido": "sumar",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición específica sobre la despedida ni el aplazamiento."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición específica."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: aplazamiento del presupuesto y duración de la cumbre",
-     "url": "https://www.europapress.es/nacional/noticia-sanchez-despide-lideres-ue-ultima-cumbre-bruselas-20261217000921.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español: fecha de la cumbre presupuestaria del 21 de enero",
-     "url": "https://www.elespanol.com/mundo/europa/20261216/sanchez-despide-colegas-europeos-etapa-final-marcada-aislamiento-bruselas/1003744497774_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Europa building Brussels",
-   "aviso": "Los medios difieren en la valoración de la etapa final de Sánchez en Bruselas.",
-   "id": "2a715fe444",
-   "fecha": "2026-12-17T06:55:30+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Sánchez se despide de los líderes de la UE en su última cumbre en Bruselas",
-     "url": "https://www.europapress.es/nacional/noticia-sanchez-despide-lideres-ue-ultima-cumbre-bruselas-20261217000921.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Consejo Europeo despide a Pedro Sánchez con un vídeo y una fotografía dedicada",
-     "url": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Pedro Sánchez se despide con gestos de cariño de los líderes de la UE en su última cumbre en Bruselas",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/17/pedro-sanchez-se-despide-con-gestos-carino-los-lideres-ue-su-ultima-cumbre-bruselas-2077886.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los líderes europeos despiden a Sánchez con un vídeo que repasa sus ocho años de mandato y una foto suya firmada por Costa",
-     "url": "https://www.20minutos.es/internacional/los-lideres-europeos-despiden-sanchez-con-un-video-que-repasa-sus-ocho-anos-mandato-una-foto-suya-firmada-por-costa_7074551_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez se despide de sus colegas europeos tras una etapa final marcada por reproches y su aislamiento en Bruselas",
-     "url": "https://www.elespanol.com/mundo/europa/20261216/sanchez-despide-colegas-europeos-etapa-final-marcada-aislamiento-bruselas/1003744497774_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 4,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Una administración de Santillana vende por error 203 décimos que una ONG había comprado para participaciones",
-   "entradilla": "Una administración de lotería de Santillana (Cantabria) vendió por error 203 décimos del 78.233 de la Lotería de Navidad que la asociación Andares había adquirido para sus papeletas. El caso ha llegado a los tribunales.",
-   "que_ha_pasado": [
-    "Andares recaudó 9.000 euros con participaciones correspondientes a 450 décimos del 78.233.",
-    "La administración vendió 203 de esos décimos, que se han repartido por toda España, por lo que casi la mitad de las participaciones se han quedado sin respaldo.",
-    "El caso está en los tribunales a pocos días del sorteo, según Heraldo de Aragón."
-   ],
-   "por_que_importa": "Si el número resultara premiado, parte de quienes compraron participaciones de la ONG no tendrían décimos que las respalden.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "lotería de navidad",
-    "santillana",
-    "cantabria",
-    "andares",
-    "ong"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Afecta a los compradores de participaciones de una asociación.",
-   "ambito": "autonomico",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: detalle de los décimos y la recaudación",
-     "url": "https://www.lavanguardia.com/vida/20261216/11709668/administracion-santillana-vende-error-203-decimos-78-233-loteria-navidad-adquiridos-andares-papeletas.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: el caso llega a los tribunales",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/pueblo-vendido-error-203-decimos-loteria-navidad-papeletas-espana-2077759.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Lotería de Navidad décimo",
-   "aviso": null,
-   "id": "1ce56c9ff7",
-   "fecha": "2026-12-17T06:55:30+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La administración de Santillana vende “por error” 203 décimos del 78.233 de la Lotería de Navidad, adquiridos por Andares para papeletas",
-     "url": "https://www.lavanguardia.com/vida/20261216/11709668/administracion-santillana-vende-error-203-decimos-78-233-loteria-navidad-adquiridos-andares-papeletas.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lío en un pueblo donde se han vendido \"por error\" 203 décimos de la Lotería de Navidad",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/pueblo-vendido-error-203-decimos-loteria-navidad-papeletas-espana-2077759.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El día en el que ocurrió la gran estafa de la Lotería de Navidad: miles de décimos vendidos y un premio imposible de cobrar",
-     "url": "https://www.larazon.es/loteria/loteria-de-navidad/dia-que-ocurrio-gran-estafa-loteria-navidad-miles-decimos-vendidos-premio-imposible-cobrar_202612176b2115edd217125ea39e012a.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Hasta qué día y hora se puede comprar la Lotería de Navidad este año",
-     "url": "https://www.lasprovincias.es/sorteos/loteria-navidad/dia-hora-puede-comprar-loteria-navidad-ano-20261216020404-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Barça pierde 78-72 en Vitoria ante el Baskonia y encadena seis derrotas en la Euroliga",
-   "entradilla": "El Barça de baloncesto perdió 78-72 en la pista del Baskonia y suma su sexta derrota consecutiva en la Euroliga.",
-   "que_ha_pasado": [
-    "El Baskonia encadena cuatro victorias seguidas.",
-    "El Barça queda fuera de los puestos de play-in, según La Razón.",
-    "La prensa deportiva cuestiona al entrenador Sekulic, que lleva más de 30 partidos en el cargo."
-   ],
-   "por_que_importa": "La racha compromete la clasificación del Barça para la fase final de la Euroliga.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "fc barcelona",
-    "baskonia",
-    "euroliga",
-    "baloncesto",
-    "sekulic"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: resultado y racha",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264019/sexta-derrota-europea-seguida-sekulic-perdido.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Fernando Buesa Arena",
-   "aviso": null,
-   "id": "033903d66e",
-   "fecha": "2026-12-17T06:55:30+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Barça ya es un auténtico drama tras encajar su sexta derrota seguida en la Euroliga",
-     "url": "https://www.lavanguardia.com/deportes/baloncesto/20261216/11710439/baskonia-barca-euroliga-resumen.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Barça sufre en Vitoria su sexta derrota consecutiva en la Euroliga",
-     "url": "https://www.larazon.es/deportes/barca-sufre-vitoria-sexta-derrota-consecutiva-euroliga_202612166b23046ee379b114e4dee007.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Sexta derrota europea seguida con un Sekulic muy perdido",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264019/sexta-derrota-europea-seguida-sekulic-perdido.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Detenido el exciclista Óscar Freire por la presunta agresión a su exmujer y a un hombre en Cantabria",
    "entradilla": "La Guardia Civil detuvo la noche del miércoles en Santillana del Mar (Cantabria) al exciclista Óscar Freire, triple campeón del mundo, por la presunta agresión a su exmujer y a un hombre que estaba con ella.",
@@ -9341,6 +8346,963 @@
     "izquierda": 1,
     "centro": 1,
     "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un tribunal federal de EE UU condena a Luigi Mangione a 35 años de cárcel por matar al CEO de UnitedHealthcare",
+   "entradilla": "Un tribunal federal de Manhattan condenó este viernes 18 de diciembre a Luigi Mangione, de 28 años, a 425 meses de prisión (unos 35 años) por el asesinato de Brian Thompson, consejero delegado de la aseguradora UnitedHealthcare, en diciembre de 2024.",
+   "que_ha_pasado": [
+    "Mangione se había declarado culpable de matar a tiros a Thompson, de 50 años, frente al hotel Hilton Midtown de Manhattan el 4 de diciembre de 2024.",
+    "La Fiscalía pedía cadena perpetua y la defensa, 25 años, según La Razón; la familia de la víctima reclamaba la pena máxima.",
+    "En la audiencia, Mangione pidió perdón y dijo que la idea de que él fuera un héroe y Thompson un villano «es totalmente errónea».",
+    "Queda pendiente el juicio estatal en Nueva York por asesinato, previsto para el 9 de febrero, en el que se arriesga a cadena perpetua; el juez rechazó el argumento de la doble incriminación."
+   ],
+   "por_que_importa": "El caso abrió en EE UU un debate sobre el sistema de seguros médicos privados y sobre la simpatía que el autor despertó en redes sociales; la condena federal no cierra el proceso.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "luigi mangione",
+    "unitedhealthcare",
+    "estados unidos",
+    "sanidad privada",
+    "justicia federal"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Caso judicial extranjero de gran eco mediático, sin efectos directos en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "El crimen es injustificable, pero el caso refleja el malestar real de millones de estadounidenses con aseguradoras que deniegan tratamientos; el debate sobre la sanidad privada no debería cerrarse con la sentencia.",
+    "centro": "La justicia ha actuado con garantías: hubo confesión, defensa y una pena intermedia entre lo que pedían las partes. Conviene separar el debate legítimo sobre los seguros médicos de cualquier justificación de la violencia.",
+    "derecha": "Un asesinato premeditado merece la máxima firmeza, y preocupa que parte de la opinión pública haya convertido al autor en un símbolo. La pena debe servir de mensaje de que la violencia política no tiene excusa."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: condena federal a 35 años y cuatro meses",
+     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: 425 meses de prisión y juicio estatal previsto el 9 de febrero",
+     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Manhattan federal courthouse",
+   "aviso": null,
+   "id": "ba376108d3",
+   "fecha": "2026-12-19T06:56:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
+     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+     "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
+     "url": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
+     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Condenan a 35 años de cárcel al asesino del CEO de la mayor aseguradora médica de EE UU",
+     "url": "https://www.elcorreo.com/internacional/eeuu/condenan-anos-carcel-asesino-ceo-mayor-aseguradora-20261218232033-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por matar al CEO de la mayor aseguradora médica de EE. UU.",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/18/luigi-mangione-condenado-35-anos-prision-por-matar-ejecutivo-unitedhealthcare-idea-que-yo-pudiera-ser-un-heroe-es-erronea-2078479.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato del CEO de UnitedHealthCare",
+     "url": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Condenado Luigi Mangione a 35 años de cárcel por el asesinato de Brian Thompson, CEO de UnitedHealthcare",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare Brian Thompson",
+     "url": "https://www.larazon.es/internacional/luigi-mangione-regresa-corte-escuchar-sentencia-causa-federal_202612186b259213a7447d0a78c5b340.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
+     "url": "https://www.eldebate.com/sociedad/20261219/luigi-mangione-condenado-35-anos-prision-asesinato-ceo-unitedhealthcare_493467.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 4,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg/1280px-Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ken Lund from Reno, Nevada, USA",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El sorteo de Navidad se celebra el 22 de diciembre con el Gordo sin cambios desde 2011",
+   "entradilla": "El Sorteo Extraordinario de la Lotería de Navidad se celebra el martes 22 de diciembre. El País recuerda que el mayor premio se mantiene igual desde 2011, mientras la vivienda se ha encarecido un 80 % en la última década.",
+   "que_ha_pasado": [
+    "El sorteo será el 22 de diciembre, con la retransmisión habitual de los niños de San Ildefonso.",
+    "Según El País, el importe del Gordo no ha cambiado desde 2011 y los participantes sueñan más con comprar una casa que con dejar de trabajar.",
+    "Maldita.es recuerda que jugar cada año el mismo número no cambia la probabilidad de que toque el premio.",
+    "Una ganadora del Gordo del año pasado en Villamanín (León) cuenta que tardó tres meses en cobrarlo; su participación de este año tuvo que anularse por un error de imprenta."
+   ],
+   "por_que_importa": "Es el sorteo con más participación del país; la pérdida de poder adquisitivo del premio frente a la vivienda muestra cuánto ha subido su precio.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "lotería de navidad",
+    "vivienda",
+    "sorteo extraordinario",
+    "loterías y apuestas del estado"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Participa una gran parte de la población, pero el efecto práctico se limita a los premiados.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: el Gordo sin cambios desde 2011 y la vivienda un 80 % más cara",
+     "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html"
+    },
+    {
+     "tipo": "experto",
+     "descripcion": "Maldita.es: repetir número no altera la probabilidad",
+     "url": "https://maldita.es/malditateexplica/20261218/loteria-ni%C3%B1o-probabilidad-jugar-mismo-numero-a%C3%B1o/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Lotería de Navidad bombo",
+   "aviso": null,
+   "id": "8bca4da8b0",
+   "fecha": "2026-12-19T06:56:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
+     "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html"
+    },
+    {
+     "fuente": "maldita",
+     "nombre": "Maldita.es",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Jugar todos los años el mismo número en la lotería de Navidad o la del Niño no afecta a la probabilidad de que te toque el gordo",
+     "url": "https://maldita.es/malditateexplica/20261218/loteria-ni%C3%B1o-probabilidad-jugar-mismo-numero-a%C3%B1o/"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cuánto toca con el tercer premio de la Lotería de Navidad",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/19/cuanto-toca-tercer-premio-loteria-navidad-2026-2078318.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Inma, ganadora de la Lotería de Navidad: \"Tardé tres meses en cobrar el Gordo y al final solo cambié el baño\"",
+     "url": "https://www.20minutos.es/nacional/inma-ganadora-loteria-navidad-villamanin-tarde-tres-meses-cobrar-gordo-final-solo-he-cambiado-bano_7075429_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "¿Cuándo es la Lotería de Navidad 2026: a qué hora y dónde ver en TV el Sorteo Extraordinario?",
+     "url": "https://theobjective.com/loterias/loteria-navidad/2026-12-19/cuando-es-la-loteria-de-navidad-2026-a-que-hora-y-donde-ver-en-tv-el-sorteo-extraordinario/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Qué ventajas ofrecen los bancos a los afortunados que ganan un premio de la Lotería de Navidad",
+     "url": "https://www.larazon.es/loteria/loteria-de-navidad/que-ventajas-ofrecen-bancos-afortunados-ganan-premio-loteria-navidad-p7m_202612196b261c41a7447d0a78c5e775.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Prisión provisional sin fianza para Óscar Freire por la presunta agresión a su mujer y a otro hombre",
+   "entradilla": "El juzgado de Violencia sobre la Mujer de Torrelavega (Cantabria) acordó este viernes 18 de diciembre la prisión comunicada y sin fianza para Óscar Freire, detenido el jueves de madrugada.",
+   "que_ha_pasado": [
+    "Freire está acusado de agredir a su mujer, de la que se está divorciando, y a un hombre que estaba con ella y que sería su pareja actual.",
+    "El juez investiga presuntos delitos de lesiones, amenazas, contra la intimidad y allanamiento de morada, y justifica la prisión en la protección de la víctima.",
+    "Según Libertad Digital, Freire sostuvo ante el juez que las víctimas se autoinfligieron las lesiones.",
+    "El Gobierno de Cantabria y el Ayuntamiento de Torrelavega han dado pasos para retirarle honores y reconocimientos.",
+    "Rige la presunción de inocencia hasta que haya sentencia."
+   ],
+   "por_que_importa": "Afecta a una figura deportiva muy conocida y a la aplicación de la ley de violencia de género, que prioriza la protección cautelar de la víctima.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "óscar freire",
+    "violencia de género",
+    "torrelavega",
+    "cantabria",
+    "ciclismo"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Caso individual con eco mediático; afecta directamente a pocas personas.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: auto de prisión del Tribunal de Instancia de Torrelavega",
+     "url": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: delitos investigados y motivo de la prisión",
+     "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Torrelavega Cantabria",
+   "aviso": "La versión del acusado sobre las lesiones solo la recoge un medio.",
+   "id": "65ca2fd954",
+   "fecha": "2026-12-19T06:56:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Prisión provisional sin fianza para Óscar Freire por la agresión a su mujer y a otro hombre",
+     "url": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género",
+     "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Óscar Freire ingresa en prisión por la presunta agresión a su ex y al hombre que estaba con ella",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/oscar-freire-ingresa-prision-por-presunta-agresion-su-ex-hombre-que-estaba-con-ella-2078413.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Patricia Pardo, tras la detención de Óscar Freire por la supuesta agresión a su mujer y a otro hombre: \"Es que es gravísimo\"",
+     "url": "https://www.20minutos.es/television/patricia-pardo-tras-detencion-oscar-freire-por-supuesta-agresion-su-mujer-otro-hombre-es-que-es-gravisimo_7075473_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Óscar Freire, a prisión sin fianza por la presunta agresión a su mujer",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-18/oscar-freire-a-prision-sin-fianza-por-la-presunta-agresion-a-su-mujer-7507510/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Amancio Ortega negocia comprar a CVC un 10 % de Exolum, dueña de los oleoductos, por unos 700 millones",
+   "entradilla": "Pontegadea, la sociedad inversora de Amancio Ortega, ultima la compra de un 10 % de Exolum (antigua CLH) al fondo CVC, en una operación valorada en unos 700 millones de euros.",
+   "que_ha_pasado": [
+    "CVC es el primer accionista de Exolum, con cerca del 25 %.",
+    "Las últimas operaciones valoran la compañía en unos 6.000 millones de euros, según Cinco Días.",
+    "Ortega ya tiene un 5 % de Redeia (matriz de Red Eléctrica) y otro 5 % de Enagás.",
+    "La CNMC tiene abierto un expediente sancionador a Exolum por tres posibles abusos de posición dominante, recuerda elDiario.es.",
+    "La operación no está cerrada."
+   ],
+   "por_que_importa": "Exolum gestiona la red de oleoductos y almacenamiento de combustibles; con esta compra, Ortega estaría presente en las redes de hidrocarburos, electricidad y gas.",
+   "categoria": "economia",
+   "etiquetas": [
+    "amancio ortega",
+    "pontegadea",
+    "exolum",
+    "cvc",
+    "infraestructuras energéticas"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Cambio accionarial en una infraestructura estratégica, sin efecto inmediato en precios.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Que una sola fortuna acumule participaciones en las redes eléctrica, gasista y de hidrocarburos merece vigilancia pública, sobre todo cuando Exolum está bajo expediente de la CNMC por posible abuso de posición dominante.",
+    "centro": "Un inversor estable y nacional en infraestructuras reguladas puede ser positivo frente a fondos de corto plazo; lo relevante es que el regulador mantenga el control de tarifas y competencia.",
+    "derecha": "Es una buena noticia que capital español con vocación de largo plazo invierta en infraestructuras estratégicas, en lugar de dejarlas solo en manos de fondos extranjeros."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Suele valorar la inversión privada española a largo plazo en infraestructuras."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "Defiende la supervisión regulatoria de las redes, pero no ha cuestionado las inversiones de Pontegadea en Redeia o Enagás."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Prefiere capital nacional a fondos extranjeros en sectores estratégicos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Defiende mayor control público de las infraestructuras energéticas y critica la concentración de riqueza."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Propone que las redes energéticas sean públicas y critica la concentración de poder económico."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: Ortega ultima la compra del 10 % de Exolum",
+     "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: importe de 700 millones y participaciones en Redeia y Enagás",
+     "url": "https://www.larazon.es/economia/amancio-ortega-ultima-la-compra-de-un-10-de-exolum-a-cvc-por-700-millones-de-euros_202612186b256b04182d56027db4607b.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "oleoducto depósitos combustible",
+   "aviso": "La operación está en negociación y no se ha confirmado oficialmente.",
+   "id": "9906810e34",
+   "fecha": "2026-12-19T06:56:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Amancio Ortega ultima la compra del 10% de Exolum a la gestora de ‘private equity’ CVC",
+     "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Amancio Ortega ultima la compra de un 10% de la dueña de los oleoductos españoles a CVC",
+     "url": "https://www.eldiario.es/economia/amancio-ortega-ultima-compra-10-duena-oleoductos-espanoles-cvc_1_13747464.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Amancio Ortega ultima la compra de un 10% de Exolum a CVC por 700 millones de euros",
+     "url": "https://www.larazon.es/economia/amancio-ortega-ultima-la-compra-de-un-10-de-exolum-a-cvc-por-700-millones-de-euros_202612186b256b04182d56027db4607b.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Barcelona recibe este sábado a la Real Sociedad en el último partido de LaLiga antes del parón navideño",
+   "entradilla": "El líder, el FC Barcelona, juega este sábado 19 de diciembre a las 21:00 ante la Real Sociedad en el Spotify Camp Nou, en la jornada 17 de LaLiga. La jornada incluye también el Athletic-Betis.",
+   "que_ha_pasado": [
+    "El Barcelona busca ampliar su ventaja en cabeza antes de las vacaciones y jugará sin Lamine Yamal.",
+    "Según Mundo Deportivo, Pedri y Xavi Espart recibirán el alta médica y entrarán en la convocatoria; Flick devolverá al once a varios titulares.",
+    "La Real Sociedad intenta confirmar su recuperación tras una mala racha y mantenerse cerca de los puestos europeos.",
+    "El Betis cierra 2026 en Bilbao ante el Athletic, con la vista en los puestos de Champions.",
+    "En Segunda, el Real Zaragoza recibe al Hércules con opciones de ser campeón de invierno."
+   ],
+   "por_que_importa": "Es la última jornada del año y puede dejar fijada la clasificación del líder durante el parón navideño.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "laliga",
+    "fc barcelona",
+    "real sociedad",
+    "real betis",
+    "real zaragoza"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Información deportiva sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: horario y previa del Barça-Real Sociedad",
+     "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Camp Nou estadio",
+   "aviso": null,
+   "id": "c51b3fac7d",
+   "fecha": "2026-12-19T06:56:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Real Zaragoza-Hércules: pulso entre históricos",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/19/real-zaragoza-hercules-pulso-entre-historicos-2078365.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Cuándo juega el Barcelona contra la Real Sociedad: horario y dónde ver hoy por TV y online el partido de LaLiga EA Sports",
+     "url": "https://www.larazon.es/deportes/futbol/uando-juega-barcelona-real-sociedad-horario-donde-ver-hoy-online-partido-laliga-sports-p7m_202612196b261669ca3ee244ee07acc0.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Horario y dónde ver por TV el Barça - Real Sociedad de LaLiga EA Sports",
+     "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Athletic-Betis: Horario y dónde ver por TV en directo el partido de la jornada 17 de LaLiga",
+     "url": "https://www.diariodesevilla.es/realbetis/athletic-betis-horario-ver-tv_0_2008769142.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Congreso de EE UU anula el veto de Trump a la publicación de los archivos de Epstein",
+   "entradilla": "La Cámara de Representantes y el Senado de EE UU anularon el veto de Donald Trump a una mayor transparencia sobre los archivos de Jeffrey Epstein, con apoyo de congresistas republicanos, tras el mal resultado del partido en las elecciones de medio mandato.",
+   "que_ha_pasado": [
+    "Ambas cámaras se movilizaron para levantar en poco tiempo el veto presidencial sobre la publicación de los archivos de Epstein.",
+    "Esta semana el Senado ha aumentado la presión sobre la Administración por los riesgos para la seguridad nacional del contrabando de chips de Nvidia a China.",
+    "El País, elDiario.es y Heraldo coinciden en que antiguos aliados republicanos marcan distancias con el presidente tras la derrota en las legislativas."
+   ],
+   "por_que_importa": "Muestra que el presidente de EE UU ha perdido parte del control sobre su propio partido en el Congreso, lo que puede afectar a su agenda en lo que queda de mandato.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "donald trump",
+    "congreso de ee uu",
+    "jeffrey epstein",
+    "nvidia",
+    "partido republicano"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Cambio en el equilibrio de poder en EE UU, con efectos indirectos en política internacional y comercio tecnológico.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Es una victoria de la transparencia y del control parlamentario: ni un presidente puede bloquear información de interés público sobre una red de abusos sexuales.",
+    "centro": "El Congreso ejerce su función de contrapeso, y que lo haga con votos de ambos partidos es una señal de salud institucional. Falta ver qué contienen los archivos y si la ruptura republicana es duradera.",
+    "derecha": "Una parte de los conservadores defiende desde hace tiempo publicar los archivos de Epstein y controlar las exportaciones de chips a China; votar contra el presidente en esos asuntos es coherente con sus principios."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: el Congreso anula el veto de Trump",
+     "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: rebelión republicana tras las elecciones de medio mandato",
+     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "United States Capitol",
+   "aviso": null,
+   "id": "74a69e6127",
+   "fecha": "2026-12-19T06:56:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La rebelión en el Congreso por los archivos de Epstein y el caso Nvidia evidencian la pérdida de control de Trump sobre los republicanos",
+     "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Del escándalo de Epstein al de Nvidia: Trump empieza a perder el control de los republicanos",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/19/epstein-nvidia-donald-trump-empieza-perder-control-los-republicanos-2078451.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Martin Falbisoner",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Aemet activa un aviso especial por la borrasca Diane: viento, nieve y temporal marítimo este fin de semana",
+   "entradilla": "La borrasca Diane, situada sobre el Reino Unido, deja desde este sábado 19 de diciembre un temporal que la Aemet califica de «extraordinario» de viento, nieve y oleaje en buena parte de España.",
+   "que_ha_pasado": [
+    "La Aemet advierte de que será «muy peligroso» acercarse a la primera línea de costa por el oleaje, que podría dañar infraestructuras litorales.",
+    "Se esperan lluvias persistentes en Galicia y Grazalema, nevadas con cota de 1.000 metros en el norte y rachas muy fuertes en amplias zonas.",
+    "La Comunitat Valenciana también está en aviso por viento y lluvia."
+   ],
+   "por_que_importa": "Afecta a desplazamientos y actividades al aire libre en la mayor parte del país en pleno inicio de las vacaciones de Navidad.",
+   "categoria": "medioambiente",
+   "etiquetas": [
+    "aemet",
+    "borrasca diane",
+    "temporal",
+    "avisos meteorológicos"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Fenómeno meteorológico adverso que afecta a varias comunidades y a la seguridad en la costa.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Aviso especial de la Aemet por la borrasca Diane (consultable en aemet.es), recogido por La Vanguardia",
+     "url": "https://www.lavanguardia.com/natural/20261218/11711870/aemet-alerta-llegada-borrasca-diane-temporal-extraordinario-viento-nieve-mar-semana.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "temporal oleaje costa",
+   "aviso": null,
+   "id": "837192adbb",
+   "fecha": "2026-12-19T06:56:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Aemet alerta de la llegada de la borrasca Diane: temporal “extraordinario” de viento, nieve y mar este fin de semana",
+     "url": "https://www.lavanguardia.com/natural/20261218/11711870/aemet-alerta-llegada-borrasca-diane-temporal-extraordinario-viento-nieve-mar-semana.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Llega el día del aviso especial de la AEMET por viento, lluvia, nieve y temporal marítimo con la entrada de la borrasca Diane este sábado 19 de diciembre en España",
+     "url": "https://www.larazon.es/el-tiempo/llega-dia-aviso-especial-aemet-viento-lluvia-nieve-temporal-maritimo-entrada-borrasca-diane-sabado-19-diciembre-espanab50m_202612196b26108ea7447d0a78c5e38a.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La borrasca Diane pone a la Comunitat en aviso este sábado por fuertes rachas de viento y lluvias",
+     "url": "https://www.lasprovincias.es/comunitat/el-tiempo/borrasca-diane-pone-comunitat-aviso-sabado-fuertes-20261218174509-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Las hijas de Zapatero entregan al juez facturas por un millón de euros a dos empresas del caso Plus Ultra",
+   "entradilla": "Las hijas del expresidente José Luis Rodríguez Zapatero han entregado al juez de la Audiencia Nacional José Calama facturas por 1.081.740 euros emitidas por su empresa a dos sociedades investigadas en el caso Plus Ultra.",
+   "que_ha_pasado": [
+    "Las facturas las emitió su empresa, What the Fav, entre junio de 2020 y abril de 2026.",
+    "Las destinatarias fueron Análisis Relevante e Inteligencia Prospectiva, firmas que, según la investigación, habrían pagado comisiones por el rescate público de la aerolínea Plus Ultra.",
+    "El Mundo describe una de ellas como empresa fantasma, cifra los pagos en unos 15.000 euros mensuales y sitúa el último días antes de la imputación del expresidente.",
+    "La entrega de las facturas al juez no implica por sí sola ningún delito."
+   ],
+   "por_que_importa": "El rescate de Plus Ultra se hizo con dinero público; el caso pone bajo escrutinio el entorno de un expresidente del Gobierno.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "josé luis rodríguez zapatero",
+    "plus ultra",
+    "audiencia nacional",
+    "josé calama",
+    "corrupción"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Investigación judicial sobre un rescate con fondos públicos que alcanza a un expresidente del Gobierno.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Hay que respetar la presunción de inocencia: cobrar por servicios profesionales no es delito, y el juez debe determinar si hubo contraprestación real antes de extraer conclusiones políticas.",
+    "centro": "Las cifras son relevantes y merecen explicación, pero lo decisivo es si los pagos tuvieron relación con el rescate. Falta saber qué servicios se prestaron y qué concluye el juez.",
+    "derecha": "Un millón de euros cobrado de empresas vinculadas a un rescate público exige explicaciones inmediatas del expresidente; la coincidencia temporal con su imputación agrava las sospechas."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Ha cuestionado desde el principio el rescate de Plus Ultra y exigirá explicaciones a Zapatero y al PSOE."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Previsiblemente defenderá la presunción de inocencia y la legalidad del rescate, aprobado por la SEPI."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Lleva tiempo presentando el rescate de Plus Ultra como un caso de corrupción y ejerce acciones judiciales en causas similares."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Suele pedir que se investigue cualquier indicio de corrupción, respetando la presunción de inocencia."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No hay una posición conocida sobre esta pieza."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: facturas entregadas al juez José Calama",
+     "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: importe de 1.081.740 euros entre 2020 y 2026",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Caso Plus Ultra en la Audiencia Nacional",
+    "motivo": "Investigación sobre presuntas comisiones por el rescate público de Plus Ultra que afecta al entorno de un expresidente del Gobierno."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": "Solo El Mundo califica de «fantasma» a una de las empresas y relaciona las fechas con la imputación del expresidente.",
+   "id": "053c63c23e",
+   "fecha": "2026-12-19T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/las-hijas-zapatero-cobraron-un-millon-euros-dos-empresas-caso-plus-ultra-2078468.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las hijas de Zapatero cobraron un millón a dos empresas del caso Plus Ultra",
+     "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Real Madrid vuelve a Riazor este domingo, más de nueve años después de su última visita oficial",
+   "entradilla": "El Real Madrid juega en Riazor ante el Deportivo el domingo 21 de diciembre a las 21:00, en su último partido de 2026 y más de nueve años después de su última visita oficial.",
+   "que_ha_pasado": [
+    "En su última visita, con Zidane en el banquillo, el Madrid ganó 0-3 con goles de Bale, Casemiro y Kroos; ningún jugador de aquel partido sigue en la plantilla.",
+    "Mundo Deportivo recuerda que Riazor fue durante 18 años un campo sin victorias para el Madrid.",
+    "Roy Makaay, exdelantero del Deportivo, atribuye en AS esa racha en parte a un factor psicológico."
+   ],
+   "por_que_importa": "Es el último partido del año para el Madrid, en un estadio donde históricamente le ha costado ganar.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "deportivo de la coruña",
+    "riazor",
+    "laliga"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Información deportiva sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: horario y antecedentes del partido",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Riazor A Coruña",
+   "aviso": null,
+   "id": "a27da70380",
+   "fecha": "2026-12-19T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "“Quizás había algo de psicológico en la maldición del Madrid en Riazor”",
+     "url": "https://as.com/futbol/primera/quizas-habia-algo-de-psicologico-en-la-maldicion-del-madrid-en-riazor-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Riazor, una maldición para el Madrid que duró 18 años",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Gonzo se despide de «Salvados» este domingo y se incorpora en enero a «El Intermedio» en lugar de Wyoming",
+   "entradilla": "El periodista Gonzo presenta este domingo en laSexta su último «Salvados», dedicado a «Pasapalabra», tras siete años al frente del programa. En enero sustituirá a El Gran Wyoming en «El Intermedio».",
+   "que_ha_pasado": [
+    "Gonzo cierra una etapa de siete años al frente de «Salvados».",
+    "El último programa se adentra en «Pasapalabra», uno de los formatos de más audiencia de la televisión española.",
+    "Vuelve a «El Intermedio», donde ya trabajó casi una década, ahora como presentador en sustitución de El Gran Wyoming."
+   ],
+   "por_que_importa": "Supone un relevo al frente de dos programas veteranos de laSexta.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "gonzo",
+    "salvados",
+    "el intermedio",
+    "el gran wyoming",
+    "lasexta"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Cambio en la programación televisiva sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: última entrevista de Gonzo en Salvados",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264623/sera-ultima-entrevista-gonzo-salvados-sustituir-gran-wyoming-intermedio-dct.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "laSexta logotipo",
+   "aviso": null,
+   "id": "516fba9833",
+   "fecha": "2026-12-19T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La nueva vida de Gonzo, sustituto de El Gran Wyoming en ‘El Intermedio’, de ordeñar vacas a triunfar en televisión",
+     "url": "https://as.com/tikitakas/famosos/la-nueva-vida-de-gonzo-sustituto-de-el-gran-wyoming-en-el-intermedio-de-ordenar-vacas-a-triunfar-en-television-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Esta será la última entrevista de Gonzo en 'Salvados' antes de sustituir a Wyoming",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264623/sera-ultima-entrevista-gonzo-salvados-sustituir-gran-wyoming-intermedio-dct.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Will Smith define a Jada Pinkett Smith como su «mejor compañera» y admite que su matrimonio no ha sido fácil",
+   "entradilla": "El actor Will Smith ha hablado en una entrevista de las dificultades de su matrimonio con Jada Pinkett Smith, con quien lleva casi 29 años.",
+   "que_ha_pasado": [
+    "Smith reconoce que la relación ha atravesado momentos difíciles.",
+    "Aun así, explica por qué sigue considerándola su mejor compañera.",
+    "La pareja lleva casi 29 años junta."
+   ],
+   "por_que_importa": "Noticia de entretenimiento sin efectos prácticos para el lector.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "will smith",
+    "jada pinkett smith",
+    "hollywood"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Información de famosos sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola! (edición EE UU): entrevista a Will Smith",
+     "url": "https://www.hola.com/us/celebrities/20261218941980/will-smith-jada-pinkett-smith-greatest-partner-interview/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Hollywood Walk of Fame",
+   "aviso": "Información de una sola fuente.",
+   "id": "0dc7687a61",
+   "fecha": "2026-12-19T06:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Will Smith calls Jada Pinkett Smith his 'greatest partner' — while admitting it hasn't always been easy",
+     "url": "https://www.hola.com/us/celebrities/20261218941980/will-smith-jada-pinkett-smith-greatest-partner-interview/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
