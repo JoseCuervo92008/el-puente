@@ -1,985 +1,6 @@
 {
- "actualizado": "2026-12-20T06:53:39+00:00",
+ "actualizado": "2026-12-20T06:56:01+00:00",
  "noticias": [
-  {
-   "titular": "Consumo alerta de patés de cuatro marcas con semillas tóxicas vendidos en España y otros cuatro países",
-   "entradilla": "La Agencia Española de Seguridad Alimentaria y Nutrición (Aesan) alertó este miércoles de varios patés contaminados con semillas de Abrus precatorius, una planta altamente tóxica.",
-   "que_ha_pasado": [
-    "Los productos afectados son de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu, según El País.",
-    "Las semillas pertenecen a la planta Abrus precatorius y son altamente tóxicas.",
-    "Según la Aesan, citada por Libertad Digital, pueden provocar vómitos con sangre, convulsiones y daños neurológicos.",
-    "Los patés se han distribuido en buena parte de España, también en Aragón, y en otros cuatro países europeos."
-   ],
-   "por_que_importa": "Quien tenga en casa patés de estas marcas debe comprobar la alerta de la Aesan y no consumirlos. Afecta a consumidores de casi todo el país.",
-   "categoria": "salud",
-   "etiquetas": [
-    "aesan",
-    "seguridad alimentaria",
-    "alerta sanitaria",
-    "consumo",
-    "abrus precatorius"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Riesgo grave para la salud con distribución en casi toda España y en otros países.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Alerta de la Agencia Española de Seguridad Alimentaria y Nutrición (Aesan) sobre patés con semillas de Abrus precatorius, publicada en su web.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, Heraldo de Aragón y Libertad Digital, 17-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "pâté jar",
-   "aviso": "Los medios no detallan los lotes concretos ni los cuatro países afectados. Consulte la alerta oficial de la Aesan antes de desechar un producto.",
-   "id": "8c60c8bff5",
-   "fecha": "2026-12-18T06:55:45+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
-     "url": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Consumo alerta del potencial venenoso de patés vendidos en casi todo el país, también en Aragón",
-     "url": "https://www.heraldo.es/noticias/aragon/2026/12/17/consumo-alerta-potencial-venenoso-pates-vendidos-casi-todo-pais-tambien-aragon-2078044.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Consumo alerta de patés con una toxina mortal que se venden en media España y otros cuatro países",
-     "url": "https://www.libertaddigital.com/sociedad/2026-12-17/consumo-alerta-de-pates-con-una-toxina-mortal-que-se-venden-en-media-espana-y-otros-cuatro-paises-7506999/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Todo lo que se sabe sobre las semillas tóxicas en patés: marcas afectadas y qué hacer si tenemos uno en casa",
-     "url": "https://www.20minutos.es/nacional/todo-que-se-sabe-sobre-las-semillas-toxicas-encontradas-marcas-pate-empresas-afectadas-que-hacer-si-tenemos-una-casa_7074678_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El AVE Madrid-Sevilla vuelve a circular tras 50 días sin servicio por el accidente de Urda",
-   "entradilla": "El primer AVE entre Madrid y Sevilla desde el accidente de Urda circuló este miércoles, tras 50 días sin servicio.",
-   "que_ha_pasado": [
-    "Sevilla recupera la conexión de alta velocidad con Madrid después de 50 días cortada, según Diario de Sevilla.",
-    "El tren se detuvo durante el trayecto por un problema técnico a la altura de Adamuz, donde se produjo un primer accidente en enero, según El País.",
-    "La mayoría de los pasajeros viajó sin miedo, según la crónica de El País a bordo.",
-    "Los medios consultados no detallan qué obras o comprobaciones se han hecho en la línea antes de reabrirla."
-   ],
-   "por_que_importa": "Restablece la principal conexión ferroviaria entre Andalucía occidental y Madrid, usada a diario por miles de viajeros.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "ave",
-    "adif",
-    "renfe",
-    "sevilla",
-    "alta velocidad",
-    "accidente de urda"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a la movilidad de una comunidad autónoma entera y a la confianza en la red de alta velocidad.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La reapertura no cierra el asunto: la seguridad ferroviaria exige inversión pública sostenida en mantenimiento, y hay que saber por qué una línea troncal ha sufrido dos accidentes en un año.",
-    "centro": "Es una buena noticia para los viajeros que la línea vuelva a funcionar. Falta conocer el resultado de las investigaciones y si el parón del tren en Adamuz fue algo menor o un aviso.",
-    "derecha": "Cincuenta días sin AVE entre Madrid y Sevilla son un coste enorme para Andalucía. Debe depurarse la gestión de la red y pedir cuentas a los responsables del Ministerio de Transportes y Adif."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Probablemente celebre la reapertura, pero exija explicaciones sobre la gestión de la red y los accidentes."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Previsiblemente destaque la reapertura y la seguridad de la línea tras las comprobaciones."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Probablemente critique el tiempo sin servicio y reclame responsabilidades por el estado de la red."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Previsiblemente apoye la reapertura y pida más inversión pública en mantenimiento ferroviario."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente para estimar su postura sobre la reapertura."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País y Cinco Días (17-12-2026), crónica a bordo del primer AVE Madrid-Sevilla.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Diario de Sevilla, 17-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "AVE Sevilla Santa Justa",
-   "aviso": null,
-   "id": "d87820d317",
-   "fecha": "2026-12-18T06:55:45+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
-     "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
-     "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sevilla recupera el AVE con Madrid tras 50 días sin servicio",
-     "url": "https://www.diariodesevilla.es/videos/video-sevilla-recupera-ave-madrid-50_8_2008759214.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Francia entrega a España a Mikel Karrera 'Ata', exjefe de ETA condenado a dos cadenas perpetuas",
-   "entradilla": "Francia entregó este miércoles a España a Mikel Karrera, 'Ata', antiguo dirigente de ETA que cumplía dos cadenas perpetuas en cárceles francesas.",
-   "que_ha_pasado": [
-    "Karrera tenía dos condenas a cadena perpetua en Francia, según Diario de Sevilla.",
-    "La justicia española deberá decidir en qué términos cumple el resto de las penas impuestas en Francia, según La Vanguardia.",
-    "La Vanguardia lo describe como el último preso de ETA en prisiones francesas; Diario de Sevilla dice que era uno de los dos últimos.",
-    "El Correo presenta la entrega como el cierre de un ciclo de ETA en Francia."
-   ],
-   "por_que_importa": "Cierra prácticamente la etapa de presos de ETA en Francia y abre la decisión de cómo cumplirá su condena en España.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "eta",
-    "mikel karrera",
-    "francia",
-    "terrorismo",
-    "política penitenciaria"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta a las víctimas del terrorismo y a la política penitenciaria del Estado.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Que los últimos presos de ETA cumplan en España aplica la legalidad penitenciaria ordinaria y la cooperación entre Estados. La justicia debe fijar la pena sin excepciones ni privilegios.",
-    "centro": "La entrega es una muestra de cooperación judicial entre Francia y España. Lo relevante ahora es cómo adapta la justicia española dos cadenas perpetuas francesas a la legislación española.",
-    "derecha": "Las víctimas reclaman que la condena se cumpla íntegra. La adaptación de penas no debería convertirse en una vía para reducir el castigo a un dirigente de ETA."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Previsiblemente valore la entrega y exija el cumplimiento íntegro de las penas."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Probablemente destaque la cooperación con Francia y el respeto a la legalidad penitenciaria."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Previsiblemente exija que no haya beneficios penitenciarios ni acercamientos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente para estimar su postura."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente para estimar su postura."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia y Diario de Sevilla (17-12-2026); El Correo (18-12-2026).",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Audiencia Nacional Madrid",
-   "aviso": "Los medios difieren sobre si era el último preso de ETA en Francia o uno de los dos últimos.",
-   "id": "d93de4d4a2",
-   "fecha": "2026-12-18T06:55:45+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Francia entrega a España al último preso de ETA en prisiones galas, Mikel Karrera ‘Ata’",
-     "url": "https://www.lavanguardia.com/local/paisvasco/20261217/11711038/francia-entrega-espana-ultimo-preso-eta-prisiones-galas-mikel-karrera-ata.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La entrega de 'Ata', el fin de un ciclo de ETA en Francia",
-     "url": "https://www.elcorreo.com/politica/entrega-ata-fin-ciclo-eta-francia-20261217004152-nt.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Francia entrega a España al ex jefe de ETA Mikel Karrera para cumplir prisión permanente",
-     "url": "https://www.diariodesevilla.es/espana/francia-entrega-espana-ex-jefe_0_2008761959.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "FDV",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Maduro pide en Nueva York que se le reconozca inmunidad como jefe de Estado; la jueza no decide aún",
-   "entradilla": "Los abogados de Nicolás Maduro y de su esposa, Cilia Flores, pidieron este miércoles a una corte federal de Nueva York que desestime los cargos alegando inmunidad soberana.",
-   "que_ha_pasado": [
-    "La defensa pidió que se les reconozca como jefes de Estado en funciones en el momento de su detención, el 3 de enero.",
-    "La jueza Analisa Torres, nueva en el caso, se mostró escéptica, según El País y La Vanguardia.",
-    "La audiencia terminó sin una decisión, según La Razón.",
-    "La jueza debe decidir si mantiene el juicio previsto para el 14 de junio de 2027, según La Vanguardia."
-   ],
-   "por_que_importa": "Decidirá si el expresidente venezolano es juzgado en Estados Unidos, con efectos en la relación con Venezuela, país con una gran comunidad en España.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "nicolás maduro",
-    "cilia flores",
-    "venezuela",
-    "estados unidos",
-    "inmunidad"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Proceso de alcance internacional con efecto en la política venezolana y en su diáspora.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Más allá de los cargos, preocupa el precedente de que un país detenga y juzgue a un jefe de Estado extranjero. La inmunidad existe para proteger la soberanía de todos los Estados.",
-    "centro": "La cuestión jurídica es si Maduro era jefe de Estado reconocido cuando fue detenido. La decisión de la jueza marcará si hay juicio en junio.",
-    "derecha": "Maduro carecía de legitimidad democrática y no debería escudarse en la inmunidad para eludir los cargos. Que se le juzgue es una oportunidad de justicia para los venezolanos."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Previsiblemente rechace la inmunidad, coherente con su no reconocimiento de Maduro como presidente legítimo."
-    },
-    {
-     "partido": "psoe",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente para estimar su postura sobre este recurso."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Previsiblemente apoye que Maduro sea juzgado en Estados Unidos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente para estimar su postura."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Probablemente cuestione la legalidad de la detención y del proceso en Estados Unidos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Audiencia ante la jueza federal Analisa Torres en Nueva York, 17-12-2026.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, La Vanguardia y La Razón, 17-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Juicio a Nicolás Maduro y Cilia Flores en Nueva York",
-    "motivo": "Proceso con fecha prevista de juicio el 14 de junio de 2027 y relevancia para la comunidad venezolana en España."
-   },
-   "busqueda_imagen": "Manhattan federal courthouse",
-   "aviso": "La Vanguardia describe la detención del 3 de enero como un secuestro; otros medios hablan de detención.",
-   "id": "134d740a93",
-   "fecha": "2026-12-18T06:55:45+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
-     "url": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Maduro defiende en Nueva York su inmunidad presidencial para evitar ser juzgado en EE.UU.",
-     "url": "https://www.lavanguardia.com/internacional/20261217/11711265/maduro-defiende-nueva-york-inmunidad-presidencial-evitar-juzgado-ee-uu.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Nicolás Maduro y su mujer, Cilia Flores, no logran sellar su inmunidad ante la jueza",
-     "url": "https://www.larazon.es/internacional/nicolas-maduro-mujer-cilia-flores-logran-sellar-inmunidad-jueza_202612176b244543182d56027db3bc0e.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg/1280px-Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Ken Lund from Reno, Nevada, USA",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Bruselas propone un fondo común de garantía de depósitos solo para los bancos más grandes",
-   "entradilla": "La Comisión Europea plantea un fondo de garantía de depósitos europeo limitado a las entidades de mayor tamaño, según El País y Cinco Días.",
-   "que_ha_pasado": [
-    "La propuesta cubriría solo a los bancos más grandes, no a todo el sistema bancario.",
-    "La Comisión apunta a reutilizar la Junta Única de Resolución y su fondo para articular esta protección paneuropea.",
-    "Es una propuesta: no está aprobada."
-   ],
-   "por_que_importa": "Afecta a la protección de los ahorros en bancos grandes, incluidos los españoles con presencia europea, y avanza la unión bancaria.",
-   "categoria": "economia",
-   "etiquetas": [
-    "unión bancaria",
-    "comisión europea",
-    "garantía de depósitos",
-    "bancos",
-    "ahorro"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta al marco de protección de los depositantes en toda la UE, aunque aún es una propuesta.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Un seguro de depósitos común protege a los ahorradores de crisis que un solo país no puede absorber. Limitarlo a los grandes bancos es un avance, pero deja fuera a la banca más cercana.",
-    "centro": "Es un paso pragmático para desbloquear una unión bancaria estancada durante años. Falta saber quién financiaría el fondo y qué umbral define a un banco grande.",
-    "derecha": "Mutualizar riesgos puede hacer que los ahorradores de países con bancos saneados paguen los errores de otros. Cualquier fondo común debe ir con reglas estrictas de solvencia."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Probablemente apoye completar la unión bancaria, con garantías para la banca española."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Previsiblemente respalde avanzar en la unión bancaria europea."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Previsiblemente rechace mutualizar riesgos y ceder competencias a Bruselas."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Probablemente apoye la protección común, pero critique que solo cubra a los grandes bancos."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente para estimar su postura."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País y Cinco Días, 18-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "European Commission Berlaymont",
-   "aviso": "Información de una sola fuente editorial (El País y Cinco Días pertenecen al mismo grupo).",
-   "id": "2ea91230fa",
-   "fecha": "2026-12-18T06:55:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
-     "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
-     "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Lalachus habla sobre el futuro de 'La Revuelta' en RTVE tras las elecciones del 29 de noviembre",
-   "entradilla": "La colaboradora de 'La Revuelta', Lalachus, se pronunció este miércoles sobre la incertidumbre del programa de David Broncano en RTVE tras las elecciones generales.",
-   "que_ha_pasado": [
-    "Lalachus afirmó que el equipo trabaja con normalidad pese a la incertidumbre, según AS.",
-    "La victoria del PP el 29 de noviembre y un posible acuerdo de gobierno con Vox han abierto dudas sobre el rumbo de RTVE, según Mundo Deportivo.",
-    "Los titulares difieren: AS cita «No tengo miedo» y Mundo Deportivo, «Da miedo»."
-   ],
-   "por_que_importa": "Refleja el debate sobre la independencia de la televisión pública ante un cambio de gobierno.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "rtve",
-    "la revuelta",
-    "lalachus",
-    "david broncano",
-    "televisión pública"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Afecta a un programa concreto, aunque enlaza con el debate sobre RTVE.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Un cambio de gobierno no debería traducirse en purgas en la televisión pública. Programas con audiencia deben juzgarse por su servicio, no por su línea.",
-    "centro": "RTVE cambia de dirección con cada mayoría, gobierne quien gobierne. Hasta que el nuevo gobierno actúe, no hay decisión que juzgar.",
-    "derecha": "RTVE fichó el programa con un contrato muy criticado por su coste. Revisarlo sería una decisión de gestión, no de censura."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS y Mundo Deportivo, 17-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [
-    {
-     "id": "hito-elecciones-29n-2026",
-     "actualizacion": "El resultado electoral abre dudas sobre la programación de RTVE, como 'La Revuelta'."
-    }
-   ],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Torrespaña RTVE",
-   "aviso": "Los dos medios recogen frases distintas de Lalachus («No tengo miedo» y «Da miedo»); no está claro cuál es literal.",
-   "id": "c31e46ea6b",
-   "fecha": "2026-12-18T06:55:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Lalachus habla claro sobre el futuro de ‘La Revuelta’: “No tengo miedo”",
-     "url": "https://as.com/tikitakas/television/lalachus-habla-claro-sobre-el-futuro-de-la-revuelta-no-tengo-miedo-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Lalachus habla claro sobre el futuro de 'La Revuelta' en RTVE con PP y Vox en el gobierno: \"Da miedo\"",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261217/1004264401/lalachus-habla-claro-sobre-futuro-revuelta-rtve-pp-vox-gobierno-da-miedo-dct.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "RTVE presenta las 18 canciones del Benidorm Fest 2027, que se celebrará del 26 al 30 de enero",
-   "entradilla": "RTVE ha desvelado los 18 temas que competirán en la sexta edición del Benidorm Fest, con semifinales el 26 y 28 de enero y final el 30.",
-   "que_ha_pasado": [
-    "El certamen se celebrará en el Palacio de Deportes L'Illa de Benidorm.",
-    "Entre los participantes están Merche, Ladilla Rusa, Vicco, Dani Dicostas, Chema Rivas, ROSSA, Tami Tamako e Isabel Aaiún.",
-    "El premio es la Sirenita de Oro, según La Razón.",
-    "En la presentación no hubo comentarios sobre Eurovisión, según Heraldo de Aragón."
-   ],
-   "por_que_importa": "Interesa a los seguidores del festival y de la música española; está por aclarar su relación con Eurovisión.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "benidorm fest",
-    "rtve",
-    "música",
-    "eurovisión"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Evento cultural sin efectos prácticos amplios.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, 20minutos, La Razón, Heraldo de Aragón y Diario de Sevilla, 17-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Benidorm Palau d'Esports L'Illa",
-   "aviso": null,
-   "id": "5e0b1a1ec4",
-   "fecha": "2026-12-18T06:55:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "De Merche a Ladilla Rusa: Estas son las 18 canciones del Benidorm Fest 2027",
-     "url": "https://elpais.com/television/2026-12-17/de-merche-a-ladilla-rusa-estas-son-las-18-canciones-del-benidorm-fest-2027.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Benidorm Fest 2027 presenta sus 18 temas con Dani Dicostas, Ladilla Rusa y Vicco",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/benidorm-fest-2027-presenta-18-temas-dani-dicostas-ladilla-rusa-vicco-2078158.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Merche, Vicco, Ladilla Rusa... El certamen musical 2027 publica las canciones de sus 18 artistas",
-     "url": "https://www.20minutos.es/television/merche-vicco-ladilla-rusa-benidorm-fest-2027-publica-las-canciones-sus-18-artistas_7074871_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Benidorm Fest 2027: así suenan las 18 canciones que aspiran a ganar el festival de RTVE",
-     "url": "https://www.larazon.es/television/benidorm-fest-2027-asi-suenan-18-canciones-que-aspiran-ganar-festival-rtve_202612176b242285a7447d0a78c4ea17.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Así son las 18 canciones que lucharán por ganar el Benidorm Fest",
-     "url": "https://www.diariodesevilla.es/television/son-18-canciones-lucharan-ganar_0_2008765469.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Real Madrid gana 1-3 al Real Ávila y pasa a octavos de la Copa del Rey",
-   "entradilla": "El Real Madrid venció 1-3 al Real Ávila este miércoles en dieciseisavos de la Copa del Rey y se clasificó para octavos.",
-   "que_ha_pasado": [
-    "Marcaron Dumfries, Carlos Espí y Vinícius Júnior.",
-    "Dumfries abrió el marcador en los primeros minutos, según El Español.",
-    "El sorteo de octavos es este jueves a las 13:00 en Las Rozas; la eliminatoria se jugará a partido único entre el 5 y el 7 de enero, según Mundo Deportivo."
-   ],
-   "por_que_importa": "Interesa a los aficionados del fútbol; el sorteo fija los cruces de enero.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "real ávila",
-    "copa del rey",
-    "fútbol"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos amplios.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón, El Español, Libertad Digital y Mundo Deportivo, 17-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Copa del Rey trophy",
-   "aviso": null,
-   "id": "1a1c003d08",
-   "fecha": "2026-12-18T06:55:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Real Madrid resuelve su frío estreno en Copa ante el Real Ávila (1-3)",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/17/real-madrid-resuelve-su-frio-estreno-copa-ante-real-avila-1-3-2078176.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Real Madrid se lo toma en serio ante el Real Ávila y se mete en los octavos de Copa del Rey",
-     "url": "https://www.20minutos.es/deportes/futbol/real-avila-real-madrid-copa-rey-directo-goles-resultado-ultima-hora-los-dieciseisavos-final_7074776_6.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid no se deja sorprender por el Ávila y sella sin apuros el pase a los octavos de final de la Copa del Rey",
-     "url": "https://www.elespanol.com/deportes/futbol/20261217/real-madrid-no-deja-sorprender-avila-sella-sin-apuros-pase-octavos-final-copa-rey/1003744499276_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid, demasiado serio para el Ávila (1-3)",
-     "url": "https://www.larazon.es/deportes/futbol/real-avila-real-madrid-directo-hoy-dieciseisavos-final-copa-rey_202612176b1fc2b3d217125ea39d3c9f.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid supera el trámite de Ávila con oficio y va muy en serio a por la Copa del Rey",
-     "url": "https://www.eldebate.com/deportes/futbol/20261217/real-madrid-supera-tramite-avila-oficio-serio-copa-rey_493014.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Real Ávila - Real Madrid, en directo",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004262399/real-avila-real-madrid-directo-sigue-partido-copa-rey-vivo.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las fotos del Real Ávila-Real Madrid",
-     "url": "https://www.diariodesevilla.es/deportes/fotos-real-avila-madrid_3_2008765967.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid se toma en serio la Copa y supera al Ávila tirando de oficio (1-3)",
-     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-17/el-real-madrid-se-toma-en-serio-la-copa-y-supera-al-avila-tirando-de-oficio-1-3-7507195/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Real Ávila 1-3 Real Madrid | Copa del Rey",
-     "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/real-avila-1-3-real-madrid-copa-rey-video.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "CE Europa-Real Madrid, Sporting de Gijón-Barcelona y Rayo Majadahonda-Atlético, en los octavos de la Copa del Rey",
-     "url": "https://elpais.com/deportes/futbol/2026-12-18/el-sorteo-de-los-octavos-de-la-copa-del-rey-en-directo.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Al Barça le toca el Sporting y el Europa se las verá con el Madrid en la Copa del Rey cien años después",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261218/11712016/europa.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Real Madrid mide la ilusión del Europa y el Barcelona visita Gijón: todos los partidos de octavos de la Copa del Rey",
-     "url": "https://www.eldiario.es/spin/deportes/real-madrid-mide-ilusion-europa-barcelona-visita-gijon-partidos-octavos-copa-rey-pm_1_13746768.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Copa teledirigida enfrenta al Majadahonda con el Atlético y al Europa con el Real Madrid",
-     "url": "https://www.abc.es/deportes/futbol/copa-teledirigida-sonrie-atletico-real-madrid-real-20261218140943-nt.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Valencia-Alavés en la Copa del Rey",
-     "url": "https://www.lasprovincias.es/valenciacf/valenciaalaves-copa-rey-20261218133534-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 6,
-    "derecha": 6
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Endrick dice que quiere salir del Real Madrid para tener minutos, un día después de que Mourinho se lo negara",
-   "entradilla": "El delantero brasileño Endrick afirmó tras el partido de Copa en Ávila que quiere salir del Real Madrid para jugar más.",
-   "que_ha_pasado": [
-    "Endrick declaró: «Quiero salir» y que quiere «tener minutos», según AS, 20minutos y The Objective.",
-    "El día anterior, José Mourinho había criticado a su representante y descartado su salida, según La Vanguardia.",
-    "The Objective sitúa la salida deseada en el mercado de enero.",
-    "Según AS, el club lo considera un error de juventud y mantiene que Mourinho cuenta con él."
-   ],
-   "por_que_importa": "Afecta a la planificación del Real Madrid de cara al mercado de invierno.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "endrick",
-    "real madrid",
-    "josé mourinho",
-    "fichajes"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Asunto interno de un club sin efectos prácticos amplios.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS, 20minutos, La Vanguardia, El Debate y Mundo Deportivo (17-12-2026); ABC y The Objective (18-12-2026).",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio Santiago Bernabéu",
-   "aviso": null,
-   "id": "5068742fc3",
-   "fecha": "2026-12-18T06:55:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Endrick le echa un pulso a Mourinho: “Es un gran entrenador, pero quiero salir y jugar”",
-     "url": "https://www.lavanguardia.com/deportes/real-madrid/20261217/11711548/endrick-le-echa-pulso-mourinho-gran-entrenador-quiero-salir-jugar.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Endrick desafía al Madrid y a Mourinho: «Quiero salir»",
-     "url": "https://www.abc.es/deportes/real-madrid/endrick-desafia-madrid-mourinho-quiero-salir-20261218012205-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Endrick pide salir del Real Madrid: \"Quiero tener minutos y jugar más\"",
-     "url": "https://www.20minutos.es/deportes/futbol/endrick-pide-salir-real-madrid-tener-minutos-jugar-mas_7075070_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Endrick pide salir del Real Madrid en enero: «Quiero tener minutos»",
-     "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-18/endrick-real-madrid/"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Endrick pide marcharse del Real Madrid: «Quiero salir y tener minutos»",
-     "url": "https://www.eldebate.com/deportes/futbol/20261217/endrick-pide-marcharse-real-madrid-quiero-salir-tener-minutos_493026.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Endrick: “Quiero salir”",
-     "url": "https://as.com/futbol/copa_del_rey/endrick-quiero-salir-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Endrick suelta la bomba: \"Quiero salir\"",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264448/endrick-suelta-bomba-quiero-salir.html"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Endrick suelta la bomba",
-     "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 5,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Los hijos de Shakira acuden solos al estreno de 'Avengers: Doomsday' en Miami",
-   "entradilla": "Milan y Sasha Piqué, hijos de Shakira, asistieron sin su madre al estreno de 'Avengers: Doomsday' en Miami, según ¡Hola!.",
-   "que_ha_pasado": [
-    "Es su primera aparición en una alfombra roja sin Shakira, según la revista.",
-    "El estreno de la película se celebró en Miami.",
-    "No hay más detalles en el material recibido."
-   ],
-   "por_que_importa": "Noticia de interés para seguidores de la prensa del corazón; no tiene efectos prácticos.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "shakira",
-    "milan piqué",
-    "sasha piqué",
-    "avengers"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Curiosidad sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "¡Hola! (edición en inglés), 18-12-2026.",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Miami skyline",
-   "aviso": "Información de una sola fuente.",
-   "id": "f0cb0bbd9e",
-   "fecha": "2026-12-18T06:55:47+00:00",
-   "fuentes": [
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Shakira’s sons Milan and Sasha make their first solo red carpet debut at ‘Avengers: Doomsday’ premiere",
-     "url": "https://www.hola.com/us/celebrities/20261218941702/shakira-sons-milan-sasha-avengers-doomsday-premiere/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Downtown_Miami_skyline_20100305.jpg/1280px-Downtown_Miami_skyline_20100305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Dori",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "La Policía detiene a tres empresarios en la investigación sobre la financiación del partido de Alvise Pérez",
    "entradilla": "La Policía Nacional ha detenido a tres empresarios en Madrid dentro de la causa que instruye el Tribunal Supremo por la presunta financiación ilegal de Se Acabó La Fiesta (SALF), el partido del eurodiputado Luis 'Alvise' Pérez.",
@@ -8452,6 +7473,815 @@
     "derecha": 0
    },
    "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Lotería de Navidad reparte 2.870 millones; el primer premio deja 328.000 euros por décimo tras impuestos",
+   "entradilla": "A pocos días del sorteo extraordinario de Navidad, los medios recuerdan cuánto reparte, cuánto se queda Hacienda y qué conviene saber antes de cobrar un premio grande.",
+   "que_ha_pasado": [
+    "La Lotería de Navidad de 2026 reparte 2.870 millones de euros en premios, según Mundo Deportivo.",
+    "El primer premio, 400.000 euros por décimo, se queda en 328.000 euros después de impuestos, según el mismo medio.",
+    "AS repasa los requisitos que piden los bancos para cobrar un premio grande, sobre todo cuando el décimo se comparte con amigos, familia o compañeros.",
+    "La Razón explica que cobrar un premio grande puede afectar a algunas pensiones según la ley; conviene consultarlo antes de cobrar.",
+    "El Gordo más temprano de la historia salió el 22 de diciembre de 2004, unos 16 minutos después de empezar el sorteo, según The Objective."
+   ],
+   "por_que_importa": "Millones de personas juegan; saber cuánto se cobra realmente y qué trámites exige el banco evita sorpresas con Hacienda o con prestaciones.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "lotería de navidad",
+    "el gordo",
+    "hacienda",
+    "premios",
+    "navidad"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Interesa a una gran parte de la población, pero solo tiene efectos prácticos para quienes resulten premiados.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: premios totales y tributación del primer premio",
+     "url": "https://www.mundodeportivo.com/actualidad/20261220/1004264700/truco-totalmente-legal-pagar-hacienda-te-toca-gordo-loteria-navidad-2026-dct.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: requisitos bancarios para cobrar un premio",
+     "url": "https://as.com/actualidad/sorteos/los-requisitos-que-te-pide-el-banco-si-quieres-cobrar-un-premio-gordo-de-la-loteria-de-navidad-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: efecto de los premios en las pensiones",
+     "url": "https://www.larazon.es/loteria/loteria-de-navidad/toca-algun-premio-gordo-loteria-navidad-puedes-quedar-pension_202612196b243240a7447d0a78c4f349.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Lotería de Navidad bombo",
+   "aviso": "Las cifras de premios e impuestos proceden de un solo medio (Mundo Deportivo); los detalles sobre pensiones y requisitos bancarios no venían en el material recibido.",
+   "id": "78b9ed0102",
+   "fecha": "2026-12-20T06:55:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cuenta atrás para la Lotería de Navidad 2026 desde Zaragoza: el six seven que trajo la fortuna en el Gordo del Niño y \"ahora buscan repetir\"",
+     "url": "https://www.heraldo.es/noticias/aragon/2026/12/20/cuenta-atras-para-loteria-navidad-2026-desde-zaragoza-six-seven-que-trajo-fortuna-gordo-nino-ahora-buscan-repetir-2078585.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Este es el gordo de la Lotería de Navidad más madrugador de la historia: a qué hora salió y cuándo",
+     "url": "https://theobjective.com/loterias/loteria-navidad/2026-12-20/este-es-el-gordo-de-la-loteria-de-navidad-mas-madrugador-de-la-historia-a-que-hora-salio-y-cuando/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Si te toca algún premio \"gordo\" de la Loteria de Navidad, ¿Te puedes quedar sin tu pensión?",
+     "url": "https://www.larazon.es/loteria/loteria-de-navidad/toca-algun-premio-gordo-loteria-navidad-puedes-quedar-pension_202612196b243240a7447d0a78c4f349.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los requisitos que te pide el banco si quieres cobrar un premio ‘gordo’ de la Lotería de Navidad",
+     "url": "https://as.com/actualidad/sorteos/los-requisitos-que-te-pide-el-banco-si-quieres-cobrar-un-premio-gordo-de-la-loteria-de-navidad-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El truco totalmente legal para pagar menos a Hacienda si te toca 'El Gordo' de la Lotería de Navidad 2026",
+     "url": "https://www.mundodeportivo.com/actualidad/20261220/1004264700/truco-totalmente-legal-pagar-hacienda-te-toca-gordo-loteria-navidad-2026-dct.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Qué vivienda me puedo comprar en Valencia si me toca el Gordo de la Lotería de Navidad",
+     "url": "https://www.lasprovincias.es/economia/vivienda-puedo-comprar-valencia-toca-gordo-loteria-20261217013235-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bombos_de_loter%C3%ADa.jpg/1280px-Bombos_de_loter%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "CarlosVdeHabsburgo",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Bombos_de_loter%C3%ADa.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "'La bola negra' gana el Forqué a mejor película y 'El castillo', a mejor serie",
+   "entradilla": "La 32.ª edición de los Premios Forqué, que conceden los productores audiovisuales, se celebró el sábado en el Palacio Municipal de IFEMA Madrid.",
+   "que_ha_pasado": [
+    "'La bola negra', de Javier Calvo y Javier Ambrossi, ganó el premio al mejor largometraje de ficción.",
+    "'El castillo' fue elegida mejor serie; la guionista zaragozana Isabel Peña fue premiada por ella, según Heraldo de Aragón.",
+    "Javier Bardem y Victoria Luengo ganaron los premios de interpretación en cine por 'El ser querido', de Rodrigo Sorogoyen.",
+    "Raúl Arévalo y Carmen Machi ganaron los premios de interpretación en televisión, según El País.",
+    "La gala, presentada por Gorka Otxoa y Rocío Muñoz, abre la temporada de premios del cine español."
+   ],
+   "por_que_importa": "Los Forqué son la primera gran cita de la temporada de premios y suelen anticipar a los favoritos de los Goya.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "premios forqué",
+    "la bola negra",
+    "el castillo",
+    "javier bardem",
+    "cine español"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia cultural sin efectos prácticos para la mayoría de ciudadanos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: palmarés y lugar de la gala",
+     "url": "https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alza-forque-mejor-largometraje-noche-consagra-bardem-ser-querido-20261219235133.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: premios de interpretación en televisión",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: premio a Isabel Peña",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/bola-negra-ser-querido-se-coronan-32-edicion-los-premios-forque-2078661.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "IFEMA Madrid Palacio Municipal",
+   "aviso": null,
+   "id": "ac0848cfa2",
+   "fecha": "2026-12-20T06:55:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "'La Bola Negra' se alza con el Forqué a Mejor Largometraje en una noche que consagra a Bardem y 'El Ser Querido'",
+     "url": "https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alza-forque-mejor-largometraje-noche-consagra-bardem-ser-querido-20261219235133.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La bola negra, La bola negra, La bola negra... Los Forqué también se rinden a La bola negra",
+     "url": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La bola negra y El ser querido se coronan en la 32.ª edición de los Premios Forqué",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/bola-negra-ser-querido-se-coronan-32-edicion-los-premios-forque-2078661.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "\"La bola negra\", premio Forqué a la mejor película y \"El castillo\" a la mejor serie",
+     "url": "https://www.larazon.es/cultura/la-bola-negra-premio-forque-a-la-mejor-pelicula-y-el-castillo-a-la-mejor-serie_202612206b2723d2182d56027db516ea.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Los vecinos del edificio quemado de Campanar reciben las llaves de sus viviendas rehabilitadas",
+   "entradilla": "La entrega de llaves del edificio de Campanar (Valencia), que ardió el 22 de febrero de 2024, se convirtió en un homenaje a las diez víctimas mortales.",
+   "que_ha_pasado": [
+    "El incendio de febrero de 2024 causó diez muertos y afectó a 138 viviendas.",
+    "Más de 400 personas se quedaron sin hogar.",
+    "El edificio ha sido rehabilitado y los vecinos han vuelto a recibir sus llaves.",
+    "El acto sirvió de recuerdo a las víctimas; los vecinos hablaron de \"ilusión para seguir adelante\", según Las Provincias."
+   ],
+   "por_que_importa": "Cierra la etapa de realojo de cientos de personas casi tres años después de uno de los incendios urbanos más graves de España.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "campanar",
+    "valencia",
+    "incendio",
+    "vivienda",
+    "víctimas"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta directamente a los más de 400 vecinos del edificio y a las familias de las víctimas.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: entrega de llaves y datos del incendio",
+     "url": "https://www.larazon.es/comunidad-valenciana/entrega-llaves-rehabilitado-edificio-quemado-campanar-convierte-homenaje-victimas_202612196b2683a4182d56027db4d236.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: reencuentro de los vecinos",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/ilusion-futuro-recuerdo-reencuentro-los-vecinos-edificio-campanar-reanudamos-nuestra-historia_7075696_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Campanar Valencia",
+   "aviso": "El material recibido no precisa la fecha exacta de la entrega ni quién financió la rehabilitación.",
+   "id": "f7f108e6f8",
+   "fecha": "2026-12-20T06:55:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ilusión de futuro y recuerdo en el reencuentro de los vecinos del edificio de Campanar: \"Reanudamos nuestra historia\"",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/ilusion-futuro-recuerdo-reencuentro-los-vecinos-edificio-campanar-reanudamos-nuestra-historia_7075696_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La entrega de llaves del rehabilitado edificio quemado de Campanar (Valencia) se convierte en un homenaje a las víctimas",
+     "url": "https://www.larazon.es/comunidad-valenciana/entrega-llaves-rehabilitado-edificio-quemado-campanar-convierte-homenaje-victimas_202612196b2683a4182d56027db4d236.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Los vecinos regresan al edificio de Campanar: «Tenemos ilusión para seguir adelante»",
+     "url": "https://www.lasprovincias.es/valencia-ciudad/vecinos-regresan-edificio-campanar-20261219121058-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Incendio_Campanar_23-2-2024.jpg/1280px-Incendio_Campanar_23-2-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Agspp",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Incendio_Campanar_23-2-2024.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Real Madrid visita al Deportivo en Riazor con Rüdiger por Huijsen y Vinicius probablemente suplente",
+   "entradilla": "El Real Madrid de Mourinho juega en A Coruña contra el Deportivo en su último partido del año, obligado a ganar tras la victoria del Barcelona ante la Real Sociedad.",
+   "que_ha_pasado": [
+    "Rüdiger sustituirá al lesionado Huijsen en defensa, según AS.",
+    "Mourinho prevé repetir con Camavinga y Tchouameni en el centro del campo.",
+    "Mbappé, Bellingham, Diomande y Güler vuelven al once; Vinicius apunta al banquillo, según AS y La Razón.",
+    "El club cierra 2026 con tres entrenadores y ningún título, según Mundo Deportivo."
+   ],
+   "por_que_importa": "El resultado condiciona la distancia con el Barcelona en la clasificación de Liga.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "deportivo de la coruña",
+    "mourinho",
+    "laliga",
+    "fútbol"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Noticia deportiva sin efectos prácticos más allá de los aficionados.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: alineación probable",
+     "url": "https://as.com/futbol/alineacion-posible-del-real-madrid-contra-el-deportivo-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: balance del año del club",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004264963/once-probable-real-madrid-deportivo-coruna.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio de Riazor",
+   "aviso": "Las alineaciones son previsiones de la prensa deportiva, no confirmadas por el club.",
+   "id": "85a466b53b",
+   "fecha": "2026-12-20T06:55:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Alineación del Real Madrid contra el Deportivo: Mourinho, a elegir entre Diomande y Vinicius",
+     "url": "https://www.larazon.es/deportes/futbol/alineacion-real-madrid-deportivo-mourinho-elegir-diomande-vinicius_202612196b26f738187d0d4959bbb080.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Alineación posible del Real Madrid contra el Deportivo",
+     "url": "https://as.com/futbol/alineacion-posible-del-real-madrid-contra-el-deportivo-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Este es el once probable del Real Madrid ante el Deportivo de la Coruña",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004264963/once-probable-real-madrid-deportivo-coruna.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Los datos robados a Redsys, Renfe, la Agencia Tributaria y LaLiga alimentan nuevas estafas por suplantación",
+   "entradilla": "La información sustraída en los ciberataques de las últimas semanas puede usarse para fraudes más creíbles, y los expertos aconsejan no responder a mensajes sospechosos.",
+   "que_ha_pasado": [
+    "Los ciberataques a Redsys, Renfe, la Agencia Tributaria y LaLiga han expuesto datos personales de usuarios, según El País y Cinco Días.",
+    "Esos datos sirven de materia prima a una industria de estafas cada vez más grande y sofisticada.",
+    "El riesgo principal es la suplantación: mensajes que usan datos reales para parecer legítimos.",
+    "La recomendación de los expertos consultados es clara: ante la duda, \"lo mejor es no hacer nada\"."
+   ],
+   "por_que_importa": "Cualquier cliente de estos servicios puede recibir llamadas, SMS o correos fraudulentos que conocen su nombre o sus datos reales.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "ciberataques",
+    "estafas",
+    "protección de datos",
+    "agencia tributaria",
+    "renfe"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Los servicios afectados los usan millones de personas en toda España.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Que organismos públicos como la Agencia Tributaria sufran filtraciones exige invertir más en la ciberseguridad de la administración y obligar a las empresas a avisar a cada afectado.",
+    "centro": "El problema no es solo el robo, sino el uso posterior de los datos. Falta saber cuántas personas están afectadas en cada caso y qué medidas han tomado los responsables.",
+    "derecha": "Hace falta más capacidad policial y judicial contra las redes de fraude y exigir responsabilidades a quien gestiona mal datos de los ciudadanos, sea público o privado."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: análisis del uso de datos robados en estafas",
+     "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "computer security padlock",
+   "aviso": "Información de un solo grupo editorial (El País y Cinco Días publican el mismo artículo).",
+   "id": "3ad700e3fe",
+   "fecha": "2026-12-20T06:55:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+     "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+     "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Dos diseñadores alemanes ganan el concurso para crear los nuevos billetes de euro",
+   "entradilla": "Gisela Goppel y Florian Toperngpong han ganado el concurso para diseñar el nuevo papel moneda europeo.",
+   "que_ha_pasado": [
+    "Los ganadores son los alemanes Gisela Goppel y Florian Toperngpong.",
+    "Su propuesta será la base de la nueva serie de billetes de euro.",
+    "Los autores dicen que esperan que el nuevo euro \"transmita espíritu de unión\", según la entrevista publicada por El País."
+   ],
+   "por_que_importa": "Los nuevos billetes acabarán en manos de todos los residentes de la zona euro, aunque el material no indica cuándo entrarán en circulación.",
+   "categoria": "economia",
+   "etiquetas": [
+    "euro",
+    "billetes",
+    "banco central europeo",
+    "diseño"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afectará a todos los usuarios del euro, pero sin efectos prácticos inmediatos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: entrevista con los ganadores del concurso",
+     "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "euro banknotes",
+   "aviso": "Información de un solo medio; no incluye fechas de emisión.",
+   "id": "0f9b09d08c",
+   "fecha": "2026-12-20T06:55:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+     "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+     "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Los diez fondos españoles más rentables de 2026 ganan entre un 22 % y un 34 %",
+   "entradilla": "Las estrategias con mejor resultado del año van desde la inversión en valor hasta la biotecnología o la Bolsa asiática.",
+   "que_ha_pasado": [
+    "Los diez fondos de inversión españoles más rentables del año acumulan ganancias de entre el 22 % y el 34 %, según Cinco Días.",
+    "Entre las estrategias ganadoras hay fondos de valor, de biotecnología y de Bolsa asiática.",
+    "El año ha estado marcado por la incertidumbre geopolítica y las dudas sobre la inteligencia artificial."
+   ],
+   "por_que_importa": "Sirve de referencia a ahorradores, aunque la rentabilidad pasada no garantiza la futura.",
+   "categoria": "economia",
+   "etiquetas": [
+    "fondos de inversión",
+    "ahorro",
+    "bolsa",
+    "rentabilidad"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Interesa a los partícipes de fondos; no cambia nada para la mayoría.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: ranking de fondos españoles de 2026",
+     "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-20/los-10-fondos-espanoles-mas-rentables-de-2026-ganancias-de-entre-el-22-y-el-34.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Bolsa de Madrid",
+   "aviso": "Una sola fuente; el material no nombra los fondos.",
+   "id": "64b5d03da1",
+   "fecha": "2026-12-20T06:56:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Los 10 fondos españoles más rentables de 2026: ganancias de entre el 22% y el 34%",
+     "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-20/los-10-fondos-espanoles-mas-rentables-de-2026-ganancias-de-entre-el-22-y-el-34.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los 10 fondos españoles más rentables de 2026: ganancias de entre el 22% y el 34%",
+     "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-20/los-10-fondos-espanoles-mas-rentables-de-2026-ganancias-de-entre-el-22-y-el-34.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bolsa_de_Madrid.jpg/1280px-Bolsa_de_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Bolsa_de_Madrid.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un analista de Rystad Energy no prevé bajadas del diésel sin acuerdos de paz en Rusia u Oriente Próximo",
+   "entradilla": "Jorge León, director de análisis geopolítico de la consultora Rystad Energy, sí espera un petróleo más barato en 2027.",
+   "que_ha_pasado": [
+    "León sostiene que el precio del diésel no bajará salvo que haya un acuerdo de paz en Rusia o en Oriente Próximo.",
+    "Prevé que el crudo se abarate en 2027.",
+    "Advierte de que los precios altos destruirán de forma definitiva parte de la demanda."
+   ],
+   "por_que_importa": "El diésel encarece el transporte de mercancías y el gasto de millones de conductores; esta previsión apunta a que el alivio no llegará pronto.",
+   "categoria": "economia",
+   "etiquetas": [
+    "diésel",
+    "petróleo",
+    "precios",
+    "energía",
+    "rystad energy"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Es una previsión, no un hecho, pero sobre un precio que afecta a gran parte de la población.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "experto",
+     "descripcion": "Entrevista a Jorge León (Rystad Energy) en Cinco Días",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "gas station diesel pump",
+   "aviso": "Es la opinión de un analista, no un dato oficial.",
+   "id": "39de1b4c13",
+   "fecha": "2026-12-20T06:56:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Jorge León (Rystad Energy): “No veremos caídas de precios del diésel a menos que haya acuerdo de paz en Rusia o en Oriente Próximo”",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Jorge León (Rystad Energy): “No veremos caídas de precios del diésel a menos que haya acuerdo de paz en Rusia o en Oriente Próximo”",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Repsol sube un 71 % en 2026 y es la mejor empresa del Ibex en Bolsa",
+   "entradilla": "Los analistas creen que la acción aún tiene recorrido en 2027 gracias al precio del petróleo y al dividendo.",
+   "que_ha_pasado": [
+    "Repsol se revaloriza un 71 % en el año, la mayor subida del Ibex 35, según Cinco Días.",
+    "Los analistas atribuyen parte del resultado al conflicto en Irán, que ha elevado el precio del crudo.",
+    "Ese contexto se ha traducido en más fortaleza financiera y mayor retribución al accionista.",
+    "Las previsiones apuntan a más potencial de la acción en 2027."
+   ],
+   "por_que_importa": "Muestra quién gana con el petróleo caro mientras consumidores y empresas pagan más por el combustible.",
+   "categoria": "economia",
+   "etiquetas": [
+    "repsol",
+    "ibex 35",
+    "bolsa",
+    "petróleo",
+    "dividendos"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a accionistas y al debate sobre beneficios energéticos, sin efectos directos para la mayoría.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Los beneficios extraordinarios de las petroleras salen de una guerra y del precio que pagan los consumidores; justifican un gravamen temporal a las energéticas para repartir el coste.",
+    "centro": "Es una empresa española que gana en un contexto favorable y lo reparte a sus accionistas. La pregunta razonable es si esos beneficios son coyunturales y cómo afecta cualquier impuesto a la inversión.",
+    "derecha": "Una empresa española competitiva y rentable genera empleo, inversión y dividendos para miles de ahorradores; castigarla con impuestos especiales espanta la inversión."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Se opuso al gravamen temporal a las energéticas por considerar que frena la inversión; es de prever que rechace nuevos impuestos ligados a estos beneficios."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Aprobó en su día un gravamen temporal a las energéticas; probablemente defienda que los beneficios extraordinarios contribuyan sin perjudicar la inversión."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Es contrario a subir impuestos a las empresas y pone el foco en bajar la fiscalidad de los carburantes."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Ha defendido hacer permanente un impuesto a los beneficios extraordinarios de las energéticas."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Ha pedido gravar con fuerza los beneficios de las grandes energéticas y más control público del sector."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: evolución de Repsol en Bolsa y previsiones",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Repsol headquarters Madrid",
+   "aviso": "Una sola fuente; las posturas de los partidos son estimaciones según su historial público.",
+   "id": "0d4bcc7d29",
+   "fecha": "2026-12-20T06:56:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Montse Lluis, la negociadora de Vox con el PP para formar el próximo Gobierno",
+   "entradilla": "La dirigente de Vox, poco conocida para el público, representa al partido en la negociación con el PP y en el traspaso de poderes en La Moncloa.",
+   "que_ha_pasado": [
+    "Montse Lluis fue la persona elegida por Vox para participar en la mesa del traspaso de poderes en La Moncloa, según ABC.",
+    "Participa también en la negociación con el PP sobre el futuro Gobierno de España.",
+    "Fue directiva de la COPE y la fichó para Vox Kiko Méndez-Monasterio, asesor y empresario, según El País.",
+    "ABC la describe como la persona que \"resuelve todo\" en el partido."
+   ],
+   "por_que_importa": "De esta negociación depende la forma del próximo Gobierno tras las elecciones del 29 de noviembre.",
+   "categoria": "politica",
+   "etiquetas": [
+    "vox",
+    "pp",
+    "montse lluis",
+    "negociación de gobierno",
+    "santiago abascal"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Es un perfil, pero de una persona clave en la formación del Gobierno.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Que Vox tenga asiento en la negociación del Gobierno da poder a un partido con posiciones contrarias a derechos que la izquierda considera conquistados; pide transparencia sobre lo que se pacta.",
+    "centro": "Lo relevante no es la persona sino lo que se negocia: qué cargos, programa y condiciones acuerdan PP y Vox. Falta que ambas partes lo hagan público.",
+    "derecha": "Es la consecuencia lógica del resultado electoral: el votante de derechas pidió un cambio de Gobierno y negociar con profesionales discretos es señal de seriedad."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Necesita a Vox para gobernar, pero previsiblemente quiere limitar su peso en el Gobierno y su influencia en el programa."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Rechaza un Gobierno con participación o apoyo de Vox y lo presentará como un retroceso."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Defiende que su resultado le da derecho a influir en el programa y, en su caso, a entrar en el Gobierno."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Se opone a cualquier pacto PP-Vox por considerar que pone en riesgo derechos sociales y de igualdad."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Rechaza frontalmente un Gobierno apoyado por Vox."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: perfil de Montse Lluis y su papel en la negociación",
+     "url": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: trayectoria de Montse Lluis",
+     "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "PP y Vox negocian la formación del Gobierno; Montse Lluis representa a Vox en esa mesa y en el traspaso de poderes."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Moncloa",
+   "aviso": "Las posturas de los partidos son estimaciones según su historial público, no declaraciones.",
+   "id": "56de4636ee",
+   "fecha": "2026-12-20T06:56:01+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+     "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Montse Lluis, la 'legionaria' de Abascal que resuelve todo en Vox",
+     "url": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 0,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Former_Palacio_de_La_Moncloa_damaged_during_Spanish_Civil_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Anonymous Unknown author",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Former_Palacio_de_La_Moncloa_damaged_during_Spanish_Civil_War.jpg"
+   },
    "generado_por": "claude-suscripcion"
   }
  ]
