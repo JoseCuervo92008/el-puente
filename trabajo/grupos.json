@@ -1,125 +1,391 @@
 [
  {
-  "id": "78b9ed0102",
+  "id": "8869bfbf6c",
   "articulos": [
    {
-    "id": "c5aa729e30cb",
-    "fuente": "heraldo",
-    "titulo": "Cuenta atrás para la Lotería de Navidad 2026 desde Zaragoza: el six seven que trajo la fortuna en el Gordo del Niño y \"ahora buscan repetir\"",
-    "entradilla": "Desde la administración El Rosario, en la calle Don Jaime I, recuerdan que \"los últimos días son muy intensos\": \"Una mujer vino buscando el 06703, que le dio el primer premio del Niño gracias a su hijo\".",
-    "url": "https://www.heraldo.es/noticias/aragon/2026/12/20/cuenta-atras-para-loteria-navidad-2026-desde-zaragoza-six-seven-que-trajo-fortuna-gordo-nino-ahora-buscan-repetir-2078585.html",
-    "fecha": "2026-12-20T05:00:00+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "3ad4f68c9e22",
-    "fuente": "theobjective",
-    "titulo": "Este es el gordo de la Lotería de Navidad más madrugador de la historia: a qué hora salió y cuándo",
-    "entradilla": "El Gordo más madrugador de la historia de la Lotería de Navidad salió el 22 de diciembre de 2004, unos 16 minutos después de empezar el […]",
-    "url": "https://theobjective.com/loterias/loteria-navidad/2026-12-20/este-es-el-gordo-de-la-loteria-de-navidad-mas-madrugador-de-la-historia-a-que-hora-salio-y-cuando/",
-    "fecha": "2026-12-20T04:30:00+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "d67e7c78d2be",
-    "fuente": "larazon",
-    "titulo": "Si te toca algún premio \"gordo\" de la Loteria de Navidad, ¿Te puedes quedar sin tu pensión?",
-    "entradilla": "La Ley es clara al respecto y determina como afecta el cobro de grandes premios del sorteo navideño a tu pensión",
-    "url": "https://www.larazon.es/loteria/loteria-de-navidad/toca-algun-premio-gordo-loteria-navidad-puedes-quedar-pension_202612196b243240a7447d0a78c4f349.html",
-    "fecha": "2026-12-19T18:00:18+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "666ee1bd8c46",
-    "fuente": "as",
-    "titulo": "Los requisitos que te pide el banco si quieres cobrar un premio ‘gordo’ de la Lotería de Navidad",
-    "entradilla": "Si juegas a la lotería con amigos, familiares o compañeros de trabajo y resultas agraciado, es importante conocer los requisitos para cobrar el premio de forma segura.",
-    "url": "https://as.com/actualidad/sorteos/los-requisitos-que-te-pide-el-banco-si-quieres-cobrar-un-premio-gordo-de-la-loteria-de-navidad-f202612-n/",
-    "fecha": "2026-12-19T19:00:00+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "fad265986ba0",
-    "fuente": "mundodeportivo",
-    "titulo": "El truco totalmente legal para pagar menos a Hacienda si te toca 'El Gordo' de la Lotería de Navidad 2026",
-    "entradilla": "Ganar 'El Gordo' de la Lotería de Navidad es uno de los grandes sueños de muchos españoles, aunque el premio no llega íntegro al bolsillo del afortunado. Hacienda se queda con una parte importante del dinero y, en el caso del primer premio, los 400.000 euros por décimo se reducen a 328.000 después de impuestos. En esta edición, la Lotería de Navidad reparte un total de 2.870 millones de euros en p",
-    "url": "https://www.mundodeportivo.com/actualidad/20261220/1004264700/truco-totalmente-legal-pagar-hacienda-te-toca-gordo-loteria-navidad-2026-dct.html",
-    "fecha": "2026-12-20T07:00:00+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "4a860a6230cc",
-    "fuente": "lasprovincias",
-    "titulo": "Qué vivienda me puedo comprar en Valencia si me toca el Gordo de la Lotería de Navidad",
-    "entradilla": "",
-    "url": "https://www.lasprovincias.es/economia/vivienda-puedo-comprar-valencia-toca-gordo-loteria-20261217013235-nt.html",
-    "fecha": "2026-12-20T01:32:55+01:00",
-    "medio": "Las Provincias",
-    "linea": "centro-derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 3,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 8.73
- },
- {
-  "id": "381c8b1cfe",
-  "articulos": [
-   {
-    "id": "f52b77370aef",
+    "id": "a5a9a36f4571",
     "fuente": "elpais",
-    "titulo": "‘La bola negra’, la serie ‘El castillo’ y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
-    "entradilla": "Los galardones de los productores confirman el buen año del audiovisual español. Raúl Arévalo y Carmen Machi ganan los premios de interpretación en televisión",
-    "url": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html",
-    "fecha": "2026-12-19T22:47:08+00:00",
+    "titulo": "Más de 300 coches eléctricos dañados por el temporal marítimo en el puerto de Gijón",
+    "entradilla": "El fuerte oleaje arranca unos 60 metros del espaldón de hormigón y deja un hueco a través del cual el agua ha rebasado la estructura",
+    "url": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
+    "fecha": "2026-12-20T09:33:58+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "1e804c08761e",
-    "fuente": "elespanol",
-    "titulo": "'La bola negra' y la serie 'El castillo' se imponen en los Premios Forqué 2026",
-    "entradilla": "La película española del año inaugura la temporada de premios con el galardón más importante de la noche. Javier Bardem y Victoria Luengo, protagonistas de 'El ser querido', triunfan en los premios de interpretación. Más información: Premios Forqué 2026: la lista completa de todos los ganadores",
-    "url": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
-    "fecha": "2026-12-19T23:34:07+01:00",
-    "medio": "El Español",
+    "id": "90fa6ac5e312",
+    "fuente": "lavanguardia",
+    "titulo": "Arden más de 300 coches eléctricos chinos en un incendio en el puerto de Gijón por el temporal",
+    "entradilla": "El Principado de Asturias ha desactivado el plan territorial de emergencias en situación 1 porque el incendio se encuentra controlado y ya no tiene llama",
+    "url": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html",
+    "fecha": "2026-12-20T08:57:54+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "736978f0f2d3",
+    "fuente": "eldiario",
+    "titulo": "El temporal y un incendio dejan más de 300 vehículos eléctricos dañados en el puerto de Gijón",
+    "entradilla": "Sesenta metros del dique norte del puerto del Musel se han visto afectados por la fuerza del mar Aemet activa el aviso rojo en Galicia, Asturias, Cantabria y Euskadi por el fuerte temporal marítimo El temporal marítimo ha producido daños en 320 vehículos eléctricos almacenados en el Puerto de Gijón, 255 como consecuencia de un incendio declarado en las instalaciones y en torno a 70 por desplazarse",
+    "url": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
+    "fecha": "2026-12-20T11:40:36+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "0e193c699c94",
+    "fuente": "elmundo",
+    "titulo": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
+    "entradilla": "En la zona había un total de 4.400 vehículos, según el primer balance de las autoridades portuarias Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
+    "fecha": "2026-12-20T10:05:11+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "4b696bc71e32",
+    "fuente": "abc",
+    "titulo": "Arden cientos de coches eléctricos en el Puerto de Gijón a causa del temporal y el oleaje",
+    "entradilla": "El temporal que azota la costa del Principado ha provocado esta pasada noche un importante incendio en el Puerto de El Musel en Gijón, donde han ardido numerosos vehículos chinos que habían llegado a la terminal esta pasada semana para su distribución.El Centro de Coordinación de Emergencias recibió el aviso de la autoridad portuaria del Musel a las 3:50 horas y el suceso obligó a decretar el paso",
+    "url": "https://www.abc.es/espana/asturias/arden-cientos-coches-electricos-puerto-gijon-causa-20261220124509-nt.html",
+    "fecha": "2026-12-20T12:59:32+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "8bde65f75b75",
+    "fuente": "xataka",
+    "titulo": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+    "entradilla": "Esta madrugada, el puerto de Gijón era un apocalipsis de lluvia, oleaje y llamas. El temporal, con fuertes olas, arrancó aproximadamente 60 metros del espaldón de hormigón del dique norte de El Musel, como detalla La Nueva España , lo que dejó un hueco por el que rebasaron las olas, llegando hasta una zona de ampliación donde desde hace días hay miles de coches eléctricos chinos a la espera de su ",
+    "url": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+    "fecha": "2026-12-20T11:44:00+01:00",
+    "medio": "Xataka",
+    "linea": "sin-linea",
+    "nota": 7
+   },
+   {
+    "id": "5bd2659f4272",
+    "fuente": "heraldo",
+    "titulo": "El temporal marítimo causa daños en más de 300 coches eléctricos en el puerto de Gijón",
+    "entradilla": "Asturias afronta un temporal marítimo que deja olas de hasta diez metros de altura, lo que ha llevado a activar el Plan Territorial de Emergencias.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/20/temporal-maritimo-causa-danos-mas-300-coches-electricos-puerto-gijon-2078695.html",
+    "fecha": "2026-12-20T12:36:11+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "e0408a202237",
+    "fuente": "20minutos",
+    "titulo": "Arden más de 300 vehículos en el Puerto de Gijón por el oleaje y el incendio obliga a los Bomberos a trabajar bajo una nube tóxica",
+    "entradilla": "El Centro de Coordinación de Emergencias ha recibido el aviso de la autoridad portuaria del Musel a las 2.50 horas.",
+    "url": "https://www.20minutos.es/asturias/arden-mas-300-vehiculos-puerto-gijon-por-oleaje-incendio-obliga-los-bomberos-trabajar-bajo-una-nube-toxica_7075813_0.html",
+    "fecha": "2026-12-20T11:46:06+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "2c277df932f7",
+    "fuente": "theobjective",
+    "titulo": "El temporal deja 320 vehículos eléctricos dañados en el puerto de Gijón",
+    "entradilla": "La Autoridad Portuaria de Gijón ha informado este domingo de los daños causados por el temporal al dique norte del puerto gijonés de El Musel y […]",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-20/temporal-maritimo-coches-electricos-gijon/",
+    "fecha": "2026-12-20T11:16:28+00:00",
+    "medio": "The Objective",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "168972731c90",
+    "id": "4e4213f3638b",
+    "fuente": "larazon",
+    "titulo": "Arden numerosos vehículos eléctricos chinos en el Puerto de El Musel (Gijón) a causa del temporal y el oleaje",
+    "entradilla": "El viento provocó un incendio",
+    "url": "https://www.larazon.es/sociedad/arden-numerosos-vehiculos-electricos-chinos-puerto-musel-gijon-causa-temporal-oleaje_202612206b27948aa7447d0a78c6813a.html",
+    "fecha": "2026-12-20T09:40:41+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "ac1555cb5a85",
+    "fuente": "libertaddigital",
+    "titulo": "El temporal rompe el dique del Puerto de Gijón y provoca el incendio de 255 coches eléctricos",
+    "entradilla": "Un total de 320 vehículos eléctricos almacenados en las instalaciones de El Musel han resultado afectados.",
+    "url": "https://www.libertaddigital.com/sucesos/2026-12-20/el-temporal-rompe-el-dique-del-puerto-de-gijon-y-provoca-el-incendio-de-255-coches-electricos-7507832/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-20T11:45:51+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 4,
+   "derecha": 5
+  },
+  "vertical": null,
+  "relevancia": 15.35
+ },
+ {
+  "id": "bf4224d28d",
+  "articulos": [
+   {
+    "id": "00e0c38c3bf9",
+    "fuente": "europapress",
+    "titulo": "Cinco heridos, uno de ellos grave por presunta arma de fuego, en una agresión en un bar en el distrito Latina",
+    "entradilla": "Cinco personas --entre ellas tres hombres y dos mujeres-- han resultado heridas, una de ellas de carácter grave por presunta arma de fuego, en una agresión registrada poco antes de las 23.00 de este sábado en un bar de la calle Carpesa, en el distrito madrileño de Latina, según han informado los servicios de Emergencias Madrid a Europa Press.",
+    "url": "https://www.europapress.es/madrid/noticia-cinco-heridos-ellos-grave-presunta-arma-fuego-agresion-bar-distrito-latina-20261220025306.html",
+    "fecha": "2026-12-20T01:53:06+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "0fcb8be20052",
+    "fuente": "lavanguardia",
+    "titulo": "Cinco heridos, uno de ellos grave, en una agresión en un bar en el distrito de Latina",
+    "entradilla": "La Policía Nacional se ha hecho cargo de la investigación para esclarecer lo sucedido y localizar a los responsables",
+    "url": "https://www.lavanguardia.com/local/madrid/20261220/11713275/cinco-heridos-grave-agresion-bar-distrito-latina-madrid.html",
+    "fecha": "2026-12-20T09:43:18+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "93a973dad6d9",
+    "fuente": "elconfidencial",
+    "titulo": "Cinco heridos, uno de ellos grave por presunta arma de fuego, en un bar en el distrito Latina",
+    "entradilla": "Los servicios de Emergencias atendieron a varias víctimas durante la noche; dos requirieron traslado hospitalario y la Policía Nacional investiga el suceso",
+    "url": "https://www.elconfidencial.com/espana/madrid/2026-12-20/cinco-heridos-disparo-bar-latina-1tna-1tps_4488587/",
+    "fecha": "2026-12-20T09:14:00+01:00",
+    "medio": "El Confidencial",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "6178cb44ae5c",
+    "fuente": "elmundo",
+    "titulo": "Un tiroteo en un bar de Latina deja cinco heridos, uno de ellos grave con un disparo en la cara",
+    "entradilla": "La Policía Nacional investiga lo sucedido en un establecimiento de la calle Carpesa, donde tres hombres y dos mujeres han resultado heridos Leer",
+    "url": "https://www.elmundo.es/madrid/2026/12/20/6b276b87fdddffe1218b4571.html",
+    "fecha": "2026-12-20T06:58:16+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "5794bf28f8dc",
+    "fuente": "heraldo",
+    "titulo": "Cinco heridos, uno de ellos grave por arma de fuego, en una agresión en un bar de La Latina",
+    "entradilla": "La Policía Nacional se ha hecho cargo de la investigación para esclarecer lo sucedido y localizar a los responsables.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/20/cinco-heridos-uno-grave-por-presunta-arma-fuego-agresion-bar-latina-madrid-2078671.html",
+    "fecha": "2026-12-20T09:16:11+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "eb94a16348b4",
+    "fuente": "20minutos",
+    "titulo": "Cinco heridos, uno grave por posible arma de fuego, en una agresión en un bar de Latina",
+    "entradilla": "Un joven de 22 años presenta una herida grave en la cara por un posible disparo. La Policía Nacional investiga lo ocurrido.",
+    "url": "https://www.20minutos.es/madrid/cinco-heridos-uno-grave-por-posible-arma-fuego-una-agresion-un-bar-latina_7075792_0.html",
+    "fecha": "2026-12-20T10:22:22+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "604ea9fc01c1",
+    "fuente": "theobjective",
+    "titulo": "Cinco heridos, uno de ellos grave, en una agresión en un bar de Madrid",
+    "entradilla": "Cinco personas –entre ellas tres hombres y dos mujeres– han resultado heridas, una de ellas de carácter grave por presunta arma de fuego, en una agresión […]",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-20/cinco-heridos-grave-agresion-bar-madrid/",
+    "fecha": "2026-12-20T08:03:53+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "53ee0682004a",
+    "fuente": "diariodesevilla",
+    "titulo": "Un terremoto de 5,7 deja cinco heridos en el este de Turquía",
+    "entradilla": "El seísmo, con epicentro en la provincia de Van, ha provocado daños en edificios y el derrumbe de varios establos, además de más de 70 réplicas Un terremoto de magnitud 7,2 sacude el norte de Japón",
+    "url": "https://www.diariodesevilla.es/mundo/terremoto-cinco-heridos-turquia_0_2008782409.html",
+    "fecha": "2026-12-20T09:59:24+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "a7f4ef3da37e",
+    "fuente": "libertaddigital",
+    "titulo": "Un tiroteo en un bar de Madrid deja cinco heridos, uno grave con un disparo en la cara",
+    "entradilla": "La víctima más grave es un joven de 22 años que presenta una herida en la cara aparentemente provocada por un disparo.",
+    "url": "https://www.libertaddigital.com/madrid/2026-12-20/un-tiroteo-en-un-bar-de-madrid-deja-cinco-heridos-uno-grave-con-un-disparo-en-la-cara-7507785/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-20T10:12:28+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 6,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 11.83
+ },
+ {
+  "id": "c5cef0a72f",
+  "articulos": [
+   {
+    "id": "40a3fe51eaa7",
+    "fuente": "elpais",
+    "titulo": "Lo que se sabe de la boda de Tini Stoessel y Rodrigo de Paul: invitados, estilismos y la sonada ausencia de los padres de la cantante",
+    "entradilla": "A la ceremonia simbólica, oficiada por el hermano del futbolista, han asistido compañeros de profesión del deportista y la artista, como Leo Messi y la española Lola Índigo",
+    "url": "https://elpais.com/gente/2026-12-20/lo-que-se-sabe-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-invitados-estilismos-y-la-sonada-ausencia-de-los-padres-de-la-cantante.html",
+    "fecha": "2026-12-20T10:26:08+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "bdbe4a5c3c2b",
+    "fuente": "lavanguardia",
+    "titulo": "Rodrigo De Paul y Tini Stoessel celebran su boda en Argentina",
+    "entradilla": "A la fiesta fueron invitadas unas 300 personas, entre ellas, Messi",
+    "url": "https://www.lavanguardia.com/gente/20261220/11713273/rodrigo-paul-tini-stoessel-boda-argentina.html",
+    "fecha": "2026-12-20T08:59:59+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "7b49eb073450",
+    "fuente": "abc",
+    "titulo": "Así ha sido la boda de Tini Stoessel y Rodrigo de Paul: dos vestidos de novia, Messi entre los invitados y sin sus padres",
+    "entradilla": "Tini Stoessel (29 años) y Rodrigo de Paul (32) se han dado el 'sí, quiero'. Después de meses de especulaciones sobre los detalles de la que prometía ser una de las bodas del año en Argentina, la cantante y el futbolista del Inter Miami han celebrado su enlace este sábado en El Dok Haras, una exclusiva finca situada a unos 90 kilómetros de Buenos Aires.Una celebración que los novios han querido div",
+    "url": "https://www.abc.es/gente/boda-tini-stoessel-rodrigo-paul-dos-vestidos-20261220122216-nt.html",
+    "fecha": "2026-12-20T12:22:17+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "31a53cd69993",
+    "fuente": "as",
+    "titulo": "Así ha sido la boda secreta de Tini y Rodrigo de Paul: 300 invitados y una norma muy estricta",
+    "entradilla": "La celebración, inspirada en la película de Disney ‘Enredados’, contó con la presencia de Messi y Antonela Roccuzzo, Lola Índigo y María Becerra, entre otros.",
+    "url": "https://as.com/tikitakas/famosos/asi-ha-sido-la-boda-secreta-de-tini-y-rodrigo-de-paul-300-invitados-y-una-norma-muy-estricta-f202612-n/",
+    "fecha": "2026-12-20T11:09:13+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "7f1418cb71a8",
+    "fuente": "libertaddigital",
+    "titulo": "Rodrigo De Paul y Tini Stoessel se casan en Argentina en una fiesta con Messi entre los asistentes",
+    "entradilla": "El futbolista del Inter Miami y la cantante celebraron su enlace en una finca cerca de Buenos Aires, con Lionel Messi entre los asistentes.",
+    "url": "https://www.libertaddigital.com/chic/corazon/2026-12-20/rodrigo-de-paul-y-tini-stoessel-se-casan-en-argentina-en-una-fiesta-con-messi-entre-los-asistentes-7507764/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-20T08:51:28+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   },
+   {
+    "id": "4b24c7641a9c",
+    "fuente": "hola",
+    "titulo": "Tini Stoessel y Rodrigo De Paul ya se han casado: los detalles de su boda blindada con Leo Messi entre los invitados",
+    "entradilla": "La cantante (29 años) y el futbolista (32) han sellado su amor arropados por familiares y amigos en una lujosa finca rodeada de naturaleza",
+    "url": "https://www.hola.com/actualidad/20261220942070/tini-stoessel-rodrigo-paul-boda-detalles-messi-invitados/",
+    "fecha": "2026-12-20T12:30:00+00:00",
+    "medio": "¡Hola!",
+    "linea": "sin-linea",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 3,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 10.3
+ },
+ {
+  "id": "78233cadc1",
+  "articulos": [
+   {
+    "id": "c4afff9be41d",
+    "fuente": "eldiario",
+    "titulo": "Muere una mujer de 82 años en un incendio en una vivienda en Pamplona",
+    "entradilla": "Diez personas han sido trasladadas al Hospital Universitario de Navarra, una de ellas con pronóstico grave Una mujer de 82 años ha fallecido la madrugada de este domingo y diez personas han sido trasladadas al Hospital Universitario de Navarra, una de ellas con pronóstico grave, tras producirse un incendio en una vivienda en Pamplona. El fuego se ha originado en una habitación de una vivienda del ",
+    "url": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html",
+    "fecha": "2026-12-20T10:10:01+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "80ace880892e",
+    "fuente": "elconfidencial",
+    "titulo": "Un incendio en una vivienda en Pamplona deja una muerte, un herido grave y siete atendidos en Urgencias",
+    "entradilla": "Un fuego registrado en Pamplona deja víctima mortal y causa intoxicaciones por humo entre vecinos del edificio, mientras los bomberos rescatan a varios residentes",
+    "url": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
+    "fecha": "2026-12-20T13:52:00+01:00",
+    "medio": "El Confidencial",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "161cba2023ed",
+    "fuente": "elmundo",
+    "titulo": "Una mujer muerta, un herido grave y siete atendidos en Urgencias por un incendio en un piso de Pamplona",
+    "entradilla": "El herido grave está ingresado en la UCI con quemaduras de primer grado en el torso Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/20/6b27cb40fc6c832f3e8b457b.html",
+    "fecha": "2026-12-20T13:34:10+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "b628042452a5",
+    "fuente": "larazon",
+    "titulo": "Fallece una mujer de 82 años en un incendio en una vivienda en Pamplona",
+    "entradilla": "Diez personas han sido trasladadas al Hospital Universitario de Navarra, una de ellas con pronóstico grave",
+    "url": "https://www.larazon.es/sociedad/fallece-mujer-82-anos-incendio-vivienda-pamplona_202612206b27a046e379b114e4e10e0f.html",
+    "fecha": "2026-12-20T10:30:46+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "287df557bb9a",
     "fuente": "eldebate",
-    "titulo": "Las 5 mejor vestidas de los Premios Forqué 2026",
+    "titulo": "Fallece una mujer y diez personas son hospitalizadas tras el incendio de una vivienda en Pamplona",
     "entradilla": "",
-    "url": "https://www.eldebate.com/estilo-vida/moda/20261219/5-mejor-vestidas-premios-forque-2026_493645.html",
-    "fecha": "2026-12-19T22:17:08+01:00",
+    "url": "https://www.eldebate.com/espana/20261220/fallece-mujer-diez-personas-son-hospitalizadas-incendio-vivienda-pamplona_493681.html",
+    "fecha": "2026-12-20T10:52:32+01:00",
     "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "d148f9f20a9f",
+    "id": "65ff3a9b1313",
     "fuente": "diariodesevilla",
-    "titulo": "'La bola negra' triunfa en los Premios Forqué",
-    "entradilla": "Victoria Luengo y Javier Bardem ganaron en las categorías interpretativas por 'El ser querido'. Un Villeneuve exhausto remata una trilogía colosal",
-    "url": "https://www.diariodesevilla.es/ocio/bola-negra-triunfa-premios-forque_0_2008781217.html",
-    "fecha": "2026-12-20T03:06:06+01:00",
+    "titulo": "Una mujer de 82 años muere en un incendio en una vivienda de Pamplona",
+    "entradilla": "Un hombre de 56 años permanece en la UCI en estado grave y otras siete personas continúan en Urgencias por inhalación de humo; dos afectados ya han recibido el alta Detenidos tres pasajeros en el aeropuerto de Murcia con seis kilos de hachís en el es",
+    "url": "https://www.diariodesevilla.es/sociedad/mujer-82-anos-muere-incendio_0_2008782734.html",
+    "fecha": "2026-12-20T11:02:19+01:00",
     "medio": "Diario de Sevilla",
     "linea": "centro",
     "nota": 6
@@ -127,71 +393,26 @@
   ],
   "cobertura": {
    "izquierda": 1,
-   "centro": 1,
-   "derecha": 2
+   "centro": 2,
+   "derecha": 3
   },
   "vertical": null,
-  "relevancia": 8.3
+  "relevancia": 10.3
  },
  {
-  "id": "ac0848cfa2",
+  "id": "80b86b0a2f",
   "articulos": [
    {
-    "id": "25c6391c84b7",
-    "fuente": "europapress",
-    "titulo": "'La Bola Negra' se alza con el Forqué a Mejor Largometraje en una noche que consagra a Bardem y 'El Ser Querido'",
-    "entradilla": "'La bola negra', de Javier Calvo y Javier Ambrossi, se ha alzado este sábado con el Premio Forqué a Mejor Largometraje de Ficción en la 32ª edición de estos galardones, celebrada en el Palacio Municipal de IFEMA Madrid, en una gala que ha tenido también como grandes protagonistas a Javier Bardem y 'El ser querido', de Rodrigo Sorogoyen, y que ha reconocido algunos de los trabajos más destacados de",
-    "url": "https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alza-forque-mejor-largometraje-noche-consagra-bardem-ser-querido-20261219235133.html",
-    "fecha": "2026-12-19T22:51:33+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
+    "id": "5fe6b603e81f",
+    "fuente": "lavanguardia",
+    "titulo": "La alfombra roja valora los mejores trabajos de los nominados en los Premios Forqué de cine",
+    "entradilla": "Pedimos a actrices y actores que escojan cuál es el trabajo que más les ha gustado o sorprendido de sus compañeros nominados: junto con ‘La bola negra’, Guitarricadelafuente y ‘El castillo’ son los ganadores",
+    "url": "https://www.lavanguardia.com/gente/20261220/11713251/forque-actores-nominados-companeros-el-castillo-guitarricadelafuente.html",
+    "fecha": "2026-12-20T00:57:44+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
     "nota": 8
    },
-   {
-    "id": "bec610fa1f95",
-    "fuente": "elmundo",
-    "titulo": "La bola negra, La bola negra, La bola negra... Los Forqué también se rinden a La bola negra",
-    "entradilla": "La película de Javier Calvo y Javier Ambrossi sigue en su empeño monopolizador y se hacen con el premio de los productores al lado de la serie El castillo Leer",
-    "url": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
-    "fecha": "2026-12-19T23:54:56+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "6517ab2139c3",
-    "fuente": "heraldo",
-    "titulo": "La bola negra y El ser querido se coronan en la 32.ª edición de los Premios Forqué",
-    "entradilla": "El filme de Javier Ambrossi y Javier Calvo ganó en el apartado de mejor largometraje y Javier Bardem y Victoria se llevaron sendos galardones. La zaragozana Isabel Peña, premiada por la serie El castillo.",
-    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/bola-negra-ser-querido-se-coronan-32-edicion-los-premios-forque-2078661.html",
-    "fecha": "2026-12-20T03:07:41+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "b6bc29c8aa59",
-    "fuente": "larazon",
-    "titulo": "\"La bola negra\", premio Forqué a la mejor película y \"El castillo\" a la mejor serie",
-    "entradilla": "'La bola negra', premio Forqué a la mejor película y 'El castillo' a la mejor serie",
-    "url": "https://www.larazon.es/cultura/la-bola-negra-premio-forque-a-la-mejor-pelicula-y-el-castillo-a-la-mejor-serie_202612206b2723d2182d56027db516ea.html",
-    "fecha": "2026-12-20T01:40:00+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 2
-  },
-  "vertical": null,
-  "relevancia": 6.9
- },
- {
-  "id": "21f0733e5f",
-  "articulos": [
    {
     "id": "ac4b4d4c42c2",
     "fuente": "heraldo",
@@ -204,14 +425,14 @@
     "nota": 7
    },
    {
-    "id": "831f76798f26",
-    "fuente": "larazon",
-    "titulo": "De Kira Miró a Ana Rujas: los mejores looks de los Premios Forqué 2026",
-    "entradilla": "Madrid se ha convertido una vez más en el epicentro del glamour y el cine español. Repasamos los mejores estilismos de la alfombra roja de los galardones",
-    "url": "https://www.larazon.es/lifestyle/moda/mejores-looks-premios-forque-2026_202612196b26c748ca3ee244ee07f822.html",
-    "fecha": "2026-12-19T19:04:56+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
+    "id": "a39dd6486a94",
+    "fuente": "20minutos",
+    "titulo": "De Ana Rujas a Macarena García: los mejores looks de las artistas en los Premios Forqué 2026",
+    "entradilla": "Anoche se celebraron los Premios José María Forqué en el Palacio Municipal de IFEMA y hacemos un repaso por los mejores looks.",
+    "url": "https://www.20minutos.es/mujer/moda/ana-rujas-macarena-garcia-los-mejores-looks-las-artistas-los-premios-forque-2026_7075788_0.html",
+    "fecha": "2026-12-20T10:09:01+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
     "nota": 6
    },
    {
@@ -224,6 +445,544 @@
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
+   },
+   {
+    "id": "1225683ba18b",
+    "fuente": "mundodeportivo",
+    "titulo": "Los mejores 'looks' de los Premios Forqué 2026",
+    "entradilla": "' La bola negra' , la película dirigida por Javier Calvo y Javier Ambrossi, se ha coronado como la gran vencedora de los Premios Forqué al hacerse con el galardón a mejor largometraje de ficción. La cinta de Los Javis partía como la gran favorita de la noche con cinco nominaciones, aunque finalmente solo ha conseguido el premio más importante de la gala. Guitarricadelafuente, Penélope Cruz y Lola ",
+    "url": "https://www.mundodeportivo.com/elotromundo/gente/20261220/1004265172/mejores-looks-premios-forque-2026-bola-negra-consigue-premio-mejor-largometraje-ficcion-galeria-dct.html",
+    "fecha": "2026-12-20T09:09:32+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "2c3d75a38c66",
+    "fuente": "libertaddigital",
+    "titulo": "De Mar Saura, Juana Acosta o Ariadne Artiles: la espectacular alfombra roja de los Premios Forqué",
+    "entradilla": "La 32ª edición de los Premios Forqué 2026 ha vuelto a reunir a las grandes figuras del cine y la televisión en una noche inolvidable donde la moda ha tenido un papel relevante y nos ha dejado looks muy variados y elegantes.",
+    "url": "https://www.libertaddigital.com/chic/corazon/2026-12-20/de-mar-saura-juana-acosta-o-ariadne-artiles-la-espectacular-alfombra-roja-de-los-premios-forque-7507797/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-20T10:46:21+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   },
+   {
+    "id": "ef54a1f2c67d",
+    "fuente": "hola",
+    "titulo": "Premios Forqué 2026: de Ariadne Artiles a Juana Acosta, los mejores looks en su espectacular alfombra roja",
+    "entradilla": "Analizamos al detalle los estilismos de las actrices y demás invitadas a esta emocionante cita con el cine español",
+    "url": "https://www.hola.com/moda/20261219942033/premios-forque-2026-mejor-vestidas-alfombra-roja-looks/",
+    "fecha": "2026-12-19T18:39:20+00:00",
+    "medio": "¡Hola!",
+    "linea": "sin-linea",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 6,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 9.73
+ },
+ {
+  "id": "345b896de3",
+  "articulos": [
+   {
+    "id": "c3fb07e0a8af",
+    "fuente": "lavanguardia",
+    "titulo": "Una pelea multitudinaria en el metro de Barcelona deja un herido grave por arma blanca",
+    "entradilla": "Los Mossos d'Esquadra cerraron la estación de La Sagrera de forma momentánea",
+    "url": "https://www.lavanguardia.com/local/barcelona/20261220/11713303/pelea-multitudinaria-metro-barcelona-deja-herido-grave-arma-blanca.html",
+    "fecha": "2026-12-20T11:06:42+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "52a895a78f50",
+    "fuente": "abc",
+    "titulo": "Al menos un herido y siete detenidos, seis de ellos menores, en una pelea multitudinaria en el metro de Barcelona",
+    "entradilla": "Una pelea multitudinaria en la estación de Metro de la Sagrera de Barcelona este sábado sobre las 23 horas ha dejado a un joven herido por arma blanca y 7 detenidos, 6 menores y un joven de 22 años, han informado fuentes de los Mossos d'Esquadra a Europa Press.La pelea entre grupos se habría iniciado en el andén de la estación de la L5 de Metro , que quedó cerrada durante un rato tras el incidente",
+    "url": "https://www.abc.es/espana/cataluna/herido-siete-detenidos-seis-menores-pelea-multitudinaria-20261220114412-nt.html",
+    "fecha": "2026-12-20T11:44:13+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "d02e79454ced",
+    "fuente": "20minutos",
+    "titulo": "Una pelea multitudinaria en el metro de Barcelona deja un herido y siete detenidos, seis de ellos menores",
+    "entradilla": "El enfrentamiento entre dos grupos obligó a cerrar temporalmente la estación de La Sagrera. La víctima sufrió heridas de arma blanca y fue trasladada al hospital.",
+    "url": "https://www.20minutos.es/cataluna/barcelona/una-pelea-multitudinaria-metro-barcelona-deja-un-herido-siete-detenidos-seis-ellos-menores_7075806_0.html",
+    "fecha": "2026-12-20T11:12:58+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "44ca15d28120",
+    "fuente": "theobjective",
+    "titulo": "Una pelea en el metro de Barcelona deja un herido y siete detenidos, seis de ellos menores",
+    "entradilla": "Un hombre ha resultado herido y siete jóvenes han sido detenidos, seis de ellos menores de edad, tras una pelea multitudinaria en la estación de metro […]",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-20/herido-arma-blanca-detenidos-pelea-barcelona/",
+    "fecha": "2026-12-20T10:54:34+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "a7f4a8276b43",
+    "fuente": "mundodeportivo",
+    "titulo": "Un herido y cinco detenidos tras una pelea multitudinaria en La Sagrera",
+    "entradilla": "Un hombre ha resultado herido y cinco jóvenes han sido detenidos , algunos de ellos menores de edad, tras una pelea multitudinaria en la estación de Metro de La Sagrera de Barcelona . Fuentes de los Mossos han informado a EFE de que el suceso tuvo lugar minutos antes de las 23:00 horas en el andén de la estación de Metro, donde dos grupos de personas se enfrentaron entre sí por causas que ahora se",
+    "url": "https://www.mundodeportivo.com/actualidad/20261220/1004265204/herido-cinco-detenidos-pelea-multitudinaria-estacion-metro-sagrera-barcelona-dct.html",
+    "fecha": "2026-12-20T11:10:19+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 3,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 7.82
+ },
+ {
+  "id": "d477252e51",
+  "articulos": [
+   {
+    "id": "1edd58d9115c",
+    "fuente": "elpais",
+    "titulo": "Los 100 mejores del año en ‘¿Qué estás leyendo?’, el podcast de libros de EL PAÍS",
+    "entradilla": "El programa de ‘Babelia’ ha recogido este 2026 las lecturas recomendadas de más de 20 grandes autores",
+    "url": "https://elpais.com/babelia/2026-12-20/los-100-mejores-del-ano-en-que-estas-leyendo-el-podcast-de-libros-de-el-pais.html",
+    "fecha": "2026-12-20T11:25:52+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "9b3b2ca2a7ac",
+    "fuente": "elcorreo",
+    "titulo": "Los diez mejores libros del año",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/culturas/territorios/diez-mejores-libros-ano-20261219171724-nt.html",
+    "fecha": "2026-12-19T08:29:54+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "11d52f694d1d",
+    "fuente": "diariodesevilla",
+    "titulo": "Los mejores libros juveniles para regalar en estas fiestas",
+    "entradilla": "Historias que conectan con los jóvenes y que abarcan desde el romance adolescente y el misterio hasta la fantasía, las distopías y las novelas que abordan problemas reales Misterios, secretos y giros inesperados: los títulos que triunfan dentro del g",
+    "url": "https://www.diariodesevilla.es/de_compras/mejores-libros-juveniles-regalar-fiestas_0_2008769597.html",
+    "fecha": "2026-12-20T10:00:45+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 7.4
+ },
+ {
+  "id": "be0a75e04a",
+  "articulos": [
+   {
+    "id": "4844bb4f2754",
+    "fuente": "lavanguardia",
+    "titulo": "Cuba responde a Trump y dice que no tiene “fundamento militar o de seguridad” para una invasión",
+    "entradilla": "Estados Unidos está organizando a su ejército para preparar una posible operación en la isla, según CNN",
+    "url": "https://www.lavanguardia.com/internacional/20261219/11712940/cuba-responde-trump-dice-fundamento-militar-seguridad-invasion.html",
+    "fecha": "2026-12-19T21:02:56+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "784edf3212fd",
+    "fuente": "eldiario",
+    "titulo": "Cuba defiende que EEUU no tiene \"fundamento militar o de seguridad\" para una invasión: \"No somos una amenaza para nadie\"",
+    "entradilla": "El presidente Miguel Díaz-Canel trata de defenderse en medio de una oleada de informes de prensa sobre posibles operaciones militares en el país y declaraciones amenazantes desde la Casa Blanca Trump insiste en sus amenazas a Cuba y asegura que algo “muy dramático” ocurrirá antes de dos años El presidente de Cuba, Miguel Díaz-Canel, afirmó este sábado que EEUU no posee “ningún fundamento de tipo m",
+    "url": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html",
+    "fecha": "2026-12-20T11:30:49+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "88b69ad0bb84",
+    "fuente": "libertaddigital",
+    "titulo": "Díaz-Canel dice que EEUU no tiene \"fundamento militar o de seguridad\" para una invasión de Cuba",
+    "entradilla": "El sátrapa cubano asegura en la Asamblea Nacional que la isla ha intensificado su preparación militar ante las amenazas de Washington.",
+    "url": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-19/diaz-canel-ante-las-amenazas-de-eeuu-cuba-no-es-una-amenaza-para-nadie-7507728/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-19T22:31:15+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 7.33
+ },
+ {
+  "id": "d53649fb24",
+  "articulos": [
+   {
+    "id": "220451f830bf",
+    "fuente": "lavanguardia",
+    "titulo": "Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles",
+    "entradilla": "El Kremlin insiste en que Rusia no transporta cargamentos militares por esa vía, lo que es negado por Kyiv, que intenta desde hace meses aislar la península por tierra, mar y aire",
+    "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
+    "fecha": "2026-12-20T08:34:47+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "380186bd8487",
+    "fuente": "elmundo",
+    "titulo": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+    "entradilla": "El transporte ferroviario ha tenido que ser suspendido por segunda vez en menos de una semana Leer",
+    "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+    "fecha": "2026-12-20T07:54:43+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "6edc4a28faa6",
+    "fuente": "abc",
+    "titulo": "Ucrania vuelve a atacar el puente de Crimea con 200 drones y misiles",
+    "entradilla": "Ucrania atacó nuevamente con drones y misiles el puente que conecta Rusia con la península anexada de Crimea , lo que provocó la suspensión del tránsito ferroviario , informó este domingo una autoridad rusa.«El enemigo ha atacado de nuevo el puente de Crimea. En total, el enemigo lanzó más de 200 drones y misiles», declaró en la plataforma rusa de mensajería Max Serguéi Aksionov, nombrado por Rusi",
+    "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
+    "fecha": "2026-12-20T08:26:10+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "b6ea19cd3e33",
+    "fuente": "20minutos",
+    "titulo": "Ucrania vuelve a atacar el puente de Crimea en menos de 48 horas con más de 200 drones y misiles",
+    "entradilla": "El transporte ferroviario vuelto a ser suspendido por segunda vez en menos de una semana, mientras que el tráfico por carretera ya estaba interrumpido tras los dos ataques de Kiev a mediados de noviembre.",
+    "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html",
+    "fecha": "2026-12-20T08:32:24+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 6.9
+ },
+ {
+  "id": "ba3df854b6",
+  "articulos": [
+   {
+    "id": "2834c7211132",
+    "fuente": "abc",
+    "titulo": "Julio Iglesias reaparece en Punta Cana",
+    "entradilla": "Desde que en 2019 realizara su última gira, son contadas las ocasiones en las que hemos podido ver a Julio Iglesias . El cantante, que el pasado 23 de septiembre cumplió 83 años, lleva tiempo disfrutando de una vida alejada de los focos entre Miami y República Dominicana. Ha sido precisamente en este último país donde el intérprete de 'Con la misma piedra' se ha dejado ver en compañía de uno de su",
+    "url": "https://www.abc.es/gente/julio-iglesias-reaparece-punta-cana-volante-carrito-20261220104843-nt.html",
+    "fecha": "2026-12-20T10:48:43+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "a99ff28fc8e8",
+    "fuente": "larazon",
+    "titulo": "Julio Iglesias reaparece descalzo y al volante de un carrito de golf en Punta Cana",
+    "entradilla": "A sus 83 años, el cantante hace de chófer de Hipólito Mejía, el expresidente dominicano que le consentía saltarse el protocolo de palacio",
+    "url": "https://www.larazon.es/gente/famosos/julio-iglesias-reaparece-descalzo-volante-carrito-golf-punta-cana_202612206b27a573182d56027db542ef.html",
+    "fecha": "2026-12-20T10:55:13+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "9ca62f1732a8",
+    "fuente": "eldebate",
+    "titulo": "Julio Iglesias reaparece en Punta Cana conduciendo un carrito de golf junto al expresidente Hipólito Mejía",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/gente/20261220/julio-iglesias-reaparece-punta-cana-conduciendo-carrito-golf-junto-expresidente-hipolito-mejia_493689.html",
+    "fecha": "2026-12-20T11:20:43+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "0776a54748c7",
+    "fuente": "hola",
+    "titulo": "Julio Iglesias reaparece en Punta Cana junto al expresidente dominicano Hipólito Mejía, al que le une una buena amistad",
+    "entradilla": "Hacía mucho tiempo que no veíamos al cantante español más universal de la historia, quien el pasado septiembre cumplió 83 años",
+    "url": "https://www.hola.com/actualidad/20261220942058/julio-iglesias-reaparece-punta-cana-expresidente-dominicano-hipolito-mejia/",
+    "fecha": "2026-12-20T09:30:00+00:00",
+    "medio": "¡Hola!",
+    "linea": "sin-linea",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 6.7
+ },
+ {
+  "id": "0648012006",
+  "articulos": [
+   {
+    "id": "7091973d96f3",
+    "fuente": "20minutos",
+    "titulo": "El Camp Nou recibe a Marc Márquez entre pitos en su entrada en moto y a Puigdemont entre aplausos",
+    "entradilla": "El diez veces campeón del mundo, que recientemente se retiró del motociclismo, realizó el saque de honor en el Barça-Real Sociedad.",
+    "url": "https://www.20minutos.es/deportes/futbol/asi-fue-espectacular-llegada-moto-marc-marquez-cesped-camp-nou-realizo-saque-honor-entre-pitos_7075761_0.html",
+    "fecha": "2026-12-20T08:26:35+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "a3dfa4044cbe",
+    "fuente": "theobjective",
+    "titulo": "Contraste en el Camp Nou: abucheos y gritos contra Marc Márquez y aplausos a Puigdemont",
+    "entradilla": "Nueva polémica en el Camp Nou. Marc Márquez se encargó del saque de honor en el centro del campo durante el partido de LaLiga entre el […]",
+    "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-20/contraste-camp-nou-abucheos-gritos-marquez-aplausos-puigdemont/",
+    "fecha": "2026-12-20T11:59:00+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "a501f1bfe2d6",
+    "fuente": "larazon",
+    "titulo": "Polémico homenaje a Marc Márquez en el Camp Nou: pitos y gritos de \"Independencia\"",
+    "entradilla": "El independentismo no le perdona su orgullo patriótico ni que celebrara su décimo título con la bandera de España",
+    "url": "https://www.larazon.es/deportes/futbol/polemico-homenaje-marc-marquez-camp-nou-pitos-gritos-independencia_202612206b27749fca3ee244ee083788.html",
+    "fecha": "2026-12-20T07:24:31+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "bb50a5985ad8",
+    "fuente": "as",
+    "titulo": "Qué hay detrás de los pitos a Márquez en el Camp Nou",
+    "entradilla": "Un sector del público blaugrana recibió con abucheos y gritos de “Independencia” al piloto, que celebró su último título con la bandera de España y al grito de “Yo soy español”.",
+    "url": "https://as.com/futbol/primera/que-hay-detras-de-los-pitos-a-marquez-en-el-camp-nou-f202612-n/",
+    "fecha": "2026-12-20T10:42:58+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 6.7
+ },
+ {
+  "id": "e4086f2307",
+  "articulos": [
+   {
+    "id": "6d5966c321e4",
+    "fuente": "lavanguardia",
+    "titulo": "Protección Civil advierte del alto peligro de aludes en el Pirineo aragonés",
+    "entradilla": "El episodio de nevadas comenzó el pasado jueves y va a continuar durante los próximos días",
+    "url": "https://www.lavanguardia.com/vida/20261220/11713301/proteccion-civil-advierte-alto-peligro-aludes-pirineo-aragones.html",
+    "fecha": "2026-12-20T10:36:09+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "e8a412d75cc2",
+    "fuente": "heraldo",
+    "titulo": "Protección Civil advierte del alto peligro de aludes en el Pirineo aragonés",
+    "entradilla": "Recomienda extremar la precaución en las actividades de montaña, especialmente en el esquí de travesía, y no transitar zonas más allá de las pistas abiertas.",
+    "url": "https://www.heraldo.es/noticias/aragon/huesca/2026/12/20/proteccion-civil-advierte-alto-peligro-aludes-pirineo-aragones-2078673.html",
+    "fecha": "2026-12-20T09:23:56+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "e5ff64c4c59a",
+    "fuente": "larazon",
+    "titulo": "Protección Civil advierte del alto peligro de aludes en el Pirineo aragonés",
+    "entradilla": "Las nevadas registradas ahora pueden incrementarse en los próximos días y han elevado a nivel 4 y 3 (sobre 5) el peligro aludes en cotas altas",
+    "url": "https://www.larazon.es/sociedad/proteccion-civil-advierte-alto-peligro-aludes-pirineo-aragones_202612206b27a470ca3ee244ee0849f1.html",
+    "fecha": "2026-12-20T10:48:32+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.9
+ },
+ {
+  "id": "b5d3a75e5a",
+  "articulos": [
+   {
+    "id": "098aa3963986",
+    "fuente": "europapress",
+    "titulo": "El PP retoma el martes el traspaso de poderes con el Gobierno destapando a sus ministrables",
+    "entradilla": "Marta Varela, Alma Ezcurra, Juan Bravo, Ildefonso Castro y Alberto Nadal, perfiles que podrían formar parte del Ejecutivo de Feijóo",
+    "url": "https://www.europapress.es/nacional/noticia-pp-retoma-martes-traspaso-poderes-gobierno-destapando-ministrables-20261220092956.html",
+    "fecha": "2026-12-20T08:29:56+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "012e694553bc",
+    "fuente": "larazon",
+    "titulo": "Gobierno y PP retoman el martes el traspaso de poderes, con los 'ministrables' de Feijóo para negociar con Cuerpo, Albares y España",
+    "entradilla": "Marta Varela, Alma Ezcurra, Juan Bravo, Ildefonso Castro y Alberto Nadal, son los perfiles que podrían formar parte del Ejecutivo de Feijóo",
+    "url": "https://www.larazon.es/espana/gobierno-retoman-martes-traspaso-poderes-ministrables-feijoo-negociar-cuerpo-albares-espana_202612206b27a74fa7447d0a78c6897d.html",
+    "fecha": "2026-12-20T11:01:02+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "a8bea89d7a76",
+    "fuente": "as",
+    "titulo": "Actualidad política, en directo: negociaciones PP-Vox, traspaso de poderes, posibles ministros de Feijóo...",
+    "entradilla": "Sigue la última hora de la actualidad política tras los resultados de las elecciones generales y la posterior dimisión de Sánchez como líder del PSOE.",
+    "url": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-d/",
+    "fecha": "2026-12-20T11:56:00+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.83
+ },
+ {
+  "id": "4e965143db",
+  "articulos": [
+   {
+    "id": "53af68a36d80",
+    "fuente": "eldiario",
+    "titulo": "Cae en Logroño una trama que estafó a miles de fieles musulmanes con falsas peregrinaciones a La Meca",
+    "entradilla": "Se ha detenido a un hombre en la capital riojana, una persona influyente entre la comunidad musulmana de La Rioja, y se investiga a otros dos en Barcelona y Girona tras defraudar miles de euros en viajes religiosos de hasta 12.000 euros por persona La Guardia Civil ha detenido a un hombre en Logroño e investigado a otros dos más en Barcelona y Girona por formar parte de una trama dedicada a estafa",
+    "url": "https://www.eldiario.es/la-rioja/cae-logrono-trama-estafo-miles-fieles-musulmanes-falsas-peregrinaciones-meca_1_13749140.html",
+    "fecha": "2026-12-20T08:40:10+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "f02c5165ef2e",
+    "fuente": "theobjective",
+    "titulo": "Detenido un hombre por estafar presuntamente a miles de musulmanes con viajes a La Meca",
+    "entradilla": "La Guardia Civil ha detenido a un hombre en Logroño e investigado a otros dos más en Barcelona y Girona, por formar una trama dedicada a […]",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-20/hombre-detenido-miles-musulmanes-la-meca/",
+    "fecha": "2026-12-20T09:06:18+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "ff240e3168a9",
+    "fuente": "larazon",
+    "titulo": "La Guardia Civil desmantela una trama dedicada a estafar a fieles musulmanes con falsas peregrinaciones a La Meca",
+    "entradilla": "Cada peregrinación se ofrecía por unos 12.000 euros",
+    "url": "https://www.larazon.es/sociedad/guardia-civil-desmantela-trama-dedicada-estafar-fieles-musulmanes-falsas-peregrinaciones-meca_202612206b27901aa7447d0a78c67fa3.html",
+    "fecha": "2026-12-20T09:21:46+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 0,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 5.77
+ },
+ {
+  "id": "c46acba91b",
+  "articulos": [
+   {
+    "id": "7adc3f2083e0",
+    "fuente": "elconfidencial",
+    "titulo": "Intervienen casi 8.500 litros de combustible y tres embarcaciones en una playa de El Ejido (Almería)",
+    "entradilla": "Un operativo nocturno en Balerma frustró el abastecimiento marítimo y dejó tres lanchas, un vehículo y cientos de garrafas abandonados, sin arrestos",
+    "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-20/guardia-civil-incauta-gasolina-petaqueo-almeria-1tna-1tps_4488689/",
+    "fecha": "2026-12-20T13:13:00+01:00",
+    "medio": "El Confidencial",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "922b7fbcce02",
+    "fuente": "larazon",
+    "titulo": "Intervenidos 8.475 litros de gasolina y tres lanchas en El Ejido (Almería)",
+    "entradilla": "Una veintena de personas huyeron al advertir la llegada de los agentes, sin que hasta el momento se hayan practicado detenciones",
+    "url": "https://www.larazon.es/andalucia/intervenidos-8475-litros-gasolina-tres-lanchas-ejido-almeria_202612206b27c65ae379b114e4e11e8e.html",
+    "fecha": "2026-12-20T13:13:14+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "a8175b71305b",
+    "fuente": "diariodesevilla",
+    "titulo": "La Guardia Civil interviene 8.475 litros de gasolina y tres embarcaciones contra el petaqueo en El Ejido",
+    "entradilla": "El operativo se desplegó de madrugada en la playa de Balerma tras detectar a una veintena de personas introduciendo una embarcación en el mar, logrando frustrar el suministro ilícito a organizaciones criminales La Junta abre expediente sancionador a",
+    "url": "https://www.diariodealmeria.es/almeria/guardia-civil-gasolina-embarcaciones-petaqueo-ejido_0_2008783351.html",
+    "fecha": "2026-12-20T12:55:37+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
    }
   ],
   "cobertura": {
@@ -233,401 +992,5 @@
   },
   "vertical": null,
   "relevancia": 5.77
- },
- {
-  "id": "f7f108e6f8",
-  "articulos": [
-   {
-    "id": "646a573713c8",
-    "fuente": "20minutos",
-    "titulo": "Ilusión de futuro y recuerdo en el reencuentro de los vecinos del edificio de Campanar: \"Reanudamos nuestra historia\"",
-    "entradilla": "En el siniestro, perdieron la vida 10 personas, se vieron afectadas 138 viviendas y más de 400 personas se quedaron sin su hogar.",
-    "url": "https://www.20minutos.es/comunidad-valenciana/valencia/ilusion-futuro-recuerdo-reencuentro-los-vecinos-edificio-campanar-reanudamos-nuestra-historia_7075696_0.html",
-    "fecha": "2026-12-19T15:05:24+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "db2ea75707d4",
-    "fuente": "larazon",
-    "titulo": "La entrega de llaves del rehabilitado edificio quemado de Campanar (Valencia) se convierte en un homenaje a las víctimas",
-    "entradilla": "Fallecieron diez personas, se vieron afectadas 138 viviendas y más de 400 personas perdieron su hogar el 22 de febrero de 2024",
-    "url": "https://www.larazon.es/comunidad-valenciana/entrega-llaves-rehabilitado-edificio-quemado-campanar-convierte-homenaje-victimas_202612196b2683a4182d56027db4d236.html",
-    "fecha": "2026-12-19T14:16:20+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "2912fcda4e24",
-    "fuente": "lasprovincias",
-    "titulo": "Los vecinos regresan al edificio de Campanar: «Tenemos ilusión para seguir adelante»",
-    "entradilla": "",
-    "url": "https://www.lasprovincias.es/valencia-ciudad/vecinos-regresan-edificio-campanar-20261219121058-nt.html",
-    "fecha": "2026-12-19T19:17:13+01:00",
-    "medio": "Las Provincias",
-    "linea": "centro-derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 1,
-   "derecha": 2
-  },
-  "vertical": null,
-  "relevancia": 5.7
- },
- {
-  "id": "85a466b53b",
-  "articulos": [
-   {
-    "id": "3e08741ae138",
-    "fuente": "larazon",
-    "titulo": "Alineación del Real Madrid contra el Deportivo: Mourinho, a elegir entre Diomande y Vinicius",
-    "entradilla": "El equipo blanco llega a La Coruña con la necesidad de ganar tras la victoria del Barcelona frente a la Real Sociedad",
-    "url": "https://www.larazon.es/deportes/futbol/alineacion-real-madrid-deportivo-mourinho-elegir-diomande-vinicius_202612196b26f738187d0d4959bbb080.html",
-    "fecha": "2026-12-19T22:29:33+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "8d98751b321b",
-    "fuente": "as",
-    "titulo": "Alineación posible del Real Madrid contra el Deportivo",
-    "entradilla": "Rüdiger ocupará el lugar del lesionado Huijsen y Mou planea repetir con la dupla Camavinga-Tchouameni en el doble pivote. Mbappé, Bellingham, Diomande y Güler, de vuelta tras Ávila. Vinicius apunta al banquillo.",
-    "url": "https://as.com/futbol/alineacion-posible-del-real-madrid-contra-el-deportivo-f202612-n/",
-    "fecha": "2026-12-19T23:12:55+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "958a0ec609f1",
-    "fuente": "mundodeportivo",
-    "titulo": "Este es el once probable del Real Madrid ante el Deportivo de la Coruña",
-    "entradilla": "El Real Madrid quiere cerrar bien un año, el 2026, en el que desde luego no ha tenido motivos para catalogarlo como bueno. Tres entrenadores y ningún título es su bagaje y, por ello, una victoria en un estadio complicado como Riazor al menos dejaría un buen sabor de boca.",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004264963/once-probable-real-madrid-deportivo-coruna.html",
-    "fecha": "2026-12-20T07:00:00+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 5.7
- },
- {
-  "id": "3ad700e3fe",
-  "articulos": [
-   {
-    "id": "3aafc7a07783",
-    "fuente": "elpais",
-    "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
-    "entradilla": "La información sustraída en los ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga abre la puerta a futuros intentos de fraude. El usuario, obligado a extremar la precaución ante el riesgo de suplantaciones: “Lo mejor es no hacer nada”",
-    "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
-    "fecha": "2026-12-20T04:30:01+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "3aafc7a07783",
-    "fuente": "cincodias",
-    "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
-    "entradilla": "La información sustraída en los ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga abre la puerta a futuros intentos de fraude. El usuario, obligado a extremar la precaución ante el riesgo de suplantaciones: “Lo mejor es no hacer nada”",
-    "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
-    "fecha": "2026-12-20T04:30:01+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "9e88ef2511",
-  "articulos": [
-   {
-    "id": "c02fdd26a98b",
-    "fuente": "elpais",
-    "titulo": "¿Es posible llevarse bien con una expareja en el entorno laboral?",
-    "entradilla": "Para que una ruptura no enturbie el ambiente en el trabajo es importante poner límites, mantener el respeto y reorganizar el vínculo. Suele requerir tiempo y madurez emocional",
-    "url": "https://cincodias.elpais.com/fortunas/2026-12-20/es-posible-llevarse-bien-con-una-expareja-en-el-entorno-laboral.html",
-    "fecha": "2026-12-20T04:20:00+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "c02fdd26a98b",
-    "fuente": "cincodias",
-    "titulo": "¿Es posible llevarse bien con una expareja en el entorno laboral?",
-    "entradilla": "Para que una ruptura no enturbie el ambiente en el trabajo es importante poner límites, mantener el respeto y reorganizar el vínculo. Suele requerir tiempo y madurez emocional",
-    "url": "https://cincodias.elpais.com/fortunas/2026-12-20/es-posible-llevarse-bien-con-una-expareja-en-el-entorno-laboral.html",
-    "fecha": "2026-12-20T04:20:00+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "0f9b09d08c",
-  "articulos": [
-   {
-    "id": "68f9e66d486f",
-    "fuente": "elpais",
-    "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-    "entradilla": "Los alemanes Gisela Goppel y Florian Toperngpong son los ganadores del concurso para diseñar el nuevo papel moneda europeo",
-    "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-    "fecha": "2026-12-20T04:30:01+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "68f9e66d486f",
-    "fuente": "cincodias",
-    "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-    "entradilla": "Los alemanes Gisela Goppel y Florian Toperngpong son los ganadores del concurso para diseñar el nuevo papel moneda europeo",
-    "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-    "fecha": "2026-12-20T04:30:01+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "64b5d03da1",
-  "articulos": [
-   {
-    "id": "c1a80485b320",
-    "fuente": "elpais",
-    "titulo": "Los 10 fondos españoles más rentables de 2026: ganancias de entre el 22% y el 34%",
-    "entradilla": "Las estrategias ganadoras abarcan desde la inversión en valor hasta la biotecnología o la Bolsa asiática, en un año marcado por la incertidumbre geopolítica y las dudas sobre la IA",
-    "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-20/los-10-fondos-espanoles-mas-rentables-de-2026-ganancias-de-entre-el-22-y-el-34.html",
-    "fecha": "2026-12-20T04:30:00+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "c1a80485b320",
-    "fuente": "cincodias",
-    "titulo": "Los 10 fondos españoles más rentables de 2026: ganancias de entre el 22% y el 34%",
-    "entradilla": "Las estrategias ganadoras abarcan desde la inversión en valor hasta la biotecnología o la Bolsa asiática, en un año marcado por la incertidumbre geopolítica y las dudas sobre la IA",
-    "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-20/los-10-fondos-espanoles-mas-rentables-de-2026-ganancias-de-entre-el-22-y-el-34.html",
-    "fecha": "2026-12-20T04:30:00+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "39de1b4c13",
-  "articulos": [
-   {
-    "id": "640ed4e9f5f6",
-    "fuente": "elpais",
-    "titulo": "Jorge León (Rystad Energy): “No veremos caídas de precios del diésel a menos que haya acuerdo de paz en Rusia o en Oriente Próximo”",
-    "entradilla": "El director de análisis geopolítico de la consultora energética sí prevé un crudo más barato en 2027, aunque advierte que el alza de precios destruirá parte de la demanda de forma definitiva",
-    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html",
-    "fecha": "2026-12-20T04:30:00+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "640ed4e9f5f6",
-    "fuente": "cincodias",
-    "titulo": "Jorge León (Rystad Energy): “No veremos caídas de precios del diésel a menos que haya acuerdo de paz en Rusia o en Oriente Próximo”",
-    "entradilla": "El director de análisis geopolítico de la consultora energética sí prevé un crudo más barato en 2027, aunque advierte que el alza de precios destruirá parte de la demanda de forma definitiva",
-    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html",
-    "fecha": "2026-12-20T04:30:00+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "0d4bcc7d29",
-  "articulos": [
-   {
-    "id": "f282176c0427",
-    "fuente": "elpais",
-    "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
-    "entradilla": "Es la mejor compañía del Ibex este año con una subida del 71%. Los analistas valoran que el conflicto en Irán se ha traducido en fortaleza financiera y en una mayor retribución al accionista",
-    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
-    "fecha": "2026-12-20T04:25:00+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "f282176c0427",
-    "fuente": "cincodias",
-    "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
-    "entradilla": "Es la mejor compañía del Ibex este año con una subida del 71%. Los analistas valoran que el conflicto en Irán se ha traducido en fortaleza financiera y en una mayor retribución al accionista",
-    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
-    "fecha": "2026-12-20T04:25:00+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "df59ca4273",
-  "articulos": [
-   {
-    "id": "42a687bfcc8c",
-    "fuente": "elpais",
-    "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
-    "entradilla": "Las fiestas son terreno abonado para los conflictos laborales. Los turnos de descanso, contratos de refuerzo y cestas ponen a prueba los derechos de los trabajadores",
-    "url": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
-    "fecha": "2026-12-20T04:30:00+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "42a687bfcc8c",
-    "fuente": "cincodias",
-    "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
-    "entradilla": "Las fiestas son terreno abonado para los conflictos laborales. Los turnos de descanso, contratos de refuerzo y cestas ponen a prueba los derechos de los trabajadores",
-    "url": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
-    "fecha": "2026-12-20T04:30:00+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "db0b45da51",
-  "articulos": [
-   {
-    "id": "c2909a3643fd",
-    "fuente": "elpais",
-    "titulo": "Elizabeth Holmes, un personaje de película en Silicon Valley",
-    "entradilla": "El documental ‘Puedes verlo todo’, rodado justo antes de que la fundadora de Theranos ingresase en prisión en 2023, se estrena en España el día de Navidad",
-    "url": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
-    "fecha": "2026-12-20T04:40:00+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "c2909a3643fd",
-    "fuente": "cincodias",
-    "titulo": "Elizabeth Holmes, un personaje de película en Silicon Valley",
-    "entradilla": "El documental ‘Puedes verlo todo’, rodado justo antes de que la fundadora de Theranos ingresase en prisión en 2023, se estrena en España el día de Navidad",
-    "url": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
-    "fecha": "2026-12-20T04:40:00+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": null,
-  "relevancia": 5.1
- },
- {
-  "id": "56de4636ee",
-  "articulos": [
-   {
-    "id": "90f26c813a46",
-    "fuente": "elpais",
-    "titulo": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
-    "entradilla": "Exdirectiva de la COPE, Kiko Méndez-Monasterio, asesor y empresario, la fichó para Vox",
-    "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html",
-    "fecha": "2026-12-20T04:30:01+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "7f73db302b83",
-    "fuente": "abc",
-    "titulo": "Montse Lluis, la 'legionaria' de Abascal que resuelve todo en Vox",
-    "entradilla": "Su nombre está en todas partes, pero sigue siendo una gran desconocida. Ahora las miradas se han posado en ella. La mujer que Vox eligió para cruzar el complejo de La Moncloa por primera vez en ocho años. Se sentó en la mesa en la que se gestiona el traspaso de poderes con los últimos resquicios del sanchismo. La misma que está en la negociación con el PP para el futuro Gobierno de España. Que ya ",
-    "url": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html",
-    "fecha": "2026-12-20T02:57:20+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 0,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 5.0
  }
 ]
