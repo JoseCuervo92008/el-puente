@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:57:39+00:00",
+ "actualizado": "2026-12-21T20:23:32+00:00",
  "noticias": [
   {
    "titular": "GLS sufre un ciberataque y le roban nombres, direcciones y teléfonos de destinatarios de paquetes",
@@ -5944,12 +5944,20 @@
      "mirada": "derecha",
      "titulo": "Cómo asistir gratis como público al sorteo de la Lotería de Navidad: entradas, horarios y colas",
      "url": "https://www.libertaddigital.com/sociedad/2026-12-21/como-asistir-gratis-como-publico-al-sorteo-de-la-loteria-de-navidad-entradas-horarios-y-colas-7508067/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Horario y dónde ver el Sorteo Extraordinario de la Lotería de Navidad este 2026",
+     "url": "https://www.eldebate.com/loteria-de-navidad/20261221/horario-donde-ver-sorteo-extraordinario-loteria-navidad-este-2026-cns_490371.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
     "centro": 5,
-    "derecha": 6
+    "derecha": 7
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6239,12 +6247,36 @@
      "mirada": "derecha",
      "titulo": "¿Se puede anular el indulto a García Ortiz?",
      "url": "https://www.libertaddigital.com/espana/2026-12-21/se-puede-anular-el-indulto-a-garcia-ortiz-7508022/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "González Amador recurrirá el indulto del Gobierno al ex fiscal general",
+     "url": "https://www.eldiario.es/politica/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo_1_13750381.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Una decisión sin apenas consecuencias prácticas para el ex fiscal general y que aún no es definitiva: va a ser recurrida por la víctima, González Amador",
+     "url": "https://www.elmundo.es/espana/2026/12/21/6b28f362fc6c83be538b458a.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El nuevo movimiento de Alberto González Amador, el exnovio de Ayuso, ante el indulto del Gobierno al ex fiscal general",
+     "url": "https://www.mundodeportivo.com/actualidad/20261221/1004265578/nuevo-movimiento-alberto-gonzalez-amador-exnovio-ayuso-indulto-gobierno-ex-fiscal-general-dct.html"
     }
    ],
    "cobertura": {
-    "izquierda": 2,
-    "centro": 6,
-    "derecha": 8
+    "izquierda": 3,
+    "centro": 7,
+    "derecha": 9
    },
    "imagen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Former_Palacio_de_La_Moncloa_damaged_during_Spanish_Civil_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -6595,11 +6627,19 @@
      "mirada": "derecha",
      "titulo": "'El Ruso', asesino de un policía en Oviedo, entra en la lista de los 10 fugitivos más buscados",
      "url": "https://www.libertaddigital.com/sucesos/2026-12-21/el-ruso-asesino-de-un-policia-en-oviedo-entra-en-la-lista-de-los-10-fugitivos-mas-buscados-7507993/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Oficial: el Ministerio del Interior publica la lista de los 10 fugitivos más buscados de España",
+     "url": "https://www.mundodeportivo.com/actualidad/20261221/1004265615/oficial-ministerio-interior-publica-lista-10-fugitivos-mas-buscados-espana-galeria-dct.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 6,
+    "centro": 7,
     "derecha": 5
    },
    "imagen": {
@@ -6930,12 +6970,28 @@
      "mirada": "derecha",
      "titulo": "Carmen Maura recibirá el Goya de Honor",
      "url": "https://www.lasprovincias.es/pantallas/premios-goya/carmen-maura-recibira-goya-honor-20261221122853-ntrc.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Carmen Maura, Goya de Honor 2027: tú vales mucho",
+     "url": "https://www.larazon.es/cultura/cine/carmen-maura-goya-de-honor_202612216b29397da7447d0a78c750b2.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La Academia de Cine lo hace oficial: Carmen Maura recibirá el Goya de Honor en los Premios Goya 2027",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261221/1004265739/academia-cine-oficial-carmen-maura-recibira-goya-honor-premios-goya-2027-dct.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 5,
-    "derecha": 5
+    "centro": 6,
+    "derecha": 6
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7111,11 +7167,19 @@
      "mirada": "derecha",
      "titulo": "Hasta 14 años y cuatro meses de prisión para un internauta: las penas por el caso del bulo del bar España",
      "url": "https://www.lasprovincias.es/sucesos/anos-cuatro-meses-prision-internauta-penas-bulo-20261221115514-nt.html"
+    },
+    {
+     "fuente": "maldita",
+     "nombre": "Maldita.es",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La conspiración del 'caso Bar España': condenas entre más de 14 años y ocho meses a los seis acusados por delitos contra la integridad moral y calumnias",
+     "url": "https://maldita.es/malditobulo/20261221/conspiracion-caso-bar-espana-no-hay-pruebas-reales/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 4,
+    "centro": 5,
     "derecha": 6
    },
    "imagen": null,
@@ -7287,12 +7351,36 @@
      "mirada": "derecha",
      "titulo": "González Amador llevará al Supremo el indulto de Sánchez a García Ortiz",
      "url": "https://www.libertaddigital.com/espana/politica/2026-12-21/gonzalez-amador-llevara-al-supremo-la-medida-de-gracia-que-el-gobierno-ha-dado-a-garcia-ortiz-7508002/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "García Ortiz recibe el indulto como “una reparación simbólica” a una condena “injusta”",
+     "url": "https://www.lavanguardia.com/politica/20261221/11714001/garcia-ortiz-recibe-indulto-reparacion-simbolica-condena-injusta.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Alfonso Ballestín, el presidente de la Audiencia provincial sobre el indulto: \"Por cumplir su trabajo merece una reparación aunque sea moral\"",
+     "url": "https://www.heraldo.es/noticias/aragon/2026/12/21/zaragoza-presidente-audiencia-indulto-cumplir-trabajo-merece-reparacion-sea-moral-2078986.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los fiscales progresistas celebran que el Gobierno \"dé respuesta\" a la \"injusta\" condena de García Ortiz",
+     "url": "https://www.larazon.es/espana/fiscales-progresistas-celebran-que-gobierno-respuesta-injusta-condena-garcia-ortiz_202612216b295372ca3ee244ee09321c.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 3,
-    "derecha": 7
+    "centro": 5,
+    "derecha": 8
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7587,12 +7675,36 @@
      "mirada": "derecha",
      "titulo": "La Audiencia de Madrid devuelve al juzgado la causa de Begoña Gómez por las «deficiencias» detectadas en el expediente",
      "url": "https://www.lasprovincias.es/politica/audiencia-madrid-devuelve-juzgado-causa-begona-gomez-20261221132031-ntrc.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Audiencia de Madrid ordena subsanar deficiencias en la causa de Begoña Gómez",
+     "url": "https://www.lavanguardia.com/politica/20261221/11714183/audiencia-madrid-ordena-subsanar-deficiencias-causa-begona-gomez.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia de Madrid constata \"deficiencias\" en el sumario de Begoña Gómez y manda al juzgado subsanarlas para el juicio",
+     "url": "https://www.larazon.es/espana/audiencia-madrid-constata-deficiencias-sumario-begona-gomez-manda-juzgado-subsanarlas-juicio_202612216b295e65e379b114e4e1faed.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional aprecia \"deficiencias\" en el sumario del caso Begoña Gómez y pide corregirlas antes del juicio",
+     "url": "https://www.libertaddigital.com/espana/2026-12-21/la-audiencia-nacional-aprecia-deficiencias-en-el-sumario-del-caso-begona-gomez-y-pide-corregirlas-antes-del-juicio-7508084/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 2,
-    "derecha": 5
+    "centro": 3,
+    "derecha": 7
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7695,12 +7807,28 @@
      "mirada": "derecha",
      "titulo": "Muere a los 86 años Lance Henriksen, el inolvidable androide Bishop de 'Alien'",
      "url": "https://www.libertaddigital.com/cultura/cine/2026-12-21/muere-a-los-86-anos-lance-henriksen-el-inolvidable-androide-bishop-de-alien-7507964/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere el actor Lance Henriksen, el androide Bishop de 'Aliens'",
+     "url": "https://www.eldiario.es/cultura/cine/muere-actor-lance-henriksen-androide-bishop-aliens_1_13751801.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 86 años Lance Henriksen, el androide Bishop de 'Aliens' y secundario de oro del cine de ciencia ficción",
+     "url": "https://www.elespanol.com/el-cultural/cine/20261221/muere-anos-lance-henriksen-androide-bishop-aliens-secundario-oro-cine-ciencia-ficcion/1003744501975_0.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
+    "izquierda": 2,
     "centro": 3,
-    "derecha": 4
+    "derecha": 5
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Comiccon_Brussels_2023_-_Lance_Henriksen_7.jpg/1280px-Comiccon_Brussels_2023_-_Lance_Henriksen_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
