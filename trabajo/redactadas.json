@@ -1,255 +1,867 @@
 {
- "29ee96391d": {
-  "titular": "El Gobierno en funciones aprueba hoy un indulto parcial al ex fiscal general Álvaro García Ortiz",
-  "entradilla": "El último Consejo de Ministros del Gobierno en funciones de Pedro Sánchez concederá este lunes un indulto parcial a Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de datos reservados del empresario Alberto González Amador, pareja de Isabel Díaz Ayuso.",
+ "2f1625e09d": {
+  "titular": "El Gobierno en funciones indulta parcialmente a García Ortiz y reduce a un mes su inhabilitación",
+  "entradilla": "El Consejo de Ministros aprobó este lunes un indulto parcial al ex fiscal general del Estado Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de datos reservados. El Gobierno lo justifica por «razones de justicia y equidad».",
   "que_ha_pasado": [
-   "El Supremo condenó a García Ortiz a dos años de inhabilitación para el cargo de fiscal general por revelación de datos reservados.",
-   "Según 20minutos, la propuesta incluida en el orden del día reduce a un mes la pena de inhabilitación que le queda por cumplir.",
-   "El indulto es parcial porque el Supremo, tribunal sentenciador, informó en contra; en ese caso la ley no permite el indulto total (infoLibre).",
-   "El PP lo califica de «vergonzoso» y Feijóo había pedido al Gobierno en funciones que no lo aprobara; el Gobierno debe motivarlo en razones de justicia, equidad o utilidad pública.",
-   "González Amador recurrirá el indulto ante el Supremo y Manos Limpias también lo impugnará; García Ortiz mantiene recursos pendientes ante el Constitucional."
+   "La pena de inhabilitación queda reducida a un mes, según la memoria del Gobierno citada por Europa Press, El País y Heraldo.",
+   "El Gobierno sostiene que la finalidad de la conducta era «preservar el prestigio» de la Fiscalía y que la condena le causó un «desproporcionado daño reputacional».",
+   "La memoria afirma que la respuesta penal, «aun siendo técnicamente correcta», podría ser «materialmente desproporcionada», y que el Gobierno «no cuestiona ni revisa» la sentencia.",
+   "El indulto es parcial porque el Supremo, tribunal sentenciador, informó en contra (infoLibre); la Fiscalía informó a favor (El Español).",
+   "El Español sostiene que la memoria resume los hechos probados sin atribuir la filtración al condenado; fuentes de Moncloa recuerdan que Aznar y Rajoy concedieron 121 indultos estando en funciones (Diario de Sevilla)."
   ],
-  "por_que_importa": "Un Gobierno en funciones indulta a un alto cargo nombrado por él y condenado por el Supremo, con el informe contrario del tribunal. Fija un precedente sobre el uso del indulto y abre un nuevo litigio que heredará el próximo Gobierno.",
+  "por_que_importa": "Un Gobierno en funciones perdona en parte la pena de un alto cargo que él mismo nombró, con el informe contrario del Supremo. El caso fija un precedente sobre el uso del indulto y quedará en manos de los tribunales tras los recursos anunciados.",
   "categoria": "justicia",
   "etiquetas": [
    "indulto",
    "garcía ortiz",
    "fiscalía general",
    "tribunal supremo",
-   "consejo de ministros",
    "gobierno en funciones"
   ],
-  "impacto": 7,
-  "impacto_motivo": "Afecta a la relación entre el Gobierno y el Tribunal Supremo y al uso de la medida de gracia, aunque su efecto práctico sobre la pena es limitado.",
+  "impacto": 6,
+  "impacto_motivo": "Afecta a la relación entre el Gobierno y el Supremo y al uso del indulto, aunque el efecto práctico sobre la pena es limitado: García Ortiz ya había dejado el cargo.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Ven en la condena un castigo desproporcionado a un fiscal que, a su juicio, actuó para desmentir una información falsa difundida desde el entorno de Ayuso. El indulto, legal y parcial, repara en parte a una persona que ya perdió el cargo.",
-   "centro": "El indulto es una facultad legal del Gobierno, también en funciones, pero beneficiar a un cargo nombrado por el propio Ejecutivo y contra el criterio del tribunal tiene un coste institucional. Falta conocer la motivación concreta del real decreto y qué decidirá el Supremo sobre los recursos.",
-   "derecha": "Consideran que el Gobierno usa el indulto para proteger a su propio fiscal general y desautorizar al Supremo, y que un Ejecutivo en funciones no debería tomar decisiones de este calado. Reclaman que el nuevo Gobierno revise la medida."
+   "izquierda": "Consideran que la condena fue desproporcionada para un fiscal que, a su juicio, actuó para desmentir una información falsa. El indulto es una facultad legal, es parcial y no anula la sentencia.",
+   "centro": "El Gobierno puede indultar, también en funciones, pero beneficiar a un cargo nombrado por él y contra el criterio del tribunal tiene un coste institucional. Falta ver el real decreto publicado y qué decide el Supremo sobre los recursos.",
+   "derecha": "Lo ven como un uso del indulto para proteger a un cargo afín y desautorizar al Supremo, decidido por un Gobierno saliente en su último Consejo de Ministros. Critican que la memoria rebaje los hechos probados."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "en contra",
-    "argumento": "Lo considera un uso partidista del indulto por un Gobierno en funciones y un desprecio al Supremo; ha pedido que no se apruebe."
+    "argumento": "Considera que un Gobierno en funciones no debe usar el indulto en favor de un cargo que nombró y que supone desautorizar al Supremo."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Defiende que el indulto es una facultad legal y que la condena a García Ortiz fue injusta o desproporcionada."
+    "argumento": "Defiende que el indulto es legal, parcial y motivado en razones de justicia y equidad ante una condena que considera desproporcionada."
    },
    {
     "partido": "vox",
     "postura": "en contra",
-    "argumento": "Lo ve como un acto de impunidad del Gobierno saliente a favor de un cargo afín y apoya que se recurra."
+    "argumento": "Lo ve como un acto de impunidad del Gobierno saliente y apoya que se recurra ante los tribunales."
    },
    {
     "partido": "sumar",
     "postura": "a favor",
-    "argumento": "Ha defendido la actuación de García Ortiz frente a la desinformación y critica la condena del Supremo."
+    "argumento": "Ha defendido la actuación de García Ortiz frente a la desinformación y ha criticado la condena."
    },
    {
     "partido": "podemos",
     "postura": "con matices",
-    "argumento": "Probablemente apoye reparar a García Ortiz, al que consideró víctima de 'lawfare', pero critica al PSOE por usar el indulto solo para los suyos."
+    "argumento": "Probablemente critique la condena del Supremo, aunque cuestiona el uso del indulto en general por los gobiernos."
    }
   ],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Sentencia del Tribunal Supremo que condena a García Ortiz por revelación de datos reservados (noviembre-diciembre de 2025).",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "Europa Press: el Gobierno ve razones «de justicia y equidad» y reduce a un mes la inhabilitación",
+    "url": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: texto de la motivación del indulto parcial",
+    "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: crítica a cómo la memoria resume los hechos probados",
+    "url": "https://www.elespanol.com/espana/tribunales/20261221/sanchez-indulta-garcia-ortiz-dano-reputacional-sufrio-falseando-hechos-probados-supremo/1003744501614_0.html"
    },
    {
     "tipo": "oficial",
-    "descripcion": "El real decreto de indulto deberá publicarse en el BOE tras su aprobación en el Consejo de Ministros.",
+    "descripcion": "El real decreto de indulto debe publicarse en el BOE; aún no figura en el material recibido.",
     "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "infoLibre: indulto parcial por el informe desfavorable del Supremo",
-    "url": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: la propuesta reduce a un mes la inhabilitación pendiente",
-    "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: González Amador recurrirá el indulto ante el Supremo",
-    "url": "https://www.larazon.es/espana/indulto-garcia-ortiz-llevara-vuelta-supremo_202612216b2846f6182d56027db589c4.html"
    }
   ],
   "registro": [
    {
     "id": "juicio-fiscal-general",
-    "actualizacion": "El Gobierno en funciones aprueba el 21 de diciembre de 2026 un indulto parcial a García Ortiz, que será recurrido ante el Supremo."
+    "actualizacion": "El Gobierno en funciones concede un indulto parcial que reduce la inhabilitación de García Ortiz a un mes."
    }
   ],
   "sugerencia_registro": null,
   "busqueda_imagen": "Palacio de la Moncloa",
-  "aviso": "A primera hora de la mañana el indulto estaba anunciado pero aún no aprobado. El alcance exacto (reducción a un mes de la inhabilitación pendiente) procede del orden del día citado por 20minutos."
+  "aviso": null
  },
- "ad58921f30": {
-  "titular": "Muere a los 92 años Frankie Valli, cantante de The Four Seasons y de 'Can't Take My Eyes Off You'",
-  "entradilla": "El cantante estadounidense Frankie Valli, voz principal de The Four Seasons, murió el domingo en Los Ángeles a los 92 años, según informó la revista People.",
+ "ee52194d20": {
+  "titular": "El Gobierno indulta parcialmente al maquinista del Alvia de Angrois, que evitará la cárcel",
+  "entradilla": "El Consejo de Ministros aprobó este lunes un indulto parcial a Francisco José Garzón Amo, condenado a dos años y medio de prisión por el descarrilamiento del Alvia en Angrois (Santiago de Compostela) en julio de 2013.",
   "que_ha_pasado": [
-   "Valli lideró The Four Seasons y fue la voz de éxitos como 'Sherry', 'Can't Take My Eyes Off You' y 'Grease'.",
-   "elDiario.es y Heraldo indican que había sido ingresado hace una semana en un hospital de Los Ángeles; La Vanguardia sitúa el fallecimiento en su domicilio, rodeado de su familia.",
-   "Su entorno difundió un comunicado que lo recuerda como una voz que formó parte de la banda sonora de varias generaciones."
+   "El indulto rebaja la pena de prisión a dos años, lo que le permite evitar el ingreso en prisión (elDiario.es, El Correo).",
+   "Se mantiene la inhabilitación para ejercer como maquinista (Heraldo, La Razón).",
+   "Según El Español, el indulto contó con informes favorables del tribunal sentenciador y de la Fiscalía.",
+   "Los medios difieren en la cifra de fallecidos: la mayoría habla de 80 y El Correo de 79. Es el único condenado en firme por el accidente (20minutos).",
+   "Víctimas de Angrois afirman que el indulto «no aporta nada a la seguridad ferroviaria»; Sumar-Frente Amplio lo respalda y pide más inversión en el tren."
   ],
-  "por_que_importa": "Desaparece una de las voces más reconocibles del pop estadounidense de los años sesenta y setenta.",
+  "por_que_importa": "Cierra la vía penal para el único condenado por uno de los peores accidentes ferroviarios de España, con un debate abierto entre las víctimas sobre las responsabilidades de la infraestructura.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "indulto",
+   "alvia",
+   "angrois",
+   "seguridad ferroviaria",
+   "galicia"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta al condenado y a las familias de las víctimas; tiene valor simbólico sobre las responsabilidades del accidente.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Ven razonable no encarcelar a un trabajador cuando, a su juicio, las carencias de seguridad de la línea también fueron causa del accidente. Insisten en invertir más en seguridad ferroviaria.",
+   "centro": "El indulto cuenta con informes favorables del tribunal y la Fiscalía, lo que lo distingue de otros. Queda pendiente la pregunta de las víctimas sobre la responsabilidad de la infraestructura.",
+   "derecha": "No discuten tanto el fondo del caso como el momento: critican que se apruebe el mismo día que el indulto a García Ortiz, lo que algunos medios ven como una forma de restarle atención."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "sin posición clara",
+    "argumento": "No consta una posición propia sobre este indulto; su crítica se centra en el de García Ortiz."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Lo defiende por razones de justicia y equidad, con informes favorables del tribunal y la Fiscalía."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "No consta una posición sobre este indulto concreto."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Su portavoz respaldó el indulto y reclamó más inversión ferroviaria (The Objective)."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición en el material recibido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: el Gobierno aprueba el indulto parcial al maquinista",
+    "url": "https://www.europapress.es/nacional/noticia-gobierno-aprueba-indulto-parcial-maquinista-alvia-accidente-ferroviario-angrois-20261221101117.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: la pena se conmuta por otra de dos años",
+    "url": "https://www.eldiario.es/galicia/gobierno-concede-indulto-parcial-maquinista-alvia-evita-ingreso-prision_1_13749880.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Angrois Santiago de Compostela",
+  "aviso": null
+ },
+ "7f6a53c5ec": {
+  "titular": "La Policía Nacional publica su lista de los 10 fugitivos más buscados y pide colaboración ciudadana",
+  "entradilla": "La Policía Nacional ha actualizado este lunes su lista de los diez fugitivos más buscados en España, reclamados por asesinato, agresiones sexuales a menores, narcotráfico y trata de personas.",
+  "que_ha_pasado": [
+   "Encabeza la lista Manuel Ferrero Álvarez, «El Ruso», de 64 años, acusado de matar a un subinspector de Guías Caninos y a su perro y herir a otro agente en Oviedo; se le busca desde el 10 de noviembre.",
+   "Incluye a Juan Garrido Muñoz, «El Lechuga», de 40 años, señalado como líder del clan que disparó contra cinco policías en Isla Mayor (Sevilla) en noviembre de 2025.",
+   "Solo hay una mujer en la lista, reclamada por un delito de trata.",
+   "Interior acompaña la lista con una campaña para pedir ayuda ciudadana en su localización."
+  ],
+  "por_que_importa": "La colaboración ciudadana es una de las vías para localizar a prófugos considerados peligrosos.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "policía nacional",
+   "fugitivos",
+   "oviedo",
+   "isla mayor",
+   "colaboración ciudadana"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Campaña policial sin efecto directo sobre la mayoría de ciudadanos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: nueva lista de los 10 fugitivos más buscados",
+    "url": "https://elpais.com/espana/2026-12-21/los-10-fugitivos-mas-buscados-en-espana-de-un-acusado-de-asesinar-a-un-agente-en-oviedo-a-una-mujer-responsable-de-un-delito-de-trata.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Policía Nacional España",
+  "aviso": null
+ },
+ "337f7cfc88": {
+  "titular": "González Amador recurrirá ante el Supremo el indulto al ex fiscal general",
+  "entradilla": "Alberto González Amador, pareja de la presidenta madrileña Isabel Díaz Ayuso y perjudicado en el caso, impugnará ante la Sala de lo Contencioso-Administrativo del Tribunal Supremo el indulto parcial a Álvaro García Ortiz.",
+  "que_ha_pasado": [
+   "El Supremo condenó a García Ortiz en noviembre de 2025 por un delito de revelación de datos reservados de González Amador.",
+   "Su abogado tiene dos meses para recurrir, pero no agotará el plazo, y defiende que no hay razones de utilidad pública en el perdón (El País).",
+   "El Mundo señala que el indulto tiene escasas consecuencias prácticas: la inhabilitación afectaba solo al cargo de fiscal general, que García Ortiz ya había dejado.",
+   "Compromís celebra el indulto y recuerda los concedidos por los gobiernos de González y Aznar."
+  ],
+  "por_que_importa": "El Supremo, que dictó la condena, tendrá que decidir ahora en otra sala si el indulto del Gobierno se ajusta a la ley.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "indulto",
+   "garcía ortiz",
+   "gonzález amador",
+   "tribunal supremo",
+   "recurso"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Abre un nuevo litigio entre el Gobierno y el Supremo sobre el control judicial de los indultos.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Ven el recurso como una continuación de una ofensiva judicial y defienden que el indulto es una potestad del Gobierno.",
+   "centro": "El control del Supremo sobre los indultos es limitado a aspectos formales y de motivación; el recurso servirá para aclarar hasta dónde llega ese control.",
+   "derecha": "Consideran legítimo que el perjudicado recurra y confían en que el Supremo revise una medida que ven sin justificación de utilidad pública."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Apoyaría el recurso, coherente con su rechazo al indulto."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Defiende la legalidad del indulto y su motivación."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Apoya que se impugne el indulto ante los tribunales."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Defiende el indulto y la actuación de García Ortiz."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición en el material recibido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: González Amador recurrirá el indulto ante el Supremo",
+    "url": "https://www.europapress.es/nacional/noticia-gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo-20261221100427.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: plazo y argumentos del recurso",
+    "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "juicio-fiscal-general",
+    "actualizacion": "González Amador anuncia recurso ante la Sala de lo Contencioso del Supremo contra el indulto."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Tribunal Supremo Madrid",
+  "aviso": null
+ },
+ "74073b34ee": {
+  "titular": "Carmen Maura recibirá el Goya de Honor 2027",
+  "entradilla": "La Academia de Cine concederá el Goya de Honor 2027 a la actriz Carmen Maura, de 81 años, en la gala del 6 de febrero en el Navarra Arena de Pamplona.",
+  "que_ha_pasado": [
+   "La Academia reconoce sus «décadas de idilio con la cámara y con el público» y su «naturalidad desarmante».",
+   "Maura suma más de cinco décadas de carrera y más de 150 películas.",
+   "Este año también está nominada a mejor actriz protagonista por «Calle Málaga», de Maryam Touzani, que sería su quinto Goya.",
+   "La actriz ha dicho que «lo de los premios» le da «pudor»."
+  ],
+  "por_que_importa": "Es el mayor reconocimiento honorífico del cine español a una de sus intérpretes más reconocidas.",
   "categoria": "cultura",
   "etiquetas": [
-   "frankie valli",
-   "the four seasons",
-   "música",
-   "obituario"
+   "carmen maura",
+   "premios goya",
+   "academia de cine",
+   "cine español"
   ],
   "impacto": 2,
-  "impacto_motivo": "Obituario de una figura cultural sin efectos prácticos para los lectores.",
+  "impacto_motivo": "Reconocimiento cultural sin efectos prácticos para la población.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: Carmen Maura recibirá el Goya de Honor 2027",
+    "url": "https://www.lavanguardia.com/cultura/20261221/11713918/carmen-maura-recibira-goya-honor-2027.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Carmen Maura",
+  "aviso": null
+ },
+ "5c63eb350d": {
+  "titular": "Condenados a penas de entre 8 meses y más de 14 años los seis difusores del bulo del ‘Bar España’",
+  "entradilla": "Un juez ha condenado este lunes a los seis acusados de difundir durante años el bulo del ‘caso Bar España’, una supuesta trama de abusos sexuales y asesinatos de menores en Benicarló (Castellón) que la sentencia declara inexistente.",
+  "que_ha_pasado": [
+   "Las penas van de ocho meses a 14 años y cuatro meses de prisión; dos de los principales difusores reciben 9 y 14 años (El Español).",
+   "La sentencia, de 272 páginas, constata que nunca existió «una trama judicial, política y criminal» que permitiera a empresarios y cargos públicos cometer delitos contra menores.",
+   "Los condenados deberán indemnizar con 571.000 euros a ocho víctimas, entre ellas la presidenta de la Audiencia de Castellón, Francisco Camps y Carlos Fabra.",
+   "Según 20minutos, el juez considera probado que difundieron estas afirmaciones desde 2013; El País habla de una trama ficticia propagada durante casi 30 años."
+  ],
+  "por_que_importa": "Es una de las condenas más duras en España por difundir una falsedad en internet contra personas concretas, y marca un precedente sobre los límites penales de la desinformación.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "bulo",
+   "bar españa",
+   "benicarló",
+   "desinformación",
+   "castellón"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta directamente a las víctimas y sienta un precedente judicial sobre la difusión de bulos que puede afectar a muchos usuarios de redes.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Destacan que la sentencia protege a las víctimas y pone límites a las redes de desinformación conspirativa, que consideran un riesgo para la convivencia.",
+   "centro": "La condena protege el honor de personas acusadas falsamente; habrá que ver si se recurre y cómo se equilibra con la libertad de expresión en otros casos.",
+   "derecha": "Valoran que se repare a cargos públicos y jueces difamados durante años, aunque advierten de que la persecución penal de bulos debe limitarse a casos graves y probados como este."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición del partido sobre esta sentencia en el material recibido."
+   },
+   {
+    "partido": "psoe",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición del partido sobre esta sentencia en el material recibido."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición del partido sobre esta sentencia en el material recibido."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición del partido sobre esta sentencia en el material recibido."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición del partido sobre esta sentencia en el material recibido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "judicial",
+    "descripcion": "Sentencia del caso Bar España notificada el 21-12-2026, según la prensa; no se ha recibido el texto.",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: el juez condena a los seis acusados",
+    "url": "https://www.eldiario.es/comunitat-valenciana/juez-condena-penas-8-meses-14-anos-prision-seis-acusados-difundieron-bulo-bar-espana_1_13750568.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Caso del bulo del ‘Bar España’",
+   "motivo": "La sentencia puede ser recurrida; conviene seguir su firmeza y el pago de las indemnizaciones."
+  },
+  "busqueda_imagen": "Benicarló",
+  "aviso": null
+ },
+ "33f022ee10": {
+  "titular": "García Ortiz agradece el indulto y lo llama «reparación simbólica» a un fallo «profundamente injusto»",
+  "entradilla": "El ex fiscal general del Estado Álvaro García Ortiz ha reaccionado este lunes al indulto parcial aprobado por el Gobierno en funciones, con un agradecimiento expreso a Pedro Sánchez y al ministro de Justicia, Félix Bolaños.",
+  "que_ha_pasado": [
+   "García Ortiz entiende el indulto como «una forma de reparación simbólica» a un fallo que considera «profundamente injusto».",
+   "Insiste en que ejerció su cargo «defendiendo al Estado de derecho, a la institución y a todos y cada uno de los fiscales».",
+   "Celebra que quien le nombró «no ha encontrado en mí motivo de reproche».",
+   "La Asociación de Fiscales, mayoritaria en la carrera, considera el indulto «preocupante» (El Español)."
+  ],
+  "por_que_importa": "La reacción del condenado, que mantiene su desacuerdo con la sentencia del Supremo, alimenta el choque entre el Gobierno saliente y el tribunal.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "garcía ortiz",
+   "indulto",
+   "fiscalía",
+   "asociación de fiscales"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Declaración personal sobre una decisión ya tomada; sin efectos nuevos.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Comparten que la condena fue injusta y ven razonable que el afectado lo diga tras el indulto.",
+   "centro": "Es legítimo que discrepe de la sentencia, pero que un ex fiscal general califique de injusto un fallo firme del Supremo tensiona la relación entre instituciones.",
+   "derecha": "Critican que agradezca el indulto al presidente que le nombró, lo que a su juicio confirma la falta de independencia de la Fiscalía durante su mandato."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Rechaza el indulto y la descalificación del fallo del Supremo."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Respalda el indulto y la actuación de García Ortiz."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechaza el indulto y la actuación del ex fiscal general."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Ha defendido a García Ortiz frente a la condena."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición en el material recibido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: declaración de García Ortiz tras el indulto",
+    "url": "https://www.europapress.es/nacional/noticia-garcia-ortiz-senala-indulto-forma-reparacion-simbolica-castigo-profundamente-injusto-20261221125219.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "juicio-fiscal-general",
+    "actualizacion": "García Ortiz califica el indulto de «reparación simbólica» y mantiene que la condena fue injusta."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Fiscalía General del Estado",
+  "aviso": null
+ },
+ "3c388b7ef6": {
+  "titular": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+  "entradilla": "CaixaBank ha acordado con BNP Paribas la compra de su negocio de crédito al consumo en Portugal, Cetelem, por 620 millones de euros.",
+  "que_ha_pasado": [
+   "La operación triplica la cuota de CaixaBank en financiación al consumo en Portugal, del 4 % al 12 %, y la convierte en líder en ese segmento.",
+   "El banco espera que la compra aporte unos 70 millones de euros al beneficio neto en 2028.",
+   "BNP Paribas vende la filial portuguesa tras descartar vender la española, por la que se habían interesado CaixaBank e ING (elDiario.es)."
+  ],
+  "por_que_importa": "Refuerza la presencia de un gran banco español en Portugal y concentra el mercado luso de crédito al consumo.",
+  "categoria": "economia",
+  "etiquetas": [
+   "caixabank",
+   "bnp paribas",
+   "cetelem",
+   "portugal",
+   "crédito al consumo"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Operación corporativa relevante para el sector, con poco efecto directo para los consumidores españoles.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "sin posición clara",
+    "argumento": "Operación empresarial privada sobre la que no consta posición del partido."
+   },
+   {
+    "partido": "psoe",
+    "postura": "sin posición clara",
+    "argumento": "Operación empresarial privada sobre la que no consta posición del partido."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "Operación empresarial privada sobre la que no consta posición del partido."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "Operación empresarial privada sobre la que no consta posición del partido."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "Operación empresarial privada sobre la que no consta posición del partido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Cinco Días: CaixaBank compra Cetelem Portugal",
+    "url": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "CaixaBank sede",
+  "aviso": null
+ },
+ "fd52c5ccc1": {
+  "titular": "La Audiencia de Madrid pide corregir «deficiencias» en el sumario de Begoña Gómez antes del juicio",
+  "entradilla": "La Audiencia Provincial de Madrid ha pedido al juzgado del juez Juan Carlos Peinado que subsane «deficiencias» en la documentación enviada para el juicio con jurado a Begoña Gómez, esposa del presidente en funciones Pedro Sánchez.",
+  "que_ha_pasado": [
+   "La Audiencia aprecia «duplicidades» y la inclusión de declaraciones cuya remisión no permite la ley del jurado, y ordena su «expurgo» (elDiario.es, Diario de Sevilla).",
+   "La decisión responde a un recurso de Begoña Gómez contra el envío íntegro de la causa al jurado.",
+   "Begoña Gómez será juzgada por un jurado popular por tráfico de influencias y malversación, entre otros presuntos delitos (ABC).",
+   "Según El Correo, la decisión aleja la posibilidad de que el juicio se celebre antes de las elecciones municipales y autonómicas del 23 de mayo."
+  ],
+  "por_que_importa": "Retrasa un juicio con fuerte carga política y obliga a depurar qué pruebas verá el jurado.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "begoña gómez",
+   "juez peinado",
+   "audiencia provincial de madrid",
+   "jurado popular"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a una causa de alto perfil político y a las garantías del proceso con jurado.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Ven en la resolución una confirmación de las irregularidades que atribuyen a la instrucción del juez Peinado.",
+   "centro": "Es una corrección procesal habitual en los juicios con jurado; no se pronuncia sobre la culpabilidad. Lo relevante es cuándo se celebrará el juicio.",
+   "derecha": "Subrayan que la Audiencia no anula la causa, que sigue camino del juicio, y que la defensa busca dilatar el proceso."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Respeta la decisión procesal y pide que el juicio se celebre sin dilaciones."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Probablemente vea en la resolución una muestra de deficiencias en la instrucción y defienda la inocencia de Begoña Gómez."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Probablemente critique cualquier retraso del juicio."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición en el material recibido."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No consta posición en el material recibido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: la Audiencia pide corregir deficiencias del sumario",
+    "url": "https://www.europapress.es/nacional/noticia-audiencia-madrid-pide-juzgado-caso-begona-gomez-corregir-deficiencias-sumario-antes-juicio-20261221130648.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: Begoña Gómez recurrió el envío íntegro de la causa",
+    "url": "https://elpais.com/espana/2026-12-21/la-audiencia-pide-subsanar-varias-deficiencias-del-caso-de-begona-gomez-antes-de-seguir-con-el-proceso.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "juicio-begona-gomez",
+    "actualizacion": "La Audiencia de Madrid ordena subsanar deficiencias del sumario antes del juicio con jurado."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Audiencia Provincial de Madrid",
+  "aviso": null
+ },
+ "284923a114": {
+  "titular": "Muere a los 86 años el actor Lance Henriksen, el androide Bishop de la saga ‘Alien’",
+  "entradilla": "El actor estadounidense Lance Henriksen, uno de los secundarios más conocidos del cine de ciencia ficción y terror, ha muerto a los 86 años.",
+  "que_ha_pasado": [
+   "Su personaje más recordado es el androide Bishop de la saga ‘Alien’; también trabajó en ‘Terminator’ con James Cameron.",
+   "Protagonizó la serie ‘Millennium’, derivada de ‘Expediente X’, y puso voz a personajes de los videojuegos ‘Mass Effect’.",
+   "Aprendió a leer a los 30 años, tras una infancia difícil."
+  ],
+  "por_que_importa": "Fue una figura reconocible del cine de género durante décadas.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "lance henriksen",
+   "alien",
+   "cine",
+   "obituario"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Obituario sin efectos prácticos.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "ABC: fallecimiento confirmado por la revista People",
-    "url": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: ingreso hospitalario una semana antes",
-    "url": "https://www.eldiario.es/cultura/muere-frankie-valli-lider-the-four-seasons-cantante-can-t-take-my-eyes-off-of-you-grease-92-anos_1_13750015.html"
+    "descripcion": "El País: muere Lance Henriksen",
+    "url": "https://elpais.com/cultura/cine/2026-12-21/muere-a-los-86-anos-lance-henriksen-actor-de-alien-o-millenium.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Frankie Valli",
-  "aviso": "Los medios difieren sobre si murió en el hospital o en su domicilio."
- },
- "ff39e346b0": {
-  "titular": "El Real Madrid gana 0-3 al Deportivo y cierra el año a ocho puntos del Barcelona",
-  "entradilla": "El Real Madrid venció 0-3 al Deportivo en Riazor el domingo, en la jornada 17 de LaLiga, con dos goles de Kylian Mbappé y uno de Jude Bellingham, y llega al parón de Navidad a ocho puntos del líder.",
-  "que_ha_pasado": [
-   "Mbappé marcó dos goles y Bellingham cerró el marcador; Courtois fue decisivo con varias paradas.",
-   "Varios medios coinciden en que el Deportivo compitió bien en la primera parte y que los dos primeros goles llegaron tras errores suyos.",
-   "Según AS, Mbappé suma 25 goles en 24 partidos esta temporada.",
-   "Tras el partido, el entrenador José Mourinho atribuyó las derrotas ante Atlético y Betis a una «mano negra» arbitral, aunque dijo no cuestionar la honestidad de nadie y habló de «errores importantísimos, decisivos»."
-  ],
-  "por_que_importa": "La Liga se detiene por Navidad con el Barcelona como líder sólido y el Real Madrid como único perseguidor cercano.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "real madrid",
-   "deportivo",
-   "laliga",
-   "mbappé",
-   "mourinho"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Resultado deportivo sin efectos fuera del ámbito del fútbol.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: crónica de la jornada 17",
-    "url": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: declaraciones de Mourinho",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265446/mourinho-denuncia-mano-negra.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio de Riazor",
+  "busqueda_imagen": "Lance Henriksen",
   "aviso": null
  },
- "5bcb420ebc": {
-  "titular": "La Lotería de Navidad reparte mañana 2.870 millones en premios, casi 100 millones más que el año pasado",
-  "entradilla": "El Sorteo Extraordinario de Navidad del martes 22 de diciembre pone en juego 205 series de 100.000 números, con décimos a 20 euros y una emisión total de 4.100 millones de euros.",
+ "d5d90d02a7": {
+  "titular": "El 54 % de los contratos de alquiler en zonas tensionadas de Cataluña supera el tope legal, según IDRA",
+  "entradilla": "Un estudio del laboratorio de regulación de la vivienda IDRA concluye que más de la mitad de los contratos de alquiler firmados en 2024 y 2025 en las zonas con precios limitados de Cataluña incumplen el tope.",
   "que_ha_pasado": [
-   "Los premios suman 2.870 millones de euros, casi 100 millones más que en 2025, un récord.",
-   "La emisión es de 205 millones de décimos; la previsión citada por Xataka es vender unos 183 millones y facturar unos 3.660 millones, frente a 3.554 millones el año anterior.",
-   "El Correo prevé que las ventas crezcan alrededor de un 3 %.",
-   "Según ABC, cada año quedan sin cobrar unos 20 millones de euros en premios de este sorteo."
+   "Más de 67.000 contratos firmados entre 2024 y 2025 superan los límites, el 54 % del total (La Vanguardia).",
+   "De media, los arrendadores cobran 83 euros al mes más de lo permitido, unos 1.000 euros al año (elDiario.es); en Barcelona el sobrecoste ronda los 100 euros mensuales (El País).",
+   "La Razón cifra en 115 millones de euros anuales el coste adicional para los inquilinos.",
+   "Si se aplicaran las multas mínimas, las sanciones podrían alcanzar 1.530 millones de euros (20minutos)."
   ],
-  "por_que_importa": "Es el sorteo con más participación del año en España y mueve miles de millones de euros entre premios y recaudación pública.",
-  "categoria": "sociedad",
+  "por_que_importa": "Mide por primera vez a gran escala si se cumple el tope al alquiler de la ley de vivienda, una de las medidas más debatidas, y afecta a cientos de miles de inquilinos catalanes.",
+  "categoria": "economia",
   "etiquetas": [
-   "lotería de navidad",
-   "loterías y apuestas del estado",
-   "sorteo",
-   "premios"
+   "vivienda",
+   "alquiler",
+   "zonas tensionadas",
+   "cataluña",
+   "idra"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Participa una gran parte de la población, pero el efecto económico se concentra en los premiados.",
-  "ambito": "nacional",
+  "impacto": 6,
+  "impacto_motivo": "Afecta a los inquilinos de una comunidad autónoma entera y al debate nacional sobre la regulación del alquiler.",
+  "ambito": "autonomico",
   "visiones": {
-   "izquierda": "Recuerdan que el juego, aunque sea público, recae proporcionalmente más sobre los hogares con menos renta, y valoran que los beneficios vuelvan a las arcas públicas en lugar de a operadores privados.",
-   "centro": "Es una tradición con récord de ventas y un ingreso relevante para el Estado; los datos de ventas reales permitirán ver si el récord previsto se cumple.",
-   "derecha": "La ven como una tradición popular y solidaria que funciona bien, y piden que la recaudación pública asociada se gestione con transparencia."
+   "izquierda": "El estudio muestra que el problema no es el tope sino la falta de inspección y sanciones; piden reforzar el control para que la ley se cumpla.",
+   "centro": "Los datos indican un incumplimiento masivo, lo que obliga a revisar tanto el diseño de la medida como su aplicación. Falta saber cuántos inquilinos reclaman y con qué resultado.",
+   "derecha": "Un incumplimiento de más de la mitad prueba que los topes no funcionan y empujan el mercado a la informalidad; proponen aumentar la oferta en lugar de limitar precios."
   },
-  "posturas": [],
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Rechaza los topes al alquiler y defiende aumentar la oferta y la seguridad jurídica de los propietarios."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defiende la ley de vivienda y probablemente pida reforzar su cumplimiento."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Se opone a la intervención de precios y la considera contraproducente."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Impulsó los topes y reclama más inspección y sanciones a quien los incumpla."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Defiende topes más estrictos y sanciones efectivas a los arrendadores."
+   }
+  ],
   "pruebas": [
    {
-    "tipo": "prensa",
-    "descripcion": "El Correo: 2.870 millones en premios",
-    "url": "https://www.elcorreo.com/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
+    "tipo": "experto",
+    "descripcion": "Estudio de IDRA sobre el cumplimiento del tope del alquiler en Cataluña, citado por la prensa; no se ha recibido el documento.",
+    "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "Xataka: previsión de ventas y facturación",
-    "url": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: premios que quedan sin cobrar",
-    "url": "https://www.abc.es/economia/cuentas-corrientes/gordo-loteria-navidad-cobra-20000-millones-euros-20261221021956-nt.html"
+    "descripcion": "La Vanguardia: el 54 % de los contratos supera los topes",
+    "url": "https://www.lavanguardia.com/economia/20261221/11713453/54-contratos-alquiler-supera-topes-legales-catalunya.html"
    }
   ],
   "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Teatro Real Madrid",
-  "aviso": "Las cifras de ventas son previsiones; el dato real se conocerá tras el sorteo."
+  "sugerencia_registro": {
+   "tipo": "medida",
+   "titulo": "Topes al alquiler en zonas tensionadas (ley de vivienda)",
+   "motivo": "Medida con datos de cumplimiento periódicos y debate sobre su eficacia; conviene seguir su evolución."
+  },
+  "busqueda_imagen": "edificios Barcelona viviendas",
+  "aviso": "Las cifras proceden de un único estudio, de IDRA, y los medios citan datos distintos de sobrecoste (83 euros de media en Cataluña, unos 100 en Barcelona)."
  },
- "9fa7bf108b": {
-  "titular": "El Prado restaura 'La danza del dios Pan', una talla en marfil del siglo XVII inspirada en Rubens",
-  "entradilla": "El Museo del Prado ha restaurado 'La danza del dios Pan', una pieza tallada en el siglo XVII por Lucas Faydherbe a partir de un único colmillo de elefante.",
+ "994a834cb9": {
+  "titular": "Marcos Llorente atribuye a motivos políticos los pitos que recibió en Balaídos",
+  "entradilla": "El jugador del Atlético de Madrid Marcos Llorente dijo tras ganar 0-2 al Celta en Vigo que los pitos en su contra «serían gente de izquierdas» y que no le afectan.",
   "que_ha_pasado": [
-   "La obra es del escultor Lucas Faydherbe y data del siglo XVII.",
-   "Está tallada en un solo colmillo de elefante.",
-   "La prensa la presenta como 'Rubens esculpido en marfil' por su relación con la obra del pintor.",
-   "El Prado ha completado su restauración."
+   "Llorente marcó el primer gol del partido, que el Atlético ganó 0-2 antes del parón navideño.",
+   "Atribuyó los pitos a «un tema político»: «Serían gente de izquierdas, otra cosa no me imagino».",
+   "El jugador se ha posicionado en varias ocasiones contra el Gobierno y a favor de prácticas sin respaldo científico (La Vanguardia)."
   ],
-  "por_que_importa": "Recupera una pieza singular de la colección del museo nacional más visitado de España.",
-  "categoria": "cultura",
+  "por_que_importa": "Es una anécdota deportiva con eco político, sin efectos más allá del fútbol.",
+  "categoria": "deportes",
   "etiquetas": [
-   "museo del prado",
-   "restauración",
-   "rubens",
-   "lucas faydherbe",
-   "marfil"
+   "marcos llorente",
+   "atlético de madrid",
+   "celta",
+   "laliga"
   ],
   "impacto": 1,
-  "impacto_motivo": "Noticia cultural sin efectos prácticos para los lectores.",
+  "impacto_motivo": "Declaración de un futbolista sin efectos prácticos.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón (texto de agencia también publicado por El Correo y Las Provincias)",
-    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/rubens-esculpido-marfil-2078774.html"
+    "descripcion": "El País: declaraciones de Llorente tras el partido",
+    "url": "https://elpais.com/deportes/futbol/2026-12-21/marcos-llorente-reacciona-a-los-pitos-en-su-contra-en-vigo-serian-gente-de-izquierdas-otra-cosa-no-me-imagino.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Museo del Prado",
-  "aviso": "Información de una sola fuente de origen, publicada por varios diarios."
+  "busqueda_imagen": "Estadio de Balaídos",
+  "aviso": null
+ },
+ "23dc7b2c0d": {
+  "titular": "PP y Vox acuerdan las Mesas del Congreso y el Senado: el PP presidirá las dos Cámaras",
+  "entradilla": "El PP y Vox han cerrado un acuerdo para la composición de las Mesas del Congreso y del Senado en la XVI legislatura, que arranca el 23 de diciembre, según fuentes del PP citadas por Europa Press.",
+  "que_ha_pasado": [
+   "Según esas fuentes, el PP presidirá el Congreso y el Senado.",
+   "La legislatura surgida de las elecciones generales del 29 de noviembre comenzará el 23 de diciembre con la constitución de las Cortes.",
+   "El acuerdo se produce en paralelo a las negociaciones entre PP y Vox para formar Gobierno.",
+   "El mismo día, el Gobierno en funciones celebró el que los medios describen como su último Consejo de Ministros del año."
+  ],
+  "por_que_importa": "Las Mesas controlan el calendario y la tramitación de las leyes en las Cortes; el acuerdo anticipa la mayoría con la que se gobernará la nueva legislatura.",
+  "categoria": "politica",
+  "etiquetas": [
+   "congreso",
+   "senado",
+   "pp",
+   "vox",
+   "xvi legislatura"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Determina quién dirige las dos Cámaras de las Cortes Generales, institución clave del Estado.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Ven en el pacto la confirmación de un Gobierno con la extrema derecha y temen su influencia en el control del Parlamento.",
+   "centro": "Es habitual que la mayoría que pretende gobernar pacte las Mesas. Falta conocer el reparto de puestos y qué contrapartidas implica para el acuerdo de Gobierno.",
+   "derecha": "Consideran que el acuerdo refleja el resultado de las urnas y da estabilidad al cambio de Gobierno desde el primer día de la legislatura."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Parte del acuerdo; lo presenta como reflejo del resultado electoral."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Probablemente critique que el PP dependa de Vox para controlar las Cámaras."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Parte del acuerdo; lo vincula a su peso en la nueva mayoría."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Previsiblemente rechace el pacto con Vox."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Previsiblemente rechace el pacto con Vox."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press (directo): acuerdo PP-Vox para las Mesas, según fuentes del PP",
+    "url": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-consejo-ministros-indulto-garcia-ortiz-negociaciones-pp-vox-20261221074306.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "PP y Vox pactan las Mesas del Congreso y del Senado; el PP presidirá ambas Cámaras."
+   }
+  ],
+  "sugerencia_registro": {
+   "tipo": "hito",
+   "titulo": "Constitución de las Cortes de la XVI legislatura (23 de diciembre de 2026)",
+   "motivo": "Inicio formal de la legislatura y elección de las Mesas."
+  },
+  "busqueda_imagen": "Congreso de los Diputados",
+  "aviso": "Información de una sola fuente (Europa Press, citando a fuentes del PP); falta la confirmación de Vox y el reparto completo de puestos."
+ },
+ "a6763e72f1": {
+  "titular": "OpenAI anuncia una demostración de la conjetura de Birch y Swinnerton-Dyer, pendiente de verificación",
+  "entradilla": "OpenAI anunció el domingo una demostración de la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio. Sería el tercero que la empresa dice resolver en tres meses.",
+  "que_ha_pasado": [
+   "El Instituto Clay premia con un millón de dólares la solución de cada uno de los siete Problemas del Milenio; seis seguían sin resolver (ABC).",
+   "La demostración afronta un periodo de dos años de escrutinio del Instituto Clay antes de optar al premio (Libertad Digital).",
+   "Libertad Digital señala que se ha obtenido con un modelo no público y sin aval externo todavía.",
+   "El País y Xataka apuntan a posibles implicaciones para la seguridad de las comunicaciones, por la relación de las curvas elípticas con la criptografía."
+  ],
+  "por_que_importa": "Si se confirma, sería un avance matemático de primer orden logrado con IA y podría afectar a los sistemas de cifrado basados en curvas elípticas.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "openai",
+   "inteligencia artificial",
+   "matemáticas",
+   "problemas del milenio",
+   "criptografía"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Potencial impacto amplio en ciencia y seguridad digital, aún sin verificar.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: OpenAI anuncia la resolución del tercer problema del milenio",
+    "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital: el anuncio, sin aval externo",
+    "url": "https://www.libertaddigital.com/ciencia-tecnologia/ciencia/2026-12-20/openai-presume-de-resolver-un-problema-del-milenio-con-un-modelo-secreto-y-sin-aval-7507913/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "curva elíptica matemáticas",
+  "aviso": "Anuncio de la propia empresa; la demostración no ha sido verificada por la comunidad matemática ni por el Instituto Clay."
+ },
+ "bd10a7032c": {
+  "titular": "Haakon de Noruega defiende que Marius Borg acompañara el féretro del rey Harald",
+  "entradilla": "El rey Haakon de Noruega ha explicado por primera vez por qué su hijastro, Marius Borg, condenado por decenas de delitos, participó en los actos fúnebres del rey Harald.",
+  "que_ha_pasado": [
+   "«Nos pareció natural y bonito que pudiera participar», dijo Haakon sobre la presencia de Marius Borg junto al féretro.",
+   "Marius Borg, hijo de la reina, ha sido condenado por decenas de delitos, entre ellos violaciones y maltrato (El País).",
+   "El rey habló también de cómo conoció la detención del joven: «Entendimos que era relativamente grave»."
+  ],
+  "por_que_importa": "Reabre el debate en Noruega sobre la imagen de la Casa Real tras la condena del hijastro del rey.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "haakon de noruega",
+   "marius borg",
+   "casa real noruega",
+   "harald"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Asunto de una casa real extranjera sin efectos en España.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: declaraciones de Haakon",
+    "url": "https://elpais.com/gente/2026-12-21/haakon-de-noruega-defiende-que-marius-borg-acompanase-el-feretro-del-rey-harald-nos-parecio-natural-y-bonito-que-pudiera-participar.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palacio Real de Oslo",
+  "aviso": null
  }
 }
