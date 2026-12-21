@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T20:26:47+00:00",
+ "actualizado": "2026-12-21T06:53:49+00:00",
  "noticias": [
   {
    "titular": "Un tribunal federal de EE UU condena a Luigi Mangione a 35 años de cárcel por matar al CEO de UnitedHealthcare",
@@ -4030,11 +4030,19 @@
      "mirada": "derecha",
      "titulo": "'La bola negra' triunfa en los Premios Forqué",
      "url": "https://www.lasprovincias.es/culturas/cine/bola-negra-triunfa-premios-forque-20261219000208-ntrc.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La alfombra roja de los Premios Forqué 2026",
+     "url": "https://as.com/tikitakas/fotorrelato/la-alfombra-roja-de-los-premios-forque-2026-f202612-f/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 7,
+    "centro": 8,
     "derecha": 7
    },
    "imagen": null,
@@ -6369,11 +6377,27 @@
      "mirada": "derecha",
      "titulo": "Un montañero de 27 años muere en Madrid al caer varios metros por el fuerte viento",
      "url": "https://www.lasprovincias.es/sociedad/montanero-anos-muere-madrid-caer-varios-metros-20261220210135-ntrc.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Juan Molina Sebastián, periodista en prácticas de EL PAÍS, a los 27 años en un accidente de montaña",
+     "url": "https://elpais.com/comunicacion/2026-12-20/muere-juan-molina-sebastian-periodista-en-practicas-de-el-pais-a-los-27-anos-en-un-accidente-de-montana.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un montañero de 27 años en La Pedriza (Madrid) al despeñarse por el fuerte viento",
+     "url": "https://www.diariodesevilla.es/sociedad/muere-montanero-periodista-el-pais_0_2008785868.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
+    "izquierda": 1,
+    "centro": 4,
     "derecha": 5
    },
    "imagen": null,
@@ -6477,12 +6501,20 @@
      "mirada": "derecha",
      "titulo": "El banco francés Crédit Mutuel Arkéa pierde 220 millones de euros por un ciberataque",
      "url": "https://www.larazon.es/economia/el-banco-frances-credit-mutuel-arkea-pierde-220-millones-de-euros-por-un-ciberataque_202612206b280314a7447d0a78c6b466.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un ciberataque causa pérdidas de 220 millones a uno de los grandes bancos franceses",
+     "url": "https://www.eldebate.com/economia/20261220/ciberataque-causa-perdidas-220-millones-grandes-bancos-franceses_493779.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 3,
-    "derecha": 2
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6725,12 +6757,20 @@
      "mirada": "centro",
      "titulo": "PP y Vox acusan al Gobierno de darles documentos que son públicos en el traspaso de poderes",
      "url": "https://www.diariodesevilla.es/espana/pp-vox-traspaso-poderes_0_2008785471.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno acusa al PP de \"generar polémicas vacías\" con el traspaso de poderes para desviar el foco de su negociación con Vox",
+     "url": "https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
     "centro": 1,
-    "derecha": 3
+    "derecha": 4
    },
    "imagen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Former_Palacio_de_La_Moncloa_damaged_during_Spanish_Civil_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -7324,11 +7364,19 @@
      "mirada": "centro",
      "titulo": "Dos antepasados alemanes de Donald Trump fueron miembros del partido nazi, según el diario 'Bild'",
      "url": "https://www.diariodesevilla.es/mundo/familiares-alemanes-trump-nazis_0_2008784870.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dos familiares alemanes de Trump fueron miembros del partido nazi, según 'Bild'",
+     "url": "https://www.20minutos.es/internacional/familiares-alemanes-trump-fueron-miembros-partido-nazi-segun-bild_7075941_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
+    "centro": 2,
     "derecha": 1
    },
    "imagen": null,
