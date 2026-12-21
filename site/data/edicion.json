@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T06:56:32+00:00",
+ "actualizado": "2026-12-21T12:54:00+00:00",
  "noticias": [
   {
    "titular": "Mourinho, sobre la petición de salida de Endrick: «Si la puerta estaba cerrada, ahora más todavía»",
@@ -6392,12 +6392,36 @@
      "mirada": "centro",
      "titulo": "Muere el cantante Daniel Betancourth, coach de ‘La Voz’, a los 46 años",
      "url": "https://as.com/tikitakas/famosos/muere-el-cantante-daniel-betancourth-coach-de-la-voz-a-los-46-anos-f202612-n/"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere repentinamente a los 46 años Daniel Betancourth, cantante y 'coach' de 'La Voz'",
+     "url": "https://www.abc.es/gente/muere-repentinamente-anos-daniel-betancourth-cantante-coach-20261221110705-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 46 años el 'coach' de 'La Voz' Daniel Betancourth",
+     "url": "https://www.elcorreo.com/gente-estilo/muere-anos-coach-voz-daniel-betancourth-20261221121055-nt.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Daniel Rossi, modelo que fue pareja de Madonna, a los 55 años",
+     "url": "https://www.diariodesevilla.es/gente/muere-daniel-rossi-modelo-pareja_0_2008773566.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 3,
-    "derecha": 1
+    "centro": 4,
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6714,12 +6738,20 @@
      "mirada": "derecha",
      "titulo": "El Gobierno indultará a García Ortiz este lunes",
      "url": "https://www.libertaddigital.com/espana/2026-12-20/el-gobierno-indultara-a-garcia-ortiz-este-lunes-7507937/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo, tras el indulto al fiscal condenado: Sánchez demuestra \"del primer al último día un desprecio profundo a la Justicia\"",
+     "url": "https://www.elespanol.com/espana/politica/20261221/feijoo-indulto-fiscal-condenado-sanchez-demuestra-primer-ultimo-dia-desprecio-profundo-justicia/1003744501952_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 3,
     "centro": 6,
-    "derecha": 7
+    "derecha": 8
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6819,12 +6851,60 @@
      "mirada": "derecha",
      "titulo": "Muere a los 92 años el cantante Frankie Valli, líder del grupo The Four Seasons",
      "url": "https://www.eldebate.com/cultura/20261221/muere-92-anos-cantante-frankie-valli-lider-grupo-the-four-seasons_493819.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere a los 92 años Frankie Valli, el falsete que hizo bailar al mundo",
+     "url": "https://elpais.com/cultura/2026-12-21/muere-a-los-92-anos-frankie-valli-figura-del-doo-wop-voz-de-the-four-seasons-y-del-tema-de-apertura-de-grease.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Adiós a Frankie Valli, la memorable voz de 'The Four Seasons' y 'Grease'",
+     "url": "https://www.elcorreo.com/culturas/musica/muere-anos-frankie-valli-lider-four-seasons-20261221083147-ntrc.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere a los 92 años Frankie Valli, la voz detrás de grandes éxitos como 'Grease' y 'Can't Take My Eyes Off You'",
+     "url": "https://www.mundodeportivo.com/elotromundo/musica/20261221/1004265506/muere-92-anos-frankie-valli-voz-detras-grandes-exitos-grease-can-t-take-my-eyes-off-you-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere a los 92 años Frankie Valli, la inconfundible voz de The Four Seasons",
+     "url": "https://www.diariodesevilla.es/ocio/muere-92-anos-frankie-valli-four-seasons_0_2008787532.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Adiós a Frankie Valli, la memorable voz de 'The Four Seasons' y 'Grease'",
+     "url": "https://www.lasprovincias.es/culturas/musica/muere-anos-frankie-valli-lider-four-seasons-20261221083147-ntrc.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Frankie Valli, la legendaria voz de \"Can't Take My Eyes Off You\" y \"Grease\"",
+     "url": "https://www.libertaddigital.com/cultura/musica/2026-12-21/muere-frankie-valli-la-legendaria-voz-de-can-t-take-my-eyes-off-you-y-grease-7507954/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 3
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 6
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Frankie_Valli_2012-10-27.jpg/1280px-Frankie_Valli_2012-10-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6932,11 +7012,19 @@
      "mirada": "derecha",
      "titulo": "Mbappé y Courtois mantienen con vida al Real Madrid en la caza del Barcelona",
      "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-20/mbappe-y-courtois-mantienen-con-vida-al-real-madrid-en-la-caza-del-barcelona-7507939/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El Real Madrid despide el 2026 con victoria pero sin luces",
+     "url": "https://as.com/audio/podcast/tangana-fc/el-real-madrid-despide-el-2026-con-victoria-pero-sin-luces-f202612-n/"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 4,
+    "centro": 5,
     "derecha": 3
    },
    "imagen": null,
@@ -7023,12 +7111,68 @@
      "mirada": "derecha",
      "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
      "url": "https://www.lasprovincias.es/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Lotería de Navidad 2026, en directo: a qué hora empieza el sorteo del Gordo, hasta qué hora se pueden comprar hoy décimos y última hora",
+     "url": "https://www.lavanguardia.com/loterias/20261221/11713680/loteria-de-navidad-sorteo-extraordinario-2026-decimos-premios-hoy-en-directo.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Lista oficial de premios del sorteo de la Lotería de Navidad",
+     "url": "https://www.abc.es/loteria-de-navidad/lista-oficial-premios-sorteo-loteria-navidad-2026-20261221050000-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Lotería de Navidad 2026, en directo: a qué hora empieza el sorteo del Gordo, hasta cuándo se puede comprar y últimas noticias",
+     "url": "https://www.20minutos.es/nacional/loteria-navidad-directo-cambios-sorteo-horario-gordo-ultimas-noticias_7071816_6.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Cada español gasta 76,49 euros de media en el Sorteo de Navidad de 2026",
+     "url": "https://theobjective.com/sociedad/2026-12-21/espanol-gasta-euros-sorteo-navidad/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Lotería de Navidad 2026, en directo: cuándo comienza el Sorteo del Gordo, hasta qué hora se pueden comprar décimos, premios y última hora",
+     "url": "https://www.larazon.es/loteria/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo-premios-horario-que-hora-pueden-comprar-decimos_202612216b28d5a3ca3ee244ee08c028.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Lotería de Navidad 2026, última hora del sorteo en directo: horarios, búsqueda de números y todas las noticias",
+     "url": "https://as.com/actualidad/sorteos/loteria-de-navidad-2026-ultima-hora-del-sorteo-en-directo-horarios-busqueda-de-numeros-y-todas-las-noticias-f202612-d/"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Cómo asistir gratis como público al sorteo de la Lotería de Navidad: entradas, horarios y colas",
+     "url": "https://www.libertaddigital.com/sociedad/2026-12-21/como-asistir-gratis-como-publico-al-sorteo-de-la-loteria-de-navidad-entradas-horarios-y-colas-7508067/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
-    "derecha": 2
+    "centro": 5,
+    "derecha": 6
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
