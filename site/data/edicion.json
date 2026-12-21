@@ -1,1067 +1,6 @@
 {
- "actualizado": "2026-12-21T06:53:49+00:00",
+ "actualizado": "2026-12-21T06:56:32+00:00",
  "noticias": [
-  {
-   "titular": "Un tribunal federal de EE UU condena a Luigi Mangione a 35 años de cárcel por matar al CEO de UnitedHealthcare",
-   "entradilla": "Un tribunal federal de Manhattan condenó este viernes 18 de diciembre a Luigi Mangione, de 28 años, a 425 meses de prisión (unos 35 años) por el asesinato de Brian Thompson, consejero delegado de la aseguradora UnitedHealthcare, en diciembre de 2024.",
-   "que_ha_pasado": [
-    "Mangione se había declarado culpable de matar a tiros a Thompson, de 50 años, frente al hotel Hilton Midtown de Manhattan el 4 de diciembre de 2024.",
-    "La Fiscalía pedía cadena perpetua y la defensa, 25 años, según La Razón; la familia de la víctima reclamaba la pena máxima.",
-    "En la audiencia, Mangione pidió perdón y dijo que la idea de que él fuera un héroe y Thompson un villano «es totalmente errónea».",
-    "Queda pendiente el juicio estatal en Nueva York por asesinato, previsto para el 9 de febrero, en el que se arriesga a cadena perpetua; el juez rechazó el argumento de la doble incriminación."
-   ],
-   "por_que_importa": "El caso abrió en EE UU un debate sobre el sistema de seguros médicos privados y sobre la simpatía que el autor despertó en redes sociales; la condena federal no cierra el proceso.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "luigi mangione",
-    "unitedhealthcare",
-    "estados unidos",
-    "sanidad privada",
-    "justicia federal"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Caso judicial extranjero de gran eco mediático, sin efectos directos en España.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "El crimen es injustificable, pero el caso refleja el malestar real de millones de estadounidenses con aseguradoras que deniegan tratamientos; el debate sobre la sanidad privada no debería cerrarse con la sentencia.",
-    "centro": "La justicia ha actuado con garantías: hubo confesión, defensa y una pena intermedia entre lo que pedían las partes. Conviene separar el debate legítimo sobre los seguros médicos de cualquier justificación de la violencia.",
-    "derecha": "Un asesinato premeditado merece la máxima firmeza, y preocupa que parte de la opinión pública haya convertido al autor en un símbolo. La pena debe servir de mensaje de que la violencia política no tiene excusa."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: condena federal a 35 años y cuatro meses",
-     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: 425 meses de prisión y juicio estatal previsto el 9 de febrero",
-     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Manhattan federal courthouse",
-   "aviso": null,
-   "id": "ba376108d3",
-   "fecha": "2026-12-19T06:56:17+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
-     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
-     "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
-     "url": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
-     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
-     "url": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Condenan a 35 años de cárcel al asesino del CEO de la mayor aseguradora médica de EE UU",
-     "url": "https://www.elcorreo.com/internacional/eeuu/condenan-anos-carcel-asesino-ceo-mayor-aseguradora-20261218232033-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Luigi Mangione, condenado a 35 años de prisión por matar al CEO de la mayor aseguradora médica de EE. UU.",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/18/luigi-mangione-condenado-35-anos-prision-por-matar-ejecutivo-unitedhealthcare-idea-que-yo-pudiera-ser-un-heroe-es-erronea-2078479.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato del CEO de UnitedHealthCare",
-     "url": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Condenado Luigi Mangione a 35 años de cárcel por el asesinato de Brian Thompson, CEO de UnitedHealthcare",
-     "url": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare Brian Thompson",
-     "url": "https://www.larazon.es/internacional/luigi-mangione-regresa-corte-escuchar-sentencia-causa-federal_202612186b259213a7447d0a78c5b340.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Luigi Mangione, condenado a 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
-     "url": "https://www.eldebate.com/sociedad/20261219/luigi-mangione-condenado-35-anos-prision-asesinato-ceo-unitedhealthcare_493467.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Condenan a 35 años de cárcel al asesino del CEO de la mayor aseguradora médica de EE UU",
-     "url": "https://www.lasprovincias.es/internacional/eeuu/condenan-anos-carcel-asesino-ceo-mayor-aseguradora-20261218232033-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
-    "derecha": 6
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg/1280px-Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Ken Lund from Reno, Nevada, USA",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El sorteo de Navidad se celebra el 22 de diciembre con el Gordo sin cambios desde 2011",
-   "entradilla": "El Sorteo Extraordinario de la Lotería de Navidad se celebra el martes 22 de diciembre. El País recuerda que el mayor premio se mantiene igual desde 2011, mientras la vivienda se ha encarecido un 80 % en la última década.",
-   "que_ha_pasado": [
-    "El sorteo será el 22 de diciembre, con la retransmisión habitual de los niños de San Ildefonso.",
-    "Según El País, el importe del Gordo no ha cambiado desde 2011 y los participantes sueñan más con comprar una casa que con dejar de trabajar.",
-    "Maldita.es recuerda que jugar cada año el mismo número no cambia la probabilidad de que toque el premio.",
-    "Una ganadora del Gordo del año pasado en Villamanín (León) cuenta que tardó tres meses en cobrarlo; su participación de este año tuvo que anularse por un error de imprenta."
-   ],
-   "por_que_importa": "Es el sorteo con más participación del país; la pérdida de poder adquisitivo del premio frente a la vivienda muestra cuánto ha subido su precio.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "lotería de navidad",
-    "vivienda",
-    "sorteo extraordinario",
-    "loterías y apuestas del estado"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Participa una gran parte de la población, pero el efecto práctico se limita a los premiados.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: el Gordo sin cambios desde 2011 y la vivienda un 80 % más cara",
-     "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html"
-    },
-    {
-     "tipo": "experto",
-     "descripcion": "Maldita.es: repetir número no altera la probabilidad",
-     "url": "https://maldita.es/malditateexplica/20261218/loteria-ni%C3%B1o-probabilidad-jugar-mismo-numero-a%C3%B1o/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Lotería de Navidad bombo",
-   "aviso": null,
-   "id": "8bca4da8b0",
-   "fecha": "2026-12-19T06:56:18+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
-     "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html"
-    },
-    {
-     "fuente": "maldita",
-     "nombre": "Maldita.es",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Jugar todos los años el mismo número en la lotería de Navidad o la del Niño no afecta a la probabilidad de que te toque el gordo",
-     "url": "https://maldita.es/malditateexplica/20261218/loteria-ni%C3%B1o-probabilidad-jugar-mismo-numero-a%C3%B1o/"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Cuánto toca con el tercer premio de la Lotería de Navidad",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/19/cuanto-toca-tercer-premio-loteria-navidad-2026-2078318.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Inma, ganadora de la Lotería de Navidad: \"Tardé tres meses en cobrar el Gordo y al final solo cambié el baño\"",
-     "url": "https://www.20minutos.es/nacional/inma-ganadora-loteria-navidad-villamanin-tarde-tres-meses-cobrar-gordo-final-solo-he-cambiado-bano_7075429_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "¿Cuándo es la Lotería de Navidad 2026: a qué hora y dónde ver en TV el Sorteo Extraordinario?",
-     "url": "https://theobjective.com/loterias/loteria-navidad/2026-12-19/cuando-es-la-loteria-de-navidad-2026-a-que-hora-y-donde-ver-en-tv-el-sorteo-extraordinario/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Qué ventajas ofrecen los bancos a los afortunados que ganan un premio de la Lotería de Navidad",
-     "url": "https://www.larazon.es/loteria/loteria-de-navidad/que-ventajas-ofrecen-bancos-afortunados-ganan-premio-loteria-navidad-p7m_202612196b261c41a7447d0a78c5e775.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Andrés González Serrano, asesor financiero: “Si te toca la Lotería de Navidad, con los fondos monetarios ganas dinero solo por esperar”",
-     "url": "https://as.com/actualidad/sorteos/andres-gonzalez-serrano-asesor-financiero-si-te-toca-la-loteria-de-navidad-con-los-fondos-monetarios-ganas-dinero-solo-por-esperar-f202612-n/"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Todos los premios de la Lotería de Navidad 2026: qué reparte exactamente el bombo y cuánto toca por décimo",
-     "url": "https://www.libertaddigital.com/sociedad/2026-12-19/todos-los-premios-de-la-loteria-de-navidad-2026-que-reparte-exactamente-el-bombo-y-cuanto-toca-por-decimo-7495974/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sorteo de Navidad 2026: horario y dónde verlo en directo",
-     "url": "https://www.diariodesevilla.es/loteria-de-navidad/horario-sorteo-loteria-navidad-2026-donde-ver-directo_0_2008772746.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sorteo de la Lotería de Navidad 2026",
-     "url": "https://www.lasprovincias.es/sorteos/loteria-navidad/directo-sorteo-loteria-navidad-2026-20261219164040-di.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 5,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Prisión provisional sin fianza para Óscar Freire por la presunta agresión a su mujer y a otro hombre",
-   "entradilla": "El juzgado de Violencia sobre la Mujer de Torrelavega (Cantabria) acordó este viernes 18 de diciembre la prisión comunicada y sin fianza para Óscar Freire, detenido el jueves de madrugada.",
-   "que_ha_pasado": [
-    "Freire está acusado de agredir a su mujer, de la que se está divorciando, y a un hombre que estaba con ella y que sería su pareja actual.",
-    "El juez investiga presuntos delitos de lesiones, amenazas, contra la intimidad y allanamiento de morada, y justifica la prisión en la protección de la víctima.",
-    "Según Libertad Digital, Freire sostuvo ante el juez que las víctimas se autoinfligieron las lesiones.",
-    "El Gobierno de Cantabria y el Ayuntamiento de Torrelavega han dado pasos para retirarle honores y reconocimientos.",
-    "Rige la presunción de inocencia hasta que haya sentencia."
-   ],
-   "por_que_importa": "Afecta a una figura deportiva muy conocida y a la aplicación de la ley de violencia de género, que prioriza la protección cautelar de la víctima.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "óscar freire",
-    "violencia de género",
-    "torrelavega",
-    "cantabria",
-    "ciclismo"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Caso individual con eco mediático; afecta directamente a pocas personas.",
-   "ambito": "autonomico",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: auto de prisión del Tribunal de Instancia de Torrelavega",
-     "url": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: delitos investigados y motivo de la prisión",
-     "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Torrelavega Cantabria",
-   "aviso": "La versión del acusado sobre las lesiones solo la recoge un medio.",
-   "id": "65ca2fd954",
-   "fecha": "2026-12-19T06:56:18+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Prisión provisional sin fianza para Óscar Freire por la agresión a su mujer y a otro hombre",
-     "url": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género",
-     "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Óscar Freire ingresa en prisión por la presunta agresión a su ex y al hombre que estaba con ella",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/oscar-freire-ingresa-prision-por-presunta-agresion-su-ex-hombre-que-estaba-con-ella-2078413.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Patricia Pardo, tras la detención de Óscar Freire por la supuesta agresión a su mujer y a otro hombre: \"Es que es gravísimo\"",
-     "url": "https://www.20minutos.es/television/patricia-pardo-tras-detencion-oscar-freire-por-supuesta-agresion-su-mujer-otro-hombre-es-que-es-gravisimo_7075473_0.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Óscar Freire, a prisión sin fianza por la presunta agresión a su mujer",
-     "url": "https://www.libertaddigital.com/sucesos/2026-12-18/oscar-freire-a-prision-sin-fianza-por-la-presunta-agresion-a-su-mujer-7507510/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Amancio Ortega negocia comprar a CVC un 10 % de Exolum, dueña de los oleoductos, por unos 700 millones",
-   "entradilla": "Pontegadea, la sociedad inversora de Amancio Ortega, ultima la compra de un 10 % de Exolum (antigua CLH) al fondo CVC, en una operación valorada en unos 700 millones de euros.",
-   "que_ha_pasado": [
-    "CVC es el primer accionista de Exolum, con cerca del 25 %.",
-    "Las últimas operaciones valoran la compañía en unos 6.000 millones de euros, según Cinco Días.",
-    "Ortega ya tiene un 5 % de Redeia (matriz de Red Eléctrica) y otro 5 % de Enagás.",
-    "La CNMC tiene abierto un expediente sancionador a Exolum por tres posibles abusos de posición dominante, recuerda elDiario.es.",
-    "La operación no está cerrada."
-   ],
-   "por_que_importa": "Exolum gestiona la red de oleoductos y almacenamiento de combustibles; con esta compra, Ortega estaría presente en las redes de hidrocarburos, electricidad y gas.",
-   "categoria": "economia",
-   "etiquetas": [
-    "amancio ortega",
-    "pontegadea",
-    "exolum",
-    "cvc",
-    "infraestructuras energéticas"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Cambio accionarial en una infraestructura estratégica, sin efecto inmediato en precios.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Que una sola fortuna acumule participaciones en las redes eléctrica, gasista y de hidrocarburos merece vigilancia pública, sobre todo cuando Exolum está bajo expediente de la CNMC por posible abuso de posición dominante.",
-    "centro": "Un inversor estable y nacional en infraestructuras reguladas puede ser positivo frente a fondos de corto plazo; lo relevante es que el regulador mantenga el control de tarifas y competencia.",
-    "derecha": "Es una buena noticia que capital español con vocación de largo plazo invierta en infraestructuras estratégicas, en lugar de dejarlas solo en manos de fondos extranjeros."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Suele valorar la inversión privada española a largo plazo en infraestructuras."
-    },
-    {
-     "partido": "psoe",
-     "postura": "sin posición clara",
-     "argumento": "Defiende la supervisión regulatoria de las redes, pero no ha cuestionado las inversiones de Pontegadea en Redeia o Enagás."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Prefiere capital nacional a fondos extranjeros en sectores estratégicos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Defiende mayor control público de las infraestructuras energéticas y critica la concentración de riqueza."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Propone que las redes energéticas sean públicas y critica la concentración de poder económico."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Cinco Días: Ortega ultima la compra del 10 % de Exolum",
-     "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: importe de 700 millones y participaciones en Redeia y Enagás",
-     "url": "https://www.larazon.es/economia/amancio-ortega-ultima-la-compra-de-un-10-de-exolum-a-cvc-por-700-millones-de-euros_202612186b256b04182d56027db4607b.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "oleoducto depósitos combustible",
-   "aviso": "La operación está en negociación y no se ha confirmado oficialmente.",
-   "id": "9906810e34",
-   "fecha": "2026-12-19T06:56:18+00:00",
-   "fuentes": [
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Amancio Ortega ultima la compra del 10% de Exolum a la gestora de ‘private equity’ CVC",
-     "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Amancio Ortega ultima la compra de un 10% de la dueña de los oleoductos españoles a CVC",
-     "url": "https://www.eldiario.es/economia/amancio-ortega-ultima-compra-10-duena-oleoductos-espanoles-cvc_1_13747464.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Amancio Ortega ultima la compra de un 10% de Exolum a CVC por 700 millones de euros",
-     "url": "https://www.larazon.es/economia/amancio-ortega-ultima-la-compra-de-un-10-de-exolum-a-cvc-por-700-millones-de-euros_202612186b256b04182d56027db4607b.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Barcelona recibe este sábado a la Real Sociedad en el último partido de LaLiga antes del parón navideño",
-   "entradilla": "El líder, el FC Barcelona, juega este sábado 19 de diciembre a las 21:00 ante la Real Sociedad en el Spotify Camp Nou, en la jornada 17 de LaLiga. La jornada incluye también el Athletic-Betis.",
-   "que_ha_pasado": [
-    "El Barcelona busca ampliar su ventaja en cabeza antes de las vacaciones y jugará sin Lamine Yamal.",
-    "Según Mundo Deportivo, Pedri y Xavi Espart recibirán el alta médica y entrarán en la convocatoria; Flick devolverá al once a varios titulares.",
-    "La Real Sociedad intenta confirmar su recuperación tras una mala racha y mantenerse cerca de los puestos europeos.",
-    "El Betis cierra 2026 en Bilbao ante el Athletic, con la vista en los puestos de Champions.",
-    "En Segunda, el Real Zaragoza recibe al Hércules con opciones de ser campeón de invierno."
-   ],
-   "por_que_importa": "Es la última jornada del año y puede dejar fijada la clasificación del líder durante el parón navideño.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "laliga",
-    "fc barcelona",
-    "real sociedad",
-    "real betis",
-    "real zaragoza"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Información deportiva sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: horario y previa del Barça-Real Sociedad",
-     "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Camp Nou estadio",
-   "aviso": null,
-   "id": "c51b3fac7d",
-   "fecha": "2026-12-19T06:56:19+00:00",
-   "fuentes": [
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Real Zaragoza-Hércules: pulso entre históricos",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/19/real-zaragoza-hercules-pulso-entre-historicos-2078365.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Cuándo juega el Barcelona contra la Real Sociedad: horario y dónde ver hoy por TV y online el partido de LaLiga EA Sports",
-     "url": "https://www.larazon.es/deportes/futbol/uando-juega-barcelona-real-sociedad-horario-donde-ver-hoy-online-partido-laliga-sports-p7m_202612196b261669ca3ee244ee07acc0.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Horario y dónde ver por TV el Barça - Real Sociedad de LaLiga EA Sports",
-     "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Athletic-Betis: Horario y dónde ver por TV en directo el partido de la jornada 17 de LaLiga",
-     "url": "https://www.diariodesevilla.es/realbetis/athletic-betis-horario-ver-tv_0_2008769142.html"
-    },
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Barcelona 2 - 0 Real Sociedad, en directo hoy: sigue el partido de LaLiga EA Sports minuto a minuto",
-     "url": "https://www.europapress.es/deportes/partidos-en-directo/noticia-barcelona-real-sociedad-directo-hoy-sigue-partido-laliga-ea-sports-minuto-minuto-20261219200116.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "FC Barcelona - Real Sociedad en directo, el partido de LaLiga en vivo | Raphinha amplía la ventaja en el inicio",
-     "url": "https://elpais.com/deportes/futbol/2026-12-19/fc-barcelona-real-sociedad-en-directo-el-partido-de-laliga-en-vivo.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Barcelona - Real Sociedad: Raphinha inaugura el marcador en el primer minuto (1-0)",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261219/11712844/barcelona-real-sociedad-posibles-alineaciones-horario-partido-previa-laliga-ea-sports-directo.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Barcelona - Real Sociedad, fútbol hoy en directo: resultado, goleadores y estadísticas en vivo del partido de La Liga",
-     "url": "https://www.elespanol.com/deportes/20261219/barcelona-real-sociedad-futbol-hoy-directo-resultado-goleadores-estadisticas-vivo-partido-liga/1003744501000_22.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
-     "url": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 6,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Congreso de EE UU anula el veto de Trump a la publicación de los archivos de Epstein",
-   "entradilla": "La Cámara de Representantes y el Senado de EE UU anularon el veto de Donald Trump a una mayor transparencia sobre los archivos de Jeffrey Epstein, con apoyo de congresistas republicanos, tras el mal resultado del partido en las elecciones de medio mandato.",
-   "que_ha_pasado": [
-    "Ambas cámaras se movilizaron para levantar en poco tiempo el veto presidencial sobre la publicación de los archivos de Epstein.",
-    "Esta semana el Senado ha aumentado la presión sobre la Administración por los riesgos para la seguridad nacional del contrabando de chips de Nvidia a China.",
-    "El País, elDiario.es y Heraldo coinciden en que antiguos aliados republicanos marcan distancias con el presidente tras la derrota en las legislativas."
-   ],
-   "por_que_importa": "Muestra que el presidente de EE UU ha perdido parte del control sobre su propio partido en el Congreso, lo que puede afectar a su agenda en lo que queda de mandato.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "donald trump",
-    "congreso de ee uu",
-    "jeffrey epstein",
-    "nvidia",
-    "partido republicano"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Cambio en el equilibrio de poder en EE UU, con efectos indirectos en política internacional y comercio tecnológico.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Es una victoria de la transparencia y del control parlamentario: ni un presidente puede bloquear información de interés público sobre una red de abusos sexuales.",
-    "centro": "El Congreso ejerce su función de contrapeso, y que lo haga con votos de ambos partidos es una señal de salud institucional. Falta ver qué contienen los archivos y si la ruptura republicana es duradera.",
-    "derecha": "Una parte de los conservadores defiende desde hace tiempo publicar los archivos de Epstein y controlar las exportaciones de chips a China; votar contra el presidente en esos asuntos es coherente con sus principios."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: el Congreso anula el veto de Trump",
-     "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: rebelión republicana tras las elecciones de medio mandato",
-     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "United States Capitol",
-   "aviso": null,
-   "id": "74a69e6127",
-   "fecha": "2026-12-19T06:56:19+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
-     "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La rebelión en el Congreso por los archivos de Epstein y el caso Nvidia evidencian la pérdida de control de Trump sobre los republicanos",
-     "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Del escándalo de Epstein al de Nvidia: Trump empieza a perder el control de los republicanos",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/19/epstein-nvidia-donald-trump-empieza-perder-control-los-republicanos-2078451.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "De Epstein a Nvidia: Trump empieza a perder el control de los republicanos",
-     "url": "https://www.elcorreo.com/internacional/eeuu/epstein-nvidia-trump-empieza-perder-control-republicanos-20261218205046-ntrc.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "De Epstein a Nvidia: Trump empieza a perder el control de los republicanos",
-     "url": "https://www.lasprovincias.es/internacional/eeuu/epstein-nvidia-trump-empieza-perder-control-republicanos-20261218205046-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Martin Falbisoner",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Aemet activa un aviso especial por la borrasca Diane: viento, nieve y temporal marítimo este fin de semana",
-   "entradilla": "La borrasca Diane, situada sobre el Reino Unido, deja desde este sábado 19 de diciembre un temporal que la Aemet califica de «extraordinario» de viento, nieve y oleaje en buena parte de España.",
-   "que_ha_pasado": [
-    "La Aemet advierte de que será «muy peligroso» acercarse a la primera línea de costa por el oleaje, que podría dañar infraestructuras litorales.",
-    "Se esperan lluvias persistentes en Galicia y Grazalema, nevadas con cota de 1.000 metros en el norte y rachas muy fuertes en amplias zonas.",
-    "La Comunitat Valenciana también está en aviso por viento y lluvia."
-   ],
-   "por_que_importa": "Afecta a desplazamientos y actividades al aire libre en la mayor parte del país en pleno inicio de las vacaciones de Navidad.",
-   "categoria": "medioambiente",
-   "etiquetas": [
-    "aemet",
-    "borrasca diane",
-    "temporal",
-    "avisos meteorológicos"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Fenómeno meteorológico adverso que afecta a varias comunidades y a la seguridad en la costa.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Aviso especial de la Aemet por la borrasca Diane (consultable en aemet.es), recogido por La Vanguardia",
-     "url": "https://www.lavanguardia.com/natural/20261218/11711870/aemet-alerta-llegada-borrasca-diane-temporal-extraordinario-viento-nieve-mar-semana.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "temporal oleaje costa",
-   "aviso": null,
-   "id": "837192adbb",
-   "fecha": "2026-12-19T06:56:19+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Aemet alerta de la llegada de la borrasca Diane: temporal “extraordinario” de viento, nieve y mar este fin de semana",
-     "url": "https://www.lavanguardia.com/natural/20261218/11711870/aemet-alerta-llegada-borrasca-diane-temporal-extraordinario-viento-nieve-mar-semana.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Llega el día del aviso especial de la AEMET por viento, lluvia, nieve y temporal marítimo con la entrada de la borrasca Diane este sábado 19 de diciembre en España",
-     "url": "https://www.larazon.es/el-tiempo/llega-dia-aviso-especial-aemet-viento-lluvia-nieve-temporal-maritimo-entrada-borrasca-diane-sabado-19-diciembre-espanab50m_202612196b26108ea7447d0a78c5e38a.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La borrasca Diane pone a la Comunitat en aviso este sábado por fuertes rachas de viento y lluvias",
-     "url": "https://www.lasprovincias.es/comunitat/el-tiempo/borrasca-diane-pone-comunitat-aviso-sabado-fuertes-20261218174509-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Las hijas de Zapatero entregan al juez facturas por un millón de euros a dos empresas del caso Plus Ultra",
-   "entradilla": "Las hijas del expresidente José Luis Rodríguez Zapatero han entregado al juez de la Audiencia Nacional José Calama facturas por 1.081.740 euros emitidas por su empresa a dos sociedades investigadas en el caso Plus Ultra.",
-   "que_ha_pasado": [
-    "Las facturas las emitió su empresa, What the Fav, entre junio de 2020 y abril de 2026.",
-    "Las destinatarias fueron Análisis Relevante e Inteligencia Prospectiva, firmas que, según la investigación, habrían pagado comisiones por el rescate público de la aerolínea Plus Ultra.",
-    "El Mundo describe una de ellas como empresa fantasma, cifra los pagos en unos 15.000 euros mensuales y sitúa el último días antes de la imputación del expresidente.",
-    "La entrega de las facturas al juez no implica por sí sola ningún delito."
-   ],
-   "por_que_importa": "El rescate de Plus Ultra se hizo con dinero público; el caso pone bajo escrutinio el entorno de un expresidente del Gobierno.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "josé luis rodríguez zapatero",
-    "plus ultra",
-    "audiencia nacional",
-    "josé calama",
-    "corrupción"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Investigación judicial sobre un rescate con fondos públicos que alcanza a un expresidente del Gobierno.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Hay que respetar la presunción de inocencia: cobrar por servicios profesionales no es delito, y el juez debe determinar si hubo contraprestación real antes de extraer conclusiones políticas.",
-    "centro": "Las cifras son relevantes y merecen explicación, pero lo decisivo es si los pagos tuvieron relación con el rescate. Falta saber qué servicios se prestaron y qué concluye el juez.",
-    "derecha": "Un millón de euros cobrado de empresas vinculadas a un rescate público exige explicaciones inmediatas del expresidente; la coincidencia temporal con su imputación agrava las sospechas."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Ha cuestionado desde el principio el rescate de Plus Ultra y exigirá explicaciones a Zapatero y al PSOE."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Previsiblemente defenderá la presunción de inocencia y la legalidad del rescate, aprobado por la SEPI."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Lleva tiempo presentando el rescate de Plus Ultra como un caso de corrupción y ejerce acciones judiciales en causas similares."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Suele pedir que se investigue cualquier indicio de corrupción, respetando la presunción de inocencia."
-    },
-    {
-     "partido": "podemos",
-     "postura": "sin posición clara",
-     "argumento": "No hay una posición conocida sobre esta pieza."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: facturas entregadas al juez José Calama",
-     "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: importe de 1.081.740 euros entre 2020 y 2026",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Caso Plus Ultra en la Audiencia Nacional",
-    "motivo": "Investigación sobre presuntas comisiones por el rescate público de Plus Ultra que afecta al entorno de un expresidente del Gobierno."
-   },
-   "busqueda_imagen": "Audiencia Nacional Madrid",
-   "aviso": "Solo El Mundo califica de «fantasma» a una de las empresas y relaciona las fechas con la imputación del expresidente.",
-   "id": "053c63c23e",
-   "fecha": "2026-12-19T06:56:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/las-hijas-zapatero-cobraron-un-millon-euros-dos-empresas-caso-plus-ultra-2078468.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las hijas de Zapatero cobraron un millón a dos empresas del caso Plus Ultra",
-     "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las hijas de Zapatero aportan facturas por un millón en el caso Plus Ultra",
-     "url": "https://www.diariodesevilla.es/espana/hijas-zapatero-aportan-facturas-millon_0_2008776320.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Real Madrid vuelve a Riazor este domingo, más de nueve años después de su última visita oficial",
-   "entradilla": "El Real Madrid juega en Riazor ante el Deportivo el domingo 21 de diciembre a las 21:00, en su último partido de 2026 y más de nueve años después de su última visita oficial.",
-   "que_ha_pasado": [
-    "En su última visita, con Zidane en el banquillo, el Madrid ganó 0-3 con goles de Bale, Casemiro y Kroos; ningún jugador de aquel partido sigue en la plantilla.",
-    "Mundo Deportivo recuerda que Riazor fue durante 18 años un campo sin victorias para el Madrid.",
-    "Roy Makaay, exdelantero del Deportivo, atribuye en AS esa racha en parte a un factor psicológico."
-   ],
-   "por_que_importa": "Es el último partido del año para el Madrid, en un estadio donde históricamente le ha costado ganar.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "deportivo de la coruña",
-    "riazor",
-    "laliga"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Información deportiva sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: horario y antecedentes del partido",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio Riazor A Coruña",
-   "aviso": null,
-   "id": "a27da70380",
-   "fecha": "2026-12-19T06:56:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "“Quizás había algo de psicológico en la maldición del Madrid en Riazor”",
-     "url": "https://as.com/futbol/primera/quizas-habia-algo-de-psicologico-en-la-maldicion-del-madrid-en-riazor-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Riazor, una maldición para el Madrid que duró 18 años",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Gonzo se despide de «Salvados» este domingo y se incorpora en enero a «El Intermedio» en lugar de Wyoming",
-   "entradilla": "El periodista Gonzo presenta este domingo en laSexta su último «Salvados», dedicado a «Pasapalabra», tras siete años al frente del programa. En enero sustituirá a El Gran Wyoming en «El Intermedio».",
-   "que_ha_pasado": [
-    "Gonzo cierra una etapa de siete años al frente de «Salvados».",
-    "El último programa se adentra en «Pasapalabra», uno de los formatos de más audiencia de la televisión española.",
-    "Vuelve a «El Intermedio», donde ya trabajó casi una década, ahora como presentador en sustitución de El Gran Wyoming."
-   ],
-   "por_que_importa": "Supone un relevo al frente de dos programas veteranos de laSexta.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "gonzo",
-    "salvados",
-    "el intermedio",
-    "el gran wyoming",
-    "lasexta"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Cambio en la programación televisiva sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: última entrevista de Gonzo en Salvados",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264623/sera-ultima-entrevista-gonzo-salvados-sustituir-gran-wyoming-intermedio-dct.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "laSexta logotipo",
-   "aviso": null,
-   "id": "516fba9833",
-   "fecha": "2026-12-19T06:56:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La nueva vida de Gonzo, sustituto de El Gran Wyoming en ‘El Intermedio’, de ordeñar vacas a triunfar en televisión",
-     "url": "https://as.com/tikitakas/famosos/la-nueva-vida-de-gonzo-sustituto-de-el-gran-wyoming-en-el-intermedio-de-ordenar-vacas-a-triunfar-en-television-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Esta será la última entrevista de Gonzo en 'Salvados' antes de sustituir a Wyoming",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261218/1004264623/sera-ultima-entrevista-gonzo-salvados-sustituir-gran-wyoming-intermedio-dct.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Will Smith define a Jada Pinkett Smith como su «mejor compañera» y admite que su matrimonio no ha sido fácil",
-   "entradilla": "El actor Will Smith ha hablado en una entrevista de las dificultades de su matrimonio con Jada Pinkett Smith, con quien lleva casi 29 años.",
-   "que_ha_pasado": [
-    "Smith reconoce que la relación ha atravesado momentos difíciles.",
-    "Aun así, explica por qué sigue considerándola su mejor compañera.",
-    "La pareja lleva casi 29 años junta."
-   ],
-   "por_que_importa": "Noticia de entretenimiento sin efectos prácticos para el lector.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "will smith",
-    "jada pinkett smith",
-    "hollywood"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Información de famosos sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "¡Hola! (edición EE UU): entrevista a Will Smith",
-     "url": "https://www.hola.com/us/celebrities/20261218941980/will-smith-jada-pinkett-smith-greatest-partner-interview/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Hollywood Walk of Fame",
-   "aviso": "Información de una sola fuente.",
-   "id": "0dc7687a61",
-   "fecha": "2026-12-19T06:56:20+00:00",
-   "fuentes": [
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Will Smith calls Jada Pinkett Smith his 'greatest partner' — while admitting it hasn't always been easy",
-     "url": "https://www.hola.com/us/celebrities/20261218941980/will-smith-jada-pinkett-smith-greatest-partner-interview/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Mourinho, sobre la petición de salida de Endrick: «Si la puerta estaba cerrada, ahora más todavía»",
    "entradilla": "El entrenador del Real Madrid, José Mourinho, respondió este sábado en rueda de prensa al delantero brasileño Endrick, que días antes había dicho públicamente que quiere dejar el club en enero.",
@@ -7549,6 +6488,616 @@
    "cobertura": {
     "izquierda": 0,
     "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Gobierno en funciones aprueba hoy un indulto parcial al ex fiscal general Álvaro García Ortiz",
+   "entradilla": "El último Consejo de Ministros del Gobierno en funciones de Pedro Sánchez concederá este lunes un indulto parcial a Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de datos reservados del empresario Alberto González Amador, pareja de Isabel Díaz Ayuso.",
+   "que_ha_pasado": [
+    "El Supremo condenó a García Ortiz a dos años de inhabilitación para el cargo de fiscal general por revelación de datos reservados.",
+    "Según 20minutos, la propuesta incluida en el orden del día reduce a un mes la pena de inhabilitación que le queda por cumplir.",
+    "El indulto es parcial porque el Supremo, tribunal sentenciador, informó en contra; en ese caso la ley no permite el indulto total (infoLibre).",
+    "El PP lo califica de «vergonzoso» y Feijóo había pedido al Gobierno en funciones que no lo aprobara; el Gobierno debe motivarlo en razones de justicia, equidad o utilidad pública.",
+    "González Amador recurrirá el indulto ante el Supremo y Manos Limpias también lo impugnará; García Ortiz mantiene recursos pendientes ante el Constitucional."
+   ],
+   "por_que_importa": "Un Gobierno en funciones indulta a un alto cargo nombrado por él y condenado por el Supremo, con el informe contrario del tribunal. Fija un precedente sobre el uso del indulto y abre un nuevo litigio que heredará el próximo Gobierno.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "indulto",
+    "garcía ortiz",
+    "fiscalía general",
+    "tribunal supremo",
+    "consejo de ministros",
+    "gobierno en funciones"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Afecta a la relación entre el Gobierno y el Tribunal Supremo y al uso de la medida de gracia, aunque su efecto práctico sobre la pena es limitado.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Ven en la condena un castigo desproporcionado a un fiscal que, a su juicio, actuó para desmentir una información falsa difundida desde el entorno de Ayuso. El indulto, legal y parcial, repara en parte a una persona que ya perdió el cargo.",
+    "centro": "El indulto es una facultad legal del Gobierno, también en funciones, pero beneficiar a un cargo nombrado por el propio Ejecutivo y contra el criterio del tribunal tiene un coste institucional. Falta conocer la motivación concreta del real decreto y qué decidirá el Supremo sobre los recursos.",
+    "derecha": "Consideran que el Gobierno usa el indulto para proteger a su propio fiscal general y desautorizar al Supremo, y que un Ejecutivo en funciones no debería tomar decisiones de este calado. Reclaman que el nuevo Gobierno revise la medida."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Lo considera un uso partidista del indulto por un Gobierno en funciones y un desprecio al Supremo; ha pedido que no se apruebe."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende que el indulto es una facultad legal y que la condena a García Ortiz fue injusta o desproporcionada."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Lo ve como un acto de impunidad del Gobierno saliente a favor de un cargo afín y apoya que se recurra."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Ha defendido la actuación de García Ortiz frente a la desinformación y critica la condena del Supremo."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Probablemente apoye reparar a García Ortiz, al que consideró víctima de 'lawfare', pero critica al PSOE por usar el indulto solo para los suyos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Sentencia del Tribunal Supremo que condena a García Ortiz por revelación de datos reservados (noviembre-diciembre de 2025).",
+     "url": null
+    },
+    {
+     "tipo": "oficial",
+     "descripcion": "El real decreto de indulto deberá publicarse en el BOE tras su aprobación en el Consejo de Ministros.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "infoLibre: indulto parcial por el informe desfavorable del Supremo",
+     "url": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: la propuesta reduce a un mes la inhabilitación pendiente",
+     "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: González Amador recurrirá el indulto ante el Supremo",
+     "url": null
+    }
+   ],
+   "registro": [
+    {
+     "id": "juicio-fiscal-general",
+     "actualizacion": "El Gobierno en funciones aprueba el 21 de diciembre de 2026 un indulto parcial a García Ortiz, que será recurrido ante el Supremo."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Moncloa",
+   "aviso": "A primera hora de la mañana el indulto estaba anunciado pero aún no aprobado. El alcance exacto (reducción a un mes de la inhabilitación pendiente) procede del orden del día citado por 20minutos.",
+   "id": "29ee96391d",
+   "fecha": "2026-12-21T06:56:31+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El Gobierno indultará este lunes al ex fiscal general García Ortiz",
+     "url": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Gobierno indulta este lunes al ex fiscal general del Estado",
+     "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Consejo de Ministros indultará este lunes al ex fiscal general del Estado",
+     "url": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado",
+     "url": "https://www.eldiario.es/politica/gobierno-funciones-indultara-lunes-exfiscal-general_1_13749567.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
+     "url": "https://www.elconfidencial.com/espana/2026-12-20/pp-critica-indulto-garcia-ortiz-1tps_4488826/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno indulta hoy a su fiscal general del Estado como último acto de la 'era Sánchez'",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez indultará hoy a García Ortiz en el Consejo de Ministros",
+     "url": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez desoye la exigencia de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general",
+     "url": "https://www.elcorreo.com/politica/sanchez-fuerza-limites-gobierno-funciones-indulta-exfiscal-20261201221845-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Pedro Sánchez desoye el ruego de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general Álvaro García Ortiz",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/21/gobierno-espanol-indultara-manana-ex-fiscal-general-estado-alvaro-garcia-ortiz-2078825.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado",
+     "url": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno indultará hoy al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
+     "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
+     "url": "https://www.larazon.es/espana/vergonzosa-decision-indultar-garcia-ortiz-condescendencia-sanchez-delito-enfermiza_202612206b285d0aa7447d0a78c6dac9.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez indulta a su fiscal general en defensa propia",
+     "url": "https://www.eldebate.com/espana/20261221/sanchez-indulta-fiscal-general-defensa-propia_493761.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno indultará este lunes al ex fiscal general Álvaro García Ortiz",
+     "url": "https://www.diariodesevilla.es/espana/gobierno-indultara-lunes-ex-fiscal_0_2008785945.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez desoye la exigencia de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general",
+     "url": "https://www.lasprovincias.es/politica/sanchez-fuerza-limites-gobierno-funciones-indulta-exfiscal-20261201221845-ntrc.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno indultará a García Ortiz este lunes",
+     "url": "https://www.libertaddigital.com/espana/2026-12-20/el-gobierno-indultara-a-garcia-ortiz-este-lunes-7507937/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 3,
+    "centro": 6,
+    "derecha": 7
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere a los 92 años Frankie Valli, cantante de The Four Seasons y de 'Can't Take My Eyes Off You'",
+   "entradilla": "El cantante estadounidense Frankie Valli, voz principal de The Four Seasons, murió el domingo en Los Ángeles a los 92 años, según informó la revista People.",
+   "que_ha_pasado": [
+    "Valli lideró The Four Seasons y fue la voz de éxitos como 'Sherry', 'Can't Take My Eyes Off You' y 'Grease'.",
+    "elDiario.es y Heraldo indican que había sido ingresado hace una semana en un hospital de Los Ángeles; La Vanguardia sitúa el fallecimiento en su domicilio, rodeado de su familia.",
+    "Su entorno difundió un comunicado que lo recuerda como una voz que formó parte de la banda sonora de varias generaciones."
+   ],
+   "por_que_importa": "Desaparece una de las voces más reconocibles del pop estadounidense de los años sesenta y setenta.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "frankie valli",
+    "the four seasons",
+    "música",
+    "obituario"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Obituario de una figura cultural sin efectos prácticos para los lectores.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: fallecimiento confirmado por la revista People",
+     "url": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: ingreso hospitalario una semana antes",
+     "url": "https://www.eldiario.es/cultura/muere-frankie-valli-lider-the-four-seasons-cantante-can-t-take-my-eyes-off-of-you-grease-92-anos_1_13750015.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Frankie Valli",
+   "aviso": "Los medios difieren sobre si murió en el hospital o en su domicilio.",
+   "id": "ad58921f30",
+   "fecha": "2026-12-21T06:56:31+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Frankie Valli muere a los 92 años: se apaga la voz de 'Can't Take My Eyes Off You' o 'Grease'",
+     "url": "https://www.lavanguardia.com/cultura/20261221/11713659/frankie-valli-muere-92-anos-apaga-voz-can-t-take-my-eyes-off-you-grease.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Frankie Valli, líder de The Four Seasons y cantante de 'Can't take my eyes off of you' o 'Grease', a los 92 años",
+     "url": "https://www.eldiario.es/cultura/muere-frankie-valli-lider-the-four-seasons-cantante-can-t-take-my-eyes-off-of-you-grease-92-anos_1_13750015.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 92 años Frankie Valli, líder de The Four Seasons y leyenda del pop estadounidense que dio voz a 'Sherry' y 'Grease'",
+     "url": "https://www.elmundo.es/cultura/musica/2026/12/21/6b28c1fbe4d4d8de738b4575.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 92 años Frankie Valli, la inconfundible voz de los Four Seasons",
+     "url": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere el legendario cantante Frankie Valli, conocido por Can’t Take My Eyes Off You",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/muere-legendario-cantante-frankie-valli-conocido-por-can-t-take-my-eyes-off-you-2078835.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Frankie Valli, líder de los Four Seasons y voz de clásicos como 'Can't Take My Eyes Off You' o 'Grease'",
+     "url": "https://www.20minutos.es/gente/muere-frankie-valli-carismatico-lider-los-four-seasons-voz-clasicos-como-can-t-take-my-eyes-off-you-grease_7075973_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 92 años el cantante Frankie Valli, líder del grupo The Four Seasons",
+     "url": "https://www.eldebate.com/cultura/20261221/muere-92-anos-cantante-frankie-valli-lider-grupo-the-four-seasons_493819.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Frankie_Valli_2012-10-27.jpg/1280px-Frankie_Valli_2012-10-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "SolarScott",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_2012-10-27.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Real Madrid gana 0-3 al Deportivo y cierra el año a ocho puntos del Barcelona",
+   "entradilla": "El Real Madrid venció 0-3 al Deportivo en Riazor el domingo, en la jornada 17 de LaLiga, con dos goles de Kylian Mbappé y uno de Jude Bellingham, y llega al parón de Navidad a ocho puntos del líder.",
+   "que_ha_pasado": [
+    "Mbappé marcó dos goles y Bellingham cerró el marcador; Courtois fue decisivo con varias paradas.",
+    "Varios medios coinciden en que el Deportivo compitió bien en la primera parte y que los dos primeros goles llegaron tras errores suyos.",
+    "Según AS, Mbappé suma 25 goles en 24 partidos esta temporada.",
+    "Tras el partido, el entrenador José Mourinho atribuyó las derrotas ante Atlético y Betis a una «mano negra» arbitral, aunque dijo no cuestionar la honestidad de nadie y habló de «errores importantísimos, decisivos»."
+   ],
+   "por_que_importa": "La Liga se detiene por Navidad con el Barcelona como líder sólido y el Real Madrid como único perseguidor cercano.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "deportivo",
+    "laliga",
+    "mbappé",
+    "mourinho"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Resultado deportivo sin efectos fuera del ámbito del fútbol.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: crónica de la jornada 17",
+     "url": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: declaraciones de Mourinho",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio de Riazor",
+   "aviso": null,
+   "id": "ff39e346b0",
+   "fecha": "2026-12-21T06:56:32+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Mbappé mantiene el pulso del Real Madrid",
+     "url": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Real Madrid golea al Dépor con un Mbappé demoledor y acaba el año a 8 puntos del Barça en Liga",
+     "url": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid tira de eficacia ante un buen Dépor (0-3)",
+     "url": "https://www.larazon.es/deportes/futbol/deportivo-real-madrid-directo-hoy-jornada-17-laliga-sports_202612206b2817ada7447d0a78c6bcfa.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Real Madrid cumple en Riazor y encuentra en Mbappé su mejor regalo de Navidad",
+     "url": "https://www.eldebate.com/deportes/futbol/la-liga/20261220/real-madrid-cumple-riazor-encuentra-mbappe-mejor-regalo-navidad_493801.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "0-3: El Real Madrid acaba 2026 ganando en Riazor",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265437/real-madrid-acaba-2026-ganando-riazor.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Real Madrid cierra el año con goleada y mantiene las distancias con el líder (0-3)",
+     "url": "https://www.diariodesevilla.es/deportes/real-madrid-cierra-ano-goleada_0_2008786120.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Mbappé y Courtois mantienen con vida al Real Madrid en la caza del Barcelona",
+     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-20/mbappe-y-courtois-mantienen-con-vida-al-real-madrid-en-la-caza-del-barcelona-7507939/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 4,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Lotería de Navidad reparte mañana 2.870 millones en premios, casi 100 millones más que el año pasado",
+   "entradilla": "El Sorteo Extraordinario de Navidad del martes 22 de diciembre pone en juego 205 series de 100.000 números, con décimos a 20 euros y una emisión total de 4.100 millones de euros.",
+   "que_ha_pasado": [
+    "Los premios suman 2.870 millones de euros, casi 100 millones más que en 2025, un récord.",
+    "La emisión es de 205 millones de décimos; la previsión citada por Xataka es vender unos 183 millones y facturar unos 3.660 millones, frente a 3.554 millones el año anterior.",
+    "El Correo prevé que las ventas crezcan alrededor de un 3 %.",
+    "Según ABC, cada año quedan sin cobrar unos 20 millones de euros en premios de este sorteo."
+   ],
+   "por_que_importa": "Es el sorteo con más participación del año en España y mueve miles de millones de euros entre premios y recaudación pública.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "lotería de navidad",
+    "loterías y apuestas del estado",
+    "sorteo",
+    "premios"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Participa una gran parte de la población, pero el efecto económico se concentra en los premiados.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Recuerdan que el juego, aunque sea público, recae proporcionalmente más sobre los hogares con menos renta, y valoran que los beneficios vuelvan a las arcas públicas en lugar de a operadores privados.",
+    "centro": "Es una tradición con récord de ventas y un ingreso relevante para el Estado; los datos de ventas reales permitirán ver si el récord previsto se cumple.",
+    "derecha": "La ven como una tradición popular y solidaria que funciona bien, y piden que la recaudación pública asociada se gestione con transparencia."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Correo: 2.870 millones en premios",
+     "url": "https://www.elcorreo.com/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Xataka: previsión de ventas y facturación",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: premios que quedan sin cobrar",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Teatro Real Madrid",
+   "aviso": "Las cifras de ventas son previsiones; el dato real se conocerá tras el sorteo.",
+   "id": "5bcb420ebc",
+   "fecha": "2026-12-21T06:56:32+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
+     "url": "https://www.elcorreo.com/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios con largas filas hasta el último momento",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/21/loteria-navidad-record-repartira-millones-premios-2078786.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Más de 32 millones de euros en premios: las calles más afortunadas de Dos Hermanas en la Lotería de Navidad",
+     "url": "https://www.diariodesevilla.es/loteria-de-navidad/32-millones-euros-premios-calles_0_2008756848.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
+     "url": "https://www.lasprovincias.es/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Prado restaura 'La danza del dios Pan', una talla en marfil del siglo XVII inspirada en Rubens",
+   "entradilla": "El Museo del Prado ha restaurado 'La danza del dios Pan', una pieza tallada en el siglo XVII por Lucas Faydherbe a partir de un único colmillo de elefante.",
+   "que_ha_pasado": [
+    "La obra es del escultor Lucas Faydherbe y data del siglo XVII.",
+    "Está tallada en un solo colmillo de elefante.",
+    "La prensa la presenta como 'Rubens esculpido en marfil' por su relación con la obra del pintor.",
+    "El Prado ha completado su restauración."
+   ],
+   "por_que_importa": "Recupera una pieza singular de la colección del museo nacional más visitado de España.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "museo del prado",
+    "restauración",
+    "rubens",
+    "lucas faydherbe",
+    "marfil"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Noticia cultural sin efectos prácticos para los lectores.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón (texto de agencia también publicado por El Correo y Las Provincias)",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/rubens-esculpido-marfil-2078774.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Museo del Prado",
+   "aviso": "Información de una sola fuente de origen, publicada por varios diarios.",
+   "id": "9fa7bf108b",
+   "fecha": "2026-12-21T06:56:32+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rubens esculpido en marfil",
+     "url": "https://www.elcorreo.com/culturas/rubens-esculpido-marfil-20261221000630-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rubens esculpido en marfil",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/rubens-esculpido-marfil-2078774.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rubens esculpido en marfil",
+     "url": "https://www.lasprovincias.es/culturas/rubens-esculpido-marfil-20261221000630-ntrc.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
     "derecha": 2
    },
    "imagen": null,
