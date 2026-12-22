@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T20:23:28+00:00",
+ "actualizado": "2026-12-22T20:26:20+00:00",
  "noticias": [
   {
    "titular": "Un muerto y un desaparecido al volcar en Burela (Lugo) una planeadora que huía de la Guardia Civil",
@@ -9664,6 +9664,1644 @@
     "izquierda": 1,
     "centro": 1,
     "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Condenados a entre 3 y 10 años de prisión seis sanitarios por la muerte de Maradona",
+   "entradilla": "Un tribunal argentino ha condenado este martes a los seis profesionales sanitarios juzgados por la muerte de Diego Armando Maradona en noviembre de 2020. Ninguno entrará en prisión de inmediato.",
+   "que_ha_pasado": [
+    "Leopoldo Luque, médico de cabecera del futbolista, recibe la pena más alta: 10 años de cárcel por homicidio simple con dolo eventual.",
+    "Luque queda además inhabilitado para ejercer durante otros 10 años, según El Español.",
+    "Los otros cinco condenados reciben penas de entre 3 y 9 años. Entre ellos hay una psiquiatra, un psicólogo y personal de enfermería.",
+    "Era el segundo juicio por el caso; el primero no llegó a término válido.",
+    "Maradona murió el 25 de noviembre de 2020, a los 60 años."
+   ],
+   "por_que_importa": "El fallo atribuye responsabilidad penal al equipo sanitario que atendía a Maradona, no solo a su médico de cabecera.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "maradona",
+    "argentina",
+    "leopoldo luque",
+    "homicidio",
+    "tribunales"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Caso de gran repercusión mundial, pero con efectos directos sobre pocas personas.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Fallo del tribunal argentino que juzgó la muerte de Maradona, 22-12-2026. El texto no figura en el material consultado.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: penas de entre tres y diez años, sin ingreso inmediato en prisión.",
+     "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: delito y pena de Leopoldo Luque.",
+     "url": "https://www.eldiario.es/internacional/justicia-argentina-condena-seis-miembros-equipo-medico-maradona-juicio-muerte_1_13754360.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Diego Maradona mural",
+   "aviso": "La mayoría de medios habla de penas de entre 3 y 10 años; 20minutos titula «entre ocho y diez».",
+   "id": "988e9bbbfa",
+   "fecha": "2026-12-22T20:26:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio",
+     "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Condenado a diez años de prisión el médico de Maradona por la muerte del futbolista",
+     "url": "https://www.lavanguardia.com/deportes/futbol/20261222/11715109/condenado-medico-maradona-diez-anos-muerte.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Justicia argentina condena a seis miembros del equipo médico de Maradona en el juicio por su muerte",
+     "url": "https://www.eldiario.es/internacional/justicia-argentina-condena-seis-miembros-equipo-medico-maradona-juicio-muerte_1_13754360.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Condenado a entre ocho y diez años por homicidio el equipo médico de Maradona",
+     "url": "https://www.20minutos.es/deportes/futbol/condenado-entre-nueve-diez-anos-prision-equipo-medico-maradona-juicio-por-su-muerte_7076760_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El médico de Diego Armando Maradona, condenado a 10 años de prisión por un delito de homicidio simple",
+     "url": "https://www.elespanol.com/deportes/futbol/20261222/medico-maradona-condenado-anos-prision-fallecimiento-exfutbolista-argentino/1003744504339_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Diez años de prisión para el médico de Maradona por «homicidio simple»",
+     "url": "https://www.larazon.es/deportes/futbol/diez-anos-prision-medico-maradona_202612226b2a9c36187d0d4959bd9fca.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El médico de Maradona, condenado a 10 años de prisión en el juicio por su muerte",
+     "url": "https://www.eldebate.com/deportes/futbol/20261222/medico-maradona-condenado-10-anos-prision-juicio-muerte_494559.html"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Juicio por la muerte de Maradona, en directo",
+     "url": "https://www.marca.com/futbol/2026/12/22/juicio-muerte-maradona-video.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El médico de Maradona es condenado a 10 años de prisión",
+     "url": "https://as.com/futbol/internacional/el-medico-de-maradona-es-condenado-a-10-anos-de-prision-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Reacciones tras el juicio por la muerte de Maradona: \"Lo mataron\"",
+     "url": "https://www.mundodeportivo.com/futbol/america/20261222/1004266097/reacciones-juicio-muerte-maradona-mataron.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Diez años de prisión para el médico de Maradona por la muerte del astro",
+     "url": "https://www.diariodesevilla.es/deportes/diez-anos-prision-medico-maradona-muerte-astro_0_2008800676.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El médico de Maradona, condenado a 10 años de prisión por la muerte del astro argentino",
+     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-22/el-medico-de-maradona-condenado-a-10-anos-de-prision-por-la-muerte-del-astro-argentino-7508739/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 6,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Lotería de Navidad reparte 2.870 millones: Gordo al 11.076 y segundo premio al 41.078",
+   "entradilla": "El sorteo del 22 de diciembre ha repartido 2.870 millones de euros, 98 más que en 2025. El Gordo ha sido para el 11.076, con 400.000 euros por décimo.",
+   "que_ha_pasado": [
+    "El 11.076, primer premio, reparte 4 millones de euros a la serie, 400.000 euros por décimo.",
+    "El 41.078, segundo premio, reparte 1,25 millones a la serie, 125.000 euros por décimo.",
+    "El número del tercer premio ya había ganado el Sueldazo de la ONCE en agosto, 135 días antes, según La Vanguardia.",
+    "La única forma de conocer el premio exacto de un décimo es la lista oficial de Loterías y Apuestas del Estado, recuerda Heraldo de Aragón."
+   ],
+   "por_que_importa": "Quien tenga un décimo puede comprobar si le corresponde algún premio, incluidos los menores y el reintegro.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "lotería de navidad",
+    "gordo",
+    "sorteos",
+    "loterías y apuestas del estado"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Participa una parte muy amplia de la población, aunque los premios importantes llegan a pocas personas.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Lista oficial de premios de Loterías y Apuestas del Estado, sorteo del 22-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: números premiados y cuantías por serie y décimo.",
+     "url": "https://www.abc.es/loteria-de-navidad/comprobar-loteria-navidad-2026-numeros-premiados-20261222114432-di.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: importe total repartido y comparación con 2025.",
+     "url": "https://www.eldiario.es/loteria-de-navidad/comprobar-loteria-navidad-2026-busca-si-numero-premio_1_13740188.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Lotería de Navidad décimo",
+   "aviso": null,
+   "id": "ad15c14a21",
+   "fecha": "2026-12-22T20:26:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El número del tercer premio de la Lotería de Navidad ganó el Sueldazo de la ONCE en agosto",
+     "url": "https://www.lavanguardia.com/loterias/20261222/11714928/numero-tercer-premio-loteria-navidad-gano-sueldazo-once-agosto.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Comprobar Lotería de Navidad 2026: busca si tu número tiene premio",
+     "url": "https://www.eldiario.es/loteria-de-navidad/comprobar-loteria-navidad-2026-busca-si-numero-premio_1_13740188.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Comprueba aquí si tu número tiene premio",
+     "url": "https://www.abc.es/loteria-de-navidad/comprobar-loteria-navidad-2026-numeros-premiados-20261222114432-di.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El truco para saber si tu décimo de Lotería de Navidad 2026 tiene premio solo con mirar el número",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/truco-saber-decimo-loteria-navidad-premiado-solo-mirar-numero-2026-2078968.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Comprueba tu número de la Lotería de Navidad: averigua si tu décimo tiene premio",
+     "url": "https://www.20minutos.es/loterias/loteria-navidad/comprobar-numero-loteria-navidad-averigua-si-tu-decimo-ha-sido-premiado_7071812_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Comprobar Lotería de Navidad 2026: descubre tu décimo ha sido agraciado con el Gordo y otro premio",
+     "url": "https://www.eldebate.com/loteria-de-navidad/20261222/comprobar-loteria-navidad-2026-descubre-decimo-sido-agraciado-gordo-otro-premio-cns_490401.html"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Así se ha cantado el premio Gordo de la lotería 2026: el 11076",
+     "url": "https://www.marca.com/loteria/loteria-navidad/2026/12/22/asi-cantado-premio-gordo-loteria-2026-11076-video.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La tradición tiene premio en Barcelona: una churrería reparte la suerte con el número de siempre",
+     "url": "https://as.com/actualidad/sorteos/la-tradicion-tiene-premio-en-barcelona-una-churreria-reparte-la-suerte-con-el-numero-de-siempre-f202612-n/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Lotería de Navidad 2026: checklist para proteger el décimo",
+     "url": "https://www.diariodesevilla.es/loteria-de-navidad/vispera-sorteo-checklist-decimo-2025-loteria-navidad_0_2005316276.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El número del tercer premio de Navidad ya ganó el Sueldazo de la ONCE este verano",
+     "url": "https://www.lasprovincias.es/sorteos/loteria-navidad/numero-tercer-premio-navidad-sueldazo-once-20261222133907-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El número 11.076, agraciado con el Gordo de la Lotería de Navidad 2026",
+     "url": "https://www.libertaddigital.com/espana/2026-12-22/el-numero-11-076-agraciado-con-el-gordo-de-la-loteria-de-navidad-2026-7508550/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 6,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Constitucional suspende de forma cautelar la «prioridad nacional» de la ley valenciana",
+   "entradilla": "El Tribunal Constitucional ha admitido a trámite el recurso del presidente del Gobierno contra una ley valenciana aprobada por PP y Vox. La admisión deja en suspenso los artículos recurridos, salvo uno, hasta que haya pronunciamiento.",
+   "que_ha_pasado": [
+    "La «prioridad nacional» se aplicaba al acceso a vivienda y a ayudas sociales.",
+    "El recurso afecta a 16 artículos de la ley de acompañamiento de los Presupuestos de la Generalitat, según 20minutos.",
+    "También hay preceptos sobre personas LGTBI, infancia, velo islámico y energías renovables.",
+    "Queda fuera de la suspensión el artículo 71, relativo a las renovables.",
+    "El tribunal aún no ha decidido si la ley es constitucional: la suspensión es temporal y la pidió el Gobierno."
+   ],
+   "por_que_importa": "Afecta a quienes solicitan vivienda y ayudas públicas en la Comunitat Valenciana. La sentencia servirá de referencia, porque es la primera ley autonómica que recogió este criterio, según El Mundo.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "tribunal constitucional",
+    "prioridad nacional",
+    "comunitat valenciana",
+    "vivienda",
+    "ayudas sociales"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Paraliza normas de una comunidad autónoma y abre un pronunciamiento con posible alcance en otras.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Las ayudas y la vivienda públicas deben repartirse según la necesidad, no según la nacionalidad. La suspensión evita que alguien pierda un derecho mientras se decide si la norma respeta la igualdad.",
+    "centro": "La suspensión no prejuzga el fondo: evita efectos difíciles de revertir, pero también frena una ley aprobada por un parlamento elegido. Falta saber si el criterio cabe en la Constitución y en las competencias autonómicas.",
+    "derecha": "Un parlamento autonómico elegido en las urnas puede ordenar el acceso a recursos escasos y dar preferencia a los nacionales. La suspensión a petición del Gobierno central frena esa decisión antes de que exista una sentencia."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Defendería la ley que aprobó en Les Corts y la autonomía valenciana para fijar criterios de acceso a las ayudas."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "El recurso parte del presidente del Gobierno; sostendría que la norma vulnera la igualdad."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "La prioridad nacional es una de sus propuestas centrales y vería la suspensión como un freno a la voluntad de los votantes."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Consideraría discriminatorio repartir ayudas sociales según el origen."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Rechazaría la norma por excluir a personas migrantes de derechos sociales."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Acuerdo del Pleno del Tribunal Constitucional que admite a trámite el recurso de inconstitucionalidad, conocido el 22-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: alcance de la suspensión y excepción del artículo 71.",
+     "url": "https://www.lavanguardia.com/local/valencia/20261222/11714965/tc-admite-tramite-recurso-ley-valenciana-suspende-prioridad-nacional.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: número de artículos afectados y materias.",
+     "url": "https://www.20minutos.es/comunidad-valenciana/constitucional-suspende-prioridad-nacional-que-aprobaron-pp-vox-comunitat-valenciana_7076726_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Recurso ante el Constitucional contra la «prioridad nacional» valenciana",
+    "motivo": "El tribunal debe decidir si la ley es constitucional y el fallo puede afectar a otras comunidades."
+   },
+   "busqueda_imagen": "Tribunal Constitucional España sede",
+   "aviso": null,
+   "id": "8cd150aa85",
+   "fecha": "2026-12-22T20:26:17+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
+     "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El TC admite a trámite el recurso contra una ley valenciana y suspende la 'prioridad nacional'",
+     "url": "https://www.lavanguardia.com/local/valencia/20261222/11714965/tc-admite-tramite-recurso-ley-valenciana-suspende-prioridad-nacional.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Tribunal Constitucional paraliza la prioridad nacional aprobada por PP y Vox en la Comunitat Valenciana",
+     "url": "https://www.eldiario.es/comunitat-valenciana/tribunal-consitucional-paraliza-prioridad-nacional-aprobada-pp-vox-comunitat-valenciana_1_13753655.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El TC suspende varios artículos de la ley valenciana que recoge la 'prioridad nacional'",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/tc-suspende-varios-articulos-ley-valenciana-que-recoge-prioridad-nacional-2079319.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Constitucional suspende la 'prioridad nacional' que aprobaron PP y Vox en la Comunidad Valenciana",
+     "url": "https://www.20minutos.es/comunidad-valenciana/constitucional-suspende-prioridad-nacional-que-aprobaron-pp-vox-comunitat-valenciana_7076726_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El TC suspende la prioridad nacional, el veto al burka y la defensa de los nonatos en la Comunidad Valenciana",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/tribunal-constitucional-suspende-prioridad-nacional-veto-burka-defensa-nonatos-comunidad-valenciana_494465.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El TC admite el recurso del Gobierno y suspende las referencias a la prioridad nacional en la ley de presupuestos de la Generalitat",
+     "url": "https://www.lasprovincias.es/politica/tc-admite-recurso-gobierno-suspende-referencias-prioridad-20261222131957-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Exterior_-_Tribunal_Constitucional_-_Madrid_03.jpg/1280px-Exterior_-_Tribunal_Constitucional_-_Madrid_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Javier Perez Montes",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Exterior_-_Tribunal_Constitucional_-_Madrid_03.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La jueza del caso Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez",
+   "entradilla": "La jueza de la Audiencia Nacional María Tardón, que investiga la entrada masiva de migrantes en Ceuta del 30 y 31 de julio, ha acordado nuevas declaraciones. Todos los citados acuden como testigos, no como investigados.",
+   "que_ha_pasado": [
+    "También están citados los jefes de gabinete de los ministros en funciones de Defensa y de Política Territorial.",
+    "La lista incluye al comandante general de Ceuta y al secretario general de coordinación territorial, según El Español.",
+    "La jueza quiere aclarar qué información se transmitió entre La Moncloa, la presidencia de Ceuta y la Delegación del Gobierno, y si hubo alertas previas.",
+    "Considera los testimonios de «esencial pertinencia, utilidad y necesidad».",
+    "El CNI ha informado a la jueza de que no ha encontrado «evidencias» de que Marruecos esté detrás, según elDiario.es."
+   ],
+   "por_que_importa": "La investigación debe aclarar si las autoridades tuvieron avisos previos y cómo respondieron ante una crisis en la frontera.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "ceuta",
+    "audiencia nacional",
+    "maría tardón",
+    "guardia civil",
+    "migración"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Afecta a la gestión de una crisis fronteriza y alcanza al entorno de la Presidencia del Gobierno.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Declarar como testigo no implica responsabilidad, y colaborar con la justicia es lo normal en una crisis así. Conviene no convertir una diligencia en una condena política ni a los migrantes en una amenaza.",
+    "centro": "Es razonable reconstruir quién supo qué y cuándo, y también recordar que nadie de los citados está investigado en esta diligencia. Falta conocer el contenido de las comunicaciones y si hubo alertas concretas.",
+    "derecha": "Una entrada de esa magnitud exige saber si el Gobierno recibió avisos y no actuó. Que la jueza llame a cargos tan próximos al presidente muestra que la cadena de información merece explicación."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Pediría aclarar qué sabía el Gobierno y defendería que se tome declaración a todos los responsables."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Mostraría respeto a la investigación y subrayaría que se trata de testigos."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Reclamaría responsabilidades por la protección de la frontera."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Apoyaría aclarar los hechos y pediría atender también a los derechos de los migrantes."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Pondría el foco en el trato a los migrantes y recelaría del uso político de la causa."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Resolución de la jueza María Tardón, Audiencia Nacional, que acuerda las testificales.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: citación de testigos para enero.",
+     "url": "https://elpais.com/espana/2026-12-22/la-juez-que-investiga-la-entrada-masiva-en-ceuta-cita-como-testigos-a-la-directora-de-la-guardia-civil-y-al-jefe-de-gabinete-de-sanchez.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: objeto de las declaraciones e informe del CNI.",
+     "url": "https://www.eldiario.es/politica/jueza-investiga-entrada-ceuta-cita-testigos-directora-general-guardia-civil-jefe-gabinete-sanchez_1_13753668.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Investigación por la entrada masiva en Ceuta de julio de 2026",
+    "motivo": "La causa debe aclarar si hubo alertas previas y qué hicieron las administraciones."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": "La dirección web de la noticia de El Debate habla de imputación, pero su titular y el resto de medios indican que la directora de la Guardia Civil declara como testigo.",
+   "id": "4e4e27abf7",
+   "fecha": "2026-12-22T20:26:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La jueza que investiga la entrada masiva en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez",
+     "url": "https://elpais.com/espana/2026-12-22/la-juez-que-investiga-la-entrada-masiva-en-ceuta-cita-como-testigos-a-la-directora-de-la-guardia-civil-y-al-jefe-de-gabinete-de-sanchez.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La juez Tardón cita como testigo al jefe de gabinete de Pedro Sánchez por el asalto a Ceuta",
+     "url": "https://www.lavanguardia.com/politica/20261222/11714960/tardon-cita-testigo-jefe-gabinete-pedro-sanchez-sobre-asalto-ceuta.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La jueza que investiga la entrada en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de Gabinete de Sánchez",
+     "url": "https://www.eldiario.es/politica/jueza-investiga-entrada-ceuta-cita-testigos-directora-general-guardia-civil-jefe-gabinete-sanchez_1_13753668.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La directora de la Guardia Civil y el jefe de gabinete de Pedro Sánchez testificarán en el caso Ceuta",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/directora-guardia-civil-jefe-gabinete-pedro-sanchez-testificaran-caso-ceuta-2079335.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La juez Tardón llama a declarar al comandante general de Ceuta y a los jefes de gabinete de Sánchez, Torres y Robles",
+     "url": "https://www.elespanol.com/espana/tribunales/20261222/juez-tardon-llama-declarar-comandante-general-ceuta-jefes-gabinete-sanchez-torres-robles/1003744504001_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Tardón cita a declarar a la directora de la Guardia Civil y al jefe de gabinete de Sánchez por la entrada masiva en Ceuta",
+     "url": "https://www.larazon.es/espana/tardon-cita-declarar-directora-guardia-civil-jefe-gabinete-sanchez-entrada-masiva-ceuta_202612226b2a6fe6e379b114e4e286e9.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Audiencia Nacional cita como testigo a la directora de la Guardia Civil por la invasión de Ceuta",
+     "url": "https://www.eldebate.com/espana/20261222/audiencia-nacional-imputa-directora-guardia-civil-invasion-ceuta_494455.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Invasión de Ceuta: Tardón cita a la directora de la Guardia Civil y al director de Gabinete de Sánchez como testigos",
+     "url": "https://www.libertaddigital.com/espana/2026-12-22/invasion-de-ceuta-tardon-cita-a-la-directora-de-la-guardia-civil-y-al-director-de-gabinete-de-sanchez-como-testigos-7508603/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Óscar Freire seguirá en prisión provisional y su caso irá por la vía del jurado popular",
+   "entradilla": "Un juez de Cantabria ha prorrogado la prisión provisional del exciclista Óscar Freire, acusado de delitos de violencia de género. La comparecencia terminó sin acuerdo entre las partes.",
+   "que_ha_pasado": [
+    "El caso incluye un presunto allanamiento de morada y una presunta agresión a su expareja.",
+    "Se analizará el teléfono móvil de Freire y se valorará si estaba en plenas facultades cuando ocurrieron los hechos.",
+    "Se hará una valoración integral de violencia de género de la denunciante.",
+    "Las acusaciones concretarán la imputación en la próxima cita judicial, el 13 de enero."
+   ],
+   "por_que_importa": "El procedimiento pasa del juicio rápido a la vía del jurado, con más pruebas antes de juzgar los hechos. Freire mantiene la presunción de inocencia.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "óscar freire",
+    "violencia de género",
+    "jurado popular",
+    "cantabria",
+    "prisión provisional"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Es un caso individual, aunque se refiere a un problema social que afecta a muchas mujeres.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Decisión comunicada por el Tribunal Superior de Justicia de Cantabria, 22-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: prórroga de la prisión, con el TSJ de Cantabria como fuente.",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/22/juez-prorroga-prision-provisional-oscar-freire-sera-juzgado-jurado-popular-2079339.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: pruebas acordadas y calendario.",
+     "url": "https://www.eldiario.es/cantabria/juez-eleva-juicio-jurado-popular-allanamiento-morada-presunta-agresion-oscar-freire-expareja_1_13753741.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de Justicia Santander",
+   "aviso": "No hay condena: los hechos están pendientes de juicio.",
+   "id": "7edfa05aee",
+   "fecha": "2026-12-22T20:26:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El juez prorroga la prisión para Óscar Freire",
+     "url": "https://www.lavanguardia.com/deportes/ciclismo/20261222/11714971/juez-prorroga-prision-oscar-freire.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El juez eleva a juicio con jurado popular el allanamiento de morada y la presunta agresión de Óscar Freire a su expareja",
+     "url": "https://www.eldiario.es/cantabria/juez-eleva-juicio-jurado-popular-allanamiento-morada-presunta-agresion-oscar-freire-expareja_1_13753741.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Óscar Freire será juzgado por un jurado popular",
+     "url": "https://www.elcorreo.com/sociedad/oscar-freire-juzgado-jurado-popular-20261222135635-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El juez prorroga la prisión provisional a Óscar Freire, que será juzgado por un jurado",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/22/juez-prorroga-prision-provisional-oscar-freire-sera-juzgado-jurado-popular-2079339.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El exciclista Óscar Freire seguirá en prisión provisional y su caso se tramitará por la vía del jurado popular",
+     "url": "https://www.elespanol.com/deportes/ciclismo/20261222/ciclista-oscar-freire-seguira-prision-provisional-caso-tramitara-via-jurado-popular/1003744503965_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Óscar Freire seguirá en prisión y será juzgado por un jurado popular",
+     "url": "https://www.larazon.es/deportes/oscar-freire-seguira-prision-sera-juzgado-jurado-popular_202612226b2a76aba7447d0a78c81c12.html"
+    },
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Óscar Freire seguirá en prisión y su caso se tramitará por la vía del jurado popular",
+     "url": "https://www.marca.com/ciclismo/2026/12/22/oscar-freire-seguira-prision-caso-tramitara-via-jurado-popular.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Así han sido las primeras horas de Óscar Freire en prisión: nariz vendada, ojos amoratados y preso sombra",
+     "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-21/asi-han-sido-las-primeras-horas-de-oscar-freire-en-prision-nariz-vendada-ojos-amoratados-y-preso-sombra-7508283/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "SpaceX recupera por primera vez las dos etapas de su cohete Starship en un mismo vuelo",
+   "entradilla": "La torre de lanzamiento de SpaceX en Texas ha atrapado este martes la nave Starship a su regreso a la Tierra. El lunes había recogido el propulsor Super Heavy, menos de siete minutos después del despegue.",
+   "que_ha_pasado": [
+    "Es la primera vez que un cohete orbital se recupera entero, según El País y La Razón.",
+    "La maniobra se ha hecho en el vuelo de prueba número 16.",
+    "Los brazos articulados de la torre de Starbase han capturado las dos etapas.",
+    "Starship mide 123 metros y es el cohete más grande construido."
+   ],
+   "por_que_importa": "Reutilizar el cohete completo puede abaratar los lanzamientos de satélites y misiones. Todavía se trata de un programa en pruebas.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "spacex",
+    "starship",
+    "espacio",
+    "elon musk",
+    "cohetes"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Avance técnico con posibles efectos en telecomunicaciones y exploración espacial, sin efecto inmediato en la vida diaria.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "El avance es notable, pero concentra una infraestructura estratégica en una sola empresa privada. Refuerza el argumento de invertir en capacidad pública y europea y de regular el uso del espacio.",
+    "centro": "El logro técnico es claro y puede reducir costes. Falta comprobar si se repite con regularidad, cuánto cuesta reutilizar el cohete y cómo se garantiza la competencia.",
+    "derecha": "Muestra lo que logra la iniciativa privada cuando puede asumir riesgos y aprender de vuelos de prueba. Europa debería facilitar la inversión y reducir trabas para competir."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: recuperación del propulsor y de la nave.",
+     "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: secuencia de las dos capturas y dimensiones del cohete.",
+     "url": "https://www.abc.es/ciencia/spacex-intenta-atrapar-vuelo-nave-starship-doblete-20261222163238-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "SpaceX Starship Starbase",
+   "aviso": null,
+   "id": "0c77343cdc",
+   "fecha": "2026-12-22T20:26:18+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra",
+     "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La nave Starship regresa a la Tierra para culminar la doble captura del cohete",
+     "url": "https://www.lavanguardia.com/tecnologia/20261222/11715245/nave-starship-regresa-tierra-culminar-doble-captura-cohete.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "SpaceX hace historia y recupera entero su cohete orbital Starship por primera vez",
+     "url": "https://www.abc.es/ciencia/spacex-intenta-atrapar-vuelo-nave-starship-doblete-20261222163238-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "SpaceX hace historia al recuperar todas las partes de un cohete espacial",
+     "url": "https://www.elcorreo.com/sociedad/elon-musk-acaricia-sueno-conseguir-primera-nave-20261221234912-nt.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "SpaceX hace historia: consigue capturar por primera vez el cohete y propulsor de Starship con su torre Mechazilla",
+     "url": "https://www.elespanol.com/omicrono/defensa-y-espacio/20261222/spacex-hace-historia-consigue-capturar-primera-vez-cohete-propulsor-starship-torre-mechazilla/1003744503756_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "SpaceX hace historia al capturar por primera vez las dos etapas de Starship en un mismo vuelo",
+     "url": "https://www.larazon.es/tecnologia/spacex-hace-historia-capturar-primera-vez-dos-etapas-starship-mismo-vuelo_202612226b2ad4f9ca3ee244ee0a002d.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "SpaceX busca recuperar por primera vez las dos partes del cohete Starship",
+     "url": "https://www.eldebate.com/ciencia/20261222/spacex-busca-recuperar-primera-vez-dos-partes-cohete-starship-directo_494624.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 5
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Starship_SN16.jpeg/1280px-Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Lars Plougmann from United States",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Starship_SN16.jpeg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un terremoto de magnitud cercana a 4,8 en Granada se siente en seis provincias andaluzas",
+   "entradilla": "El seísmo se registró este martes a las 17:32 en la zona de Alhama de Granada, Arenas del Rey y Cacín. Por el momento no constan daños personales, según ABC.",
+   "que_ha_pasado": [
+    "La primera estimación fue de 4,5; las revisiones posteriores la sitúan en 4,7 o 4,8, según el medio.",
+    "La profundidad fue de unos cinco kilómetros; algunos medios citan tres.",
+    "Se notó en 240 poblaciones de Granada, Málaga, Jaén, Almería, Córdoba y Sevilla, según 20minutos.",
+    "El 112 recibió más de medio centenar de llamadas.",
+    "La provincia registró en agosto otros terremotos similares y uno de magnitud 5 en Gójar."
+   ],
+   "por_que_importa": "Afecta a una zona con actividad sísmica repetida en los últimos meses, lo que mantiene la inquietud entre los vecinos.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "terremoto",
+    "granada",
+    "alhama de granada",
+    "andalucía",
+    "sismología"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Lo notó la población de seis provincias, sin daños personales conocidos.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "datos",
+     "descripcion": "Registro del Instituto Geográfico Nacional, citado por El Español.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: provincias y número de poblaciones.",
+     "url": "https://www.20minutos.es/andalucia/granada/registrado-un-terremoto-magnitud-4-5-con-epicentro-alhama-granada_7076863_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: llamadas al 112.",
+     "url": "https://www.diariodesevilla.es/andalucia/nuevo-terremoto-magnitud-4-5_0_2008801498.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Alhama de Granada",
+   "aviso": "Los medios difieren en la magnitud (de 4,5 a 4,8), la profundidad y el municipio exacto del epicentro, porque los datos se fueron revisando.",
+   "id": "4b0983209e",
+   "fecha": "2026-12-22T20:26:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un terremoto de 4,8 de magnitud con epicentro en Alhama de Granada se deja sentir también en Jaén y Málaga",
+     "url": "https://www.lavanguardia.com/local/andalucia/20261222/11715175/registrado-terremoto-4-5-magnitud-epicentro-alhama-granada.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Registrado un terremoto de magnitud 4,8 con epicentro en Alhama de Granada",
+     "url": "https://www.elmundo.es/andalucia/2026/12/22/6b2aab8be9cf4aeb3a8b457c.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Nuevo terremoto en la provincia de Granada",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/nuevo-terremoto-provincia-granada-2079412.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Terremoto en Granada de magnitud 4,7: se ha sentido en seis provincias y el epicentro se sitúa en Cacín",
+     "url": "https://www.20minutos.es/andalucia/granada/registrado-un-terremoto-magnitud-4-5-con-epicentro-alhama-granada_7076863_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un terremoto de magnitud 4,7 hace temblar Málaga: epicentro en Granada y solo tres kilómetros de profundidad",
+     "url": "https://www.elespanol.com/malaga/20261222/terremoto-magnitud-hace-temblar-malaga-epicentro-granada-solo-kilometros-profundidad/1003744504492_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un terremoto de 4,8 hace temblar Granada y se deja sentir incluso en Málaga: «El suelo se movía como una ola»",
+     "url": "https://www.eldebate.com/espana/andalucia/20261222/terremoto-45-hace-temblar-granada-deja-sentir-incluso-malaga_494603.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Nuevo terremoto de magnitud 4,7 en Granada con epicentro en Cacín",
+     "url": "https://www.diariodesevilla.es/andalucia/nuevo-terremoto-magnitud-4-5_0_2008801498.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Alarma en Granada por un terremoto de magnitud 4,5 con epicentro en Alhama, después de semanas de enjambre sísmico",
+     "url": "https://www.libertaddigital.com/andalucia/2026-12-22/alarma-en-granada-por-un-terremoto-de-magnitud-4-5-con-epicento-en-alhama-despues-de-semanas-de-enjambre-sismico-7508794/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 4,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Bruselas aprueba el último pago del plan de recuperación a España y descuenta 1.555 millones",
+   "entradilla": "La Comisión Europea ha dado luz verde al séptimo y último pago de los fondos Next Generation a España, con una retención por hitos sin cumplir del todo. El Gobierno tiene dos meses para aportar documentación y recuperar dinero.",
+   "que_ha_pasado": [
+    "Bruselas certifica 93 de los 97 hitos y 48 de los 51 objetivos, según La Razón.",
+    "Entre lo pendiente están la ley de lobbies, la financiación de las pulseras antimaltrato y la reforma anticorrupción.",
+    "La reducción de 627 millones por la reforma de la temporalidad en el empleo público es definitiva, según elDiario.es.",
+    "España ha recibido casi 99.000 millones de euros en total, según El País."
+   ],
+   "por_que_importa": "El dinero financia inversiones y reformas en todo el país. Lo que no se justifique en dos meses puede perderse.",
+   "categoria": "economia",
+   "etiquetas": [
+    "fondos europeos",
+    "comisión europea",
+    "plan de recuperación",
+    "next generation",
+    "reformas"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Cierra el mayor programa reciente de fondos europeos para España, con miles de millones en juego.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "España ha cumplido la gran mayoría de los compromisos y ha recibido casi 99.000 millones para modernizar el país. Lo pendiente es una parte pequeña y todavía puede corregirse.",
+    "centro": "Los datos permiten dos lecturas: se ha cumplido la mayoría de hitos y quedan sin completar reformas relevantes. Falta saber cuánto dinero se recupera y qué resultados han dado las inversiones.",
+    "derecha": "Se pierde o se retiene dinero porque el Gobierno no completó reformas que él mismo comprometió, entre ellas la anticorrupción. Son fondos que podían llegar a empresas y familias."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Criticaría la gestión del Gobierno saliente por los hitos incumplidos y el dinero retenido."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Destacaría el grado de cumplimiento y el volumen total recibido."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Cuestionaría la gestión de los fondos y las condiciones que impone Bruselas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Valoraría la inversión y reclamaría cerrar las reformas pendientes, como la del empleo público temporal."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Defendería la inversión pública y criticaría que llegara sobre todo a grandes empresas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "Evaluación de la Comisión Europea sobre el último pago del plan de recuperación de España, 22-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: descuento, plazo y total recibido.",
+     "url": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: hitos y objetivos certificados y pendientes.",
+     "url": "https://www.larazon.es/economia/la-ue-abona-el-ultimo-pago-de-los-fondos-europeos-de-recuperacion-pero-le-descuenta-1-555-millones-por-incumplir-siete-hitos-y-objetivos-mas_202612226b2a9e35187d0d4959bda10c.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "medida",
+    "titulo": "Hitos pendientes del plan de recuperación europeo",
+    "motivo": "España tiene dos meses para justificar los hitos y evitar perder fondos."
+   },
+   "busqueda_imagen": "Comisión Europea Berlaymont",
+   "aviso": "Los medios dan cifras distintas del pago: La Vanguardia habla de 21.300 millones y elDiario.es de 25.900. El material consultado no aclara si los 627 millones forman parte de los 1.555.",
+   "id": "197c78e0ab",
+   "fecha": "2026-12-22T20:26:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
+     "url": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Bruselas desembolsa 21.300 millones a España del séptimo y último pago de fondos europeos",
+     "url": "https://www.lavanguardia.com/economia/20261222/11715155/bruselas-desembolsa-21-300-millones-espana-septimo-ultimo-pago-fondos-europeos.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
+     "url": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Comisión Europea hace oficial el último pago de 25.900 millones de euros de los fondos Next Gen para España",
+     "url": "https://www.eldiario.es/economia/comision-europea-oficial-ultimo-pago-25-900-millones-euros-fondos-next-gen-espana_1_13753307.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La UE abona el último pago de los fondos europeos de recuperación, pero descuenta 1.555 millones por incumplir el Gobierno siete hitos y objetivos más",
+     "url": "https://www.larazon.es/economia/la-ue-abona-el-ultimo-pago-de-los-fondos-europeos-de-recuperacion-pero-le-descuenta-1-555-millones-por-incumplir-siete-hitos-y-objetivos-mas_202612226b2a9e35187d0d4959bda10c.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "EmDee",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Santander pacta con CCOO y FITC un ERE para 1.730 empleados de sus filiales tecnológicas",
+   "entradilla": "Banco Santander ha cerrado este martes el expediente de regulación de empleo con dos sindicatos. La cifra es un 25 % inferior a la propuesta inicial; UGT y CGT no firman.",
+   "que_ha_pasado": [
+    "El acuerdo lo suscriben Comisiones Obreras y la Federación Independiente de Trabajadores del Crédito (FITC).",
+    "Las rentas de prejubilación suben hasta el 76 % del salario, según Cinco Días.",
+    "Las salidas incentivadas se amplían a trabajadores a partir de 50 años."
+   ],
+   "por_que_importa": "Afecta de forma directa a 1.730 trabajadores y sus familias, y muestra el ajuste de plantilla en un área técnica de la banca.",
+   "categoria": "economia",
+   "etiquetas": [
+    "banco santander",
+    "ere",
+    "empleo",
+    "sindicatos",
+    "banca"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a un colectivo amplio de trabajadores de una gran empresa.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La negociación ha reducido las salidas y mejorado las condiciones, pero siguen siendo 1.730 empleos. Que dos sindicatos no firmen indica que parte de la plantilla considera insuficiente el pacto.",
+    "centro": "El acuerdo rebaja un 25 % el ajuste y mejora las prejubilaciones, aunque divide a los sindicatos. Falta saber cuántas salidas serán voluntarias y qué puestos se pierden.",
+    "derecha": "Las empresas necesitan adaptar sus plantillas para competir, y hacerlo con acuerdo sindical y compensaciones es la vía adecuada. La rebaja del 25 % muestra que la negociación funciona."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Respetaría el acuerdo entre empresa y sindicatos y pediría facilitar la recolocación."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Valoraría el pacto y pediría limitar las salidas no voluntarias."
+    },
+    {
+     "partido": "vox",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su postura."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Cuestionaría los despidos colectivos en grandes empresas."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Rechazaría el ajuste de empleo en una gran entidad bancaria."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: condiciones de prejubilación y salidas incentivadas.",
+     "url": "https://cincodias.elpais.com/companias/2026-12-22/el-santander-pacta-con-los-sindicatos-el-ere-para-1730-empleados-de-sus-filiales-tecnologicas.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: rebaja del 25 % y sindicatos firmantes.",
+     "url": "https://www.lavanguardia.com/economia/20261222/11715168/banco-santander-reduce-25-ere-1-730-trabajadores-filial-tecnologica.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Banco Santander sede",
+   "aviso": null,
+   "id": "5dee3b18d8",
+   "fecha": "2026-12-22T20:26:19+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Banco Santander reduce un 25% su ERE, hasta los 1.730 trabajadores, en su filial tecnológica",
+     "url": "https://www.lavanguardia.com/economia/20261222/11715168/banco-santander-reduce-25-ere-1-730-trabajadores-filial-tecnologica.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Santander pacta con los sindicatos el ERE para 1.730 empleados de sus filiales tecnológicas",
+     "url": "https://cincodias.elpais.com/companias/2026-12-22/el-santander-pacta-con-los-sindicatos-el-ere-para-1730-empleados-de-sus-filiales-tecnologicas.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica",
+     "url": "https://www.eldiario.es/economia/banco-santander-cierra-ccoo-fitc-1-730-afectados-ere-filial-tecnologica_1_13754315.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Santander pacta con los sindicatos el ERE que afectará a 1.730 trabajadores de sus filiales tecnológicas",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/22/santander-pacta-con-los-sindicatos-ere-que-afectara-1-730-trabajadores-sus-filiales-tecnologicas-2079409.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Santander pacta con los sindicatos un ERE para 1.730 empleados de su filial tecnológica",
+     "url": "https://theobjective.com/economia/banca/2026-12-22/santander-ere-empleados-filial-tecnologica/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Gobierno en funciones concede a Grande-Marlaska la Gran Cruz de San Raimundo de Peñafort",
+   "entradilla": "El Consejo de Ministros ha otorgado al ministro del Interior en funciones la máxima distinción de Justicia. El ministerio explica que se concede a todos los exvocales del anterior Consejo General del Poder Judicial (CGPJ).",
+   "que_ha_pasado": [
+    "La distinción figura en el Real Decreto 1134/2026, de 21 de diciembre.",
+    "Fernando Grande-Marlaska fue vocal del CGPJ antes de ser ministro.",
+    "El BOE recoge la misma condecoración para otras personas, como María Emilia Adán, Roser Bach, Mar Cabrejas y Carmen Llombart.",
+    "La propuesta partió del Ministerio de Justicia, que dirige Félix Bolaños."
+   ],
+   "por_que_importa": "Es un reconocimiento honorífico. Interesa porque un Gobierno distingue a uno de sus propios miembros cuando está en funciones.",
+   "categoria": "politica",
+   "etiquetas": [
+    "fernando grande-marlaska",
+    "cgpj",
+    "condecoraciones",
+    "consejo de ministros",
+    "justicia"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Decisión simbólica, sin efectos directos sobre los ciudadanos.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "El reconocimiento se da a todos los exvocales, sin importar quién los propuso, y excluir a uno por ser ministro sería un trato desigual. Marlaska llegó además al CGPJ como vocal conservador.",
+    "centro": "El criterio común a todos los exvocales es una explicación razonable. También es comprensible la duda sobre la oportunidad de que un Gobierno en funciones condecore a un ministro propio.",
+    "derecha": "Un Ejecutivo que se marcha no debería premiar a sus propios ministros, aunque exista un motivo formal. Resulta más llamativo mientras los policías mantienen reclamaciones pendientes, como la jubilación."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Cuestionaría que el Gobierno distinga a un ministro propio estando en funciones."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defendería que es un reconocimiento general a los exvocales del CGPJ."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechazaría la distinción por su crítica a la gestión de Interior."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No hay base suficiente en el material para estimar su postura."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Ha sido crítico con la gestión de Marlaska en Interior."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "oficial",
+     "descripcion": "BOE: Real Decreto 1134/2026, de 21 de diciembre, que concede la Gran Cruz a Fernando Grande-Marlaska Gómez.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26874"
+    },
+    {
+     "tipo": "oficial",
+     "descripcion": "BOE: Real Decreto 1116/2026, de 21 de diciembre, con la misma distinción a María Emilia Adán García.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26856"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: explicación del Ministerio de Justicia.",
+     "url": "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Ministerio de Justicia Madrid",
+   "aviso": null,
+   "id": "9a37b88621",
+   "fecha": "2026-12-22T20:26:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
+     "url": "https://elpais.com/espana/2026-12-22/el-gobierno-en-funciones-concede-a-marlaska-la-maxima-distincion-de-justicia.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno premia a Marlaska con la máxima distinción jurídica por su etapa como vocal conservador del CGPJ",
+     "url": "https://www.lavanguardia.com/politica/20261222/11714922/gobierno-premia-marlaska-maxima-distincion-juridica-etapa-vocal-conservador-cgpj.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Gobierno condecora al ministro Grande-Marlaska con la máxima distinción jurídica",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/gobierno-condecora-ministro-grande-marlaska-con-maxima-distincion-juridica-2079238.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Gobierno premia a Marlaska con la mayor distinción jurídica mientras los policías siguen esperando una jubilación digna",
+     "url": "https://www.eldebate.com/espana/20261222/gobierno-premia-marlaska-mayor-distincion-juridica-mientras-policias-siguen-esperando-jubilacion-digna_494355.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sánchez premia a Marlaska con la Gran Cruz de la Orden de San Raimundo de Peñafort",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-22/sanchez-premia-a-marlaska-concediendole-la-gran-cruz-de-la-orden-de-san-raimundo-de-penafort-7508530/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere a los 79 años el actor Richard Portnow, abogado Harold Melvoin en ‘Los Soprano’",
+   "entradilla": "El intérprete estadounidense ha fallecido en su casa de West Hollywood, en Los Ángeles. Su representante ha confirmado la muerte sin precisar la causa.",
+   "que_ha_pasado": [
+    "Interpretó a Harold Melvoin, el abogado del tío Junior en ‘Los Soprano’.",
+    "También participó en ‘Seven’.",
+    "Trabajó con directores como Woody Allen, Barry Levinson, los hermanos Coen y Sydney Pollack.",
+    "IMDb le atribuye más de 200 créditos."
+   ],
+   "por_que_importa": "Fue un rostro habitual del cine y la televisión de Estados Unidos durante décadas.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "richard portnow",
+    "los soprano",
+    "cine",
+    "televisión",
+    "obituario"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia cultural sin efectos prácticos para la población.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: lugar del fallecimiento y trayectoria.",
+     "url": "https://elpais.com/television/2026-12-22/muere-el-actor-richard-portnow-conocido-por-su-papel-como-el-abogado-harold-melvoin-en-los-soprano.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: confirmación del representante y créditos.",
+     "url": "https://www.libertaddigital.com/cultura/cine/2026-12-22/muere-a-los-79-anos-richard-portnow-el-abogado-del-tio-junior-en-the-sopranos-7508447/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "West Hollywood California",
+   "aviso": null,
+   "id": "1a091d9f58",
+   "fecha": "2026-12-22T20:26:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere el actor Richard Portnow, secundario habitual conocido por su papel como el abogado Harold Melvoin en ‘Los Soprano’",
+     "url": "https://elpais.com/television/2026-12-22/muere-el-actor-richard-portnow-conocido-por-su-papel-como-el-abogado-harold-melvoin-en-los-soprano.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere el actor Richard Portnow a los 79 años",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/22/muere-actor-richard-portnow-los-79-anos-2079168.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Richard Portnow, de 'Los Soprano', a los 79 años: la investigación apunta a un suicidio",
+     "url": "https://www.20minutos.es/cinemania/noticias/muere-richard-portnow-actor-los-soprano-los-79-anos-segun-tmz_7076462_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere el actor Richard Portnow, abogado en 'Los Soprano' y doctor en 'Seven'",
+     "url": "https://www.eldebate.com/cine-tv-series/20261222/muere-actor-richard-portnow-abogado-soprano-doctor-seven_494473.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 79 años Richard Portnow, el abogado del tío Junior en 'Los Soprano'",
+     "url": "https://www.libertaddigital.com/cultura/cine/2026-12-22/muere-a-los-79-anos-richard-portnow-el-abogado-del-tio-junior-en-the-sopranos-7508447/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El padre de Lamine Yamal celebra un décimo con un quinto premio de la Lotería de Navidad",
+   "entradilla": "Mounir Nasraoui, padre del futbolista del Barcelona, ha compartido en redes un vídeo con su décimo premiado. En él habla de 60.000 euros, una cifra superior a la que le corresponde según dos medios.",
+   "que_ha_pasado": [
+    "Nasraoui celebró el premio con un vídeo en sus redes sociales.",
+    "El Correo señala que cree haber ganado diez veces más de lo que cobrará por el décimo.",
+    "La Razón también indica que el premio es menor de lo que él piensa."
+   ],
+   "por_que_importa": "Es una anécdota del sorteo. Recuerda que los premios se anuncian a menudo por serie y no por décimo.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "mounir nasraoui",
+    "lamine yamal",
+    "lotería de navidad",
+    "redes sociales"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: contenido del vídeo.",
+     "url": "https://www.20minutos.es/gente/mounir-nasraoui-padre-lamine-yamal-celebra-que-ha-ganado-loteria-navidad-me-han-tocado-60-000-euros_7076882_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Correo: diferencia entre la cifra citada y el premio.",
+     "url": "https://www.elcorreo.com/gente-estilo/padre-lamine-yamal-lio-loteria-navidad-piensa-20261222175119-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Lotería de Navidad bombos",
+   "aviso": null,
+   "id": "69d5afe6b7",
+   "fecha": "2026-12-22T20:26:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mounir Nasraoui, padre de Lamine Yamal, celebra un quinto premio de la Lotería de Navidad",
+     "url": "https://www.lavanguardia.com/gente/20261222/11715203/mounir-nasraoui-padre-lamine-yamal-celebra-quinto-premio-loteria-navidad-hay-buscar-suerte.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El padre de Lamine Yamal se hace un lío con la Lotería de Navidad y piensa que ha ganado diez veces más",
+     "url": "https://www.elcorreo.com/gente-estilo/padre-lamine-yamal-lio-loteria-navidad-piensa-20261222175119-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mounir Nasraoui, padre de Lamine Yamal, dice que ha ganado la Lotería: \"Me han tocado 60.000 euros\"",
+     "url": "https://www.20minutos.es/gente/mounir-nasraoui-padre-lamine-yamal-celebra-que-ha-ganado-loteria-navidad-me-han-tocado-60-000-euros_7076882_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al padre de Lamine Yamal le toca la Lotería, pero mucho menos de lo que él cree",
+     "url": "https://www.larazon.es/gente/famosos/padre-lamine-yamal-toca-loteria-pero-mucho-menos-que-cree_202612226b2ab4d1a7447d0a78c842dd.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El padre de Lamine Yamal, ganador del quinto premio de la Lotería de Navidad: «Hay que buscar la suerte»",
+     "url": "https://www.eldebate.com/gente/20261222/padre-lamine-yamal-ganador-quinto-premio-loteria-navidad-hay-buscar-suerte_494569.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Los ganadores de la Lotería de Navidad perderán su premio si no lo reclaman antes de Semana Santa",
+     "url": "https://www.lasprovincias.es/sorteos/loteria-navidad/ganadores-loteria-navidad-perderan-premio-20261222145212-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Supremo rebaja a 41,4 millones la indemnización del Santander a Andrea Orcel",
+   "entradilla": "El Tribunal Supremo ha estimado en parte el recurso por el fichaje fallido de Orcel como consejero delegado. Mantiene que hubo incumplimiento de contrato y elimina la compensación por daños morales.",
+   "que_ha_pasado": [
+    "El Supremo suprime los dos millones de euros reconocidos por daños morales.",
+    "Orcel había pedido 112 millones en un primer momento, según ABC.",
+    "El coste efectivo para el banco será de 26,4 millones, por las medidas que había adoptado.",
+    "La sentencia es de la Sala Primera del Tribunal Supremo."
+   ],
+   "por_que_importa": "Cierra un litigio destacado sobre las ofertas a altos directivos y confirma que romper un compromiso de contratación tiene coste.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "tribunal supremo",
+    "andrea orcel",
+    "banco santander",
+    "indemnización",
+    "banca"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a las partes, aunque orienta sobre los contratos de alta dirección.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La cuantía muestra la distancia entre las condiciones de los altos directivos y las de un trabajador medio. El fallo recuerda, aun así, que también las grandes empresas deben cumplir lo que firman.",
+    "centro": "El tribunal confirma el incumplimiento y ajusta la cifra, de modo que ninguna parte obtiene todo lo que pedía. Falta conocer con detalle el cálculo de la indemnización.",
+    "derecha": "Los contratos deben cumplirse y la seguridad jurídica protege a todos. Rebajar la cuantía y quitar el daño moral ajusta la compensación al perjuicio económico."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "judicial",
+     "descripcion": "Sentencia de la Sala Primera del Tribunal Supremo sobre el recurso de casación del caso Orcel, conocida el 22-12-2026.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: sentido del fallo y supresión del daño moral.",
+     "url": "https://www.eldiario.es/economia/supremo-zanja-fichaje-frustrado-andrea-orcel-banco-santander-rebaja-41-millones-indemnizacion_1_13753768.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: cuantía, petición inicial y coste efectivo.",
+     "url": "https://www.abc.es/economia/supremo-reduce-millones-indemnizacion-santander-andrea-orcel-20261222150132-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tribunal Supremo España",
+   "aviso": null,
+   "id": "d402993e41",
+   "fecha": "2026-12-22T20:26:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Supremo rebaja a 41 millones la indemnización de Orcel por el fichaje frustrado por el Santander",
+     "url": "https://elpais.com/economia/2026-12-22/el-supremo-rebaja-a-41-millones-a-indemnizacion-de-orcel-por-el-fichaje-frustrado-por-el-santander.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Supremo rebaja a 41 millones la indemnización de Orcel por el fichaje frustrado por el Santander",
+     "url": "https://elpais.com/economia/2026-12-22/el-supremo-rebaja-a-41-millones-a-indemnizacion-de-orcel-por-el-fichaje-frustrado-por-el-santander.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Supremo zanja el fichaje frustrado de Andrea Orcel por Banco Santander y rebaja a 41 millones su indemnización",
+     "url": "https://www.eldiario.es/economia/supremo-zanja-fichaje-frustrado-andrea-orcel-banco-santander-rebaja-41-millones-indemnizacion_1_13753768.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Supremo reduce a 41,4 millones la indemnización del Santander a Andrea Orcel, un tercio de lo que pedía",
+     "url": "https://www.abc.es/economia/supremo-reduce-millones-indemnizacion-santander-andrea-orcel-20261222150132-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
