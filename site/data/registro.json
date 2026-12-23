@@ -349,6 +349,27 @@
      "noticia": "c7bff39ad7",
      "fuente": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
      "automatico": true
+    },
+    {
+     "fecha": "2026-12-22",
+     "hecho": "El PSOE pacta ceder a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en la del Senado.",
+     "noticia": "ede0ffd7fb",
+     "fuente": "https://www.europapress.es/nacional/noticia-psoe-cedera-puesto-erc-mesa-congreso-otro-frente-amplio-senado-20261221231017.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-22",
+     "hecho": "El PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para repetir en el Senado.",
+     "noticia": "b8bcc60be0",
+     "fuente": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-22",
+     "hecho": "Abascal garantiza el apoyo de Vox a la investidura de Feijóo, sin acuerdo programático cerrado.",
+     "noticia": "d4713f07b5",
+     "fuente": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
+     "automatico": true
     }
    ],
    "pruebas": [
@@ -498,6 +519,13 @@
      "hecho": "García Ortiz califica el indulto de «reparación simbólica» y mantiene que la condena fue injusta.",
      "noticia": "33f022ee10",
      "fuente": "https://www.europapress.es/nacional/noticia-garcia-ortiz-senala-indulto-forma-reparacion-simbolica-castigo-profundamente-injusto-20261221125219.html",
+     "automatico": true
+    },
+    {
+     "fecha": "2026-12-22",
+     "hecho": "Tras el indulto parcial del 21 de diciembre, quedan por resolver su impugnación ante el Supremo y el recurso de García Ortiz ante el Constitucional.",
+     "noticia": "d7f76ac034",
+     "fuente": "https://www.lavanguardia.com/opinion/20261222/11714354/indulto-ex-fiscal-general.html",
      "automatico": true
     }
    ],
