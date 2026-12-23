@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:06:13+00:00",
+ "actualizado": "2026-12-23T21:08:53+00:00",
  "noticias": [
   {
    "titular": "El PSOE cede a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en la del Senado",
@@ -8326,6 +8326,1406 @@
     "izquierda": 1,
     "centro": 1,
     "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Ataques rusos matan al menos a 14 personas en Ucrania horas antes de la tregua de Navidad",
+   "entradilla": "Los misiles cayeron este miércoles sobre Kiev y Zaporiyia. El primero de los tres altos el fuego de 48 horas pactados por Moscú y Kiev debía empezar a las 22:01, hora de Madrid.",
+   "que_ha_pasado": [
+    "El balance de muertos varía según el medio y la hora: 14 (ABC, que cita a Reuters), 15 (El País y El Mundo), 19 (La Vanguardia) y 20 (La Razón).",
+    "Decenas de misiles balísticos cayeron en Kiev durante la madrugada, según ABC.",
+    "Rusia dice haber derribado más de 850 drones ucranianos sobre casi 20 regiones, también en Moscú.",
+    "Kiev denuncia una ofensiva contra su infraestructura energética (20minutos).",
+    "La tregua se pactó con la mediación de Estados Unidos (ABC)."
+   ],
+   "por_que_importa": "La tregua afecta a la población civil de los dos países. Si se respeta, abre la puerta a los otros dos altos el fuego ya acordados.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "tregua de navidad",
+    "kiev",
+    "zaporiyia"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "La guerra condiciona la seguridad y la energía de toda Europa, y hay víctimas civiles.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Los ataques en vísperas de una tregua muestran el coste de la guerra para los civiles. La prioridad debe ser que el alto el fuego se cumpla y lleve a una negociación con garantías para Ucrania.",
+    "centro": "Una pausa pactada es un avance, aunque dure 48 horas. Falta saber si las dos partes la cumplirán y quién comprobará las posibles violaciones.",
+    "derecha": "Atacar horas antes de la tregua hace dudar de la voluntad de Moscú. Ucrania necesita capacidad de defensa y disuasión para que cualquier acuerdo se sostenga."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Respalda a Ucrania y es previsible que apoye la tregua con garantías de seguridad."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Ha apoyado a Ucrania desde el Gobierno y defiende una paz acordada con Kiev."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Ha condenado la invasión, pero cuestiona parte de la política europea sobre la guerra."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Defiende el alto el fuego y la vía diplomática."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Pide una salida negociada y se opone al envío de armas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: los tres altos el fuego de 48 horas y balance de 15 muertos",
+     "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: hora de inicio de la tregua",
+     "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: balance de 19 muertos y drones derribados",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: balance de 20 muertos",
+     "url": "https://www.larazon.es/internacional/rusia-lanza-oleada-misiles-kiev-horas-antes-tregua-navidad_202612236b2bf5e1187d0d4959be5352.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: drones sobre casi 20 regiones rusas y denuncia de Kiev",
+     "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "hito",
+    "titulo": "Tres treguas de 48 horas entre Rusia y Ucrania",
+    "motivo": "Conviene comprobar si se cumplen las tres pausas acordadas y si llevan a una negociación más amplia."
+   },
+   "busqueda_imagen": "Kiev Ucrania ciudad",
+   "aviso": "El número de muertos difiere entre medios y puede cambiar.",
+   "id": "3aa0f1c38b",
+   "fecha": "2026-12-23T21:08:49+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+     "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ascienden a 19 los muertos en Ucrania en ataques rusos horas antes de la tregua de Navidad",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev",
+     "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rusia mata al menos a 14 personas en Ucrania horas antes del comienzo de la tregua navideña",
+     "url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al menos nueve muertos en ataques nocturnos rusos contra las ciudades de Zaporiyia y Kiev",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/23/nueve-muertos-ataques-nocturnos-rusos-contra-ciudades-zaporiyia-kievucrania-guerra-2079512.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rusia y Ucrania cruzan ofensivas antes de la tregua: varios muertos en ataques rusos y más de 600 drones contra Moscú",
+     "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rusia lanza una oleada de misiles sobre Kiev horas antes de la tregua de Navidad",
+     "url": "https://www.larazon.es/internacional/rusia-lanza-oleada-misiles-kiev-horas-antes-tregua-navidad_202612236b2bf5e1187d0d4959be5352.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kyiv_Palace_of_Sports.jpg/1280px-Kyiv_Palace_of_Sports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "NickK",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "origen": "https://commons.wikimedia.org/wiki/File:Kyiv_Palace_of_Sports.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Álvarez de Toledo anuncia una reforma del Reglamento del Congreso para reforzar el control al Gobierno",
+   "entradilla": "La nueva presidenta del Congreso, del PP, presentó la reforma este miércoles en su primer discurso. También defendió el español como lengua común.",
+   "que_ha_pasado": [
+    "Dijo que el Congreso «tiene que ser contrapeso» y habló de una «legislatura de la regeneración» (El Mundo).",
+    "Prometió una presidencia «de todos» e independencia en el cargo.",
+    "Según La Razón, la reforma busca retirar los pinganillos, el sistema de traducción de las lenguas cooficiales.",
+    "El País señala que Feijóo no había hablado de esta iniciativa a sus parlamentarios."
+   ],
+   "por_que_importa": "El Reglamento fija cómo se debate, cómo se controla al Gobierno y qué lenguas se usan en la Cámara. Afecta al trabajo de los 350 diputados y a la tramitación de las leyes.",
+   "categoria": "politica",
+   "etiquetas": [
+    "congreso de los diputados",
+    "cayetana álvarez de toledo",
+    "reglamento",
+    "lenguas cooficiales",
+    "regeneración"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Cambiaría las normas de funcionamiento de una institución clave del Estado.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Las lenguas cooficiales son parte de la pluralidad reconocida en la Constitución y retirarlas sería un retroceso. Las reglas de la Cámara deberían cambiarse con un acuerdo amplio, no solo con la mayoría de PP y Vox.",
+    "centro": "Reforzar el control al Gobierno es un objetivo que pueden compartir todos los grupos. Falta conocer el texto y ver si se aplica con el mismo rigor a un Gobierno del propio partido.",
+    "derecha": "El Parlamento debe controlar al Ejecutivo y para eso necesita reglas más exigentes. Usar la lengua que todos comparten facilita el debate y ahorra costes."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "La presidenta es de su partido y presenta la reforma como una medida de regeneración."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Puede apoyar más control parlamentario, pero impulsó el uso de las lenguas cooficiales en el Congreso."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Rechaza el uso de los pinganillos y apoyó la elección de la presidenta."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Defiende el uso de las lenguas cooficiales en la Cámara."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Defiende la plurinacionalidad y el uso de todas las lenguas en el Congreso."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: anuncio de la reforma y declaraciones",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: reacción interna y lenguas cooficiales",
+     "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: retirada de los pinganillos",
+     "url": "https://www.larazon.es/espana/alvarez-toledo-estrena-mandato-congreso-debe-ser-centro-prueba-simbolo-regeneracion-democratica-espana_202612236b2bdc2fa7447d0a78c8d9a4.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: defensa del español como lengua común",
+     "url": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados fachada",
+   "aviso": "Aún no se conoce el texto de la reforma.",
+   "id": "0c482f9bef",
+   "fecha": "2026-12-23T21:08:50+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+     "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+     "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento de la Cámara baja",
+     "url": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Álvarez de Toledo estrena su mandato: \"El Congreso debe ser el centro, la prueba y el símbolo de la regeneracion democrática de España\"",
+     "url": "https://www.larazon.es/espana/alvarez-toledo-estrena-mandato-congreso-debe-ser-centro-prueba-simbolo-regeneracion-democratica-espana_202612236b2bdc2fa7447d0a78c8d9a4.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El sueldo que cobrará Álvarez de Toledo como presidenta del Congreso duplica al del presidente",
+     "url": "https://www.mundodeportivo.com/actualidad/20261223/1004266349/sueldo-mensual-cobrara-cayetana-alvarez-toledo-presidenta-congreso-dct.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Álvarez de Toledo reformará el Reglamento del Congreso para una \"regeneración ambiciosa con reglas, control y límites\"",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-23/alvarez-de-toledo-reformara-el-reglamento-del-congreso-para-una-regeneracion-ambiciosa-con-reglas-control-y-limites-7509207/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Rey recibirá a los partidos el 28 y 29 de diciembre para proponer candidato a la investidura",
+   "entradilla": "Felipe VI abrirá el lunes su undécima ronda de consultas. Alberto Núñez Feijóo (PP) es el candidato previsible.",
+   "que_ha_pasado": [
+    "El Rey recibirá a seis partidos el lunes y a Vox, PSOE y PP el martes (El Debate).",
+    "Feijóo será el último, como representante de la fuerza más votada (elDiario.es).",
+    "PP, Vox y UPN suman 186 escaños, por encima de la mayoría absoluta de 176.",
+    "PP y Vox todavía no han cerrado un acuerdo.",
+    "Con esta ronda, Felipe VI iguala en 12 años las que celebró Juan Carlos I en 38 (El Mundo)."
+   ],
+   "por_que_importa": "Es el paso previo obligatorio para que el Congreso vote a un presidente. De él depende el fin de la etapa del Gobierno en funciones.",
+   "categoria": "politica",
+   "etiquetas": [
+    "felipe vi",
+    "investidura",
+    "alberto núñez feijóo",
+    "consultas",
+    "congreso de los diputados"
+   ],
+   "impacto": 8,
+   "impacto_motivo": "Pone en marcha la formación del nuevo Gobierno de España.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La ronda es un trámite constitucional, pero los ciudadanos deberían conocer antes de la votación qué han pactado PP y Vox. Preocupa el efecto de ese acuerdo en derechos y servicios públicos.",
+    "centro": "El calendario avanza con normalidad institucional y hay una mayoría suficiente. Falta saber el programa y si será un Gobierno en solitario o de coalición.",
+    "derecha": "Las urnas dieron una mayoría clara y conviene formar Gobierno cuanto antes. Convocar las consultas pocos días después de constituirse las Cortes acorta la interinidad."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Su líder es el candidato previsible y quiere una investidura rápida."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Acudirá a la ronda, pero es previsible que rechace la investidura de Feijóo."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Ha garantizado su apoyo a la investidura, aunque negocia el programa."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Se opone a un Gobierno del PP con apoyo de Vox."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Se opone a un Gobierno del PP con apoyo de Vox."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Debate: orden de las audiencias",
+     "url": "https://www.eldebate.com/espana/casa-real/20261223/rey-recibira-seis-partidos-lunes-vox-psoe-pp-martes_495013.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: fechas y situación de la negociación",
+     "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: suma de 186 escaños",
+     "url": "https://www.elespanol.com/espana/politica/20261223/felipe-vi-celebrara-lunes-martes-diciembre-ronda-consultas-partidos-cara-investidura/1003744506034_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: undécima ronda del reinado",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "El Rey convoca para el 28 y 29 de diciembre la ronda de consultas previa a la investidura."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Zarzuela",
+   "aviso": null,
+   "id": "e9dc7508f6",
+   "fecha": "2026-12-23T21:08:50+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
+     "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Felipe VI celebrará el lunes y martes, 28 y 29 de diciembre, la ronda de consultas con los partidos de cara a la investidura",
+     "url": "https://www.elespanol.com/espana/politica/20261223/felipe-vi-celebrara-lunes-martes-diciembre-ronda-consultas-partidos-cara-investidura/1003744506034_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Rey recibirá a los partidos el 28 y 29 de diciembre para las consultas de investidura",
+     "url": "https://theobjective.com/espana/politica/2026-12-23/rey-recibira-partidos-28-29-diciembre-consultas-investidura/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Rey recibirá a seis partidos el lunes y a Vox, PSOE y PP el martes",
+     "url": "https://www.eldebate.com/espana/casa-real/20261223/rey-recibira-seis-partidos-lunes-vox-psoe-pp-martes_495013.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Felipe VI iniciará las consultas de investidura el 28 y 29 de diciembre",
+     "url": "https://www.diariodesevilla.es/espana/felipe-vi-inicia-consultas-investidura_0_2008809300.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palacio_de_la_Zarzuela_%28An%C3%B3nimo_madrile%C3%B1o%2C_s._XVII%29.jpg/1280px-Palacio_de_la_Zarzuela_%28An%C3%B3nimo_madrile%C3%B1o%2C_s._XVII%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Juan Gómez de Mora",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Zarzuela_(An%C3%B3nimo_madrile%C3%B1o,_s._XVII).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Pedro Rollán (PP), reelegido presidente del Senado con 156 votos",
+   "entradilla": "El Senado se constituyó este miércoles y Rollán logró la mayoría absoluta en la primera votación, con el apoyo de PP y Vox.",
+   "que_ha_pasado": [
+    "El PP tiene mayoría absoluta propia en la Cámara, con 151 senadores (elDiario.es).",
+    "Enrique García-Máiquez (Vox) y María Jesús Montero (PSOE) ocuparán las vicepresidencias.",
+    "En la Mesa, el PP suma tres puestos con el presidente, el PSOE dos, y Vox y Frente Amplio uno cada uno.",
+    "Rollán prometió ejercer con «imparcialidad y máximo respeto» y pidió diálogo y pactos."
+   ],
+   "por_que_importa": "El Senado revisa las leyes que aprueba el Congreso y puede vetarlas o enmendarlas. Ahora tendrá la misma mayoría que la Cámara baja.",
+   "categoria": "politica",
+   "etiquetas": [
+    "senado",
+    "pedro rollán",
+    "pp",
+    "vox",
+    "xvi legislatura"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Renueva la dirección de la segunda Cámara de las Cortes, sin cambio de presidente.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Con las dos Cámaras en manos de la misma mayoría, el Senado puede perder su papel de contrapeso. La oposición tendrá que vigilar que la Mesa no bloquee sus iniciativas.",
+    "centro": "La reelección refleja el resultado electoral y la Mesa incluye a cuatro partidos. La imparcialidad prometida se medirá en cómo se tramiten las iniciativas de la oposición.",
+    "derecha": "Rollán ya conoce el cargo y cuenta con un respaldo amplio. Una mayoría coincidente en las dos Cámaras puede dar estabilidad y agilizar las leyes."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Es su candidato y tiene mayoría absoluta en la Cámara."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Tiene una vicepresidencia, pero es previsible que critique el uso que el PP haga de su mayoría."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Votó a favor y obtiene una vicepresidencia."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Tiene un puesto en la Mesa, pero se opone a la mayoría de PP y Vox."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Es previsible que rechace una Mesa con mayoría de PP y Vox."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: 156 votos y apoyo de PP y Vox",
+     "url": "https://www.europapress.es/nacional/noticia-pedro-rollan-reelegido-presidente-senado-mayoria-absoluta-pp-apoyo-vox-20261223130444.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: reparto de la Mesa y escaños del PP",
+     "url": "https://www.eldiario.es/politica/derechas-reeligen-pedro-rollan-presidente-senado_1_13755874.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: vicepresidencias y discurso",
+     "url": "https://www.20minutos.es/nacional/senado-abre-legislatura-con-reeleccion-rollan-que-reivindica-un-mandato-con-imparcialidad-maximo-respeto_7077301_0.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "El Senado se constituye y reelige presidente a Pedro Rollán (PP) con 156 votos."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio del Senado Madrid",
+   "aviso": null,
+   "id": "4373d22840",
+   "fecha": "2026-12-23T21:08:50+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Pedro Rollán, reelegido presidente del Senado con la mayoría absoluta del PP y el apoyo de Vox",
+     "url": "https://www.europapress.es/nacional/noticia-pedro-rollan-reelegido-presidente-senado-mayoria-absoluta-pp-apoyo-vox-20261223130444.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PP defiende la “política serena y reflexiva” en un Senado que dominan con mayoría absoluta",
+     "url": "https://elpais.com/espana/2026-12-23/el-pp-defiende-la-politica-serena-y-reflexiva-en-un-senado-que-dominan-con-mayoria-absoluta.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Las derechas reeligen a Pedro Rollán como presidente del Senado",
+     "url": "https://www.eldiario.es/politica/derechas-reeligen-pedro-rollan-presidente-senado_1_13755874.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rollán asume la reelección como presidente del Senado \"con imparcialidad y máximo respeto\"",
+     "url": "https://www.elconfidencial.com/espana/2026-12-23/rollan-reelegido-presidente-senado-1tps_4493330/"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Pedro Rollán, reelegido presidente del Senado con la mayoría absoluta del PP y el apoyo de Vox",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/pedro-rollan-reelegido-presidente-senado-con-mayoria-absoluta-pp-apoyo-vox-2079634.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Senado abre la legislatura con la reelección de Rollán, que reivindica un mandato con \"imparcialidad y máximo respeto\"",
+     "url": "https://www.20minutos.es/nacional/senado-abre-legislatura-con-reeleccion-rollan-que-reivindica-un-mandato-con-imparcialidad-maximo-respeto_7077301_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Pedro Rollán es reelegido como presidente del Senado",
+     "url": "https://www.diariodesevilla.es/espana/pedro-rollan-reelegido-presidente-senado_0_2008806674.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Palacio_del_Senado_-_Madrid_-_20250920_005.jpg/1280px-Palacio_del_Senado_-_Madrid_-_20250920_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Américo Toledano",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_del_Senado_-_Madrid_-_20250920_005.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Mesa del Congreso cesa al letrado mayor, Fernando Galindo, y nombra a Sara Sieira",
+   "entradilla": "Fue una de las primeras decisiones de la nueva Mesa, con mayoría de PP y Vox, este miércoles. Sieira ocupaba el mismo cargo en el Senado.",
+   "que_ha_pasado": [
+    "El letrado mayor es también secretario general del Congreso.",
+    "Galindo fue nombrado durante la presidencia de la socialista Francina Armengol y avaló la tramitación de la ley de amnistía (ABC, El Español).",
+    "La Mesa suprimió además la figura del coordinador del Grupo Mixto.",
+    "El plazo para registrar los grupos parlamentarios acaba el 4 de enero (Heraldo de Aragón).",
+    "El uso de las lenguas cooficiales no se trató en esta reunión (La Vanguardia)."
+   ],
+   "por_que_importa": "El letrado mayor dirige los servicios de la Cámara y asesora sobre si una iniciativa puede tramitarse. Sus informes influyen en las leyes que llegan a debatirse.",
+   "categoria": "politica",
+   "etiquetas": [
+    "mesa del congreso",
+    "fernando galindo",
+    "sara sieira",
+    "letrado mayor",
+    "congreso de los diputados"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Cambia el principal cargo jurídico y administrativo del Congreso.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Cesar al letrado mayor el primer día puede leerse como un castigo por sus informes sobre la amnistía. Los servicios jurídicos deben ser independientes de la mayoría de cada momento.",
+    "centro": "La Mesa tiene la facultad de elegir a este cargo, y es habitual que busque a alguien de su confianza. Lo importante es que los informes de la nueva letrada mayor sean técnicos y públicos.",
+    "derecha": "Es un puesto de confianza de la Mesa y es lógico cambiarlo con una nueva mayoría. Sieira llega con experiencia en el mismo cargo en el Senado."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Forma parte de la mayoría de la Mesa que ha acordado el relevo."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Galindo fue nombrado con su mayoría y es previsible que critique el cese."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Forma parte de la mayoría de la Mesa y se opuso a la amnistía."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Es previsible que vea el relevo como un paso para controlar los servicios jurídicos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Es previsible que critique el control de PP y Vox sobre la Cámara."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: cese, nombramiento y plazo de los grupos",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/mesa-congreso-cesa-fernando-galindo-letrado-mayor-sara-sieira-2079709.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: cargo anterior de Sieira y nombramiento de Galindo",
+     "url": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: supresión del coordinador del Grupo Mixto",
+     "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: asuntos tratados en la reunión",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715922/primera-reunion-mesa-congreso-aborda-recorte-subvenciones-politicas-cesa-letrado-mayor.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados Madrid",
+   "aviso": null,
+   "id": "ec0b181773",
+   "fecha": "2026-12-23T21:08:51+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+     "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La primera reunión de la Mesa del Congreso aborda un recorte de subvenciones a los grupos y cesa al letrado mayor",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715922/primera-reunion-mesa-congreso-aborda-recorte-subvenciones-politicas-cesa-letrado-mayor.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Mesa del Congreso cesa al letrado mayor que nombró Armengol y allanó la ley de amnistía",
+     "url": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Mesa del Congreso cesa a Fernando Galindo como letrado mayor y nombra a Sara Sieira",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/mesa-congreso-cesa-fernando-galindo-letrado-mayor-sara-sieira-2079709.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La nueva Mesa cesa a letrado mayor del Congreso que avaló la tramitación de la amnistía y pone en su lugar a Sara Sieira",
+     "url": "https://www.elespanol.com/espana/politica/20261223/alvarez-toledo-cesa-letrado-mayor-congreso-avalo-tramitacion-amnistia-pone-lugar-sara-sieira/1003744505958_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-_Congreso_de_los_Diputados_01.jpg/1280px-Madrid_-_Congreso_de_los_Diputados_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Selbymay",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Congreso_de_los_Diputados_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "PP y Vox proponen reducir a la mitad la asignación fija de los grupos del Congreso",
+   "entradilla": "La propuesta, planteada este miércoles en la Mesa, aumentaría a cambio el dinero por cada diputado. La oposición dice que perjudica a los grupos pequeños.",
+   "que_ha_pasado": [
+    "La cantidad fija pasaría de unos 30.000 a 15.000 euros al mes por grupo (El Mundo).",
+    "Subiría la parte que se cobra por diputado, lo que favorece a los grupos con más escaños.",
+    "El PSOE sostiene que la medida busca «asfixiar» a las minorías.",
+    "Frente Amplio y Compromís dicen que debilita a la oposición (Diario de Sevilla)."
+   ],
+   "por_que_importa": "Ese dinero público paga el trabajo de los grupos parlamentarios. El cambio altera el reparto entre partidos grandes y pequeños.",
+   "categoria": "politica",
+   "etiquetas": [
+    "congreso de los diputados",
+    "grupos parlamentarios",
+    "subvenciones",
+    "pp",
+    "vox"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a la financiación de los grupos y a los recursos de la oposición, con poco efecto directo en los ciudadanos.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La cantidad fija garantiza que los grupos pequeños puedan hacer su trabajo. Reducirla mientras sube la parte por escaño da más peso a los partidos grandes y resta pluralidad.",
+    "centro": "Revisar el gasto de los partidos es razonable, y también proteger a las minorías. Falta saber cuánto subirá la parte por diputado y si el coste total baja de verdad.",
+    "derecha": "Los partidos deben dar ejemplo y depender menos del dinero público. Repartir según los diputados refleja mejor lo que votaron los ciudadanos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Es uno de los autores de la propuesta."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Denuncia que busca asfixiar a las minorías."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Es uno de los autores y defiende recortar las subvenciones a los partidos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Frente Amplio critica que debilita a la oposición."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Es previsible que la rechace por su efecto en los grupos pequeños."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: cantidades y críticas de la oposición",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: aumento de la parte por diputado y postura del PSOE",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/pp-vox-recortar-mitad-asignacion-grupos-parlamentarios-congreso-2079748.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: cifras de Vox y críticas de Frente Amplio y Compromís",
+     "url": "https://www.diariodesevilla.es/espana/vox-pp-pactan-recortar-30_0_2008809219.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: rebaja a 15.000 euros",
+     "url": "https://www.libertaddigital.com/espana/2026-12-23/cuales-son-los-partidos-mas-perjudicados-por-los-recortes-economicos-en-el-parlamento-que-plantean-pp-y-vox-7509370/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "medida",
+    "titulo": "Recorte de la asignación fija a los grupos del Congreso",
+    "motivo": "Es una propuesta; conviene seguir si se aprueba y si reduce el gasto total."
+   },
+   "busqueda_imagen": "hemiciclo Congreso Diputados",
+   "aviso": "Las cifras no coinciden: Vox habla de una reducción de entre 15.000 y 30.000 euros al mes, según Diario de Sevilla.",
+   "id": "a7bf5097f9",
+   "fecha": "2026-12-23T21:08:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "PP y Vox plantean recortar a la mitad la subvención fija a los grupos y la oposición denuncia un intento de \"asfixiar\" a las minorías",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "PP y Vox plantean recortar a la mitad la asignación de los grupos del Congreso y aumentar la que percibe cada diputado",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/pp-vox-recortar-mitad-asignacion-grupos-parlamentarios-congreso-2079748.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "PP y Vox plantean recortar a la mitad la asignación económica que reciben los grupos parlamentarios del Congreso",
+     "url": "https://www.eldebate.com/espana/20261223/pp-vox-plantean-recortar-mitad-asignacion-economica-reciben-grupos-parlamentarios-congreso_495022.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vox y PP plantean recortar hasta 30.000 euros al mes las ayudas a los grupos parlamentarios del Congreso",
+     "url": "https://www.diariodesevilla.es/espana/vox-pp-pactan-recortar-30_0_2008809219.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "PP y Vox quieren recortar las subvenciones de los grupos parlamentarios: estos son los más perjudicados",
+     "url": "https://www.libertaddigital.com/espana/2026-12-23/cuales-son-los-partidos-mas-perjudicados-por-los-recortes-economicos-en-el-parlamento-que-plantean-pp-y-vox-7509370/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Madrid_-_Hemiciclo_del_Congreso_-_141203_100858.jpg/1280px-Madrid_-_Hemiciclo_del_Congreso_-_141203_100858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Barcex",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Hemiciclo_del_Congreso_-_141203_100858.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Abascal dice que formará parte del Gobierno si Vox entra en él",
+   "entradilla": "El líder de Vox lo afirmó este miércoles, sin aclarar si su partido se integrará en un Ejecutivo de Alberto Núñez Feijóo.",
+   "que_ha_pasado": [
+    "«Donde esté Vox, estaré yo», respondió al ser preguntado por su papel.",
+    "Sobre las negociaciones con el PP dijo que no había novedades respecto al día anterior (Diario de Sevilla).",
+    "Vox prevé anunciar su decisión en la primera quincena de enero, junto al pacto programático y la fecha de la investidura (El Confidencial)."
+   ],
+   "por_que_importa": "Aclara que una posible coalición incluiría al líder de Vox en el Consejo de Ministros. Sigue sin saberse si la habrá.",
+   "categoria": "politica",
+   "etiquetas": [
+    "santiago abascal",
+    "vox",
+    "gobierno de coalición",
+    "alberto núñez feijóo",
+    "investidura"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Condiciona la composición del próximo Gobierno, aunque aún no hay decisión.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La entrada de Abascal en el Gobierno daría a Vox influencia directa sobre políticas de igualdad, inmigración y autonomías. Los votantes deberían conocer el pacto antes de la investidura.",
+    "centro": "Que el líder de un partido asuma responsabilidades si gobierna facilita pedirle cuentas. Lo esencial sigue pendiente: el programa y el reparto de tareas.",
+    "derecha": "Si Vox comparte el poder, es coherente que su líder dé la cara. Una coalición con los dos partidos implicados puede ser más estable que un apoyo externo."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Presiona para un Gobierno de coalición, pero aún debe acordar programa y puestos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Rechaza la entrada de Vox en el Gobierno."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Su líder vincula su presencia a que el partido decida entrar."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechaza la entrada de Vox en el Gobierno."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Rechaza la entrada de Vox en el Gobierno."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: declaraciones de Abascal",
+     "url": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: plazo previsto para la decisión",
+     "url": "https://www.elconfidencial.com/espana/2026-12-23/abascal-vox-gobierno-feijoo-1tna-1tps_4493331/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: estado de las negociaciones",
+     "url": "https://www.diariodesevilla.es/espana/abascal-adelanta-estara-ejecutivo-si_0_2008805591.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Moncloa",
+   "aviso": null,
+   "id": "5512b4e2a6",
+   "fecha": "2026-12-23T21:08:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
+     "url": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+     "url": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Abascal mantiene en el aire si vox entrará en el gobierno, pero ya adelanta: \"Donde esté Vox, estaré yo\"",
+     "url": "https://www.elconfidencial.com/espana/2026-12-23/abascal-vox-gobierno-feijoo-1tna-1tps_4493331/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Abascal, al ser preguntado por su papel en el nuevo Gobierno: «Donde esté Vox, estaré yo»",
+     "url": "https://www.eldebate.com/espana/20261223/abascal-preguntado-papel-nuevo-gobierno-donde-este-vox-estare_494977.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Abascal estará en el Ejecutivo si Vox entra en el Gobierno",
+     "url": "https://www.diariodesevilla.es/espana/abascal-adelanta-estara-ejecutivo-si_0_2008805591.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero en lugar de Pepa Millán",
+   "entradilla": "Millán deja el puesto porque será vicepresidenta primera del Congreso. El partido comunicó los cambios este miércoles.",
+   "que_ha_pasado": [
+    "José María Figaredo seguirá como secretario general del grupo parlamentario.",
+    "Ignacio Hoces y Rocío de Meer serán portavoces adjuntos (La Razón).",
+    "Hernández Quero era el referente de Vox en vivienda (El Mundo)."
+   ],
+   "por_que_importa": "El portavoz fija la posición de su grupo en los plenos. Vox es la tercera fuerza del Congreso y su apoyo es necesario para la investidura.",
+   "categoria": "politica",
+   "etiquetas": [
+    "vox",
+    "carlos hernández quero",
+    "pepa millán",
+    "congreso de los diputados",
+    "josé maría figaredo"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Es un cambio interno de un partido, con influencia en el debate parlamentario.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "El cambio de caras no altera un programa con el que la izquierda discrepa. Dar protagonismo a su referente en vivienda indica que Vox quiere disputar ese debate.",
+    "centro": "Es un relevo ordenado que se explica por el nuevo cargo de Millán. Se verá si cambia el tono o las prioridades del grupo.",
+    "derecha": "Vox promociona a perfiles jóvenes y da peso a la vivienda, una de las principales preocupaciones sociales. Mantener a Figaredo aporta continuidad."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "sin posición clara",
+     "argumento": "Es una decisión interna de otro partido."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "Es una decisión interna de otro partido."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Es su propia decisión."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "Es una decisión interna de otro partido."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "Es una decisión interna de otro partido."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: nombramiento y continuidad de Figaredo",
+     "url": "https://www.elconfidencial.com/espana/2026-12-23/vox-nombra-a-carlos-h-quero-portavoz-en-el-congreso-de-los-diputados-en-sustitucion-de-pepa-millan_4493282/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: portavoces adjuntos",
+     "url": "https://www.larazon.es/espana/vox-sustituye-pepa-millan-carlos-quero-como-portavoz-mantiene-figaredo-secretario-general_202612236b2bcda7a7447d0a78c8cf3b.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: perfil de Hernández Quero",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso Diputados tribuna oradores",
+   "aviso": null,
+   "id": "3ca29faf88",
+   "fecha": "2026-12-23T21:08:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Vox pone a Pepa Millán como ‘número dos’ del Congreso y a Carlos H. Quero de portavoz",
+     "url": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vox nombra a Carlos H. Quero portavoz en el Congreso de los Diputados en sustitución de Pepa Millán",
+     "url": "https://www.elconfidencial.com/espana/2026-12-23/vox-nombra-a-carlos-h-quero-portavoz-en-el-congreso-de-los-diputados-en-sustitucion-de-pepa-millan_4493282/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Vox sustituye a Pepa Millán por Carlos H. Quero como portavoz en el Congreso y mantiene a Figaredo de secretario general",
+     "url": "https://www.larazon.es/espana/vox-sustituye-pepa-millan-carlos-quero-como-portavoz-mantiene-figaredo-secretario-general_202612236b2bcda7a7447d0a78c8cf3b.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Pepa Millán deja de ser portavoz de Vox en el Congreso para convertirse en vicepresidenta con Álvarez de Toledo",
+     "url": "https://www.eldebate.com/espana/20261223/pepa-millan-deja-portavoz-vox-congreso-convertirse-vicepresidenta-alvarez-toledo_494741.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El 1 de enero suben las pensiones un 3,5 % y la ayuda a la gasolina será de 15 céntimos por litro",
+   "entradilla": "Las pensiones contributivas subirán un 3,5 %, y las mínimas y no contributivas, entre un 8,8 % y un 14,2 %. El descuento del diésel seguirá en 20 céntimos por litro.",
+   "que_ha_pasado": [
+    "El Consejo de Ministros aprobó la subida de las pensiones el 15 de diciembre (Mundo Deportivo).",
+    "El aumento de las pensiones mínimas y no contributivas depende de la modalidad.",
+    "El descuento en carburantes se aplica sobre el impuesto de hidrocarburos: 20 céntimos por litro en diésel y 15 en gasolina (AS)."
+   ],
+   "por_que_importa": "Afecta a los pensionistas, que cobrarán más desde enero, y a quienes repostan gasolina o diésel.",
+   "categoria": "economia",
+   "etiquetas": [
+    "pensiones",
+    "carburantes",
+    "gasolina",
+    "diésel",
+    "consejo de ministros"
+   ],
+   "impacto": 8,
+   "impacto_motivo": "Llega a millones de pensionistas y conductores.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Subir más las pensiones mínimas y no contributivas reduce la pobreza entre los mayores. La ayuda a los carburantes alivia a las familias, aunque debería ir dirigida a quien más la necesita.",
+    "centro": "La subida protege el poder de compra de los pensionistas. Queda por explicar cómo se financia a largo plazo y cuánto durará la ayuda a los carburantes.",
+    "derecha": "Los pensionistas deben mantener su poder adquisitivo, pero el gasto necesita una financiación sostenible. En los carburantes, bajar impuestos es más eficaz que encadenar ayudas temporales."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Apoya mantener el poder adquisitivo de las pensiones y las rebajas fiscales, pero critica la gestión de las cuentas."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "El Gobierno en funciones aprobó la subida y las ayudas."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Defiende proteger las pensiones y bajar los impuestos a los carburantes, pero rechaza la política económica del Gobierno."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoya subir más las pensiones más bajas."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Apoya la subida, pero suele pedir pensiones mínimas más altas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: porcentajes de subida y fecha de aprobación",
+     "url": "https://www.mundodeportivo.com/actualidad/20261223/1004266248/gobierno-cambia-normas-partir-1-enero-revaloriza-pensiones-aumento-3-5-finanzas-dct.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: descuentos por litro desde el 1 de enero",
+     "url": "https://as.com/actualidad/economia/ya-es-oficial-giro-en-los-descuentos-en-gasolina-y-diesel-para-millones-de-espanoles-en-el-mes-de-diciembre-a-partir-del-1-de-enero-f202612-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "pensionistas España",
+   "aviso": "Cada medida procede de un solo medio. No hemos podido contrastarlas con el BOE.",
+   "id": "0cdc97c16e",
+   "fecha": "2026-12-23T21:08:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Ya es oficial: giro en los descuentos en gasolina para millones de españoles a partir del 1 de enero de 2027",
+     "url": "https://as.com/actualidad/economia/ya-es-oficial-giro-en-los-descuentos-en-gasolina-y-diesel-para-millones-de-espanoles-en-el-mes-de-diciembre-a-partir-del-1-de-enero-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Ya es oficial: el Gobierno revaloriza las pensiones con un 3,5% a partir del 1 de enero",
+     "url": "https://www.mundodeportivo.com/actualidad/20261223/1004266248/gobierno-cambia-normas-partir-1-enero-revaloriza-pensiones-aumento-3-5-finanzas-dct.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump, Spielberg, Schwarzenegger y Morgan Freeman recuerdan a Clint Eastwood",
+   "entradilla": "El actor y director murió a los 96 años. Este miércoles se sucedieron los mensajes de despedida desde el cine y la política.",
+   "que_ha_pasado": [
+    "Donald Trump lo llamó en redes sociales «el más guay de todos» y dijo que «amaba Estados Unidos» (Heraldo de Aragón).",
+    "También destacó que expresara abiertamente ideas conservadoras en Hollywood (El Debate).",
+    "AS recoge homenajes de Steven Spielberg, Arnold Schwarzenegger y Morgan Freeman, entre otros."
+   ],
+   "por_que_importa": "Eastwood fue una figura central del cine durante décadas, delante y detrás de la cámara.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "clint eastwood",
+    "cine",
+    "hollywood",
+    "donald trump",
+    "steven spielberg"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Tiene interés cultural, sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: mensaje de Trump",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/23/trump-recuerda-clint-eastwood-muerte-mas-guay-todos-2079768.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Debate: mención a las ideas conservadoras",
+     "url": "https://www.eldebate.com/internacional/20261223/trump-recuerda-clint-eatswood-pocos-hollywood-tuvo-valentia-expresar-abiertamente-ideas-conservadoras_494952.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: homenajes de compañeros de profesión",
+     "url": "https://as.com/meristation/cine/hollywood-llora-la-muerte-de-clint-eastwood-las-emotivas-despedidas-de-spielberg-schwarzenegger-y-morgan-freeman-f202612-d/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Clint Eastwood",
+   "aviso": null,
+   "id": "3f4952c9d2",
+   "fecha": "2026-12-23T21:08:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mis cinco recuerdos de Clint Eastwood invicto",
+     "url": "https://www.lavanguardia.com/cultura/20261223/11715601/muere-clint-eastwood-carlin.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Cinco personajes para recordar a Clint Eastwood más allá de Harry el Sucio",
+     "url": "https://www.eldiario.es/cultura/cine/cinco-personajes-recordar-clint-eastwood-harry-sucio_1_13755082.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump recuerda a Clint Eastwood tras su muerte: \"Era el más guay de todos\"",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/23/trump-recuerda-clint-eastwood-muerte-mas-guay-todos-2079768.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump recuerda a Clint Eatswood: «Fue uno de los pocos en Hollywood que tuvo la valentía de expresar abiertamente ideas conservadoras»",
+     "url": "https://www.eldebate.com/internacional/20261223/trump-recuerda-clint-eatswood-pocos-hollywood-tuvo-valentia-expresar-abiertamente-ideas-conservadoras_494952.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Reacciones a la muerte de Clint Eastwood, última hora en directo: Spielberg, Schwarzenegger, Morgan Freeman...",
+     "url": "https://as.com/meristation/cine/hollywood-llora-la-muerte-de-clint-eastwood-las-emotivas-despedidas-de-spielberg-schwarzenegger-y-morgan-freeman-f202612-d/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29.jpg/1280px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Lance Cpl. Melissa I. Ugalde",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Tini Stoessel y Rodrigo de Paul publican fotos de su boda, celebrada el 19 de diciembre",
+   "entradilla": "La cantante y el futbolista, ambos argentinos, se casaron en la provincia de Buenos Aires. Han compartido las imágenes en sus redes sociales.",
+   "que_ha_pasado": [
+    "La boda se celebró el pasado 19 de diciembre (AS).",
+    "El enlace tuvo lugar en la provincia de Buenos Aires.",
+    "La pareja difundió las fotos en sus redes sociales."
+   ],
+   "por_que_importa": "Es una noticia de sociedad, sin efectos prácticos para el lector.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "tini stoessel",
+    "rodrigo de paul",
+    "boda",
+    "argentina"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Es una curiosidad de la vida social de dos personas conocidas.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: fecha, lugar y fotos de la boda",
+     "url": "https://as.com/tikitakas/fotorrelato/las-fotos-que-han-compartido-tini-stoessel-y-rodrigo-de-paul-de-su-boda-f202612-f/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tini Stoessel",
+   "aviso": null,
+   "id": "c4bc3a0f22",
+   "fecha": "2026-12-23T21:08:53+00:00",
+   "fuentes": [
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los detalles del vestido con transparencias de Tini Stoessel en su boda con De Paul",
+     "url": "https://www.marca.com/tiramillas/sociedad/2026/12/23/detalles-vestido-transparencias-tini-stoessel-boda-paul-video.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Las fotos que han compartido Tini Stoessel y Rodrigo de Paul de su boda",
+     "url": "https://as.com/tikitakas/fotorrelato/las-fotos-que-han-compartido-tini-stoessel-y-rodrigo-de-paul-de-su-boda-f202612-f/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
