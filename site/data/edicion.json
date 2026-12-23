@@ -1,752 +1,6 @@
 {
- "actualizado": "2026-12-23T06:55:07+00:00",
+ "actualizado": "2026-12-23T06:56:54+00:00",
  "noticias": [
-  {
-   "titular": "El Gobierno en funciones aprueba hoy un indulto parcial al ex fiscal general Álvaro García Ortiz",
-   "entradilla": "El último Consejo de Ministros del Gobierno en funciones de Pedro Sánchez concederá este lunes un indulto parcial a Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de datos reservados del empresario Alberto González Amador, pareja de Isabel Díaz Ayuso.",
-   "que_ha_pasado": [
-    "El Supremo condenó a García Ortiz a dos años de inhabilitación para el cargo de fiscal general por revelación de datos reservados.",
-    "Según 20minutos, la propuesta incluida en el orden del día reduce a un mes la pena de inhabilitación que le queda por cumplir.",
-    "El indulto es parcial porque el Supremo, tribunal sentenciador, informó en contra; en ese caso la ley no permite el indulto total (infoLibre).",
-    "El PP lo califica de «vergonzoso» y Feijóo había pedido al Gobierno en funciones que no lo aprobara; el Gobierno debe motivarlo en razones de justicia, equidad o utilidad pública.",
-    "González Amador recurrirá el indulto ante el Supremo y Manos Limpias también lo impugnará; García Ortiz mantiene recursos pendientes ante el Constitucional."
-   ],
-   "por_que_importa": "Un Gobierno en funciones indulta a un alto cargo nombrado por él y condenado por el Supremo, con el informe contrario del tribunal. Fija un precedente sobre el uso del indulto y abre un nuevo litigio que heredará el próximo Gobierno.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "indulto",
-    "garcía ortiz",
-    "fiscalía general",
-    "tribunal supremo",
-    "consejo de ministros",
-    "gobierno en funciones"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Afecta a la relación entre el Gobierno y el Tribunal Supremo y al uso de la medida de gracia, aunque su efecto práctico sobre la pena es limitado.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Ven en la condena un castigo desproporcionado a un fiscal que, a su juicio, actuó para desmentir una información falsa difundida desde el entorno de Ayuso. El indulto, legal y parcial, repara en parte a una persona que ya perdió el cargo.",
-    "centro": "El indulto es una facultad legal del Gobierno, también en funciones, pero beneficiar a un cargo nombrado por el propio Ejecutivo y contra el criterio del tribunal tiene un coste institucional. Falta conocer la motivación concreta del real decreto y qué decidirá el Supremo sobre los recursos.",
-    "derecha": "Consideran que el Gobierno usa el indulto para proteger a su propio fiscal general y desautorizar al Supremo, y que un Ejecutivo en funciones no debería tomar decisiones de este calado. Reclaman que el nuevo Gobierno revise la medida."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Lo considera un uso partidista del indulto por un Gobierno en funciones y un desprecio al Supremo; ha pedido que no se apruebe."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defiende que el indulto es una facultad legal y que la condena a García Ortiz fue injusta o desproporcionada."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Lo ve como un acto de impunidad del Gobierno saliente a favor de un cargo afín y apoya que se recurra."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Ha defendido la actuación de García Ortiz frente a la desinformación y critica la condena del Supremo."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Probablemente apoye reparar a García Ortiz, al que consideró víctima de 'lawfare', pero critica al PSOE por usar el indulto solo para los suyos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Sentencia del Tribunal Supremo que condena a García Ortiz por revelación de datos reservados (noviembre-diciembre de 2025).",
-     "url": null
-    },
-    {
-     "tipo": "oficial",
-     "descripcion": "El real decreto de indulto deberá publicarse en el BOE tras su aprobación en el Consejo de Ministros.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "infoLibre: indulto parcial por el informe desfavorable del Supremo",
-     "url": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: la propuesta reduce a un mes la inhabilitación pendiente",
-     "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: González Amador recurrirá el indulto ante el Supremo",
-     "url": null
-    }
-   ],
-   "registro": [
-    {
-     "id": "juicio-fiscal-general",
-     "actualizacion": "El Gobierno en funciones aprueba el 21 de diciembre de 2026 un indulto parcial a García Ortiz, que será recurrido ante el Supremo."
-    }
-   ],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palacio de la Moncloa",
-   "aviso": "A primera hora de la mañana el indulto estaba anunciado pero aún no aprobado. El alcance exacto (reducción a un mes de la inhabilitación pendiente) procede del orden del día citado por 20minutos.",
-   "id": "29ee96391d",
-   "fecha": "2026-12-21T06:56:31+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general García Ortiz",
-     "url": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Gobierno indulta este lunes al ex fiscal general del Estado",
-     "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Consejo de Ministros indultará este lunes al ex fiscal general del Estado",
-     "url": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado",
-     "url": "https://www.eldiario.es/politica/gobierno-funciones-indultara-lunes-exfiscal-general_1_13749567.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
-     "url": "https://www.elconfidencial.com/espana/2026-12-20/pp-critica-indulto-garcia-ortiz-1tps_4488826/"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno indulta hoy a su fiscal general del Estado como último acto de la 'era Sánchez'",
-     "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez indultará hoy a García Ortiz en el Consejo de Ministros",
-     "url": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez desoye la exigencia de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general",
-     "url": "https://www.elcorreo.com/politica/sanchez-fuerza-limites-gobierno-funciones-indulta-exfiscal-20261201221845-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Pedro Sánchez desoye el ruego de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general Álvaro García Ortiz",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/21/gobierno-espanol-indultara-manana-ex-fiscal-general-estado-alvaro-garcia-ortiz-2078825.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado",
-     "url": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Gobierno indultará hoy al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
-     "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
-     "url": "https://www.larazon.es/espana/vergonzosa-decision-indultar-garcia-ortiz-condescendencia-sanchez-delito-enfermiza_202612206b285d0aa7447d0a78c6dac9.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez indulta a su fiscal general en defensa propia",
-     "url": "https://www.eldebate.com/espana/20261221/sanchez-indulta-fiscal-general-defensa-propia_493761.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general Álvaro García Ortiz",
-     "url": "https://www.diariodesevilla.es/espana/gobierno-indultara-lunes-ex-fiscal_0_2008785945.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez desoye la exigencia de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general",
-     "url": "https://www.lasprovincias.es/politica/sanchez-fuerza-limites-gobierno-funciones-indulta-exfiscal-20261201221845-ntrc.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno indultará a García Ortiz este lunes",
-     "url": "https://www.libertaddigital.com/espana/2026-12-20/el-gobierno-indultara-a-garcia-ortiz-este-lunes-7507937/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo, tras el indulto al fiscal condenado: Sánchez demuestra \"del primer al último día un desprecio profundo a la Justicia\"",
-     "url": "https://www.elespanol.com/espana/politica/20261221/feijoo-indulto-fiscal-condenado-sanchez-demuestra-primer-ultimo-dia-desprecio-profundo-justicia/1003744501952_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 3,
-    "centro": 6,
-    "derecha": 8
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere a los 92 años Frankie Valli, cantante de The Four Seasons y de 'Can't Take My Eyes Off You'",
-   "entradilla": "El cantante estadounidense Frankie Valli, voz principal de The Four Seasons, murió el domingo en Los Ángeles a los 92 años, según informó la revista People.",
-   "que_ha_pasado": [
-    "Valli lideró The Four Seasons y fue la voz de éxitos como 'Sherry', 'Can't Take My Eyes Off You' y 'Grease'.",
-    "elDiario.es y Heraldo indican que había sido ingresado hace una semana en un hospital de Los Ángeles; La Vanguardia sitúa el fallecimiento en su domicilio, rodeado de su familia.",
-    "Su entorno difundió un comunicado que lo recuerda como una voz que formó parte de la banda sonora de varias generaciones."
-   ],
-   "por_que_importa": "Desaparece una de las voces más reconocibles del pop estadounidense de los años sesenta y setenta.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "frankie valli",
-    "the four seasons",
-    "música",
-    "obituario"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Obituario de una figura cultural sin efectos prácticos para los lectores.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: fallecimiento confirmado por la revista People",
-     "url": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: ingreso hospitalario una semana antes",
-     "url": "https://www.eldiario.es/cultura/muere-frankie-valli-lider-the-four-seasons-cantante-can-t-take-my-eyes-off-of-you-grease-92-anos_1_13750015.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Frankie Valli",
-   "aviso": "Los medios difieren sobre si murió en el hospital o en su domicilio.",
-   "id": "ad58921f30",
-   "fecha": "2026-12-21T06:56:31+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Frankie Valli muere a los 92 años: se apaga la voz de 'Can't Take My Eyes Off You' o 'Grease'",
-     "url": "https://www.lavanguardia.com/cultura/20261221/11713659/frankie-valli-muere-92-anos-apaga-voz-can-t-take-my-eyes-off-you-grease.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere Frankie Valli, líder de The Four Seasons y cantante de 'Can't take my eyes off of you' o 'Grease', a los 92 años",
-     "url": "https://www.eldiario.es/cultura/muere-frankie-valli-lider-the-four-seasons-cantante-can-t-take-my-eyes-off-of-you-grease-92-anos_1_13750015.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 92 años Frankie Valli, líder de The Four Seasons y leyenda del pop estadounidense que dio voz a 'Sherry' y 'Grease'",
-     "url": "https://www.elmundo.es/cultura/musica/2026/12/21/6b28c1fbe4d4d8de738b4575.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 92 años Frankie Valli, la inconfundible voz de los Four Seasons",
-     "url": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere el legendario cantante Frankie Valli, conocido por Can’t Take My Eyes Off You",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/muere-legendario-cantante-frankie-valli-conocido-por-can-t-take-my-eyes-off-you-2078835.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Frankie Valli, líder de los Four Seasons y voz de clásicos como 'Can't Take My Eyes Off You' o 'Grease'",
-     "url": "https://www.20minutos.es/gente/muere-frankie-valli-carismatico-lider-los-four-seasons-voz-clasicos-como-can-t-take-my-eyes-off-you-grease_7075973_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 92 años el cantante Frankie Valli, líder del grupo The Four Seasons",
-     "url": "https://www.eldebate.com/cultura/20261221/muere-92-anos-cantante-frankie-valli-lider-grupo-the-four-seasons_493819.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere a los 92 años Frankie Valli, el falsete que hizo bailar al mundo",
-     "url": "https://elpais.com/cultura/2026-12-21/muere-a-los-92-anos-frankie-valli-figura-del-doo-wop-voz-de-the-four-seasons-y-del-tema-de-apertura-de-grease.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Adiós a Frankie Valli, la memorable voz de 'The Four Seasons' y 'Grease'",
-     "url": "https://www.elcorreo.com/culturas/musica/muere-anos-frankie-valli-lider-four-seasons-20261221083147-ntrc.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Muere a los 92 años Frankie Valli, la voz detrás de grandes éxitos como 'Grease' y 'Can't Take My Eyes Off You'",
-     "url": "https://www.mundodeportivo.com/elotromundo/musica/20261221/1004265506/muere-92-anos-frankie-valli-voz-detras-grandes-exitos-grease-can-t-take-my-eyes-off-you-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere a los 92 años Frankie Valli, la inconfundible voz de The Four Seasons",
-     "url": "https://www.diariodesevilla.es/ocio/muere-92-anos-frankie-valli-four-seasons_0_2008787532.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Adiós a Frankie Valli, la memorable voz de 'The Four Seasons' y 'Grease'",
-     "url": "https://www.lasprovincias.es/culturas/musica/muere-anos-frankie-valli-lider-four-seasons-20261221083147-ntrc.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere Frankie Valli, la legendaria voz de \"Can't Take My Eyes Off You\" y \"Grease\"",
-     "url": "https://www.libertaddigital.com/cultura/musica/2026-12-21/muere-frankie-valli-la-legendaria-voz-de-can-t-take-my-eyes-off-you-y-grease-7507954/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 5,
-    "derecha": 6
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Frankie_Valli_2012-10-27.jpg/1280px-Frankie_Valli_2012-10-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "SolarScott",
-    "licencia": "CC BY 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_2012-10-27.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Real Madrid gana 0-3 al Deportivo y cierra el año a ocho puntos del Barcelona",
-   "entradilla": "El Real Madrid venció 0-3 al Deportivo en Riazor el domingo, en la jornada 17 de LaLiga, con dos goles de Kylian Mbappé y uno de Jude Bellingham, y llega al parón de Navidad a ocho puntos del líder.",
-   "que_ha_pasado": [
-    "Mbappé marcó dos goles y Bellingham cerró el marcador; Courtois fue decisivo con varias paradas.",
-    "Varios medios coinciden en que el Deportivo compitió bien en la primera parte y que los dos primeros goles llegaron tras errores suyos.",
-    "Según AS, Mbappé suma 25 goles en 24 partidos esta temporada.",
-    "Tras el partido, el entrenador José Mourinho atribuyó las derrotas ante Atlético y Betis a una «mano negra» arbitral, aunque dijo no cuestionar la honestidad de nadie y habló de «errores importantísimos, decisivos»."
-   ],
-   "por_que_importa": "La Liga se detiene por Navidad con el Barcelona como líder sólido y el Real Madrid como único perseguidor cercano.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "deportivo",
-    "laliga",
-    "mbappé",
-    "mourinho"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos fuera del ámbito del fútbol.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: crónica de la jornada 17",
-     "url": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: declaraciones de Mourinho",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio de Riazor",
-   "aviso": null,
-   "id": "ff39e346b0",
-   "fecha": "2026-12-21T06:56:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Mbappé mantiene el pulso del Real Madrid",
-     "url": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Real Madrid golea al Dépor con un Mbappé demoledor y acaba el año a 8 puntos del Barça en Liga",
-     "url": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid tira de eficacia ante un buen Dépor (0-3)",
-     "url": "https://www.larazon.es/deportes/futbol/deportivo-real-madrid-directo-hoy-jornada-17-laliga-sports_202612206b2817ada7447d0a78c6bcfa.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid cumple en Riazor y encuentra en Mbappé su mejor regalo de Navidad",
-     "url": "https://www.eldebate.com/deportes/futbol/la-liga/20261220/real-madrid-cumple-riazor-encuentra-mbappe-mejor-regalo-navidad_493801.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "0-3: El Real Madrid acaba 2026 ganando en Riazor",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265437/real-madrid-acaba-2026-ganando-riazor.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Real Madrid cierra el año con goleada y mantiene las distancias con el líder (0-3)",
-     "url": "https://www.diariodesevilla.es/deportes/real-madrid-cierra-ano-goleada_0_2008786120.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Mbappé y Courtois mantienen con vida al Real Madrid en la caza del Barcelona",
-     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-20/mbappe-y-courtois-mantienen-con-vida-al-real-madrid-en-la-caza-del-barcelona-7507939/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Real Madrid despide el 2026 con victoria pero sin luces",
-     "url": "https://as.com/audio/podcast/tangana-fc/el-real-madrid-despide-el-2026-con-victoria-pero-sin-luces-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 5,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Lotería de Navidad reparte mañana 2.870 millones en premios, casi 100 millones más que el año pasado",
-   "entradilla": "El Sorteo Extraordinario de Navidad del martes 22 de diciembre pone en juego 205 series de 100.000 números, con décimos a 20 euros y una emisión total de 4.100 millones de euros.",
-   "que_ha_pasado": [
-    "Los premios suman 2.870 millones de euros, casi 100 millones más que en 2025, un récord.",
-    "La emisión es de 205 millones de décimos; la previsión citada por Xataka es vender unos 183 millones y facturar unos 3.660 millones, frente a 3.554 millones el año anterior.",
-    "El Correo prevé que las ventas crezcan alrededor de un 3 %.",
-    "Según ABC, cada año quedan sin cobrar unos 20 millones de euros en premios de este sorteo."
-   ],
-   "por_que_importa": "Es el sorteo con más participación del año en España y mueve miles de millones de euros entre premios y recaudación pública.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "lotería de navidad",
-    "loterías y apuestas del estado",
-    "sorteo",
-    "premios"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Participa una gran parte de la población, pero el efecto económico se concentra en los premiados.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Recuerdan que el juego, aunque sea público, recae proporcionalmente más sobre los hogares con menos renta, y valoran que los beneficios vuelvan a las arcas públicas en lugar de a operadores privados.",
-    "centro": "Es una tradición con récord de ventas y un ingreso relevante para el Estado; los datos de ventas reales permitirán ver si el récord previsto se cumple.",
-    "derecha": "La ven como una tradición popular y solidaria que funciona bien, y piden que la recaudación pública asociada se gestione con transparencia."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo: 2.870 millones en premios",
-     "url": "https://www.elcorreo.com/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Xataka: previsión de ventas y facturación",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: premios que quedan sin cobrar",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Teatro Real Madrid",
-   "aviso": "Las cifras de ventas son previsiones; el dato real se conocerá tras el sorteo.",
-   "id": "5bcb420ebc",
-   "fecha": "2026-12-21T06:56:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
-     "url": "https://www.elcorreo.com/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios con largas filas hasta el último momento",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/21/loteria-navidad-record-repartira-millones-premios-2078786.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Más de 32 millones de euros en premios: las calles más afortunadas de Dos Hermanas en la Lotería de Navidad",
-     "url": "https://www.diariodesevilla.es/loteria-de-navidad/32-millones-euros-premios-calles_0_2008756848.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
-     "url": "https://www.lasprovincias.es/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lotería de Navidad 2026, en directo: a qué hora empieza el sorteo del Gordo, hasta qué hora se pueden comprar hoy décimos y última hora",
-     "url": "https://www.lavanguardia.com/loterias/20261221/11713680/loteria-de-navidad-sorteo-extraordinario-2026-decimos-premios-hoy-en-directo.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lista oficial de premios del sorteo de la Lotería de Navidad",
-     "url": "https://www.abc.es/loteria-de-navidad/lista-oficial-premios-sorteo-loteria-navidad-2026-20261221050000-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lotería de Navidad 2026, en directo: a qué hora empieza el sorteo del Gordo, hasta cuándo se puede comprar y últimas noticias",
-     "url": "https://www.20minutos.es/nacional/loteria-navidad-directo-cambios-sorteo-horario-gordo-ultimas-noticias_7071816_6.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Cada español gasta 76,49 euros de media en el Sorteo de Navidad de 2026",
-     "url": "https://theobjective.com/sociedad/2026-12-21/espanol-gasta-euros-sorteo-navidad/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lotería de Navidad 2026, en directo: cuándo comienza el Sorteo del Gordo, hasta qué hora se pueden comprar décimos, premios y última hora",
-     "url": "https://www.larazon.es/loteria/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo-premios-horario-que-hora-pueden-comprar-decimos_202612216b28d5a3ca3ee244ee08c028.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Lotería de Navidad 2026, última hora del sorteo en directo: horarios, búsqueda de números y todas las noticias",
-     "url": "https://as.com/actualidad/sorteos/loteria-de-navidad-2026-ultima-hora-del-sorteo-en-directo-horarios-busqueda-de-numeros-y-todas-las-noticias-f202612-d/"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Cómo asistir gratis como público al sorteo de la Lotería de Navidad: entradas, horarios y colas",
-     "url": "https://www.libertaddigital.com/sociedad/2026-12-21/como-asistir-gratis-como-publico-al-sorteo-de-la-loteria-de-navidad-entradas-horarios-y-colas-7508067/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Horario y dónde ver el Sorteo Extraordinario de la Lotería de Navidad este 2026",
-     "url": "https://www.eldebate.com/loteria-de-navidad/20261221/horario-donde-ver-sorteo-extraordinario-loteria-navidad-este-2026-cns_490371.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Todo listo para el Gordo: la Lotería de Navidad reparte hoy 2.870 millones de euros",
-     "url": "https://elpais.com/loteria-de-navidad/2026-12-22/todo-listo-para-la-loteria-de-navidad-que-reparte-hoy-2870-millones.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 5,
-    "derecha": 7
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Prado restaura 'La danza del dios Pan', una talla en marfil del siglo XVII inspirada en Rubens",
-   "entradilla": "El Museo del Prado ha restaurado 'La danza del dios Pan', una pieza tallada en el siglo XVII por Lucas Faydherbe a partir de un único colmillo de elefante.",
-   "que_ha_pasado": [
-    "La obra es del escultor Lucas Faydherbe y data del siglo XVII.",
-    "Está tallada en un solo colmillo de elefante.",
-    "La prensa la presenta como 'Rubens esculpido en marfil' por su relación con la obra del pintor.",
-    "El Prado ha completado su restauración."
-   ],
-   "por_que_importa": "Recupera una pieza singular de la colección del museo nacional más visitado de España.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "museo del prado",
-    "restauración",
-    "rubens",
-    "lucas faydherbe",
-    "marfil"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Noticia cultural sin efectos prácticos para los lectores.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón (texto de agencia también publicado por El Correo y Las Provincias)",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/rubens-esculpido-marfil-2078774.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Museo del Prado",
-   "aviso": "Información de una sola fuente de origen, publicada por varios diarios.",
-   "id": "9fa7bf108b",
-   "fecha": "2026-12-21T06:56:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rubens esculpido en marfil",
-     "url": "https://www.elcorreo.com/culturas/rubens-esculpido-marfil-20261221000630-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rubens esculpido en marfil",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/rubens-esculpido-marfil-2078774.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rubens esculpido en marfil",
-     "url": "https://www.lasprovincias.es/culturas/rubens-esculpido-marfil-20261221000630-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "El Gobierno en funciones indulta parcialmente a García Ortiz y reduce a un mes su inhabilitación",
    "entradilla": "El Consejo de Ministros aprobó este lunes un indulto parcial al ex fiscal general del Estado Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de datos reservados. El Gobierno lo justifica por «razones de justicia y equidad».",
@@ -5842,12 +5096,36 @@
      "mirada": "centro",
      "titulo": "Qué es la pedrea de la Lotería de Navidad y cuánto se cobra",
      "url": "https://www.mundodeportivo.com/actualidad/20261222/1004265879/que-pedrea-loteria-navidad-cobra-dct.html"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "¿Dónde no ha tocado ningún gran premio del Sorteo Extraordinario de Navidad 2026?",
+     "url": "https://www.europapress.es/sociedad/noticia-donde-no-tocado-ningun-gran-premio-sorteo-extraordinario-navidad-20206-20261222183907.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El 65539, tercer premio de la Lotería de Navidad 2026: 50.000 euros al décimo",
+     "url": "https://www.diariodesevilla.es/loteria-de-navidad/tercer-premio-loteria-navidad-2026_0_2008782758.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El doble premio de Begoña y Sara en la Lotería de la Navidad, el Gordo y un quinto: \"Nos hemos enterado al vernos\"",
+     "url": "https://www.elespanol.com/castilla-y-leon/region/burgos/20261223/doble-premio-begona-sara-loteria-navidad-gordo-quinto-enterado-vernos-dl/1003744504523_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 6,
-    "derecha": 5
+    "centro": 8,
+    "derecha": 6
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6765,11 +6043,19 @@
      "mirada": "derecha",
      "titulo": "Mette-Marit, la gran ausente de la felicitación de Navidad de la Familia Real noruega",
      "url": "https://www.libertaddigital.com/chic/corazon/2026-12-22/mette-marit-la-gran-ausente-de-la-felicitacion-de-navidad-de-la-familia-real-noruega-7508585/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La ausencia de la reina Mette-Marit en la felitación navideña de la familia real noruega",
+     "url": "https://www.diariodesevilla.es/gente/ausencia-reina-mette-marit-felitacion_0_2008802192.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
+    "centro": 3,
     "derecha": 4
    },
    "imagen": {
@@ -7843,11 +7129,27 @@
      "mirada": "centro",
      "titulo": "Cómo consultar hoy si te ha tocado la pedrea en la Lotería de Navidad 2026",
      "url": "https://www.diariodesevilla.es/loteria-de-navidad/consultar-pedrea-loteria-navidad_0_2005503742.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Comprobar Lotería de Navidad 2026: busca si tu número tiene premio",
+     "url": "https://www.eldiario.es/loteria-de-navidad/comprobar-loteria-navidad-2026-busca-si-numero-premio_1_13740188.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La tradición tiene premio en Barcelona: una churrería reparte la suerte con el número de siempre",
+     "url": "https://as.com/actualidad/sorteos/la-tradicion-tiene-premio-en-barcelona-una-churreria-reparte-la-suerte-con-el-numero-de-siempre-f202612-n/"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 6,
+    "izquierda": 1,
+    "centro": 7,
     "derecha": 5
    },
    "imagen": null,
@@ -8173,11 +7475,19 @@
      "mirada": "derecha",
      "titulo": "Almeida aprueba sus últimos presupuestos del mandato con el IBI al mínimo y la oposición en contra",
      "url": "https://www.libertaddigital.com/madrid/2026-12-22/almeida-aprueba-sus-ultimos-presupuestos-del-mandato-con-el-ibi-al-minimo-y-la-oposicion-en-contra-7508554/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "PP y Vox aprueban su primer Presupuesto: 54.716 millones para gastar en 2027",
+     "url": "https://www.diariodesevilla.es/andalucia/pp-vox-aprueban-primer-presupuesto_0_2008802106.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
+    "centro": 2,
     "derecha": 2
    },
    "imagen": null,
@@ -9022,12 +8332,36 @@
      "mirada": "derecha",
      "titulo": "SpaceX busca recuperar por primera vez las dos partes del cohete Starship",
      "url": "https://www.eldebate.com/ciencia/20261222/spacex-busca-recuperar-primera-vez-dos-partes-cohete-starship-directo_494624.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "SpaceX recupera por primera vez las dos partes de su megacohete Starship",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/22/spacex-recupera-dos-partes-megacohete-starship-2079482.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Hito histórico en la carrera espacial: SpaceX logra la reutilización íntegra de Starship tras atrapar ambas etapas del cohete",
+     "url": "https://www.lasprovincias.es/ciencia/hito-historico-carrera-espacial-rlt_esp-20261222091223-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "SpaceX hace historia al recuperar por primera vez las dos partes de su megacohete Starship",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/tecnologia/2026-12-22/spacex-hace-historia-al-recuperar-por-primera-vez-las-dos-partes-de-su-megacohete-starship-7508887/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
-    "derecha": 5
+    "centro": 2,
+    "derecha": 7
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Starship_SN16.jpeg/1280px-Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9149,10 +8483,18 @@
      "mirada": "derecha",
      "titulo": "Alarma en Granada por un terremoto de magnitud 4,5 con epicentro en Alhama, después de semanas de enjambre sísmico",
      "url": "https://www.libertaddigital.com/andalucia/2026-12-22/alarma-en-granada-por-un-terremoto-de-magnitud-4-5-con-epicento-en-alhama-despues-de-semanas-de-enjambre-sismico-7508794/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un terremoto de magnitud 4,8 con epicentro en Arenas del Rey sacude Granada y se siente en parte de Andalucía",
+     "url": "https://www.eldiario.es/andalucia/granada/terremoto-magnitud-4-5-epicentro-alhama-granada-deja-sentir-provincias-andaluzas_1_13754539.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
+    "izquierda": 1,
     "centro": 4,
     "derecha": 4
    },
