@@ -1,777 +1,797 @@
 {
- "a96f3b878a": {
-  "titular": "Cayetana Álvarez de Toledo (PP), elegida presidenta del Congreso con 186 votos",
-  "entradilla": "La diputada del PP fue elegida este miércoles 23 de diciembre con el apoyo de PP, Vox y UPN, frente a los 157 votos de la socialista Francina Armengol. La votación abre la XVI legislatura.",
-  "que_ha_pasado": [
-   "Pepa Millán (Vox) será vicepresidenta primera; Francina Armengol (PSOE), segunda; Rafael Simancas (PSOE), tercero; y Jaime de Olano (PP), cuarto.",
-   "PP y Vox suman cinco de los nueve puestos de la Mesa. El PSOE tiene tres y ERC uno (elDiario.es).",
-   "Es el mayor respaldo a una presidencia de la Cámara en 15 años, según El Confidencial, y la quinta mujer en el cargo, según Diario de Sevilla.",
-   "Álvarez de Toledo anunció una reforma del Reglamento del Congreso para que el Gobierno rinda cuentas.",
-   "El PP quiere celebrar la investidura de Alberto Núñez Feijóo los días 11 y 12 de enero (El País)."
-  ],
-  "por_que_importa": "La Mesa ordena los debates y decide qué iniciativas se tramitan y a qué ritmo, así que su mayoría influye en todas las leyes de la legislatura.",
-  "categoria": "politica",
-  "etiquetas": [
-   "congreso de los diputados",
-   "cayetana álvarez de toledo",
-   "mesa del congreso",
-   "pp",
-   "vox",
-   "xvi legislatura"
-  ],
-  "impacto": 8,
-  "impacto_motivo": "Cambia la dirección de una institución clave del Estado y abre la legislatura.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "La mayoría de PP y Vox en la Mesa puede limitar la voz de la oposición y de las lenguas cooficiales en el pleno. La presidencia debe ser de todos los grupos, y dar a Vox la vicepresidencia primera marca un rumbo.",
-   "centro": "El reparto refleja la mayoría salida de las urnas y la oposición conserva cuatro puestos. La reforma del Reglamento puede mejorar el control al Gobierno si se pacta con amplitud; falta conocer el texto y cómo se aplicará.",
-   "derecha": "La nueva Mesa traslada a la Cámara el resultado de las elecciones. Una reforma que obligue al Gobierno a rendir cuentas refuerza al Parlamento, incluso cuando gobierna el partido de la presidenta."
+  "3aa0f1c38b": {
+    "titular": "Ataques rusos matan al menos a 14 personas en Ucrania horas antes de la tregua de Navidad",
+    "entradilla": "Los misiles cayeron este miércoles sobre Kiev y Zaporiyia. El primero de los tres altos el fuego de 48 horas pactados por Moscú y Kiev debía empezar a las 22:01, hora de Madrid.",
+    "que_ha_pasado": [
+      "El balance de muertos varía según el medio y la hora: 14 (ABC, que cita a Reuters), 15 (El País y El Mundo), 19 (La Vanguardia) y 20 (La Razón).",
+      "Decenas de misiles balísticos cayeron en Kiev durante la madrugada, según ABC.",
+      "Rusia dice haber derribado más de 850 drones ucranianos sobre casi 20 regiones, también en Moscú.",
+      "Kiev denuncia una ofensiva contra su infraestructura energética (20minutos).",
+      "La tregua se pactó con la mediación de Estados Unidos (ABC)."
+    ],
+    "por_que_importa": "La tregua afecta a la población civil de los dos países. Si se respeta, abre la puerta a los otros dos altos el fuego ya acordados.",
+    "categoria": "internacional",
+    "etiquetas": [
+      "ucrania",
+      "rusia",
+      "tregua de navidad",
+      "kiev",
+      "zaporiyia"
+    ],
+    "impacto": 7,
+    "impacto_motivo": "La guerra condiciona la seguridad y la energía de toda Europa, y hay víctimas civiles.",
+    "ambito": "internacional",
+    "visiones": {
+      "izquierda": "Los ataques en vísperas de una tregua muestran el coste de la guerra para los civiles. La prioridad debe ser que el alto el fuego se cumpla y lleve a una negociación con garantías para Ucrania.",
+      "centro": "Una pausa pactada es un avance, aunque dure 48 horas. Falta saber si las dos partes la cumplirán y quién comprobará las posibles violaciones.",
+      "derecha": "Atacar horas antes de la tregua hace dudar de la voluntad de Moscú. Ucrania necesita capacidad de defensa y disuasión para que cualquier acuerdo se sostenga."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Respalda a Ucrania y es previsible que apoye la tregua con garantías de seguridad."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "Ha apoyado a Ucrania desde el Gobierno y defiende una paz acordada con Kiev."
+      },
+      {
+        "partido": "vox",
+        "postura": "con matices",
+        "argumento": "Ha condenado la invasión, pero cuestiona parte de la política europea sobre la guerra."
+      },
+      {
+        "partido": "sumar",
+        "postura": "a favor",
+        "argumento": "Defiende el alto el fuego y la vía diplomática."
+      },
+      {
+        "partido": "podemos",
+        "postura": "a favor",
+        "argumento": "Pide una salida negociada y se opone al envío de armas."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El País: los tres altos el fuego de 48 horas y balance de 15 muertos",
+        "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo: hora de inicio de la tregua",
+        "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Vanguardia: balance de 19 muertos y drones derribados",
+        "url": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón: balance de 20 muertos",
+        "url": "https://www.larazon.es/internacional/rusia-lanza-oleada-misiles-kiev-horas-antes-tregua-navidad_202612236b2bf5e1187d0d4959be5352.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos: drones sobre casi 20 regiones rusas y denuncia de Kiev",
+        "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": {
+      "tipo": "hito",
+      "titulo": "Tres treguas de 48 horas entre Rusia y Ucrania",
+      "motivo": "Conviene comprobar si se cumplen las tres pausas acordadas y si llevan a una negociación más amplia."
+    },
+    "busqueda_imagen": "Kiev Ucrania ciudad",
+    "aviso": "El número de muertos difiere entre medios y puede cambiar."
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Propuso a la candidata y defiende la reforma del Reglamento como una medida de regeneración."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Votó a su propia candidata, Francina Armengol, y es previsible que vigile la imparcialidad de la Mesa."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Apoyó la elección dentro del acuerdo que le da la vicepresidencia primera."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Su portavoz parlamentaria, Ada Colau, cuestionó el perfil institucional de la nueva presidenta y la influencia de Vox."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Es previsible que rechace una Mesa con mayoría de PP y Vox."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "The Objective: resultado de la votación, 186 votos frente a 157",
-    "url": "https://theobjective.com/espana/politica/2026-12-23/congreso-cayetana-presidenta-congreso-diputados/"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: reparto de los nueve puestos de la Mesa",
-    "url": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: reforma del Reglamento y fechas previstas de la investidura",
-    "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: apoyos de PP, Vox y UPN",
-    "url": "https://www.diariodesevilla.es/espana/cayetana-alvarez-toledo-nueva-presidenta_0_2008805439.html"
-   }
-  ],
-  "registro": [
-   {
-    "id": "hito-elecciones-29n-2026",
-    "actualizacion": "El Congreso se constituye el 23 de diciembre y elige presidenta a Cayetana Álvarez de Toledo (PP) con 186 votos."
-   }
-  ],
-  "sugerencia_registro": {
-   "tipo": "promesa",
-   "titulo": "Reforma del Reglamento del Congreso para reforzar el control al Gobierno",
-   "motivo": "La nueva presidenta la anunció al ser elegida; conviene seguir si se presenta, con qué contenido y con qué apoyos."
+  "0c482f9bef": {
+    "titular": "Álvarez de Toledo anuncia una reforma del Reglamento del Congreso para reforzar el control al Gobierno",
+    "entradilla": "La nueva presidenta del Congreso, del PP, presentó la reforma este miércoles en su primer discurso. También defendió el español como lengua común.",
+    "que_ha_pasado": [
+      "Dijo que el Congreso «tiene que ser contrapeso» y habló de una «legislatura de la regeneración» (El Mundo).",
+      "Prometió una presidencia «de todos» e independencia en el cargo.",
+      "Según La Razón, la reforma busca retirar los pinganillos, el sistema de traducción de las lenguas cooficiales.",
+      "El País señala que Feijóo no había hablado de esta iniciativa a sus parlamentarios."
+    ],
+    "por_que_importa": "El Reglamento fija cómo se debate, cómo se controla al Gobierno y qué lenguas se usan en la Cámara. Afecta al trabajo de los 350 diputados y a la tramitación de las leyes.",
+    "categoria": "politica",
+    "etiquetas": [
+      "congreso de los diputados",
+      "cayetana álvarez de toledo",
+      "reglamento",
+      "lenguas cooficiales",
+      "regeneración"
+    ],
+    "impacto": 7,
+    "impacto_motivo": "Cambiaría las normas de funcionamiento de una institución clave del Estado.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Las lenguas cooficiales son parte de la pluralidad reconocida en la Constitución y retirarlas sería un retroceso. Las reglas de la Cámara deberían cambiarse con un acuerdo amplio, no solo con la mayoría de PP y Vox.",
+      "centro": "Reforzar el control al Gobierno es un objetivo que pueden compartir todos los grupos. Falta conocer el texto y ver si se aplica con el mismo rigor a un Gobierno del propio partido.",
+      "derecha": "El Parlamento debe controlar al Ejecutivo y para eso necesita reglas más exigentes. Usar la lengua que todos comparten facilita el debate y ahorra costes."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "La presidenta es de su partido y presenta la reforma como una medida de regeneración."
+      },
+      {
+        "partido": "psoe",
+        "postura": "con matices",
+        "argumento": "Puede apoyar más control parlamentario, pero impulsó el uso de las lenguas cooficiales en el Congreso."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Rechaza el uso de los pinganillos y apoyó la elección de la presidenta."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Defiende el uso de las lenguas cooficiales en la Cámara."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Defiende la plurinacionalidad y el uso de todas las lenguas en el Congreso."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo: anuncio de la reforma y declaraciones",
+        "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El País: reacción interna y lenguas cooficiales",
+        "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón: retirada de los pinganillos",
+        "url": "https://www.larazon.es/espana/alvarez-toledo-estrena-mandato-congreso-debe-ser-centro-prueba-simbolo-regeneracion-democratica-espana_202612236b2bdc2fa7447d0a78c8d9a4.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos: defensa del español como lengua común",
+        "url": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Congreso de los Diputados fachada",
+    "aviso": "Aún no se conoce el texto de la reforma."
   },
-  "busqueda_imagen": "Congreso de los Diputados hemiciclo",
-  "aviso": null
- },
- "79914ea275": {
-  "titular": "Un jugador del Bàsquet Manresa denuncia acoso sexual en un baño del aeropuerto de El Prat",
-  "entradilla": "Los hechos ocurrieron el lunes 21 de diciembre en la Terminal 1, antes de que el equipo volara a Roma. La policía detuvo al presunto autor, según varios medios.",
-  "que_ha_pasado": [
-   "El jugador, cuya identidad no se ha difundido, presentó la denuncia en el propio aeropuerto.",
-   "Ocurrió en un aseo de la zona de embarque, pasados los controles de seguridad (elDiario.es).",
-   "El vuelo del equipo salió con retraso y el jugador viajó más tarde en otro avión para poder denunciar (El Mundo).",
-   "El entrenador, Diego Ocampo, lo hizo público y elogió la valentía del jugador.",
-   "El caso está en manos de la justicia."
-  ],
-  "por_que_importa": "Es una denuncia de acoso sexual presentada por un deportista profesional, una situación que se hace pública pocas veces entre hombres.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "acoso sexual",
-   "bàsquet manresa",
-   "aeropuerto de el prat",
-   "baloncesto",
-   "diego ocampo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta directamente a una persona, aunque da visibilidad a este tipo de denuncias.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: confirmación de fuentes del club a EFE",
-    "url": "https://www.mundodeportivo.com/baloncesto/eurocup/20261223/1004266287/jugador-manresa-denuncia-haber-sufrido-acoso-sexual-aeropuerto-barcelona.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: retraso del vuelo y denuncia del jugador",
-    "url": "https://www.elmundo.es/deportes/baloncesto/liga-endesa/2026/12/23/6b2b9d24e4d4d86c5c8b459f.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: lugar de los hechos y situación judicial",
-    "url": "https://www.eldiario.es/catalunya/jugador-basquet-manresa-denuncia-caso-acoso-sexual-aeropuerto-prat_1_13755712.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Aeropuerto Barcelona Terminal 1",
-  "aviso": "Es una denuncia y el presunto autor tiene derecho a la presunción de inocencia. El País dice que la policía lo «retuvo»; otros medios hablan de detención."
- },
- "4306ac3b6c": {
-  "titular": "Mueren tres personas al estrellarse un helicóptero de control de aludes en el Pirineo de Lleida",
-  "entradilla": "El accidente ocurrió este miércoles 23 de diciembre hacia las 9:30 en la zona del Port de la Bonaigua. Las tres personas que iban a bordo han fallecido.",
-  "que_ha_pasado": [
-   "El aparato cayó en el paraje de La Peülla, en el municipio de Alt Àneu (Heraldo de Aragón).",
-   "Las víctimas recogían información sobre el estado de la montaña tras las fuertes nevadas de los últimos días.",
-   "Según ABC, eran el piloto y dos técnicas de control de aludes, y el helicóptero estaba contratado por el Consejo General de Arán.",
-   "Los Bomberos de la Generalitat enviaron 11 dotaciones y dos medios aéreos (elDiario.es).",
-   "Se investigan las causas."
-  ],
-  "por_que_importa": "Las víctimas trabajaban en la prevención de aludes, un servicio del que depende la seguridad de vecinos, esquiadores y carreteras de la zona.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "accidente de helicóptero",
-   "port de la bonaigua",
-   "aludes",
-   "pirineo",
-   "lleida"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Tres fallecidos en un servicio de seguridad de montaña, con efecto en un territorio concreto.",
-  "ambito": "autonomico",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: hora del accidente e investigación de las causas",
-    "url": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: ocupantes y contratación del helicóptero",
-    "url": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: información de los Bomberos de la Generalitat",
-    "url": "https://www.eldiario.es/catalunya/estrella-helicoptero-control-aludes-tres-personas-port-bonaigua-lleida_1_13755471.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Port de la Bonaigua",
-  "aviso": "La información es provisional: los medios no coinciden al describir a los ocupantes (piloto y dos técnicos, o tres técnicos)."
- },
- "e21b8defc9": {
-  "titular": "La Fiscalía Europea pide al Supremo un juez para investigar al diputado de Vox Alfonso Carreto",
-  "entradilla": "La Fiscalía Europea investiga presuntas irregularidades en la contratación de asistentes de Vox en el Parlamento Europeo. Acude al Supremo porque Carreto, diputado por Cádiz, es aforado.",
-  "que_ha_pasado": [
-   "Ha enviado un oficio a la Sala de lo Penal para que designe un magistrado que supervise la investigación, como juez de garantías.",
-   "Es la primera vez que la Fiscalía Europea se dirige al Tribunal Supremo.",
-   "El juez deberá decidir sobre el volcado de la información del diputado (elDiario.es).",
-   "Si se decide dirigir la causa contra él, el Supremo tendría que pedir permiso al Congreso mediante un suplicatorio (20minutos)."
-  ],
-  "por_que_importa": "Está en juego el uso de fondos europeos y se estrena una vía por la que la Fiscalía Europea puede investigar a cargos aforados en España.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "fiscalía europea",
-   "tribunal supremo",
-   "vox",
-   "alfonso carreto",
-   "parlamento europeo",
-   "fondos europeos"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a un partido con representación nacional y sienta un precedente en el Supremo.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "El dinero europeo para asistentes debe pagar trabajo en el Parlamento Europeo, y quien lo desvíe debe responder. Que investigue un órgano comunitario aleja la sospecha de que el caso tenga motivación nacional.",
-   "centro": "Pedir un juez es un trámite obligado por el aforamiento y no supone una acusación ni una condena. Conviene dejar que la investigación avance y aplicar el mismo criterio que a cualquier otro partido.",
-   "derecha": "La presunción de inocencia vale para todos, y el paso dado es procesal. La investigación debe ser rigurosa y rápida, sin que se use para desgastar a un partido antes de que haya pruebas."
+  "e9dc7508f6": {
+    "titular": "El Rey recibirá a los partidos el 28 y 29 de diciembre para proponer candidato a la investidura",
+    "entradilla": "Felipe VI abrirá el lunes su undécima ronda de consultas. Alberto Núñez Feijóo (PP) es el candidato previsible.",
+    "que_ha_pasado": [
+      "El Rey recibirá a seis partidos el lunes y a Vox, PSOE y PP el martes (El Debate).",
+      "Feijóo será el último, como representante de la fuerza más votada (elDiario.es).",
+      "PP, Vox y UPN suman 186 escaños, por encima de la mayoría absoluta de 176.",
+      "PP y Vox todavía no han cerrado un acuerdo.",
+      "Con esta ronda, Felipe VI iguala en 12 años las que celebró Juan Carlos I en 38 (El Mundo)."
+    ],
+    "por_que_importa": "Es el paso previo obligatorio para que el Congreso vote a un presidente. De él depende el fin de la etapa del Gobierno en funciones.",
+    "categoria": "politica",
+    "etiquetas": [
+      "felipe vi",
+      "investidura",
+      "alberto núñez feijóo",
+      "consultas",
+      "congreso de los diputados"
+    ],
+    "impacto": 8,
+    "impacto_motivo": "Pone en marcha la formación del nuevo Gobierno de España.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "La ronda es un trámite constitucional, pero los ciudadanos deberían conocer antes de la votación qué han pactado PP y Vox. Preocupa el efecto de ese acuerdo en derechos y servicios públicos.",
+      "centro": "El calendario avanza con normalidad institucional y hay una mayoría suficiente. Falta saber el programa y si será un Gobierno en solitario o de coalición.",
+      "derecha": "Las urnas dieron una mayoría clara y conviene formar Gobierno cuanto antes. Convocar las consultas pocos días después de constituirse las Cortes acorta la interinidad."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Su líder es el candidato previsible y quiere una investidura rápida."
+      },
+      {
+        "partido": "psoe",
+        "postura": "con matices",
+        "argumento": "Acudirá a la ronda, pero es previsible que rechace la investidura de Feijóo."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Ha garantizado su apoyo a la investidura, aunque negocia el programa."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Se opone a un Gobierno del PP con apoyo de Vox."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Se opone a un Gobierno del PP con apoyo de Vox."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El Debate: orden de las audiencias",
+        "url": "https://www.eldebate.com/espana/casa-real/20261223/rey-recibira-seis-partidos-lunes-vox-psoe-pp-martes_495013.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "elDiario.es: fechas y situación de la negociación",
+        "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Español: suma de 186 escaños",
+        "url": "https://www.elespanol.com/espana/politica/20261223/felipe-vi-celebrara-lunes-martes-diciembre-ronda-consultas-partidos-cara-investidura/1003744506034_0.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo: undécima ronda del reinado",
+        "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html"
+      }
+    ],
+    "registro": [
+      {
+        "id": "hito-elecciones-29n-2026",
+        "actualizacion": "El Rey convoca para el 28 y 29 de diciembre la ronda de consultas previa a la investidura."
+      }
+    ],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Palacio de la Zarzuela",
+    "aviso": null
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Es previsible que pida respetar el trabajo de la justicia y evite pronunciarse sobre su socio en la Mesa del Congreso."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Es previsible que respalde la investigación y pida explicaciones a Vox."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Es previsible que niegue irregularidades y defienda la contratación de sus asistentes."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Es previsible que pida llegar hasta el final por tratarse de dinero público."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Es previsible que reclame responsabilidades políticas además de las judiciales."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Oficio de la Fiscalía Europea a la Sala de lo Penal del Tribunal Supremo, conocido a través de la prensa; el texto no se ha consultado",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "infoLibre: fuentes jurídicas citadas por EFE sobre el oficio",
-    "url": "https://www.infolibre.es/justicia/fiscalia-europea-eleva-tribunal-supremo-investigacion-diputado-vox_1_2243188.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: primera petición de este tipo al Supremo",
-    "url": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: trámite del suplicatorio",
-    "url": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Investigación de la Fiscalía Europea sobre los asistentes de Vox en el Parlamento Europeo",
-   "motivo": "Primera causa que la Fiscalía Europea lleva al Supremo; conviene seguir si se designa juez y si se pide el suplicatorio."
+  "4373d22840": {
+    "titular": "Pedro Rollán (PP), reelegido presidente del Senado con 156 votos",
+    "entradilla": "El Senado se constituyó este miércoles y Rollán logró la mayoría absoluta en la primera votación, con el apoyo de PP y Vox.",
+    "que_ha_pasado": [
+      "El PP tiene mayoría absoluta propia en la Cámara, con 151 senadores (elDiario.es).",
+      "Enrique García-Máiquez (Vox) y María Jesús Montero (PSOE) ocuparán las vicepresidencias.",
+      "En la Mesa, el PP suma tres puestos con el presidente, el PSOE dos, y Vox y Frente Amplio uno cada uno.",
+      "Rollán prometió ejercer con «imparcialidad y máximo respeto» y pidió diálogo y pactos."
+    ],
+    "por_que_importa": "El Senado revisa las leyes que aprueba el Congreso y puede vetarlas o enmendarlas. Ahora tendrá la misma mayoría que la Cámara baja.",
+    "categoria": "politica",
+    "etiquetas": [
+      "senado",
+      "pedro rollán",
+      "pp",
+      "vox",
+      "xvi legislatura"
+    ],
+    "impacto": 6,
+    "impacto_motivo": "Renueva la dirección de la segunda Cámara de las Cortes, sin cambio de presidente.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Con las dos Cámaras en manos de la misma mayoría, el Senado puede perder su papel de contrapeso. La oposición tendrá que vigilar que la Mesa no bloquee sus iniciativas.",
+      "centro": "La reelección refleja el resultado electoral y la Mesa incluye a cuatro partidos. La imparcialidad prometida se medirá en cómo se tramiten las iniciativas de la oposición.",
+      "derecha": "Rollán ya conoce el cargo y cuenta con un respaldo amplio. Una mayoría coincidente en las dos Cámaras puede dar estabilidad y agilizar las leyes."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Es su candidato y tiene mayoría absoluta en la Cámara."
+      },
+      {
+        "partido": "psoe",
+        "postura": "con matices",
+        "argumento": "Tiene una vicepresidencia, pero es previsible que critique el uso que el PP haga de su mayoría."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Votó a favor y obtiene una vicepresidencia."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Tiene un puesto en la Mesa, pero se opone a la mayoría de PP y Vox."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Es previsible que rechace una Mesa con mayoría de PP y Vox."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press: 156 votos y apoyo de PP y Vox",
+        "url": "https://www.europapress.es/nacional/noticia-pedro-rollan-reelegido-presidente-senado-mayoria-absoluta-pp-apoyo-vox-20261223130444.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "elDiario.es: reparto de la Mesa y escaños del PP",
+        "url": "https://www.eldiario.es/politica/derechas-reeligen-pedro-rollan-presidente-senado_1_13755874.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "20minutos: vicepresidencias y discurso",
+        "url": "https://www.20minutos.es/nacional/senado-abre-legislatura-con-reeleccion-rollan-que-reivindica-un-mandato-con-imparcialidad-maximo-respeto_7077301_0.html"
+      }
+    ],
+    "registro": [
+      {
+        "id": "hito-elecciones-29n-2026",
+        "actualizacion": "El Senado se constituye y reelige presidente a Pedro Rollán (PP) con 156 votos."
+      }
+    ],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Palacio del Senado Madrid",
+    "aviso": null
   },
-  "busqueda_imagen": "Tribunal Supremo Madrid",
-  "aviso": "Es una investigación en curso. No hay condena ni acusación formal contra el diputado en la información disponible."
- },
- "cd778d81f5": {
-  "titular": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
-  "entradilla": "El expresidente de la Comunidad de Madrid y otros cuatro acusados, entre ellos su hermano y su cuñado, quedan absueltos. Es la sentencia del primer juicio del caso Lezo.",
-  "que_ha_pasado": [
-   "Se juzgaban las adjudicaciones, en 2006, de las obras de un campo de golf y de la gestión de instalaciones deportivas en terrenos del Canal de Isabel II.",
-   "La Fiscalía Anticorrupción pedía cinco años de cárcel para cada acusado (20minutos).",
-   "El tribunal no ve probado que González supiera que se beneficiaba a su hermano y a su cuñado, aunque constata irregularidades (El País).",
-   "Tampoco considera acreditado un trato de favor en los contratos (La Razón).",
-   "La sentencia reprocha a Anticorrupción no haber dirigido la investigación a demostrar el cobro de comisiones (elDiario.es)."
-  ],
-  "por_que_importa": "Cierra en primera instancia una causa sobre contratos de una empresa pública de agua, 20 años después de los hechos.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "ignacio gonzález",
-   "caso lezo",
-   "audiencia nacional",
-   "canal de isabel ii",
-   "corrupción"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Resuelve una causa relevante sobre la gestión de una empresa pública autonómica.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "La sentencia absuelve, pero también constata irregularidades en la gestión de una empresa pública. Eso obliga a mejorar los controles y a dotar mejor a quienes investigan la corrupción.",
-   "centro": "La absolución debe tener el mismo eco que tuvo la acusación. A la vez, que un tribunal vea irregularidades sin delito probado muestra fallos en los controles y en la investigación. Falta saber si habrá recurso.",
-   "derecha": "Los acusados han pasado años bajo sospecha y la justicia los declara no culpables. El caso recuerda el valor de la presunción de inocencia y el coste personal de las causas largas."
+  "ec0b181773": {
+    "titular": "La Mesa del Congreso cesa al letrado mayor, Fernando Galindo, y nombra a Sara Sieira",
+    "entradilla": "Fue una de las primeras decisiones de la nueva Mesa, con mayoría de PP y Vox, este miércoles. Sieira ocupaba el mismo cargo en el Senado.",
+    "que_ha_pasado": [
+      "El letrado mayor es también secretario general del Congreso.",
+      "Galindo fue nombrado durante la presidencia de la socialista Francina Armengol y avaló la tramitación de la ley de amnistía (ABC, El Español).",
+      "La Mesa suprimió además la figura del coordinador del Grupo Mixto.",
+      "El plazo para registrar los grupos parlamentarios acaba el 4 de enero (Heraldo de Aragón).",
+      "El uso de las lenguas cooficiales no se trató en esta reunión (La Vanguardia)."
+    ],
+    "por_que_importa": "El letrado mayor dirige los servicios de la Cámara y asesora sobre si una iniciativa puede tramitarse. Sus informes influyen en las leyes que llegan a debatirse.",
+    "categoria": "politica",
+    "etiquetas": [
+      "mesa del congreso",
+      "fernando galindo",
+      "sara sieira",
+      "letrado mayor",
+      "congreso de los diputados"
+    ],
+    "impacto": 6,
+    "impacto_motivo": "Cambia el principal cargo jurídico y administrativo del Congreso.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Cesar al letrado mayor el primer día puede leerse como un castigo por sus informes sobre la amnistía. Los servicios jurídicos deben ser independientes de la mayoría de cada momento.",
+      "centro": "La Mesa tiene la facultad de elegir a este cargo, y es habitual que busque a alguien de su confianza. Lo importante es que los informes de la nueva letrada mayor sean técnicos y públicos.",
+      "derecha": "Es un puesto de confianza de la Mesa y es lógico cambiarlo con una nueva mayoría. Sieira llega con experiencia en el mismo cargo en el Senado."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Forma parte de la mayoría de la Mesa que ha acordado el relevo."
+      },
+      {
+        "partido": "psoe",
+        "postura": "en contra",
+        "argumento": "Galindo fue nombrado con su mayoría y es previsible que critique el cese."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Forma parte de la mayoría de la Mesa y se opuso a la amnistía."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Es previsible que vea el relevo como un paso para controlar los servicios jurídicos."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Es previsible que critique el control de PP y Vox sobre la Cámara."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón: cese, nombramiento y plazo de los grupos",
+        "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/mesa-congreso-cesa-fernando-galindo-letrado-mayor-sara-sieira-2079709.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "ABC: cargo anterior de Sieira y nombramiento de Galindo",
+        "url": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El País: supresión del coordinador del Grupo Mixto",
+        "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Vanguardia: asuntos tratados en la reunión",
+        "url": "https://www.lavanguardia.com/politica/20261223/11715922/primera-reunion-mesa-congreso-aborda-recorte-subvenciones-politicas-cesa-letrado-mayor.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Congreso de los Diputados Madrid",
+    "aviso": null
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Es previsible que destaque la absolución y el daño causado por los años de proceso."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Es previsible que respete el fallo y subraye las irregularidades que constata el tribunal."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "No hay base en la información disponible para estimar su posición."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Es previsible que acate la sentencia y pida más controles en las empresas públicas."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Es previsible que critique el resultado y la gestión del Canal de Isabel II en aquellos años."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Sentencia de la Audiencia Nacional sobre la pieza separada 2 del caso Lezo, de 140 páginas según infoLibre; el texto no se ha consultado",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: motivos de la absolución e irregularidades",
-    "url": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: reproche del tribunal a la Fiscalía Anticorrupción",
-    "url": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: relación de los acusados absueltos",
-    "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Caso Lezo: piezas judiciales sobre el Canal de Isabel II",
-   "motivo": "Primera sentencia de la causa, absolutoria; conviene seguir posibles recursos y el resto de piezas."
+  "a7bf5097f9": {
+    "titular": "PP y Vox proponen reducir a la mitad la asignación fija de los grupos del Congreso",
+    "entradilla": "La propuesta, planteada este miércoles en la Mesa, aumentaría a cambio el dinero por cada diputado. La oposición dice que perjudica a los grupos pequeños.",
+    "que_ha_pasado": [
+      "La cantidad fija pasaría de unos 30.000 a 15.000 euros al mes por grupo (El Mundo).",
+      "Subiría la parte que se cobra por diputado, lo que favorece a los grupos con más escaños.",
+      "El PSOE sostiene que la medida busca «asfixiar» a las minorías.",
+      "Frente Amplio y Compromís dicen que debilita a la oposición (Diario de Sevilla)."
+    ],
+    "por_que_importa": "Ese dinero público paga el trabajo de los grupos parlamentarios. El cambio altera el reparto entre partidos grandes y pequeños.",
+    "categoria": "politica",
+    "etiquetas": [
+      "congreso de los diputados",
+      "grupos parlamentarios",
+      "subvenciones",
+      "pp",
+      "vox"
+    ],
+    "impacto": 5,
+    "impacto_motivo": "Afecta a la financiación de los grupos y a los recursos de la oposición, con poco efecto directo en los ciudadanos.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "La cantidad fija garantiza que los grupos pequeños puedan hacer su trabajo. Reducirla mientras sube la parte por escaño da más peso a los partidos grandes y resta pluralidad.",
+      "centro": "Revisar el gasto de los partidos es razonable, y también proteger a las minorías. Falta saber cuánto subirá la parte por diputado y si el coste total baja de verdad.",
+      "derecha": "Los partidos deben dar ejemplo y depender menos del dinero público. Repartir según los diputados refleja mejor lo que votaron los ciudadanos."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "a favor",
+        "argumento": "Es uno de los autores de la propuesta."
+      },
+      {
+        "partido": "psoe",
+        "postura": "en contra",
+        "argumento": "Denuncia que busca asfixiar a las minorías."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Es uno de los autores y defiende recortar las subvenciones a los partidos."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Frente Amplio critica que debilita a la oposición."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Es previsible que la rechace por su efecto en los grupos pequeños."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo: cantidades y críticas de la oposición",
+        "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón: aumento de la parte por diputado y postura del PSOE",
+        "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/pp-vox-recortar-mitad-asignacion-grupos-parlamentarios-congreso-2079748.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Diario de Sevilla: cifras de Vox y críticas de Frente Amplio y Compromís",
+        "url": "https://www.diariodesevilla.es/espana/vox-pp-pactan-recortar-30_0_2008809219.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Libertad Digital: rebaja a 15.000 euros",
+        "url": "https://www.libertaddigital.com/espana/2026-12-23/cuales-son-los-partidos-mas-perjudicados-por-los-recortes-economicos-en-el-parlamento-que-plantean-pp-y-vox-7509370/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": {
+      "tipo": "medida",
+      "titulo": "Recorte de la asignación fija a los grupos del Congreso",
+      "motivo": "Es una propuesta; conviene seguir si se aprueba y si reduce el gasto total."
+    },
+    "busqueda_imagen": "hemiciclo Congreso Diputados",
+    "aviso": "Las cifras no coinciden: Vox habla de una reducción de entre 15.000 y 30.000 euros al mes, según Diario de Sevilla."
   },
-  "busqueda_imagen": "Audiencia Nacional Madrid",
-  "aviso": null
- },
- "d4399297e0": {
-  "titular": "RTVE confirma que España no irá a Eurovisión 2027 por la participación de Israel",
-  "entradilla": "El Consejo de Administración aprobó este miércoles 23 de diciembre mantener la retirada por diez votos a favor y cinco en contra. España sumará dos años seguidos sin participar.",
-  "que_ha_pasado": [
-   "La decisión mantiene la postura que RTVE ya adoptó en la edición anterior.",
-   "El motivo es la presencia de la televisión de Israel en el concurso.",
-   "Diez consejeros apoyaron no participar y cinco votaron por acudir.",
-   "La Unión Europea de Radiodifusión (UER) lamentó la decisión, dijo respetarla y seguirá en contacto con RTVE (La Razón)."
-  ],
-  "por_que_importa": "Afecta a los espectadores y artistas que siguen el festival, y es una decisión de una empresa pública con lectura internacional.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "rtve",
-   "eurovisión 2027",
-   "israel",
-   "uer",
-   "televisión pública"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Decisión de una empresa pública con eco cultural y diplomático, sin efectos materiales amplios.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "No acudir es una forma pacífica de protestar por la actuación de Israel y evita dar normalidad a su presencia. Una televisión pública puede guiarse por la defensa de los derechos humanos.",
-   "centro": "Hay argumentos para usar la cultura como señal y también para mantenerla al margen de los conflictos. Que cinco de los 15 consejeros votaran en contra muestra que no hay consenso.",
-   "derecha": "Un concurso musical no debería servir para hacer política exterior. La retirada priva a artistas y público del festival y compromete a una televisión que pagan todos con una posición que muchos no comparten."
+  "5512b4e2a6": {
+    "titular": "Abascal dice que formará parte del Gobierno si Vox entra en él",
+    "entradilla": "El líder de Vox lo afirmó este miércoles, sin aclarar si su partido se integrará en un Ejecutivo de Alberto Núñez Feijóo.",
+    "que_ha_pasado": [
+      "«Donde esté Vox, estaré yo», respondió al ser preguntado por su papel.",
+      "Sobre las negociaciones con el PP dijo que no había novedades respecto al día anterior (Diario de Sevilla).",
+      "Vox prevé anunciar su decisión en la primera quincena de enero, junto al pacto programático y la fecha de la investidura (El Confidencial)."
+    ],
+    "por_que_importa": "Aclara que una posible coalición incluiría al líder de Vox en el Consejo de Ministros. Sigue sin saberse si la habrá.",
+    "categoria": "politica",
+    "etiquetas": [
+      "santiago abascal",
+      "vox",
+      "gobierno de coalición",
+      "alberto núñez feijóo",
+      "investidura"
+    ],
+    "impacto": 6,
+    "impacto_motivo": "Condiciona la composición del próximo Gobierno, aunque aún no hay decisión.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "La entrada de Abascal en el Gobierno daría a Vox influencia directa sobre políticas de igualdad, inmigración y autonomías. Los votantes deberían conocer el pacto antes de la investidura.",
+      "centro": "Que el líder de un partido asuma responsabilidades si gobierna facilita pedirle cuentas. Lo esencial sigue pendiente: el programa y el reparto de tareas.",
+      "derecha": "Si Vox comparte el poder, es coherente que su líder dé la cara. Una coalición con los dos partidos implicados puede ser más estable que un apoyo externo."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "con matices",
+        "argumento": "Presiona para un Gobierno de coalición, pero aún debe acordar programa y puestos."
+      },
+      {
+        "partido": "psoe",
+        "postura": "en contra",
+        "argumento": "Rechaza la entrada de Vox en el Gobierno."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Su líder vincula su presencia a que el partido decida entrar."
+      },
+      {
+        "partido": "sumar",
+        "postura": "en contra",
+        "argumento": "Rechaza la entrada de Vox en el Gobierno."
+      },
+      {
+        "partido": "podemos",
+        "postura": "en contra",
+        "argumento": "Rechaza la entrada de Vox en el Gobierno."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Europa Press: declaraciones de Abascal",
+        "url": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Confidencial: plazo previsto para la decisión",
+        "url": "https://www.elconfidencial.com/espana/2026-12-23/abascal-vox-gobierno-feijoo-1tna-1tps_4493331/"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "Diario de Sevilla: estado de las negociaciones",
+        "url": "https://www.diariodesevilla.es/espana/abascal-adelanta-estara-ejecutivo-si_0_2008805591.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Palacio de la Moncloa",
+    "aviso": null
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Es previsible que vea una decisión política ajena a la función de la televisión pública."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Es previsible que la respalde, en línea con las críticas del Gobierno en funciones a Israel."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Ha defendido a Israel y es previsible que critique el uso de RTVE en este asunto."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Ha pedido medidas de presión sobre Israel, también en el ámbito cultural."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Ha reclamado romper relaciones con Israel y es previsible que apoye la retirada."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: votación del Consejo de Administración",
-    "url": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: segundo año consecutivo de ausencia",
-    "url": "https://www.lavanguardia.com/television/20261223/11715613/rtve-mantiene-retirada-espana-eurovision-2027-presencia-israel.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: respuesta de la UER",
-    "url": "https://www.larazon.es/television/uer-responde-nueva-negativa-espana-eurovision-2027-echaremos-menos_202612236b2bc001187d0d4959be2f21.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Eurovision Song Contest stage",
-  "aviso": null
- },
- "b928c9a950": {
-  "titular": "La economía española creció un 0,7 % en el tercer trimestre, una décima más de lo avanzado",
-  "entradilla": "El INE revisó al alza este miércoles el dato que adelantó en octubre. El crecimiento interanual se mantiene en el 2,7 %.",
-  "que_ha_pasado": [
-   "El gasto de los hogares aumentó un 0,8 %, dos décimas más de lo adelantado en octubre (20minutos).",
-   "Los medios citan también el empuje de las exportaciones y del gasto público.",
-   "La economía encadena 25 trimestres con tasas positivas, según el INE (Heraldo de Aragón).",
-   "El Gobierno da por hecho que se superará su previsión del 2,6 % para el conjunto del año (La Vanguardia).",
-   "El Banco de España prevé que la inflación siga por encima del 3 % en 2027 (elDiario.es)."
-  ],
-  "por_que_importa": "El crecimiento influye en el empleo, los salarios y los ingresos públicos, aunque la inflación reduce lo que notan los hogares.",
-  "categoria": "economia",
-  "etiquetas": [
-   "pib",
-   "ine",
-   "crecimiento",
-   "consumo de los hogares",
-   "exportaciones"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "La marcha de la economía afecta a la mayoría de los ciudadanos.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "El dato respalda que el empleo y el gasto de los hogares sostienen la economía. El reto es que ese crecimiento llegue a los salarios y alivie el coste de la vida.",
-   "centro": "Crecer un 2,7 % interanual es un buen resultado y la revisión al alza lo refuerza. Queda por ver cuánto se nota por habitante y cuánto resta una inflación superior al 3 %.",
-   "derecha": "Es positivo que la economía crezca, pero parte del impulso viene del gasto público. Para sostenerlo hacen falta más inversión y productividad, y que los precios no se coman las subidas de sueldo."
+  "3ca29faf88": {
+    "titular": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero en lugar de Pepa Millán",
+    "entradilla": "Millán deja el puesto porque será vicepresidenta primera del Congreso. El partido comunicó los cambios este miércoles.",
+    "que_ha_pasado": [
+      "José María Figaredo seguirá como secretario general del grupo parlamentario.",
+      "Ignacio Hoces y Rocío de Meer serán portavoces adjuntos (La Razón).",
+      "Hernández Quero era el referente de Vox en vivienda (El Mundo)."
+    ],
+    "por_que_importa": "El portavoz fija la posición de su grupo en los plenos. Vox es la tercera fuerza del Congreso y su apoyo es necesario para la investidura.",
+    "categoria": "politica",
+    "etiquetas": [
+      "vox",
+      "carlos hernández quero",
+      "pepa millán",
+      "congreso de los diputados",
+      "josé maría figaredo"
+    ],
+    "impacto": 4,
+    "impacto_motivo": "Es un cambio interno de un partido, con influencia en el debate parlamentario.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "El cambio de caras no altera un programa con el que la izquierda discrepa. Dar protagonismo a su referente en vivienda indica que Vox quiere disputar ese debate.",
+      "centro": "Es un relevo ordenado que se explica por el nuevo cargo de Millán. Se verá si cambia el tono o las prioridades del grupo.",
+      "derecha": "Vox promociona a perfiles jóvenes y da peso a la vivienda, una de las principales preocupaciones sociales. Mantener a Figaredo aporta continuidad."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "sin posición clara",
+        "argumento": "Es una decisión interna de otro partido."
+      },
+      {
+        "partido": "psoe",
+        "postura": "sin posición clara",
+        "argumento": "Es una decisión interna de otro partido."
+      },
+      {
+        "partido": "vox",
+        "postura": "a favor",
+        "argumento": "Es su propia decisión."
+      },
+      {
+        "partido": "sumar",
+        "postura": "sin posición clara",
+        "argumento": "Es una decisión interna de otro partido."
+      },
+      {
+        "partido": "podemos",
+        "postura": "sin posición clara",
+        "argumento": "Es una decisión interna de otro partido."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "El Confidencial: nombramiento y continuidad de Figaredo",
+        "url": "https://www.elconfidencial.com/espana/2026-12-23/vox-nombra-a-carlos-h-quero-portavoz-en-el-congreso-de-los-diputados-en-sustitucion-de-pepa-millan_4493282/"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "La Razón: portavoces adjuntos",
+        "url": "https://www.larazon.es/espana/vox-sustituye-pepa-millan-carlos-quero-como-portavoz-mantiene-figaredo-secretario-general_202612236b2bcda7a7447d0a78c8cf3b.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Mundo: perfil de Hernández Quero",
+        "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Congreso Diputados tribuna oradores",
+    "aviso": null
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Es previsible que reconozca el crecimiento y ponga el acento en la inflación, la productividad y el peso del gasto público."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Es previsible que lo presente como aval a la política económica de sus gobiernos."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Es previsible que sostenga que el crecimiento no llega a las familias."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Es previsible que valore el dato y pida repartirlo mejor con salarios y vivienda asequible."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Es previsible que insista en que el crecimiento no mejora la situación de quienes tienen menos ingresos."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "datos",
-    "descripcion": "INE: Contabilidad Nacional Trimestral, tercer trimestre de 2026, disponible en la web del INE; datos citados a través de la prensa",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: revisión del INE y tasa interanual",
-    "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: consumo de los hogares",
-    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/economia-acelero-su-crecimiento-una-decima-tercer-trimestre-0-7-por-consumo-los-hogares-publico_7077013_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: 25 tasas trimestrales positivas",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/23/ine-sube-decima-crecimiento-economia-tercer-trimestre-0-7-2079526.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Instituto Nacional de Estadística Madrid",
-  "aviso": null
- },
- "fcbb21cd41": {
-  "titular": "Anticorrupción pide que el juez Calama deje el caso Plus Ultra y lo asuma Ismael Moreno",
-  "entradilla": "La Fiscalía plantea una cuestión de competencia en la causa sobre el rescate de la aerolínea, en la que se investiga al expresidente José Luis Rodríguez Zapatero.",
-  "que_ha_pasado": [
-   "El juez José Luis Calama ha archivado la causa para un abogado que estaba investigado.",
-   "Ese abogado era el motivo por el que el primer juez, Ismael Moreno, se había apartado: lo conocía.",
-   "La Fiscalía sostiene que, sin ese investigado, el caso debe volver a Moreno.",
-   "La petición llega después de que Calama rechazara investigar a Zapatero por malversación, como pedía la fiscal (elDiario.es)."
-  ],
-  "por_que_importa": "Un cambio de juez puede alterar el rumbo y los plazos de una causa que afecta a un expresidente del Gobierno y a un rescate de 53 millones de euros públicos.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "caso plus ultra",
-   "josé luis rodríguez zapatero",
-   "fiscalía anticorrupción",
-   "audiencia nacional",
-   "josé luis calama"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a quién instruye una causa sobre un expresidente y dinero público.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Cambiar de instructor cuando este acaba de rechazar una petición de la Fiscalía exige una justificación clara. La causa debe resolverse con pruebas y con las garantías que corresponden a cualquier ciudadano.",
-   "centro": "El argumento de la Fiscalía es técnico, porque ha desaparecido el motivo de la abstención inicial. Pero el momento, tras el desacuerdo por la malversación, hará que se discuta. Falta la decisión sobre la competencia.",
-   "derecha": "Si el motivo que apartó al primer juez ya no existe, es lógico que recupere el caso. Lo importante es que se aclare hasta el final cómo se concedió el rescate con dinero público."
+  "0cdc97c16e": {
+    "titular": "El 1 de enero suben las pensiones un 3,5 % y la ayuda a la gasolina será de 15 céntimos por litro",
+    "entradilla": "Las pensiones contributivas subirán un 3,5 %, y las mínimas y no contributivas, entre un 8,8 % y un 14,2 %. El descuento del diésel seguirá en 20 céntimos por litro.",
+    "que_ha_pasado": [
+      "El Consejo de Ministros aprobó la subida de las pensiones el 15 de diciembre (Mundo Deportivo).",
+      "El aumento de las pensiones mínimas y no contributivas depende de la modalidad.",
+      "El descuento en carburantes se aplica sobre el impuesto de hidrocarburos: 20 céntimos por litro en diésel y 15 en gasolina (AS)."
+    ],
+    "por_que_importa": "Afecta a los pensionistas, que cobrarán más desde enero, y a quienes repostan gasolina o diésel.",
+    "categoria": "economia",
+    "etiquetas": [
+      "pensiones",
+      "carburantes",
+      "gasolina",
+      "diésel",
+      "consejo de ministros"
+    ],
+    "impacto": 8,
+    "impacto_motivo": "Llega a millones de pensionistas y conductores.",
+    "ambito": "nacional",
+    "visiones": {
+      "izquierda": "Subir más las pensiones mínimas y no contributivas reduce la pobreza entre los mayores. La ayuda a los carburantes alivia a las familias, aunque debería ir dirigida a quien más la necesita.",
+      "centro": "La subida protege el poder de compra de los pensionistas. Queda por explicar cómo se financia a largo plazo y cuánto durará la ayuda a los carburantes.",
+      "derecha": "Los pensionistas deben mantener su poder adquisitivo, pero el gasto necesita una financiación sostenible. En los carburantes, bajar impuestos es más eficaz que encadenar ayudas temporales."
+    },
+    "posturas": [
+      {
+        "partido": "pp",
+        "postura": "con matices",
+        "argumento": "Apoya mantener el poder adquisitivo de las pensiones y las rebajas fiscales, pero critica la gestión de las cuentas."
+      },
+      {
+        "partido": "psoe",
+        "postura": "a favor",
+        "argumento": "El Gobierno en funciones aprobó la subida y las ayudas."
+      },
+      {
+        "partido": "vox",
+        "postura": "con matices",
+        "argumento": "Defiende proteger las pensiones y bajar los impuestos a los carburantes, pero rechaza la política económica del Gobierno."
+      },
+      {
+        "partido": "sumar",
+        "postura": "a favor",
+        "argumento": "Apoya subir más las pensiones más bajas."
+      },
+      {
+        "partido": "podemos",
+        "postura": "con matices",
+        "argumento": "Apoya la subida, pero suele pedir pensiones mínimas más altas."
+      }
+    ],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Mundo Deportivo: porcentajes de subida y fecha de aprobación",
+        "url": "https://www.mundodeportivo.com/actualidad/20261223/1004266248/gobierno-cambia-normas-partir-1-enero-revaloriza-pensiones-aumento-3-5-finanzas-dct.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "AS: descuentos por litro desde el 1 de enero",
+        "url": "https://as.com/actualidad/economia/ya-es-oficial-giro-en-los-descuentos-en-gasolina-y-diesel-para-millones-de-espanoles-en-el-mes-de-diciembre-a-partir-del-1-de-enero-f202612-n/"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "pensionistas España",
+    "aviso": "Cada medida procede de un solo medio. No hemos podido contrastarlas con el BOE."
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Es previsible que pida investigar todo lo relativo al rescate y no ponga obstáculos al cambio de juez."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Es previsible que defienda la inocencia de Zapatero y pida respeto a los procedimientos."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Es previsible que respalde que se amplíe la investigación al expresidente."
-   },
-   {
-    "partido": "sumar",
-    "postura": "sin posición clara",
-    "argumento": "No hay base en la información disponible para estimar su posición."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No hay base en la información disponible para estimar su posición."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Escrito de la Fiscalía Anticorrupción sobre la competencia en el caso Plus Ultra, conocido a través de la prensa; el texto no se ha consultado",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: petición de la Fiscalía y archivo para el abogado",
-    "url": "https://elpais.com/espana/2026-12-23/choque-entre-la-fiscalia-y-el-juez-anticorrupcion-solicita-que-calama-deje-de-llevar-el-caso-plus-ultra.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: argumento de la fiscal y rechazo previo a la malversación",
-    "url": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: motivo de la abstención de Ismael Moreno",
-    "url": "https://www.20minutos.es/nacional/juez-caso-zapatero-exonera-abogado-que-propuso-tocar-abalos-para-lograr-rescate-plus-ultra_7077203_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Caso Plus Ultra: rescate de la aerolínea e investigación a José Luis Rodríguez Zapatero",
-   "motivo": "Causa sobre dinero público que afecta a un expresidente; conviene seguir qué juez la instruye y cómo termina."
+  "3f4952c9d2": {
+    "titular": "Trump, Spielberg, Schwarzenegger y Morgan Freeman recuerdan a Clint Eastwood",
+    "entradilla": "El actor y director murió a los 96 años. Este miércoles se sucedieron los mensajes de despedida desde el cine y la política.",
+    "que_ha_pasado": [
+      "Donald Trump lo llamó en redes sociales «el más guay de todos» y dijo que «amaba Estados Unidos» (Heraldo de Aragón).",
+      "También destacó que expresara abiertamente ideas conservadoras en Hollywood (El Debate).",
+      "AS recoge homenajes de Steven Spielberg, Arnold Schwarzenegger y Morgan Freeman, entre otros."
+    ],
+    "por_que_importa": "Eastwood fue una figura central del cine durante décadas, delante y detrás de la cámara.",
+    "categoria": "cultura",
+    "etiquetas": [
+      "clint eastwood",
+      "cine",
+      "hollywood",
+      "donald trump",
+      "steven spielberg"
+    ],
+    "impacto": 2,
+    "impacto_motivo": "Tiene interés cultural, sin efectos prácticos.",
+    "ambito": "internacional",
+    "visiones": null,
+    "posturas": [],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "Heraldo de Aragón: mensaje de Trump",
+        "url": "https://www.heraldo.es/noticias/internacional/2026/12/23/trump-recuerda-clint-eastwood-muerte-mas-guay-todos-2079768.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "El Debate: mención a las ideas conservadoras",
+        "url": "https://www.eldebate.com/internacional/20261223/trump-recuerda-clint-eatswood-pocos-hollywood-tuvo-valentia-expresar-abiertamente-ideas-conservadoras_494952.html"
+      },
+      {
+        "tipo": "prensa",
+        "descripcion": "AS: homenajes de compañeros de profesión",
+        "url": "https://as.com/meristation/cine/hollywood-llora-la-muerte-de-clint-eastwood-las-emotivas-despedidas-de-spielberg-schwarzenegger-y-morgan-freeman-f202612-d/"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Clint Eastwood",
+    "aviso": null
   },
-  "busqueda_imagen": "Audiencia Nacional Madrid sede",
-  "aviso": "Es una causa en fase de instrucción: los investigados tienen derecho a la presunción de inocencia y la petición aún no está resuelta."
- },
- "135d8f6846": {
-  "titular": "Clint Eastwood deja ocho hijos de seis relaciones, según la prensa",
-  "entradilla": "El actor y director, fallecido el martes 22 de diciembre a los 96 años, se casó dos veces y tuvo ocho hijos con seis mujeres.",
-  "que_ha_pasado": [
-   "Tuvo dos matrimonios y otras relaciones, entre ellas con Sondra Locke y Christina Sandera (Libertad Digital).",
-   "Tardó más de tres décadas en conocer a su hija mayor (La Razón).",
-   "Reconocía haber sido «mucho mejor padre» con la menor, nacida cuando él tenía 66 años (La Razón).",
-   "ABC cifra su patrimonio en 400 millones de dólares y señala a los ocho hijos como posibles herederos."
-  ],
-  "por_que_importa": "Completa el perfil personal de una figura central del cine; no tiene efectos prácticos para el lector.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "clint eastwood",
-   "familia",
-   "hollywood",
-   "herencia"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Información biográfica sin efectos prácticos.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: familia, patrimonio y confirmación de la muerte",
-    "url": "https://www.abc.es/gente/ocho-hijos-seis-mujeres-distintas-heredar-400-20261223120822-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: relación con sus hijos",
-    "url": "https://www.larazon.es/gente/famosos/muere-clint-eastwood-ocho-hijos-seis-mujeres-padre-distinto-cada-uno_202612236b2b73d5a7447d0a78c88bf9.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: matrimonios y parejas",
-    "url": "https://www.libertaddigital.com/chic/corazon/2026-12-23/la-agitada-vida-sentimental-de-clint-eastwood-dos-bodas-ocho-hijos-y-muchos-romances-7508971/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Clint Eastwood director",
-  "aviso": "No se conoce el testamento: el reparto de la herencia y la cifra del patrimonio son estimaciones de prensa."
- },
- "2e9928b620": {
-  "titular": "Elisa Gómez-Caminero (Vox), de 21 años, y Àlex Ramon (ERC), de 24, los diputados más jóvenes",
-  "entradilla": "Los dos se estrenaron este miércoles 23 de diciembre en la sesión constitutiva del Congreso. Ramon formó parte de la Mesa de Edad, que dirige el inicio de la sesión.",
-  "que_ha_pasado": [
-   "Ramon es graduado en Derecho y consultor de protección de datos (20minutos).",
-   "Fue elegido por Barcelona en las listas de ERC y está vinculado a Jovent Republicà (El Español).",
-   "Acudió en chándal, con una camiseta con lemas antifascistas y de los Países Catalanes, algo que recogieron varios medios.",
-   "Libertad Digital señala a Gómez-Caminero, de 21 años, como la otra diputada más joven de la Cámara."
-  ],
-  "por_que_importa": "Muestra la entrada de una nueva generación en el Congreso, desde posiciones políticas opuestas.",
-  "categoria": "politica",
-  "etiquetas": [
-   "congreso de los diputados",
-   "àlex ramon",
-   "elisa gómez-caminero",
-   "erc",
-   "vox",
-   "jóvenes"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Curiosidad parlamentaria sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Que lleguen diputados de poco más de 20 años acerca la Cámara a una generación poco representada. La ropa es una forma legítima de expresión política.",
-   "centro": "La presencia de jóvenes de ideas opuestas es un buen signo de pluralismo. Su trabajo parlamentario dirá más de ellos que su ropa.",
-   "derecha": "La juventud es bienvenida en el Congreso, y también el respeto a la institución. Cuidar las formas y evitar lemas en una sesión solemne es una muestra de consideración hacia todos los ciudadanos."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: perfil de Àlex Ramon y Mesa de Edad",
-    "url": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español: trayectoria y candidatura de Ramon",
-    "url": "https://www.elespanol.com/reportajes/20261223/alex-ramon-diputado-indepe-erc-debuta-chandal-congreso-accion-antifascista-paises-catalanes/1003744505088_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: edades de los dos diputados",
-    "url": "https://www.libertaddigital.com/espana/politica/2026-12-23/quienes-son-elisa-gomez-caminero-vox-y-alex-ramon-erc-los-diputados-mas-jovenes-y-opuestos-del-nuevo-congreso-7509108/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Congreso de los Diputados fachada leones",
-  "aviso": null
- },
- "e3b12ab178": {
-  "titular": "La NBA aprueba un equipo en Las Vegas, su franquicia número 31, a partir de 2029",
-  "entradilla": "La Junta de Gobernadores, que reúne a los propietarios de los equipos, lo aprobó el martes por unanimidad. El equipo empezará a competir en la temporada 2029-30.",
-  "que_ha_pasado": [
-   "La candidatura pagará 10.500 millones de dólares por entrar en la liga (La Vanguardia).",
-   "Invertirá otros 2.500 millones en construir un pabellón.",
-   "Seattle está cerca de lograr otra franquicia, lo que elevaría la liga a 32 equipos (El País)."
-  ],
-  "por_que_importa": "Amplía la mayor liga de baloncesto del mundo y fija un precio de entrada que sirve de referencia para el negocio del deporte.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "nba",
-   "las vegas",
-   "baloncesto",
-   "seattle",
-   "franquicias"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Interesa a los aficionados y al negocio del deporte, sin efectos prácticos en España.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: votación unánime y fecha de inicio",
-    "url": "https://www.mundodeportivo.com/baloncesto/nba/20261223/1004266197/nba-aprueba-creacion-franquicia-numero-31-vegas-2029.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: coste de la franquicia y del pabellón",
-    "url": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261223/11715449/vegas-sera-31-franquicia-nba-partir-2029.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: situación de la candidatura de Seattle",
-    "url": "https://elpais.com/us/2026-12-22/las-vegas-tendra-un-equipo-en-la-nba.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Las Vegas Strip",
-  "aviso": "La Vanguardia da la cifra de 10.500 millones en dólares y El Debate en euros."
- },
- "ac017b3a84": {
-  "titular": "Seis detenidos por amañar exámenes teóricos del carné de conducir en varias provincias",
-  "entradilla": "La Guardia Civil ha desarticulado una red que suplantaba a aspirantes en la prueba teórica del permiso B.",
-  "que_ha_pasado": [
-   "Los suplantadores se presentaban con documentación falsa o se parecían físicamente a los alumnos (El País).",
-   "Los agentes detectaron también fraudes informáticos con colaboradores dentro de la DGT (20minutos).",
-   "Entre las provincias afectadas están Pontevedra y Ourense (El Debate)."
-  ],
-  "por_que_importa": "Obtener el permiso sin saber las normas pone en riesgo a los demás conductores y peatones, y resta confianza en los exámenes.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "guardia civil",
-   "dgt",
-   "carné de conducir",
-   "fraude",
-   "seguridad vial"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a la seguridad vial y a la fiabilidad de una prueba oficial en varias provincias.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: detenciones y método de suplantación",
-    "url": "https://elpais.com/espana/2026-12-23/seis-detenidos-por-suplantar-a-aspirantes-en-el-examen-teorico-del-carne-de-conducir.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: fraude informático y colaboradores en la DGT",
-    "url": "https://www.20minutos.es/nacional/detenidas-seis-personas-por-amanar-examenes-teoricos-carne-conducir-varias-provincias_7077167_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Debate: provincias afectadas",
-    "url": "https://www.eldebate.com/espana/galicia/20261223/seis-detenidos-vender-aprobados-carne-conducir-varias-provincias-entre-ellas-pontevedra-orense_494822.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "examen conducir autoescuela España",
-  "aviso": "La investigación está abierta y los detenidos tienen derecho a la presunción de inocencia."
- }
+  "c4bc3a0f22": {
+    "titular": "Tini Stoessel y Rodrigo de Paul publican fotos de su boda, celebrada el 19 de diciembre",
+    "entradilla": "La cantante y el futbolista, ambos argentinos, se casaron en la provincia de Buenos Aires. Han compartido las imágenes en sus redes sociales.",
+    "que_ha_pasado": [
+      "La boda se celebró el pasado 19 de diciembre (AS).",
+      "El enlace tuvo lugar en la provincia de Buenos Aires.",
+      "La pareja difundió las fotos en sus redes sociales."
+    ],
+    "por_que_importa": "Es una noticia de sociedad, sin efectos prácticos para el lector.",
+    "categoria": "corazon",
+    "etiquetas": [
+      "tini stoessel",
+      "rodrigo de paul",
+      "boda",
+      "argentina"
+    ],
+    "impacto": 1,
+    "impacto_motivo": "Es una curiosidad de la vida social de dos personas conocidas.",
+    "ambito": "internacional",
+    "visiones": null,
+    "posturas": [],
+    "pruebas": [
+      {
+        "tipo": "prensa",
+        "descripcion": "AS: fecha, lugar y fotos de la boda",
+        "url": "https://as.com/tikitakas/fotorrelato/las-fotos-que-han-compartido-tini-stoessel-y-rodrigo-de-paul-de-su-boda-f202612-f/"
+      }
+    ],
+    "registro": [],
+    "sugerencia_registro": null,
+    "busqueda_imagen": "Tini Stoessel",
+    "aviso": null
+  }
 }
