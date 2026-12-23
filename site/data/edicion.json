@@ -1,752 +1,6 @@
 {
- "actualizado": "2026-12-23T06:55:07+00:00",
+ "actualizado": "2026-12-23T06:59:01+00:00",
  "noticias": [
-  {
-   "titular": "El Gobierno en funciones aprueba hoy un indulto parcial al ex fiscal general Álvaro García Ortiz",
-   "entradilla": "El último Consejo de Ministros del Gobierno en funciones de Pedro Sánchez concederá este lunes un indulto parcial a Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de datos reservados del empresario Alberto González Amador, pareja de Isabel Díaz Ayuso.",
-   "que_ha_pasado": [
-    "El Supremo condenó a García Ortiz a dos años de inhabilitación para el cargo de fiscal general por revelación de datos reservados.",
-    "Según 20minutos, la propuesta incluida en el orden del día reduce a un mes la pena de inhabilitación que le queda por cumplir.",
-    "El indulto es parcial porque el Supremo, tribunal sentenciador, informó en contra; en ese caso la ley no permite el indulto total (infoLibre).",
-    "El PP lo califica de «vergonzoso» y Feijóo había pedido al Gobierno en funciones que no lo aprobara; el Gobierno debe motivarlo en razones de justicia, equidad o utilidad pública.",
-    "González Amador recurrirá el indulto ante el Supremo y Manos Limpias también lo impugnará; García Ortiz mantiene recursos pendientes ante el Constitucional."
-   ],
-   "por_que_importa": "Un Gobierno en funciones indulta a un alto cargo nombrado por él y condenado por el Supremo, con el informe contrario del tribunal. Fija un precedente sobre el uso del indulto y abre un nuevo litigio que heredará el próximo Gobierno.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "indulto",
-    "garcía ortiz",
-    "fiscalía general",
-    "tribunal supremo",
-    "consejo de ministros",
-    "gobierno en funciones"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Afecta a la relación entre el Gobierno y el Tribunal Supremo y al uso de la medida de gracia, aunque su efecto práctico sobre la pena es limitado.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Ven en la condena un castigo desproporcionado a un fiscal que, a su juicio, actuó para desmentir una información falsa difundida desde el entorno de Ayuso. El indulto, legal y parcial, repara en parte a una persona que ya perdió el cargo.",
-    "centro": "El indulto es una facultad legal del Gobierno, también en funciones, pero beneficiar a un cargo nombrado por el propio Ejecutivo y contra el criterio del tribunal tiene un coste institucional. Falta conocer la motivación concreta del real decreto y qué decidirá el Supremo sobre los recursos.",
-    "derecha": "Consideran que el Gobierno usa el indulto para proteger a su propio fiscal general y desautorizar al Supremo, y que un Ejecutivo en funciones no debería tomar decisiones de este calado. Reclaman que el nuevo Gobierno revise la medida."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Lo considera un uso partidista del indulto por un Gobierno en funciones y un desprecio al Supremo; ha pedido que no se apruebe."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defiende que el indulto es una facultad legal y que la condena a García Ortiz fue injusta o desproporcionada."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Lo ve como un acto de impunidad del Gobierno saliente a favor de un cargo afín y apoya que se recurra."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Ha defendido la actuación de García Ortiz frente a la desinformación y critica la condena del Supremo."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Probablemente apoye reparar a García Ortiz, al que consideró víctima de 'lawfare', pero critica al PSOE por usar el indulto solo para los suyos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Sentencia del Tribunal Supremo que condena a García Ortiz por revelación de datos reservados (noviembre-diciembre de 2025).",
-     "url": null
-    },
-    {
-     "tipo": "oficial",
-     "descripcion": "El real decreto de indulto deberá publicarse en el BOE tras su aprobación en el Consejo de Ministros.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "infoLibre: indulto parcial por el informe desfavorable del Supremo",
-     "url": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: la propuesta reduce a un mes la inhabilitación pendiente",
-     "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: González Amador recurrirá el indulto ante el Supremo",
-     "url": null
-    }
-   ],
-   "registro": [
-    {
-     "id": "juicio-fiscal-general",
-     "actualizacion": "El Gobierno en funciones aprueba el 21 de diciembre de 2026 un indulto parcial a García Ortiz, que será recurrido ante el Supremo."
-    }
-   ],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palacio de la Moncloa",
-   "aviso": "A primera hora de la mañana el indulto estaba anunciado pero aún no aprobado. El alcance exacto (reducción a un mes de la inhabilitación pendiente) procede del orden del día citado por 20minutos.",
-   "id": "29ee96391d",
-   "fecha": "2026-12-21T06:56:31+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general García Ortiz",
-     "url": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Gobierno indulta este lunes al ex fiscal general del Estado",
-     "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Consejo de Ministros indultará este lunes al ex fiscal general del Estado",
-     "url": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado",
-     "url": "https://www.eldiario.es/politica/gobierno-funciones-indultara-lunes-exfiscal-general_1_13749567.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
-     "url": "https://www.elconfidencial.com/espana/2026-12-20/pp-critica-indulto-garcia-ortiz-1tps_4488826/"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno indulta hoy a su fiscal general del Estado como último acto de la 'era Sánchez'",
-     "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez indultará hoy a García Ortiz en el Consejo de Ministros",
-     "url": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez desoye la exigencia de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general",
-     "url": "https://www.elcorreo.com/politica/sanchez-fuerza-limites-gobierno-funciones-indulta-exfiscal-20261201221845-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Pedro Sánchez desoye el ruego de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general Álvaro García Ortiz",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/21/gobierno-espanol-indultara-manana-ex-fiscal-general-estado-alvaro-garcia-ortiz-2078825.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado",
-     "url": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Gobierno indultará hoy al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
-     "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
-     "url": "https://www.larazon.es/espana/vergonzosa-decision-indultar-garcia-ortiz-condescendencia-sanchez-delito-enfermiza_202612206b285d0aa7447d0a78c6dac9.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez indulta a su fiscal general en defensa propia",
-     "url": "https://www.eldebate.com/espana/20261221/sanchez-indulta-fiscal-general-defensa-propia_493761.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Gobierno indultará este lunes al ex fiscal general Álvaro García Ortiz",
-     "url": "https://www.diariodesevilla.es/espana/gobierno-indultara-lunes-ex-fiscal_0_2008785945.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez desoye la exigencia de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general",
-     "url": "https://www.lasprovincias.es/politica/sanchez-fuerza-limites-gobierno-funciones-indulta-exfiscal-20261201221845-ntrc.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno indultará a García Ortiz este lunes",
-     "url": "https://www.libertaddigital.com/espana/2026-12-20/el-gobierno-indultara-a-garcia-ortiz-este-lunes-7507937/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo, tras el indulto al fiscal condenado: Sánchez demuestra \"del primer al último día un desprecio profundo a la Justicia\"",
-     "url": "https://www.elespanol.com/espana/politica/20261221/feijoo-indulto-fiscal-condenado-sanchez-demuestra-primer-ultimo-dia-desprecio-profundo-justicia/1003744501952_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 3,
-    "centro": 6,
-    "derecha": 8
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere a los 92 años Frankie Valli, cantante de The Four Seasons y de 'Can't Take My Eyes Off You'",
-   "entradilla": "El cantante estadounidense Frankie Valli, voz principal de The Four Seasons, murió el domingo en Los Ángeles a los 92 años, según informó la revista People.",
-   "que_ha_pasado": [
-    "Valli lideró The Four Seasons y fue la voz de éxitos como 'Sherry', 'Can't Take My Eyes Off You' y 'Grease'.",
-    "elDiario.es y Heraldo indican que había sido ingresado hace una semana en un hospital de Los Ángeles; La Vanguardia sitúa el fallecimiento en su domicilio, rodeado de su familia.",
-    "Su entorno difundió un comunicado que lo recuerda como una voz que formó parte de la banda sonora de varias generaciones."
-   ],
-   "por_que_importa": "Desaparece una de las voces más reconocibles del pop estadounidense de los años sesenta y setenta.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "frankie valli",
-    "the four seasons",
-    "música",
-    "obituario"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Obituario de una figura cultural sin efectos prácticos para los lectores.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: fallecimiento confirmado por la revista People",
-     "url": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: ingreso hospitalario una semana antes",
-     "url": "https://www.eldiario.es/cultura/muere-frankie-valli-lider-the-four-seasons-cantante-can-t-take-my-eyes-off-of-you-grease-92-anos_1_13750015.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Frankie Valli",
-   "aviso": "Los medios difieren sobre si murió en el hospital o en su domicilio.",
-   "id": "ad58921f30",
-   "fecha": "2026-12-21T06:56:31+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Frankie Valli muere a los 92 años: se apaga la voz de 'Can't Take My Eyes Off You' o 'Grease'",
-     "url": "https://www.lavanguardia.com/cultura/20261221/11713659/frankie-valli-muere-92-anos-apaga-voz-can-t-take-my-eyes-off-you-grease.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere Frankie Valli, líder de The Four Seasons y cantante de 'Can't take my eyes off of you' o 'Grease', a los 92 años",
-     "url": "https://www.eldiario.es/cultura/muere-frankie-valli-lider-the-four-seasons-cantante-can-t-take-my-eyes-off-of-you-grease-92-anos_1_13750015.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 92 años Frankie Valli, líder de The Four Seasons y leyenda del pop estadounidense que dio voz a 'Sherry' y 'Grease'",
-     "url": "https://www.elmundo.es/cultura/musica/2026/12/21/6b28c1fbe4d4d8de738b4575.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 92 años Frankie Valli, la inconfundible voz de los Four Seasons",
-     "url": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere el legendario cantante Frankie Valli, conocido por Can’t Take My Eyes Off You",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/muere-legendario-cantante-frankie-valli-conocido-por-can-t-take-my-eyes-off-you-2078835.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Frankie Valli, líder de los Four Seasons y voz de clásicos como 'Can't Take My Eyes Off You' o 'Grease'",
-     "url": "https://www.20minutos.es/gente/muere-frankie-valli-carismatico-lider-los-four-seasons-voz-clasicos-como-can-t-take-my-eyes-off-you-grease_7075973_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 92 años el cantante Frankie Valli, líder del grupo The Four Seasons",
-     "url": "https://www.eldebate.com/cultura/20261221/muere-92-anos-cantante-frankie-valli-lider-grupo-the-four-seasons_493819.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere a los 92 años Frankie Valli, el falsete que hizo bailar al mundo",
-     "url": "https://elpais.com/cultura/2026-12-21/muere-a-los-92-anos-frankie-valli-figura-del-doo-wop-voz-de-the-four-seasons-y-del-tema-de-apertura-de-grease.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Adiós a Frankie Valli, la memorable voz de 'The Four Seasons' y 'Grease'",
-     "url": "https://www.elcorreo.com/culturas/musica/muere-anos-frankie-valli-lider-four-seasons-20261221083147-ntrc.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Muere a los 92 años Frankie Valli, la voz detrás de grandes éxitos como 'Grease' y 'Can't Take My Eyes Off You'",
-     "url": "https://www.mundodeportivo.com/elotromundo/musica/20261221/1004265506/muere-92-anos-frankie-valli-voz-detras-grandes-exitos-grease-can-t-take-my-eyes-off-you-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere a los 92 años Frankie Valli, la inconfundible voz de The Four Seasons",
-     "url": "https://www.diariodesevilla.es/ocio/muere-92-anos-frankie-valli-four-seasons_0_2008787532.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Adiós a Frankie Valli, la memorable voz de 'The Four Seasons' y 'Grease'",
-     "url": "https://www.lasprovincias.es/culturas/musica/muere-anos-frankie-valli-lider-four-seasons-20261221083147-ntrc.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere Frankie Valli, la legendaria voz de \"Can't Take My Eyes Off You\" y \"Grease\"",
-     "url": "https://www.libertaddigital.com/cultura/musica/2026-12-21/muere-frankie-valli-la-legendaria-voz-de-can-t-take-my-eyes-off-you-y-grease-7507954/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 5,
-    "derecha": 6
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Frankie_Valli_2012-10-27.jpg/1280px-Frankie_Valli_2012-10-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "SolarScott",
-    "licencia": "CC BY 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_2012-10-27.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Real Madrid gana 0-3 al Deportivo y cierra el año a ocho puntos del Barcelona",
-   "entradilla": "El Real Madrid venció 0-3 al Deportivo en Riazor el domingo, en la jornada 17 de LaLiga, con dos goles de Kylian Mbappé y uno de Jude Bellingham, y llega al parón de Navidad a ocho puntos del líder.",
-   "que_ha_pasado": [
-    "Mbappé marcó dos goles y Bellingham cerró el marcador; Courtois fue decisivo con varias paradas.",
-    "Varios medios coinciden en que el Deportivo compitió bien en la primera parte y que los dos primeros goles llegaron tras errores suyos.",
-    "Según AS, Mbappé suma 25 goles en 24 partidos esta temporada.",
-    "Tras el partido, el entrenador José Mourinho atribuyó las derrotas ante Atlético y Betis a una «mano negra» arbitral, aunque dijo no cuestionar la honestidad de nadie y habló de «errores importantísimos, decisivos»."
-   ],
-   "por_que_importa": "La Liga se detiene por Navidad con el Barcelona como líder sólido y el Real Madrid como único perseguidor cercano.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "deportivo",
-    "laliga",
-    "mbappé",
-    "mourinho"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos fuera del ámbito del fútbol.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: crónica de la jornada 17",
-     "url": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: declaraciones de Mourinho",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio de Riazor",
-   "aviso": null,
-   "id": "ff39e346b0",
-   "fecha": "2026-12-21T06:56:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Mbappé mantiene el pulso del Real Madrid",
-     "url": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Real Madrid golea al Dépor con un Mbappé demoledor y acaba el año a 8 puntos del Barça en Liga",
-     "url": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid tira de eficacia ante un buen Dépor (0-3)",
-     "url": "https://www.larazon.es/deportes/futbol/deportivo-real-madrid-directo-hoy-jornada-17-laliga-sports_202612206b2817ada7447d0a78c6bcfa.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Real Madrid cumple en Riazor y encuentra en Mbappé su mejor regalo de Navidad",
-     "url": "https://www.eldebate.com/deportes/futbol/la-liga/20261220/real-madrid-cumple-riazor-encuentra-mbappe-mejor-regalo-navidad_493801.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "0-3: El Real Madrid acaba 2026 ganando en Riazor",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265437/real-madrid-acaba-2026-ganando-riazor.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Real Madrid cierra el año con goleada y mantiene las distancias con el líder (0-3)",
-     "url": "https://www.diariodesevilla.es/deportes/real-madrid-cierra-ano-goleada_0_2008786120.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Mbappé y Courtois mantienen con vida al Real Madrid en la caza del Barcelona",
-     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-20/mbappe-y-courtois-mantienen-con-vida-al-real-madrid-en-la-caza-del-barcelona-7507939/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Real Madrid despide el 2026 con victoria pero sin luces",
-     "url": "https://as.com/audio/podcast/tangana-fc/el-real-madrid-despide-el-2026-con-victoria-pero-sin-luces-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 5,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Lotería de Navidad reparte mañana 2.870 millones en premios, casi 100 millones más que el año pasado",
-   "entradilla": "El Sorteo Extraordinario de Navidad del martes 22 de diciembre pone en juego 205 series de 100.000 números, con décimos a 20 euros y una emisión total de 4.100 millones de euros.",
-   "que_ha_pasado": [
-    "Los premios suman 2.870 millones de euros, casi 100 millones más que en 2025, un récord.",
-    "La emisión es de 205 millones de décimos; la previsión citada por Xataka es vender unos 183 millones y facturar unos 3.660 millones, frente a 3.554 millones el año anterior.",
-    "El Correo prevé que las ventas crezcan alrededor de un 3 %.",
-    "Según ABC, cada año quedan sin cobrar unos 20 millones de euros en premios de este sorteo."
-   ],
-   "por_que_importa": "Es el sorteo con más participación del año en España y mueve miles de millones de euros entre premios y recaudación pública.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "lotería de navidad",
-    "loterías y apuestas del estado",
-    "sorteo",
-    "premios"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Participa una gran parte de la población, pero el efecto económico se concentra en los premiados.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Recuerdan que el juego, aunque sea público, recae proporcionalmente más sobre los hogares con menos renta, y valoran que los beneficios vuelvan a las arcas públicas en lugar de a operadores privados.",
-    "centro": "Es una tradición con récord de ventas y un ingreso relevante para el Estado; los datos de ventas reales permitirán ver si el récord previsto se cumple.",
-    "derecha": "La ven como una tradición popular y solidaria que funciona bien, y piden que la recaudación pública asociada se gestione con transparencia."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo: 2.870 millones en premios",
-     "url": "https://www.elcorreo.com/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Xataka: previsión de ventas y facturación",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: premios que quedan sin cobrar",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Teatro Real Madrid",
-   "aviso": "Las cifras de ventas son previsiones; el dato real se conocerá tras el sorteo.",
-   "id": "5bcb420ebc",
-   "fecha": "2026-12-21T06:56:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
-     "url": "https://www.elcorreo.com/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios con largas filas hasta el último momento",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/21/loteria-navidad-record-repartira-millones-premios-2078786.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Más de 32 millones de euros en premios: las calles más afortunadas de Dos Hermanas en la Lotería de Navidad",
-     "url": "https://www.diariodesevilla.es/loteria-de-navidad/32-millones-euros-premios-calles_0_2008756848.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
-     "url": "https://www.lasprovincias.es/sociedad/loteria-navidad-record-repartira-2870-millones-premios-20261221000254-ntrc.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lotería de Navidad 2026, en directo: a qué hora empieza el sorteo del Gordo, hasta qué hora se pueden comprar hoy décimos y última hora",
-     "url": "https://www.lavanguardia.com/loterias/20261221/11713680/loteria-de-navidad-sorteo-extraordinario-2026-decimos-premios-hoy-en-directo.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lista oficial de premios del sorteo de la Lotería de Navidad",
-     "url": "https://www.abc.es/loteria-de-navidad/lista-oficial-premios-sorteo-loteria-navidad-2026-20261221050000-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lotería de Navidad 2026, en directo: a qué hora empieza el sorteo del Gordo, hasta cuándo se puede comprar y últimas noticias",
-     "url": "https://www.20minutos.es/nacional/loteria-navidad-directo-cambios-sorteo-horario-gordo-ultimas-noticias_7071816_6.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Cada español gasta 76,49 euros de media en el Sorteo de Navidad de 2026",
-     "url": "https://theobjective.com/sociedad/2026-12-21/espanol-gasta-euros-sorteo-navidad/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lotería de Navidad 2026, en directo: cuándo comienza el Sorteo del Gordo, hasta qué hora se pueden comprar décimos, premios y última hora",
-     "url": "https://www.larazon.es/loteria/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo-premios-horario-que-hora-pueden-comprar-decimos_202612216b28d5a3ca3ee244ee08c028.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Lotería de Navidad 2026, última hora del sorteo en directo: horarios, búsqueda de números y todas las noticias",
-     "url": "https://as.com/actualidad/sorteos/loteria-de-navidad-2026-ultima-hora-del-sorteo-en-directo-horarios-busqueda-de-numeros-y-todas-las-noticias-f202612-d/"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Cómo asistir gratis como público al sorteo de la Lotería de Navidad: entradas, horarios y colas",
-     "url": "https://www.libertaddigital.com/sociedad/2026-12-21/como-asistir-gratis-como-publico-al-sorteo-de-la-loteria-de-navidad-entradas-horarios-y-colas-7508067/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Horario y dónde ver el Sorteo Extraordinario de la Lotería de Navidad este 2026",
-     "url": "https://www.eldebate.com/loteria-de-navidad/20261221/horario-donde-ver-sorteo-extraordinario-loteria-navidad-este-2026-cns_490371.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Todo listo para el Gordo: la Lotería de Navidad reparte hoy 2.870 millones de euros",
-     "url": "https://elpais.com/loteria-de-navidad/2026-12-22/todo-listo-para-la-loteria-de-navidad-que-reparte-hoy-2870-millones.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 5,
-    "derecha": 7
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Prado restaura 'La danza del dios Pan', una talla en marfil del siglo XVII inspirada en Rubens",
-   "entradilla": "El Museo del Prado ha restaurado 'La danza del dios Pan', una pieza tallada en el siglo XVII por Lucas Faydherbe a partir de un único colmillo de elefante.",
-   "que_ha_pasado": [
-    "La obra es del escultor Lucas Faydherbe y data del siglo XVII.",
-    "Está tallada en un solo colmillo de elefante.",
-    "La prensa la presenta como 'Rubens esculpido en marfil' por su relación con la obra del pintor.",
-    "El Prado ha completado su restauración."
-   ],
-   "por_que_importa": "Recupera una pieza singular de la colección del museo nacional más visitado de España.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "museo del prado",
-    "restauración",
-    "rubens",
-    "lucas faydherbe",
-    "marfil"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Noticia cultural sin efectos prácticos para los lectores.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón (texto de agencia también publicado por El Correo y Las Provincias)",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/rubens-esculpido-marfil-2078774.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Museo del Prado",
-   "aviso": "Información de una sola fuente de origen, publicada por varios diarios.",
-   "id": "9fa7bf108b",
-   "fecha": "2026-12-21T06:56:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rubens esculpido en marfil",
-     "url": "https://www.elcorreo.com/culturas/rubens-esculpido-marfil-20261221000630-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rubens esculpido en marfil",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/21/rubens-esculpido-marfil-2078774.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rubens esculpido en marfil",
-     "url": "https://www.lasprovincias.es/culturas/rubens-esculpido-marfil-20261221000630-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "El Gobierno en funciones indulta parcialmente a García Ortiz y reduce a un mes su inhabilitación",
    "entradilla": "El Consejo de Ministros aprobó este lunes un indulto parcial al ex fiscal general del Estado Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de datos reservados. El Gobierno lo justifica por «razones de justicia y equidad».",
@@ -5842,12 +5096,36 @@
      "mirada": "centro",
      "titulo": "Qué es la pedrea de la Lotería de Navidad y cuánto se cobra",
      "url": "https://www.mundodeportivo.com/actualidad/20261222/1004265879/que-pedrea-loteria-navidad-cobra-dct.html"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "¿Dónde no ha tocado ningún gran premio del Sorteo Extraordinario de Navidad 2026?",
+     "url": "https://www.europapress.es/sociedad/noticia-donde-no-tocado-ningun-gran-premio-sorteo-extraordinario-navidad-20206-20261222183907.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El 65539, tercer premio de la Lotería de Navidad 2026: 50.000 euros al décimo",
+     "url": "https://www.diariodesevilla.es/loteria-de-navidad/tercer-premio-loteria-navidad-2026_0_2008782758.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El doble premio de Begoña y Sara en la Lotería de la Navidad, el Gordo y un quinto: \"Nos hemos enterado al vernos\"",
+     "url": "https://www.elespanol.com/castilla-y-leon/region/burgos/20261223/doble-premio-begona-sara-loteria-navidad-gordo-quinto-enterado-vernos-dl/1003744504523_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 6,
-    "derecha": 5
+    "centro": 8,
+    "derecha": 6
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6765,11 +6043,19 @@
      "mirada": "derecha",
      "titulo": "Mette-Marit, la gran ausente de la felicitación de Navidad de la Familia Real noruega",
      "url": "https://www.libertaddigital.com/chic/corazon/2026-12-22/mette-marit-la-gran-ausente-de-la-felicitacion-de-navidad-de-la-familia-real-noruega-7508585/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La ausencia de la reina Mette-Marit en la felitación navideña de la familia real noruega",
+     "url": "https://www.diariodesevilla.es/gente/ausencia-reina-mette-marit-felitacion_0_2008802192.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
+    "centro": 3,
     "derecha": 4
    },
    "imagen": {
@@ -7843,11 +7129,27 @@
      "mirada": "centro",
      "titulo": "Cómo consultar hoy si te ha tocado la pedrea en la Lotería de Navidad 2026",
      "url": "https://www.diariodesevilla.es/loteria-de-navidad/consultar-pedrea-loteria-navidad_0_2005503742.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Comprobar Lotería de Navidad 2026: busca si tu número tiene premio",
+     "url": "https://www.eldiario.es/loteria-de-navidad/comprobar-loteria-navidad-2026-busca-si-numero-premio_1_13740188.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La tradición tiene premio en Barcelona: una churrería reparte la suerte con el número de siempre",
+     "url": "https://as.com/actualidad/sorteos/la-tradicion-tiene-premio-en-barcelona-una-churreria-reparte-la-suerte-con-el-numero-de-siempre-f202612-n/"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 6,
+    "izquierda": 1,
+    "centro": 7,
     "derecha": 5
    },
    "imagen": null,
@@ -8173,11 +7475,19 @@
      "mirada": "derecha",
      "titulo": "Almeida aprueba sus últimos presupuestos del mandato con el IBI al mínimo y la oposición en contra",
      "url": "https://www.libertaddigital.com/madrid/2026-12-22/almeida-aprueba-sus-ultimos-presupuestos-del-mandato-con-el-ibi-al-minimo-y-la-oposicion-en-contra-7508554/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "PP y Vox aprueban su primer Presupuesto: 54.716 millones para gastar en 2027",
+     "url": "https://www.diariodesevilla.es/andalucia/pp-vox-aprueban-primer-presupuesto_0_2008802106.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
+    "centro": 2,
     "derecha": 2
    },
    "imagen": null,
@@ -9022,12 +8332,36 @@
      "mirada": "derecha",
      "titulo": "SpaceX busca recuperar por primera vez las dos partes del cohete Starship",
      "url": "https://www.eldebate.com/ciencia/20261222/spacex-busca-recuperar-primera-vez-dos-partes-cohete-starship-directo_494624.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "SpaceX recupera por primera vez las dos partes de su megacohete Starship",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/22/spacex-recupera-dos-partes-megacohete-starship-2079482.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Hito histórico en la carrera espacial: SpaceX logra la reutilización íntegra de Starship tras atrapar ambas etapas del cohete",
+     "url": "https://www.lasprovincias.es/ciencia/hito-historico-carrera-espacial-rlt_esp-20261222091223-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "SpaceX hace historia al recuperar por primera vez las dos partes de su megacohete Starship",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/tecnologia/2026-12-22/spacex-hace-historia-al-recuperar-por-primera-vez-las-dos-partes-de-su-megacohete-starship-7508887/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
-    "derecha": 5
+    "centro": 2,
+    "derecha": 7
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Starship_SN16.jpeg/1280px-Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9149,10 +8483,18 @@
      "mirada": "derecha",
      "titulo": "Alarma en Granada por un terremoto de magnitud 4,5 con epicentro en Alhama, después de semanas de enjambre sísmico",
      "url": "https://www.libertaddigital.com/andalucia/2026-12-22/alarma-en-granada-por-un-terremoto-de-magnitud-4-5-con-epicento-en-alhama-despues-de-semanas-de-enjambre-sismico-7508794/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Un terremoto de magnitud 4,8 con epicentro en Arenas del Rey sacude Granada y se siente en parte de Andalucía",
+     "url": "https://www.eldiario.es/andalucia/granada/terremoto-magnitud-4-5-epicentro-alhama-granada-deja-sentir-provincias-andaluzas_1_13754539.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
+    "izquierda": 1,
     "centro": 4,
     "derecha": 4
    },
@@ -9817,6 +9159,1219 @@
     "izquierda": 2,
     "centro": 1,
     "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere a los 96 años el actor y director Clint Eastwood, ganador de cuatro Óscar",
+   "entradilla": "Clint Eastwood falleció el martes 22 de diciembre en su casa de Carmel (California) por causas naturales. Lo comunicó Susie Arons, portavoz de la familia.",
+   "que_ha_pasado": [
+    "Murió a los 96 años en su rancho de Carmel, según la información facilitada por su portavoz a The New York Times.",
+    "Ganó cuatro Óscar: mejor película y mejor dirección por «Sin perdón», en 1993, y por «Million Dollar Baby», en 2005. Fue nominado en 11 ocasiones (Diario de Sevilla).",
+    "Se dio a conocer con los wéstern de Sergio Leone y con la saga de «Harry el Sucio».",
+    "Dirigió más de 40 películas, según El Mundo, entre ellas «Los puentes de Madison» y «Mystic River».",
+    "A los 94 años estrenó «Jurado nº 2»."
+   ],
+   "por_que_importa": "Su obra como actor y director abarca más de seis décadas y forma parte de la cultura popular de varias generaciones.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "clint eastwood",
+    "cine",
+    "hollywood",
+    "óscar",
+    "obituario"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Pérdida cultural de alcance mundial, sin efectos prácticos en la vida diaria.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: confirmación de la portavoz de la familia a The New York Times",
+     "url": "https://www.mundodeportivo.com/elotromundo/gente/20261223/1004266194/muere-clint-eastwood-leyenda-cine-96-anos-dct.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: premios y nominaciones de la Academia",
+     "url": "https://www.diariodesevilla.es/ocio/muere-clint-eastwood-leyenda-cine_0_2008804222.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: fallecimiento en su casa por causas naturales",
+     "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Clint Eastwood",
+   "aviso": null,
+   "id": "c587909b86",
+   "fecha": "2026-12-23T06:58:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+     "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+     "url": "https://www.lavanguardia.com/cultura/cine/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+     "url": "https://www.eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Clint Eastwood a los 96 años, leyenda del cine de Hollywood y ganador de cuatro Oscar",
+     "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere la leyenda del cine Clint Eastwood a los 96 años",
+     "url": "https://www.abc.es/cultura/cine/muere-leyenda-cine-clint-eastwood-anos-20261223025748-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 96 años Clint Eastwood, leyenda del cine y el tipo más duro de Hollywood",
+     "url": "https://www.elcorreo.com/internacional/muere-anos-clint-eastwood-leyenda-cine-tipo-20261222063957-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Clint Eastwood, legendario actor y director de cine estadounidense",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/muere-legendario-actor-director-estadounidense-clint-eastwood-2079498.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Clint Eastwood a los 96 años, leyenda del cine de Hollywood y ganador de cuatro Oscar",
+     "url": "https://www.20minutos.es/cinemania/noticias/muere-clint-eastwood-los-96-anos-leyenda-cine-hollywood-ganador-cuatro-oscar_7076958_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Clint Eastwood a los 96 años: el 'maverick' de Hollywood que conectó lo clásico con la modernidad",
+     "url": "https://www.elespanol.com/el-cultural/20261223/muere-clint-eastwood-leyenda-cine-anos/1003744504840_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere el legendario actor y director estadounidense Clint Eastwood a los 96 años",
+     "url": "https://theobjective.com/sociedad/2026-12-23/muere-actor-director-clint-eastwood-96-anos/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+     "url": "https://www.larazon.es/cultura/muere-clint-eastwood-leyenda-del-cine-a-los-96-anos_202612236b2b30ef182d56027db71d0c.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere el histórico actor y director de cine Clint Eastwood a los 96 años",
+     "url": "https://www.eldebate.com/cine-tv-series/20261223/muere-historico-actor-director-cine-clint-eastwood-96-anos_494638.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere Clint Eastwood a los 96 años, el último gran vaquero de Hollywood y leyenda de la historia del cine",
+     "url": "https://as.com/meristation/cine/muere-clint-eastwood-a-los-96-anos-el-ultimo-gran-vaquero-de-hollywood-y-leyenda-de-la-historia-del-cine-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+     "url": "https://www.mundodeportivo.com/elotromundo/gente/20261223/1004266194/muere-clint-eastwood-leyenda-cine-96-anos-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+     "url": "https://www.diariodesevilla.es/ocio/muere-clint-eastwood-leyenda-cine_0_2008804222.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere la leyenda Clint Eastwood a los 96 años",
+     "url": "https://www.libertaddigital.com/cultura/cine/2026-12-23/muere-la-leyenda-clint-eastwood-a-los-96-anos-7508912/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 6,
+    "derecha": 8
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Plus Ultra despide a sus 648 empleados y dice no tener caja para pagar las indemnizaciones",
+   "entradilla": "La aerolínea ha comunicado por correo electrónico el despido de su plantilla tras cerrar el ERE sin acuerdo. Mantiene un retén para conservar las licencias de vuelo y buscar un comprador.",
+   "que_ha_pasado": [
+    "El despido afecta a los 648 empleados, según El País.",
+    "La empresa fija la indemnización mínima legal: 20 días por año trabajado, con un máximo de 12 mensualidades.",
+    "Plus Ultra alega que tiene menos de un millón de euros en caja y que no puede pagarla.",
+    "La negociación del ERE terminó sin acuerdo y las salidas se comunicaron a tres días de Navidad (Heraldo de Aragón).",
+    "La aerolínea fue rescatada en 2021 con 53 millones de euros públicos."
+   ],
+   "por_que_importa": "Deja sin empleo a 648 personas, con el cobro de la indemnización en duda, y vuelve a plantear qué ocurre con los 53 millones públicos del rescate.",
+   "categoria": "economia",
+   "etiquetas": [
+    "plus ultra",
+    "ere",
+    "empleo",
+    "aerolíneas",
+    "rescate público"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a 648 familias y a una empresa rescatada con dinero de todos.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La prioridad debe ser que los trabajadores cobren lo que les corresponde y que se aclare la gestión de la empresa. Las ayudas públicas deberían ir ligadas a mantener el empleo y a controles estrictos.",
+    "centro": "Rescatar empresas durante la pandemia tenía una razón, y también es razonable pedir cuentas del resultado. Falta saber si habrá comprador, cuánto se ha devuelto del rescate y quién pagará las indemnizaciones.",
+    "derecha": "El caso muestra el riesgo de usar dinero público para sostener empresas de viabilidad dudosa. Pide que se depuren responsabilidades por la concesión del rescate y que se recupere lo prestado."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Ha criticado el rescate de 2021 y es previsible que pida explicaciones sobre el dinero público."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Es previsible que defienda que el rescate se concedió para proteger empleo en la pandemia y pida amparar a la plantilla."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Se opuso al rescate y es previsible que reclame responsabilidades por su concesión."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Es previsible que rechace los despidos y pida garantizar el cobro de las indemnizaciones."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Es previsible que rechace los despidos y que exija responsabilidades a la dirección de la empresa."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: condiciones del despido, caja de la empresa y retén para las licencias",
+     "url": "https://elpais.com/economia/2026-12-22/plus-ultra-despide-a-toda-la-plantilla-y-deja-un-reten-para-preservar-las-licencias-de-vuelo-y-buscar-una-venta.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: comunicación por correo, ERE sin acuerdo y rescate de 53 millones",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/23/plus-ultra-despide-su-plantilla-por-correo-electronico-2079456.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "hito",
+    "titulo": "Rescate público de Plus Ultra (53 millones, 2021) y cierre de la aerolínea",
+    "motivo": "Permite seguir si se recupera el dinero público, si cobran los trabajadores y si aparece un comprador."
+   },
+   "busqueda_imagen": "Plus Ultra Airbus A340",
+   "aviso": null,
+   "id": "865f6f329a",
+   "fecha": "2026-12-23T06:58:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Plus Ultra despide a toda la plantilla y deja un retén para preservar las licencias de vuelo y buscar una venta",
+     "url": "https://elpais.com/economia/2026-12-22/plus-ultra-despide-a-toda-la-plantilla-y-deja-un-reten-para-preservar-las-licencias-de-vuelo-y-buscar-una-venta.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Plus Ultra despide a toda la plantilla y deja un retén para preservar las licencias de vuelo y buscar una venta",
+     "url": "https://elpais.com/economia/2026-12-22/plus-ultra-despide-a-toda-la-plantilla-y-deja-un-reten-para-preservar-las-licencias-de-vuelo-y-buscar-una-venta.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Plus Ultra despide a su plantilla por correo electrónico",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/23/plus-ultra-despide-su-plantilla-por-correo-electronico-2079456.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Plus Ultra despide a su plantilla por correo electrónico",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-22/plus-ultra-despide-a-su-plantilla-por-correo-electronico-7508844/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Lotería de Navidad deja unos 900 millones en Castilla y León y 57,6 en Andalucía",
+   "entradilla": "Aranda de Duero (Burgos) y Benavente (Zamora) concentran casi todas las series del Gordo y del tercer premio del sorteo del 22 de diciembre.",
+   "que_ha_pasado": [
+    "Aranda de Duero y Benavente suman cerca de 900 millones de euros, según El País y La Razón.",
+    "Andalucía recibe 57,6 millones, con Cádiz y Granada a la cabeza (Diario de Sevilla).",
+    "El Gordo, el 11.076, deja 11,6 millones entre Cádiz y Málaga.",
+    "Sevilla recibe 1,25 millones del segundo premio, en Morón de la Frontera. Huelva no tiene ninguno de los premios principales.",
+    "Castilla-La Mancha supera los 120 millones, según El Debate."
+   ],
+   "por_que_importa": "Es una inyección de dinero poco habitual para dos municipios de tamaño medio y para sus comarcas.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "lotería de navidad",
+    "aranda de duero",
+    "benavente",
+    "castilla y león",
+    "andalucía"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Beneficia a los poseedores de décimos premiados y a unas pocas localidades.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: Aranda de Duero y Benavente",
+     "url": "https://elpais.com/loteria-de-navidad/2026-12-22/aranda-de-duero-y-benavente-los-pueblos-agraciados-por-la-suerte-de-la-navidad-con-casi-900-millones-de-euros-objetivo-cumplido.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: reparto en Andalucía",
+     "url": "https://www.diariodesevilla.es/loteria-de-navidad/loteria-navidad-2026-deja-57_0_2008801682.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Debate: reparto en Castilla-La Mancha",
+     "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261223/felicidad-atraviesa-castilla-mancha-paso-loteria-navidad-120-millones-euros_494586.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Aranda de Duero",
+   "aviso": null,
+   "id": "7140cac54d",
+   "fecha": "2026-12-23T06:58:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Aranda de Duero y Benavente, los pueblos agraciados por la suerte de la Navidad con 900 millones de euros: “Objetivo cumplido”",
+     "url": "https://elpais.com/loteria-de-navidad/2026-12-22/aranda-de-duero-y-benavente-los-pueblos-agraciados-por-la-suerte-de-la-navidad-con-casi-900-millones-de-euros-objetivo-cumplido.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Castilla y León sonríe por los 900 millones de euros que deja la lotería de Navidad",
+     "url": "https://www.larazon.es/castilla-y-leon/castilla-leon-sonrie-900-millones-euros-que-deja-loteria-navidad_202612226b2acfc8a7447d0a78c84fd8.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La felicidad que atraviesa Castilla-La Mancha tras el paso de la Lotería de Navidad: más de 120 millones de euros",
+     "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261223/felicidad-atraviesa-castilla-mancha-paso-loteria-navidad-120-millones-euros_494586.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Lotería de Navidad 2026 deja 57,6 millones de euros en Andalucía: Cádiz y Granada, a la cabeza",
+     "url": "https://www.diariodesevilla.es/loteria-de-navidad/loteria-navidad-2026-deja-57_0_2008801682.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El indulto a García Ortiz tuvo en cuenta un caso archivado a Fernández Díaz, según infoLibre",
+   "entradilla": "La motivación del indulto parcial al ex fiscal general valoró un caso de revelación de secretos archivado al exministro Jorge Fernández Díaz, según publica infoLibre.",
+   "que_ha_pasado": [
+    "El Gobierno en funciones concedió el indulto parcial por razones de justicia y equidad, según infoLibre. La Vanguardia añade el motivo de utilidad pública.",
+    "La medida redujo de 18 meses a uno la pena de inhabilitación.",
+    "García Ortiz fue fiscal general entre 2022 y 2025 y fue condenado por revelación de datos reservados en el caso de la expareja de Isabel Díaz Ayuso.",
+    "La causa contra Fernández Díaz que se cita como comparación terminó archivada, es decir, sin condena."
+   ],
+   "por_que_importa": "La motivación es la pieza clave para valorar si el indulto está bien fundamentado, y puede pesar en los recursos anunciados contra él.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "indulto",
+    "álvaro garcía ortiz",
+    "fiscalía general",
+    "gobierno en funciones",
+    "jorge fernández díaz"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a la relación entre el Gobierno y la Justicia y a un ex fiscal general.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La comparación indicaría que hechos parecidos recibieron un trato distinto, y el indulto corregiría una pena que considera desproporcionada. Recuerda que es una facultad legal del Gobierno y que la condena no desaparece.",
+    "centro": "Un indulto debe explicarse bien, y que se conozcan sus motivos ayuda a juzgarlo. Queda por ver si comparar una condena con un caso archivado convence a los tribunales, y si era una decisión propia de un Gobierno en funciones.",
+    "derecha": "Un caso archivado no es comparable con una condena firme del Tribunal Supremo. Sostiene que el Gobierno usa el indulto para enmendar a los jueces en favor de un cargo que él mismo nombró."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Rechaza el indulto y es previsible que considere insuficiente la motivación."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "El Gobierno en funciones lo aprobó alegando justicia y equidad."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Es previsible que lo considere un trato de favor a un cargo del Gobierno."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Es previsible que lo respalde, porque ha cuestionado la condena."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Ha cuestionado la condena, y es previsible que reclame además cambios de fondo en la Justicia."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "infoLibre: contenido de la motivación del indulto",
+     "url": "https://www.infolibre.es/justicia/motivacion-indulto-ex-fiscal-general-valoro-caso-archivado-fernandez-diaz-revelar-secretos_1_2243164.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: razones alegadas por el Gobierno",
+     "url": "https://www.lavanguardia.com/participacion/debates/20261223/11713665/encuesta-apruebas-indulto-ex-fiscal-general.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "juicio-fiscal-general",
+     "actualizacion": "InfoLibre publica que la motivación del indulto parcial valoró un caso archivado al exministro Fernández Díaz por revelación de secretos."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Fiscalía General del Estado Madrid",
+   "aviso": "El dato sobre el caso archivado procede de un solo medio, infoLibre. No hemos podido consultar el documento original.",
+   "id": "b1c505a25a",
+   "fecha": "2026-12-23T06:58:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "¿Apruebas el indulto al ex fiscal general del Estado?",
+     "url": "https://www.lavanguardia.com/participacion/debates/20261223/11713665/encuesta-apruebas-indulto-ex-fiscal-general.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "🎙 PODCAST | El indulto: Ayuso vs. el fiscal general (y IV)",
+     "url": "https://www.eldiario.es/un-tema-al-dia/podcast-indulto-ayuso-vs-fiscal-general-iv_132_13750956.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La motivación del indulto al ex fiscal general valoró un caso archivado a Fernández Díaz por revelar secretos",
+     "url": "https://www.infolibre.es/justicia/motivacion-indulto-ex-fiscal-general-valoro-caso-archivado-fernandez-diaz-revelar-secretos_1_2243164.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Tertulia de Cuesta: Del indulto de Sánchez al ex Fiscal General del Estado a las trampas en el traspaso de poderes",
+     "url": "https://esradio.libertaddigital.com/la-noche-de-cuesta/la-tertulia/2026-12-21/tertulia-de-cuesta-del-indulto-de-sanchez-al-ex-fiscal-general-del-estado-a-las-trampas-en-el-traspaso-de-poderes-7508440/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Melilla sigue siendo el único territorio de España donde nunca ha tocado el Gordo de Navidad",
+   "entradilla": "El 11.076, primer premio del sorteo del 22 de diciembre, tampoco se vendió en la ciudad autónoma.",
+   "que_ha_pasado": [
+    "El Gordo de 2026 fue el 11.076, con 400.000 euros por décimo.",
+    "Melilla es la única región sin un primer premio en la historia del sorteo, según 20minutos y Heraldo de Aragón.",
+    "La ciudad tiene solo 15 puntos de venta y la menor consignación de lotería, según Heraldo de Aragón."
+   ],
+   "por_que_importa": "Es sobre todo una curiosidad estadística: donde se venden menos décimos, hay menos probabilidad de premio.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "lotería de navidad",
+    "melilla",
+    "el gordo"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: puntos de venta y consignación en Melilla",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/melilla-region-espana-donde-nunca-tocado-gordo-loteria-navidad-historia-2079287.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: Melilla y el Gordo",
+     "url": "https://www.20minutos.es/loterias/loteria-navidad/melilla-ciudad-mas-mala-suerte-loteria-navidad-no-gana-gordo_5196660_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Melilla ciudad",
+   "aviso": null,
+   "id": "e6a930029c",
+   "fecha": "2026-12-23T06:58:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La corazonada de una jubilada de Bilbao a la que le ha tocado la Lotería de Navidad",
+     "url": "https://www.elcorreo.com/loteria/navidad/corazonada-jubilada-bilbao-tocado-tercero-20261222203127-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La región de España que prolonga su mala suerte en la Lotería de Navidad: sigue siendo el único territorio donde nunca ha tocado el Gordo",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/melilla-region-espana-donde-nunca-tocado-gordo-loteria-navidad-historia-2079287.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Melilla prolonga su mala suerte con la Lotería de Navidad: sigue siendo la única región de España que no gana el Gordo",
+     "url": "https://www.20minutos.es/loterias/loteria-navidad/melilla-ciudad-mas-mala-suerte-loteria-navidad-no-gana-gordo_5196660_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La única capital de provincia donde nunca ha tocado El Gordo",
+     "url": "https://www.eldebate.com/espana/castilla-y-leon/20261223/unica-capital-provincia-donde-nunca-tocado-gordo_494488.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "De Mercedes Milá a Carlos Sobera: la lista de famosos a los que les ha tocado la Lotería de Navidad",
+     "url": "https://as.com/tikitakas/fotorrelato/de-mercedes-mila-a-carlos-sobera-la-lista-de-famosos-a-los-que-les-ha-tocado-la-loteria-de-navidad-f202612-f/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump dice que no tiene «planes inmediatos» sobre Irán tras reunirse con Eisenkot",
+   "entradilla": "El presidente de Estados Unidos recibió el martes en Mar-a-Lago (Florida) al primer ministro israelí, Gadi Eisenkot, en el primer viaje internacional de este tras ganar las elecciones a Benjamín Netanyahu.",
+   "que_ha_pasado": [
+    "Trump afirmó ante los periodistas que no hay un plan inmediato respecto a Irán. ABC lo concreta en un ataque al país.",
+    "Eisenkot lleva menos de dos semanas como primer ministro de Israel (ABC).",
+    "El dirigente israelí agradeció el respaldo de Washington a la seguridad de su país (La Vanguardia).",
+    "La reunión se celebró en la residencia privada de Trump en Florida."
+   ],
+   "por_que_importa": "La relación entre Washington e Israel condiciona el riesgo de conflicto con Irán y, con él, la estabilidad de Oriente Próximo y el precio de la energía.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "donald trump",
+    "gadi eisenkot",
+    "israel",
+    "irán",
+    "estados unidos"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Influye en la seguridad de Oriente Próximo, con posibles efectos en la energía.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Que no haya un ataque en preparación es una buena noticia, y abre espacio a la diplomacia. Pide que el cambio de Gobierno en Israel se traduzca también en avances para la población palestina.",
+    "centro": "Las palabras de Trump rebajan la tensión a corto plazo, pero no descartan una acción futura. Falta saber qué se acordó en la reunión y qué línea seguirá Eisenkot.",
+    "derecha": "La sintonía entre los dos aliados refuerza la seguridad de Israel. Defiende mantener la presión sobre Irán y no renunciar a ninguna opción para que no obtenga armas nucleares."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "sin posición clara",
+     "argumento": "No consta en el material recibido un pronunciamiento sobre esta reunión."
+    },
+    {
+     "partido": "psoe",
+     "postura": "sin posición clara",
+     "argumento": "No consta en el material recibido un pronunciamiento sobre esta reunión."
+    },
+    {
+     "partido": "vox",
+     "postura": "sin posición clara",
+     "argumento": "No consta en el material recibido un pronunciamiento sobre esta reunión."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No consta en el material recibido un pronunciamiento sobre esta reunión."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No consta en el material recibido un pronunciamiento sobre esta reunión."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: declaraciones de Trump tras la reunión",
+     "url": "https://www.eldiario.es/internacional/trump-reconoce-primer-ministro-israeli-eisenkot-no-pasos-seguir-iran-no-plan-inmediato-absoluto_1_13754963.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: visita de Eisenkot a Mar-a-Lago",
+     "url": "https://www.abc.es/internacional/eisenkot-reune-trump-20261222205650-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: respaldo de Washington a Israel",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11715386/trump-descarta-plan-inmediato-sobre-iran-reunirse-eisenkot.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Mar-a-Lago Florida",
+   "aviso": null,
+   "id": "a879a9bd9a",
+   "fecha": "2026-12-23T06:58:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump descarta un “plan inmediato” sobre Irán tras reunirse con Eisenkot",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11715386/trump-descarta-plan-inmediato-sobre-iran-reunirse-eisenkot.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Trump reconoce ante el primer ministro israelí Eisenkot que no sabe qué pasos seguir con Irán: \"No tenemos ningún plan inmediato en absoluto\"",
+     "url": "https://www.eldiario.es/internacional/trump-reconoce-primer-ministro-israeli-eisenkot-no-pasos-seguir-iran-no-plan-inmediato-absoluto_1_13754963.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump recibe a Eisenkot y asegura que no hay «planes inmediatos» de atacar a Irán",
+     "url": "https://www.abc.es/internacional/eisenkot-reune-trump-20261222205650-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "EE. UU. prevé vender la sede de la Cruz Roja a la fundación de Trump por 25 millones; se tasó en 111",
+   "entradilla": "El Gobierno estadounidense planea vender un complejo histórico de propiedad estatal en Washington, cedido a la Cruz Roja desde 1913, a la fundación de la biblioteca presidencial de Donald Trump.",
+   "que_ha_pasado": [
+    "El complejo está tasado en 111 millones de dólares y el precio previsto es de 25 millones, según Heraldo de Aragón.",
+    "La Cruz Roja supo de la venta por los medios y ha pedido una reunión en la Casa Blanca (El País).",
+    "Trump señala que el edificio, muy próximo a la Casa Blanca, es para ampliar sus instalaciones (Libertad Digital).",
+    "El inmueble es propiedad del Estado y la Cruz Roja lo usa por cesión desde 1913."
+   ],
+   "por_que_importa": "Plantea un posible conflicto de intereses, porque el Gobierno que preside Trump vendería un bien público a una fundación vinculada a él.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "donald trump",
+    "cruz roja",
+    "estados unidos",
+    "patrimonio público",
+    "washington"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a un bien público de EE. UU. y a una organización humanitaria; efecto directo escaso en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Vender un bien público muy por debajo de su tasación a una fundación del propio presidente sería un uso del cargo en beneficio propio. Pide que se paralice y se proteja a la Cruz Roja.",
+    "centro": "La diferencia entre precio y tasación exige una explicación pública, sea quien sea el comprador. Falta conocer las condiciones de la venta, si hubo otras ofertas y qué alternativa tendrá la Cruz Roja.",
+    "derecha": "El Estado puede disponer de sus inmuebles, y una biblioteca presidencial tiene interés público e histórico. Aun así, también desde la derecha se defiende que la operación sea transparente y a un precio justificado."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: tasación, precio y cesión desde 1913",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/23/pelotazo-trump-vende-sede-cruz-roja-washington-su-propia-fundacion-por-un-precio-irrisorio-2079470.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: reacción de la Cruz Roja",
+     "url": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: explicación de Trump",
+     "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-22/polemica-en-eeuu-por-la-compra-de-trump-de-un-edificio-historico-cedido-a-la-cruz-roja-7508860/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "American Red Cross headquarters Washington",
+   "aviso": "Los medios difieren sobre el estado de la operación: El País la da por hecha, mientras que Heraldo de Aragón y Libertad Digital la describen como un plan.",
+   "id": "6341a1f112",
+   "fecha": "2026-12-23T06:58:59+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El último pelotazo de Donald Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
+     "url": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El pelotazo de Trump: vende la sede de la Cruz Roja",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/23/pelotazo-trump-vende-sede-cruz-roja-washington-su-propia-fundacion-por-un-precio-irrisorio-2079470.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Polémica en EEUU por la compra de Trump de un edificio histórico cedido a la Cruz Roja",
+     "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-22/polemica-en-eeuu-por-la-compra-de-trump-de-un-edificio-historico-cedido-a-la-cruz-roja-7508860/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Red_Cross_Headquarters%2C_Washington%2C_D.C._-_Stierch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Sarah Stierch",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Red_Cross_Headquarters,_Washington,_D.C._-_Stierch.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Justicia vasca avala que una alumna de la ESO repita curso con cuatro suspensos",
+   "entradilla": "El Tribunal Superior de Justicia del País Vasco ha rechazado el recurso de un padre que pedía que su hija pasara a tercero de la ESO. La sentencia puede recurrirse.",
+   "que_ha_pasado": [
+    "El tribunal respalda el informe del equipo docente, que aconsejaba que la alumna repitiera.",
+    "La Fiscalía había apoyado el recurso del padre.",
+    "La alumna tenía cuatro asignaturas suspensas y aspiraba a pasar a tercero de la ESO (Libertad Digital).",
+    "La sentencia no es firme: cabe recurso de casación ante el Tribunal Supremo (Heraldo de Aragón)."
+   ],
+   "por_que_importa": "Refuerza el peso del criterio de los profesores cuando una familia discute en los tribunales la decisión de repetir curso.",
+   "categoria": "educacion",
+   "etiquetas": [
+    "educación",
+    "repetición de curso",
+    "eso",
+    "tsjpv",
+    "país vasco"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Caso individual, pero útil como referencia para familias y centros.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "La decisión del equipo docente merece respeto porque es quien conoce a la alumna. Añade que repetir debe ser excepcional e ir acompañado de apoyo para que sirva de algo.",
+    "centro": "El fallo respalda el criterio pedagógico, y que la Fiscalía opinara lo contrario muestra que el caso era discutible. Habrá que ver si se recurre y qué refuerzo recibe la alumna.",
+    "derecha": "La sentencia respalda la autoridad del profesorado y la idea de que pasar de curso debe reflejar lo aprendido. Defiende criterios de promoción claros y exigentes."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: fallo del TSJPV y posición de la Fiscalía",
+     "url": "https://www.lavanguardia.com/vida/20261222/11714815/justicia-rechaza-peticion-padre-hija-pase-curso-cuatro-suspensos.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: la sentencia no es firme",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/justicia-rechaza-peticion-un-padre-para-que-su-hija-pase-curso-con-4-suspensos-2079221.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: informe del equipo docente",
+     "url": "https://www.libertaddigital.com/espana/2026-12-22/la-justicia-rechaza-que-una-alumna-pase-a-tercero-de-la-eso-con-cuatro-suspensos-como-pedia-su-padre-7508549/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de Justicia Bilbao",
+   "aviso": null,
+   "id": "ac4869cc98",
+   "fecha": "2026-12-23T06:59:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Justicia rechaza la petición de un padre para que su hija pase de curso con cuatro suspensos",
+     "url": "https://www.lavanguardia.com/vida/20261222/11714815/justicia-rechaza-peticion-padre-hija-pase-curso-cuatro-suspensos.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un padre vasco recurre a la Justicia para evitar que su hija repita curso con cuatro suspensos",
+     "url": "https://www.elcorreo.com/sociedad/padre-vasco-recurre-justicia-evitar-hija-repita-20261222094536-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La justicia rechaza la petición de un padre para que su hija pase de curso con 4 suspensos",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/justicia-rechaza-peticion-un-padre-para-que-su-hija-pase-curso-con-4-suspensos-2079221.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Justicia rechaza que una alumna pase a tercero de la ESO con cuatro suspensos, como pedía su padre",
+     "url": "https://www.libertaddigital.com/espana/2026-12-22/la-justicia-rechaza-que-una-alumna-pase-a-tercero-de-la-eso-con-cuatro-suspensos-como-pedia-su-padre-7508549/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Estados Unidos realiza maniobras militares cerca de Guantánamo en plena tensión con Cuba",
+   "entradilla": "El Comando Sur ha confirmado ejercicios marítimos y anfibios en el Caribe, cerca de Cuba. Washington no aclara si guardan relación con una posible intervención en la isla.",
+   "que_ha_pasado": [
+    "Las maniobras se desarrollan en las inmediaciones de la base de Guantánamo.",
+    "Llegan después de que Washington volviera a mencionar la posibilidad de una intervención militar en Cuba (20minutos).",
+    "La prensa estadounidense habla de un posible plan de Trump para intervenir en la isla (Diario de Sevilla).",
+    "El Gobierno estadounidense no ha precisado si los ejercicios están vinculados a esos planes (La Razón)."
+   ],
+   "por_que_importa": "Una escalada afectaría a la población cubana, a la estabilidad del Caribe y a los españoles y empresas con presencia en la isla.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "estados unidos",
+    "cuba",
+    "guantánamo",
+    "defensa",
+    "caribe"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Riesgo de conflicto en un país con fuertes vínculos con España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Las maniobras son una forma de presión sobre un país soberano y elevan el riesgo de un conflicto que pagarían los civiles. Defiende el derecho internacional y una salida negociada.",
+    "centro": "Los ejercicios militares son habituales, pero el momento les da un significado político. No hay confirmación de un plan de intervención, y conviene separar los hechos de las especulaciones.",
+    "derecha": "Estados Unidos tiene derecho a entrenar en su área de seguridad y a presionar a una dictadura que niega libertades a los cubanos. Defiende que la presión sirva para abrir una transición democrática."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Es previsible que pida democracia en Cuba sin respaldar de forma expresa una intervención militar."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Es previsible que rechace una intervención y defienda el diálogo y el derecho internacional."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es muy crítico con el régimen cubano, pero no consta su postura sobre estas maniobras."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Es previsible que rechace la presión militar sobre la isla."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Es previsible que rechace las maniobras y pida el fin de las sanciones a Cuba."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: confirmación del Comando Sur",
+     "url": "https://www.diariodesevilla.es/mundo/eeuu-ejercicios-militares-cerca-cuba_0_2008802036.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: Washington no aclara el motivo",
+     "url": "https://www.larazon.es/internacional/realiza-maniobras-militares-cerca-cuba-plena-escalada-tension_202612226b2abe29182d56027db6f12b.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: contexto de tensión",
+     "url": "https://www.20minutos.es/internacional/eeuu-realiza-maniobras-militares-cerca-guantanamo-plena-escalada-tension-con-cuba_7076886_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Guantanamo Bay Naval Base",
+   "aviso": "No hay confirmación oficial de un plan de intervención en Cuba; es una información atribuida a la prensa estadounidense.",
+   "id": "f78b77d920",
+   "fecha": "2026-12-23T06:59:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "EEUU realiza maniobras militares cerca de Guantánamo en plena escalada de tensión con Cuba",
+     "url": "https://www.20minutos.es/internacional/eeuu-realiza-maniobras-militares-cerca-guantanamo-plena-escalada-tension-con-cuba_7076886_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "EE UU realiza maniobras militares cerca de Cuba en plena escalada de tensión",
+     "url": "https://www.larazon.es/internacional/realiza-maniobras-militares-cerca-cuba-plena-escalada-tension_202612226b2abe29182d56027db6f12b.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "EEUU hace ejercicios militares cerca de Cuba y Guantánamo",
+     "url": "https://www.diariodesevilla.es/mundo/eeuu-ejercicios-militares-cerca-cuba_0_2008802036.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "EEUU anuncia maniobras militares en las \"inmediaciones\" de Guantánamo",
+     "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-22/eeuu-anuncia-maniobras-militares-en-las-inmediaciones-de-guantanamo-7508826/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Una responsable del BCE aconseja tener algo de efectivo en casa por si un ciberataque corta los pagos",
+   "entradilla": "La recomendación es guardar «una pequeña cantidad» de dinero en efectivo como precaución. El Banco Central Europeo pide además más seguridad a la banca.",
+   "que_ha_pasado": [
+    "La responsable del BCE advirtió de que los ciberataques son cada vez más sofisticados (AS).",
+    "Recomendó que la gente tenga en casa una pequeña cantidad de dinero en efectivo.",
+    "El consejo responde al riesgo de fallos en los sistemas de pago bancarios (Mundo Deportivo).",
+    "El BCE reclama a los bancos que refuercen su seguridad."
+   ],
+   "por_que_importa": "Afecta a cualquiera que pague solo con tarjeta o móvil: un fallo del sistema podría dejarle sin forma de comprar durante un tiempo.",
+   "categoria": "economia",
+   "etiquetas": [
+    "bce",
+    "ciberataques",
+    "efectivo",
+    "banca",
+    "ciberseguridad"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Consejo práctico para la mayoría de hogares, aunque sin obligación ni cambio legal.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "El efectivo es un servicio básico, sobre todo para mayores y personas sin acceso digital. Pide obligar a la banca a invertir en seguridad y a mantener cajeros y oficinas.",
+    "centro": "Es una medida de prudencia, no una señal de alarma: se habla de una cantidad pequeña. Falta que el BCE concrete cuánto y qué medidas exigirá a los bancos.",
+    "derecha": "El aviso da la razón a quienes defienden el efectivo como garantía de libertad y seguridad. Ve contradictorio recomendarlo ahora tras años de límites a su uso."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: declaraciones de la responsable del BCE",
+     "url": "https://as.com/actualidad/economia/advertencia-de-una-responsable-del-bce-sobre-los-ciberataques-la-gente-deberia-tener-una-pequena-cantidad-de-dinero-en-efectivo-en-casa-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: riesgo de fallos en los pagos",
+     "url": "https://www.mundodeportivo.com/actualidad/20261222/1004266132/confirmado-europa-planta-ola-ciberataques-recomienda-guardar-dinero-efectivo-casa-riesgo-fallos-sistemas-pago-bancarios-dct.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "European Central Bank Frankfurt",
+   "aviso": "El material recibido no concreta el importe recomendado.",
+   "id": "27f6e15c74",
+   "fecha": "2026-12-23T06:59:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Este es el dinero efectivo que el BCE recomienda guardar ante el aumento de los ciberataques",
+     "url": "https://www.eldebate.com/economia/20261222/este-dinero-efectivo-bce-recomienda-guardar-ante-aumento-ciberataques_494523.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Advertencia de una responsable del BCE sobre los ciberataques: “La gente debería tener una pequeña cantidad de dinero en efectivo en casa”",
+     "url": "https://as.com/actualidad/economia/advertencia-de-una-responsable-del-bce-sobre-los-ciberataques-la-gente-deberia-tener-una-pequena-cantidad-de-dinero-en-efectivo-en-casa-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Europa se planta ante la ola de ciberataques y recomienda guardar dinero en efectivo en casa",
+     "url": "https://www.mundodeportivo.com/actualidad/20261222/1004266132/confirmado-europa-planta-ola-ciberataques-recomienda-guardar-dinero-efectivo-casa-riesgo-fallos-sistemas-pago-bancarios-dct.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "¡Guarden efectivo en sus casas! El BCE aconseja tener dinero en metálico ante el aumento de los ciberataques",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-22/el-bce-aconseja-guardar-dinero-en-efectivo-en-casa-ante-la-proliferacion-de-ciberataques-7508401/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere una trabajadora en las obras del circuito urbano de MotoGP en Adelaida (Australia)",
+   "entradilla": "La joven falleció tras ser golpeada por una excavadora durante la preparación del trazado que sustituirá a Phillip Island.",
+   "que_ha_pasado": [
+    "El accidente ocurrió en Adelaide Parklands, donde se construye el circuito (AS).",
+    "La trabajadora fue golpeada por una excavadora que participaba en las obras.",
+    "MotoGP y las autoridades locales han trasladado sus condolencias.",
+    "El trazado urbano de Adelaida sustituye en el campeonato al circuito de Phillip Island (Marca)."
+   ],
+   "por_que_importa": "Recuerda el riesgo laboral que hay detrás de la construcción de los grandes eventos deportivos.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "motogp",
+    "adelaida",
+    "accidente laboral",
+    "australia"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Accidente mortal con un efecto directo limitado fuera de su entorno.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: accidente en Adelaide Parklands y condolencias",
+     "url": "https://as.com/motor/motociclismo/tragedia-en-las-obras-del-futuro-circuito-de-motogp-en-adelaida-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Marca: obras del trazado que sustituye a Phillip Island",
+     "url": "https://www.marca.com/motor/motogp/2026/12/22/motogp-luto-accidente-tragico-circuito-urbano-adelaida.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Adelaide Park Lands",
+   "aviso": null,
+   "id": "7df5049202",
+   "fecha": "2026-12-23T06:59:01+00:00",
+   "fuentes": [
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "MotoGP, de luto por un trágico accidente en el circuito urbano de Adelaida",
+     "url": "https://www.marca.com/motor/motogp/2026/12/22/motogp-luto-accidente-tragico-circuito-urbano-adelaida.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Tragedia en las obras del futuro circuito de MotoGP en Adelaida",
+     "url": "https://as.com/motor/motociclismo/tragedia-en-las-obras-del-futuro-circuito-de-motogp-en-adelaida-f202612-n/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Bellingham recibe la máxima distinción civil de Dudley, su localidad natal",
+   "entradilla": "El centrocampista del Real Madrid recogió el reconocimiento en su ciudad y se emocionó al recordar a su familia, en especial a su abuela.",
+   "que_ha_pasado": [
+    "Jude Bellingham recibió la máxima distinción civil de Dudley (Inglaterra).",
+    "Dedicó buena parte de su discurso a su familia.",
+    "El jugador lloró durante el acto, según Marca."
+   ],
+   "por_que_importa": "Es un reconocimiento personal y local, sin consecuencias deportivas.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "jude bellingham",
+    "real madrid",
+    "dudley",
+    "fútbol"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Marca: crónica del acto de homenaje",
+     "url": "https://www.marca.com/futbol/real-madrid/2026/12/22/bellingham-rompe-llorar-regreso-casa-persona-fuerte-he-conocido-mi-vida.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Dudley town centre",
+   "aviso": "Información de un solo medio (Marca).",
+   "id": "936c04cd7e",
+   "fecha": "2026-12-23T06:59:01+00:00",
+   "fuentes": [
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Bellingham rompe a llorar en su regreso a casa",
+     "url": "https://www.marca.com/futbol/real-madrid/2026/12/22/bellingham-rompe-llorar-regreso-casa-persona-fuerte-he-conocido-mi-vida.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
