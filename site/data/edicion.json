@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:08:53+00:00",
+ "actualizado": "2026-12-24T06:53:28+00:00",
  "noticias": [
   {
    "titular": "El PSOE cede a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en la del Senado",
@@ -5423,11 +5423,19 @@
      "mirada": "derecha",
      "titulo": "¿El mejor Eastwood? 15 películas para recordar a un creador mayúsculo",
      "url": "https://www.lasprovincias.es/pantallas/cine/mejor-eastwood-peliculas-recordar-creador-mayusculo-20261223124303-ntrc.html"
+    },
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Clint Eastwood dies at 96: Hollywood says goodbye to one of its greatest legends",
+     "url": "https://www.hola.com/us/celebrities/20261222942629/clint-eastwood-dies-at-96/"
     }
    ],
    "cobertura": {
     "izquierda": 3,
-    "centro": 10,
+    "centro": 11,
     "derecha": 9
    },
    "imagen": null,
@@ -6697,12 +6705,28 @@
      "mirada": "centro",
      "titulo": "Constitución de las Cortes, en directo: formación del Congreso y presidencia de Cayetana | Última hora",
      "url": "https://as.com/actualidad/politica/constitucion-de-las-cortes-en-directo-formacion-del-congreso-y-presidencia-de-cayetana-ultima-hora-f202612-d/"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
+     "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Cayetana Álvarez de Toledo y el futuro de los pinganillos y las lenguas cooficiales en el Congreso",
+     "url": "https://www.elcorreo.com/bizkaia/cayetana-alvarez-toledo-futuro-pinganillos-lenguas-cooficiales-20261224215438-nt.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 9,
-    "derecha": 7
+    "centro": 10,
+    "derecha": 8
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -8477,11 +8501,27 @@
      "mirada": "derecha",
      "titulo": "Rusia lanza una oleada de misiles sobre Kiev horas antes de la tregua de Navidad",
      "url": "https://www.larazon.es/internacional/rusia-lanza-oleada-misiles-kiev-horas-antes-tregua-navidad_202612236b2bf5e1187d0d4959be5352.html"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania",
+     "url": "https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ucrania y Rusia intensifican los ataques aéreos horas antes de la tregua de Navidad",
+     "url": "https://www.diariodesevilla.es/mundo/ucrania-rusia-intensifican-ataques-aereos_0_2008809787.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 3,
+    "centro": 5,
     "derecha": 3
    },
    "imagen": {
