@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:53:28+00:00",
+ "actualizado": "2026-12-24T06:55:31+00:00",
  "noticias": [
   {
    "titular": "El PSOE cede a ERC un puesto en la Mesa del Congreso y a Frente Amplio otro en la del Senado",
@@ -9765,6 +9765,1067 @@
    "cobertura": {
     "izquierda": 0,
     "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Estados Unidos y China prorrogan su tregua comercial hasta el 10 de julio de 2027",
+   "entradilla": "El secretario del Tesoro estadounidense, Scott Bessent, anunció el acuerdo este miércoles. La tregua expiraba en enero y se alarga seis meses.",
+   "que_ha_pasado": [
+    "El pacto mantiene suspendida buena parte de la guerra comercial entre las dos economías (La Razón).",
+    "Washington dice que la extensión evita «perturbaciones innecesarias» en la economía (La Vanguardia).",
+    "Donald Trump atribuye el acuerdo a su «sólida relación» con Xi Jinping (20minutos).",
+    "Trump plantea a la vez nuevos aranceles contra 14 socios comerciales, entre ellos la Unión Europea y la propia China (elDiario.es)."
+   ],
+   "por_que_importa": "Los aranceles entre las dos mayores economías influyen en los precios y el comercio de todo el mundo, también en España.",
+   "categoria": "economia",
+   "etiquetas": [
+    "estados unidos",
+    "china",
+    "aranceles",
+    "comercio internacional",
+    "scott bessent"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Evita de momento una subida de aranceles con efectos en la economía mundial, pero es una medida temporal.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "La prórroga da un respiro a trabajadores y consumidores, que acaban pagando las guerras comerciales. Haría falta un comercio con reglas comunes, no treguas que dependen de la relación entre dos líderes.",
+    "centro": "Ganar seis meses reduce la incertidumbre, pero no resuelve el conflicto de fondo. Falta saber qué ofrece cada parte y si saldrán adelante los nuevos aranceles que afectarían a la Unión Europea.",
+    "derecha": "El acuerdo da estabilidad a las empresas y muestra que se puede negociar con China desde una posición firme. Europa debería defender sus intereses industriales con la misma determinación."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defiende el comercio abierto y la estabilidad para las empresas exportadoras."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Es partidario de resolver las disputas comerciales negociando y con reglas multilaterales."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es previsible que valore la negociación, aunque pide más protección frente a los productos chinos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Puede ver positiva la tregua, pero critica el uso de los aranceles como presión política."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Rechaza la política comercial de Trump y pide más autonomía respecto a Estados Unidos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: nuevo plazo y aranceles a 14 socios",
+     "url": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: prórroga hasta el 10 de julio de 2027",
+     "url": "https://www.larazon.es/internacional/estados-unidos-china-prorrogan-seis-meses-tregua-comercial-evitar-nueva-escalada-arancelaria_202612236b2c41d2e379b114e4e36f71.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: justificación de Washington",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11716096/estados-unidos-china-prorrogan-seis-meses-tregua-arancelaria.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: declaraciones de Trump",
+     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/estados-unidos-china-acuerdan-extender-seis-meses-su-tregua-comercial_7077412_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "container port Shanghai",
+   "aviso": null,
+   "id": "bde179a3a2",
+   "fecha": "2026-12-24T06:55:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+     "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Estados Unidos y China prorrogan seis meses su tregua arancelaria",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11716096/estados-unidos-china-prorrogan-seis-meses-tregua-arancelaria.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+     "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Estados Unidos y China acuerdan extender seis meses la tregua comercial",
+     "url": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "EEUU y China acuerdan extender seis meses su tregua comercial",
+     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/estados-unidos-china-acuerdan-extender-seis-meses-su-tregua-comercial_7077412_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Estados Unidos y China acuerdan una prórroga de seis meses del pacto comercial y evitar una escalada arancelaria",
+     "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/unidos-china-acuerdan-extender-meses-tregua-comercial/1003744506338_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "EE UU y China prorrogan seis meses la tregua comercial para evitar una nueva escalada arancelaria",
+     "url": "https://www.larazon.es/internacional/estados-unidos-china-prorrogan-seis-meses-tregua-comercial-evitar-nueva-escalada-arancelaria_202612236b2c41d2e379b114e4e36f71.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Nexfibre, participada por Telefónica, prepara acciones legales por el veto británico a comprar Netomnia",
+   "entradilla": "El regulador de la competencia del Reino Unido ha vetado la adquisición de la red de fibra Netomnia. Telefónica prepara una respuesta judicial, según elDiario.es.",
+   "que_ha_pasado": [
+    "Nexfibre pertenece a Telefónica, Liberty Global y el fondo francés InfraVia.",
+    "La compra habría creado una red de fibra con cobertura para unos ocho millones de hogares (elDiario.es).",
+    "La operación habría supuesto nuevas inversiones por 4.000 millones de euros, según el mismo medio.",
+    "Cinco Días señala que el veto y la elevada deuda de Virgin Media O2 agravan las dificultades de Telefónica en el Reino Unido.",
+    "El «Financial Times» ha defendido la operación y cuestiona el veto (elDiario.es)."
+   ],
+   "por_que_importa": "El Reino Unido es un mercado estratégico para Telefónica. El veto condiciona sus planes de inversión y afecta a la competencia en la fibra británica.",
+   "categoria": "economia",
+   "etiquetas": [
+    "telefónica",
+    "netomnia",
+    "reino unido",
+    "competencia",
+    "fibra óptica"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a una gran empresa española y a sus accionistas, con poco efecto directo en los hogares de España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Los reguladores existen para evitar que la concentración reduzca la competencia y suba los precios. La empresa puede recurrir, pero el interés de los usuarios debe ir primero.",
+    "centro": "El veto protege la competencia, aunque también puede frenar inversión en redes. Falta conocer los argumentos completos del regulador y lo que decidan los tribunales.",
+    "derecha": "Una red más grande podría competir mejor e invertir más. Un exceso de intervención puede desanimar proyectos y perjudicar a una empresa española en el exterior."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Suele defender a las empresas españolas en el exterior y respeta la decisión de los reguladores."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Impulsó la entrada del Estado en Telefónica y es previsible que siga de cerca sus intereses."
+    },
+    {
+     "partido": "vox",
+     "postura": "sin posición clara",
+     "argumento": "No consta una posición sobre esta operación en el material consultado."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Prioriza la competencia y los derechos de los usuarios frente a la concentración empresarial."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Es crítico con la concentración en sectores estratégicos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: preparación de la respuesta judicial y cifras de la operación",
+     "url": "https://www.eldiario.es/economia/telefonica-prepara-ofensiva-judicial-competencia-reino-unido-vetar-compra-netomnia_1_13756893.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: situación de Telefónica en el Reino Unido",
+     "url": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Telefónica Madrid headquarters",
+   "aviso": "La preparación de acciones legales procede de un solo medio, elDiario.es.",
+   "id": "d047c709ca",
+   "fecha": "2026-12-24T06:55:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Reino Unido no deja de pasar factura a Telefónica",
+     "url": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Reino Unido no deja de pasar factura a Telefónica",
+     "url": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Telefónica prepara una ofensiva judicial contra Competencia en Reino Unido tras vetar la compra de Netomnia",
+     "url": "https://www.eldiario.es/economia/telefonica-prepara-ofensiva-judicial-competencia-reino-unido-vetar-compra-netomnia_1_13756893.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El embajador de Reino Unido, Alex Ellis, deja España rumbo a Downing Street",
+     "url": "https://www.larazon.es/espana/embajador-reino-unido-alex-ellis-deja-espana-rumbo-downing-street_202612236b2bef91182d56027db78631.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "PP y Vox plantean cambiar el uso de las lenguas cooficiales en el Congreso",
+   "entradilla": "El debate ha marcado el arranque de la legislatura. La presidenta de la Cámara, Cayetana Álvarez de Toledo, defendió el español, pero no anunció de forma expresa un veto a las demás lenguas.",
+   "que_ha_pasado": [
+    "PP y Vox prometieron en la campaña electoral acabar con el uso de estas lenguas en el Congreso, según elDiario.es.",
+    "Vox plantea hacerlo mediante una reforma del Reglamento de la Cámara (Heraldo de Aragón).",
+    "La oposición alerta de una prohibición (Heraldo de Aragón).",
+    "El País recuerda que en 2022 Alberto Núñez Feijóo defendía el «bilingüismo cordial»."
+   ],
+   "por_que_importa": "Afecta a cómo pueden expresarse los diputados y al reconocimiento institucional del catalán, el gallego y el euskera, que hablan millones de personas.",
+   "categoria": "politica",
+   "etiquetas": [
+    "congreso",
+    "lenguas cooficiales",
+    "pp",
+    "vox",
+    "cayetana álvarez de toledo"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta al funcionamiento del Congreso y a los hablantes de varias comunidades, pero aún no hay un texto aprobado.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Las lenguas cooficiales son parte de España y la Constitución pide protegerlas. Poder usarlas en el Congreso acerca la institución a millones de ciudadanos y no quita nada al castellano.",
+    "centro": "Se puede defender el español como lengua común y también la presencia de las demás. Falta conocer el texto de la reforma, su coste o ahorro y si habrá usos permitidos.",
+    "derecha": "Todos los diputados comparten una lengua, y usarla facilita el debate directo sin traductores. Las lenguas cooficiales ya tienen su espacio en las instituciones de cada comunidad."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defiende el español como lengua común en el Congreso y prometió revisar el uso de las cooficiales."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Permitió su uso en la Cámara en 2023 y es previsible que defienda mantenerlo."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Propone reformar el Reglamento para que en el Congreso se use solo el español."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Defiende la pluralidad lingüística y su presencia en las instituciones del Estado."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Considera que el uso de estas lenguas es un derecho de los ciudadanos y de sus representantes."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: promesas de PP y Vox y postura de la presidenta",
+     "url": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: reforma del Reglamento y respuesta de la oposición",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/lenguas-cooficiales-congreso-primer-punto-friccion-legislatura-2079726.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: posición anterior de Feijóo",
+     "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "promesa",
+    "titulo": "Acabar con el uso de las lenguas cooficiales en el Congreso",
+    "motivo": "PP y Vox lo prometieron en campaña, según elDiario.es. Conviene seguir si se aprueba y en qué términos."
+   },
+   "busqueda_imagen": "Congreso de los Diputados hemiciclo",
+   "aviso": "Aún no se conoce el texto de la reforma.",
+   "id": "26702a6c01",
+   "fecha": "2026-12-24T06:55:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+     "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
+     "url": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El uso de las lenguas cooficiales en el Congreso, primer punto de fricción de la nueva legislatura",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/lenguas-cooficiales-congreso-primer-punto-friccion-legislatura-2079726.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Procesados dos trabajadores de una escuela infantil de Zaragoza por presuntos delitos sexuales contra menores",
+   "entradilla": "Un juzgado de Zaragoza ha procesado a un trabajador y a la responsable de la escuela Waldorf Munay. Los menores tenían entre 3 y 6 años.",
+   "que_ha_pasado": [
+    "El auto atribuye al trabajador presuntas «conductas de naturaleza sexual» con niños y niñas (elDiario.es).",
+    "A la responsable del centro le atribuye un papel de «pasividad» ante esos hechos.",
+    "Los menores afectados son once, según Heraldo de Aragón.",
+    "Los dos siguen en libertad y deben afrontar una fianza de 225.000 euros.",
+    "El juzgado los ha citado a declarar el 3 de febrero (El País)."
+   ],
+   "por_que_importa": "Afecta a once menores y a sus familias, y a la confianza en los controles de los centros infantiles.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "zaragoza",
+    "menores",
+    "delitos sexuales",
+    "escuela infantil",
+    "tribunales"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Es un caso grave con once menores afectados, aunque limitado a un centro.",
+   "ambito": "local",
+   "visiones": {
+    "izquierda": "Proteger a la infancia exige inspecciones frecuentes, personal formado y protocolos que obliguen a actuar ante la primera señal. Las familias necesitan apoyo durante todo el proceso.",
+    "centro": "El procesamiento indica que el juzgado ve indicios, no que haya culpables. Importan por igual la protección de los menores, la rapidez del proceso y las garantías de los acusados.",
+    "derecha": "Si se prueban los hechos, la respuesta penal debe ser firme y alcanzar a quien los conoció y no actuó. Las familias deben poder confiar en los centros a los que llevan a sus hijos."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: auto, fianza y citación",
+     "url": "https://elpais.com/sociedad/2026-12-23/procesados-un-profesor-y-una-profesora-de-la-escuela-waldorf-munay-de-zaragoza-por-delitos-sexuales-contra-menores-de-entre-3-y-6-anos.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: hechos que el auto atribuye a cada uno",
+     "url": "https://www.eldiario.es/aragon/sociedad/procesados-presuntas-agresiones-sexuales-menores-tres-seis-anos-escuela-infantil-zaragoza_1_13755126.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: número de menores",
+     "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/23/procesados-dos-trabajadores-guarderia-zaragoza-presuntas-agresiones-sexuales-once-menores-entre-3-6-anos-2079757.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Zaragoza juzgados Ciudad de la Justicia",
+   "aviso": "Los procesados tienen derecho a la presunción de inocencia. Las fuentes no coinciden sobre febrero: El País habla de una citación para declarar el día 3 y Heraldo de Aragón, de juicio a partir de ese mes.",
+   "id": "80c9dc4112",
+   "fecha": "2026-12-24T06:55:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Procesados un profesor y una profesora de la Escuela Waldorf Munay de Zaragoza por delitos sexuales contra menores de entre 3 y 6 años",
+     "url": "https://elpais.com/sociedad/2026-12-23/procesados-un-profesor-y-una-profesora-de-la-escuela-waldorf-munay-de-zaragoza-por-delitos-sexuales-contra-menores-de-entre-3-y-6-anos.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
+     "url": "https://www.eldiario.es/aragon/sociedad/procesados-presuntas-agresiones-sexuales-menores-tres-seis-anos-escuela-infantil-zaragoza_1_13755126.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Procesados dos trabajadores de una guardería de Zaragoza por presuntas agresiones sexuales a once menores de entre 3 y 6 años",
+     "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/23/procesados-dos-trabajadores-guarderia-zaragoza-presuntas-agresiones-sexuales-once-menores-entre-3-6-anos-2079757.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Asamblea General nombra a Catherine Pollard secretaria general en funciones de la ONU",
+   "entradilla": "La diplomática guyanesa dirigirá Naciones Unidas del 1 de enero al 28 de febrero de 2027. Es la primera mujer al frente de la organización.",
+   "que_ha_pasado": [
+    "La Asamblea General la nombró por aclamación (Diario de Sevilla) y Pollard ya ha jurado el cargo (Europa Press).",
+    "Sustituirá de forma provisional a António Guterres.",
+    "Los cinco miembros permanentes del Consejo de Seguridad no se han puesto de acuerdo sobre el sucesor tras 11 rondas de sondeos (elDiario.es).",
+    "El Consejo de Seguridad había recomendado su nombramiento el lunes."
+   ],
+   "por_que_importa": "La ONU evita quedarse sin dirección el 1 de enero, pero sigue pendiente elegir a la persona que la dirigirá de forma permanente.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "onu",
+    "catherine pollard",
+    "antónio guterres",
+    "consejo de seguridad"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Cambia la dirección de la principal organización internacional, aunque de forma provisional y con poco efecto directo en España.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Que una mujer dirija por fin la ONU es un avance que llega tarde. El bloqueo muestra que el poder de las cinco potencias permanentes necesita una reforma.",
+    "centro": "La solución garantiza la continuidad de la institución durante dos meses. Falta saber si ese plazo bastará para que las cinco potencias acuerden un nombre.",
+    "derecha": "El nombramiento evita un vacío, pero el bloqueo refleja los problemas de eficacia de la ONU. La próxima dirección debería centrarse en resultados y en el buen uso de los fondos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Apoya el papel de la ONU y es previsible que respalde una transición ordenada."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende el multilateralismo y la presencia de mujeres en los puestos de dirección."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es crítico con la influencia de la ONU y su agenda sobre los Estados."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Apoya a la ONU y pide reformar el Consejo de Seguridad."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Puede valorar el nombramiento, pero critica el poder de veto de las grandes potencias."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: jura del cargo y fechas",
+     "url": "https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: falta de acuerdo en el Consejo de Seguridad",
+     "url": "https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: nombramiento por aclamación",
+     "url": "https://www.diariodesevilla.es/mundo/catherine-pollard-sera-secretaria-general_0_2008809719.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "United Nations General Assembly hall",
+   "aviso": null,
+   "id": "3e9df3c00e",
+   "fecha": "2026-12-24T06:55:30+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU",
+     "url": "https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard",
+     "url": "https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Catherine Pollard será la secretaria general interina de la ONU hasta febrero de 2027",
+     "url": "https://www.diariodesevilla.es/mundo/catherine-pollard-sera-secretaria-general_0_2008809719.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/1280px-United_Nations_General_Assembly_Hall_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Basil D Soufi",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El juez del caso Plus Ultra envía dos piezas secretas a otro juzgado y la Fiscalía ve decaída su competencia",
+   "entradilla": "Anticorrupción sostiene que José Luis Calama ya no es competente para investigar al expresidente José Luis Rodríguez Zapatero. Pide que la causa pase al juez Ismael Moreno.",
+   "que_ha_pasado": [
+    "Las dos piezas eran ramificaciones secretas de la investigación (El País).",
+    "La Fiscalía entiende que, tras ese envío, el juez ha perdido la competencia sobre el caso.",
+    "Según infoLibre, el juez ha revelado maniobras de Anticorrupción para apartarlo del sumario.",
+    "El País recoge desacuerdos previos, como el rechazo al registro de la casa de Zapatero y el posible delito de malversación.",
+    "La causa investiga delitos como tráfico de influencias y blanqueo por la ayuda pública de 53 millones a la aerolínea."
+   ],
+   "por_que_importa": "La decisión fijará qué juez dirige una causa que afecta a un expresidente del Gobierno y al uso de 53 millones de euros públicos.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "plus ultra",
+    "josé luis rodríguez zapatero",
+    "anticorrupción",
+    "audiencia nacional",
+    "josé luis calama"
+   ],
+   "impacto": 6,
+   "impacto_motivo": "Afecta a la investigación a un expresidente y al control del dinero público, aunque se trata de una cuestión de procedimiento.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La causa debe llevarla el juez que marque la ley, sin decisiones que parezcan buscar un resultado. Los investigados, también un expresidente, tienen derecho a un proceso con todas las garantías.",
+    "centro": "Las discrepancias entre un juez y la Fiscalía son parte del sistema y las resuelven los tribunales. Lo importante es que se aclare pronto quién es competente y que la investigación no se retrase.",
+    "derecha": "Hay 53 millones de dinero público en juego y se debe investigar hasta el final. Un cambio de juez a mitad de la causa podría frenarla, por lo que debe estar muy bien justificado."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Pide que se investigue el rescate hasta el final y es previsible que recele de un cambio de juez."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Es previsible que defienda la presunción de inocencia de Zapatero y el respeto a los tribunales."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Es previsible que rechace apartar al juez, por ver en ello un riesgo para la investigación."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "No consta una posición sobre la disputa de competencia en el material consultado."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "No consta una posición sobre la disputa de competencia en el material consultado."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: envío de las piezas y desacuerdos previos",
+     "url": "https://elpais.com/espana/2026-12-24/del-rechazo-al-registro-de-la-casa-de-zapatero-a-la-malversacion-las-fricciones-entre-anticorrupcion-y-el-juez-por-el-caso-plus-ultra.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: petición de la Fiscalía",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "infoLibre: versión del juez y delitos investigados",
+     "url": "https://www.infolibre.es/justicia/juez-caso-plus-ultra-desvela-maniobras-anticorrupcion-quitarle-sumario_1_2243256.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Caso Plus Ultra: investigación sobre el rescate de la aerolínea",
+    "motivo": "Se investiga una ayuda pública de 53 millones y a un expresidente del Gobierno. No figura en el registro."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": "Es una causa en fase de instrucción: los investigados tienen derecho a la presunción de inocencia. La disputa sobre la competencia no está resuelta.",
+   "id": "d4cb98bcfc",
+   "fecha": "2026-12-24T06:55:30+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Del rechazo al registro de la casa de Zapatero a la malversación: las fricciones entre Anticorrupción y el juez por el ‘caso Plus Ultra’",
+     "url": "https://elpais.com/espana/2026-12-24/del-rechazo-al-registro-de-la-casa-de-zapatero-a-la-malversacion-las-fricciones-entre-anticorrupcion-y-el-juez-por-el-caso-plus-ultra.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
+     "url": "https://www.infolibre.es/justicia/juez-caso-plus-ultra-desvela-maniobras-anticorrupcion-quitarle-sumario_1_2243256.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 0,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Aday Mara logra 25 puntos con los Thunder, su mejor partido en la NBA",
+   "entradilla": "El pívot aragonés sumó también siete rebotes y siete asistencias en la victoria de Oklahoma City contra los Pelicans en Nueva Orleans.",
+   "que_ha_pasado": [
+    "Mara terminó con 25 puntos, siete rebotes y siete asistencias (El País).",
+    "El País y AS coinciden en que es su mejor actuación en la NBA.",
+    "Los Thunder ganaron el partido como visitantes."
+   ],
+   "por_que_importa": "Consolida a un jugador español en la mejor liga de baloncesto del mundo.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "aday mara",
+    "nba",
+    "oklahoma city thunder",
+    "baloncesto"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Es una noticia deportiva sin efectos prácticos para la mayoría.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: estadísticas del partido",
+     "url": "https://elpais.com/us/2026-12-24/aday-mara-firma-el-mejor-partido-de-su-carrera-en-la-nba.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: triunfo en Nueva Orleans",
+     "url": "https://as.com/baloncesto/nba/aday-mara-firma-su-mejor-noche-en-la-nba-f202612-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Oklahoma City Thunder arena",
+   "aviso": null,
+   "id": "6d09372f07",
+   "fecha": "2026-12-24T06:55:30+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Aday Mara firma el mejor partido de su carrera en la NBA",
+     "url": "https://elpais.com/us/2026-12-24/aday-mara-firma-el-mejor-partido-de-su-carrera-en-la-nba.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Aday Mara firma su mejor noche en la NBA",
+     "url": "https://as.com/baloncesto/nba/aday-mara-firma-su-mejor-noche-en-la-nba-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Aday Mara, un ‘loco’ que aterroriza a la NBA: exhibición bestial y récord sin despeinarse",
+     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261224/1004266502/aday-mara-loco-aterroriza-nba-exhibicion-bestial-record-despeinarse.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Supremo da la razón a un torero que pedía recuperar una casa cedida a su mozo de espadas en 1971",
+   "entradilla": "El tribunal confirma el desahucio de los hijos del antiguo empleado, que ocupaban la vivienda. El propietario presentó la demanda en 2022.",
+   "que_ha_pasado": [
+    "El dueño permitió durante años que su mozo de espadas viviera allí con su esposa sin pagar alquiler (El Mundo).",
+    "Tras ellos, la casa la ocupaban los hijos.",
+    "El Supremo da prioridad a la inscripción en el Registro de la Propiedad (El Confidencial).",
+    "Existe otra resolución sobre el inmueble que todavía se puede recurrir, según El Confidencial."
+   ],
+   "por_que_importa": "Orienta casos parecidos: viviendas cedidas gratis durante décadas en las que el propietario inscrito pide recuperar el uso.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "tribunal supremo",
+    "desahucio",
+    "vivienda",
+    "registro de la propiedad"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a una familia, aunque el criterio puede servir en otros casos de viviendas cedidas.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Una familia que ha vivido décadas en una casa merece protección y tiempo para encontrar otra. La ley debería tener más en cuenta el arraigo y la relación laboral que dio origen a la cesión.",
+    "centro": "El fallo da seguridad sobre el valor del Registro, pero no borra el coste personal de dejar un hogar de décadas. Un acuerdo por escrito desde el principio habría evitado el pleito.",
+    "derecha": "Ceder una casa de forma gratuita no significa perderla. Proteger al propietario inscrito da seguridad jurídica y anima a seguir prestando o alquilando viviendas."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: origen de la cesión y demanda de 2022",
+     "url": "https://www.elmundo.es/madrid/2026/12/24/6b2cbbd921efa0756e8b45ac.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: peso de la inscripción registral",
+     "url": "https://www.elconfidencial.com/espana/madrid/2026-12-24/supremo-confirma-desahucio-vivienda-torero-1tna-1tps_4493650/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: fallo del Supremo",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-24/supremo-torero-desahucie-hijos-mozo-espadas/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tribunal Supremo Madrid",
+   "aviso": null,
+   "id": "177dca3646",
+   "fecha": "2026-12-24T06:55:30+00:00",
+   "fuentes": [
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Supremo confirma el desahucio de la vivienda que un torero entregó a su mozo en 1971",
+     "url": "https://www.elconfidencial.com/espana/madrid/2026-12-24/supremo-confirma-desahucio-vivienda-torero-1tna-1tps_4493650/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Supremo da la razón a un torero que reclamó el desahucio de una casa que cedió a su mozo de espadas en 1971 y ocupaban los hijos",
+     "url": "https://www.elmundo.es/madrid/2026/12/24/6b2cbbd921efa0756e8b45ac.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Supremo avala que un torero desahucie a los hijos de su antiguo mozo de espadas",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-24/supremo-torero-desahucie-hijos-mozo-espadas/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Rey pronuncia esta noche a las 21:00 su decimotercer discurso de Navidad",
+   "entradilla": "Felipe VI se dirige a los ciudadanos este jueves 24 de diciembre. El mensaje llega con un Gobierno en funciones y a pocos días de la ronda de consultas.",
+   "que_ha_pasado": [
+    "Es su decimotercer discurso de Nochebuena desde que accedió al trono (Diario de Sevilla).",
+    "Se podrá ver en directo por televisión.",
+    "Dos cadenas de televisión no lo emitirán, según Las Provincias.",
+    "El Rey recibirá a los partidos el 28 y 29 de diciembre para proponer un candidato a la investidura."
+   ],
+   "por_que_importa": "Es el mensaje anual del jefe del Estado y este año coincide con el cambio de Gobierno.",
+   "categoria": "politica",
+   "etiquetas": [
+    "felipe vi",
+    "discurso de navidad",
+    "casa real",
+    "nochebuena"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Es un acto institucional seguido en todo el país, sin efectos prácticos directos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: hora y número de discurso",
+     "url": "https://www.diariodesevilla.es/espana/discurso-navidad-rey-2026-horario_0_2008811264.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: contexto político",
+     "url": "https://www.elconfidencial.com/espana/2026-12-24/discurso-navidad-rey-horario-donde-ver-tv-directo-mensaje-felipe-vi-1qrt_4493047/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Las Provincias: cadenas que no lo emiten",
+     "url": "https://www.lasprovincias.es/culturas/tv/hora-mensaje-rey-felipe-television-20261223123738-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Felipe VI de España",
+   "aviso": null,
+   "id": "5687683db5",
+   "fecha": "2026-12-24T06:55:30+00:00",
+   "fuentes": [
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Discurso de Navidad del Rey: horario y dónde ver por TV en directo el mensaje de Felipe VI",
+     "url": "https://www.elconfidencial.com/espana/2026-12-24/discurso-navidad-rey-horario-donde-ver-tv-directo-mensaje-felipe-vi-1qrt_4493047/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Discurso de Navidad del Rey 2026: horario y dónde verlo en directo",
+     "url": "https://www.diariodesevilla.es/espana/discurso-navidad-rey-2026-horario_0_2008811264.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "A qué hora es el mensaje del rey Felipe VI y que dos televisiones no lo van a emitir",
+     "url": "https://www.lasprovincias.es/culturas/tv/hora-mensaje-rey-felipe-television-20261223123738-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/MWC_26_-_Felipe_VI_de_Espa%C3%B1a_-_s.png/1280px-MWC_26_-_Felipe_VI_de_Espa%C3%B1a_-_s.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Jorge Jaramillo",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:MWC_26_-_Felipe_VI_de_Espa%C3%B1a_-_s.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Detenidas dos mujeres en Huesca, acusadas de usar a sus hijos menores para vender droga",
+   "entradilla": "La Policía Nacional sostiene que llevaban a cuatro menores, dos de ellos bebés, para no levantar sospechas. Vendían en la calle, según la investigación.",
+   "que_ha_pasado": [
+    "Las dosis se preparaban en una vivienda del Casco Antiguo (Heraldo de Aragón).",
+    "La Policía ha intervenido más de 150 gramos de droga y 480 euros en efectivo.",
+    "La presencia de los niños daba apariencia de normalidad a las ventas, según 20minutos."
+   ],
+   "por_que_importa": "Afecta a la seguridad del barrio y, sobre todo, a la protección de cuatro menores.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "huesca",
+    "policía nacional",
+    "drogas",
+    "menores"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Es un caso local, con cuatro menores en situación de riesgo.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: vivienda, droga y dinero intervenidos",
+     "url": "https://www.heraldo.es/noticias/aragon/huesca/2026/12/23/detenidas-dos-mujeres-huesca-por-utilizar-sus-hijos-entre-ellos-bebes-para-vender-cocaina-2079622.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: número de menores",
+     "url": "https://www.larazon.es/sociedad/policia-detiene-dos-mujeres-que-usaban-sus-hijos-pequenos-vender-droga_202612236b2c20dfe379b114e4e361de.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: forma de actuar",
+     "url": "https://www.20minutos.es/aragon/huesca/detenidas-dos-mujeres-huesca-por-utilizar-sus-hijos-menores-para-vender-droga-entre-ellos-un-bebe_7077401_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Huesca casco antiguo",
+   "aviso": "Las detenidas tienen derecho a la presunción de inocencia. Las fuentes no dicen cuál es la situación actual de los menores.",
+   "id": "64fa551d84",
+   "fecha": "2026-12-24T06:55:31+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenidas dos mujeres por utilizar a sus hijos, entre ellos bebés, para vender cocaína",
+     "url": "https://www.heraldo.es/noticias/aragon/huesca/2026/12/23/detenidas-dos-mujeres-huesca-por-utilizar-sus-hijos-entre-ellos-bebes-para-vender-cocaina-2079622.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenidas dos mujeres en Huesca por utilizar a sus hijos menores para vender droga, entre ellos a un bebé",
+     "url": "https://www.20minutos.es/aragon/huesca/detenidas-dos-mujeres-huesca-por-utilizar-sus-hijos-menores-para-vender-droga-entre-ellos-un-bebe_7077401_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía detiene a dos mujeres que usaban a sus hijos pequeños para vender droga",
+     "url": "https://www.larazon.es/sociedad/policia-detiene-dos-mujeres-que-usaban-sus-hijos-pequenos-vender-droga_202612236b2c20dfe379b114e4e361de.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Rodri dice que llega al Barça para ayudar a ganar la Champions",
+   "entradilla": "El centrocampista habló este miércoles de sus objetivos con el club. Cree que el equipo está cerca de lograr cosas importantes.",
+   "que_ha_pasado": [
+    "Rodri dijo que viene a «dar un empujón que sirva para ganar la Champions que se le resiste al Barça», según Marca.",
+    "El jugador asegura que están cerca de conseguir cosas importantes.",
+    "La información recibida no detalla las condiciones de su llegada."
+   ],
+   "por_que_importa": "Interesa a los aficionados del Barcelona y a quienes siguen la Champions.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "rodri",
+    "fc barcelona",
+    "champions",
+    "fútbol"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Es una declaración deportiva sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Marca: declaraciones del jugador",
+     "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Camp Nou stadium",
+   "aviso": "Información de un solo medio, Marca.",
+   "id": "425f5e38a3",
+   "fecha": "2026-12-24T06:55:31+00:00",
+   "fuentes": [
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+     "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
     "derecha": 0
    },
    "imagen": null,
