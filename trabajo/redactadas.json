@@ -1,803 +1,761 @@
 {
- "dbcf24bd23": {
-  "titular": "El PSOE estudiará ir al Constitucional si el Congreso elimina el uso de las lenguas cooficiales",
-  "entradilla": "El diputado socialista Alfonso Rodríguez Gómez de Celis dijo este jueves que su partido analiza un recurso. Dependerá de que la Cámara retire la traducción simultánea.",
+ "e80292f252": {
+  "titular": "El Rey pide «respeto y concordia» en la nueva legislatura y no normalizar la división",
+  "entradilla": "Felipe VI pronunció este jueves su mensaje de Navidad, a las puertas de un cambio de Gobierno. Pidió también un debate sobre inmigración «con profundidad y sosiego».",
   "que_ha_pasado": [
-   "El PSOE sostiene que está en juego un derecho fundamental, según 20minutos.",
-   "Gómez de Celis afirmó que «todas las nacionalidades se tienen que ver reflejadas en todas las instancias del Estado» (Diario de Sevilla).",
-   "Europa Press atribuye a la presidenta del Congreso, Cayetana Álvarez de Toledo (PP), la intención de eliminar la traducción con «pinganillos».",
-   "El diputado criticó también la propuesta de reducir las asignaciones a los grupos parlamentarios.",
-   "Partidos independentistas han avisado de que seguirán usando el catalán y el euskera (Libertad Digital)."
+   "Afirmó que «normalizar el enfrentamiento y la división es fallar como sociedad» (El Mundo).",
+   "Apeló a la «concordia sin renunciar al debate de ideas» (La Vanguardia).",
+   "Reconoció la inquietud de los españoles por la vivienda (Europa Press).",
+   "Reiteró su compromiso con Ceuta y Melilla y recordó a las víctimas de los accidentes de Adamuz y Urda (La Razón)."
   ],
-  "por_que_importa": "Decide en qué lenguas pueden intervenir los diputados y cómo se refleja en el Congreso la pluralidad lingüística de España.",
+  "por_que_importa": "Es el principal mensaje anual del jefe del Estado y llega cuando arranca la legislatura. No tiene efectos legales, pero señala los asuntos que la Corona considera prioritarios.",
   "categoria": "politica",
   "etiquetas": [
-   "lenguas cooficiales",
-   "congreso",
-   "psoe",
-   "tribunal constitucional",
-   "cayetana álvarez de toledo"
+   "felipe vi",
+   "mensaje de navidad",
+   "convivencia",
+   "inmigración",
+   "vivienda"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta al funcionamiento de una institución clave y a los hablantes de varias lenguas, pero el cambio aún no está aprobado.",
+  "impacto": 5,
+  "impacto_motivo": "Lo pronuncia una institución clave del Estado, aunque no conlleva medidas.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "El catalán, el gallego y el euskera son lenguas oficiales en sus territorios y el Congreso representa a todo el país. Retirar la traducción sería un retroceso en derechos ya ejercidos. Acudir al Constitucional es la vía adecuada para defenderlos.",
-   "centro": "Es razonable reconocer la pluralidad lingüística y también debatir cómo se organiza el trabajo de la Cámara. Falta conocer el texto concreto de la reforma. Sin él, no se puede valorar si hay base para un recurso.",
-   "derecha": "Todos los diputados comparten el español, así que la traducción es un gasto evitable y dificulta el debate directo. Las lenguas cooficiales ya están protegidas en sus comunidades. La Cámara puede cambiar su Reglamento con la mayoría necesaria."
+   "izquierda": "Es positivo que hable de vivienda y pida serenidad al debatir sobre inmigración. Para una parte de la izquierda, esos problemas exigen políticas concretas más que llamamientos. También hay quien cuestiona que esa voz corresponda a un cargo hereditario.",
+   "centro": "El mensaje pide respeto a todos sin señalar a nadie, como corresponde a un papel arbitral. Su efecto dependerá de lo que hagan los partidos. Falta ver si el tono de la legislatura cambia.",
+   "derecha": "La Corona ejerce su función de símbolo de unidad y recuerda el valor del pacto constitucional. El compromiso con Ceuta y Melilla refuerza la integridad territorial. Pedir concordia no impide un debate firme sobre inmigración."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "a favor",
-    "argumento": "Es previsible que defienda el español como lengua común de trabajo en la Cámara."
+    "argumento": "Defiende el papel de la Corona y el espíritu de la Constitución."
    },
    {
     "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Considera muy grave revertir el uso de estas lenguas y estudia un recurso."
+    "postura": "a favor",
+    "argumento": "Suele respaldar los llamamientos del Rey a la convivencia y al respeto institucional."
    },
    {
     "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Defiende que en el Congreso se use solo el español, la lengua común."
+    "postura": "con matices",
+    "argumento": "Apoya la Monarquía, pero defiende una política migratoria más estricta y es previsible que lo subraye."
    },
    {
     "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Apoya el plurilingüismo en las instituciones del Estado."
+    "postura": "con matices",
+    "argumento": "Puede compartir la preocupación por la vivienda, aunque su espacio político es mayoritariamente republicano."
    },
    {
     "partido": "podemos",
     "postura": "en contra",
-    "argumento": "Defiende el carácter plurinacional de España y el uso de todas sus lenguas."
+    "argumento": "Es republicano y crítico con el papel político de la Corona."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: declaraciones de Gómez de Celis",
-    "url": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html"
+    "descripcion": "Europa Press: división, inmigración y vivienda",
+    "url": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: valoración del PSOE",
-    "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
+    "descripcion": "El País: resumen del mensaje",
+    "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: cita sobre las nacionalidades",
-    "url": "https://www.diariodesevilla.es/espana/psoe-estudiara-acudir-constitucional-si-prohiben-lenguas_0_2008811834.html"
+    "descripcion": "La Vanguardia: llamamiento a la concordia",
+    "url": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Libertad Digital: aviso de los partidos independentistas",
-    "url": "https://www.libertaddigital.com/espana/2026-12-24/el-psoe-amenaza-con-ir-al-constitucional-si-pp-y-vox-prohiben-los-pinganillos-7509570/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "descripcion": "El Mundo: cita sobre el enfrentamiento",
+    "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: Ceuta, Melilla y víctimas de accidentes",
+    "url": "https://www.larazon.es/espana/rey-llama-concordia-respeto-puertas-nueva-etapa-politica_202612246b2d7af3182d56027db82865.html"
    }
   ],
   "registro": [],
-  "sugerencia_registro": {
-   "tipo": "medida",
-   "titulo": "Reforma del uso de las lenguas cooficiales en el Congreso",
-   "motivo": "Conviene seguir si se aprueba el cambio y si acaba en el Tribunal Constitucional."
-  },
-  "busqueda_imagen": "Congreso de los Diputados hemiciclo",
-  "aviso": "La reforma no está aprobada y el PSOE no ha presentado ningún recurso. Las posturas de los partidos son estimaciones."
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palacio de la Zarzuela",
+  "aviso": "Las posturas de los partidos son estimaciones."
  },
- "34cfc902c0": {
-  "titular": "Un ciberataque a un proveedor de Endesa expone datos personales de clientes, pero no los bancarios",
-  "entradilla": "Endesa ha avisado a sus clientes por correo electrónico. La compañía conoció el incidente el 9 de diciembre y lo ha notificado a la Agencia Española de Protección de Datos.",
+ "497bebcd9a": {
+  "titular": "Un tribunal de Ámsterdam prohíbe a Meta vender sus gafas inteligentes en Países Bajos",
+  "entradilla": "La prohibición es cautelar y tiene efecto inmediato desde este jueves. El tribunal considera que las gafas vulneran la privacidad porque facilitan grabar a otras personas sin que lo sepan.",
   "que_ha_pasado": [
-   "El proveedor atacado presta el servicio de firma digital de contratos (elDiario.es).",
-   "El ataque permitió extraer nombres, apellidos y números de teléfono (Libertad Digital).",
-   "Endesa asegura que la información bancaria no se ha visto comprometida.",
-   "La Guardia Civil recomienda, ante avisos de este tipo, no abrir enlaces inesperados, no compartir claves y llamar uno mismo al número oficial (Maldita.es)."
+   "Afecta a los modelos propios de Meta y a los desarrollados con Ray-Ban y Oakley (Xataka).",
+   "El tribunal ve poco eficaz la luz LED que avisa de que se está grabando (El País).",
+   "También veta tratar imágenes y sonidos que permitan identificar a personas, incluido su uso para entrenar inteligencia artificial (La Razón).",
+   "Las multas previstas llegan a 10 millones de euros (Heraldo de Aragón).",
+   "El Gobierno neerlandés se ha mostrado contrario a la medida (La Vanguardia)."
   ],
-  "por_que_importa": "Los clientes afectados pueden recibir llamadas o mensajes fraudulentos de quien se haga pasar por la compañía.",
+  "por_que_importa": "Fija un límite judicial a dispositivos que graban en la calle sin que se note. La decisión solo se aplica en Países Bajos, pero puede influir en el debate en otros países.",
   "categoria": "tecnologia",
   "etiquetas": [
-   "endesa",
-   "ciberataque",
-   "protección de datos",
-   "ciberseguridad",
-   "consumidores"
+   "meta",
+   "gafas inteligentes",
+   "privacidad",
+   "países bajos",
+   "inteligencia artificial"
   ],
   "impacto": 5,
-  "impacto_motivo": "Puede afectar a un colectivo amplio de consumidores, aunque sin datos bancarios expuestos según la empresa.",
-  "ambito": "nacional",
+  "impacto_motivo": "Afecta a los consumidores neerlandeses y a la privacidad de terceros; en España no tiene efecto directo.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "Las grandes empresas deben responder de los datos que ceden a sus proveedores. Los clientes tienen derecho a saber pronto qué se ha filtrado. Hacen falta controles y sanciones que incentiven la prevención.",
-   "centro": "La empresa ha avisado a los clientes y al organismo competente. Falta saber cuántas personas están afectadas y por qué el aviso ha trascendido dos semanas después de detectarse el incidente.",
-   "derecha": "La empresa también es víctima de un delito y ha informado a clientes y autoridades. La prioridad debe ser perseguir a los atacantes y reforzar la ciberseguridad, sin añadir trabas que no mejoren la protección."
+   "izquierda": "La intimidad de quien pasa por la calle pesa más que el negocio de una gran tecnológica. Quien es grabado no ha dado su consentimiento. Que un tribunal actúe antes de que el producto se generalice protege a todos.",
+   "centro": "El riesgo para la privacidad es real y el dispositivo también tiene usos legítimos. La medida es cautelar, así que falta la decisión de fondo. Queda por saber si bastaría con un aviso de grabación más visible.",
+   "derecha": "Hay que proteger la intimidad, pero prohibir un producto entero puede ser desproporcionado si cabe corregirlo. Conviene perseguir el mal uso y no la tecnología. Europa se arriesga a perder innovación si veta antes de regular con claridad."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Es previsible que pida reforzar la ciberseguridad con colaboración entre empresas y Estado."
+    "argumento": "Es previsible que busque equilibrar la protección de datos con la innovación."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Defiende la supervisión de la Agencia de Protección de Datos y la información a los afectados."
+    "postura": "a favor",
+    "argumento": "Ha defendido poner límites a las grandes tecnológicas y proteger los derechos digitales."
    },
    {
     "partido": "vox",
     "postura": "sin posición clara",
-    "argumento": "No consta una posición sobre este incidente."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Suele pedir más obligaciones a las grandes empresas en la protección de los consumidores."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Es crítico con las grandes eléctricas y es previsible que pida responsabilidades."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: fecha del incidente y tipo de proveedor",
-    "url": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: datos extraídos",
-    "url": "https://www.libertaddigital.com/libremercado/2026-12-24/un-ciberataque-a-un-proveedor-de-endesa-compromete-los-datos-de-sus-clientes-7509511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: comunicación de Endesa a sus clientes",
-    "url": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Maldita.es: consejos de seguridad",
-    "url": "https://maldita.es/desinfo/20261224/endesa-ha-sufrido-un-ciberataque-que-ha-permitido-acceder-a-algunos-datos-de-sus-clientes/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Endesa sede Madrid",
-  "aviso": "Los resúmenes consultados no indican cuántos clientes están afectados. La dirección web de la noticia de 20minutos menciona también el DNI, un dato que no aparece en el resto de la información recibida."
- },
- "0e434ea3fa": {
-  "titular": "La DGT amplía los plazos de multas y trámites hasta restablecer el servicio tras el ciberataque",
-  "entradilla": "La Dirección General de Tráfico publicó este jueves la resolución. Tiene efecto desde el 22 de diciembre y cubre las gestiones de vehículos, conductores y sanciones.",
-  "que_ha_pasado": [
-   "La DGT sufrió el ciberataque el lunes 21 de diciembre.",
-   "La sede electrónica y la aplicación de Tráfico siguen suspendidas sin fecha de vuelta (El País).",
-   "Las multas pagadas fuera de plazo durante la interrupción no tendrán recargo (El Confidencial).",
-   "Los conductores podrán renovar más tarde el permiso sin que pierda vigencia, según el mismo medio.",
-   "La ampliación durará hasta que los servicios puedan funcionar de forma segura (20minutos)."
-  ],
-  "por_que_importa": "Quien tenga una multa, una renovación o un trámite de vehículo pendiente dispone de más tiempo. Las sanciones no se anulan.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "dgt",
-   "ciberataque",
-   "multas",
-   "carné de conducir",
-   "trámites"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "La DGT gestiona trámites de millones de conductores y sus servicios digitales siguen suspendidos.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "La ampliación protege a los ciudadanos, que no deben pagar por un fallo ajeno. El ataque muestra que hay que invertir en servicios públicos digitales seguros y mantener la atención presencial.",
-   "centro": "Ampliar los plazos es una respuesta lógica y evita perjuicios inmediatos. Falta saber cuándo volverá el servicio, cómo se produjo el ataque y si hay datos personales afectados.",
-   "derecha": "Es justo que los conductores no sufran recargos por un problema de la Administración. El Estado exige puntualidad al ciudadano y debe responder por la seguridad de sus sistemas y explicar lo ocurrido."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Es previsible que apoye la ampliación y pida explicaciones al Gobierno en funciones."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "La medida la adopta un organismo del Gobierno en funciones para evitar perjuicios a los ciudadanos."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Es previsible que vea bien no cobrar recargos y critique la gestión del Gobierno."
+    "argumento": "No consta una posición sobre este caso."
    },
    {
     "partido": "sumar",
     "postura": "a favor",
-    "argumento": "Es coherente con su defensa de que los fallos de la Administración no perjudiquen a los ciudadanos."
+    "argumento": "Defiende una regulación estricta de las grandes tecnológicas y del uso de datos personales."
    },
    {
     "partido": "podemos",
     "postura": "a favor",
-    "argumento": "Es previsible que respalde la medida y pida más inversión pública en sistemas propios."
+    "argumento": "Es crítico con el poder de las grandes plataformas digitales."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: resolución de la DGT",
-    "url": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html"
+    "descripcion": "El País: razones del tribunal",
+    "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: fecha de efecto y alcance",
-    "url": "https://www.abc.es/motor/economia/dgt-amplia-plazos-administrativos-tras-grave-ciberataque-20261224104123-nt.html"
+    "descripcion": "Xataka: alcance y modelos afectados",
+    "url": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Confidencial: permisos y recargos",
-    "url": "https://www.elconfidencial.com/espana/2026-12-24/dgt-amplia-plazos-tras-ciberataque-1tps_4493728/"
+    "descripcion": "La Razón: veto al tratamiento de datos",
+    "url": "https://www.larazon.es/sociedad/paises-bajos-prohibe-meta-vender-sus-gafas-inteligentes-pais_202612246b2d4319182d56027db81469.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: servicios suspendidos",
-    "url": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html"
+    "descripcion": "Heraldo de Aragón: efecto inmediato y multas",
+    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/tribunal-amsterdam-prohibe-meta-vender-gafas-inteligentes-paises-bajos-2079854.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: posición del Gobierno neerlandés",
+    "url": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Dirección General de Tráfico",
-  "aviso": null
+  "busqueda_imagen": "Ray-Ban Meta smart glasses",
+  "aviso": "La prohibición es cautelar. Las posturas de los partidos son estimaciones."
  },
- "cab7ab6cc7": {
-  "titular": "Termina en Cartagena la extracción de 7.000 toneladas de gasóleo del buque Med Emre",
-  "entradilla": "El vaciado de los tanques de carga del barco, naufragado en Ibiza, acabó este jueves. Quedan por retirar otras 190 toneladas de hidrocarburos.",
+ "9dfd7f1a31": {
+  "titular": "Un juzgado de Badalona admite una querella contra el alcalde Albiol (PP) por presunta discriminación",
+  "entradilla": "La presentaron Guanyem Badalona y la CUP por las declaraciones de Xavier García Albiol sobre migrantes. Admitirla abre una investigación; no supone una condena ni una acusación formal.",
   "que_ha_pasado": [
-   "Los trabajos se retrasaron por el mal tiempo (El País).",
-   "En la zona de máquinas quedan unas 50 toneladas de fuel y 140 de gasóleo para consumo del propio buque (La Razón).",
-   "Los buzos retirarán ese combustible antes de enderezar el barco (El Confidencial).",
-   "El Liliun Theresa, que ha recibido la carga, saldrá de la dársena de Escombreras para descargarla en Barcelona (La Vanguardia)."
+   "El caso lo lleva el Tribunal de Instancia número 2 de Badalona (Heraldo de Aragón).",
+   "Los querellantes sostienen que hay un «patrón comunicativo reiterado» que asocia a los migrantes con delincuencia e inseguridad (El Mundo).",
+   "El juzgado ha pedido a los Mossos un informe sobre el discurso político del alcalde (20minutos).",
+   "La Fiscalía ya archivó otra causa por delito de odio por las mismas afirmaciones, según elDiario.es."
   ],
-  "por_que_importa": "La operación reduce el riesgo de un vertido en el Mediterráneo, con efectos en la pesca, el turismo y el medio marino.",
-  "categoria": "medioambiente",
-  "etiquetas": [
-   "med emre",
-   "cartagena",
-   "ibiza",
-   "vertidos",
-   "transporte marítimo"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Aleja un riesgo ambiental importante para la costa mediterránea, aunque la operación no ha terminado.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "La retirada muestra el valor de contar con medios para proteger el mar. Conviene exigir más controles a los buques que transportan combustible y que el responsable asuma los costes.",
-   "centro": "La parte con más combustible está resuelta y es una buena noticia. Quedan 190 toneladas y el enderezamiento del barco, además de conocer las causas y el coste.",
-   "derecha": "La operación técnica ha cumplido su objetivo principal. Lo importante ahora es terminar con seguridad, recuperar la actividad normal del puerto y aplicar las normas marítimas que ya existen."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: fin de la extracción y retrasos",
-    "url": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: combustible pendiente",
-    "url": "https://www.larazon.es/sociedad/finaliza-extraccion-gasoil-buque-med-emre_202612246b2d02f3187d0d4959bec79f.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: destino de la carga",
-    "url": "https://www.lavanguardia.com/vida/20261224/11716509/finaliza-extraccion-7-000-toneladas-gasoil-buque-med-emre-cartagena.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Confidencial: próximos pasos",
-    "url": "https://www.elconfidencial.com/espana/2026-12-24/extraccion-gasoleo-buque-med-emre-1tna-1tps_4493708/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Escombreras Cartagena puerto",
-  "aviso": null
- },
- "b5d2136e70": {
-  "titular": "Sánchez se despide de los militares en misiones en el exterior en su último mensaje navideño como presidente",
-  "entradilla": "El presidente del Gobierno en funciones habló por videoconferencia con las tropas con motivo de la Nochebuena. Dijo que «ha sido un inmenso honor».",
-  "que_ha_pasado": [
-   "España tiene cerca de 3.000 militares en misiones internacionales (Diario de Sevilla).",
-   "Sánchez agradeció su trabajo por «hacer que España sea un país querido y respetado en el resto del mundo» (20minutos).",
-   "Afirmó que a España le tocará «redoblar» su compromiso con la democracia y el derecho internacional.",
-   "Recordó a los 175 militares fallecidos en 37 años de misiones (Libertad Digital).",
-   "La ministra de Defensa en funciones, Margarita Robles, también se despidió de las Fuerzas Armadas."
-  ],
-  "por_que_importa": "Es un acto institucional que marca el final de una etapa de gobierno y reconoce la labor de los militares desplegados.",
-  "categoria": "politica",
-  "etiquetas": [
-   "pedro sánchez",
-   "fuerzas armadas",
-   "misiones internacionales",
-   "margarita robles",
-   "navidad"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Es un acto simbólico, sin cambios en las misiones ni en la política de defensa.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "El mensaje une el reconocimiento a los militares con la defensa del derecho internacional y los derechos humanos. Las misiones en el exterior tienen sentido cuando contribuyen a la paz.",
-   "centro": "El reconocimiento a las tropas es una tradición que comparten gobiernos de distinto signo. El mensaje no anuncia medidas. El compromiso exterior de España dependerá del próximo Ejecutivo.",
-   "derecha": "Los militares merecen el agradecimiento de todo el país, gobierne quien gobierne. Ese reconocimiento debe acompañarse de medios, buenas condiciones y una inversión en defensa estable."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Respalda a las Fuerzas Armadas y las misiones, y es crítico con la política de defensa del Gobierno saliente."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Reivindica el papel de España en las misiones internacionales."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Apoya a los militares y rechaza la gestión política de Sánchez."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Valora las misiones de paz y se opone a aumentar el gasto militar."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Es crítico con la OTAN y con el aumento del gasto en defensa."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: mensaje a las tropas",
-    "url": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: número de militares y despedida de Robles",
-    "url": "https://www.diariodesevilla.es/espana/pedro-sanchez-despide-tropas-exterior-honor_0_2008812273.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: recuerdo a los fallecidos",
-    "url": "https://www.libertaddigital.com/defensa/2026-12-24/sanchez-se-despide-por-videoconferencia-de-los-militares-desplegados-en-el-exterior-ha-sido-un-inmenso-honor-7509610/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: agradecimiento a los soldados",
-    "url": "https://www.20minutos.es/nacional/sanchez-se-despide-las-tropas-espanolas-exterior-su-ultimo-mensaje-navideno-ha-sido-un-inmenso-honor_7077472_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Fuerzas Armadas españolas misión",
-  "aviso": null
- },
- "b7a333330b": {
-  "titular": "Jorge Ventosa, jefe de producción de ‘El Hormiguero’, deja el programa después de 19 años",
-  "entradilla": "Pablo Motos lo despidió en los últimos minutos del programa del miércoles, el último del año. «Ha sido un honor trabajar contigo», le dijo.",
-  "que_ha_pasado": [
-   "Ventosa formaba parte del equipo fundacional del espacio de Antena 3 (AS).",
-   "La decisión de marcharse ha sido suya, según La Razón.",
-   "Era una de las personas del equipo que aparecían bailando al inicio de cada programa (Mundo Deportivo)."
-  ],
-  "por_que_importa": "Interesa a los seguidores del programa. No tiene efectos fuera del ámbito televisivo.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "el hormiguero",
-   "pablo motos",
-   "jorge ventosa",
-   "antena 3",
-   "televisión"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Es un relevo en el equipo de un programa de entretenimiento.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: despedida y decisión del productor",
-    "url": "https://www.larazon.es/television/programas/pablo-motos-emociona-decir-adios-jorge-ventosa-hormiguero_202612236b2c4ef9187d0d4959be7e35.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "AS: cargo y trayectoria",
-    "url": "https://as.com/tikitakas/television/pablo-motos-interrumpe-el-hormiguero-para-despedir-a-un-rostro-mitico-tras-19-anos-f202612-n/"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: homenaje en el programa",
-    "url": "https://elpais.com/television/2026-12-24/la-emotiva-despedida-sorpresa-de-pablo-motos-a-una-figura-clave-de-el-hormiguero-durante-19-anos-ha-sido-un-honor.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "television studio camera",
-  "aviso": null
- },
- "a661486221": {
-  "titular": "La Audiencia de Valencia excluye a una mujer de las víctimas de la dana, que pasan a ser 233",
-  "entradilla": "El tribunal no ve probada una relación de causa entre la riada y su muerte. Estima así un recurso de Emilio Argüeso, ex secretario autonómico de Emergencias e investigado en la causa.",
-  "que_ha_pasado": [
-   "La mujer, vecina de Catarroja, padecía leucemia y murió 14 días después de la riada (La Razón, El Debate).",
-   "La jueza instructora la había considerado víctima porque se quedó sin su máquina de oxígeno (La Vanguardia).",
-   "La Audiencia descarta que su muerte se debiera a la falta de oxígeno los días 29 y 30 de octubre de 2024 (El Español).",
-   "El auto archiva solo las actuaciones por este fallecimiento.",
-   "La jueza de Catarroja sigue investigando la gestión de la emergencia (elDiario.es)."
-  ],
-  "por_que_importa": "El número de víctimas delimita las muertes que se investigan en la causa. La decisión afecta también al reconocimiento que recibe su familia.",
+  "por_que_importa": "El caso puede ayudar a delimitar hasta dónde llega la libertad de expresión de un cargo público cuando habla de un colectivo.",
   "categoria": "justicia",
   "etiquetas": [
-   "dana",
-   "audiencia de valencia",
-   "emilio argüeso",
-   "catarroja",
-   "emergencias"
+   "xavier garcía albiol",
+   "badalona",
+   "migrantes",
+   "libertad de expresión",
+   "delito de discriminación"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a la causa judicial por una de las mayores catástrofes recientes en España, aunque no cambia su núcleo.",
-  "ambito": "autonomico",
+  "impacto": 4,
+  "impacto_motivo": "Afecta a un ayuntamiento concreto, aunque toca un debate de alcance general.",
+  "ambito": "local",
   "visiones": {
-   "izquierda": "La investigación sobre la gestión de la emergencia continúa y eso es lo esencial. Las familias de personas enfermas o dependientes merecen que se aclare cómo les afectó la falta de suministro.",
-   "centro": "Un tribunal superior ha revisado un punto concreto, como prevé el sistema de recursos. La decisión no prejuzga la responsabilidad de los investigados ni resta gravedad al resto de las muertes.",
-   "derecha": "La responsabilidad penal exige probar la relación entre los hechos y cada muerte. La Audiencia corrige a la instructora en ese punto y refuerza las garantías de los investigados."
+   "izquierda": "Un alcalde tiene una responsabilidad mayor al hablar de personas vulnerables. Vincular de forma repetida migración y delincuencia puede fomentar el rechazo hacia todo un colectivo. Es razonable que un juzgado lo examine.",
+   "centro": "Investigar no es condenar, y el informe de los Mossos aportará más datos. El archivo anterior de la Fiscalía es un elemento que hay que tener en cuenta. Un discurso puede ser criticable sin ser delito, y eso es lo que debe aclararse.",
+   "derecha": "Un alcalde debe poder hablar de los problemas de seguridad de su ciudad. La Fiscalía ya archivó una causa por las mismas afirmaciones. Llevar a los tribunales el discurso de un rival político puede limitar el debate público."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Es previsible que pida respeto a la decisión y que se investigue la actuación de todas las administraciones."
+    "postura": "en contra",
+    "argumento": "Es previsible que defienda la libertad de expresión de su alcalde y recuerde el archivo de la Fiscalía."
    },
    {
     "partido": "psoe",
     "postura": "con matices",
-    "argumento": "Respeta las resoluciones y pide que se depuren responsabilidades en la gestión de la Generalitat."
+    "argumento": "Suele criticar los discursos que vinculan inmigración y delincuencia y pedir respeto a la decisión judicial."
    },
    {
     "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Atribuye responsabilidades tanto al Gobierno central como al autonómico."
+    "postura": "en contra",
+    "argumento": "Rechaza que se investiguen penalmente opiniones sobre la inmigración."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Pone el acento en la reparación a las víctimas y en la responsabilidad de la Generalitat."
+    "postura": "a favor",
+    "argumento": "Defiende perseguir los discursos que considera discriminatorios."
    },
    {
     "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Pide responsabilidades políticas y penales por la gestión de la emergencia."
+    "postura": "a favor",
+    "argumento": "Pide actuar contra los mensajes que considera racistas en las instituciones."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: auto de la Audiencia y recurso de Argüeso",
-    "url": "https://www.eldiario.es/comunitat-valenciana/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia_1_13758025.html"
+    "descripcion": "Heraldo de Aragón: admisión a trámite de la querella",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/24/juzgado-badalona-admite-querella-albiol-discriminacion-migrantes-2079851.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Español: motivo de la decisión",
-    "url": "https://www.elespanol.com/valencia/20261224/victimas-mortales-dana-bajan-estimar-recurso-audiencia-valencia/1003744506662_0.html"
+    "descripcion": "El Mundo: contenido de la acusación",
+    "url": "https://www.elmundo.es/cataluna/2026/12/24/6b2d26abfdddffb3308b4578.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Vanguardia: criterio de la jueza instructora",
-    "url": "https://www.lavanguardia.com/local/valencia/20261224/11716451/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia.html"
+    "descripcion": "20minutos: informe pedido a los Mossos",
+    "url": "https://www.20minutos.es/cataluna/barcelona/un-juez-badalona-admite-una-querella-contra-xavier-garcia-albiol-por-presunta-discriminacion-inmigrantes_7077613_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Las Provincias: falta de nexo causal",
-    "url": "https://www.lasprovincias.es/sociedad/audiencia-valencia-reduce-233-victimas-dana-excluir-20261224104743-nt.html"
+    "descripcion": "elDiario.es: archivo previo de la Fiscalía",
+    "url": "https://www.eldiario.es/catalunya/jueza-badalona-investiga-albiol-declaraciones-migrantes-b9_1_13757634.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: argumentos de los querellantes",
+    "url": "https://www.lavanguardia.com/local/barcelones-nord/20261224/11716683/juzgado-badalona-abre-diligencias-albiol-declaraciones-migrantes.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": {
    "tipo": "juicio",
-   "titulo": "Causa por la gestión de la dana de octubre de 2024 en Valencia",
-   "motivo": "Investiga la respuesta a una emergencia con 233 víctimas mortales y tendrá recorrido durante años."
+   "titulo": "Causa contra Xavier García Albiol por sus declaraciones sobre migrantes",
+   "motivo": "Conviene seguir si la investigación se archiva o llega a juicio."
   },
-  "busqueda_imagen": "Ciudad de la Justicia Valencia",
-  "aviso": "La información procede de la prensa. No se ha podido consultar el auto."
+  "busqueda_imagen": "Ayuntamiento de Badalona",
+  "aviso": "Los medios no coinciden en el delito investigado: la mayoría habla de discriminación y elDiario.es, de delitos de odio. El alcalde conserva la presunción de inocencia. Las posturas de los partidos son estimaciones."
  },
- "6b365a8fb2": {
-  "titular": "Detenidos en Valencia cuatro responsables de una fundación por presunta financiación de Hamás",
-  "entradilla": "La Guardia Civil los acusa de desviar dinero recogido como ayuda humanitaria. La investigación la coordina la Audiencia Nacional y ha participado el CNI.",
+ "cf9aa14d23": {
+  "titular": "Adelante Andalucía, Bildu, ERC, Junts y BNG no irán a las consultas del Rey para la investidura",
+  "entradilla": "Adelante Andalucía comunicó este jueves que no acudirá por ser una «fuerza andalucista y republicana». El Debate suma a esa ausencia a otros cuatro partidos.",
   "que_ha_pasado": [
-   "Hubo tres detenciones en Valencia y una en Paterna (Europa Press).",
-   "Los cuatro son responsables de la Fundación Comité de Apoyo al Pueblo Palestino, según El Mundo.",
-   "En los registros de sus domicilios y de la sede se intervinieron más de 350.000 euros y material digital.",
-   "La Guardia Civil los relaciona con los Hermanos Musulmanes.",
-   "La investigación sigue abierta (ABC)."
+   "La ronda de consultas es previa a la investidura de Alberto Núñez Feijóo (PP), según El Debate.",
+   "Adelante Andalucía sostiene que la jefatura del Estado debe elegirse «democráticamente» y «no por herencia» (20minutos).",
+   "El partido califica la Monarquía de institución «antidemocrática y caduca» (Diario de Sevilla)."
   ],
-  "por_que_importa": "Si se confirma, habría donaciones para ayuda humanitaria usadas para financiar a una organización que la Unión Europea considera terrorista.",
-  "categoria": "justicia",
+  "por_que_importa": "El Rey escucha a los partidos antes de proponer candidato a presidir el Gobierno. Las ausencias dejan fuera de esa conversación la opinión directa de varios grupos.",
+  "categoria": "politica",
   "etiquetas": [
-   "hamás",
-   "guardia civil",
-   "audiencia nacional",
-   "valencia",
-   "terrorismo"
+   "ronda de consultas",
+   "felipe vi",
+   "adelante andalucía",
+   "investidura",
+   "monarquía"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a la seguridad y a la confianza en las donaciones humanitarias, con una investigación todavía abierta.",
+  "impacto": 4,
+  "impacto_motivo": "Toca un trámite institucional clave, pero es un gesto político sin efectos prácticos confirmados.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Si hubo desvío, debe perseguirse, porque perjudica a la población palestina que esperaba esa ayuda. Hay que respetar la presunción de inocencia y no extender la sospecha a quienes ayudan legalmente.",
-   "centro": "Hay indicios suficientes para detener, pero no una condena. Será la Audiencia Nacional quien valore las pruebas. Falta conocer cuánto dinero se habría desviado y la versión de los detenidos.",
-   "derecha": "Cortar la financiación es una de las formas más eficaces de combatir el terrorismo. La operación avala el trabajo de la Guardia Civil y el CNI, y aconseja vigilar mejor el destino de las donaciones."
+   "izquierda": "Un partido republicano puede expresar así su desacuerdo con una jefatura del Estado no elegida. Es una decisión coherente con lo que defiende ante sus votantes. La representación se ejerce sobre todo en el Congreso.",
+   "centro": "Los partidos son libres de no acudir, y la consulta forma parte del procedimiento para investir a un presidente. Se puede discrepar de la Monarquía y participar en el trámite. Falta saber si el resto de grupos cambia de postura.",
+   "derecha": "La ronda es un trámite constitucional y no un acto de adhesión a la Corona. Quien obtiene un escaño debería cumplir con las instituciones. No asistir priva a sus votantes de voz en ese momento."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Respalda la acción policial y judicial contra la financiación del terrorismo."
+    "postura": "en contra",
+    "argumento": "Defiende el papel constitucional del Rey y la participación en la ronda."
    },
    {
     "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Apoya el trabajo de las fuerzas de seguridad y distingue entre Hamás y la población palestina."
+    "postura": "con matices",
+    "argumento": "Participa en las consultas y respeta el procedimiento, aunque suele evitar la confrontación con estos grupos."
    },
    {
     "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Pide más dureza contra el islamismo y más control de estas entidades."
+    "postura": "en contra",
+    "argumento": "Defiende la Corona y es muy crítico con los partidos independentistas."
    },
    {
     "partido": "sumar",
     "postura": "con matices",
-    "argumento": "Es previsible que pida respetar la presunción de inocencia y proteger la ayuda humanitaria a Gaza."
+    "argumento": "Comparte ideas republicanas, pero no consta aquí su posición sobre estas ausencias."
    },
    {
     "partido": "podemos",
     "postura": "con matices",
-    "argumento": "Es previsible que alerte del riesgo de criminalizar la solidaridad con Palestina."
+    "argumento": "Es republicano; no consta aquí su posición sobre estas ausencias."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: detenciones y acusación",
-    "url": "https://www.europapress.es/nacional/noticia-guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas-20261224103620.html"
+    "descripcion": "El Debate: lista de partidos que no acudirán",
+    "url": "https://www.eldebate.com/espana/20261224/adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo_495208.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo: coordinación judicial y cargos de los detenidos",
-    "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/24/6b2cf33ee9cf4adc1e8b458e.html"
+    "descripcion": "20minutos: comunicado de Adelante Andalucía",
+    "url": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: dinero intervenido",
-    "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-cuatro-directivos-una-fundacion-valencia-por-financiar-hamas-con-fondos-ayuda-humanitaria_7077509_0.html"
+    "descripcion": "Diario de Sevilla: argumentos del partido",
+    "url": "https://www.diariodesevilla.es/andalucia/adelante-andalucia-rechaza-acudir-ronda_0_2008811850.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: origen de los fondos",
-    "url": "https://www.abc.es/espana/comunidad-valenciana/investigan-valencia-red-vinculada-hermanos-musulmanes-financiar-20261224115657-nt.html"
+    "descripcion": "La Razón: anuncio de la formación",
+    "url": "https://www.larazon.es/andalucia/adelante-andalucia-acudira-ronda-consultas-rey-como-fuerza-andalucista-republicana_202612246b2ceac9a7447d0a78c94cbb.html"
    }
   ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Causa por presunta financiación de Hamás desde una fundación de Valencia",
-   "motivo": "Conviene seguir si la Audiencia Nacional confirma los indicios o archiva el caso."
-  },
-  "busqueda_imagen": "Guardia Civil vehículo",
-  "aviso": "Los detenidos tienen derecho a la presunción de inocencia. Los resúmenes consultados no recogen su versión."
- },
- "5ee6d72699": {
-  "titular": "Mercadona cierra a las 18:00 en Nochebuena y Nochevieja; otras cadenas también adelantan el cierre",
-  "entradilla": "El horario especial se aplica este jueves 24 de diciembre y el jueves 31. Carrefour, Lidl, Aldi e Hipercor también cierran antes de lo habitual.",
-  "que_ha_pasado": [
-   "Mercadona aplica el cambio en todas sus tiendas de España y Portugal (ABC).",
-   "Todas cerrarán a las 18:00 los dos días (20minutos).",
-   "Las cadenas adaptan el horario para facilitar la conciliación de sus plantillas (Heraldo de Aragón)."
-  ],
-  "por_que_importa": "Afecta a quien tenga compras pendientes para las cenas y permite a los trabajadores terminar antes la jornada.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "supermercados",
-   "horarios",
-   "nochebuena",
-   "nochevieja",
-   "mercadona"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Es información práctica para muchos hogares, con un efecto limitado a dos días.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
+  "registro": [
    {
-    "tipo": "prensa",
-    "descripcion": "ABC: ámbito del horario especial de Mercadona",
-    "url": "https://www.abc.es/espana/comunidad-valenciana/horario-especial-mercadona-hoy-jueves-diciembre-nochebuena-20261224050000-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: hora de cierre y otras cadenas",
-    "url": "https://www.20minutos.es/nacional/nochebuena-horario-mercadona-carrefour-lidl-aldi-2026-hora-cierran-24-diciembre_7077054_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: motivo del cambio",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/23/horario-supermercados-nochebuena-nochevieja-cuando-abren-cierran-mercadona-carrefour-lidl-aldi-corte-ingles-hipercor-supercor-dia-2079521.html"
+    "id": "hito-elecciones-29n-2026",
+    "actualizacion": "Adelante Andalucía anuncia que no acudirá a la ronda de consultas del Rey; según El Debate, tampoco irán Bildu, ERC, Junts y BNG."
    }
   ],
-  "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Mercadona supermercado",
-  "aviso": "El material consultado solo da la hora exacta de Mercadona. En otras cadenas conviene comprobar el horario de cada tienda."
+  "busqueda_imagen": "Congreso de los Diputados fachada",
+  "aviso": "La ausencia conjunta de los cinco partidos procede solo de El Debate; el resto de medios recibidos habla únicamente de Adelante Andalucía. Las posturas de los partidos son estimaciones."
  },
- "d164e02c61": {
-  "titular": "Muere un hombre apuñalado en Sevilla y el presunto autor se entrega a la Policía",
-  "entradilla": "Ocurrió este jueves a las 06:40 en la avenida de las Letanías. La víctima había intervenido en una discusión entre un hombre y una mujer, según La Razón.",
+ "b17b12c49a": {
+  "titular": "Trump rebaja la posibilidad de intervenir en Cuba y dice que la isla «no tiene petróleo»",
+  "entradilla": "El presidente de Estados Unidos hizo estas declaraciones a The Wall Street Journal. Varios asesores, entre ellos Marco Rubio, le han recomendado cautela.",
   "que_ha_pasado": [
-   "Recibió varias puñaladas en el tórax (La Razón).",
-   "Varios testigos avisaron al 112 (Diario de Sevilla).",
-   "Los testigos cuentan que se vio envuelto en la pelea de una pareja (El País)."
+   "Trump comparó Cuba con Venezuela y destacó que la isla carece de petróleo (Heraldo de Aragón).",
+   "Rubio teme que, sin una estrategia de salida, Washington tenga que hacerse cargo de la isla (El Español).",
+   "Trump evitó comprometerse a tutelar una transición política en Cuba (El Español).",
+   "El presidente sigue sopesando opciones para forzar un cambio político, según El País, que cita a The Wall Street Journal."
   ],
-  "por_que_importa": "Es una muerte violenta en un barrio de Sevilla. La investigación debe aclarar qué ocurrió.",
-  "categoria": "sucesos",
+  "por_que_importa": "Una operación militar afectaría a millones de cubanos y a la estabilidad del Caribe. El cambio de tono reduce la expectativa de una acción inminente, sin descartarla.",
+  "categoria": "internacional",
   "etiquetas": [
-   "sevilla",
-   "homicidio",
-   "policía",
-   "letanías"
+   "cuba",
+   "donald trump",
+   "marco rubio",
+   "estados unidos",
+   "política exterior"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Es un hecho grave para la familia y el barrio, sin efectos generales conocidos.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: entrega del presunto autor",
-    "url": "https://www.larazon.es/andalucia/sevilla/hombre-muere-apunalado-letanias-sevilla-presunto-autor-entrega-policia_202612246b2ce225a7447d0a78c94874.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: relato de los testigos",
-    "url": "https://elpais.com/espana/andalucia/2026-12-24/un-hombre-muere-apunalado-tras-un-enfrentamiento-en-un-barrio-de-sevilla.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: hora y lugar",
-    "url": "https://www.diariodesevilla.es/sevilla/muere-joven-apunalado-avenida-letanias_0_2008811748.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Policía Nacional Sevilla",
-  "aviso": "Es información inicial, basada en parte en testigos. El presunto autor tiene derecho a la presunción de inocencia."
- },
- "51a8065505": {
-  "titular": "El cementerio de Sad Hill, en Burgos, coloca una cruz dedicada a Clint Eastwood",
-  "entradilla": "La ha instalado la Asociación Cultural Sad Hill tras la muerte del actor y director, el martes a los 96 años. Allí se rodó «El bueno, el feo y el malo».",
-  "que_ha_pasado": [
-   "La cruz lleva una inscripción, un poncho y un sombrero (elDiario.es).",
-   "La asociación impulsó la recuperación de este cementerio de película.",
-   "Eastwood interpretó en el filme al personaje conocido como «el Rubio»."
-  ],
-  "por_que_importa": "El lugar forma parte del patrimonio de cine de la provincia de Burgos y conserva la memoria de aquel rodaje.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "clint eastwood",
-   "sad hill",
-   "burgos",
-   "cine"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Es un homenaje cultural de alcance local.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: cruz e iniciativa de la asociación",
-    "url": "https://www.eldiario.es/castilla-y-leon/cultura/clint-eastwood-cruz-cementerio-sad-hill-inscripcion-poncho-sombrero_1_13758119.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Debate: homenaje en Burgos",
-    "url": "https://www.eldebate.com/espana/castilla-y-leon/20261224/burgos-homenajea-clint-eastwood-cruz-personalizada-iconico-cementerio-sad-hill_495153.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Sad Hill cementerio",
-  "aviso": null
- },
- "8216aa453a": {
-  "titular": "Dirigentes de Frente Amplio critican a Rufián por decir que no hay nada «votable» a la izquierda del PSOE",
-  "entradilla": "El portavoz de ERC en el Congreso calificó la situación de «drama». Antonio Maíllo y Jaume Asens, entre otros, le han respondido.",
-  "que_ha_pasado": [
-   "Rufián se refería a que no hay una opción de ámbito estatal a la izquierda del PSOE (La Razón).",
-   "Añadió que no le «acompleja para nada liderar ese espacio».",
-   "Maíllo le preguntó si es él quien decide «lo que es o no votable» (20minutos) y le reprochó faltar al respeto a sus votantes (La Vanguardia).",
-   "Asens dijo que Rufián «ya no engaña a nadie» (La Vanguardia).",
-   "Otros dirigentes le pidieron que les «suelte la mano de una vez» (ABC)."
-  ],
-  "por_que_importa": "Muestra las diferencias sobre quién debe representar a los votantes a la izquierda del PSOE en la nueva legislatura.",
-  "categoria": "politica",
-  "etiquetas": [
-   "gabriel rufián",
-   "frente amplio",
-   "erc",
-   "antonio maíllo",
-   "izquierda"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Es un debate entre partidos, sin efectos directos en los ciudadanos por ahora.",
-  "ambito": "nacional",
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la población cubana y a la estabilidad regional; el efecto directo en España es limitado.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "Hay una preocupación compartida por reconstruir una alternativa que movilice a sus votantes. Unos creen que hacen falta liderazgos nuevos. Otros piden respeto al trabajo de las organizaciones que ya existen.",
-   "centro": "Rufián plantea un debate legítimo sobre la utilidad de ese espacio, y sus dirigentes tienen derecho a defenderlo. Falta saber si habrá una propuesta concreta más allá de las declaraciones.",
-   "derecha": "El cruce de críticas refleja la división de los partidos situados a la izquierda del PSOE. También plantea si el portavoz de un partido independentista puede liderar un proyecto para toda España."
+   "izquierda": "Una intervención militar vulneraría la soberanía de Cuba y castigaría a su población. Medir la decisión por el petróleo deja en segundo plano la democracia y los derechos humanos. La salida debe ser negociada.",
+   "centro": "Rebajar la tensión es una buena noticia, pero las opciones de presión siguen sobre la mesa. La cautela de los asesores responde a un riesgo real: intervenir sin un plan posterior. Falta saber qué medidas se estudian.",
+   "derecha": "El régimen cubano niega libertades a su población y la presión exterior puede favorecer un cambio. A la vez, es prudente no actuar sin una estrategia de salida. Un cambio político duradero necesita un plan para el día después."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "sin posición clara",
-    "argumento": "No consta una posición sobre este debate. Suele señalar la división de la izquierda."
+    "postura": "con matices",
+    "argumento": "Pide democracia en Cuba y es previsible que prefiera la presión diplomática a la militar."
    },
    {
     "partido": "psoe",
-    "postura": "sin posición clara",
-    "argumento": "No consta una posición sobre este debate, que afecta a posibles aliados."
+    "postura": "en contra",
+    "argumento": "Suele defender el derecho internacional y rechazar las intervenciones unilaterales."
    },
    {
     "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "No consta una posición. Rechaza tanto a ERC como a la izquierda estatal."
+    "postura": "con matices",
+    "argumento": "Es muy crítico con el régimen cubano y cercano a Trump; no consta aquí su posición sobre una operación militar."
    },
    {
     "partido": "sumar",
     "postura": "en contra",
-    "argumento": "Sus dirigentes rechazan las palabras de Rufián y reivindican a sus votantes."
+    "argumento": "Rechaza las intervenciones militares y la política de presión de Estados Unidos sobre Cuba."
    },
    {
     "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "No consta su respuesta en el material consultado."
+    "postura": "en contra",
+    "argumento": "Se opone a cualquier intervención de Estados Unidos en América Latina."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "La Vanguardia: respuestas de Asens y Maíllo",
-    "url": "https://www.lavanguardia.com/politica/20261224/11716303/rufian-irrita-frente-amplio-asegurar-haya-nadie-votable-izquierda-psoe.html"
+    "descripcion": "El País: posición de Rubio y opciones en estudio",
+    "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: críticas de dirigentes de Frente Amplio",
-    "url": "https://www.abc.es/espana/dirigentes-frente-amplio-cargan-rufian-decir-votable-20261224124642-nt.html"
+    "descripcion": "Heraldo de Aragón: declaraciones de Trump",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/24/trump-rebaja-expectativas-intervencion-cuba-no-tiene-petroleo-2079859.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: declaraciones de Rufián",
-    "url": "https://www.larazon.es/espana/rufian-insiste-que-drama-que-haya-nada-votable-estatal-izquierda-psoe_202612236b2bf69d187d0d4959be53a6.html"
+    "descripcion": "20minutos: consejo de los asesores",
+    "url": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: pregunta de Maíllo",
-    "url": "https://www.20minutos.es/nacional/malestar-izquierda-con-gabriel-rufian-por-decir-que-no-hay-nada-votable-izquierda-psoe-ya-no-enganas-nadie_7077466_0.html"
+    "descripcion": "El Español: riesgos señalados por Rubio",
+    "url": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: cita de la entrevista",
+    "url": "https://www.larazon.es/internacional/trump-rebaja-expectativas-intervencion-cuba-porque-tiene-petroleo_202612246b2d5429ca3ee244ee0b2615.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Gabriel Rufián Congreso",
+  "busqueda_imagen": "Malecón La Habana",
+  "aviso": "La información procede de una entrevista en The Wall Street Journal que recogen los medios españoles. Las posturas de los partidos son estimaciones."
+ },
+ "2a43d525a8": {
+  "titular": "Al menos 27 muertos y 53 heridos en un atentado suicida durante un funeral en Pakistán",
+  "entradilla": "El ataque se produjo este jueves en la provincia de Khyber Pakhtunkhwa, en la zona fronteriza con Afganistán.",
+  "que_ha_pasado": [
+   "La explosión ocurrió durante una oración fúnebre (Heraldo de Aragón).",
+   "La Policía atribuye el ataque al grupo insurgente Tehrik-i-Taliban Pakistan, los talibanes paquistaníes (La Razón).",
+   "Los talibanes paquistaníes se desvinculan de la autoría (La Vanguardia).",
+   "La zona vive una escalada entre Pakistán y Afganistán en los últimos meses (El País)."
+  ],
+  "por_que_importa": "Golpea a la población civil en una región fronteriza donde ya había tensión entre dos países vecinos.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "pakistán",
+   "atentado",
+   "khyber pakhtunkhwa",
+   "terrorismo",
+   "afganistán"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Causa decenas de víctimas civiles y puede agravar la tensión regional; no tiene efecto directo en España.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: balance de víctimas y lugar",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/24/suben-27-muertos-53-heridos-atentado-funeral-pakistan-2079848.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: atribución de la Policía",
+    "url": "https://www.larazon.es/internacional/menos-27-muertos-53-heridos-explosion-atentado-suicida-oracion-funebre-pakistan_202612246b2d34a5182d56027db80ed9.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: los talibanes paquistaníes niegan la autoría",
+    "url": "https://www.lavanguardia.com/internacional/20261224/11716582/muertos-explosion-suicida-funeral-pakistan.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: contexto en la frontera",
+    "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Khyber Pakhtunkhwa Peshawar",
+  "aviso": "La autoría no está confirmada y el balance puede cambiar. Entre las fuentes enlazadas hay dos noticias de El Mundo y 20minutos sobre otro suceso: la explosión de un taxi en Damasco."
+ },
+ "d5eb7603b1": {
+  "titular": "Sanidad investiga la muerte de una menor de 15 años ingresada en Psiquiatría en La Fe de Valencia",
+  "entradilla": "La Conselleria de Sanidad ha abierto un expediente informativo. La madre ha denunciado por negligencia al equipo médico.",
+  "que_ha_pasado": [
+   "La menor murió unas seis horas después de ingresar y se habría suicidado, según La Vanguardia.",
+   "El ingreso fue voluntario, para recibir atención especializada (20minutos).",
+   "La madre considera que su hija permaneció sin supervisión (20minutos).",
+   "La Generalitat valenciana había asumido la tutela de la adolescente (La Razón)."
+  ],
+  "por_que_importa": "La investigación debe aclarar si se cumplieron las medidas de protección de una paciente menor de edad y bajo tutela pública.",
+  "categoria": "salud",
+  "etiquetas": [
+   "salud mental",
+   "hospital la fe",
+   "menores",
+   "comunitat valenciana",
+   "sanidad pública"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Es un caso individual, pero afecta a la seguridad de los menores ingresados y a la tutela pública.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "La Administración tenía un doble deber de cuidado, como responsable del hospital y de la tutela. El expediente debe ser transparente. Conviene revisar si la salud mental infantil cuenta con personal suficiente.",
+   "centro": "La familia merece respuestas y los profesionales, que no se les juzgue antes de conocer los hechos. El expediente y la denuncia son las vías para aclararlo. Falta saber qué supervisión estaba prevista.",
+   "derecha": "Hay que determinar con rigor qué falló y, si procede, exigir responsabilidades concretas. Investigar pronto es lo correcto. La prioridad debe ser que los protocolos se cumplan y proteger a los menores tutelados."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: apertura del expediente y circunstancias",
+    "url": "https://www.lavanguardia.com/local/valencia/20261224/11716710/sanidad-abre-expediente-esclarecer-muerte-menor-psiquiatria-fe.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: denuncia de la madre",
+    "url": "https://www.20minutos.es/comunidad-valenciana/abren-una-investigacion-por-muerte-una-menor-15-anos-psiquiatria-infantil-hospital-fe-valencia_7077623_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: tutela de la Generalitat",
+    "url": "https://www.larazon.es/comunidad-valenciana/conselleria-sanidad-abre-expediente-esclarecer-motivos-muerte-menor-psiquiatria_202612246b2cf566e379b114e4e3b39a.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: expediente de la Conselleria",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/24/muere-menor-psiquiatria-fe-valencia-expediente-sanidad-2079845.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Hospital La Fe Valencia",
+  "aviso": "Las causas están bajo investigación. Si tienes pensamientos suicidas o te preocupa alguien cercano, puedes llamar gratis al 024, disponible las 24 horas. En una emergencia, llama al 112."
+ },
+ "8a92f69eb6": {
+  "titular": "Nissan sube un 12,7 % en la Bolsa de Tokio por informaciones sobre alianzas con Toyota y Honda",
+  "entradilla": "Medios japoneses publicaron que las tres compañías valoran colaborar frente a la competencia china. Ninguna ha confirmado las conversaciones.",
+  "que_ha_pasado": [
+   "La subida se produjo este jueves en la Bolsa de Tokio (elDiario.es).",
+   "Nissan está en pleno proceso de reestructuración (Cinco Días).",
+   "Honda y Nissan ya intentaron una fusión, que fracasó, y después exploraron colaborar en software (elDiario.es)."
+  ],
+  "por_que_importa": "Un acuerdo entre los tres fabricantes cambiaría el equilibrio del sector del automóvil frente a las marcas chinas.",
+  "categoria": "economia",
+  "etiquetas": [
+   "nissan",
+   "toyota",
+   "honda",
+   "automóvil",
+   "china"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "De momento solo hay un movimiento en Bolsa y no existe un acuerdo confirmado.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Las alianzas pueden sostener la industria frente a una competencia muy fuerte. Deben hacerse sin que la reestructuración recaiga sobre los trabajadores. También importa que no reduzcan la competencia en perjuicio del consumidor.",
+   "centro": "Compartir costes tiene sentido en plena transformación del sector. La fusión fallida entre Honda y Nissan aconseja prudencia. Sin confirmación de las empresas, la subida refleja expectativas y no hechos.",
+   "derecha": "Las empresas deben poder aliarse para ganar tamaño y competir con China. La reacción del mercado indica que los inversores ven valor en ello. Es preferible una solución empresarial a una basada en ayudas públicas."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: subida en Bolsa y antecedentes",
+    "url": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Cinco Días: falta de confirmación de las compañías",
+    "url": "https://cincodias.elpais.com/companias/2026-12-24/nissan-se-dispara-en-bolsa-casi-un-13-por-sus-posibles-alianzas-con-honda-y-toyota.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: alianzas frente a la competencia china",
+    "url": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Nissan headquarters Yokohama",
+  "aviso": "Las conversaciones no están confirmadas por ninguna de las tres empresas."
+ },
+ "caa0627f09": {
+  "titular": "Dos astronautas salen al espacio para reparar la refrigeración de la Estación Espacial Internacional",
+  "entradilla": "Deben sustituir una bomba averiada del sistema que regula la temperatura. La NASA prevé dos salidas y una tercera si hace falta.",
+  "que_ha_pasado": [
+   "La primera caminata comenzó este jueves (20minutos).",
+   "El sistema mantiene operativos los equipos de la estación (20minutos).",
+   "La NASA contempla una tercera salida si las dos previstas no bastan (Heraldo de Aragón)."
+  ],
+  "por_que_importa": "La refrigeración es necesaria para que funcionen los equipos de la estación, donde vive y trabaja la tripulación.",
+  "categoria": "tecnologia",
+  "etiquetas": [
+   "estación espacial internacional",
+   "nasa",
+   "espacio",
+   "astronautas"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "No tiene efectos prácticos inmediatos para la mayoría de los ciudadanos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: plan de salidas de la NASA",
+    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/24/astronautas-caminata-espacial-reparar-refrigeracion-eei-2079862.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: función del sistema averiado",
+    "url": "https://www.20minutos.es/tecnologia/dos-astronautas-inician-una-caminata-eei-para-reparar-una-averia_7077651_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Las Provincias: reparación del sistema térmico",
+    "url": "https://www.lasprovincias.es/ciencia/astronautas-efectuan-paseo-espacial-rlt_esp-20261224021224-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "International Space Station spacewalk",
+  "aviso": "La información recibida recoge el inicio de la caminata, no su resultado."
+ },
+ "9b29abe76f": {
+  "titular": "Alison Eastwood se despide de su padre y California confirma que murió por causas naturales",
+  "entradilla": "La hija de Clint Eastwood publicó un mensaje de despedida tras la muerte del actor y director a los 96 años.",
+  "que_ha_pasado": [
+   "«Te querré siempre, papá», escribió Alison Eastwood (La Vanguardia).",
+   "Lo describió como amante de los animales y de las causas benéficas (La Vanguardia).",
+   "Las autoridades de California confirman que murió por causas naturales (20minutos)."
+  ],
+  "por_que_importa": "Cierra la información sobre la causa de la muerte de una figura muy conocida del cine.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "clint eastwood",
+   "alison eastwood",
+   "cine",
+   "obituario"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Es una noticia de interés cultural y personal, sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: mensaje de Alison Eastwood",
+    "url": "https://www.lavanguardia.com/gente/20261224/11716579/emotiva-despedida-alison-eastwood-padre-clint-eastwood-horas-muerte-te-querre-siempre-papa.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: causa de la muerte",
+    "url": "https://www.20minutos.es/gente/se-revelan-las-causas-muerte-clint-eastwood-los-96-anos_7077422_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Clint Eastwood",
   "aviso": null
+ },
+ "f239bcf5b4": {
+  "titular": "Feijóo no concreta si habrá pacto de Gobierno con Vox y prioriza el arranque de las Cortes",
+  "entradilla": "El líder del PP evitó aclararlo cuando se le preguntó, según una información de Marca publicada el miércoles.",
+  "que_ha_pasado": [
+   "Feijóo evitó concretar pactos con Vox.",
+   "Dio prioridad a la puesta en marcha institucional de las Cortes.",
+   "Preguntado por el pacto, contestó: «Esto es muy importante»."
+  ],
+  "por_que_importa": "De un posible acuerdo entre PP y Vox dependen la composición y el programa del próximo Gobierno.",
+  "categoria": "politica",
+  "etiquetas": [
+   "alberto núñez feijóo",
+   "pp",
+   "vox",
+   "pacto de gobierno",
+   "investidura"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la formación del Gobierno, pero no hay todavía ninguna decisión.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Los ciudadanos deberían saber cuanto antes si Vox entrará en el Gobierno y a cambio de qué. No aclararlo resta transparencia. El contenido del acuerdo importa tanto como el reparto de cargos.",
+   "centro": "Es habitual no detallar una negociación abierta y también es legítimo pedir claridad. Lo relevante será el texto del acuerdo, si lo hay. Falta conocer plazos y condiciones.",
+   "derecha": "Es razonable constituir primero las Cortes y negociar con discreción. Un acuerdo sólido requiere tiempo y contenido, no titulares. Lo importante es que dé estabilidad al próximo Gobierno."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Defiende respetar los tiempos institucionales antes de anunciar acuerdos."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Es previsible que reclame claridad sobre los compromisos con Vox."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Tiene interés en cerrar un acuerdo que recoja sus propuestas."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Rechaza un Gobierno con participación de Vox."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Se opone a cualquier pacto entre PP y Vox."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Marca: respuesta de Feijóo",
+    "url": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Congreso de los Diputados Madrid",
+  "aviso": "Información de una sola fuente, publicada el 23 de diciembre. Las posturas de los partidos son estimaciones."
+ },
+ "c0e5dc5bca": {
+  "titular": "Lizzo cuenta que se ha sometido a un trasplante capilar por una alopecia por tracción",
+  "entradilla": "La cantante explicó que llevaba años con este problema y lo relacionó con peinados que dañaron su cabello.",
+  "que_ha_pasado": [
+   "Lizzo hizo pública la intervención, según ¡Hola!.",
+   "Atribuye la alopecia al trabajo de un estilista.",
+   "Explicó cómo esos peinados afectaron a la línea de nacimiento del pelo."
+  ],
+  "por_que_importa": "Da visibilidad a un tipo de caída del cabello relacionado con ciertos peinados.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "lizzo",
+   "alopecia",
+   "música",
+   "salud capilar"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Es una noticia personal, sin efectos prácticos generales.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "¡Hola!: relato de la cantante",
+    "url": "https://www.hola.com/us/celebrities/20261224942944/lizzo-hair-transplant-traction-alopecia/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Lizzo concert",
+  "aviso": "Información de una sola fuente."
  }
 }
