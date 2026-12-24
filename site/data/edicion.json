@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T22:05:26+00:00",
+ "actualizado": "2026-12-24T22:08:08+00:00",
  "noticias": [
   {
    "titular": "Muere a los 96 años el actor y director Clint Eastwood, ganador de cuatro Óscar",
@@ -7337,6 +7337,1355 @@
     "izquierda": 0,
     "centro": 2,
     "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Rey pide «respeto y concordia» en la nueva legislatura y no normalizar la división",
+   "entradilla": "Felipe VI pronunció este jueves su mensaje de Navidad, a las puertas de un cambio de Gobierno. Pidió también un debate sobre inmigración «con profundidad y sosiego».",
+   "que_ha_pasado": [
+    "Afirmó que «normalizar el enfrentamiento y la división es fallar como sociedad» (El Mundo).",
+    "Apeló a la «concordia sin renunciar al debate de ideas» (La Vanguardia).",
+    "Reconoció la inquietud de los españoles por la vivienda (Europa Press).",
+    "Reiteró su compromiso con Ceuta y Melilla y recordó a las víctimas de los accidentes de Adamuz y Urda (La Razón)."
+   ],
+   "por_que_importa": "Es el principal mensaje anual del jefe del Estado y llega cuando arranca la legislatura. No tiene efectos legales, pero señala los asuntos que la Corona considera prioritarios.",
+   "categoria": "politica",
+   "etiquetas": [
+    "felipe vi",
+    "mensaje de navidad",
+    "convivencia",
+    "inmigración",
+    "vivienda"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Lo pronuncia una institución clave del Estado, aunque no conlleva medidas.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Es positivo que hable de vivienda y pida serenidad al debatir sobre inmigración. Para una parte de la izquierda, esos problemas exigen políticas concretas más que llamamientos. También hay quien cuestiona que esa voz corresponda a un cargo hereditario.",
+    "centro": "El mensaje pide respeto a todos sin señalar a nadie, como corresponde a un papel arbitral. Su efecto dependerá de lo que hagan los partidos. Falta ver si el tono de la legislatura cambia.",
+    "derecha": "La Corona ejerce su función de símbolo de unidad y recuerda el valor del pacto constitucional. El compromiso con Ceuta y Melilla refuerza la integridad territorial. Pedir concordia no impide un debate firme sobre inmigración."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defiende el papel de la Corona y el espíritu de la Constitución."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Suele respaldar los llamamientos del Rey a la convivencia y al respeto institucional."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Apoya la Monarquía, pero defiende una política migratoria más estricta y es previsible que lo subraye."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Puede compartir la preocupación por la vivienda, aunque su espacio político es mayoritariamente republicano."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Es republicano y crítico con el papel político de la Corona."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: división, inmigración y vivienda",
+     "url": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: resumen del mensaje",
+     "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: llamamiento a la concordia",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: cita sobre el enfrentamiento",
+     "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: Ceuta, Melilla y víctimas de accidentes",
+     "url": "https://www.larazon.es/espana/rey-llama-concordia-respeto-puertas-nueva-etapa-politica_202612246b2d7af3182d56027db82865.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Zarzuela",
+   "aviso": "Las posturas de los partidos son estimaciones.",
+   "id": "e80292f252",
+   "fecha": "2026-12-24T22:08:06+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El Rey llama a no normalizar \"el clima de división\" y pide respeto en \"la contienda política\" en la nueva Legislatura",
+     "url": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+     "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+     "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Rey llama a la \"concordia\" y al \"respeto\" a las puertas de la nueva etapa política",
+     "url": "https://www.larazon.es/espana/rey-llama-concordia-respeto-puertas-nueva-etapa-politica_202612246b2d7af3182d56027db82865.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un tribunal de Ámsterdam prohíbe a Meta vender sus gafas inteligentes en Países Bajos",
+   "entradilla": "La prohibición es cautelar y tiene efecto inmediato desde este jueves. El tribunal considera que las gafas vulneran la privacidad porque facilitan grabar a otras personas sin que lo sepan.",
+   "que_ha_pasado": [
+    "Afecta a los modelos propios de Meta y a los desarrollados con Ray-Ban y Oakley (Xataka).",
+    "El tribunal ve poco eficaz la luz LED que avisa de que se está grabando (El País).",
+    "También veta tratar imágenes y sonidos que permitan identificar a personas, incluido su uso para entrenar inteligencia artificial (La Razón).",
+    "Las multas previstas llegan a 10 millones de euros (Heraldo de Aragón).",
+    "El Gobierno neerlandés se ha mostrado contrario a la medida (La Vanguardia)."
+   ],
+   "por_que_importa": "Fija un límite judicial a dispositivos que graban en la calle sin que se note. La decisión solo se aplica en Países Bajos, pero puede influir en el debate en otros países.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "meta",
+    "gafas inteligentes",
+    "privacidad",
+    "países bajos",
+    "inteligencia artificial"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a los consumidores neerlandeses y a la privacidad de terceros; en España no tiene efecto directo.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "La intimidad de quien pasa por la calle pesa más que el negocio de una gran tecnológica. Quien es grabado no ha dado su consentimiento. Que un tribunal actúe antes de que el producto se generalice protege a todos.",
+    "centro": "El riesgo para la privacidad es real y el dispositivo también tiene usos legítimos. La medida es cautelar, así que falta la decisión de fondo. Queda por saber si bastaría con un aviso de grabación más visible.",
+    "derecha": "Hay que proteger la intimidad, pero prohibir un producto entero puede ser desproporcionado si cabe corregirlo. Conviene perseguir el mal uso y no la tecnología. Europa se arriesga a perder innovación si veta antes de regular con claridad."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Es previsible que busque equilibrar la protección de datos con la innovación."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Ha defendido poner límites a las grandes tecnológicas y proteger los derechos digitales."
+    },
+    {
+     "partido": "vox",
+     "postura": "sin posición clara",
+     "argumento": "No consta una posición sobre este caso."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Defiende una regulación estricta de las grandes tecnológicas y del uso de datos personales."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Es crítico con el poder de las grandes plataformas digitales."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: razones del tribunal",
+     "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Xataka: alcance y modelos afectados",
+     "url": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: veto al tratamiento de datos",
+     "url": "https://www.larazon.es/sociedad/paises-bajos-prohibe-meta-vender-sus-gafas-inteligentes-pais_202612246b2d4319182d56027db81469.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: efecto inmediato y multas",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/tribunal-amsterdam-prohibe-meta-vender-gafas-inteligentes-paises-bajos-2079854.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: posición del Gobierno neerlandés",
+     "url": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Ray-Ban Meta smart glasses",
+   "aviso": "La prohibición es cautelar. Las posturas de los partidos son estimaciones.",
+   "id": "497bebcd9a",
+   "fecha": "2026-12-24T22:08:06+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+     "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Golpe a Meta en Países Bajos: un tribunal ordena suspender las ventas de gafas inteligentes",
+     "url": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta y Ray-Ban por vulnerar la privacidad",
+     "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html"
+    },
+    {
+     "fuente": "xataka",
+     "nombre": "Xataka",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+     "url": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un tribunal de Ámsterdam prohíbe a Meta vender sus gafas inteligentes en los Países Bajos",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/tribunal-amsterdam-prohibe-meta-vender-gafas-inteligentes-paises-bajos-2079854.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las Ray-Ban de Meta tienen rival: HTC vende otras gafas con inteligencia artificial, y están de rebajas",
+     "url": "https://www.20minutos.es/ofertas-descuentos/comprar-gafas-ia-alternativa-ray-ban-meta_7077528_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Países Bajos prohíbe las gafas inteligentes de Meta por vulnerar la privacidad de terceros",
+     "url": "https://theobjective.com/internacional/2026-12-24/paises-bajos-prohibe-gafas-inteligentes-meta/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
+     "url": "https://www.larazon.es/sociedad/paises-bajos-prohibe-meta-vender-sus-gafas-inteligentes-pais_202612246b2d4319182d56027db81469.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+     "url": "https://www.diariodesevilla.es/tecnologia/paises-bajos-prohibe-venta-gafas-meta_0_2008813977.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg/1280px-Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "CCadio",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un juzgado de Badalona admite una querella contra el alcalde Albiol (PP) por presunta discriminación",
+   "entradilla": "La presentaron Guanyem Badalona y la CUP por las declaraciones de Xavier García Albiol sobre migrantes. Admitirla abre una investigación; no supone una condena ni una acusación formal.",
+   "que_ha_pasado": [
+    "El caso lo lleva el Tribunal de Instancia número 2 de Badalona (Heraldo de Aragón).",
+    "Los querellantes sostienen que hay un «patrón comunicativo reiterado» que asocia a los migrantes con delincuencia e inseguridad (El Mundo).",
+    "El juzgado ha pedido a los Mossos un informe sobre el discurso político del alcalde (20minutos).",
+    "La Fiscalía ya archivó otra causa por delito de odio por las mismas afirmaciones, según elDiario.es."
+   ],
+   "por_que_importa": "El caso puede ayudar a delimitar hasta dónde llega la libertad de expresión de un cargo público cuando habla de un colectivo.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "xavier garcía albiol",
+    "badalona",
+    "migrantes",
+    "libertad de expresión",
+    "delito de discriminación"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a un ayuntamiento concreto, aunque toca un debate de alcance general.",
+   "ambito": "local",
+   "visiones": {
+    "izquierda": "Un alcalde tiene una responsabilidad mayor al hablar de personas vulnerables. Vincular de forma repetida migración y delincuencia puede fomentar el rechazo hacia todo un colectivo. Es razonable que un juzgado lo examine.",
+    "centro": "Investigar no es condenar, y el informe de los Mossos aportará más datos. El archivo anterior de la Fiscalía es un elemento que hay que tener en cuenta. Un discurso puede ser criticable sin ser delito, y eso es lo que debe aclararse.",
+    "derecha": "Un alcalde debe poder hablar de los problemas de seguridad de su ciudad. La Fiscalía ya archivó una causa por las mismas afirmaciones. Llevar a los tribunales el discurso de un rival político puede limitar el debate público."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Es previsible que defienda la libertad de expresión de su alcalde y recuerde el archivo de la Fiscalía."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Suele criticar los discursos que vinculan inmigración y delincuencia y pedir respeto a la decisión judicial."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Rechaza que se investiguen penalmente opiniones sobre la inmigración."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Defiende perseguir los discursos que considera discriminatorios."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Pide actuar contra los mensajes que considera racistas en las instituciones."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: admisión a trámite de la querella",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/24/juzgado-badalona-admite-querella-albiol-discriminacion-migrantes-2079851.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: contenido de la acusación",
+     "url": "https://www.elmundo.es/cataluna/2026/12/24/6b2d26abfdddffb3308b4578.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: informe pedido a los Mossos",
+     "url": "https://www.20minutos.es/cataluna/barcelona/un-juez-badalona-admite-una-querella-contra-xavier-garcia-albiol-por-presunta-discriminacion-inmigrantes_7077613_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: archivo previo de la Fiscalía",
+     "url": "https://www.eldiario.es/catalunya/jueza-badalona-investiga-albiol-declaraciones-migrantes-b9_1_13757634.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: argumentos de los querellantes",
+     "url": "https://www.lavanguardia.com/local/barcelones-nord/20261224/11716683/juzgado-badalona-abre-diligencias-albiol-declaraciones-migrantes.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Causa contra Xavier García Albiol por sus declaraciones sobre migrantes",
+    "motivo": "Conviene seguir si la investigación se archiva o llega a juicio."
+   },
+   "busqueda_imagen": "Ayuntamiento de Badalona",
+   "aviso": "Los medios no coinciden en el delito investigado: la mayoría habla de discriminación y elDiario.es, de delitos de odio. El alcalde conserva la presunción de inocencia. Las posturas de los partidos son estimaciones.",
+   "id": "9dfd7f1a31",
+   "fecha": "2026-12-24T22:08:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un juzgado de Badalona abre diligencias a Albiol por sus declaraciones contra los migrantes",
+     "url": "https://www.lavanguardia.com/local/barcelones-nord/20261224/11716683/juzgado-badalona-abre-diligencias-albiol-declaraciones-migrantes.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Una jueza de Badalona investiga a Albiol por sus declaraciones contra los migrantes del B9",
+     "url": "https://www.eldiario.es/catalunya/jueza-badalona-investiga-albiol-declaraciones-migrantes-b9_1_13757634.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un juez de Badalona abre diligencias a Albiol por sus declaraciones contra los migrantes",
+     "url": "https://www.elmundo.es/cataluna/2026/12/24/6b2d26abfdddffb3308b4578.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un juzgado de Badalona admite a trámite una querella contra Albiol por discriminación hacia los migrantes",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/24/juzgado-badalona-admite-querella-albiol-discriminacion-migrantes-2079851.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un juez de Badalona admite una querella contra García Albiol por presunta discriminación a migrantes",
+     "url": "https://www.20minutos.es/cataluna/barcelona/un-juez-badalona-admite-una-querella-contra-xavier-garcia-albiol-por-presunta-discriminacion-inmigrantes_7077613_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un juez abre diligencias a Albiol por presunto delito de discriminación contra los inmigrantes",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-24/juez-albiol-delito-discriminacion-inmigrantes/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Adelante Andalucía, Bildu, ERC, Junts y BNG no irán a las consultas del Rey para la investidura",
+   "entradilla": "Adelante Andalucía comunicó este jueves que no acudirá por ser una «fuerza andalucista y republicana». El Debate suma a esa ausencia a otros cuatro partidos.",
+   "que_ha_pasado": [
+    "La ronda de consultas es previa a la investidura de Alberto Núñez Feijóo (PP), según El Debate.",
+    "Adelante Andalucía sostiene que la jefatura del Estado debe elegirse «democráticamente» y «no por herencia» (20minutos).",
+    "El partido califica la Monarquía de institución «antidemocrática y caduca» (Diario de Sevilla)."
+   ],
+   "por_que_importa": "El Rey escucha a los partidos antes de proponer candidato a presidir el Gobierno. Las ausencias dejan fuera de esa conversación la opinión directa de varios grupos.",
+   "categoria": "politica",
+   "etiquetas": [
+    "ronda de consultas",
+    "felipe vi",
+    "adelante andalucía",
+    "investidura",
+    "monarquía"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Toca un trámite institucional clave, pero es un gesto político sin efectos prácticos confirmados.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Un partido republicano puede expresar así su desacuerdo con una jefatura del Estado no elegida. Es una decisión coherente con lo que defiende ante sus votantes. La representación se ejerce sobre todo en el Congreso.",
+    "centro": "Los partidos son libres de no acudir, y la consulta forma parte del procedimiento para investir a un presidente. Se puede discrepar de la Monarquía y participar en el trámite. Falta saber si el resto de grupos cambia de postura.",
+    "derecha": "La ronda es un trámite constitucional y no un acto de adhesión a la Corona. Quien obtiene un escaño debería cumplir con las instituciones. No asistir priva a sus votantes de voz en ese momento."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "en contra",
+     "argumento": "Defiende el papel constitucional del Rey y la participación en la ronda."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Participa en las consultas y respeta el procedimiento, aunque suele evitar la confrontación con estos grupos."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Defiende la Corona y es muy crítico con los partidos independentistas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Comparte ideas republicanas, pero no consta aquí su posición sobre estas ausencias."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Es republicano; no consta aquí su posición sobre estas ausencias."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Debate: lista de partidos que no acudirán",
+     "url": "https://www.eldebate.com/espana/20261224/adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo_495208.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: comunicado de Adelante Andalucía",
+     "url": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: argumentos del partido",
+     "url": "https://www.diariodesevilla.es/andalucia/adelante-andalucia-rechaza-acudir-ronda_0_2008811850.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: anuncio de la formación",
+     "url": "https://www.larazon.es/andalucia/adelante-andalucia-acudira-ronda-consultas-rey-como-fuerza-andalucista-republicana_202612246b2ceac9a7447d0a78c94cbb.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "Adelante Andalucía anuncia que no acudirá a la ronda de consultas del Rey; según El Debate, tampoco irán Bildu, ERC, Junts y BNG."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados fachada",
+   "aviso": "La ausencia conjunta de los cinco partidos procede solo de El Debate; el resto de medios recibidos habla únicamente de Adelante Andalucía. Las posturas de los partidos son estimaciones.",
+   "id": "cf9aa14d23",
+   "fecha": "2026-12-24T22:08:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Adelante Andalucía no irá a la ronda de consultas con el Rey al ser una \"fuerza andalucista y republicana\"",
+     "url": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Adelante Andalucía no acudirá a la ronda de consultas con el Rey como \"fuerza andalucista y republicana\"",
+     "url": "https://www.larazon.es/andalucia/adelante-andalucia-acudira-ronda-consultas-rey-como-fuerza-andalucista-republicana_202612246b2ceac9a7447d0a78c94cbb.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
+     "url": "https://www.eldebate.com/espana/20261224/adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo_495208.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Adelante Andalucía rechaza acudir a la ronda con el Rey por su carácter \"andalucista y republicano\"",
+     "url": "https://www.diariodesevilla.es/andalucia/adelante-andalucia-rechaza-acudir-ronda_0_2008811850.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump rebaja la posibilidad de intervenir en Cuba y dice que la isla «no tiene petróleo»",
+   "entradilla": "El presidente de Estados Unidos hizo estas declaraciones a The Wall Street Journal. Varios asesores, entre ellos Marco Rubio, le han recomendado cautela.",
+   "que_ha_pasado": [
+    "Trump comparó Cuba con Venezuela y destacó que la isla carece de petróleo (Heraldo de Aragón).",
+    "Rubio teme que, sin una estrategia de salida, Washington tenga que hacerse cargo de la isla (El Español).",
+    "Trump evitó comprometerse a tutelar una transición política en Cuba (El Español).",
+    "El presidente sigue sopesando opciones para forzar un cambio político, según El País, que cita a The Wall Street Journal."
+   ],
+   "por_que_importa": "Una operación militar afectaría a millones de cubanos y a la estabilidad del Caribe. El cambio de tono reduce la expectativa de una acción inminente, sin descartarla.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "cuba",
+    "donald trump",
+    "marco rubio",
+    "estados unidos",
+    "política exterior"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a la población cubana y a la estabilidad regional; el efecto directo en España es limitado.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Una intervención militar vulneraría la soberanía de Cuba y castigaría a su población. Medir la decisión por el petróleo deja en segundo plano la democracia y los derechos humanos. La salida debe ser negociada.",
+    "centro": "Rebajar la tensión es una buena noticia, pero las opciones de presión siguen sobre la mesa. La cautela de los asesores responde a un riesgo real: intervenir sin un plan posterior. Falta saber qué medidas se estudian.",
+    "derecha": "El régimen cubano niega libertades a su población y la presión exterior puede favorecer un cambio. A la vez, es prudente no actuar sin una estrategia de salida. Un cambio político duradero necesita un plan para el día después."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Pide democracia en Cuba y es previsible que prefiera la presión diplomática a la militar."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Suele defender el derecho internacional y rechazar las intervenciones unilaterales."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es muy crítico con el régimen cubano y cercano a Trump; no consta aquí su posición sobre una operación militar."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechaza las intervenciones militares y la política de presión de Estados Unidos sobre Cuba."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Se opone a cualquier intervención de Estados Unidos en América Latina."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: posición de Rubio y opciones en estudio",
+     "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: declaraciones de Trump",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/24/trump-rebaja-expectativas-intervencion-cuba-no-tiene-petroleo-2079859.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: consejo de los asesores",
+     "url": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: riesgos señalados por Rubio",
+     "url": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: cita de la entrevista",
+     "url": "https://www.larazon.es/internacional/trump-rebaja-expectativas-intervencion-cuba-porque-tiene-petroleo_202612246b2d5429ca3ee244ee0b2615.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Malecón La Habana",
+   "aviso": "La información procede de una entrevista en The Wall Street Journal que recogen los medios españoles. Las posturas de los partidos son estimaciones.",
+   "id": "b17b12c49a",
+   "fecha": "2026-12-24T22:08:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+     "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/24/trump-rebaja-expectativas-intervencion-cuba-no-tiene-petroleo-2079859.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
+     "url": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "\"Cuba no tiene petróleo\": Trump rebaja la amenaza militar sobre la isla y evita comprometerse a tutelar su transición política",
+     "url": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump enfría una posible intervención en Cuba: «No tiene petróleo»",
+     "url": "https://theobjective.com/internacional/2026-12-24/trump-enfria-posible-intervencion-cuba-no-tiene-petroleo/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
+     "url": "https://www.larazon.es/internacional/trump-rebaja-expectativas-intervencion-cuba-porque-tiene-petroleo_202612246b2d5429ca3ee244ee0b2615.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AvMalecon-LaHabanaCuba-04735.jpg/1280px-AvMalecon-LaHabanaCuba-04735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ezarate This is a retouched picture , which means that it has been digitally altered from its original version. Modifica",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Al menos 27 muertos y 53 heridos en un atentado suicida durante un funeral en Pakistán",
+   "entradilla": "El ataque se produjo este jueves en la provincia de Khyber Pakhtunkhwa, en la zona fronteriza con Afganistán.",
+   "que_ha_pasado": [
+    "La explosión ocurrió durante una oración fúnebre (Heraldo de Aragón).",
+    "La Policía atribuye el ataque al grupo insurgente Tehrik-i-Taliban Pakistan, los talibanes paquistaníes (La Razón).",
+    "Los talibanes paquistaníes se desvinculan de la autoría (La Vanguardia).",
+    "La zona vive una escalada entre Pakistán y Afganistán en los últimos meses (El País)."
+   ],
+   "por_que_importa": "Golpea a la población civil en una región fronteriza donde ya había tensión entre dos países vecinos.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "pakistán",
+    "atentado",
+    "khyber pakhtunkhwa",
+    "terrorismo",
+    "afganistán"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Causa decenas de víctimas civiles y puede agravar la tensión regional; no tiene efecto directo en España.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: balance de víctimas y lugar",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/24/suben-27-muertos-53-heridos-atentado-funeral-pakistan-2079848.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: atribución de la Policía",
+     "url": "https://www.larazon.es/internacional/menos-27-muertos-53-heridos-explosion-atentado-suicida-oracion-funebre-pakistan_202612246b2d34a5182d56027db80ed9.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: los talibanes paquistaníes niegan la autoría",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716582/muertos-explosion-suicida-funeral-pakistan.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: contexto en la frontera",
+     "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Khyber Pakhtunkhwa Peshawar",
+   "aviso": "La autoría no está confirmada y el balance puede cambiar. Entre las fuentes enlazadas hay dos noticias de El Mundo y 20minutos sobre otro suceso: la explosión de un taxi en Damasco.",
+   "id": "2a43d525a8",
+   "fecha": "2026-12-24T22:08:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
+     "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al menos 27 muertos en una explosión suicida durante un funeral en Pakistán",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716582/muertos-explosion-suicida-funeral-pakistan.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos tres muertos y siete heridos en la explosión de un taxi en Damasco",
+     "url": "https://www.elmundo.es/internacional/2026/12/24/6b2d463121efa071208b4592.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Suben a 27 los muertos y a 53 los heridos en un atentado durante un funeral en Pakistán",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/24/suben-27-muertos-53-heridos-atentado-funeral-pakistan-2079848.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al menos tres fallecidos y siete heridos tras explotar un taxi en Damasco",
+     "url": "https://www.20minutos.es/internacional/menos-tres-muertos-siete-heridos-tras-explosion-un-taxi-damasco_7077647_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 27 muertos y 53 heridos en una explosión por un atentado suicida durante una oración fúnebre en Pakistán",
+     "url": "https://www.larazon.es/internacional/menos-27-muertos-53-heridos-explosion-atentado-suicida-oracion-funebre-pakistan_202612246b2d34a5182d56027db80ed9.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 27 muertos y más de 50 heridos en un explosión suicida durante una oración fúnebre en Pakistán",
+     "url": "https://www.eldebate.com/internacional/20261224/menos-17-muertos-23-heridos-explosion-suicida-durante-oracion-funebre-pakistan_495073.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Sanidad investiga la muerte de una menor de 15 años ingresada en Psiquiatría en La Fe de Valencia",
+   "entradilla": "La Conselleria de Sanidad ha abierto un expediente informativo. La madre ha denunciado por negligencia al equipo médico.",
+   "que_ha_pasado": [
+    "La menor murió unas seis horas después de ingresar y se habría suicidado, según La Vanguardia.",
+    "El ingreso fue voluntario, para recibir atención especializada (20minutos).",
+    "La madre considera que su hija permaneció sin supervisión (20minutos).",
+    "La Generalitat valenciana había asumido la tutela de la adolescente (La Razón)."
+   ],
+   "por_que_importa": "La investigación debe aclarar si se cumplieron las medidas de protección de una paciente menor de edad y bajo tutela pública.",
+   "categoria": "salud",
+   "etiquetas": [
+    "salud mental",
+    "hospital la fe",
+    "menores",
+    "comunitat valenciana",
+    "sanidad pública"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Es un caso individual, pero afecta a la seguridad de los menores ingresados y a la tutela pública.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "La Administración tenía un doble deber de cuidado, como responsable del hospital y de la tutela. El expediente debe ser transparente. Conviene revisar si la salud mental infantil cuenta con personal suficiente.",
+    "centro": "La familia merece respuestas y los profesionales, que no se les juzgue antes de conocer los hechos. El expediente y la denuncia son las vías para aclararlo. Falta saber qué supervisión estaba prevista.",
+    "derecha": "Hay que determinar con rigor qué falló y, si procede, exigir responsabilidades concretas. Investigar pronto es lo correcto. La prioridad debe ser que los protocolos se cumplan y proteger a los menores tutelados."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: apertura del expediente y circunstancias",
+     "url": "https://www.lavanguardia.com/local/valencia/20261224/11716710/sanidad-abre-expediente-esclarecer-muerte-menor-psiquiatria-fe.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: denuncia de la madre",
+     "url": "https://www.20minutos.es/comunidad-valenciana/abren-una-investigacion-por-muerte-una-menor-15-anos-psiquiatria-infantil-hospital-fe-valencia_7077623_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: tutela de la Generalitat",
+     "url": "https://www.larazon.es/comunidad-valenciana/conselleria-sanidad-abre-expediente-esclarecer-motivos-muerte-menor-psiquiatria_202612246b2cf566e379b114e4e3b39a.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: expediente de la Conselleria",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/24/muere-menor-psiquiatria-fe-valencia-expediente-sanidad-2079845.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Hospital La Fe Valencia",
+   "aviso": "Las causas están bajo investigación. Si tienes pensamientos suicidas o te preocupa alguien cercano, puedes llamar gratis al 024, disponible las 24 horas. En una emergencia, llama al 112.",
+   "id": "d5eb7603b1",
+   "fecha": "2026-12-24T22:08:07+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Sanidad abre un expediente para esclarecer la muerte de una menor en psiquiatría de La Fe",
+     "url": "https://www.lavanguardia.com/local/valencia/20261224/11716710/sanidad-abre-expediente-esclarecer-muerte-menor-psiquiatria-fe.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Sanidad abre un expediente por la muerte de una menor de 15 años en Psiquiatría del Hospital La Fe de Valencia",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/24/muere-menor-psiquiatria-fe-valencia-expediente-sanidad-2079845.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Abren una investigación por el fallecimiento de una menor de 15 años en Psiquiatría Infantil del hospital La Fe de Valencia",
+     "url": "https://www.20minutos.es/comunidad-valenciana/abren-una-investigacion-por-muerte-una-menor-15-anos-psiquiatria-infantil-hospital-fe-valencia_7077623_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Conselleria de Sanidad abre un expediente para esclarecer los motivos de la muerte de una menor ingresada en Psiquiatría en La Fe",
+     "url": "https://www.larazon.es/comunidad-valenciana/conselleria-sanidad-abre-expediente-esclarecer-motivos-muerte-menor-psiquiatria_202612246b2cf566e379b114e4e3b39a.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Una menor de 15 años muere en Psiquiatría Infantil de La Fe y Sanidad abre una investigación",
+     "url": "https://www.eldebate.com/sociedad/20261224/menor-15-anos-muere-psiquiatria-infantil-fe-sanidad-abre-investigacion_495212.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Nissan sube un 12,7 % en la Bolsa de Tokio por informaciones sobre alianzas con Toyota y Honda",
+   "entradilla": "Medios japoneses publicaron que las tres compañías valoran colaborar frente a la competencia china. Ninguna ha confirmado las conversaciones.",
+   "que_ha_pasado": [
+    "La subida se produjo este jueves en la Bolsa de Tokio (elDiario.es).",
+    "Nissan está en pleno proceso de reestructuración (Cinco Días).",
+    "Honda y Nissan ya intentaron una fusión, que fracasó, y después exploraron colaborar en software (elDiario.es)."
+   ],
+   "por_que_importa": "Un acuerdo entre los tres fabricantes cambiaría el equilibrio del sector del automóvil frente a las marcas chinas.",
+   "categoria": "economia",
+   "etiquetas": [
+    "nissan",
+    "toyota",
+    "honda",
+    "automóvil",
+    "china"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "De momento solo hay un movimiento en Bolsa y no existe un acuerdo confirmado.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Las alianzas pueden sostener la industria frente a una competencia muy fuerte. Deben hacerse sin que la reestructuración recaiga sobre los trabajadores. También importa que no reduzcan la competencia en perjuicio del consumidor.",
+    "centro": "Compartir costes tiene sentido en plena transformación del sector. La fusión fallida entre Honda y Nissan aconseja prudencia. Sin confirmación de las empresas, la subida refleja expectativas y no hechos.",
+    "derecha": "Las empresas deben poder aliarse para ganar tamaño y competir con China. La reacción del mercado indica que los inversores ven valor en ello. Es preferible una solución empresarial a una basada en ayudas públicas."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: subida en Bolsa y antecedentes",
+     "url": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: falta de confirmación de las compañías",
+     "url": "https://cincodias.elpais.com/companias/2026-12-24/nissan-se-dispara-en-bolsa-casi-un-13-por-sus-posibles-alianzas-con-honda-y-toyota.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: alianzas frente a la competencia china",
+     "url": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Nissan headquarters Yokohama",
+   "aviso": "Las conversaciones no están confirmadas por ninguna de las tres empresas.",
+   "id": "8a92f69eb6",
+   "fecha": "2026-12-24T22:08:08+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Toyota, Nissan y Honda valoran alianzas para enfrentarse a la competencia de China",
+     "url": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Nissan se dispara en Bolsa casi un 13% por sus posibles alianzas con Honda y Toyota",
+     "url": "https://cincodias.elpais.com/companias/2026-12-24/nissan-se-dispara-en-bolsa-casi-un-13-por-sus-posibles-alianzas-con-honda-y-toyota.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Nissan se dispara un 12,7% en la bolsa de Tokio ante sus posibles alianzas con Toyota y Honda",
+     "url": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Dos astronautas salen al espacio para reparar la refrigeración de la Estación Espacial Internacional",
+   "entradilla": "Deben sustituir una bomba averiada del sistema que regula la temperatura. La NASA prevé dos salidas y una tercera si hace falta.",
+   "que_ha_pasado": [
+    "La primera caminata comenzó este jueves (20minutos).",
+    "El sistema mantiene operativos los equipos de la estación (20minutos).",
+    "La NASA contempla una tercera salida si las dos previstas no bastan (Heraldo de Aragón)."
+   ],
+   "por_que_importa": "La refrigeración es necesaria para que funcionen los equipos de la estación, donde vive y trabaja la tripulación.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "estación espacial internacional",
+    "nasa",
+    "espacio",
+    "astronautas"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "No tiene efectos prácticos inmediatos para la mayoría de los ciudadanos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: plan de salidas de la NASA",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/24/astronautas-caminata-espacial-reparar-refrigeracion-eei-2079862.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: función del sistema averiado",
+     "url": "https://www.20minutos.es/tecnologia/dos-astronautas-inician-una-caminata-eei-para-reparar-una-averia_7077651_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Las Provincias: reparación del sistema térmico",
+     "url": "https://www.lasprovincias.es/ciencia/astronautas-efectuan-paseo-espacial-rlt_esp-20261224021224-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "International Space Station spacewalk",
+   "aviso": "La información recibida recoge el inicio de la caminata, no su resultado.",
+   "id": "caa0627f09",
+   "fecha": "2026-12-24T22:08:08+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dos astronautas inician una caminata espacial para reparar la refrigeración de la EEI",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/24/astronautas-caminata-espacial-reparar-refrigeracion-eei-2079862.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dos astronautas realizan una caminata en la Estación Espacial Internacional para reparar una avería",
+     "url": "https://www.20minutos.es/tecnologia/dos-astronautas-inician-una-caminata-eei-para-reparar-una-averia_7077651_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Dos astronautas inician una caminata en la EEI para reparar una avería en la refrigeración",
+     "url": "https://www.eldebate.com/ciencia/20261224/dos-astronautas-inician-caminata-eei-reparar-averia-refrigeracion_495215.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Dos astronautas efectúan un paseo espacial de urgencia para reparar el sistema térmico de la estación orbital",
+     "url": "https://www.lasprovincias.es/ciencia/astronautas-efectuan-paseo-espacial-rlt_esp-20261224021224-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/STS-116_spacewalk_1.jpg/1280px-STS-116_spacewalk_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "NASA",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Alison Eastwood se despide de su padre y California confirma que murió por causas naturales",
+   "entradilla": "La hija de Clint Eastwood publicó un mensaje de despedida tras la muerte del actor y director a los 96 años.",
+   "que_ha_pasado": [
+    "«Te querré siempre, papá», escribió Alison Eastwood (La Vanguardia).",
+    "Lo describió como amante de los animales y de las causas benéficas (La Vanguardia).",
+    "Las autoridades de California confirman que murió por causas naturales (20minutos)."
+   ],
+   "por_que_importa": "Cierra la información sobre la causa de la muerte de una figura muy conocida del cine.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "clint eastwood",
+    "alison eastwood",
+    "cine",
+    "obituario"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Es una noticia de interés cultural y personal, sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: mensaje de Alison Eastwood",
+     "url": "https://www.lavanguardia.com/gente/20261224/11716579/emotiva-despedida-alison-eastwood-padre-clint-eastwood-horas-muerte-te-querre-siempre-papa.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: causa de la muerte",
+     "url": "https://www.20minutos.es/gente/se-revelan-las-causas-muerte-clint-eastwood-los-96-anos_7077422_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Clint Eastwood",
+   "aviso": null,
+   "id": "9b29abe76f",
+   "fecha": "2026-12-24T22:08:08+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La emotiva despedida de Alison Eastwood a su padre, Clint Eastwood, horas después de su muerte: “Te querré siempre, papá”",
+     "url": "https://www.lavanguardia.com/gente/20261224/11716579/emotiva-despedida-alison-eastwood-padre-clint-eastwood-horas-muerte-te-querre-siempre-papa.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Se revelan las causas de la muerte de Clint Eastwood a los 96 años",
+     "url": "https://www.20minutos.es/gente/se-revelan-las-causas-muerte-clint-eastwood-los-96-anos_7077422_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La muerte de Clint Eastwood conmociona al cine, de Spielberg a Morgan Freeman: «Fue un cineasta legendario»",
+     "url": "https://www.eldebate.com/cine-tv-series/20261223/muerte-clint-eastwood-conmociona-cine-spielberg-morgan-freeman-cineasta-legendario_494958.html"
+    },
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Clint Eastwood’s final weeks before dying",
+     "url": "https://www.hola.com/us/celebrities/20261223942739/clint-eastwood-final-weeks-before-dying/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Feijóo no concreta si habrá pacto de Gobierno con Vox y prioriza el arranque de las Cortes",
+   "entradilla": "El líder del PP evitó aclararlo cuando se le preguntó, según una información de Marca publicada el miércoles.",
+   "que_ha_pasado": [
+    "Feijóo evitó concretar pactos con Vox.",
+    "Dio prioridad a la puesta en marcha institucional de las Cortes.",
+    "Preguntado por el pacto, contestó: «Esto es muy importante»."
+   ],
+   "por_que_importa": "De un posible acuerdo entre PP y Vox dependen la composición y el programa del próximo Gobierno.",
+   "categoria": "politica",
+   "etiquetas": [
+    "alberto núñez feijóo",
+    "pp",
+    "vox",
+    "pacto de gobierno",
+    "investidura"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a la formación del Gobierno, pero no hay todavía ninguna decisión.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Los ciudadanos deberían saber cuanto antes si Vox entrará en el Gobierno y a cambio de qué. No aclararlo resta transparencia. El contenido del acuerdo importa tanto como el reparto de cargos.",
+    "centro": "Es habitual no detallar una negociación abierta y también es legítimo pedir claridad. Lo relevante será el texto del acuerdo, si lo hay. Falta conocer plazos y condiciones.",
+    "derecha": "Es razonable constituir primero las Cortes y negociar con discreción. Un acuerdo sólido requiere tiempo y contenido, no titulares. Lo importante es que dé estabilidad al próximo Gobierno."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defiende respetar los tiempos institucionales antes de anunciar acuerdos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Es previsible que reclame claridad sobre los compromisos con Vox."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Tiene interés en cerrar un acuerdo que recoja sus propuestas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechaza un Gobierno con participación de Vox."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Se opone a cualquier pacto entre PP y Vox."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Marca: respuesta de Feijóo",
+     "url": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados Madrid",
+   "aviso": "Información de una sola fuente, publicada el 23 de diciembre. Las posturas de los partidos son estimaciones.",
+   "id": "f239bcf5b4",
+   "fecha": "2026-12-24T22:08:08+00:00",
+   "fuentes": [
+    {
+     "fuente": "marca",
+     "nombre": "Marca",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
+     "url": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Lizzo cuenta que se ha sometido a un trasplante capilar por una alopecia por tracción",
+   "entradilla": "La cantante explicó que llevaba años con este problema y lo relacionó con peinados que dañaron su cabello.",
+   "que_ha_pasado": [
+    "Lizzo hizo pública la intervención, según ¡Hola!.",
+    "Atribuye la alopecia al trabajo de un estilista.",
+    "Explicó cómo esos peinados afectaron a la línea de nacimiento del pelo."
+   ],
+   "por_que_importa": "Da visibilidad a un tipo de caída del cabello relacionado con ciertos peinados.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "lizzo",
+    "alopecia",
+    "música",
+    "salud capilar"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Es una noticia personal, sin efectos prácticos generales.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola!: relato de la cantante",
+     "url": "https://www.hola.com/us/celebrities/20261224942944/lizzo-hair-transplant-traction-alopecia/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Lizzo concert",
+   "aviso": "Información de una sola fuente.",
+   "id": "c0e5dc5bca",
+   "fecha": "2026-12-24T22:08:08+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Lizzo undergoes hair transplant after revealing stylist gave her traction alopecia",
+     "url": "https://www.hola.com/us/celebrities/20261224942944/lizzo-hair-transplant-traction-alopecia/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
