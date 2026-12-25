@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T12:56:38+00:00",
+ "actualizado": "2026-12-25T20:23:19+00:00",
  "noticias": [
   {
    "titular": "Ataques rusos matan al menos a 14 personas en Ucrania horas antes de la tregua de Navidad",
@@ -2484,12 +2484,20 @@
      "mirada": "centro",
      "titulo": "Javier Sánchez, politólogo, analiza el discurso de Felipe VI: “Un rey que camina transmite presente”",
      "url": "https://as.com/actualidad/sociedad/javier-sanchez-gonzalez-politologo-analiza-el-discurso-de-felipe-vi-un-rey-que-camina-transmite-presente-f202612-n/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Mensaje de Navidad del otro rey Felipe, el de los Belgas, que no deja títere con cabeza contra la irresponsable clase política",
+     "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e2adafdddffc74a8b458f.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 6,
-    "derecha": 7
+    "derecha": 8
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/MWC_26_-_Felipe_VI_de_Espa%C3%B1a_-_s.png/1280px-MWC_26_-_Felipe_VI_de_Espa%C3%B1a_-_s.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2991,11 +2999,27 @@
      "mirada": "centro",
      "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ikea informa de un ciberataque que ha expuesto los datos de algunos de sus clientes",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/25/ikea-ciberataque-datos-clientes-proveedor-externo-2079940.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Iberia e Ikea se suman a la oleada de ciberataques de este diciembre",
+     "url": "https://www.lavanguardia.com/vida/20261225/11717011/iberia-e-ikea-suman-oleda-ciberataques-espana.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 5,
+    "centro": 7,
     "derecha": 5
    },
    "imagen": null,
@@ -6757,11 +6781,19 @@
      "mirada": "derecha",
      "titulo": "El PSOE valora «positivamente» el discurso del Rey y se suma a su deseo de «avanzar en democracia»",
      "url": "https://www.eldebate.com/espana/20261225/psoe-valora-positivamente-discurso-rey-suma-deseo-avanzar-democracia_495243.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El PP y el PSOE aplauden el discurso del Rey",
+     "url": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
+    "centro": 3,
     "derecha": 3
    },
    "imagen": {
