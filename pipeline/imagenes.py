@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import logging
 import re
+import time
 
 import requests
 
@@ -17,28 +18,107 @@ API = "https://commons.wikimedia.org/w/api.php"
 LICENCIAS_OK = re.compile(r"^(public domain|pd|cc0|cc by(-sa)? [0-9.]+)", re.I)
 
 
-def buscar(consulta: str) -> dict | None:
-    if not consulta:
-        return None
+PAUSA = 2.0  # segundos entre peticiones seguidas a Commons
+ESPERAS = (5, 15, 45)  # segundos antes de cada reintento
+MAX_ESPERA = 60  # tope para el Retry-After que pida Commons
+PRESUPUESTO = 300  # espera total por reintentos en una edición, para no eternizar el flujo
+
+_ultima = 0.0
+_esperado = 0.0
+
+
+class CommonsNoDisponible(Exception):
+    """Fallo pasajero de Commons (límite de peticiones, saturación o red)."""
+
+    def __init__(self, motivo: str, espera: float | None = None):
+        super().__init__(motivo)
+        self.espera = espera
+
+
+def _peticion(params: dict) -> dict:
+    """Una petición a la API, separada de la anterior. Los fallos pasajeros lanzan CommonsNoDisponible."""
+    global _ultima
+    time.sleep(max(0.0, _ultima + PAUSA - time.monotonic()))
+    try:
+        r = requests.get(API, params=params, headers={"User-Agent": USER_AGENT}, timeout=20)
+    except requests.RequestException as e:
+        raise CommonsNoDisponible(f"red: {type(e).__name__}") from e
+    finally:
+        _ultima = time.monotonic()
+    pedida = r.headers.get("Retry-After", "")
+    espera = float(pedida) if pedida.isdigit() else None
+    if r.status_code == 429 or r.status_code >= 500:
+        raise CommonsNoDisponible(f"HTTP {r.status_code}", espera)
+    r.raise_for_status()
+    try:
+        datos = r.json()
+    except ValueError as e:
+        raise CommonsNoDisponible("la respuesta no es JSON", espera) from e
+    # MediaWiki también comunica errores con un HTTP 200 y un objeto «error»
+    if "error" in datos:
+        error = datos["error"]
+        raise CommonsNoDisponible(f"error de la API: {error.get('code')} {error.get('info', '')}"[:200], espera)
+    return datos
+
+
+def _con_reintentos(params: dict) -> dict:
+    global _esperado
+    for intento in range(len(ESPERAS) + 1):
+        try:
+            return _peticion(params)
+        except CommonsNoDisponible as e:
+            if intento == len(ESPERAS):
+                raise
+            espera = min(MAX_ESPERA, max(ESPERAS[intento], e.espera or 0))
+            if _esperado + espera > PRESUPUESTO:
+                raise
+            log.info("Commons: %s; reintento en %d s", e, espera)
+            _esperado += espera
+            time.sleep(espera)
+    raise AssertionError("inalcanzable")
+
+
+def _paginas(consulta: str) -> list[dict]:
+    """Resultados de la búsqueda, siguiendo «continue» si la API reparte los datos de las fotos."""
     params = {
         "action": "query", "format": "json", "generator": "search",
         "gsrsearch": f"{consulta} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 10,
         "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1200,
     }
-    try:
-        r = requests.get(API, params=params, headers={"User-Agent": USER_AGENT}, timeout=20)
-        r.raise_for_status()
-        paginas = (r.json().get("query") or {}).get("pages", {})
-    except Exception as e:
-        log.warning("Commons no disponible para '%s': %s", consulta, e)
+    paginas: dict[str, dict] = {}
+    seguir: dict = {}
+    for _ in range(5):
+        datos = _con_reintentos({**params, **seguir})
+        for pid, p in ((datos.get("query") or {}).get("pages") or {}).items():
+            paginas.setdefault(pid, {}).update(p)
+        seguir = datos.get("continue") or {}
+        # «gsroffset» solo pide más resultados; el resto completa los que ya tenemos
+        if not seguir or "gsroffset" in seguir:
+            break
+    return sorted(paginas.values(), key=lambda p: p.get("index", 99))
+
+
+def buscar(consulta: str) -> dict | None:
+    if not consulta:
         return None
-    for p in sorted(paginas.values(), key=lambda p: p.get("index", 99)):
+    try:
+        paginas = _paginas(consulta)
+    except (CommonsNoDisponible, requests.RequestException) as e:
+        log.warning("Sin foto para '%s': Commons no disponible (%s)", consulta, e)
+        return None
+    sin_datos = licencia_no_valida = pequenas = 0
+    for p in paginas:
         info = (p.get("imageinfo") or [{}])[0]
-        meta = info.get("extmetadata", {})
+        if not info:
+            sin_datos += 1
+            continue
+        meta = info.get("extmetadata") or {}
         licencia = (meta.get("LicenseShortName") or {}).get("value", "")
         if not LICENCIAS_OK.match(licencia.strip()):
+            licencia_no_valida += 1
             continue
         if info.get("width", 0) < 800:
+            pequenas += 1
             continue
         return {
             "url": info.get("thumburl") or info.get("url"),
@@ -47,4 +127,8 @@ def buscar(consulta: str) -> dict | None:
             "licencia_url": (meta.get("LicenseUrl") or {}).get("value"),
             "origen": info.get("descriptionurl"),
         }
+    log.warning(
+        "Sin foto para '%s': %d resultados (%d sin datos, %d con licencia no válida, %d pequeñas)",
+        consulta, len(paginas), sin_datos, licencia_no_valida, pequenas,
+    )
     return None
