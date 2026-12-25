@@ -1,734 +1,700 @@
 {
- "af9e981509": {
-  "titular": "Un ciberataque a un proveedor de Ikea expone nombres y correos electrónicos de clientes",
-  "entradilla": "Ikea ha informado a sus clientes de un acceso no autorizado a sus datos. Afecta a personas a las que pidió opinión sobre artículos comprados en 2024 o antes.",
+ "0abd1d18fc": {
+  "titular": "El juez archiva la causa contra el empresario Juan Carlos Barrabés en el caso Begoña Gómez",
+  "entradilla": "El magistrado Carlos Valle, que sustituye a Juan Carlos Peinado, concluye que «no existen motivos» para seguir el proceso penal por los contratos públicos adjudicados a sus empresas.",
   "que_ha_pasado": [
-   "El incidente se produjo en un proveedor externo que gestiona las valoraciones y opiniones sobre los productos.",
-   "Según la compañía, alguien accedió sin permiso a la información y la descargó de los sistemas de ese proveedor.",
-   "Los datos expuestos que citan los medios son nombres y correos electrónicos.",
-   "Endesa comunicó otro ciberataque a uno de sus proveedores, con robo de datos de clientes (elDiario.es)."
+   "El juez decreta el sobreseimiento al no hallar indicios de delito en los contratos, según El Español.",
+   "La decisión se refiere a los contratos que quedaron fuera del juicio por el caso Begoña Gómez, según El País.",
+   "Barrabés llevaba más de dos años imputado.",
+   "Carlos Valle instruye ahora el caso de Begoña Gómez, esposa del presidente del Gobierno en funciones, Pedro Sánchez.",
+   "La Audiencia Provincial había visto «deficiencias» en el sumario de Peinado y pidió corregirlas, según elDiario.es."
   ],
-  "por_que_importa": "Quien tenga el correo expuesto puede recibir mensajes fraudulentos que se hagan pasar por la empresa. Conviene desconfiar de los que pidan claves o pagos.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "ikea",
-   "ciberataque",
-   "protección de datos",
-   "ciberseguridad",
-   "consumidores"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Puede afectar a un colectivo amplio de clientes, aunque los datos citados son limitados y no se conoce el número de personas.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Las empresas deben responder de los datos que piden, también cuando los ceden a un proveedor. Desde esta lectura hacen falta más inspección y sanciones que disuadan.",
-   "centro": "Ikea ha avisado a sus clientes, y el fallo se produjo en un tercero. Falta saber cuántas personas están afectadas, cuándo ocurrió y qué controles tenía el proveedor.",
-   "derecha": "La empresa también es víctima de un delito y ha informado a sus clientes. Desde esta lectura, la prioridad es perseguir a los atacantes y reforzar la ciberseguridad sin añadir trámites que no la mejoren."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: comunicación de Ikea y clientes afectados",
-    "url": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: acceso y descarga desde los sistemas del proveedor",
-    "url": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: origen del incidente en un proveedor externo",
-    "url": "https://www.20minutos.es/tecnologia/ikea-informa-un-incidente-ciberseguridad-que-expone-los-nombres-correos-electronicos-sus-clientes_7077692_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ikea store Spain",
-  "aviso": "La información procede de la propia compañía. Los medios consultados no dan el número de afectados."
- },
- "003eede82b": {
-  "titular": "Localizan en Mijas a un niño de 4 años que caminaba solo de madrugada; se encuentra bien",
-  "entradilla": "Una vecina avisó a la Guardia Civil a las 6:00 del 25 de diciembre. El menor iba en pijama y con calcetines, sin zapatos.",
-  "que_ha_pasado": [
-   "La Guardia Civil y la Policía Local de Mijas (Málaga) atendieron al menor en una zona residencial.",
-   "El aviso de una vecina llegó a las 6:00, según Diario de Sevilla.",
-   "El niño no conseguía comunicarse verbalmente, lo que dificultó conocer su identidad (elDiario.es).",
-   "Se encuentra bien y todo indica que salió solo de casa, según El Mundo."
-  ],
-  "por_que_importa": "La llamada de una vecina permitió atender al menor. Ante un niño solo en la calle, el teléfono de emergencias es el 112.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "mijas",
-   "málaga",
-   "guardia civil",
-   "policía local",
-   "menores"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Suceso con final positivo que afecta a una sola familia.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: hora del aviso y circunstancias",
-    "url": "https://www.malagahoy.es/provincia/localizan-nino-cuatro-anos-deambulaba_0_2008816088.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: actuación de la Guardia Civil y la Policía Local",
-    "url": "https://www.eldiario.es/andalucia/guardia-civil-localiza-nino-4-anos-deambulando-descalzo-calle-plena-madrugada_1_13758999.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: estado del menor",
-    "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2e4c4fe85ece78488b4583.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Mijas Málaga",
-  "aviso": null
- },
- "c6c7adf6c0": {
-  "titular": "PSOE y PP respaldan el discurso del Rey; la izquierda alternativa y los independentistas lo critican",
-  "entradilla": "Los dos grandes partidos valoran de forma positiva el mensaje de Navidad de Felipe VI. Las formaciones a la izquierda del PSOE le reprochan una «falsa equidistancia».",
-  "que_ha_pasado": [
-   "El portavoz del PSOE en el Senado, Juan Espadas, valoró «positivamente» unas reflexiones «siempre bien intencionadas» y destacó el foco en el respeto y la tolerancia (Europa Press).",
-   "El PSOE se sumó al deseo de «avanzar en democracia».",
-   "Los socialistas recordaron también a los migrantes fallecidos al intentar llegar a las costas y a las víctimas de la violencia de género (El País).",
-   "Feijóo y los presidentes autonómicos y dirigentes territoriales del PP apoyaron el mensaje, calificado de «alegato inapelable» (El Mundo).",
-   "La izquierda alternativa y las formaciones independentistas expresaron su rechazo (El Mundo)."
-  ],
-  "por_que_importa": "Muestra qué partidos comparten el mensaje del jefe del Estado pocos días antes de las consultas para proponer candidato a la investidura.",
-  "categoria": "politica",
-  "etiquetas": [
-   "felipe vi",
-   "discurso de navidad",
-   "psoe",
-   "pp",
-   "monarquía"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Reacciones políticas a un mensaje institucional muy seguido, sin efectos legales.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Hablar de división sin señalar responsabilidades puede poner al mismo nivel a quien ataca derechos y a quien los defiende. Una parte de la izquierda ve ahí una falsa equidistancia; otra comparte la llamada al respeto.",
-   "centro": "El papel del Rey es arbitral, lo que explica que no señale a partidos concretos. Es razonable valorar la llamada al respeto y también pedir que se hable de los problemas con más detalle.",
-   "derecha": "El Rey cumple su función al defender la convivencia y la Constitución por encima de los partidos. Que los dos partidos más votados lo respalden refuerza la estabilidad institucional."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Ha respaldado públicamente el mensaje y defiende el papel constitucional de la Corona."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Lo ha valorado positivamente, con menciones propias a los migrantes fallecidos y a las víctimas de la violencia de género."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "Las informaciones recibidas no recogen su reacción. Defiende la monarquía, pero ha discrepado de otros mensajes institucionales."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Los medios sitúan a la izquierda alternativa en el rechazo. Es probable que pida señalar con más claridad a quienes promueven la división."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Es un partido republicano y crítico con la Corona, por lo que probablemente rechace el mensaje y el papel político del Rey."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: valoración del PSOE",
-    "url": "https://www.europapress.es/nacional/noticia-psoe-valora-positivamente-discurso-rey-suma-deseo-avanzar-democracia-20261225123816.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: reacciones de PP, PSOE y las izquierdas",
-    "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: reacciones de PP, izquierda alternativa e independentistas",
-    "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Felipe VI de España",
-  "aviso": "La información recibida no detalla la reacción de Vox ni qué dijo cada partido de la izquierda alternativa."
- },
- "b6d4bc17f2": {
-  "titular": "León XIV pide un «despertar de las conciencias» ante las guerras de Ucrania, Gaza y Sudán",
-  "entradilla": "El Papa denunció el sufrimiento de los niños en los tres conflictos en su mensaje de Navidad y bendición «Urbi et Orbi», este 25 de diciembre.",
-  "que_ha_pasado": [
-   "Pronunció el mensaje desde el balcón central, ante miles de fieles en la plaza de San Pedro.",
-   "Reivindicó «el poder del derecho y no el derecho de la fuerza» (El País).",
-   "Denunció violaciones del derecho humanitario (El País).",
-   "Atribuyó las tragedias al «sueño de la razón y de la responsabilidad» (El Mundo).",
-   "Condenó el egoísmo y la «sed de ganancias» (El Español) y felicitó la Navidad en nueve idiomas (elDiario.es)."
-  ],
-  "por_que_importa": "El mensaje llega a millones de católicos y fija la posición del Vaticano sobre tres guerras en curso. No implica medidas concretas.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "león xiv",
-   "vaticano",
-   "ucrania",
-   "gaza",
-   "sudán",
-   "navidad"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Mensaje de gran alcance mundial, sin efectos prácticos inmediatos.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "La defensa del derecho humanitario y de los niños de Gaza, Ucrania y Sudán coincide con lo que reclama buena parte de la izquierda. Desde esta lectura, los gobiernos deberían pasar de las palabras a la presión diplomática.",
-   "centro": "Aplicar el mismo criterio a varias guerras da coherencia al mensaje. Falta saber si el Vaticano lo acompañará de mediaciones concretas y si las partes lo escucharán.",
-   "derecha": "El Papa recuerda valores cristianos que están en la raíz de Europa: la dignidad de la persona y la paz. Desde esta lectura, esa paz debe respetar también el derecho de los países agredidos a defenderse."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: llamada al «despertar de las conciencias»",
-    "url": "https://www.europapress.es/sociedad/noticia-papa-llama-despertar-conciencias-oscuridad-tragedias-guerras-ucrania-gaza-20261225124826.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: derecho humanitario y menciones a Ucrania, Gaza y Sudán",
-    "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: mensaje en la plaza de San Pedro",
-    "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Pope Leo XIV",
-  "aviso": null
- },
- "f1361ac1ea": {
-  "titular": "Al menos dos muertos y diez heridos en Ucrania en el primer día de la tregua de Navidad",
-  "entradilla": "Dos civiles murieron el jueves en ataques rusos, durante la primera jornada de una tregua de 48 horas. Kiev y Moscú se acusan de incumplirla.",
-  "que_ha_pasado": [
-   "Una decena de personas resultaron heridas, según las informaciones publicadas.",
-   "Zelenski dijo que Rusia ha infringido la tregua a lo largo de la línea de contacto.",
-   "También señaló que no hubo bombardeos, ataques masivos con drones ni misiles contra centros urbanos (La Razón).",
-   "Rusia afirma que evitó un atentado con coche bomba contra un alto cargo (20minutos)."
-  ],
-  "por_que_importa": "Según Zelenski no ha habido ataques a gran escala durante la tregua, pero sí muertes de civiles. Su resultado puede influir en futuras negociaciones.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "ucrania",
-   "rusia",
-   "tregua de navidad",
-   "zelenski",
-   "guerra"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Víctimas civiles y una tregua frágil en una guerra que condiciona la seguridad y la economía de Europa.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Incluso una tregua imperfecta muestra que la vía diplomática puede reducir los ataques. Desde esta lectura, Europa debería apoyarse en ella para lograr un alto el fuego más largo y con observadores.",
-   "centro": "Hay dos hechos compatibles: no se denuncian ataques a gran escala y sí nuevas muertes de civiles. Falta una verificación independiente de quién ha incumplido la tregua y dónde.",
-   "derecha": "Las muertes en plena tregua muestran que un acuerdo con Rusia necesita garantías. Desde esta lectura, mantener el apoyo militar a Ucrania es lo que puede hacer creíble una paz."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: balance de víctimas y acusaciones mutuas",
-    "url": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: declaraciones de Zelenski",
-    "url": "https://www.larazon.es/internacional/menos-dos-muertos-10-heridos-ucrania-primera-jornada-tregua_202612256b2e26bda7447d0a78c9ca8b.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: versión rusa sobre el atentado frustrado",
-    "url": "https://www.20minutos.es/internacional/rusia-dice-haber-frustrado-atentado-contra-alto-militar-moscu-orquestado-por-ucrania_7077679_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ukraine flag Kyiv",
-  "aviso": "Las acusaciones proceden de las partes en guerra y no constan verificadas de forma independiente."
- },
- "eeda1981dd": {
-  "titular": "Muere un hombre en una pelea en Igualada y los Mossos detienen a un joven de 23 años",
-  "entradilla": "Los servicios de emergencias recibieron el aviso a las 7:25 del 25 de diciembre. La policía catalana investiga lo ocurrido.",
-  "que_ha_pasado": [
-   "Varios testigos alertaron de una pelea en la calle Can Font de Igualada (Barcelona), según ABC.",
-   "Un hombre resultó herido de gravedad y murió a causa de las lesiones.",
-   "Las heridas eran de arma blanca, según 20minutos.",
-   "Los Mossos d’Esquadra han detenido a un hombre de 23 años como presunto autor."
-  ],
-  "por_que_importa": "Es una muerte violenta con un detenido y una investigación abierta, que deberá aclarar las causas y las responsabilidades.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "igualada",
-   "barcelona",
-   "mossos d’esquadra",
-   "homicidio"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Suceso grave de alcance local.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: hora, lugar y comunicado de los Mossos",
-    "url": "https://www.abc.es/espana/cataluna/detenido-igualada-matar-hombre-manana-navidad-20261225120941-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: detención e investigación",
-    "url": "https://www.lavanguardia.com/sucesos/20261225/11716981/detenido-joven-23-anos-muerte-violenta-igualada.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: heridas de arma blanca",
-    "url": "https://www.20minutos.es/cataluna/barcelona/muere-un-hombre-por-heridas-arma-blanca-durante-una-pelea-igualada_7077709_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Igualada Barcelona",
-  "aviso": "El detenido es presunto autor: no hay condena y la investigación sigue abierta."
- },
- "e06de2584c": {
-  "titular": "Un herido de bala y un detenido en una pelea con unas 30 personas en Sevilla",
-  "entradilla": "Ocurrió hacia las 00:30 del 25 de diciembre en la barriada de Padre Pío-Palmete. La Policía Nacional investiga los hechos.",
-  "que_ha_pasado": [
-   "En la pelea participaron unas 30 personas, cerca de las vías del tren (El Confidencial).",
-   "Hubo disparos al aire, realizados por dos personas según Diario de Sevilla.",
-   "Un participante fue trasladado al hospital Virgen de Valme con un impacto de bala.",
-   "La Policía Nacional detuvo a una persona."
-  ],
-  "por_que_importa": "El uso de armas de fuego en la calle pone en riesgo a los vecinos de la zona.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "sevilla",
-   "padre pío-palmete",
-   "policía nacional",
-   "armas de fuego"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Suceso con un herido y riesgo para un barrio.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: detención y herido",
-    "url": "https://www.europapress.es/andalucia/sevilla-00357/noticia-detenido-herido-tiroteo-causa-pelea-multitudinaria-padre-pio-palmete-sevilla-capital-20261225110155.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Confidencial: participantes y traslado al hospital",
-    "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-25/tiroteo-pelea-sevilla-padre-pio-1tna-1tps_4493960/"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: disparos al aire",
-    "url": "https://www.diariodesevilla.es/sevilla/tiroteo-nochebuena-padre-pio-palmete-herido-detenido_0_2008816231.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Policía Nacional Sevilla",
-  "aviso": "La investigación sigue abierta. Los medios no detallan el estado del herido."
- },
- "bf990535bf": {
-  "titular": "León XIV alerta en la misa de Navidad del uso de la IA para someter lo humano a otros intereses",
-  "entradilla": "El Papa situó la raíz de las guerras en el «desprecio de la persona» durante la misa del 25 de diciembre en la basílica de San Pedro.",
-  "que_ha_pasado": [
-   "Denunció la «pretensión de doblegar» lo humano a distintos intereses mediante la tecnología y la inteligencia artificial (Heraldo de Aragón).",
-   "Vinculó las guerras con el «desprecio de la persona y la negación de su dignidad» (La Vanguardia).",
-   "Advirtió de un aumento de la violencia entre los más jóvenes (20minutos)."
-  ],
-  "por_que_importa": "Suma la voz de la Iglesia católica al debate sobre los límites de la inteligencia artificial. No tiene efectos normativos.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "león xiv",
-   "inteligencia artificial",
-   "vaticano",
-   "navidad",
-   "tecnología"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Mensaje de amplio alcance sobre un debate global, sin consecuencias prácticas inmediatas.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "La advertencia apunta a un riesgo real: que la tecnología se use para aumentar beneficios a costa de las personas. Desde esta lectura hacen falta reglas públicas y control democrático de la inteligencia artificial.",
-   "centro": "Se puede aprovechar la inteligencia artificial y a la vez fijar límites que protejan a las personas. El mensaje plantea un principio general; falta concretar qué usos preocupan y cómo regularlos.",
-   "derecha": "Poner la dignidad de la persona por delante de la técnica es una idea central del humanismo cristiano. Desde esta lectura, la ética y la responsabilidad deben guiar la innovación sin frenarla con exceso de normas."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: palabras sobre tecnología e inteligencia artificial",
-    "url": "https://www.heraldo.es/noticias/internacional/2026/12/25/papa-dice-misa-navidad-raiz-las-guerras-desprecio-persona-papa-navidad-2079904.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: homilía de la misa de Navidad",
-    "url": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: advertencia sobre la violencia entre jóvenes",
-    "url": "https://www.20minutos.es/internacional/papa-dice-misa-navidad-que-raiz-las-guerras-es-desprecio-persona_7077693_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "St. Peter's Basilica Vatican",
-  "aviso": null
- },
- "1e80357168": {
-  "titular": "Puigdemont pide «plantar cara» en el Congreso en el homenaje a Francesc Macià",
-  "entradilla": "El líder de Junts habló este viernes en el cementerio de Montjuïc. Varios medios interpretan sus palabras como una crítica a Cayetana Álvarez de Toledo, a la que no nombró.",
-  "que_ha_pasado": [
-   "Puigdemont encabezó la delegación de Junts en la ofrenda por el 93.º aniversario de la muerte de Macià, expresidente de la Generalitat.",
-   "Llamó a recuperar el «espíritu combativo» de Macià y a «plantar cara a los herederos de los duques de Alba» en el Congreso (La Vanguardia y El Mundo).",
-   "ABC y El Español recogen la frase como «los nuevos duques de Alba».",
-   "El líder de ERC, Oriol Junqueras, acusó a Álvarez de Toledo de tener una «obsesión» contra el catalán (El Mundo)."
-  ],
-  "por_que_importa": "Anticipa una relación tensa entre los partidos independentistas y la nueva presidencia del Congreso, con el uso de las lenguas cooficiales en discusión.",
-  "categoria": "politica",
-  "etiquetas": [
-   "carles puigdemont",
-   "junts",
-   "cayetana álvarez de toledo",
-   "congreso",
-   "oriol junqueras",
-   "lenguas cooficiales"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Declaraciones políticas sin efectos inmediatos, en un debate que afecta al funcionamiento del Congreso.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Usar las lenguas cooficiales en el Congreso refleja la pluralidad de España y limitarlo sería un retroceso. Una parte de la izquierda comparte esa defensa sin compartir el tono de confrontación ni el proyecto independentista.",
-   "centro": "Es legítimo discutir las normas lingüísticas de la Cámara y criticar a su presidenta. Las comparaciones históricas aportan poco a ese debate; lo relevante será qué reforma se aprueba y con qué apoyos.",
-   "derecha": "La presidenta del Congreso representa a toda la Cámara y salió elegida por mayoría. Desde esta lectura, compararla con los duques de Alba alimenta el enfrentamiento, y compartir el castellano en el Pleno no va contra el catalán."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Álvarez de Toledo es diputada del PP. Es probable que el partido defienda su gestión y rechace la comparación."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Defiende el uso de las lenguas cooficiales en el Congreso, pero no comparte el proyecto independentista ni la llamada a la confrontación."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Rechaza el independentismo y el uso de las lenguas cooficiales en el Congreso."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Apoya la pluralidad lingüística y es probable que critique a la presidenta, sin asumir el discurso independentista."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Defiende las lenguas cooficiales y la idea de un Estado plurinacional, con un proyecto distinto al de Junts."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: declaraciones de Puigdemont en la ofrenda",
-    "url": "https://www.lavanguardia.com/politica/20261225/11716965/puigdemont-invoca-espiritu-combativo-macia-plantar-cara-herederos-duques-alba-congreso.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: declaraciones de Puigdemont y Junqueras",
-    "url": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: contexto del homenaje",
-    "url": "https://www.abc.es/espana/cataluna/puigdemont-arremete-cayetana-alvarez-toledo-plantar-cara-20261225121258-nt.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Francesc Macià Montjuïc",
-  "aviso": "Los medios recogen la frase con distintas palabras: «herederos de los duques de Alba» o «nuevos duques de Alba»."
- },
- "1afc32cbb6": {
-  "titular": "«El abrazo», de Juan Genovés, acompañó al Rey en su discurso de Navidad",
-  "entradilla": "La obra del pintor valenciano, símbolo de la lucha por la democracia, tuvo un lugar destacado en el mensaje de Nochebuena de Felipe VI.",
-  "que_ha_pasado": [
-   "El cuadro presidió el discurso, según Las Provincias.",
-   "Genovés lo pintó en honor a la amnistía para los presos políticos (elDiario.es).",
-   "El pintor estuvo preso por esta obra, según el mismo diario, que cita una biografía reciente.",
-   "El Rey usó la palabra «abrazo» en su mensaje (elDiario.es)."
-  ],
-  "por_que_importa": "Ayuda a entender el origen de una imagen ligada a la recuperación de la democracia y por qué aparece en un mensaje institucional.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "juan genovés",
-   "el abrazo",
-   "felipe vi",
-   "transición",
-   "arte"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Interés cultural e histórico, sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "El cuadro nació para pedir la libertad de los presos políticos y le costó la cárcel a su autor. Desde esta lectura, usarlo como símbolo de concordia exige recordar también esa represión.",
-   "centro": "Una obra puede ser a la vez denuncia y símbolo de reconciliación. Explicar su origen permite compartirla sin borrar lo que significó.",
-   "derecha": "El abrazo representa el acuerdo entre españoles que hizo posible la Transición. Desde esta lectura, es un patrimonio común que ninguna ideología debe apropiarse."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: historia del cuadro y de su autor",
-    "url": "https://www.eldiario.es/cultura/abrazo-cuadro-juan-genoves-estuvo-preso-ahora-reivindican-rey-derecha_1_13759062.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Las Provincias: presencia de la obra en el discurso",
-    "url": "https://www.lasprovincias.es/politica/abrazo-valenciano-juan-genoves-presidio-discurso-rey-20261225101307-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: análisis del discurso",
-    "url": "https://www.diariodesevilla.es/opinion/editorial/discurso-rey-belen-juan-genoves_0_2008815987.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Juan Genovés El abrazo",
-  "aviso": null
- },
- "b64c225285": {
-  "titular": "El Supremo condena a una mujer por difundir fotos sexuales de un hombre sin su consentimiento",
-  "entradilla": "Deberá pagar una multa de 1.620 euros. Envió las imágenes a un grupo de WhatsApp en el que estaba la entonces pareja de la víctima.",
-  "que_ha_pasado": [
-   "La mujer había obtenido las imágenes en una videollamada.",
-   "Las difundió en un grupo de WhatsApp sin permiso del hombre.",
-   "En ese grupo estaba la persona que entonces era pareja de la víctima.",
-   "El Tribunal Supremo fija una multa de 1.620 euros."
-  ],
-  "por_que_importa": "Recuerda que reenviar imágenes íntimas sin permiso puede ser delito, aunque se compartan solo en un grupo privado de mensajería.",
+  "por_que_importa": "Cierra una de las líneas de una causa que afecta al entorno del presidente en funciones y a contratos pagados con dinero público.",
   "categoria": "justicia",
   "etiquetas": [
-   "tribunal supremo",
-   "intimidad",
-   "whatsapp",
-   "consentimiento",
-   "delitos digitales"
+   "juan carlos barrabés",
+   "begoña gómez",
+   "carlos valle",
+   "contratos públicos",
+   "tribunales"
   ],
   "impacto": 5,
-  "impacto_motivo": "Afecta a una conducta frecuente en los móviles y procede del Tribunal Supremo.",
+  "impacto_motivo": "Afecta de forma directa a pocas personas, pero forma parte de una causa de gran relevancia institucional.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "El consentimiento debe respetarse siempre, también en internet y sea cual sea el sexo de la víctima. Desde esta lectura, además del castigo hacen falta educación digital y apoyo a quien lo sufre.",
-   "centro": "La condena protege la intimidad con independencia de quién sea la víctima. Falta conocer el texto completo de la sentencia para valorar si la multa es proporcionada al daño.",
-   "derecha": "La ley debe proteger la intimidad y el honor por igual a hombres y mujeres. Desde esta lectura, cabe preguntarse si una multa de 1.620 euros basta para reparar el daño y disuadir."
+   "izquierda": "El archivo muestra que se mantuvo imputado a un empresario más de dos años sin indicios suficientes. Refuerza las críticas a cómo se instruyó la causa y la petición de investigaciones más acotadas.",
+   "centro": "Un juez ha revisado los contratos y no ve delito, y eso debe contarse con la misma claridad que la imputación. El archivo no resuelve por sí solo el resto del caso Begoña Gómez, que sigue su propio curso.",
+   "derecha": "Que la justicia archive cuando no ve indicios demuestra que funciona con independencia. Investigar contratos públicos ligados al entorno de un presidente era legítimo, y el resto de la causa debe llegar hasta el final."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Es previsible que respete la decisión y recuerde que el caso Begoña Gómez continúa."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Ha defendido que la causa carecía de base, y es probable que vea en el archivo un respaldo a esa tesis."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Ha sido muy crítico con el entorno de Sánchez y previsiblemente pondrá el foco en lo que sigue abierto."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Ha cuestionado la instrucción de Peinado, por lo que es probable que comparta el archivo."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Suele denunciar el uso político de los tribunales y es previsible que lea el archivo en esa clave."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: alcance del archivo y tiempo de imputación",
+    "url": "https://elpais.com/espana/2026-12-25/el-juez-que-sustituye-a-peinado-archiva-la-causa-a-barrabes-tras-mas-de-dos-anos-imputado.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: decisión del juez y criterio de la Audiencia Provincial",
+    "url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: sobreseimiento por falta de indicios de delito",
+    "url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: argumento del magistrado",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/25/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez-2079927.html"
+   }
+  ],
+  "registro": [
+   {
+    "id": "juicio-begona-gomez",
+    "actualizacion": "El juez Carlos Valle archiva la causa contra el empresario Juan Carlos Barrabés por los contratos que quedaron fuera del juicio."
+   }
+  ],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Juzgados Plaza de Castilla Madrid",
+  "aviso": "Con la información recibida no consta si el archivo es definitivo ni si alguna de las partes lo recurrirá."
+ },
+ "5b2af4eeb5": {
+  "titular": "Consumo retira un aceite de oliva picante por la posible presencia de semillas tóxicas",
+  "entradilla": "La alerta afecta a dos lotes del aceite «Picantona», de la marca Doña Tomasa. Se suma a los más de 80 productos ya retirados por la misma causa.",
+  "que_ha_pasado": [
+   "La AESAN pide no consumir las botellas de 250 mililitros de los lotes Q0929A y Q1123A, según Libertad Digital.",
+   "El producto es un aceite de oliva virgen extra con picante, y se está retirando de las tiendas.",
+   "Las semillas son de Abrus precatorius, que las autoridades describen como «altamente tóxicas».",
+   "La alerta empezó el 14 de diciembre con pimientas rosas y exóticas, y después se amplió a sazonadores y platos preparados.",
+   "El 24 de diciembre ya se habían retirado más de 80 productos."
+  ],
+  "por_que_importa": "Quien tenga en casa una botella de esos lotes no debe consumirla. La lista ha crecido varias veces, así que conviene revisar también sazonadores y mezclas de pimienta.",
+  "categoria": "salud",
+  "etiquetas": [
+   "alerta alimentaria",
+   "aesan",
+   "ministerio de consumo",
+   "aceite de oliva",
+   "abrus precatorius"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta a productos de consumo habitual de muchas marcas y puede haber riesgo para la salud.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La retirada muestra el valor de un sistema público de vigilancia alimentaria con medios. Hacen falta más controles a proveedores e importadores antes de que el producto llegue a la tienda.",
+   "centro": "El sistema de alertas está detectando y retirando productos. Falta saber cómo entraron las semillas en la cadena y por qué la lista sigue creciendo 11 días después.",
+   "derecha": "La prioridad es informar rápido y con precisión, por lote y marca, sin perjudicar a todo un sector. Quien introdujo el ingrediente contaminado debe responder por ello."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital: lotes y formato afectados, con la recomendación de la AESAN",
+    "url": "https://www.libertaddigital.com/sociedad/2026-12-25/nueva-alerta-alimentaria-por-semillas-altamente-toxicas-ahora-un-aceite-picante-7509779/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: nombre y marca del aceite",
+    "url": "https://www.larazon.es/sociedad/ordenan-retirar-ahora-aceite-oliva-picante-posible-presencia-semillas-toxicas_202612256b2e976f187d0d4959bf68d1.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: advertencia del Ministerio de Consumo e inicio de la alerta",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/25/ordenan-retirar-un-aceite-oliva-picante-por-posible-presencia-semillas-altamente-toxicas-2079934.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: más de 80 productos retirados y tipo de semilla",
+    "url": "https://www.eldiario.es/consumoclaro/consumo-alerta-nuevos-productos-afectados-presencia-semillas-altamente-toxicas-marcas-sazonadores-aceite-no-deben-consumir_1_13757684.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Abrus precatorius seeds",
+  "aviso": null
+ },
+ "ca64d6f1fa": {
+  "titular": "Finlandia cree «muy probable» que el objeto que derribó el día 23 fuera un misil ruso y convoca al embajador",
+  "entradilla": "El presidente Alexander Stubb no ve indicios de un ataque deliberado, pero Helsinki pide explicaciones a Moscú. La OTAN anuncia que reforzará sus defensas.",
+  "que_ha_pasado": [
+   "La Fuerza Aérea finlandesa derribó el objeto el miércoles 23 de diciembre en su espacio aéreo.",
+   "Finlandia lo identifica como un posible misil de crucero Kh-101 y dice que contenía explosivos.",
+   "Helsinki ha convocado al embajador ruso por una «grave violación de su espacio aéreo».",
+   "Stubb advierte de que el riesgo de una escalada no deliberada es real.",
+   "La UE y la OTAN han expresado su «plena solidaridad» con Finlandia."
+  ],
+  "por_que_importa": "Finlandia pertenece a la UE y a la OTAN, como España. Un incidente así eleva el riesgo de que la guerra de Ucrania alcance por error a un país aliado.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "finlandia",
+   "rusia",
+   "otan",
+   "alexander stubb",
+   "guerra de ucrania",
+   "defensa"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Afecta a la seguridad de los países de la UE y la OTAN, aunque no se considera un ataque deliberado.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "El incidente muestra que alargar la guerra pone en peligro también a países que no combaten. La respuesta debe ser firme en lo diplomático y evitar una escalada militar.",
+   "centro": "Finlandia ha actuado con prudencia: derribó el objeto, pidió explicaciones y descartó por ahora la intención. Falta conocer la versión de Rusia y la confirmación definitiva del origen.",
+   "derecha": "Un misil con explosivos sobre territorio aliado es muy grave, sea o no un error. Europa necesita más defensa aérea y una disuasión creíble frente a Moscú."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "a favor",
-    "argumento": "Suele defender la protección de las víctimas y el respeto a las decisiones judiciales."
+    "argumento": "Respalda a la OTAN y es previsible que apoye el refuerzo de las defensas aliadas."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Ha impulsado leyes basadas en el consentimiento y la protección frente a la violencia digital."
+    "argumento": "Desde el Gobierno ha apoyado a los socios europeos y la participación española en misiones de la OTAN."
    },
    {
     "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "No consta una posición sobre este caso. Suele pedir que la ley trate igual a hombres y mujeres."
+    "postura": "con matices",
+    "argumento": "Defiende un ejército fuerte, pero prioriza la soberanía nacional y las fronteras del sur."
    },
    {
     "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Defiende que el consentimiento sea el centro de la protección de la libertad sexual, también en internet."
+    "postura": "con matices",
+    "argumento": "Es probable que se solidarice con Finlandia y pida contención y vía diplomática."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Ha promovido leyes centradas en el consentimiento y contra la difusión de imágenes íntimas."
+    "postura": "en contra",
+    "argumento": "Rechaza el aumento del gasto militar y es previsible que se oponga a más despliegues de la OTAN."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "La Vanguardia: condena, multa y origen de las imágenes",
-    "url": "https://www.lavanguardia.com/vida/20261225/11716960/tribunal-supremo-condena-mujer-1-620-euros-multa-difundir-fotos-sexuales-hombre-consentimiento.html"
+    "descripcion": "El País: identificación del objeto y convocatoria del embajador",
+    "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: resumen de la condena",
-    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/25/supremo-condena-mujer-por-difundir-fotos-sexuales-hombre-sin-consentimiento-sentencia-2079881.html"
+    "descripcion": "El Mundo: declaraciones de Stubb y presencia de explosivos",
+    "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: refuerzo de las defensas de la OTAN",
+    "url": "https://www.lavanguardia.com/internacional/20261225/11716996/otan-reforzara-defensas-violacion-espacio-aereo-finlandia-misil-probablemente-ruso.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: respaldo de la UE y la OTAN",
+    "url": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: posible modelo Kh-101",
+    "url": "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Tribunal Supremo Madrid",
-  "aviso": "No hemos podido consultar la sentencia; la información procede de la prensa."
+  "busqueda_imagen": "Finnish Air Force F/A-18 Hornet",
+  "aviso": "El origen ruso del misil es la conclusión de Finlandia, que lo considera «muy probable». El material recibido no incluye la respuesta de Rusia."
  },
- "cb2a0b4a03": {
-  "titular": "Un incendio en un edificio de Osuna deja ocho heridos, uno de ellos muy grave",
-  "entradilla": "El fuego se declaró en la mañana del 25 de diciembre en la barriada Andalucía de este municipio sevillano. Quince viviendas fueron desalojadas.",
+ "fbaf6fcbea": {
+  "titular": "Muere a los 28 años el velocista sudafricano Clarence Munyai, plusmarquista nacional de 200 metros",
+  "entradilla": "Falleció el jueves, según anunció este viernes la Federación Sudafricana de Atletismo. Las causas no se han hecho públicas.",
   "que_ha_pasado": [
-   "Hay una persona muy grave y dos graves, según Diario de Sevilla.",
-   "La mayoría de los afectados inhaló humo; dos sufrieron quemaduras.",
-   "La vivienda donde empezó el fuego quedó totalmente afectada (20minutos).",
-   "Los bomberos confinaron las llamas para evacuar primero a los vecinos. El incendio se dio por extinguido pasado el mediodía (Diario de Sevilla)."
+   "Munyai corrió los 200 metros en 19,69 segundos en Pretoria en 2018, récord de Sudáfrica.",
+   "Compitió en los Juegos Olímpicos de Río 2016 y Tokio 2020.",
+   "Jean Verster, presidente en funciones de la federación, lo recordó como «un talento excepcional»."
   ],
-  "por_que_importa": "Afecta a los vecinos de quince viviendas, que tuvieron que salir de sus casas el día de Navidad.",
-  "categoria": "sucesos",
+  "por_que_importa": "El atletismo sudafricano pierde al poseedor de su récord nacional de 200 metros.",
+  "categoria": "deportes",
   "etiquetas": [
-   "osuna",
-   "sevilla",
-   "incendio",
-   "bomberos"
+   "clarence munyai",
+   "atletismo",
+   "sudáfrica",
+   "200 metros",
+   "obituario"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Suceso con heridos graves, de alcance local.",
-  "ambito": "local",
+  "impacto": 2,
+  "impacto_motivo": "Es una pérdida para el deporte, sin efectos prácticos para la mayoría de los lectores.",
+  "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: estado de los heridos y extinción",
-    "url": "https://www.diariodesevilla.es/provincia/incendio-osuna-evacuadas-15-viviendas_0_2008816262.html"
+    "descripcion": "El Mundo: marca y trayectoria olímpica",
+    "url": "https://www.elmundo.es/deportes/2026/12/25/6b2e7f65fdddff31728b4590.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Confidencial: desalojo de quince viviendas",
-    "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-25/incendio-vivienda-osuna-evacuacion-1tna-1tps_4493965/"
+    "descripcion": "ABC: comunicado de la federación",
+    "url": "https://www.abc.es/deportes/muere-atleta-olimpico-anos-causas-desconocidas-20261225194031-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: daños en la vivienda",
-    "url": "https://www.20minutos.es/andalucia/sevilla/evacuadas-ocho-personas-por-inhalacion-humo-quemaduras-un-incendio-un-edificio-localidad-sevillana-osuna_7077704_0.html"
+    "descripcion": "AS: causas no desveladas",
+    "url": "https://as.com/masdeporte/atletismo/muere-clarence-munyai-a-los-28-anos-f202612-n/"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Osuna Sevilla",
-  "aviso": "No se indica la causa del incendio. La gravedad de los heridos procede de un solo medio."
+  "busqueda_imagen": "athletics running track",
+  "aviso": null
  },
- "808af9988e": {
-  "titular": "Las muertes en carretera bajan un 7 % en 2026, con 1.015 fallecidos hasta el 16 de diciembre",
-  "entradilla": "Son 74 menos que en el mismo periodo de 2025, cuando hubo 1.089. El dato corresponde a las vías interurbanas.",
+ "8a3c692795": {
+  "titular": "Iberia informa de un ciberataque a su sistema de equipajes perdidos que expone datos de clientes",
+  "entradilla": "La aerolínea dice que el incidente «no ha sido masivo», que los afectados son un número «muy limitado» y que no compromete datos bancarios.",
   "que_ha_pasado": [
-   "Entre el 1 de enero y el 16 de diciembre de 2026 murieron al menos 1.015 personas en vías interurbanas (Europa Press).",
-   "En las mismas fechas de 2025 fueron 1.089.",
-   "Los meses con más fallecidos se concentraron en el verano (La Razón).",
-   "2026 ha sido también el año de la baliza V16, el registro de vehículos personales ligeros y la reforma del Reglamento de Circulación (20minutos)."
+   "El ataque afectó al sistema de gestión de equipaje extraviado.",
+   "Iberia ha comunicado el incidente a sus clientes y lo confirmó este viernes.",
+   "Según la compañía, no se han visto comprometidos datos bancarios ni accesos a cuentas.",
+   "En los últimos días también han informado de incidentes Endesa e Ikea, en ambos casos a través de proveedores."
   ],
-  "por_que_importa": "La mortalidad mejora respecto al año pasado, pero sigue por encima de los mil fallecidos. Afecta a cualquier persona que use la carretera.",
-  "categoria": "sociedad",
+  "por_que_importa": "Los clientes que reclamaron una maleta pueden recibir mensajes fraudulentos que usen sus datos. Conviene desconfiar de los avisos que pidan claves o pagos.",
+  "categoria": "tecnologia",
   "etiquetas": [
-   "tráfico",
-   "seguridad vial",
-   "dgt",
-   "accidentes",
-   "carreteras"
+   "iberia",
+   "ciberataque",
+   "protección de datos",
+   "equipajes",
+   "ciberseguridad"
   ],
-  "impacto": 7,
-  "impacto_motivo": "Más de mil muertes en un año y un problema que afecta a la mayoría de los ciudadanos.",
+  "impacto": 4,
+  "impacto_motivo": "La empresa habla de un número muy limitado de afectados, sin datos bancarios expuestos.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "El descenso respalda la prevención, la vigilancia y las normas de seguridad vial. Desde esta lectura hay que reforzarlas e invertir en transporte público y carreteras secundarias seguras.",
-   "centro": "El dato mejora y sigue siendo alto: las dos cosas son ciertas. No se puede atribuir la bajada a una medida concreta sin conocer el número de desplazamientos y las causas de los accidentes.",
-   "derecha": "La bajada es una buena noticia, pero mil muertes exigen revisar qué funciona. Desde esta lectura conviene priorizar la conservación de las carreteras y la formación antes que sumar obligaciones y multas."
+   "izquierda": "Las empresas que acumulan datos personales deben responder de su custodia. La sucesión de ataques apunta a la necesidad de más inspección y sanciones disuasorias.",
+   "centro": "Iberia ha avisado a sus clientes y ha acotado el alcance. Falta saber cuántas personas están afectadas, qué datos se expusieron y quién está detrás.",
+   "derecha": "La empresa es víctima de un delito y ha informado de él. La prioridad es perseguir a los atacantes y ayudar a las compañías a protegerse, sin añadir trámites que no mejoren la seguridad."
   },
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: cifras de 2026 y comparación con 2025",
-    "url": "https://www.europapress.es/sociedad/noticia-ano-2026-deja-mas-1000-fallecidos-carreteras-20261225104450.html"
+    "descripcion": "20minutos: datos que no se han visto comprometidos",
+    "url": "https://www.20minutos.es/tecnologia/iberia-alerta-sus-clientes-un-ciberataque-su-sistema-equipajes-perdidos_7077748_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: distribución por meses",
-    "url": "https://www.larazon.es/sociedad/2026-deja-mas-1000-fallecidos-carreteras_202612256b2e3e18182d56027db86837.html"
+    "descripcion": "El Mundo: confirmación de la compañía",
+    "url": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: cambios normativos del año",
-    "url": "https://www.20minutos.es/nacional/ano-2026-deja-mas-1-000-fallecidos-las-carreteras_7077708_0.html"
+    "descripcion": "La Razón: comunicación a los clientes",
+    "url": "https://www.larazon.es/economia/los-ciberdelincuentes-atacan-de-nuevo-iberia-comunica-a-sus-clientes-un-ciberataque-al-sistema-de-gestion-de-equipaje-extraviado_202612256b2eaedae379b114e4e4591f.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: incidentes recientes en otras empresas",
+    "url": "https://www.elconciso.es/empresas/ciberataque-sistema-gestion-maletas-extraviadas_0_2008818147.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "autovía España tráfico",
-  "aviso": "El recuento es provisional y no incluye las vías urbanas ni los últimos días de diciembre."
+  "busqueda_imagen": "Iberia Airbus A350",
+  "aviso": "El alcance del ataque procede solo de la propia compañía, que no ha dado una cifra de afectados."
  },
- "bb9d846573": {
-  "titular": "Hallan a una persona muerta en una caravana incendiada en Cardedeu (Barcelona)",
-  "entradilla": "Los Bomberos de la Generalitat recibieron el aviso hacia las 4:30 del 25 de diciembre. El vehículo estaba junto a la carretera BV-5108.",
+ "5f88878471": {
+  "titular": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+  "entradilla": "Ocurrió la tarde del 25 de diciembre en una vivienda de la barriada rural de Cucarrete. El Ayuntamiento ha decretado un día de luto oficial.",
   "que_ha_pasado": [
-   "Los bomberos encontraron el cuerpo en el interior de la caravana.",
-   "La caravana estaba junto a la carretera BV-5108, cerca de una rotonda (ABC).",
-   "Las informaciones recibidas no indican la identidad de la víctima ni la causa del fuego."
+   "La niña fue rescatada inconsciente del agua por las personas que estaban en el lugar.",
+   "Los servicios de emergencias intentaron reanimarla sin éxito.",
+   "El Ayuntamiento de Medina Sidonia ha decretado un día de luto oficial."
   ],
-  "por_que_importa": "Es un suceso mortal cuyas causas están por aclarar.",
+  "por_que_importa": "Recuerda que las piscinas de las viviendas son un riesgo para los niños pequeños también fuera del verano.",
   "categoria": "sucesos",
   "etiquetas": [
-   "cardedeu",
-   "barcelona",
-   "incendio",
-   "bomberos de la generalitat"
+   "medina sidonia",
+   "cádiz",
+   "ahogamiento",
+   "infancia",
+   "piscinas"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Suceso mortal de alcance local.",
+  "impacto": 3,
+  "impacto_motivo": "Es una tragedia que afecta a una familia y a su municipio.",
   "ambito": "local",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "ABC: hora y lugar del aviso",
-    "url": "https://www.abc.es/espana/cataluna/bomberos-localizan-cadaver-interior-caravana-incendiada-cardedeu-20261225122849-nt.html"
+    "descripcion": "El Mundo: rescate de la menor",
+    "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2ec9ef21efa021148b4582.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: comunicado de los bomberos",
-    "url": "https://www.20minutos.es/cataluna/barcelona/muere-una-persona-incendio-una-caravana-localidad-barcelonesa-cardedeu_7077711_0.html"
+    "descripcion": "20minutos: intento de reanimación",
+    "url": "https://www.20minutos.es/andalucia/cadiz/muere-una-bebe-un-ano-tras-caer-una-piscina-una-vivienda-medina-sidonia_7077787_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Cádiz (Grupo Joly): lugar de los hechos y luto oficial",
+    "url": "https://www.diariodecadiz.es/noticias-provincia-cadiz/muere-nina-pequena-caer-piscina-medina_0_2008818172.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Bombers de la Generalitat",
-  "aviso": "No se conocen todavía la causa del incendio ni la identidad de la víctima."
+  "busqueda_imagen": "Medina Sidonia Cádiz",
+  "aviso": null
+ },
+ "48220e7852": {
+  "titular": "Muere un piragüista de 56 años tras volcar en aguas de Mutriku (Gipuzkoa)",
+  "entradilla": "Un helicóptero de la Ertzaintza recuperó el cuerpo este viernes. Las causas del vuelco se investigan.",
+  "que_ha_pasado": [
+   "El hombre, de 56 años, había salido con la piragua, volcó y cayó al agua.",
+   "Un helicóptero de la Ertzaintza recuperó el cuerpo.",
+   "No se conocen las causas del vuelco, que se están investigando."
+  ],
+  "por_que_importa": "Afecta a la familia y al entorno del fallecido, y recuerda el riesgo de navegar en embarcaciones pequeñas en el mar.",
+  "categoria": "sucesos",
+  "etiquetas": [
+   "mutriku",
+   "gipuzkoa",
+   "ertzaintza",
+   "piragüismo",
+   "accidente"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Es un accidente individual, sin efectos más allá de su entorno.",
+  "ambito": "local",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El Confidencial: circunstancias e investigación",
+    "url": "https://www.elconfidencial.com/espana/pais-vasco/2026-12-25/ertzaintza-recupera-cuerpo-piraguista-mutriku-1tna-1tps_4494040/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "The Objective: recuperación del cuerpo por la Ertzaintza",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-un-piraguista-de-56-anos-en-aguas-de-motrico-guipuzcoa/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: vuelco de la piragua",
+    "url": "https://www.lavanguardia.com/sucesos/20261225/11717006/muere-piragueista-56-anos-aguas-mutriku.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Mutriku puerto",
+  "aviso": null
+ },
+ "ed309955f1": {
+  "titular": "El 112 de Madrid gestionó 1.996 llamadas en Nochebuena, un 14 % más, con más agresiones e intoxicaciones",
+  "entradilla": "El balance va de la medianoche a las 9:00 del 25 de diciembre. Las agresiones subieron casi un 300 % y los avisos por alcohol, un 771 %.",
+  "que_ha_pasado": [
+   "Hubo 61 intervenciones por intoxicación etílica.",
+   "Los accidentes de tráfico aumentaron un 57 % y los incendios se duplicaron.",
+   "Un choque frontal en la N-VI, en Guadarrama, dejó a un conductor herido grave.",
+   "Los medios resumen de forma distinta el aumento de agresiones: 20minutos dice que se triplicaron, y El Mundo y La Razón, que se cuadruplicaron."
+  ],
+  "por_que_importa": "Sirve para dimensionar los servicios de emergencia en las noches festivas, con Nochevieja a menos de una semana.",
+  "categoria": "sociedad",
+  "etiquetas": [
+   "madrid",
+   "emergencias 112",
+   "nochebuena",
+   "agresiones",
+   "alcohol"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a los servicios de emergencia de una comunidad autónoma durante una noche concreta.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: llamadas, intoxicaciones, incendios y accidentes",
+    "url": "https://www.larazon.es/madrid/agresiones-cuadruplican-intoxicaciones-etilicas-disparan-771-nochebuena-madrid_202612256b2e3d98a7447d0a78c9d448.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: periodo del balance oficial de Emergencias 112",
+    "url": "https://www.elespanol.com/madrid/sociedad/20261225/cara-nochebuena-madrid-disparan-agresiones-reyertas-intoxicaciones-incendios/1003744507343_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: 61 intoxicaciones etílicas",
+    "url": "https://www.20minutos.es/madrid/las-agresiones-madrid-se-triplicaron-nochebuena-aumentaron-un-57-los-accidentes-trafico_7077721_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital: herido grave en la N-VI",
+    "url": "https://www.libertaddigital.com/madrid/2026-12-25/nochebuena-en-madrid-las-agresiones-suben-casi-un-300-por-ciento-y-el-112-recibe-1-996-llamadas-7509754/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: accidente en Guadarrama",
+    "url": "https://www.elmundo.es/madrid/2026/12/25/6b2e52a0fc6c83227d8b457a.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "ambulancia SUMMA 112 Madrid",
+  "aviso": "Son porcentajes de una sola noche. El material recibido no da el número de agresiones ni el año de comparación, así que no permiten hablar de tendencia."
+ },
+ "9fba03a556": {
+  "titular": "Illa reivindica a Macià y apela a la «afirmación del catalanismo» ante el cambio de ciclo político",
+  "entradilla": "El presidente de la Generalitat participó este viernes en Montjuïc en la ofrenda anual a Francesc Macià, marcada por la previsión de un Gobierno de PP y Vox.",
+  "que_ha_pasado": [
+   "Salvador Illa dijo que las lecciones de Macià «interpelan» en el momento actual.",
+   "Las definió como una «lección de confianza» en los catalanes y en sus instituciones.",
+   "También reivindicó la «confianza, perseverancia y apertura» del expresidente.",
+   "La ofrenda reúne cada 25 de diciembre a los partidos catalanes."
+  ],
+  "por_que_importa": "Adelanta el tono de la relación entre la Generalitat y el futuro Gobierno central.",
+  "categoria": "politica",
+  "etiquetas": [
+   "salvador illa",
+   "francesc macià",
+   "generalitat",
+   "cataluña",
+   "catalanismo"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Es un mensaje político sin efectos inmediatos, aunque relevante para la relación entre Cataluña y el Estado.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "El catalanismo es un proyecto cívico y de autogobierno compatible con una España plural. Reivindicarlo cuando cambia la mayoría en Madrid es defender la convivencia y las instituciones catalanas.",
+   "centro": "Illa usa un acto tradicional para fijar posición sin anunciar medidas. Falta ver si se traduce en cooperación o en choque con el próximo Gobierno.",
+   "derecha": "Las urnas han pedido un cambio, y la Generalitat debería centrarse en gestionar servicios. Apelar al catalanismo puede alimentar una división que se quería dejar atrás."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Acepta el marco autonómico, pero es previsible que pida a Illa gestión y lealtad institucional."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Illa lidera el PSC, y el partido defiende un catalanismo integrado en España."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechaza el catalanismo político y defiende recentralizar competencias."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Defiende la plurinacionalidad y el autogobierno de Cataluña."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Apoya una España plurinacional, aunque suele criticar las políticas del PSC."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: discurso en Montjuïc",
+    "url": "https://www.lavanguardia.com/politica/20261225/11716976/illa-reivindica-apela-afirmacion-catalanismo-cambio-ciclo-politico.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: contexto de la ofrenda",
+    "url": "https://elpais.com/espana/catalunya/2026-12-25/illla-asegura-que-las-lecciones-de-macia-interpelan-en-el-momento-de-cambio-de-ciclo-politico.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: declaraciones de Illa",
+    "url": "https://www.larazon.es/cataluna/illa-asegura-que-lecciones-macia-interpelan-momento-cambio-politico_202612256b2e4f69e379b114e4e43404.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palau de la Generalitat de Catalunya",
+  "aviso": null
+ },
+ "7260e843fd": {
+  "titular": "Trump dice que firmará la ley que limita la venta de chips de IA a China, y Pekín advierte de represalias",
+  "entradilla": "El presidente de Estados Unidos afirma que la norma causará «muchos problemas», pero que no la vetará. China avisa de que responderá de inmediato si se promulga.",
+  "que_ha_pasado": [
+   "La ley restringe el comercio con China de chips avanzados para inteligencia artificial.",
+   "Trump anunció el 24 de diciembre que la firmará.",
+   "China sostiene que la medida contradice lo acordado por Trump y Xi Jinping en la cumbre de Shenzhen.",
+   "Pekín advierte de que dañaría gravemente las relaciones entre los dos países."
+  ],
+  "por_que_importa": "Los chips son esenciales para la IA y la electrónica. Un choque entre las dos potencias puede afectar a precios y suministros también en Europa.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "estados unidos",
+   "china",
+   "donald trump",
+   "chips",
+   "inteligencia artificial",
+   "comercio"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Puede alterar el comercio mundial de semiconductores, del que dependen industria y consumidores.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Una guerra tecnológica entre potencias la acaban pagando trabajadores y consumidores. Europa debería invertir en industria propia y promover reglas internacionales para la IA.",
+   "centro": "Estados Unidos alega intereses estratégicos y China, un acuerdo previo. Falta ver el texto que se promulgue y si las represalias se concretan o abren otra negociación.",
+   "derecha": "Limitar el acceso de un rival a tecnología con posible uso militar es una decisión de seguridad razonable. El riesgo es que las restricciones perjudiquen también a las empresas occidentales."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Es previsible que defienda el vínculo con Estados Unidos y pida proteger a la industria europea."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Ha defendido la autonomía tecnológica europea y mantener relaciones comerciales con China."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Es afín a Trump y partidario de reducir la dependencia de China."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Es probable que critique la escalada comercial y pida soberanía digital europea."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Suele rechazar la política exterior y comercial de Estados Unidos."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: anuncio de Trump sobre la firma de la ley",
+    "url": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: advertencia de China y referencia a la cumbre de Shenzhen",
+    "url": "https://www.20minutos.es/internacional/china-amenaza-trump-con-represalias-si-restringe-las-exportaciones-chips-avanzados-inteligencia-artificial_7077749_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "The Objective: aviso de represalias inmediatas",
+    "url": "https://theobjective.com/internacional/2026-12-25/china-represalias-trump-restringe-exportacion-chips-ia/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "semiconductor wafer",
+  "aviso": null
+ },
+ "f5113488a7": {
+  "titular": "Una tormenta deja sin luz a más de 186.000 hogares y negocios en EE. UU. y cancela 400 vuelos en Navidad",
+  "entradilla": "Nueva Inglaterra, en el noreste del país, es la región más afectada este viernes. Otros 2.000 vuelos han sufrido retrasos.",
+  "que_ha_pasado": [
+   "Más de 186.000 hogares y negocios se han quedado sin electricidad, según La Razón.",
+   "Se han cancelado unos 400 vuelos y más de 2.000 han salido o llegado con retraso.",
+   "Maine y Massachusetts están entre los estados más afectados.",
+   "Los aeropuertos de Búfalo, Seattle y Detroit figuran entre los que más problemas registran."
+  ],
+  "por_que_importa": "Afecta a viajeros en uno de los periodos con más desplazamientos del año. Quien vuele a Estados Unidos debe consultar el estado de su vuelo.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "estados unidos",
+   "tormenta",
+   "nueva inglaterra",
+   "vuelos",
+   "apagón"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a cientos de miles de personas en Estados Unidos, con poco efecto directo en España.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: cortes de luz y aeropuertos afectados",
+    "url": "https://www.larazon.es/sociedad/mas-186000-hogares-negocios-luz-vuelos-cancelados-tormenta_202612256b2ecdfca7447d0a78ca0e9b.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: zonas más afectadas y vuelos cancelados",
+    "url": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: retrasos y cancelaciones",
+    "url": "https://www.20minutos.es/internacional/una-potente-tormenta-azota-estados-unidos-navidad-dejando-cientos-vuelos-cancelados-miles-hogares-sin-luz_7077789_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "snowstorm New England",
+  "aviso": "Las cifras de cortes y cancelaciones cambian a lo largo del día."
+ },
+ "1308ecc971": {
+  "titular": "El Manchester United pasa la Navidad como último de la Premier por primera vez en 90 años",
+  "entradilla": "El club inglés ocupa el último puesto de la liga en estas fechas, según AS, que describe una crisis deportiva, institucional y financiera.",
+  "que_ha_pasado": [
+   "El Manchester United es el último clasificado de la Premier League.",
+   "No pasaba la Navidad en esa posición desde hace 90 años.",
+   "AS atribuye la situación a problemas deportivos, institucionales y financieros."
+  ],
+  "por_que_importa": "Es uno de los clubes con más seguidores del mundo, y mantener esa posición supondría el descenso.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "manchester united",
+   "premier league",
+   "fútbol",
+   "inglaterra"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Interesa a los aficionados al fútbol, sin efectos prácticos para el resto.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: análisis de la situación del club",
+    "url": "https://as.com/futbol/internacional/manchester-united-retrato-de-una-crisis-anunciada-f202612-n/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Old Trafford stadium",
+  "aviso": "Información de una sola fuente."
  }
 }
