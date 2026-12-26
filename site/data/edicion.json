@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T06:55:40+00:00",
+ "actualizado": "2026-12-26T12:53:35+00:00",
  "noticias": [
   {
    "titular": "El PSOE estudiará ir al Constitucional si el Congreso elimina el uso de las lenguas cooficiales",
@@ -4160,11 +4160,19 @@
      "mirada": "centro",
      "titulo": "El PP y el PSOE aplauden el discurso del Rey",
      "url": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Del elogio del PP y PSOE a la crítica de la izquierda: las reacciones políticas del discurso de Navidad del rey Felipe VI",
+     "url": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 3,
+    "centro": 4,
     "derecha": 3
    },
    "imagen": {
@@ -4890,12 +4898,20 @@
      "mirada": "derecha",
      "titulo": "El abrazo del valenciano Juan Génoves que presidió el discurso del Rey",
      "url": "https://www.lasprovincias.es/politica/abrazo-valenciano-juan-genoves-presidio-discurso-rey-20261225101307-nt.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Así es ‘El abrazo’ de Genovés, el cuadro con el que el Rey reivindicó la reconciliación entre españoles",
+     "url": "https://www.eldebate.com/cultura/20261226/asi-abrazo-genoves-cuadro-rey-reivindico-reconciliacion-entre-espanoles_495404.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 1,
-    "derecha": 1
+    "derecha": 2
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -5690,12 +5706,28 @@
      "mirada": "derecha",
      "titulo": "Finlandia investiga la violación de su espacio aéreo por un avión militar ruso",
      "url": "https://www.larazon.es/internacional/finlandia-investiga-violacion-espacio-aereo-avion-militar-ruso_202612266b2f1fc5a7447d0a78ca296f.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Finlandia identifica como un posible misil ruso Kh-101 el objeto derribado el 23 de diciembre",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/25/finlandia-identifica-posible-misil-ruso-kh-101-derribado-2079945.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Finlandia derriba un misil de crucero Kh-101 ruso cargado de explosivos y convoca al embajador",
+     "url": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 1,
-    "derecha": 3
+    "centro": 2,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
