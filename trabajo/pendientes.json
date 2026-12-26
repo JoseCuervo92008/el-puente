@@ -429,7 +429,378 @@
  ],
  "grupos": [
   {
-   "id": "6392dc2f93",
+   "id": "ccea199774",
+   "articulos": [
+    {
+     "id": "42c509100341",
+     "fuente": "elpais",
+     "titulo": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+     "entradilla": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
+     "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+     "fecha": "2026-12-26T03:43:53+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "5e5314dba34e",
+     "fuente": "lavanguardia",
+     "titulo": "Pasajeros de un crucero avistan un buque de guerra estadounidense frente a la costa de Cuba",
+     "entradilla": "Donald Trump justifica una posible invasión de Cuba para impedir que la isla fabrique armamento",
+     "url": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
+     "fecha": "2026-12-26T07:12:19+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "9785362d2e73",
+     "fuente": "newtral",
+     "titulo": "Este vídeo no muestra aviones de Estados Unidos atacando Cuba",
+     "entradilla": "Las imágenes corresponden a una ofensiva iraní sobre Israel en 2024.",
+     "url": "https://www.newtral.es/ataque-estados-unidos-cuba-aviones/20261226/",
+     "fecha": "2026-12-26T10:39:00+00:00",
+     "medio": "Newtral",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "bd47d657f42a",
+     "fuente": "abc",
+     "titulo": "Avistan un buque de guerra de EE.UU. a 12 kilómetros de Cuba en medio de la escalada de tensión",
+     "entradilla": "Pasajeros de un crucero de MS Volendam han grabado el pasado 24 de diciembre un vídeo en el que se avista un buque de guerra de la Marina de Estados Unidos frente a la costa de Cuba en un momento en el que el temor a un posible ataque militar se extienda por la isla, aunque el presidente Donald Trump sigue manteniendo la incógnita sobre la intervención militar : «Cuba no tiene petróleo. Tiene una ",
+     "url": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+     "fecha": "2026-12-26T10:27:37+01:00",
+     "medio": "ABC",
+     "linea": "derecha",
+     "nota": 7
+    },
+    {
+     "id": "d91e1e539a89",
+     "fuente": "heraldo",
+     "titulo": "Avistan frente a la costa de Cuba un buque de guerra de Estados Unidos",
+     "entradilla": "El USS Hershel \"Woody\" Williams, una base móvil expedicionaria, fue fotografiado y grabado en vídeo el pasado jueves por la mañana a unos 12 kilómetros de la playa de Covarrubias.",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/26/avistan-frente-costa-cuba-un-buque-guerra-estados-unidos-2080014.html",
+     "fecha": "2026-12-26T11:49:51+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "970d2bb879a9",
+     "fuente": "20minutos",
+     "titulo": "Los pasajeros de un crucero captan un buque de guerra de EEUU frente a las costas de Cuba",
+     "entradilla": "El avistamiento se produce en medio de un repunte de las tensiones entre La Habana y Washington.",
+     "url": "https://www.20minutos.es/internacional/los-pasajeros-un-crucero-captan-un-buque-guerra-eeuu-frente-las-costas-cuba_7077830_0.html",
+     "fecha": "2026-12-26T10:47:16+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "4974c62e3341",
+     "fuente": "theobjective",
+     "titulo": "EEUU eleva la presión sobre Cuba con un buque de guerra frente a sus costas",
+     "entradilla": "Estados Unidos ha elevado la presión militar sobre Cuba con la presencia de un buque de guerra a pocos kilómetros de las costas de la isla, […]",
+     "url": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/",
+     "fecha": "2026-12-26T08:46:08+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "a0adb373f9cc",
+     "fuente": "eldebate",
+     "titulo": "Los pasajeros de un crucero graban un buque de guerra de Estados Unidos frente a la costa de Cuba",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/internacional/20261226/pasajeros-crucero-graban-buque-guerra-estados-unidos-frente-costa-cuba_495382.html",
+     "fecha": "2026-12-26T10:20:08+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "e8cf7f853aad",
+     "fuente": "libertaddigital",
+     "titulo": "Avistan un buque de guerra de Estados Unidos cerca de Cuba",
+     "entradilla": "El Hershel \"Woody\" Williams fue grabado el 24 de diciembre a 12 kilómetros de la costa cubana por un pasajero del crucero MS Volendam.",
+     "url": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-26/avistan-un-buque-de-guerra-de-estados-unidos-cerca-de-cuba-7509804/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-26T09:18:07+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "45b376d594",
+   "articulos": [
+    {
+     "id": "47cd2eb25bf5",
+     "fuente": "elpais",
+     "titulo": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+     "entradilla": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la población",
+     "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+     "fecha": "2026-12-26T09:30:00+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "26eaeb57dd55",
+     "fuente": "eldiario",
+     "titulo": "EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
+     "entradilla": "El Ejército de EEUU \"está llevando a cabo una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe en las inmediaciones de la Base Naval de Estados Unidos en la Bahía de Guantánamo, Cuba\", ha declarado el Mando Sur de Estados Unidos (SOUTHCOM) El buque de guerra de la Armada de EEUU Hershel Woody Williams ha sido avistado estos días frente a las costas de Cuba por los pasajeros de ",
+     "url": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
+     "fecha": "2026-12-26T03:14:52+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "9f09350f2d53",
+     "fuente": "elmundo",
+     "titulo": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
+     "entradilla": "El avistamiento se produce en medio de las crecientes tensiones entre Washington y La Habana, mientras los rumores sobre posibles ataques estadounidenses inquietan a los cubanos en vísperas de Navidad Leer",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
+     "fecha": "2026-12-26T11:00:53+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "83da33b97bf4",
+     "fuente": "elespanol",
+     "titulo": "Trump estrecha el cerco sobre Cuba mientras crece la tensión militar tras el despliegue de buques y aviones de EEUU",
+     "entradilla": "Desde Washington han asegurado que la embarcación \"está llevando a cabo una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe\". Más información: Cuando un turrón cuesta un sueldo completo: la crisis obliga a los cubanos a elegir entre Navidad o Fin de Año",
+     "url": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
+     "fecha": "2026-12-26T10:17:32+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "515badd6c3ca",
+     "fuente": "larazon",
+     "titulo": "Avistado en dirección a Cuba un buque de guerra estadounidense con Helicópteros de Ataque Ligero a bordo",
+     "entradilla": "El Pentágono asegura que Estados Unidos está llevando a cabo \"ejercicios de entrenamiento\" en la zona en medio de las especulaciones sobre una posible invasión de la isla",
+     "url": "https://www.larazon.es/internacional/avistado-direccion-cuba-buque-guerra-estadounidense-helicopteros-ataque-ligero-bordo_202612266b2f87fce379b114e4e49f57.html",
+     "fecha": "2026-12-26T10:25:39+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "2bc24b703af3",
+     "fuente": "as",
+     "titulo": "Cuba, en máxima tensión: EEUU despliega buques de guerra y restringe vuelos en Florida",
+     "entradilla": "Ya hay un buque logístico frente a las costas cubanas y la FAA ha modificado temporalmente determinadas rutas aéreas hacia Miami y otros aeropuertos del sur de Florida, alegando “operaciones especiales”.",
+     "url": "https://as.com/actualidad/politica/cuba-en-maxima-tension-eeuu-despliega-buques-de-guerra-y-restringe-vuelos-en-florida-f202612-n/",
+     "fecha": "2026-12-26T08:15:27+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "45d9b13cff",
+   "articulos": [
+    {
+     "id": "0072a9b27ee5",
+     "fuente": "lavanguardia",
+     "titulo": "El discurso del Rey obtiene su mejor dato desde la pandemia: logra un 66,1% de cuota de pantalla",
+     "entradilla": "El mensaje de Felipe VI reúne a 5,5 millones de espectadores y alcanza un 66,1% de audiencia, cuatro décimas más que el año pasado",
+     "url": "https://www.lavanguardia.com/television/20261226/11717115/discurso-rey-alcanza-66-1-cuota-pantalla-mejor-dato-pandemia.html",
+     "fecha": "2026-12-26T11:07:01+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "de876f315ec2",
+     "fuente": "20minutos",
+     "titulo": "El discurso de Navidad del rey reúne a más de 5,5 millones de espectadores y alcanza un 66,1% de cuota",
+     "entradilla": "El discurso gana cuatro décimas de cuota de pantalla pese al descenso del consumo televisivo respecto al año pasado.",
+     "url": "https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html",
+     "fecha": "2026-12-26T10:18:05+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "1997fd3dbbb6",
+     "fuente": "theobjective",
+     "titulo": "El mensaje del Rey alcanza el 66,1% de cuota y reúne a más de 5,5 millones de espectadores",
+     "entradilla": "El decimotercer mensaje navideño de Felipe VI fue seguido por una audiencia media de 5.539.000 espectadores y logró una cuota de pantalla del 66,1% en el […]",
+     "url": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
+     "fecha": "2026-12-26T10:39:03+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "a3617ed5c2f0",
+     "fuente": "larazon",
+     "titulo": "Felipe VI reúne a más de 5,5 millones de espectadores en su discurso de Navidad",
+     "entradilla": "El mensaje del Rey alcanzó un 66,1% de cuota de pantalla en el conjunto de las 31 cadenas que lo emitieron en directo, su mejor registro desde 2020",
+     "url": "https://www.larazon.es/television/felipe-reune-mas-55-millones-espectadores-discurso-navidad_202612266b2f990c182d56027db8e63d.html",
+     "fecha": "2026-12-26T11:38:04+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "449200244719",
+     "fuente": "eldebate",
+     "titulo": "El Mensaje de Navidad del Rey logra su mejor dato de audiencia desde la Nochebuena de la pandemia",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/cine-tv-series/20261226/mensaje-navidad-rey-logra-mejor-dato-audiencia-desde-nochebuena-pandemia_495431.html",
+     "fecha": "2026-12-26T12:12:29+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "7203c2dc58b5",
+     "fuente": "diariodesevilla",
+     "titulo": "El discurso del Rey supera el 66% de cuota de audiencia",
+     "entradilla": "Más de 5,5 millones de espectadores siguió el discurso al completo desde el Palacio Real El discurso del Rey: del belén a Juan Genovés",
+     "url": "https://www.diariodesevilla.es/television/discurso-rey-supera-66-cuota_0_2008819878.html",
+     "fecha": "2026-12-26T08:50:58+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "be24d5f8a059",
+     "fuente": "lasprovincias",
+     "titulo": "El Mensaje del Rey pierde audiencia en Nochebuena",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/culturas/tv/mensaje-rey-audiencia-television-20261226115415-nt.html",
+     "fecha": "2026-12-26T12:13:02+01:00",
+     "medio": "Las Provincias",
+     "linea": "centro-derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "359ac904d6",
+   "articulos": [
+    {
+     "id": "8bf89faf6498",
+     "fuente": "lavanguardia",
+     "titulo": "La defensa de Óscar Freire recurre el auto de prisión",
+     "entradilla": "El excicilista fue detenido por la presunta agresión a su expareja y a un hombre que estaba con ella",
+     "url": "https://www.lavanguardia.com/deportes/20261226/11717143/defensa-oscar-freire-recurre-auto-prision.html",
+     "fecha": "2026-12-26T13:20:58+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "77d36fc479e9",
+     "fuente": "20minutos",
+     "titulo": "La defensa de Óscar Freire recurre el auto de prisión y pide su salida de la cárcel",
+     "entradilla": "El exciclista podría salir en libertad con algún tipo de medida de control.",
+     "url": "https://www.20minutos.es/deportes/defensa-oscar-freire-recurre-auto-prision-pide-su-salida-carcel_7077865_0.html",
+     "fecha": "2026-12-26T12:09:15+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "bb6b59d010b5",
+     "fuente": "elespanol",
+     "titulo": "Óscar Freire recurre el auto de prisión: la defensa pide su libertad con medidas de control mientras la acusación se opone",
+     "entradilla": "Su arraigo cántabro y la ausencia de antecedentes graves sustentan la petición, mientras otro abogado alegará riesgo de reincidencia y de huida. Más información: El exciclista Óscar Freire seguirá en prisión provisional y su caso se tramitará por la vía del jurado popular",
+     "url": "https://www.elespanol.com/deportes/ciclismo/20261226/oscar-freire-recurre-auto-prision-defensa-pide-libertad-medidas-control-acusacion-opone/1003744507766_0.html",
+     "fecha": "2026-12-26T12:51:31+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "59cfe729579e",
+     "fuente": "eldebate",
+     "titulo": "Óscar Freire recurre el auto de prisión: el exciclista pide su libertad con medidas de control",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/deportes/20261226/oscar-freire-recurre-auto-prision-exciclista-pide-libertad-medidas-control_495465.html",
+     "fecha": "2026-12-26T13:23:59+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "a5febfc83dde",
+     "fuente": "as",
+     "titulo": "Óscar Freire recurre el auto de prisión",
+     "entradilla": "El exciclista podría salir en libertad con algún tipo de medida de control y con la condición de no acercarse a su expareja o al hombre que la acompañaba.",
+     "url": "https://as.com/actualidad/sociedad/oscar-freire-recurre-el-auto-de-prision-f202612-n/",
+     "fecha": "2026-12-26T11:37:03+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "02a10ce3fa08",
+     "fuente": "mundodeportivo",
+     "titulo": "La defensa de Óscar Freire recurre el auto de prisión del exciclista",
+     "entradilla": "La defensa de Óscar Freire ha recurrido el auto de ingreso en prisión emitido por el titular de la Plaza número 5 del Tribunal de Instancia de Torrelavega (Cantabria) después de que el exciclista fuera detenido por la presunta agresión a su expareja y a un hombre que estaba con ella.",
+     "url": "https://www.mundodeportivo.com/ciclismo/20261226/1004266913/defensa-oscar-freire-recurre-auto-prision-exciclista.html",
+     "fecha": "2026-12-26T12:10:16+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "321ba08d8a",
+   "articulos": [
+    {
+     "id": "1cb996035466",
+     "fuente": "elpais",
+     "titulo": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
+     "entradilla": "La actriz, que tuvo mellizos hace cuatro años, ha compartido la llegada de su nuevo bebé con una tierna imagen en redes sociales",
+     "url": "https://elpais.com/us/entretenimiento/2026-12-25/el-mejor-regalo-de-navidad-hilary-swank-se-convierte-en-madre-de-su-tercer-hijo-a-los-52-anos.html",
+     "fecha": "2026-12-25T20:03:37+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "b0eac63e3861",
+     "fuente": "lavanguardia",
+     "titulo": "“El mejor regalo de Navidad”: Hilary Swank da la bienvenida con 52 años a su tercer hijo",
+     "entradilla": "La actriz y su marido Philip Schneider amplían la familia tras convertirse en padres de mellizos en 2023",
+     "url": "https://www.lavanguardia.com/gente/20261226/11717066/mejor-regalo-navidad-hilary-swank-da-bienvenida-tercer-hijo-52-anos.html",
+     "fecha": "2026-12-26T10:03:09+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "2031ebe5792a",
+     "fuente": "larazon",
+     "titulo": "Hilary Swank recibe el regalo más especial de Navidad: la actriz anuncia el nacimiento de su tercer hijo",
+     "entradilla": "La ganadora de dos premios Oscar ha compartido una tierna imagen con el recién nacido y ha celebrado su llegada con un mensaje lleno de emoción.",
+     "url": "https://www.larazon.es/gente/famosos/hilary-swank-recibe-regalo-mas-especial-navidad-actriz-anuncia-nacimiento-tercer-hijo_202612266b2f8bcee379b114e4e4a120.html",
+     "fecha": "2026-12-26T10:41:34+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "0dee6c99f9",
    "articulos": [
     {
      "id": "d784f5b7748c",
@@ -454,23 +825,12 @@
      "nota": 7
     },
     {
-     "id": "14c31ac8bd2f",
-     "fuente": "larazon",
-     "titulo": "Gonzalo Bernardos lanza una petición a Cayetana Álvarez de Toledo tras las presidencias de Batet y Armengol: anteponer el Congreso a su partido",
-     "entradilla": "El economista cuestiona las sucesivas ampliaciones de los plazos de presentación de enmiendas durante la etapa de Pedro Sánchez y reclama a la nueva presidenta de la Cámara Baja que priorice los intereses de la institución frente a los del PP",
-     "url": "https://www.larazon.es/espana/gonzalo-bernardos-lanza-peticion-cayetana-alvarez-toledo-presidencias-batet-armengol-anteponer-congreso-partido_202612256b2d1487a7447d0a78c964ea.html",
-     "fecha": "2026-12-25T09:00:18+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "c9c1e3b8a412",
+     "id": "1d227a82976d",
      "fuente": "eldebate",
-     "titulo": "Bieito Rubido y Ana Martín apoyan la elección de Cayetana Álvarez de Toledo: «Va a ser muy buena presidenta del Congreso»",
+     "titulo": "El error histórico de Junqueras al recurrir al duque de Alba para atacar a Cayetana Álvarez de Toledo",
      "entradilla": "",
-     "url": "https://www.eldebate.com/espana/20261226/bieito-rubido-ana-martin-apoyan-eleccion-cayetana-alvarez-toledo-buena-presidenta-congreso_494667.html",
-     "fecha": "2026-12-26T04:30:00+01:00",
+     "url": "https://www.eldebate.com/historia/20261226/error-historico-junqueras-recurrir-duque-alba-atacar-cayetana-alvarez-toledo_495426.html",
+     "fecha": "2026-12-26T12:17:23+01:00",
      "medio": "El Debate",
      "linea": "derecha",
      "nota": 6
@@ -479,48 +839,137 @@
    "boe": []
   },
   {
-   "id": "6e67f2cb29",
+   "id": "5f5bb734e1",
    "articulos": [
     {
-     "id": "cbd20c3752a1",
+     "id": "c5b010cf6e4c",
      "fuente": "elpais",
-     "titulo": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles luego de la tregua por Navidad",
-     "entradilla": "Ucrania y Rusia habían denunciado violaciones al cese al fuego de 48 horas, el primero de tres pactados con la intermediación de Estados Unidos",
-     "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
-     "fecha": "2026-12-26T01:31:20+00:00",
+     "titulo": "Morante de la Puebla se anunciará seis tardes en el abono de La Maestranza",
+     "entradilla": "En el cartel del Domingo de Resurrección estará acompañado por David de Miranda y Pablo Aguado, con toros de Álvaro Núñez",
+     "url": "https://elpais.com/cultura/2026-12-26/morante-de-la-puebla-se-anunciara-seis-tardes-en-el-abono-de-la-maestranza.html",
+     "fecha": "2026-12-26T09:24:42+00:00",
      "medio": "El País",
      "linea": "centro-izquierda",
      "nota": 8
     },
     {
-     "id": "c3e86596e649",
-     "fuente": "elmundo",
-     "titulo": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad",
-     "entradilla": "Las dos siguientes treguas tendrán lugar del 31 de diciembre al 2 de enero por Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa Leer",
-     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
-     "fecha": "2026-12-26T07:27:26+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
+     "id": "00a68f9c7a40",
+     "fuente": "diariodesevilla",
+     "titulo": "Morante cierra seis tardes en Sevilla para 2027",
+     "entradilla": "La empresa Lances de Futuro ha confirmado oficialmente la presencia del diestro de La Puebla en el abono que presentará a finales de enero Miranda estará en Resurrección con Morante y Aguado El Juli debutará con su ganadería en el Corpus sevillano",
+     "url": "https://www.diariodesevilla.es/toros/morante-cierra-seis-tardes-sevilla_0_2008818227.html",
+     "fecha": "2026-12-25T21:12:01+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "a177dca69d8f",
+     "fuente": "libertaddigital",
+     "titulo": "Morante de la Puebla toreará seis tardes en la Maestranza de Sevilla en 2027",
+     "entradilla": "Lances de Futuro cierra el cartel del Domingo de Resurrección, el 28 de marzo, con tres toreros que salieron por la Puerta del Príncipe en 2026.",
+     "url": "https://www.libertaddigital.com/cultura/toros/2026-12-26/morante-de-la-puebla-toreara-seis-tardes-en-la-maestranza-de-sevilla-en-2027-7509813/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-26T10:16:23+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "863f49e165",
+   "articulos": [
+    {
+     "id": "79e5dc7419c1",
+     "fuente": "europapress",
+     "titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
+     "entradilla": "La Guardia Civil, en el marco de la operación 'Alcahuete Verde', ha detenido a 19 personas y ha desarticulado una organización criminal dedicada al cultivo y elaboración de marihuana en interiores y al tráfico de drogas en la provincia de Toledo. Durante la operación, los agentes han realizado 13 registros domiciliarios, doce en la localidad de Los Navalmorales y uno en Alcaudete de la Jara. La in",
+     "url": "https://www.europapress.es/castilla-lamancha/noticia-detenidas-19-personas-pertenecer-organizacion-criminal-cultivaba-marihuana-toledo-20261226101349.html",
+     "fecha": "2026-12-26T09:13:49+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "52f21bd53dfd",
+     "fuente": "elconfidencial",
+     "titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
+     "entradilla": "El despliegue policial culmina con 30 arrestos, 18 cultivos clandestinos desmantelados, armas incautadas y tres encarcelamientos provisionales en Toledo",
+     "url": "https://www.elconfidencial.com/espana/2026-12-26/guardia-civil-marihuana-toledo-1tna-1tps_4494187/",
+     "fecha": "2026-12-26T10:27:00+01:00",
+     "medio": "El Confidencial",
+     "linea": "centro",
      "nota": 7
     },
     {
-     "id": "82b9c29a2b39",
+     "id": "51e24a6eea7f",
+     "fuente": "20minutos",
+     "titulo": "Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en Toledo",
+     "entradilla": "Los agentes han intervenido más de 6.200 plantas de marihuana y tres de los principales integrantes de la organización han ingresado en prisión.",
+     "url": "https://www.20minutos.es/castilla-la-mancha/toledo/detenidas-19-personas-por-pertenecer-una-organizacion-criminal-dedicada-cultivo-trafico-marihuana-toledo_7077850_0.html",
+     "fecha": "2026-12-26T11:28:20+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "974f2c05ab3d",
      "fuente": "larazon",
-     "titulo": "Rusia ataca Kiev con misiles minutos después de terminar la tregua de Navidad",
-     "entradilla": "El ataque impactó en infraestructura de la capital, según el alcalde, Vitali Klichkó",
-     "url": "https://www.larazon.es/internacional/rusia-ataca-kiev-misiles-minutos-despues-terminar-tregua-navidad_202612266b2f63c4ca3ee244ee0bdd6e.html",
-     "fecha": "2026-12-26T07:51:07+01:00",
+     "titulo": "19 detenidos de una red que cultivaba marihuana en Toledo",
+     "entradilla": "En los registros la Guardia Civil ha desmantelado doce plantaciones de alto rendimiento",
+     "url": "https://www.larazon.es/sociedad/19-detenidos-red-que-cultivaba-marihuana-toledo_202612266b2f8b6eca3ee244ee0bebf1.html",
+     "fecha": "2026-12-26T10:39:59+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "55b052e3f8",
+   "articulos": [
+    {
+     "id": "e0cc7ac4979b",
+     "fuente": "europapress",
+     "titulo": "EH Bildu cree que es \"el enemigo a batir\" de PP y Vox y encara sin miedo la nueva etapa porque \"el muro acabará cayendo\"",
+     "entradilla": "El portavoz de EH Bildu en el Congreso de los Diputados, Oskar Matute, cree que la formación soberanista será \"el enemigo a batir\" para PP y Vox, lo que considera \"un honor\", y asegura que no afronta esta nueva etapa en el Estado \"con miedo\", sino desde \"la adversidad de saber que ahora es más difícil avanzar a la velocidad\" que querría. \"Nos costará más o menos, pero el muro acabará cayendo\", con",
+     "url": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
+     "fecha": "2026-12-26T11:02:02+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "e91966fc6bc7",
+     "fuente": "theobjective",
+     "titulo": "Matute ve a Bildu como el nuevo «enemigo a batir» de PP y Vox tras Sánchez",
+     "entradilla": "El portavoz de Bildu en el Congreso de los Diputados, Oskar Matute, cree que la formación soberanista será «el enemigo a batir» para PP y Vox […]",
+     "url": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/",
+     "fecha": "2026-12-26T11:09:38+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "e0363acbce06",
+     "fuente": "larazon",
+     "titulo": "Bildu se proclama \"el enemigo a batir\" de PP y Vox y apela a \"convertir el miedo de mucha gente en rabia\"",
+     "entradilla": "El portavoz Óscar Matute insiste en convertir los ayuntamientos en \"refugios frente a las políticas y leyes que PP y Vox quieran imponer\"",
+     "url": "https://www.larazon.es/espana/bildu-proclama-enemigo-batir-vox-apela-convertir-miedo-mucha-gente-rabia_202612266b2f9ea6187d0d4959bfc534.html",
+     "fecha": "2026-12-26T12:02:31+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
     },
     {
-     "id": "0f03b4822555",
+     "id": "171b07c29df7",
      "fuente": "eldebate",
-     "titulo": "Rusia bombardea Kiev tras el final de la primera tregua por la Navidad",
+     "titulo": "Bildu llama a convertir el «miedo» en «rabia» ante la llegada de PP y Vox al Gobierno",
      "entradilla": "",
-     "url": "https://www.eldebate.com/internacional/20261226/rusia-bombardea-kiev-final-primera-tregua-navidad_495361.html",
-     "fecha": "2026-12-26T05:34:02+01:00",
+     "url": "https://www.eldebate.com/espana/pais-vasco/20261226/bildu-llama-convertir-miedo-rabia-ante-llegada-pp-vox-gobierno_495424.html",
+     "fecha": "2026-12-26T11:58:46+01:00",
      "medio": "El Debate",
      "linea": "derecha",
      "nota": 6
@@ -529,115 +978,176 @@
    "boe": []
   },
   {
-   "id": "89a5569911",
+   "id": "b8829a77b6",
    "articulos": [
     {
-     "id": "c707bc0ff127",
+     "id": "8e1a9a04a147",
      "fuente": "europapress",
-     "titulo": "Ucrania y Rusia se acusan mutuamente de romper el alto el fuego navideño en cientos de ocasiones",
-     "entradilla": "Rusia y Ucrania se han acusado este viernes de romper el alto el fuego de Nochebuena, el primero de los tres ceses de hostilidades acordados estas Navidades, en centenares de ocasiones a lo largo especialmente de esta pasada noche.",
-     "url": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
-     "fecha": "2026-12-25T09:28:11+00:00",
+     "titulo": "Un tercer petrolero se incendia tras impactar contra una mina marítima en el este del estrecho de Ormuz",
+     "entradilla": "Un tercer petrolero ha sufrido este sábado un incendio en el estrecho de Ormuz después de entrar en una zona restringida e impactar contra una mina marítima, según ha informado la Armada del Ejército de Irán, que ha acusado al buque de desatender las advertencias previas y las normas de navegación establecidas.",
+     "url": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html",
+     "fecha": "2026-12-26T10:13:07+00:00",
      "medio": "Europa Press",
      "linea": "sin-linea",
      "nota": 8
     },
     {
-     "id": "4393bf5fd03a",
-     "fuente": "heraldo",
-     "titulo": "Ucrania y Rusia se acusan de romper cientos de veces el alto el fuego navideño de Nochebuena",
-     "entradilla": "Ucrania y Rusia se acusan mutuamente de romper cientos de veces el alto el fuego de Nochebuena, el primero de los tres ceses de hostilidades pactados en Navidad.",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/25/ucrania-rusia-acusan-romper-alto-fuego-navideno-2079968.html",
-     "fecha": "2026-12-25T20:35:24+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "9534b8963785",
-     "fuente": "libertaddigital",
-     "titulo": "Ucrania y Rusia se acusan mutuamente de cientos de violaciones de la tregua de Navidad",
-     "entradilla": "Moscú y Kiev intercambian balances de ataques en la primera de las tres pausas navideñas, pactadas con Washington como mediador.",
-     "url": "https://www.libertaddigital.com/internacional/europa/2026-12-25/ucrania-y-rusia-se-acusan-mutuamente-de-cientos-de-violaciones-de-la-tregua-de-navidad-7509751/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-25T11:19:13+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "e2e722e7fb",
-   "articulos": [
-    {
-     "id": "4025b55c3cba",
-     "fuente": "europapress",
-     "titulo": "Finlandia identifica la incursión del 23 de diciembre como un posible misil crucero ruso Kh-101",
-     "entradilla": "El presidente finlandés no percibe un acto deliberado pero lamenta otro peligro más derivado de \"la guerra ilegal\" de Rusia en Ucrania",
-     "url": "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
-     "fecha": "2026-12-25T11:47:19+00:00",
-     "medio": "Europa Press",
-     "linea": "sin-linea",
-     "nota": 8
-    },
-    {
-     "id": "eaaf93e04615",
-     "fuente": "heraldo",
-     "titulo": "Finlandia identifica como un posible misil ruso Kh-101 el objeto derribado el 23 de diciembre",
-     "entradilla": "Finlandia identifica como un posible misil de crucero ruso Kh-101 el objeto derribado el 23 de diciembre en Ostrobotnia y convoca al embajador ruso para pedir explicaciones.",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/25/finlandia-identifica-posible-misil-ruso-kh-101-derribado-2079945.html",
-     "fecha": "2026-12-25T18:16:31+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "b3a1d346a18b",
-     "fuente": "libertaddigital",
-     "titulo": "Finlandia derriba un misil de crucero Kh-101 ruso cargado de explosivos y convoca al embajador",
-     "entradilla": "La incursión del misil ruso en el espacio aéreo finlandés se detectó el día 23. La Fuerza Aérea lo derribó en una zona no habitada.",
-     "url": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-25T14:21:02+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "c694effd34",
-   "articulos": [
-    {
-     "id": "24ad8d822a8c",
-     "fuente": "20minutos",
-     "titulo": "Gambas, langostinos y otros mariscos de Navidad: cuáles pueden comer los perros y los gatos y cuáles no",
-     "entradilla": "La forma de cocinar los crustáceos y moluscos puede convertir un alimento aparentemente inocuo en un riesgo para nuestros animales.",
-     "url": "https://www.20minutos.es/animaleros/gambas-langostinos-otros-mariscos-navidad-cuales-pueden-comer-los-perros-los-gatos_7074695_0.html",
-     "fecha": "2026-12-25T08:32:31+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
+     "id": "0c8382de95e8",
+     "fuente": "elespanol",
+     "titulo": "La sucesión de incendios de petroleros por el impacto de minas marítimas sacude el estrecho de Ormuz",
+     "entradilla": "Los petroleros han provocado un incendio tras chocar contra unas minas en las inmediaciones del estrecho de Ormuz. Más información: Eisenkot cambia de plan contra Irán: asesinatos selectivos frente a los bombardeos de Netanyahu para mejorar la imagen de Israel",
+     "url": "https://www.elespanol.com/mundo/oriente-proximo/20261226/petroleros-internacionales-llamas-chocar-minas-marinas-cerca-estrecho-ormuz/1003744507750_0.html",
+     "fecha": "2026-12-26T12:48:11+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
      "nota": 6
     },
     {
-     "id": "c340ca6c9d6d",
+     "id": "6b4395c9a5e5",
      "fuente": "larazon",
-     "titulo": "Perros y gatos, un refugio frente a la soledad en Navidad",
-     "entradilla": "Las mascotas no sustituyen el afecto humano, pero ayudan a paliar su ausencia",
-     "url": "https://www.larazon.es/sociedad/perros-gatos-refugio-frente-soledad-navidad_202612266b2f49ecca3ee244ee0bd498.html",
-     "fecha": "2026-12-26T06:00:28+01:00",
+     "titulo": "Irán afirma que seis petroleros chocaron contra minas en el estrecho de Ormuz",
+     "entradilla": "En lo que va diciembre se han registrado 37 incidentes en el golfo Pérsico, el estrecho de Ormuz y el golfo de Omán, lo que muestra una tendencia al alza, al pasar de 14 en agosto a 22 en septiembre y 34 en noviembre",
+     "url": "https://www.larazon.es/internacional/iran-afirma-que-seis-petroleros-chocaron-minas-estrecho-ormuz_202612266b2f9303e379b114e4e4a455.html",
+     "fecha": "2026-12-26T11:12:39+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
     },
     {
-     "id": "78a039ec4564",
+     "id": "7237be2e5ead",
+     "fuente": "eldebate",
+     "titulo": "Un tercer petrolero se incendia tras impactar contra una mina marítima en el este del estrecho de Ormuz",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/internacional/20261226/tercer-petrolero-incendia-impactar-contra-mina-maritima-este-estrecho-ormuz_495440.html",
+     "fecha": "2026-12-26T12:39:41+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "0b46b13e1b",
+   "articulos": [
+    {
+     "id": "b52a042db135",
+     "fuente": "20minutos",
+     "titulo": "J. K. Rowling defiende a Paapa Essiedu como Severus Snape en la nueva serie de 'Harry Potter'",
+     "entradilla": "La escritora reivindica el talento de Paapa Essiedu y rechaza las comparaciones con Alan Rickman, quien interpretó al personaje en las películas.",
+     "url": "https://www.20minutos.es/cinemania/noticias/j-k-rowling-defiende-paapa-essiedu-como-severus-snape-nueva-serie-harry-potter_7077864_0.html",
+     "fecha": "2026-12-26T12:00:52+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "8b840f9bd8a2",
+     "fuente": "larazon",
+     "titulo": "La polémica frase de J.K. Rowling sobre la nueva serie de 'Harry Potter'",
+     "entradilla": "La escritora ha celebrado el estreno de la ficción de HBO Max con unas palabras que muchos seguidores han interpretado como una indirecta hacia las películas originales",
+     "url": "https://www.larazon.es/television/series/polemica-frase-rowling-nueva-serie-harry-potter_202612266b2f9c47a7447d0a78ca577c.html",
+     "fecha": "2026-12-26T11:51:51+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "bf4c2f416645",
+     "fuente": "eldebate",
+     "titulo": "J. K. Rowling defiende el fichaje de un actor negro para dar vida a Snape en la nueva serie de Harry Potter",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/cultura/20261226/j-k-rowling-defiende-fichaje-actor-negro-dar-vida-snape-nueva-serie-harry-potter_495457.html",
+     "fecha": "2026-12-26T13:21:30+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "227fb9f4bd33",
+     "fuente": "libertaddigital",
+     "titulo": "J.K. Rowling defiende a Paapa Essiedu como Snape en Harry Potter: \"La cantidad de melanina en la piel es irrelevante\"",
+     "entradilla": "La autora responde a las críticas por la elección de un actor negro para el personaje en la nueva serie de HBO Max, estrenada el día de Navidad.",
+     "url": "https://www.libertaddigital.com/cultura/series/2026-12-26/j-k-rowling-defiende-a-paapa-essiedu-como-snape-en-harry-potter-la-cantidad-de-melanina-en-la-piel-es-irrelevante-7509838/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-26T11:45:12+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "944eea30e6",
+   "articulos": [
+    {
+     "id": "45088f95d933",
+     "fuente": "elpais",
+     "titulo": "El mensaje del Rey en Nochebuena fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia",
+     "entradilla": "La 1 fue la cadena más elegida para ver el discurso, que logra su mayor seguimiento en Aragón, Madrid y Andalucía",
+     "url": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
+     "fecha": "2026-12-26T09:50:20+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "74325b8cfbc3",
+     "fuente": "elcorreo",
+     "titulo": "Nuevo mínimo histórico para el Rey, que firma el discurso menos visto de la historia",
+     "entradilla": "",
+     "url": "https://www.elcorreo.com/culturas/tv/nuevo-minimo-historico-rey-firma-discurso-visto-20261226100546-nt.html",
+     "fecha": "2026-12-26T10:06:38+01:00",
+     "medio": "El Correo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "f20f21b4276d",
+     "fuente": "libertaddigital",
+     "titulo": "El discurso de Nochebuena de Felipe VI, el menos visto de la historia",
+     "entradilla": "La 1 fue la cadena que más audiencia registró y Aragón la comunidad autónoma en la que más se siguió el mensaje del Rey.",
+     "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-26/el-discurso-de-nochebuena-de-felipe-vi-el-menos-visto-de-la-historia-7509865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2026-12-26T12:54:26+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "01ca0b41a9",
+   "articulos": [
+    {
+     "id": "b4b7a23dd101",
+     "fuente": "elmundo",
+     "titulo": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió, en Mallorca",
+     "entradilla": "El accidente ocurrió poco antes de las 18:00 horas del día de Navidad cuando el niño se precipitó a la piscina, según ha informado la Guardia Civil Leer",
+     "url": "https://www.elmundo.es/baleares/2026/12/26/6b2fa21dfdddffd20b8b4581.html",
+     "fecha": "2026-12-26T12:16:47+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "673f88e34943",
+     "fuente": "20minutos",
+     "titulo": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Mallorca",
+     "entradilla": "Una vecina trasladó al menor al Hospital de Manacor tras encontrarlo su madre en el fondo de la piscina.",
+     "url": "https://www.20minutos.es/baleares/muere-ahogado-un-nino-cuatro-anos-tras-caer-una-piscina-una-casa-mallorca_7077868_0.html",
+     "fecha": "2026-12-26T12:26:11+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "92c736300a0a",
      "fuente": "diariodesevilla",
-     "titulo": "Perros y gatos en Navidad: cómo cuidar su calma entre visitas, petardos y viajes",
-     "entradilla": "Visitas, horarios alterados, sobras de la mesa y petardos convierten diciembre en una prueba para perros y gatos. La veterinaria Elisenda Saperas explica cómo proteger sus rutinas, reconocer el estrés y viajar con ellos sin sobresaltos Cómo ayudan lo",
-     "url": "https://www.diariodesevilla.es/salud/perros-gatos-navidad-cuidar-calma-visitas-petardos-viajes_0_2008816336.html",
-     "fecha": "2026-12-25T13:10:52+01:00",
+     "titulo": "Muere una niña de un año tras caer a una piscina en Medina",
+     "entradilla": "Los hechos han ocurrido esta tarde de Navidad en una vivienda de la barriada rural de Cucarrete.",
+     "url": "https://www.diariodesevilla.es/andalucia/muere-nina-ano-caer-piscina_0_2008818442.html",
+     "fecha": "2026-12-25T22:16:48+01:00",
      "medio": "Diario de Sevilla",
      "linea": "centro",
      "nota": 6
@@ -646,258 +1156,78 @@
    "boe": []
   },
   {
-   "id": "12337e1fc3",
+   "id": "c533693413",
    "articulos": [
     {
-     "id": "0a6edbc152e5",
-     "fuente": "elpais",
-     "titulo": "El Kremlin amplía su censura en internet con un nuevo enfoque: atacar el bolsillo de los rusos",
-     "entradilla": "El Gobierno ruso prohíbe la publicidad en redes sociales y prepara una tasa por descargar datos a través de servidores extranjeros, la vía para eludir su control",
-     "url": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
+     "id": "9cb0684652d7",
+     "fuente": "20minutos",
+     "titulo": "LeBron y Bronny James protagonizan el primer duelo padre-hijo en la historia de la NBA",
+     "entradilla": "Ambos coincidieron brevemente en la pista en el último cuarto del partido entre los Lakers y los 76ers.",
+     "url": "https://www.20minutos.es/deportes/baloncesto/nba/lebron-bronny-james-protagonizan-primer-duelo-padre-hijo-historia-nba-uno-ni-siquiera-suena-con-algo-asi_7077825_0.html",
+     "fecha": "2026-12-26T09:52:49+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
     },
     {
-     "id": "0a6edbc152e5",
-     "fuente": "cincodias",
-     "titulo": "El Kremlin amplía su censura en internet con un nuevo enfoque: atacar el bolsillo de los rusos",
-     "entradilla": "El Gobierno ruso prohíbe la publicidad en redes sociales y prepara una tasa por descargar datos a través de servidores extranjeros, la vía para eludir su control",
-     "url": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "82c51fdebe",
-   "articulos": [
-    {
-     "id": "2b6c86fefed8",
-     "fuente": "elpais",
-     "titulo": "La batalla por un ascensor para poder salir de casa",
-     "entradilla": "La nueva regulación refuerza las obligaciones de las comunidades de vecinos, pero la falta de financiación y los desacuerdos siguen dificultando la accesibilidad",
-     "url": "https://elpais.com/economia/negocios/2026-12-26/la-batalla-por-un-ascensor-para-poder-salir-de-casa.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
+     "id": "ab598cc944b7",
+     "fuente": "theobjective",
+     "titulo": "LeBron y Bronny James hacen historia en la NBA con el primer duelo entre padre e hijo",
+     "entradilla": "LeBron James y su hijo Bronny han vuelto a hacer historia en la NBA al convertirse este viernes en el primer padre y su hijo en […]",
+     "url": "https://theobjective.com/deportes/2026-12-26/lebron-bronny-james-historia-nba/",
+     "fecha": "2026-12-26T11:44:36+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
     },
     {
-     "id": "2b6c86fefed8",
-     "fuente": "cincodias",
-     "titulo": "La batalla por un ascensor para poder salir de casa",
-     "entradilla": "La nueva regulación refuerza las obligaciones de las comunidades de vecinos, pero la falta de financiación y los desacuerdos siguen dificultando la accesibilidad",
-     "url": "https://elpais.com/economia/negocios/2026-12-26/la-batalla-por-un-ascensor-para-poder-salir-de-casa.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "22d4dbfee4",
-   "articulos": [
-    {
-     "id": "f73ebaaac3db",
-     "fuente": "elpais",
-     "titulo": "Los valores favoritos de los gestores para invertir en 2027",
-     "entradilla": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
-     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "f73ebaaac3db",
-     "fuente": "cincodias",
-     "titulo": "Los valores favoritos de los gestores para invertir en 2027",
-     "entradilla": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
-     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "297bb6b41f",
-   "articulos": [
-    {
-     "id": "9ceae13919b2",
-     "fuente": "elpais",
-     "titulo": "¿Caridad o negocio? Los ricos cuadruplican sus donaciones mediante fondos de filantropía",
-     "entradilla": "La aportación media entre los clientes más adinerados del banco Goldman Sachs supera los 70.000 euros, impulsada por los ultrarricos",
-     "url": "https://cincodias.elpais.com/fortunas/2026-12-26/caridad-o-negocio-los-ricos-cuadruplican-sus-donaciones-mediante-fondos-de-filantropia.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "9ceae13919b2",
-     "fuente": "cincodias",
-     "titulo": "¿Caridad o negocio? Los ricos cuadruplican sus donaciones mediante fondos de filantropía",
-     "entradilla": "La aportación media entre los clientes más adinerados del banco Goldman Sachs supera los 70.000 euros, impulsada por los ultrarricos",
-     "url": "https://cincodias.elpais.com/fortunas/2026-12-26/caridad-o-negocio-los-ricos-cuadruplican-sus-donaciones-mediante-fondos-de-filantropia.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "51bfc5ad6a",
-   "articulos": [
-    {
-     "id": "8701ec2c84d7",
-     "fuente": "elpais",
-     "titulo": "Javier Sáenz de Cenzano (Azvalor): “No me fío de un gestor que no invierte en su fondo ni de un cocinero que no come en su restaurante”",
-     "entradilla": "El gestor de la firma, que ha alcanzado los 5.000 millones de euros de patrimonio, defiende las oportunidades en Bolsa más allá de las grandes compañías",
-     "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-26/javier-saenz-de-cenzano-azvalor-no-me-fio-de-un-gestor-que-no-invierte-en-su-fondo-ni-de-un-cocinero-que-no-come-en-su-restaurante.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "8701ec2c84d7",
-     "fuente": "cincodias",
-     "titulo": "Javier Sáenz de Cenzano (Azvalor): “No me fío de un gestor que no invierte en su fondo ni de un cocinero que no come en su restaurante”",
-     "entradilla": "El gestor de la firma, que ha alcanzado los 5.000 millones de euros de patrimonio, defiende las oportunidades en Bolsa más allá de las grandes compañías",
-     "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-26/javier-saenz-de-cenzano-azvalor-no-me-fio-de-un-gestor-que-no-invierte-en-su-fondo-ni-de-un-cocinero-que-no-come-en-su-restaurante.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "c6dfe23656",
-   "articulos": [
-    {
-     "id": "93b21e939d51",
-     "fuente": "elpais",
-     "titulo": "Cifras con letras: algunos de los mejores libros de economía de 2026",
-     "entradilla": "‘Negocios’ hace una selección con las novedades editoriales publicadas en sus páginas a lo largo del año. La inteligencia artificial, la crisis de la vivienda, las tensiones geopolíticas, biografías de grandes empresarios o la conformación de potentes oligopolios han estado muy presentes en las temáticas elegidas por los autores",
-     "url": "https://elpais.com/economia/negocios/2026-12-26/cifras-con-letras-algunos-de-los-mejores-libros-de-economia-de-2026.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "93b21e939d51",
-     "fuente": "cincodias",
-     "titulo": "Cifras con letras: algunos de los mejores libros de economía de 2026",
-     "entradilla": "‘Negocios’ hace una selección con las novedades editoriales publicadas en sus páginas a lo largo del año. La inteligencia artificial, la crisis de la vivienda, las tensiones geopolíticas, biografías de grandes empresarios o la conformación de potentes oligopolios han estado muy presentes en las temáticas elegidas por los autores",
-     "url": "https://elpais.com/economia/negocios/2026-12-26/cifras-con-letras-algunos-de-los-mejores-libros-de-economia-de-2026.html",
-     "fecha": "2026-12-26T04:30:00+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "4e34416ce4",
-   "articulos": [
-    {
-     "id": "1a232acaebe3",
-     "fuente": "elpais",
-     "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
-     "entradilla": "CC OO lidera un paro este 25 de diciembre que no respaldan ni UGT ni centrales con las que está en abierto conflicto, como SLT y Fetico",
-     "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-     "fecha": "2026-12-25T04:45:01+00:00",
-     "medio": "El País",
-     "linea": "centro-izquierda",
-     "nota": 8
-    },
-    {
-     "id": "1a232acaebe3",
-     "fuente": "cincodias",
-     "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
-     "entradilla": "CC OO lidera un paro este 25 de diciembre que no respaldan ni UGT ni centrales con las que está en abierto conflicto, como SLT y Fetico",
-     "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-     "fecha": "2026-12-25T04:45:01+00:00",
-     "medio": "Cinco Días",
-     "linea": "centro",
-     "nota": 8
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "b3cd7edd73",
-   "articulos": [
-    {
-     "id": "dea97e9a9cbd",
-     "fuente": "europapress",
-     "titulo": "Las infecciones respiratorias suben en España, con aumentos también en gripe y VRS",
-     "entradilla": "La tasa de infecciones respiratorias agudas (IRAs) ha subido en España al situarse en 677,4 casos por 100.000 habitantes entre el 14 y el 20 de diciembre, de igual modo que ha crecido la positividad de la gripe y la del virus respiratorio sincitial (VRS).",
-     "url": "https://www.infosalus.com/actualidad/noticia-infecciones-respiratorias-suben-espana-aumentos-tambien-gripe-vrs-20261225160040.html",
-     "fecha": "2026-12-25T15:00:40+00:00",
-     "medio": "Europa Press",
+     "id": "bf34e86dd533",
+     "fuente": "mundodeportivo",
+     "titulo": "Histórico: Bronny James desafía a LeBron en esta jugada en el primer duelo padre-hijo de la NBA",
+     "entradilla": "No hay sentimientos que valgan en la cancha y tampoco los de un padre a un hijo y viceversa. Del bebé que tuvo en su regazo hace 22 años a un hombre hecho y derecho yendo a chocar cuerpo a cuerpo, lo que más quiere en el mundo convertido en un rival, cuando LeBron James fue a recibir el balón en el poste en el Lakers - Sixers de Navidad, vio a una cara bien familiar: su mismísimo hijo, Bronny Jame",
+     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261226/1004266874/historico-bronny-james-desafia-lebron-jugada-primer-duelo-padre-hijo-nba.html",
+     "fecha": "2026-12-26T07:40:25+01:00",
+     "medio": "Mundo Deportivo",
      "linea": "sin-linea",
-     "nota": 8
-    },
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "98b55d0704",
+   "articulos": [
     {
-     "id": "7c1aa0e93a50",
+     "id": "ada95b925394",
      "fuente": "larazon",
-     "titulo": "Las infecciones respiratorias suben en España, con aumentos también en gripe y VRS",
-     "entradilla": "También se incrementan los ingresos de pacientes en hospitales",
-     "url": "https://www.larazon.es/sociedad/infecciones-respiratorias-suben-espana-aumentos-tambien-gripe-vrs_202612256b2e8cad182d56027db8890e.html",
-     "fecha": "2026-12-25T16:33:01+01:00",
+     "titulo": "Iker Losada da el visto bueno a su fichaje por este equipo de LaLiga, que ya negocia con el Betis",
+     "entradilla": "El conjunto blanquiazul ha situado al atacante gallego entre sus prioridades para el mercado invernal y trabaja para cerrar su incorporación en calidad de cedido hasta final de temporada",
+     "url": "https://www.larazon.es/deportes/laotraliga/iker-losada-visto-bueno-fichaje-este-equipo-laliga-que-negocia-betis_202612266b2fb5ad182d56027db8f204.html",
+     "fecha": "2026-12-26T13:40:13+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "807b9e7675",
-   "articulos": [
+    },
     {
-     "id": "807b9e76752e",
-     "fuente": "as",
-     "titulo": "El laberinto de Rachad",
-     "entradilla": "Las lesiones han torturado al ariete desde su aterrizaje y no le han dejado volar. Caída, recaída y un problema que mina la confianza del ‘killer’.",
-     "url": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n/",
-     "fecha": "2026-12-25T21:48:17+00:00",
-     "medio": "AS",
+     "id": "ddc77816f3c8",
+     "fuente": "mundodeportivo",
+     "titulo": "El Málaga negocia con el Betis por Iker Losada",
+     "entradilla": "El Málaga CF es uno de los mejor posicionados para hacerse con los servicios del atacante del Betis Iker Losada , que vería con buenos ojos una salida para recuperar protagonismo y disponer de minutos.",
+     "url": "https://www.mundodeportivo.com/futbol/malaga/20261225/1004266850/malaga-negocia-betis-iker-losada.html",
+     "fecha": "2026-12-25T21:28:40+01:00",
+     "medio": "Mundo Deportivo",
      "linea": "sin-linea",
      "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "5e6894a827",
-   "articulos": [
+    },
     {
-     "id": "5e6894a82750",
-     "fuente": "as",
-     "titulo": "Una paliza nunca vista en 66 años",
-     "entradilla": "Los Heat llevaban nueve victorias seguidas en 25-D... pero fueron barridos de forma inmisericorde por los Celtics. Sin duda, los verdes mandan en el Este.",
-     "url": "https://as.com/baloncesto/nba/una-paliza-nunca-vista-en-66-anos-f202612-n/",
-     "fecha": "2026-12-25T22:29:23+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
+     "id": "c5cb6c1e45ec",
+     "fuente": "diariodesevilla",
+     "titulo": "Iker Losada apunta al Málaga para salir del Betis",
+     "entradilla": "El atacante verdiblanco busca minutos y el conjunto malaguista está bien posicionado para hacerse con sus servicios pese al interés de equipos importantes de Segunda",
+     "url": "https://www.diariodesevilla.es/realbetis/iker-losada-apunta-malaga-salir_0_2008817707.html",
+     "fecha": "2026-12-25T18:30:20+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
      "nota": 6
     }
    ],
