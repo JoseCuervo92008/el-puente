@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T12:56:58+00:00",
+ "actualizado": "2026-12-27T20:23:30+00:00",
  "noticias": [
   {
    "titular": "El juez archiva la causa contra el empresario Juan Carlos Barrabés en el caso Begoña Gómez",
@@ -5457,12 +5457,36 @@
      "mirada": "centro",
      "titulo": "Horario y canal del Barça - Real Madrid: dónde ver por TV el Clásico de la Liga Endesa de baloncesto",
      "url": "https://www.mundodeportivo.com/horarios/baloncesto/20261225/1004266825/horario-canal-ver-tv-barca-real-madrid-basket-liga-endesa.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Barça-Real Madrid en directo, el clásico despide el año en la ACB",
+     "url": "https://www.abc.es/deportes/baloncesto/barcelona-real-madrid-directo-jornada-liga-endesa-20261227120659-di.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Barça - Real Madrid, Liga Endesa: resultado, valoraciones y estadísticas del partido de baloncesto",
+     "url": "https://www.elespanol.com/deportes/baloncesto/20261227/barca-real-madrid-liga-endesa-resultado-valoraciones-estadisticas-partido-baloncesto/1003744508309_22.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Barcelona - Real Madrid, en directo: el Clásico de la ACB, hoy en vivo",
+     "url": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
+    "centro": 3,
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6510,12 +6534,36 @@
      "mirada": "derecha",
      "titulo": "Muere un montañero en Sierra Nevada y rescatan a su hijo tras horas colgado de una cuerda",
      "url": "https://www.libertaddigital.com/andalucia/2026-12-27/muere-un-montanero-en-sierra-nevada-y-rescatan-a-su-hijo-tras-horas-colgado-de-una-cuerda-7509992/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere un montañero y su hijo resulta herido tras caer en la cumbre del Veleta de Sierra Nevada",
+     "url": "https://www.eldiario.es/andalucia/muere-montanero-hijo-resulta-herido-caer-cumbre-veleta-sierra-nevada_1_13760665.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
+     "url": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un montañero y su hijo resulta herido al caer en la cumbre del Veleta en Sierra Nevada",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-27/muere-montanero-hijo-herido-veleta/"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
+    "izquierda": 1,
     "centro": 5,
-    "derecha": 6
+    "derecha": 8
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6747,12 +6795,44 @@
      "mirada": "derecha",
      "titulo": "Muere una mujer tras ser asaltada en la calle el día de Navidad en Barcelona",
      "url": "https://www.lasprovincias.es/sociedad/muere-mujer-tras-asaltada-calle-dia-navidad-20261227125946-ntrc.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Fallece la pianista Rosa Capilla, de 93 años, tras ser asaltada para robarle en la calle en Vilassar",
+     "url": "https://www.lavanguardia.com/local/maresme/20261227/11717581/fallece-pianista-rosa-capilla-93-anos-asaltada-robarle-calle-vilassar.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere la pianista Rosa Capilla tras ser asaltada y agredida en plena calle en Vilasar de Mar (Barcelona)",
+     "url": "https://www.eldebate.com/cultura/20261227/muere-pianista-rosa-capilla-asaltada-agredida-plena-calle-vilasar-mar-barcelona_495662.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La pianista Rosa Capilla muere a los 93 años tras sufrir un atraco en Vilassar de Mar",
+     "url": "https://www.diariodesevilla.es/sociedad/causa-criminal/pianista-rosa-capilla-muere-93-anos-ser-atracada_0_2008827538.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere una \"muy querida\" pianista catalana de 93 años tras sufrir un tirón en la calle en Navidad",
+     "url": "https://www.libertaddigital.com/cataluna/2026-12-27/muere-una-pianista-catalana-de-93-anos-tras-sufrir-un-tiron-en-la-calle-el-dia-de-navidad-7510015/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
-    "derecha": 5
+    "centro": 4,
+    "derecha": 7
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vilassar_de_Mar_-_Pla%C3%A7a_1_d%27Octubre.jpg/1280px-Vilassar_de_Mar_-_Pla%C3%A7a_1_d%27Octubre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7235,11 +7315,35 @@
      "mirada": "centro",
      "titulo": "Denunciado Diogo Moreira por conducir ebrio tras un aparatoso accidente en Nochebuena",
      "url": "https://www.mundodeportivo.com/motor/motogp/20261227/1004267128/denunciado-conducir-ebrio-piloto-motogp-diogo-moreira-aparatoso-accidente-nochebuena.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida",
+     "url": "https://elpais.com/espana/catalunya/2026-12-27/el-piloto-de-motogp-diogo-moreira-pide-perdon-tras-provocar-una-colision-multiple-por-ir-ebrio.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Diogo Moreira, piloto de MotoGP, denunciado por conducir ebrio y chocar con media docena de vehículos",
+     "url": "https://www.elconfidencial.com/espana/2026-12-27/diogo-moreira-accidente-alcoholemia-lleida-1tna-1tps_4494463/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Diogo Moreira, piloto de MotoGP, denunciado por conducir ebrio y chocar con varios coches en Lérida",
+     "url": "https://www.diariodesevilla.es/deportes/diogo-moreira-piloto-denunciado-chocar-coches-borracho_0_2008828515.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
+    "izquierda": 1,
+    "centro": 5,
     "derecha": 1
    },
    "imagen": null,
@@ -7518,12 +7622,36 @@
      "mirada": "derecha",
      "titulo": "Un guardia civil camina ensangrentado hasta Pontevedra tras ser apuñalado en Poyo",
      "url": "https://www.eldebate.com/espana/galicia/20261227/guardia-civil-camina-ensangrentado-hasta-pontevedra-apunalado-poyo_495635.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenida la mujer del guardia civil apuñalado en Pontevedra",
+     "url": "https://www.lavanguardia.com/sucesos/20261227/11717663/detenida-mujer-guardia-civil-apunalado-poio-pontevedra.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra",
+     "url": "https://www.elmundo.es/galicia/2026/12/27/6b3163ff21efa0903a8b45a0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenida una mujer por apuñalar a su marido guardia civil en Pontevedra",
+     "url": "https://www.diariodesevilla.es/sociedad/detenida-mujer-apunalar-marido-guardia_0_2008827692.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 1,
-    "derecha": 3
+    "centro": 3,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7591,12 +7719,36 @@
      "mirada": "derecha",
      "titulo": "Fin a la operación \"Alcahuete Verde\": 30 detenidos y 18 plantaciones de marihuana desmanteladas",
      "url": "https://www.libertaddigital.com/sucesos/2026-12-26/fin-a-la-operacion-alcahuete-verde-30-detenidos-y-18-plantaciones-de-marihuana-desmanteladas-7509822/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Policía desmantela 15 plantaciones de marihuana y detiene a 12 personas en Elda (Alicante)",
+     "url": "https://www.elconfidencial.com/espana/2026-12-27/elda-desmanteladas-plantaciones-marihuana-1tna-1tps_4494432/"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía desmantela 15 plantaciones de marihuana y detiene a 12 personas en Alicante",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-27/policia-plantaciones-marihuana-detenidos/"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Policía desmantela 15 'bosques' de marihuana ocultos en tres naves de Alicante",
+     "url": "https://www.lasprovincias.es/alicante/policia-desmantela-bosques-marihuana-ocultos-tres-naves-20261227163337-nt.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
+    "centro": 3,
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
