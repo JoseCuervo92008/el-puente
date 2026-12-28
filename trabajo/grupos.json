@@ -1,340 +1,206 @@
 [
  {
-  "id": "f864f9bf5f",
+  "id": "dba7ecc015",
   "articulos": [
    {
-    "id": "581bd6dd7a1c",
+    "id": "b50034bb1737",
+    "fuente": "europapress",
+    "titulo": "El candidato del movimiento estudiantil gana las presidenciales serbias con un 83% de votos",
+    "entradilla": "El candidato de la Lista Estudiantil, Radomir Saicic, ha ganado con un 83,7% de votos las elecciones presidenciales celebradas este domingo en Serbia, con lo que certifica el cambio político iniciado con la victoria de los estudiantes en las elecciones legislativas del pasado 25 de octubre, cuando la candidatura estudiantil obtuvo un 53% de apoyo. Destaca la baja participación, del 33,2%.",
+    "url": "https://www.europapress.es/internacional/noticia-candidato-movimiento-estudiantil-gana-presidenciales-serbias-83-votos-20261227215538.html",
+    "fecha": "2026-12-27T20:55:38+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "3c62977e41c1",
     "fuente": "elpais",
-    "titulo": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
-    "entradilla": "El Consorcio de Emergencias ha localizado la fisura en el casco y volverá a intentarlo el martes. No se han detectado vertidos",
-    "url": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html",
-    "fecha": "2026-12-27T18:34:40+00:00",
+    "titulo": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia",
+    "entradilla": "Radomir Saicic, un profesor de química de 65 años propuesto por el movimiento social que derrotó a Vucic, supera el 80% de los votos tras escrutarse más de la mitad de los sufragios",
+    "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+    "fecha": "2026-12-27T22:36:07+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "41a2bbf1258f",
-    "fuente": "lavanguardia",
-    "titulo": "Suspendido el reflotamiento de la embarcación encallada en Lanzarote por una fisura en la proa",
-    "entradilla": "Por el momento, no se ha registrado ningún vertido del combustible que aloja la embarcación",
-    "url": "https://www.lavanguardia.com/local/canarias/20261227/11717739/suspendido-reflotamiento-embarcacion-encallada-lanzarote-fisura-proa.html",
-    "fecha": "2026-12-27T18:44:28+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "fb471f81b9b2",
-    "fuente": "heraldo",
-    "titulo": "Siguen las labores para recuperar la embarcación con 1.500 litros de gasóleo encallada en Lanzarote",
-    "entradilla": "El Gobierno de Canarias mantiene activada desde el sábado la situación de prealerta por riesgo de contaminación marina ante la posible fuga de gasóleo, aunque por el momento no se han detectado vertidos en la zona.",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/continuan-las-labores-para-recuperar-barco-con-1-500-litros-gasoleo-encallado-lanzarote-2080169.html",
-    "fecha": "2026-12-27T13:27:28+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "6b4f09286049",
-    "fuente": "20minutos",
-    "titulo": "Fracasa el intento de reflotar el barco encallado en Lanzarote y localizan una fisura en el casco",
-    "entradilla": "Los equipos han localizado una vía de agua en medio metro y prevén iniciar los trabajos de reparación el próximo martes.",
-    "url": "https://www.20minutos.es/canarias/fracasa-intento-reflotar-barco-encallado-lanzarote-localizan-una-fisura-casco_7078094_0.html",
-    "fecha": "2026-12-27T18:13:49+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "6efb25c3cade",
-    "fuente": "elespanol",
-    "titulo": "Los equipos de emergencias aplazan el reflotamiento del barco encallado en Lanzarote con 1.500 litros de combustible",
-    "entradilla": "El operativo, que comenzó a las 7.00, ha logrado identificar el punto exacto por el que entra agua en la embarcación, situada a unos 200 metros de la costa. Más información: Lanzarote alerta del riesgo de un barco varado con 1.500 litros de combustible: \"Habría que declarar la emergencia\"",
-    "url": "https://www.elespanol.com/espana/20261227/equipos-emergencias-tratan-reflotar-barco-encallado-lanzarote-litros-combustible/1003744508235_0.html",
-    "fecha": "2026-12-27T16:52:44+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "0bc47e1c3918",
-    "fuente": "theobjective",
-    "titulo": "Continúan las labores para reflotar una embarcación encallada en Lanzarote",
-    "entradilla": "Los equipos de emergencia trabajan desde primera hora de este domingo para reflotar la embarcación que encalló la víspera frente a Playa Honda, en el municipio […]",
-    "url": "https://theobjective.com/espana/2026-12-27/labores-embarcacion-encallada-lanzarote/",
-    "fecha": "2026-12-27T13:00:55+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "0da5a80e0f67",
-    "fuente": "larazon",
-    "titulo": "Encontrada una vía de agua de medio metro en el barco encallado en Lanzarote",
-    "entradilla": "Las maniobras de extracción del combustible en su interior han sido aplazadas hasta el martes",
-    "url": "https://www.larazon.es/sociedad/encontrada-via-agua-medio-metro-barco-encallado-lanzarote_202612276b316415ca3ee244ee0d5f6a.html",
-    "fecha": "2026-12-27T20:16:39+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "51c3e2c6b670",
-    "fuente": "libertaddigital",
-    "titulo": "Suspenden las maniobras para reflotar el barco encallado en Lanzarote tras hallar una fisura",
-    "entradilla": "La nave varada en San Bartolomé no registra fugas de los 1.500 litros de carburante a bordo. Los equipos retomarán su auxilio a partir del martes.",
-    "url": "https://www.libertaddigital.com/canarias/2026-12-27/suspenden-las-maniobras-para-reflotar-el-barco-encallado-en-lanzarote-tras-hallar-una-fisura-7510049/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-27T18:47:31+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 3,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 12.3
- },
- {
-  "id": "f96dc31ddb",
-  "articulos": [
-   {
-    "id": "a2e94d776432",
-    "fuente": "lavanguardia",
-    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
-    "entradilla": "Tiene pendiente la causa por el atentado contra la casa cuartel de Santa Pola en el 2002",
-    "url": "https://www.lavanguardia.com/politica/20261227/11717744/libertad-preso-eta-esparza-luri-cumplir-22-anos-prision.html",
-    "fecha": "2026-12-27T18:53:41+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "ce5f8d807174",
-    "fuente": "elmundo",
-    "titulo": "El ex jefe del aparato logístico de ETA Iñaki Esparza Luri, en libertad tras 22 años de prisión",
-    "entradilla": "En 2024, Francia autorizó que España lo juzgue por el atentado contra la casa cuartel de Santa Pola de 2002, en el que murieron dos personas, una de ellas una niña de 6 años. Leer",
-    "url": "https://www.elmundo.es/pais-vasco/2026/12/27/6b314b1afdddffd76e8b458f.html",
-    "fecha": "2026-12-27T18:33:41+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "ac468c6bf1f4",
-    "fuente": "heraldo",
-    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión, según la asociación Etxerat",
-    "entradilla": "En 2024, Francia autorizó que España lo juzgara por el atentado contra la casa cuartel de Santa Pola de 2002, en el que murieron dos personas, una de ellas una niña de 6 años.",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/libertad-preso-eta-esparza-luri-tras-cumplir-22-anos-prision-segun-asociacion-etxerat-2080219.html",
-    "fecha": "2026-12-27T19:43:49+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "50348011bbe8",
-    "fuente": "20minutos",
-    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
-    "entradilla": "La Audiencia Nacional lo procesó en octubre por su presunta implicación en el atentado contra la casa cuartel de Santa Pola de 2002.",
-    "url": "https://www.20minutos.es/pais-vasco/libertad-preso-eta-esparza-luri-tras-cumplir-22-anos-prision_7078101_0.html",
-    "fecha": "2026-12-27T18:59:00+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "208e70435fba",
-    "fuente": "theobjective",
-    "titulo": "El exjefe de logística de ETA Ignacio Esparza queda en libertad tras 22 años de prisión",
-    "entradilla": "El antiguo responsable del aparato logístico de ETA Ignacio Esparza Luri (Pamplona, 1963) ha quedado en libertad tras cumplir 22 años de prisión, ha informado este […]",
-    "url": "https://theobjective.com/espana/2026-12-27/exjefe-logistica-eta-ignacio-esparza-libertad/",
-    "fecha": "2026-12-27T19:25:27+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "c7af8df1ce4a",
-    "fuente": "diariodesevilla",
-    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
-    "entradilla": "Fue condenado a 17 años de cárcel en 2006, a 19 años en 2008 y a 16 años en 2009, por distintos cargos como pertenencia a organización terrorista, asociación de malhechores y tenencia de explosivos y armas Muere Asier Oiartzabal, alias 'Baltza', ex j",
-    "url": "https://www.diariodesevilla.es/espana/libertad-preso-eta-esparza-luri_0_2008827839.html",
-    "fecha": "2026-12-27T19:06:55+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 4,
-   "derecha": 2
-  },
-  "vertical": null,
-  "relevancia": 8.83
- },
- {
-  "id": "b7bbbef8e2",
-  "articulos": [
-   {
-    "id": "3992a603a85c",
-    "fuente": "lavanguardia",
-    "titulo": "El vallista ucraniano Viktor Solianov muere en el frente de guerra a los 29 años",
-    "entradilla": "Su última participación en los campeonatos nacionales se remontaba a junio de 2024, cuando obtuvo la medalla de bronce",
-    "url": "https://www.lavanguardia.com/deportes/20261227/11717677/vallista-ucraniano-viktor-solianov-muere-frente-guerra-29-anos.html",
-    "fecha": "2026-12-27T16:11:38+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "b75d6dc92ca5",
-    "fuente": "elmundo",
-    "titulo": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
-    "entradilla": "El deportista había representado a Ucrania en los campeonatos de Europa sub-23 y absoluto en pista cubierta Leer",
-    "url": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
-    "fecha": "2026-12-27T17:21:25+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "3a495f9c4bdc",
-    "fuente": "abc",
-    "titulo": "Muere en el frente el vallista ucraniano Viktor Solyanov",
-    "entradilla": "La Federación ucraniana de atletismo ha anunciado el fallecimiento en el frente del atleta Viktor Solyanov, quien fuera cuatro veces campeón nacional de su país, dos en la distancia de 110 metros vallas y otras tantas en la de 60 metros vallas, en pista cubierta. Solyanov, de 29 años, se unió al ejército ucraniano a mediados de 2024 después de dedicar buena parte de su vida al atletismo. Según det",
-    "url": "https://www.abc.es/deportes/muere-frente-vallista-ucraniano-viktor-solyanov-20261227173520-nt.html",
-    "fecha": "2026-12-27T17:35:21+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "2a6760ee3ae9",
-    "fuente": "eldebate",
-    "titulo": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, en la guerra contra Rusia",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/deportes/20261227/muere-29-anos-viktor-solianov-campeon-ucraniano-atletismo-guerra-contra-rusia_495702.html",
-    "fecha": "2026-12-27T17:52:48+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "308d9dc98ed1",
-    "fuente": "mundodeportivo",
-    "titulo": "Viktor Solianov, vallista ucraniano de 29 años, muerte en el frente de la guerra de Ucrania",
-    "entradilla": "El atletismo ucraniano está de luto. Viktor Solianov, uno de los especialistas nacionales más destacados en carreras de vallas, ha fallecido a los 29 años en el frente de la guerra de Ucrania. La Federación Ucraniana de Atletismo comunicó su muerte y rindió homenaje a un deportista que había representado a su país en varias competiciones internacionales.",
-    "url": "https://www.mundodeportivo.com/running/20261227/1004267229/viktor-solianov-vallista-ucraniano-29-anos-muerte-frente-guerra-ucrania.html",
-    "fecha": "2026-12-27T17:25:47+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 7.86
- },
- {
-  "id": "cee9eddd3a",
-  "articulos": [
-   {
-    "id": "19196ee3feb9",
-    "fuente": "lavanguardia",
-    "titulo": "Un informe señala que la Fuerza Aérea de EE.UU. no estaba preparada para atacar Irán",
-    "entradilla": "El estudio identificó deficiencias que lastraron los primeros 40 días del conflicto y señala vulnerabilidades en un enfrentamiento militar ante un rival más capaz",
-    "url": "https://www.lavanguardia.com/internacional/20261227/11717741/informe-senala-fuerza-aerea-ee-uu-preparada-atacar-iran.html",
-    "fecha": "2026-12-27T18:42:55+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "b4649a9e8ad1",
+    "id": "fa3319112467",
     "fuente": "eldiario",
-    "titulo": "Un informe secreto revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán, según el 'New York Times'",
-    "entradilla": "En menos de seis semanas, la Fuerza Aérea consumió el doble de munición de lo previsto y, después de empezar a bombardear, tuvo dificultades para determinar qué objetivos habían resultado dañados o destruidos Quién puede desatascar Ormuz y poner fin a la batalla naval entre EEUU e Irán ante el repunte de los ataques Un informe secreto encargado por la Fuerza Aérea de Estados Unidos concluyó que el",
-    "url": "https://www.eldiario.es/internacional/informe-revela-fuerza-aerea-eeuu-no-preparada-iran-new-york-times_1_13760800.html",
-    "fecha": "2026-12-27T17:56:39+00:00",
+    "titulo": "El candidato de los estudiantes también arrasa en las presidenciales de Serbia, según las proyecciones",
+    "entradilla": "El profesor de química, que encabeza la lista de los estudiantes que ya logró hacerse con el poder frente al primer ministro Vucic en las legislativas, se situaba con un 75% de intención de voto en las encuestas preelectorales El movimiento estudiantil que ganó las elecciones en Serbia ya tiene primer ministro: un exjefe del Banco Nacional El candidato de los universitarios serbios, Radomir Saicic",
+    "url": "https://www.eldiario.es/internacional/candidato-estudiantes-arrasa-presidenciales-serbia-proyecciones_1_13760943.html",
+    "fecha": "2026-12-27T20:19:38+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "06f6175e5f31",
+    "id": "631dc3b7b05f",
+    "fuente": "elmundo",
+    "titulo": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+    "entradilla": "El país está a la espera también de la formación del nuevo Gobierno Leer",
+    "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
+    "fecha": "2026-12-27T21:18:52+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "f5b75b1735c5",
+    "fuente": "infolibre",
+    "titulo": "La Lista Estudiantil serbia elige a su candidato a primer ministro sin definir aún su rumbo político",
+    "entradilla": "“ ¡Habemus mandatarium! ”, titulaban el miércoles 23 de diciembre por la mañana los medios de comunicación de Belgrado. El encargado de formar nuevo Gobierno en Serbia es el economista liberal Dejan Šoškić . La fumata blanca apareció poco después de la medianoche, al término de una larga sesión en la que se reunieron todos los candidatos y candidatas —elegidos o no— de la Lista Estudiantil, que ga",
+    "url": "https://www.infolibre.es/mediapart/lista-estudiantil-serbia-elige-candidato-primer-ministro-definir-rumbo-politico_1_2243299.html",
+    "fecha": "2026-12-28T05:00:22+00:00",
+    "medio": "infoLibre",
+    "linea": "izquierda",
+    "nota": 6
+   },
+   {
+    "id": "d9b0d2986a19",
+    "fuente": "20minutos",
+    "titulo": "Radomir Saicic, candidato de los estudiantes serbios arrasa en las presidenciales del país",
+    "entradilla": "El candidato, Radomir Saicic, habría obtenido el 83,7% de los votos, según sondeos, por lo que no haría falta celebrar una segunda vuelta.",
+    "url": "https://www.20minutos.es/internacional/radomir-saicic-candidato-los-estudiantes-serbios-arrasa-las-presidenciales-pais_7078132_0.html",
+    "fecha": "2026-12-27T22:21:46+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "83ef4ac3790d",
     "fuente": "elespanol",
-    "titulo": "Un informe revela que la Fuerza Aérea de EEUU no estaba lista para la guerra con Irán: \"Hubo graves fallos de planificación\"",
-    "entradilla": "Un estudio identifica deficiencias y advierte de que, si no se corrigen, podría dejar a Estados Unidos vulnerable ante una hipotética guerra contra China. Más información: La guerra con Irán agrava el déficit de munición de EEUU: el Pentágono carece de un plan para recuperar sus arsenales",
-    "url": "https://www.elespanol.com/mundo/america/eeuu/20261227/informe-revela-fuerza-aerea-eeuu-no-lista-guerra-iran-graves-fallos-planificacion/1003744508335_0.html",
-    "fecha": "2026-12-27T19:11:33+01:00",
+    "titulo": "El candidato del partido de los estudiantes arrasa en las presidenciales de Serbia y acaba con 14 años de Vucic",
+    "entradilla": "El profesor Radomir Saicic gana las elecciones directamente en la primera vuelta con el 83% de los votos, según el escrutinio del 65% de las papeletas.. Más información: La Fiscalía serbia detiene al ex primer ministro Milos Vucevic por sospechas de tráfico de influencias, blanqueo y evasión",
+    "url": "https://www.elespanol.com/mundo/europa/20261227/candidato-lista-estudiantil-arrasa-presidenciales-serbia-proyecciones/1003744508372_0.html",
+    "fecha": "2026-12-27T21:32:29+01:00",
     "medio": "El Español",
     "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "bbb379d948a7",
+    "fuente": "larazon",
+    "titulo": "El candidato de los estudiantes serbios arrasa en las presidenciales con un resultado histórico",
+    "entradilla": "A diferencia de las elecciones del pasado octubre, la jornada de hoy ha estado dominada por la calma y la ausencia de irregularidades de importancia",
+    "url": "https://www.larazon.es/internacional/cierran-colegios-presidenciales-serbias-marcadas-baja-participacion_202612276b316698a7447d0a78cbd9b4.html",
+    "fecha": "2026-12-27T20:27:41+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
     "nota": 6
    }
   ],
   "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 1
+   "izquierda": 3,
+   "centro": 2,
+   "derecha": 3
   },
   "vertical": null,
-  "relevancia": 7.4
+  "relevancia": 12.35
  },
  {
-  "id": "6d6ae2df68",
+  "id": "36c4386dde",
   "articulos": [
    {
-    "id": "c41268225c85",
+    "id": "fe2716a281c8",
+    "fuente": "elpais",
+    "titulo": "El Rey comienza la ronda de consultas sin acuerdo cerrado entre PP y Vox",
+    "entradilla": "Felipe VI recibe entre este lunes y mañana a nueve líderes y portavoces antes de formalizar la propuesta de candidato al debate de investidura previsto para enero",
+    "url": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html",
+    "fecha": "2026-12-28T04:30:01+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "13107d82fcf7",
     "fuente": "lavanguardia",
-    "titulo": "Rashford vuelve a marcar medio año después y el Manchester United sale del descenso",
-    "entradilla": "En el Coventry-Chelsea (1-3) reapareció de titular João Pedro con un 'hat trick' y una nueva lesión",
-    "url": "https://www.lavanguardia.com/deportes/20261227/11717706/boxing-day-agridulce-joao-pedro-hat-trick-nueva-lesion.html",
-    "fecha": "2026-12-27T17:33:02+01:00",
+    "titulo": "PP y Vox acelerarán las negociaciones tras la ronda de consultas del Rey",
+    "entradilla": "El partido de Abascal se alinea para llegar a la investidura el 11 de enero: “Se está intentando”",
+    "url": "https://www.lavanguardia.com/politica/20261228/11717720/pp-vox-aceleraran-negociaciones-ronda-consultas-rey.html",
+    "fecha": "2026-12-28T06:00:00+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "06f71413e6df",
-    "fuente": "abc",
-    "titulo": "El Manchester United sale del pozo",
-    "entradilla": "El Manchester United superó la angustia de afrontar el fin de semana del 'Boxing Day' en la última plaza de la Premier League y logró un balsámico triunfo sobre el Nottingham Forest (2-0) para abandonar esa posición tan extraña a la par que humillante para un club de su talla e incluso escapar de la zona de descenso.En medio de un tenso ambiente Pochettino y sus jugadores llegaron a Old Trafford d",
-    "url": "https://www.abc.es/deportes/futbol/manchester-united-sale-pozo-20261227192359-nt.html",
-    "fecha": "2026-12-27T19:23:59+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
+    "id": "b6f9ed29293c",
+    "fuente": "eldiario",
+    "titulo": "Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
+    "entradilla": "Las derechas mantienen su negociación secreta, posponen el pacto a 2027 y dejan en el aire la entrada de los ultras en el Gobierno, divididos internamente sobre una posible coalición, mientras ambos avanzan en su toma de control de las instituciones tras el 29N El Mensaje de Navidad - El rey reclama \"proteger los derechos básicos de los inmigrantes\" en plena ofensiva de las derechas Alberto Núñez ",
+    "url": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
+    "fecha": "2026-12-27T20:56:47+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "5cf1fcfb62ba",
-    "fuente": "mundodeportivo",
-    "titulo": "Rashford marca con el United dos años después",
-    "entradilla": "Mauricio Pochettino, entrenador del Manchester United , confía en Marcus Rashford y hoy el delantero inglés, que jugó la pasada temporada cedido en el Barcelona , le correspondió esta tarde con su primer gol de la temporada.",
-    "url": "https://www.mundodeportivo.com/futbol/premier-league/20261227/1004267253/rashford.html",
-    "fecha": "2026-12-27T18:58:53+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
+    "id": "8cb917814b4a",
+    "fuente": "elmundo",
+    "titulo": "La ronda del Rey arranca hoy sin suspense: Feijóo será el elegido mientras Vox dilucida si se sentará en el Consejo de Ministros",
+    "entradilla": "Felipe VI desprecinta la preceptiva ronda de consultas para designar candidato a la investidura, como establece la Constitución Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html",
+    "fecha": "2026-12-28T01:45:10+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 8.5
+ },
+ {
+  "id": "8811dd14c5",
+  "articulos": [
+   {
+    "id": "963af515756e",
+    "fuente": "lavanguardia",
+    "titulo": "Un tren choca contra jabalíes en Subirats y deja atrapados a los pasajeros toda la madrugada",
+    "entradilla": "La circulación ferroviaria ha sufrido alteraciones entre el Camp de Tarragona y Sants",
+    "url": "https://www.lavanguardia.com/local/catalunya/20261227/11717810/tren-alta-velocidad-choca-jabalies-subirats-obliga-transbordo-pasajeros.html",
+    "fecha": "2026-12-27T23:27:41+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
    },
    {
-    "id": "4380571994f6",
-    "fuente": "libertaddigital",
-    "titulo": "El United de Pochettino supera al Forest y sale del descenso",
-    "entradilla": "Dos córners de Bruno Fernandes en cuatro minutos dieron el triunfo al equipo de Pochettino, que deja al Fulham de Arbeloa en zona de descenso.",
-    "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-27/el-united-de-pochettino-supera-al-forest-y-sale-del-descenso-7510052/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-27T19:48:21+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
+    "id": "1f71cb7c661d",
+    "fuente": "elmundo",
+    "titulo": "Un tren de alta velocidad choca contra unos jabalíes en Subirats y obliga a los pasajeros a transbordar",
+    "entradilla": "Los operarios han establecido un paso alternativo de los trenes por la vía 2 Leer",
+    "url": "https://www.elmundo.es/economia/2026/12/28/6b31a659e9cf4a590e8b457b.html",
+    "fecha": "2026-12-28T00:59:23+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "71a84edc4d7e",
+    "fuente": "heraldo",
+    "titulo": "Un tren de alta velocidad choca contra jabalíes en Subirats",
+    "entradilla": "El incidente no ha provocado heridos y la circulación ferroviaria no se ha interrumpido.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/28/un-tren-alta-velocidad-choca-contra-jabalies-subirats-obliga-transbordo-pasajeros-2080291.html",
+    "fecha": "2026-12-28T00:55:13+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "2a533f5e35be",
+    "fuente": "theobjective",
+    "titulo": "Un tren de Ouigo choca contra dos jabalíes en Subirats (Barcelona)",
+    "entradilla": "Un tren de alta velocidad de la compañía Ouigo que cubría el trayecto entre Barcelona y Madrid ha chocado contra dos jabalíes este domingo por la […]",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-28/tren-ouigo-dos-jabalies-barcelona/",
+    "fecha": "2026-12-28T06:14:16+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
    }
   ],
   "cobertura": {
@@ -343,53 +209,53 @@
    "derecha": 2
   },
   "vertical": null,
-  "relevancia": 6.8
+  "relevancia": 6.9
  },
  {
-  "id": "89dc8ad062",
+  "id": "68a1472ec7",
   "articulos": [
    {
-    "id": "fb92e1daf03f",
+    "id": "0af3e5307aa3",
     "fuente": "lavanguardia",
-    "titulo": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
-    "entradilla": "Las líneas trazadas a lápiz sobre un plano de 1924 han sido durante décadas uno de los escasos indicios de la existencia de una construcción junto a la Alberca Rota",
-    "url": "https://www.lavanguardia.com/vida/20261227/11717715/hallan-posible-palacio-nazari-excavaciones-alhambra-granada.html",
-    "fecha": "2026-12-27T17:56:45+01:00",
+    "titulo": "Muere una niña de seis años por un accidente en un tiovivo navideño del sur de Francia",
+    "entradilla": "Por un motivo desconocido y según los primeros indicios, la niña habría salido despedida y golpeada por la propia atracción tras caer al suelo",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717749/muere-nina-seis-anos-accidente-tiovivo-navideno-sur-francia.html",
+    "fecha": "2026-12-27T19:06:11+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "efc66093936e",
+    "id": "5feefb82dff2",
+    "fuente": "heraldo",
+    "titulo": "Muere una niña de seis años por un accidente en un tiovivo navideño del sur de Francia",
+    "entradilla": "Una niña de seis años falleció este domingo en la localidad costera de La Grande-Motte (sur de Francia) tras caer de un tiovivo instalado por las fiestas navideñas.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/27/muere-nina-seis-anos-accidente-tiovivo-navideno-sur-francia-2080248.html",
+    "fecha": "2026-12-27T21:23:22+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "0965a71c855d",
     "fuente": "20minutos",
-    "titulo": "Hallan restos de un posible palacio nazarí en el entorno de la Alhambra de Granada",
-    "entradilla": "Los restos de la residencia palatina podrían pertenecer a una finca de recreo y explotación agrícola destinada a la familia real nazarí.",
-    "url": "https://www.20minutos.es/andalucia/granada/hallan-los-restos-un-posible-palacio-nazari-entorno-alhambra-granada_7078061_0.html",
-    "fecha": "2026-12-27T15:07:41+01:00",
+    "titulo": "Muere una niña de seis años por un accidente en un tiovivo navideño en Francia",
+    "entradilla": "La atracción ha sido precintada por las autoridades y ya se ha abierto una investigación para esclarecer lo ocurrido.",
+    "url": "https://www.20minutos.es/internacional/muere-una-nina-seis-anos-por-un-accidente-un-tiovivo-navideno-sur-francia_7078115_0.html",
+    "fecha": "2026-12-27T20:16:18+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "b03e40bf3bb4",
+    "id": "fd080fc2956b",
     "fuente": "larazon",
-    "titulo": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
-    "entradilla": "Los resultados de esta primera campaña abren nuevas perspectivas para conocer cómo se organizaba el territorio situado por encima de la ciudad palatina.",
-    "url": "https://www.larazon.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra-granada_202612276b3158f0a7447d0a78cbcfc0.html",
-    "fecha": "2026-12-27T19:29:04+01:00",
+    "titulo": "Muere una niña de seis años en un tiovivo navideño en Francia",
+    "entradilla": "La pequeña habría salido despedida y fue golpeada por la propia atracción",
+    "url": "https://www.larazon.es/sociedad/muere-nina-seis-anos-tiovivo-navideno-francia_202612276b315f5fa7447d0a78cbd481.html",
+    "fecha": "2026-12-27T19:56:33+01:00",
     "medio": "La Razón",
     "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "6ffa3d55f747",
-    "fuente": "diariodesevilla",
-    "titulo": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
-    "entradilla": "Los resultados de esta primera campaña, iniciada en noviembre de 2026 en la Dehesa del Generalife, abren nuevas perspectivas para conocer cómo se organizaba el territorio situado por encima de la ciudad palatina Dos tumbas excepcionales en Antequera",
-    "url": "https://www.diariodesevilla.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra_0_2008827564.html",
-    "fecha": "2026-12-27T18:00:42+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
     "nota": 6
    }
   ],
@@ -399,42 +265,42 @@
    "derecha": 1
   },
   "vertical": null,
-  "relevancia": 6.8
+  "relevancia": 6.85
  },
  {
-  "id": "9f662d40f9",
+  "id": "fc61580106",
   "articulos": [
    {
-    "id": "384226fdec70",
-    "fuente": "europapress",
-    "titulo": "Frente Amplio ve en las amenazas militares de Trump a Cuba \"un nuevo ataque\" a la legalidad internacional",
-    "entradilla": "Frente Amplio ha mostrado su \"enorme preocupación\" por las amenazas militares del presidente de Estados Unidos, Donald Trump, contra Cuba, que ha calificado de \"un nuevo ataque a la legalidad internacional y a la seguridad de todo el planeta\".",
-    "url": "https://www.europapress.es/nacional/noticia-frente-amplio-ve-amenazas-militares-trump-cuba-nuevo-ataque-legalidad-internacional-20261227144255.html",
-    "fecha": "2026-12-27T13:42:55+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "94ae9aa4ec6e",
+    "id": "a84f9bd5ebaf",
     "fuente": "lavanguardia",
-    "titulo": "La comunidad internacional se moviliza ante un posible ataque de EE.UU. a Cuba",
-    "entradilla": "Legisladores estadounidenses, incluidos republicanos, llaman a Trump a no invadir la isla",
-    "url": "https://www.lavanguardia.com/internacional/20261227/11717771/comunidad-internacional-moviliza-posible-ataque-ee-uu-cuba.html",
-    "fecha": "2026-12-27T19:51:28+01:00",
+    "titulo": "El triunfo de los universitarios serbios en las presidenciales confirma el giro político",
+    "entradilla": "Radomir Saicic, un prestigioso profesor de química de 65 años, ha logrado un apoyo récord del 83% de los votos, según el escrutinio del 65% de las papeletas",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717798/candidato-estudiantes-serbios-arrasa-presidenciales-primeras-proyecciones.html",
+    "fecha": "2026-12-27T21:47:41+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "95f8e2b12b6c",
-    "fuente": "theobjective",
-    "titulo": "Frente Amplio ve en las amenazas de Trump a Cuba un «ataque a la legalidad internacional»",
-    "entradilla": "Frente Amplio ha mostrado su «enorme preocupación» por las amenazas militares del presidente de Estados Unidos, Donald Trump, contra Cuba, a las que ha calificado de […]",
-    "url": "https://theobjective.com/espana/politica/2026-12-27/frente-amplio-amenazas-trump-cuba/",
-    "fecha": "2026-12-27T14:03:25+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
+    "id": "e51c1e63a89b",
+    "fuente": "heraldo",
+    "titulo": "Serbia confirma su giro político con la victoria de los estudiantes en las elecciones presidenciales",
+    "entradilla": "La joven plataforma, que se impuso en octubre en los comicios a primer ministro, pone fin a más de una década del nacionalista Vucic en el poder.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/28/serbia-confirma-su-giro-politico-con-victoria-los-estudiantes-las-elecciones-presidenciales-2080276.html",
+    "fecha": "2026-12-28T05:00:00+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "ecbff813993e",
+    "fuente": "larazon",
+    "titulo": "El triunfo de la Lista de los Estudiantes confirma el giro político de Serbia",
+    "entradilla": "Saicic dijo en campaña que la prioridad del nuevo Gobierno será resolver los problemas internos del país y pospondrá la definición de las futuras relaciones con Rusia, país con el que Serbia tiene relaciones estrechas",
+    "url": "https://www.larazon.es/internacional/triunfo-lista-estudiantes-confirma-giro-politico-serbia_202612276b31984cca3ee244ee0d8687.html",
+    "fecha": "2026-12-27T23:59:47+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
     "nota": 6
    }
   ],
@@ -444,86 +310,41 @@
    "derecha": 1
   },
   "vertical": null,
-  "relevancia": 5.97
+  "relevancia": 5.9
  },
  {
-  "id": "dc8819cfe1",
+  "id": "7e3555b6a7",
   "articulos": [
    {
-    "id": "8b81c63834d8",
+    "id": "6e31303a5e7c",
     "fuente": "lavanguardia",
-    "titulo": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
-    "entradilla": "Otros dos palestinos han fallecido este domingo por fuego israelí, entre ellos un adolescente de 16 años",
-    "url": "https://www.lavanguardia.com/internacional/20261227/11717708/soldados-israelies-matan-nina-11-anos-gaza-volvia-escuela.html",
-    "fecha": "2026-12-27T17:40:33+01:00",
+    "titulo": "El Madrid condena a Sekulic con otra victoria en el Palau ante un Barça impotente",
+    "entradilla": "El técnico agota su crédito tras la enésima decepción contra el eterno rival",
+    "url": "https://www.lavanguardia.com/deportes/20261227/11717808/madrid-condena-sekulic-victoria-palau-barca-impotente.html",
+    "fecha": "2026-12-27T23:20:14+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "332a169a3791",
-    "fuente": "elmundo",
-    "titulo": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
-    "entradilla": "Otros dos palestinos, entre ellos un adolescente de 16 años, fallecieron este domingo en distintos ataques en la Franja, mientras continúan los bombardeos pese al alto el fuego Leer",
-    "url": "https://www.elmundo.es/internacional/2026/12/27/6b313ebf21efa081538b45a2.html",
-    "fecha": "2026-12-27T17:37:24+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "9d483cb22126",
-    "fuente": "larazon",
-    "titulo": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
-    "entradilla": "El disparo provenía de soldados estacionados junto a la divisoria creada por el Ejército israelí a lo largo de la Franja, que ocupa alrededor de un 70% del territorio palestino",
-    "url": "https://www.larazon.es/internacional/soldados-israelies-matan-nina-11-anos-gaza-cuando-volvia-escuela_202612276b314adeca3ee244ee0d4dde.html",
-    "fecha": "2026-12-27T18:29:22+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 1,
-   "derecha": 2
-  },
-  "vertical": null,
-  "relevancia": 5.9
- },
- {
-  "id": "25b6a1e397",
-  "articulos": [
-   {
-    "id": "3e3c91996259",
-    "fuente": "europapress",
-    "titulo": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
-    "entradilla": "El PSOE ha asegurado que \"sonroja\" escuchar al líder del PP, Alberto Núñez Feijóo, pedir educación a quienes han decidido no acudir a la ronda de consultas del Rey, al considerar que lleva \"años usando el insulto y el bulo\" y que ha \"abierto las puertas del Gobierno a la ultraderecha\".",
-    "url": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
-    "fecha": "2026-12-27T11:49:45+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "adcdc0135447",
-    "fuente": "theobjective",
-    "titulo": "Al PSOE le «sonroja» que Feijóo pida educación tras llevar «años usando el insulto y el bulo»",
-    "entradilla": "El PSOE ha asegurado que «sonroja» escuchar al líder del PP, Alberto Núñez Feijóo, pedir educación a quienes han decidido no acudir a la ronda de […]",
-    "url": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox/",
-    "fecha": "2026-12-27T12:21:02+00:00",
-    "medio": "The Objective",
+    "id": "8e58b9d0d410",
+    "fuente": "elespanol",
+    "titulo": "El Real Madrid vapulea al Barça pese a las lesiones y deja a Sekulic al borde del abismo: 14 victorias de 14 en Liga Endesa",
+    "entradilla": "Una sensacional actuación de Llull lideró a un Real Madrid invicto en el último partido del año en la Liga Endesa (89-107).",
+    "url": "https://www.elespanol.com/deportes/baloncesto/20261227/real-madrid-vapulea-barca-pese-lesiones-deja-sekulic-borde-abismo-victorias-liga-endesa/1003744508366_0.html",
+    "fecha": "2026-12-27T23:05:33+01:00",
+    "medio": "El Español",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "7f34988747b6",
-    "fuente": "larazon",
-    "titulo": "El PSOE carga contra Feijóo por pedir que se respete al Rey: \"Sonroja que lo haga quien usa el insulto y el bulo\"",
-    "entradilla": "Pilar Bernabé acusa al PP y a Cayetana Álvarez de Toledo de «coartar» la capacidad de la oposición para fiscalizar al próximo Gobierno con el recorte de las subvenciones",
-    "url": "https://www.larazon.es/espana/psoe-carga-feijoo-meter-vox-gobierno-comer-patatas-prioridad-nacional-remigracion_202612276b310645182d56027dba0fce.html",
-    "fecha": "2026-12-27T13:36:21+01:00",
-    "medio": "La Razón",
+    "id": "f5f457798c89",
+    "fuente": "eldebate",
+    "titulo": "El Real Madrid agranda la herida del Barça en los clásicos",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/deportes/baloncesto/20261228/real-madrid-agranda-herida-barca-clasicos_495744.html",
+    "fecha": "2026-12-28T06:22:37+01:00",
+    "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
    }
@@ -537,15 +358,263 @@
   "relevancia": 5.83
  },
  {
-  "id": "855d10da1a",
+  "id": "ffaff62b85",
   "articulos": [
    {
-    "id": "ee034581fce6",
+    "id": "2d6fe8f682c5",
+    "fuente": "lavanguardia",
+    "titulo": "Barcelona multa con medio millón de euros a un fondo inmobiliario",
+    "entradilla": "Segunda sanción en un mes al fondo Vandor por incumplir la obligación de reservar un 30% a vivienda protegida, en este caso por una finca de la calle Rocafort",
+    "url": "https://www.lavanguardia.com/local/barcelona/20261227/11717215/barcelona-multa-medio-millon-euros-fondo-inmobiliario.html",
+    "fecha": "2026-12-27T13:25:43+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "c7683d805c99",
+    "fuente": "20minutos",
+    "titulo": "Barcelona multa a un fondo con medio millón de euros por el incumplimiento de la reserva del 30% en un bloque del Eixample",
+    "entradilla": "El inmueble, en la calle Rocafort, es el segundo por que el consistorio multa a la empresa después de otra sanción por otro edificio en Entença",
+    "url": "https://www.20minutos.es/cataluna/barcelona/barcelona-multa-un-fondo-con-medio-millon-euros-por-incumplimiento-reserva-30-un-bloque-eixample_7078074_0.html",
+    "fecha": "2026-12-27T16:48:50+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "e1fa28c5588d",
+    "fuente": "larazon",
+    "titulo": "El Ayuntamiento de Barcelona multa a un fondo por presuntamente incumplir la reserva del 30% en un bloque del Eixample",
+    "entradilla": "Se trata del segundo expediente sancionador que el consistorio abre a esta empresa en un mes",
+    "url": "https://www.larazon.es/cataluna/ayuntamiento-barcelona-multa-fondo-presuntamente-incumplir-reserva-30-bloque-eixample_202612276b30f0dfa7447d0a78cb7f52.html",
+    "fecha": "2026-12-27T12:05:06+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.83
+ },
+ {
+  "id": "11f679f558",
+  "articulos": [
+   {
+    "id": "a8c50e77a96a",
+    "fuente": "heraldo",
+    "titulo": "Carlos Alcaraz se medirá a Musetti en semifinales del Six Kings Slam",
+    "entradilla": "El tenista español arrancará la pretemporada con el duelo de semifinales del Six Kings Slam contra el italiano Lorenzo Musetti, quien eliminó este domingo al ruso Daniil Medvedev.",
+    "url": "https://www.heraldo.es/noticias/deportes/2026/12/27/tenis-carlos-alcaraz-se-medira-musetti-semifinales-six-kings-slam-2080245.html",
+    "fecha": "2026-12-27T21:07:11+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "f20e868e08e3",
+    "fuente": "20minutos",
+    "titulo": "Lorenzo Musetti ya tilda de \"leyenda\" a Carlos Alcaraz: \"Ha sido el mejor jugador de los últimos meses\"",
+    "entradilla": "El tenista italiano se medirá al español en las semifinales del torneo amistoso Six Kings Slam tras derrotar a Daniil Medvedev en los cuartos de final.",
+    "url": "https://www.20minutos.es/deportes/tenis/lorenzo-musetti-ya-tilda-leyenda-carlos-alcaraz-ha-sido-mejor-jugador-los-ultimos-meses_7078137_0.html",
+    "fecha": "2026-12-27T22:07:38+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "221e342cad45",
+    "fuente": "libertaddigital",
+    "titulo": "Musetti vence a Medvedev y se cita con Alcaraz en semifinales del Six Kings Slam",
+    "entradilla": "El murciano se estrena este lunes en Riad ante el italiano, que ha ganado a Medvedev en dos sets. Zverev y Djokovic juegan la otra semifinal.",
+    "url": "https://www.libertaddigital.com/deportes/tenis/2026-12-27/carlos-alcaraz-abre-la-pretemporada-con-una-semifinal-ante-musetti-en-el-six-kings-slam-de-riad-7510079/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-27T22:42:18+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.7
+ },
+ {
+  "id": "dde34fe707",
+  "articulos": [
+   {
+    "id": "7da730262522",
+    "fuente": "lavanguardia",
+    "titulo": "Ordenan el ingreso en prisión del detenido por el apuñalamiento de tres ancianos en Bilbao",
+    "entradilla": "Al investigado se le atribuyen hechos que podrían ser constitutivos de un delito de homicidio en grado de tentativa y dos delitos de lesiones con arma peligrosa",
+    "url": "https://www.lavanguardia.com/local/paisvasco/20261227/11717802/ordenan-ingreso-prision-detenido-apunalamiento-tres-ancianos-bilbao.html",
+    "fecha": "2026-12-27T22:01:17+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "6058c9ebc8c1",
+    "fuente": "heraldo",
+    "titulo": "Prisión provisional para el acusado de apuñalar a tres ancianos en Bilbao",
+    "entradilla": "El arrestado, un hombre de 38 años en tratamiento psiquiátrico, permanecerá ingresado en el hospital bajo custodia policial hasta que sea dado de alta.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/prision-provisional-para-acusado-apunalar-tres-ancianos-bilbao-2080262.html",
+    "fecha": "2026-12-27T22:31:23+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "fd8b4d190b65",
+    "fuente": "20minutos",
+    "titulo": "Apuñalamiento a tres ancianos en un parque de Bilbao: el agresor tenía antecedentes psiquiátricos",
+    "entradilla": "Los hechos ocurrieron en un parque de Bilbao a plena luz del día y después de que el agresor saliera de un bar.",
+    "url": "https://www.20minutos.es/pais-vasco/que-se-sabe-apunalamiento-tres-ancianos-un-parque-bilbao-agresor-tenia-antecedentes-psiquiatricos_7078005_0.html",
+    "fecha": "2026-12-27T11:57:32+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "084026d5d1ed",
+    "fuente": "mundodeportivo",
+    "titulo": "Prisión provisional para el acusado de apuñalar a tres ancianos en Bilbao",
+    "entradilla": "El juez de la plaza número 9 de la Sección de Instrucción del Tribunal de Instancia de Bilbao ha decretado este domingo el ingreso en prisión provisional del hombre acusado de apuñalar a tres ancianos de 81, 86 y 91 años la víspera en Bilbao.",
+    "url": "https://www.mundodeportivo.com/actualidad/20261227/1004267300/prision-provisional-acusado-apunalar-tres-ancianos-bilbao-dct.html",
+    "fecha": "2026-12-27T21:29:37+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 4,
+   "derecha": 0
+  },
+  "vertical": null,
+  "relevancia": 5.35
+ },
+ {
+  "id": "5c6671e7b1",
+  "articulos": [
+   {
+    "id": "64400835de7e",
+    "fuente": "elpais",
+    "titulo": "Cómo pedir las vacaciones en 2027 para tener el máximo de días libres seguidos",
+    "entradilla": "Una parte de los permisos puede distribuirse estratégicamente para alargar los fines de semana y festivos y exprimir las escapadas",
+    "url": "https://elpais.com/elviajero/2026-12-28/como-pedir-las-vacaciones-en-2027-para-tener-el-maximo-de-dias-libres-seguidos.html",
+    "fecha": "2026-12-28T04:30:00+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "64400835de7e",
+    "fuente": "cincodias",
+    "titulo": "Cómo pedir las vacaciones en 2027 para tener el máximo de días libres seguidos",
+    "entradilla": "Una parte de los permisos puede distribuirse estratégicamente para alargar los fines de semana y festivos y exprimir las escapadas",
+    "url": "https://elpais.com/elviajero/2026-12-28/como-pedir-las-vacaciones-en-2027-para-tener-el-maximo-de-dias-libres-seguidos.html",
+    "fecha": "2026-12-28T04:30:00+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": null,
+  "relevancia": 5.1
+ },
+ {
+  "id": "119190c7c7",
+  "articulos": [
+   {
+    "id": "10d9e1570f1a",
+    "fuente": "elpais",
+    "titulo": "Examen a cinco años de reforma laboral: más empleo, menos temporalidad y todavía mucho paro",
+    "entradilla": "Distintos informes destacan la profunda transformación del mercado de trabajo cuando se cumple un lustro desde que el Consejo de Ministros aprobó el cambio normativo",
+    "url": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html",
+    "fecha": "2026-12-28T04:45:00+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "10d9e1570f1a",
+    "fuente": "cincodias",
+    "titulo": "Examen a cinco años de reforma laboral: más empleo, menos temporalidad y todavía mucho paro",
+    "entradilla": "Distintos informes destacan la profunda transformación del mercado de trabajo cuando se cumple un lustro desde que el Consejo de Ministros aprobó el cambio normativo",
+    "url": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html",
+    "fecha": "2026-12-28T04:45:00+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": null,
+  "relevancia": 5.1
+ },
+ {
+  "id": "c659851c13",
+  "articulos": [
+   {
+    "id": "0043221f4a49",
+    "fuente": "elpais",
+    "titulo": "Anne Muxel, socióloga: “Muchos jovénes piensan que en décadas puede llegar el fin del mundo”",
+    "entradilla": "La investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le pregunta a la IA a quien votar y que en dos generaciones corremos el peligro de volvernos tontos",
+    "url": "https://elpais.com/ideas/2026-12-28/anne-muxel-sociologa-muchos-jovenes-piensan-que-en-decadas-puede-llegar-el-fin-del-mundo.html",
+    "fecha": "2026-12-28T04:30:00+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "0043221f4a49",
+    "fuente": "cincodias",
+    "titulo": "Anne Muxel, socióloga: “Muchos jovénes piensan que en décadas puede llegar el fin del mundo”",
+    "entradilla": "La investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le pregunta a la IA a quien votar y que en dos generaciones corremos el peligro de volvernos tontos",
+    "url": "https://elpais.com/ideas/2026-12-28/anne-muxel-sociologa-muchos-jovenes-piensan-que-en-decadas-puede-llegar-el-fin-del-mundo.html",
+    "fecha": "2026-12-28T04:30:00+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": null,
+  "relevancia": 5.1
+ },
+ {
+  "id": "dba41d74a3",
+  "articulos": [
+   {
+    "id": "daa707286a2a",
     "fuente": "as",
     "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-    "entradilla": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
-    "url": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
-    "fecha": "2026-12-27T20:15:00+00:00",
+    "entradilla": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 28 de diciembre de 2026: bajas, altas...",
+    "url": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-28/",
+    "fecha": "2026-12-28T06:38:01+00:00",
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
@@ -556,7 +625,7 @@
     "titulo": "Mercado de fichajes de fútbol, en directo hoy: rumores, altas y bajas",
     "entradilla": "",
     "url": "https://www.mundodeportivo.com/futbol/fichajes/20261221/1004265441/mercado-fichajes-futbol-directo-hoy-rumores-altas-bajas.html",
-    "fecha": "2026-12-27T00:53:36+01:00",
+    "fecha": "2026-12-27T23:22:35+01:00",
     "medio": "Mundo Deportivo",
     "linea": "sin-linea",
     "nota": 6
@@ -571,140 +640,49 @@
   "relevancia": 3.2
  },
  {
-  "id": "c40ae86520",
+  "id": "1764ae3580",
   "articulos": [
    {
-    "id": "2be18e2e26a3",
+    "id": "1764ae3580b6",
     "fuente": "as",
-    "titulo": "Crystal Palace - Arsenal, en directo: Premier League, en vivo hoy",
-    "entradilla": "Sigue el directo, en vivo y online, del Crystal Palace contra el Arsenal, correspondiente a la jornada 17 de la Premier League, en AS.com.",
-    "url": "https://as.com/futbol/internacional/crystal-palace-arsenal-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-    "fecha": "2026-12-27T20:22:16+00:00",
+    "titulo": "El Madrid hace sangrar al Barça",
+    "entradilla": "Los blancos, con Llull, su gran capitán, a la cabeza (18 puntos), humillan a su eterno rival (89-107), provocan la pañolada del Palau y agravan la crisis de una sección en ruinas y la situación de su técnico, Aleksander Sekulic",
+    "url": "https://as.com/baloncesto/acb/el-madrid-hace-sangrar-al-barca-f202612-n/",
+    "fecha": "2026-12-27T22:15:49+00:00",
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
-   },
-   {
-    "id": "c7c59bf90e80",
-    "fuente": "mundodeportivo",
-    "titulo": "0-0: Crystal Palace - Arsenal, en directo",
-    "entradilla": "",
-    "url": "https://www.mundodeportivo.com/futbol/premier-league/20261227/1004266186/crystal-palace-arsenal-directo-premier-league-futbol-jornada-17.html",
-    "fecha": "2026-12-27T20:51:44+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 0,
-   "centro": 2,
+   "centro": 1,
    "derecha": 0
   },
   "vertical": "deportes",
-  "relevancia": 3.2
+  "relevancia": 2.2
  },
  {
-  "id": "72fd6d9eb0",
+  "id": "b99363d7c3",
   "articulos": [
    {
-    "id": "acff71d6d7f4",
+    "id": "b99363d7c38c",
     "fuente": "as",
-    "titulo": "Sigue en directo LaLiga Futures: hoy empieza todo",
-    "entradilla": "El estadio de Gran Canaria acoge del 27 al 29 de diciembre la XXX edición de este Torneo Internacional. El rival a batir será el Atlético, campeón en 2025 y 2026.",
-    "url": "https://as.com/futbol/videos/sigue-en-directo-laliga-futures-hoy-empieza-todo-f202612-v/",
-    "fecha": "2026-12-27T09:16:14+00:00",
+    "titulo": "Vinicius, crecen los problemas",
+    "entradilla": "El 77% de los encuestados de AS lo vendería en enero y sólo el 4% lo mantendría. El 91% considera que debe ser suplente. Y el 87%, que generaría problemas en ese rol.",
+    "url": "https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n/",
+    "fecha": "2026-12-28T00:58:04+00:00",
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
-   },
-   {
-    "id": "aa4acba702a7",
-    "fuente": "mundodeportivo",
-    "titulo": "XXX Torneo Internacional LaLiga FC Futures",
-    "entradilla": "El Estadio de Gran Canaria , situado al noroeste de la isla, acogerá por segundo año consecutivo el Torneo Internacional LALIGA FC FUTURES los próximos 27, 28 y 29 de diciembre, solo un año después de que el Atlético de Madrid se proclamara campeón de la XXIX edición sobre este mismo césped.",
-    "url": "https://www.mundodeportivo.com/futbol/20261227/1004266959/xxx-torneo-internacional-laliga-fc-futures.html",
-    "fecha": "2026-12-27T10:20:00+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 0,
-   "centro": 2,
+   "centro": 1,
    "derecha": 0
   },
   "vertical": "deportes",
-  "relevancia": 3.2
- },
- {
-  "id": "78dd4cbc1d",
-  "articulos": [
-   {
-    "id": "78dd4cbc1dd8",
-    "fuente": "hola",
-    "titulo": "Chris Pratt reveals the ‘crazy’ Christmas gifts Arnold Schwarzenegger gets for his family",
-    "entradilla": "Arnold is always over the top",
-    "url": "https://www.hola.com/us/celebrities/20261227943087/chris-pratt-reveals-the-crazy-christmas-gifts-arnold-schwarzenegger-gets-for-his-family/",
-    "fecha": "2026-12-27T17:50:30+00:00",
-    "medio": "¡Hola!",
-    "linea": "sin-linea",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": "corazon",
-  "relevancia": 2.0
- },
- {
-  "id": "f02b8b8d24",
-  "articulos": [
-   {
-    "id": "f02b8b8d247a",
-    "fuente": "hola",
-    "titulo": "Elsa Pataky shares rare family photo with husband Chris Hemsworth and their three children",
-    "entradilla": "They’re all together for the holidays",
-    "url": "https://www.hola.com/us/celebrities/20261227943086/elsa-pataky-shares-rare-family-photo-with-husband-chris-hemsworth-and-their-three-children/",
-    "fecha": "2026-12-27T17:37:25+00:00",
-    "medio": "¡Hola!",
-    "linea": "sin-linea",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": "corazon",
-  "relevancia": 2.0
- },
- {
-  "id": "953701ba2e",
-  "articulos": [
-   {
-    "id": "953701ba2e9c",
-    "fuente": "hola",
-    "titulo": "Khloé Kardashian introduces two new members of the family",
-    "entradilla": "The Kardashian clan is growing!",
-    "url": "https://www.hola.com/us/celebrities/20261227943085/khloe-kardashian-introduces-two-new-members-of-the-family/",
-    "fecha": "2026-12-27T17:21:34+00:00",
-    "medio": "¡Hola!",
-    "linea": "sin-linea",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 1,
-   "derecha": 0
-  },
-  "vertical": "corazon",
-  "relevancia": 2.0
+  "relevancia": 2.2
  }
 ]
