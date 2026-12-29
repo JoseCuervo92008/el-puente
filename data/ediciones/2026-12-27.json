@@ -3014,5 +3014,1097 @@
   },
   "imagen": null,
   "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Aplazado al martes el reflote del barco encallado en Lanzarote con 1.500 litros de gasóleo",
+  "entradilla": "Los equipos de emergencia hallaron este domingo una fisura de medio metro en el casco y suspendieron la maniobra. No se han detectado vertidos.",
+  "que_ha_pasado": [
+   "La embarcación de recreo encalló el sábado frente a Playa Honda, en el municipio de San Bartolomé, a unos 200 metros de la costa (The Objective, Libertad Digital y El Español).",
+   "El operativo del domingo empezó a las 7.00 y localizó el punto por el que entra agua (El Español).",
+   "La vía de agua mide medio metro y la reparación empezará previsiblemente el martes (20minutos).",
+   "La extracción del combustible también queda aplazada hasta el martes (La Razón).",
+   "El Gobierno de Canarias mantiene desde el sábado la prealerta por riesgo de contaminación marina (Heraldo de Aragón)."
+  ],
+  "por_que_importa": "Mientras el gasóleo siga a bordo hay riesgo de vertido en una zona cercana a la costa de San Bartolomé.",
+  "categoria": "medioambiente",
+  "etiquetas": [
+   "lanzarote",
+   "canarias",
+   "contaminación marina",
+   "emergencias",
+   "san bartolomé"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "El riesgo se limita a un tramo de costa y por ahora no hay vertido.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "Ante un riesgo de contaminación conviene actuar por precaución y con todos los medios desde el primer momento. Esperar al martes con el gasóleo a bordo alarga la amenaza para la costa.",
+   "centro": "Localizar la fisura permite planificar mejor la maniobra, aunque retrasa la retirada del combustible. Falta saber por qué encalló el barco y quién pagará la operación.",
+   "derecha": "La prudencia técnica evita que una maniobra precipitada provoque el vertido que se quiere impedir. También es razonable que el coste recaiga en el responsable del barco y no en el contribuyente."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: localización de la fisura y nuevo intento el martes",
+    "url": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: tamaño de la vía de agua y reparación",
+    "url": "https://www.20minutos.es/canarias/fracasa-intento-reflotar-barco-encallado-lanzarote-localizan-una-fisura-casco_7078094_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: situación de prealerta",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/continuan-las-labores-para-recuperar-barco-con-1-500-litros-gasoleo-encallado-lanzarote-2080169.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: desarrollo del operativo",
+    "url": "https://www.elespanol.com/espana/20261227/equipos-emergencias-tratan-reflotar-barco-encallado-lanzarote-litros-combustible/1003744508235_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Playa Honda Lanzarote",
+  "aviso": null,
+  "id": "f864f9bf5f",
+  "fecha": "2026-12-27T20:25:23+00:00",
+  "fuentes": [
+   {
+    "fuente": "elpais",
+    "nombre": "El País",
+    "ideologia": "centro-izquierda",
+    "mirada": "izquierda",
+    "titulo": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+    "url": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Suspendido el reflotamiento de la embarcación encallada en Lanzarote por una fisura en la proa",
+    "url": "https://www.lavanguardia.com/local/canarias/20261227/11717739/suspendido-reflotamiento-embarcacion-encallada-lanzarote-fisura-proa.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Siguen las labores para recuperar la embarcación con 1.500 litros de gasóleo encallada en Lanzarote",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/continuan-las-labores-para-recuperar-barco-con-1-500-litros-gasoleo-encallado-lanzarote-2080169.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Fracasa el intento de reflotar el barco encallado en Lanzarote y localizan una fisura en el casco",
+    "url": "https://www.20minutos.es/canarias/fracasa-intento-reflotar-barco-encallado-lanzarote-localizan-una-fisura-casco_7078094_0.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Los equipos de emergencias aplazan el reflotamiento del barco encallado en Lanzarote con 1.500 litros de combustible",
+    "url": "https://www.elespanol.com/espana/20261227/equipos-emergencias-tratan-reflotar-barco-encallado-lanzarote-litros-combustible/1003744508235_0.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Continúan las labores para reflotar una embarcación encallada en Lanzarote",
+    "url": "https://theobjective.com/espana/2026-12-27/labores-embarcacion-encallada-lanzarote/"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Encontrada una vía de agua de medio metro en el barco encallado en Lanzarote",
+    "url": "https://www.larazon.es/sociedad/encontrada-via-agua-medio-metro-barco-encallado-lanzarote_202612276b316415ca3ee244ee0d5f6a.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Suspenden las maniobras para reflotar el barco encallado en Lanzarote tras hallar una fisura",
+    "url": "https://www.libertaddigital.com/canarias/2026-12-27/suspenden-las-maniobras-para-reflotar-el-barco-encallado-en-lanzarote-tras-hallar-una-fisura-7510049/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Suspendidas las labores para reflotar la embarcación encallada en Lanzarote tras localizar una fisura en la proa",
+    "url": "https://www.eldiario.es/canariasahora/sociedad/suspendidas-labores-reflotar-embarcacion-encallada-lanzarote-localizar-fisura-proa_1_13760817.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 3,
+   "derecha": 4
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Sale de prisión el exjefe de logística de ETA Iñaki Esparza Luri tras cumplir 22 años",
+  "entradilla": "La asociación Etxerat informó este domingo de su puesta en libertad. Sigue procesado en la Audiencia Nacional por el atentado de Santa Pola de 2002.",
+  "que_ha_pasado": [
+   "Ignacio «Iñaki» Esparza Luri, nacido en Pamplona en 1963, fue responsable del aparato logístico de ETA (The Objective).",
+   "Fue condenado a 17 años de cárcel en 2006, a 19 en 2008 y a 16 en 2009, por cargos como pertenencia a organización terrorista y tenencia de explosivos y armas (Diario de Sevilla).",
+   "Francia autorizó en 2024 que España lo juzgue por el atentado contra la casa cuartel de Santa Pola (El Mundo).",
+   "En aquel atentado murieron dos personas, una de ellas una niña de 6 años (El Mundo).",
+   "La Audiencia Nacional lo procesó en octubre por su presunta implicación en ese ataque (20minutos)."
+  ],
+  "por_que_importa": "La salida pone fin a las condenas cumplidas, pero deja abierta la causa por un atentado con dos víctimas mortales.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "eta",
+   "iñaki esparza luri",
+   "audiencia nacional",
+   "santa pola",
+   "terrorismo"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a las víctimas del terrorismo y a una causa pendiente en la Audiencia Nacional.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Quien ha cumplido su condena tiene derecho a quedar libre, sea cual sea el delito. La causa pendiente debe seguir su curso con todas las garantías.",
+   "centro": "El fin de una condena y la investigación de otro atentado son compatibles: lo primero es aplicar la ley y lo segundo también. Falta saber cuándo habrá juicio por Santa Pola.",
+   "derecha": "Las víctimas de Santa Pola llevan 24 años esperando una sentencia sobre todos los responsables. La prioridad debe ser que el juicio se celebre cuanto antes y que no haya homenajes al salir de prisión."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Suele respetar el cumplimiento de las condenas, pero reclama que se juzguen todos los atentados pendientes y que no haya homenajes."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Suele defender la aplicación de la ley penitenciaria junto con el reconocimiento a las víctimas."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Defiende penas más duras para los condenados por terrorismo y su cumplimiento íntegro."
+   },
+   {
+    "partido": "sumar",
+    "postura": "sin posición clara",
+    "argumento": "No consta en el material recibido una valoración sobre este caso."
+   },
+   {
+    "partido": "podemos",
+    "postura": "sin posición clara",
+    "argumento": "No consta en el material recibido una valoración sobre este caso."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: salida de prisión y causa por Santa Pola",
+    "url": "https://www.elmundo.es/pais-vasco/2026/12/27/6b314b1afdddffd76e8b458f.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: condenas de 2006, 2008 y 2009",
+    "url": "https://www.diariodesevilla.es/espana/libertad-preso-eta-esparza-luri_0_2008827839.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: procesamiento en la Audiencia Nacional",
+    "url": "https://www.20minutos.es/pais-vasco/libertad-preso-eta-esparza-luri-tras-cumplir-22-anos-prision_7078101_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: la información procede de Etxerat",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/libertad-preso-eta-esparza-luri-tras-cumplir-22-anos-prision-segun-asociacion-etxerat-2080219.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Causa por el atentado de ETA en la casa cuartel de Santa Pola (2002)",
+   "motivo": "Hay un procesado, Iñaki Esparza Luri, y el juicio está pendiente en la Audiencia Nacional."
+  },
+  "busqueda_imagen": "Audiencia Nacional Madrid",
+  "aviso": "La puesta en libertad la comunicó Etxerat, asociación de familiares de presos de ETA. En la causa de Santa Pola rige la presunción de inocencia.",
+  "id": "f96dc31ddb",
+  "fecha": "2026-12-27T20:25:23+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
+    "url": "https://www.lavanguardia.com/politica/20261227/11717744/libertad-preso-eta-esparza-luri-cumplir-22-anos-prision.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El ex jefe del aparato logístico de ETA Iñaki Esparza Luri, en libertad tras 22 años de prisión",
+    "url": "https://www.elmundo.es/pais-vasco/2026/12/27/6b314b1afdddffd76e8b458f.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión, según la asociación Etxerat",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/libertad-preso-eta-esparza-luri-tras-cumplir-22-anos-prision-segun-asociacion-etxerat-2080219.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
+    "url": "https://www.20minutos.es/pais-vasco/libertad-preso-eta-esparza-luri-tras-cumplir-22-anos-prision_7078101_0.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "El exjefe de logística de ETA Ignacio Esparza queda en libertad tras 22 años de prisión",
+    "url": "https://theobjective.com/espana/2026-12-27/exjefe-logistica-eta-ignacio-esparza-libertad/"
+   },
+   {
+    "fuente": "diariodesevilla",
+    "nombre": "Diario de Sevilla",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
+    "url": "https://www.diariodesevilla.es/espana/libertad-preso-eta-esparza-luri_0_2008827839.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 4,
+   "derecha": 2
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Muere en el frente el vallista ucraniano Viktor Solianov, cuatro veces campeón de su país",
+  "entradilla": "La Federación Ucraniana de Atletismo ha comunicado su muerte, a los 29 años. Se había unido al ejército a mediados de 2024.",
+  "que_ha_pasado": [
+   "Solianov ganó cuatro títulos nacionales: dos en 110 metros vallas y dos en 60 metros vallas en pista cubierta (ABC).",
+   "Representó a Ucrania en los campeonatos de Europa sub-23 y absoluto en pista cubierta (El Mundo).",
+   "Su último campeonato nacional fue en junio de 2024, cuando ganó la medalla de bronce (La Vanguardia).",
+   "Se incorporó al ejército ucraniano a mediados de 2024 (ABC)."
+  ],
+  "por_que_importa": "Su muerte recuerda el coste humano de la guerra, también entre los deportistas ucranianos.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "viktor solianov",
+   "atletismo",
+   "ucrania",
+   "guerra de ucrania"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Es una pérdida para el atletismo ucraniano, sin efectos prácticos directos en España.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: títulos nacionales e ingreso en el ejército",
+    "url": "https://www.abc.es/deportes/muere-frente-vallista-ucraniano-viktor-solyanov-20261227173520-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: participación en campeonatos de Europa",
+    "url": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: última participación nacional",
+    "url": "https://www.lavanguardia.com/deportes/20261227/11717677/vallista-ucraniano-viktor-solianov-muere-frente-guerra-29-anos.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: comunicado de la federación",
+    "url": "https://www.mundodeportivo.com/running/20261227/1004267229/viktor-solianov-vallista-ucraniano-29-anos-muerte-frente-guerra-ucrania.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "hurdles athletics track",
+  "aviso": null,
+  "id": "b7bbbef8e2",
+  "fecha": "2026-12-27T20:25:23+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "El vallista ucraniano Viktor Solianov muere en el frente de guerra a los 29 años",
+    "url": "https://www.lavanguardia.com/deportes/20261227/11717677/vallista-ucraniano-viktor-solianov-muere-frente-guerra-29-anos.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
+    "url": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Muere en el frente el vallista ucraniano Viktor Solyanov",
+    "url": "https://www.abc.es/deportes/muere-frente-vallista-ucraniano-viktor-solyanov-20261227173520-nt.html"
+   },
+   {
+    "fuente": "eldebate",
+    "nombre": "El Debate",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Muere a los 29 años Viktor Solianov, campeón ucraniano de atletismo, en la guerra contra Rusia",
+    "url": "https://www.eldebate.com/deportes/20261227/muere-29-anos-viktor-solianov-campeon-ucraniano-atletismo-guerra-contra-rusia_495702.html"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Viktor Solianov, vallista ucraniano de 29 años, muerte en el frente de la guerra de Ucrania",
+    "url": "https://www.mundodeportivo.com/running/20261227/1004267229/viktor-solianov-vallista-ucraniano-29-anos-muerte-frente-guerra-ucrania.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 3
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Un informe concluye que la Fuerza Aérea de EE. UU. no estaba preparada para la guerra con Irán",
+  "entradilla": "El estudio, secreto y encargado por la propia Fuerza Aérea, lo ha revelado «The New York Times». Señala fallos en los primeros 40 días del conflicto.",
+  "que_ha_pasado": [
+   "En menos de seis semanas, la Fuerza Aérea gastó el doble de munición de lo previsto (elDiario.es).",
+   "Tras los primeros bombardeos tuvo dificultades para saber qué objetivos había dañado o destruido (elDiario.es).",
+   "El informe advierte de que, si no se corrigen los fallos, EE. UU. sería vulnerable en una hipotética guerra contra China (El Español)."
+  ],
+  "por_que_importa": "El informe afecta a la capacidad militar del principal socio de la OTAN, de la que España forma parte.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "estados unidos",
+   "irán",
+   "fuerza aérea",
+   "defensa",
+   "new york times"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la seguridad internacional, aunque el informe no cambia por sí solo la situación en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "El informe muestra que se inició una guerra sin medir bien sus consecuencias. Refuerza la idea de que Europa no debe seguir a Washington en operaciones militares y debe apostar por la diplomacia.",
+   "centro": "Que una institución encargue una revisión crítica de sí misma es útil, porque permite corregir errores. El documento es secreto y se conoce a través de la prensa, así que falta contexto y la respuesta oficial.",
+   "derecha": "El problema que describe el informe es de preparación: munición insuficiente y mala planificación. La lección es invertir más en defensa y reponer arsenales para disuadir a rivales como China."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Defiende el vínculo atlántico y suele pedir más inversión y planificación en defensa."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Apoya la pertenencia a la OTAN y suele defender la vía diplomática en Oriente Próximo."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "No consta en el material recibido una valoración sobre este informe."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Rechaza las intervenciones militares de EE. UU. y vería en el informe un argumento más contra ellas."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Se opone a la guerra y a la OTAN, y rechaza el aumento del gasto militar."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: contenido del informe según The New York Times",
+    "url": "https://www.eldiario.es/internacional/informe-revela-fuerza-aerea-eeuu-no-preparada-iran-new-york-times_1_13760800.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: advertencia sobre una hipotética guerra con China",
+    "url": "https://www.elespanol.com/mundo/america/eeuu/20261227/informe-revela-fuerza-aerea-eeuu-no-lista-guerra-iran-graves-fallos-planificacion/1003744508335_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: deficiencias en los primeros 40 días",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717741/informe-senala-fuerza-aerea-ee-uu-preparada-atacar-iran.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "United States Air Force aircraft",
+  "aviso": "El informe es secreto. Todos los medios se basan en lo publicado por «The New York Times».",
+  "id": "cee9eddd3a",
+  "fecha": "2026-12-27T20:25:24+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Un informe señala que la Fuerza Aérea de EE.UU. no estaba preparada para atacar Irán",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717741/informe-senala-fuerza-aerea-ee-uu-preparada-atacar-iran.html"
+   },
+   {
+    "fuente": "eldiario",
+    "nombre": "elDiario.es",
+    "ideologia": "izquierda",
+    "mirada": "izquierda",
+    "titulo": "Un informe secreto revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán, según el 'New York Times'",
+    "url": "https://www.eldiario.es/internacional/informe-revela-fuerza-aerea-eeuu-no-preparada-iran-new-york-times_1_13760800.html"
+   },
+   {
+    "fuente": "elespanol",
+    "nombre": "El Español",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Un informe revela que la Fuerza Aérea de EEUU no estaba lista para la guerra con Irán: \"Hubo graves fallos de planificación\"",
+    "url": "https://www.elespanol.com/mundo/america/eeuu/20261227/informe-revela-fuerza-aerea-eeuu-no-lista-guerra-iran-graves-fallos-planificacion/1003744508335_0.html"
+   },
+   {
+    "fuente": "heraldo",
+    "nombre": "Heraldo de Aragón",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Un informe revela que EE UU no estaba preparado para atacar Irán",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/28/ee-uu-un-informe-revela-que-ee-uu-no-estaba-preparado-para-atacar-iran-2080261.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 1
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/U.S._Air_Force_at_Pittsburgh_air_show.jpg/1280px-U.S._Air_Force_at_Pittsburgh_air_show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Staff Sergeant Jason Couillard",
+   "licencia": "Public domain",
+   "licencia_url": null,
+   "origen": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_at_Pittsburgh_air_show.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El Manchester United gana 2-0 al Nottingham Forest y sale del descenso de la Premier League",
+  "entradilla": "El equipo de Mauricio Pochettino, que era último, ganó en Old Trafford con un gol de Marcus Rashford, su primero de la temporada.",
+  "que_ha_pasado": [
+   "Los dos goles llegaron en cuatro minutos, en sendos córners de Bruno Fernandes (Libertad Digital).",
+   "Rashford, que jugó cedido en el Barcelona la temporada pasada, marcó su primer gol del curso (Mundo Deportivo).",
+   "El resultado deja en descenso al Fulham de Álvaro Arbeloa (Libertad Digital).",
+   "En otro partido, el Chelsea ganó 1-3 al Coventry con tres goles de João Pedro, que después se lesionó (La Vanguardia)."
+  ],
+  "por_que_importa": "El United deja la última plaza de la tabla, una posición inusual para el club.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "manchester united",
+   "premier league",
+   "marcus rashford",
+   "mauricio pochettino",
+   "fútbol"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Es un resultado deportivo sin efectos prácticos fuera de la competición.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: resultado y salida del último puesto",
+    "url": "https://www.abc.es/deportes/futbol/manchester-united-sale-pozo-20261227192359-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital: desarrollo de los goles y situación del Fulham",
+    "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-27/el-united-de-pochettino-supera-al-forest-y-sale-del-descenso-7510052/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: gol de Rashford",
+    "url": "https://www.mundodeportivo.com/futbol/premier-league/20261227/1004267253/rashford.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: resultado del Coventry-Chelsea",
+    "url": "https://www.lavanguardia.com/deportes/20261227/11717706/boxing-day-agridulce-joao-pedro-hat-trick-nueva-lesion.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Old Trafford stadium",
+  "aviso": null,
+  "id": "6d6ae2df68",
+  "fecha": "2026-12-27T20:25:24+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Rashford vuelve a marcar medio año después y el Manchester United sale del descenso",
+    "url": "https://www.lavanguardia.com/deportes/20261227/11717706/boxing-day-agridulce-joao-pedro-hat-trick-nueva-lesion.html"
+   },
+   {
+    "fuente": "abc",
+    "nombre": "ABC",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "El Manchester United sale del pozo",
+    "url": "https://www.abc.es/deportes/futbol/manchester-united-sale-pozo-20261227192359-nt.html"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Rashford marca con el United dos años después",
+    "url": "https://www.mundodeportivo.com/futbol/premier-league/20261227/1004267253/rashford.html"
+   },
+   {
+    "fuente": "libertaddigital",
+    "nombre": "Libertad Digital",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "El United de Pochettino supera al Forest y sale del descenso",
+    "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-27/el-united-de-pochettino-supera-al-forest-y-sale-del-descenso-7510052/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 2
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Hallan restos de un posible palacio nazarí en la Dehesa del Generalife, junto a la Alhambra",
+  "entradilla": "La primera campaña de excavaciones, iniciada en noviembre, ha localizado restos junto a la Alberca Rota de Granada.",
+  "que_ha_pasado": [
+   "Los restos podrían ser de una finca de recreo y explotación agrícola de la familia real nazarí (20minutos).",
+   "Uno de los pocos indicios previos era un trazado a lápiz sobre un plano de 1924 (La Vanguardia).",
+   "La excavación empezó en noviembre de 2026 en la Dehesa del Generalife (Diario de Sevilla).",
+   "Los resultados ayudan a conocer cómo se organizaba el territorio situado por encima de la ciudad palatina (La Razón)."
+  ],
+  "por_que_importa": "Si se confirma, ampliaría lo que se sabe sobre el entorno de la Alhambra y su uso por la corte nazarí.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "alhambra",
+   "granada",
+   "arqueología",
+   "patrimonio",
+   "generalife"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Tiene interés para el patrimonio y la investigación, sin efectos prácticos inmediatos.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: inicio y lugar de la excavación",
+    "url": "https://www.diariodesevilla.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra_0_2008827564.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: posible uso de la residencia",
+    "url": "https://www.20minutos.es/andalucia/granada/hallan-los-restos-un-posible-palacio-nazari-entorno-alhambra-granada_7078061_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: indicio en el plano de 1924",
+    "url": "https://www.lavanguardia.com/vida/20261227/11717715/hallan-posible-palacio-nazari-excavaciones-alhambra-granada.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: alcance de los resultados",
+    "url": "https://www.larazon.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra-granada_202612276b3158f0a7447d0a78cbcfc0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Generalife Alhambra Granada",
+  "aviso": "La identificación como palacio es una hipótesis y está pendiente de confirmar.",
+  "id": "89dc8ad062",
+  "fecha": "2026-12-27T20:25:24+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
+    "url": "https://www.lavanguardia.com/vida/20261227/11717715/hallan-posible-palacio-nazari-excavaciones-alhambra-granada.html"
+   },
+   {
+    "fuente": "20minutos",
+    "nombre": "20minutos",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Hallan restos de un posible palacio nazarí en el entorno de la Alhambra de Granada",
+    "url": "https://www.20minutos.es/andalucia/granada/hallan-los-restos-un-posible-palacio-nazari-entorno-alhambra-granada_7078061_0.html"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
+    "url": "https://www.larazon.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra-granada_202612276b3158f0a7447d0a78cbcfc0.html"
+   },
+   {
+    "fuente": "diariodesevilla",
+    "nombre": "Diario de Sevilla",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
+    "url": "https://www.diariodesevilla.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra_0_2008827564.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 3,
+   "derecha": 1
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alhambra_evening_panorama_Mirador_San_Nicolas_sRGB-1.jpg/1280px-Alhambra_evening_panorama_Mirador_San_Nicolas_sRGB-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Slaunger",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Alhambra_evening_panorama_Mirador_San_Nicolas_sRGB-1.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Legisladores de EE. UU., también republicanos, piden a Trump que no invada Cuba",
+  "entradilla": "La comunidad internacional se moviliza ante un posible ataque. En España, Frente Amplio ve en las amenazas un ataque a la legalidad internacional.",
+  "que_ha_pasado": [
+   "Entre los legisladores que piden a Trump no invadir la isla hay miembros de su propio partido (La Vanguardia).",
+   "Frente Amplio expresó su «enorme preocupación» por las amenazas militares del presidente de EE. UU. (Europa Press).",
+   "La formación las calificó de «nuevo ataque a la legalidad internacional y a la seguridad de todo el planeta» (Europa Press)."
+  ],
+  "por_que_importa": "Un ataque a Cuba afectaría a la seguridad del Caribe y a los españoles que viven o tienen familia en la isla.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "cuba",
+   "estados unidos",
+   "donald trump",
+   "frente amplio",
+   "derecho internacional"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Un conflicto armado en Cuba tendría consecuencias internacionales y afectaría a los vínculos de España con la isla.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Ningún país puede amenazar con invadir a otro, tenga el Gobierno que tenga. España y la Unión Europea deberían defender el derecho internacional y apostar por el diálogo.",
+   "centro": "Se puede criticar la falta de libertades en Cuba y a la vez rechazar una invasión. Que haya republicanos en contra indica que la división no es solo entre partidos. Falta saber si la amenaza se traducirá en una orden militar.",
+   "derecha": "El origen del problema es un régimen de partido único que niega libertades a los cubanos. La presión exterior puede ser útil para lograr una transición, aunque también en la derecha hay voces contrarias a una acción militar."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Reclama una transición democrática en Cuba y suele preferir la presión política y diplomática."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Suele defender el derecho internacional y la negociación frente al uso de la fuerza."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Es muy crítico con el Gobierno cubano y cercano a Trump, aunque no consta su posición sobre una invasión."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Frente Amplio ha calificado las amenazas de ataque a la legalidad internacional."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Rechaza las intervenciones militares de EE. UU. y el embargo a Cuba."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: reacción internacional y de los legisladores de EE. UU.",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717771/comunidad-internacional-moviliza-posible-ataque-ee-uu-cuba.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: declaraciones de Frente Amplio",
+    "url": "https://www.europapress.es/nacional/noticia-frente-amplio-ve-amenazas-militares-trump-cuba-nuevo-ataque-legalidad-internacional-20261227144255.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "La Habana Malecón",
+  "aviso": "La petición de los legisladores procede de un solo medio, La Vanguardia.",
+  "id": "9f662d40f9",
+  "fecha": "2026-12-27T20:25:25+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Frente Amplio ve en las amenazas militares de Trump a Cuba \"un nuevo ataque\" a la legalidad internacional",
+    "url": "https://www.europapress.es/nacional/noticia-frente-amplio-ve-amenazas-militares-trump-cuba-nuevo-ataque-legalidad-internacional-20261227144255.html"
+   },
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "La comunidad internacional se moviliza ante un posible ataque de EE.UU. a Cuba",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717771/comunidad-internacional-moviliza-posible-ataque-ee-uu-cuba.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Frente Amplio ve en las amenazas de Trump a Cuba un «ataque a la legalidad internacional»",
+    "url": "https://theobjective.com/espana/politica/2026-12-27/frente-amplio-amenazas-trump-cuba/"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+  "entradilla": "Otros dos palestinos, uno de ellos de 16 años, murieron este domingo por fuego israelí en la Franja, pese al alto el fuego.",
+  "que_ha_pasado": [
+   "El disparo procedía de soldados situados junto a la línea divisoria creada por el Ejército israelí (La Razón).",
+   "La zona ocupada por el Ejército israelí abarca alrededor del 70 % de la Franja (La Razón).",
+   "Los otros dos palestinos murieron en ataques distintos (El Mundo).",
+   "Los bombardeos continúan pese al alto el fuego (El Mundo)."
+  ],
+  "por_que_importa": "Las muertes de civiles y menores durante una tregua ponen en duda su cumplimiento y la protección de la población.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "gaza",
+   "israel",
+   "alto el fuego",
+   "infancia",
+   "palestina"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Es un hecho grave dentro de un conflicto con consecuencias internacionales y humanitarias.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "La muerte de una niña que volvía de clase muestra que la tregua no protege a los civiles. La comunidad internacional debería exigir una investigación independiente y sanciones si hay incumplimientos.",
+   "centro": "Las muertes de civiles exigen una investigación, sea quien sea el responsable. Falta conocer las circunstancias del disparo, la versión del Ejército israelí y qué mecanismos vigilan el alto el fuego.",
+   "derecha": "La muerte de una menor es una tragedia que debe aclararse. Israel sostiene que actúa por su seguridad frente a Hamás, y una paz duradera requiere también que esa organización se desarme."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Suele defender el derecho de Israel a su seguridad y pedir la protección de los civiles."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Ha criticado las operaciones israelíes en Gaza y defiende el reconocimiento del Estado palestino."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Apoya a Israel y suele atribuir a Hamás la responsabilidad del conflicto."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Reclama sanciones a Israel y un embargo de armas."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Pide romper relaciones con Israel y califica de genocidio lo ocurrido en Gaza."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: muertes de este domingo",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717708/soldados-israelies-matan-nina-11-anos-gaza-volvia-escuela.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: ataques distintos y situación del alto el fuego",
+    "url": "https://www.elmundo.es/internacional/2026/12/27/6b313ebf21efa081538b45a2.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: origen del disparo",
+    "url": "https://www.larazon.es/internacional/soldados-israelies-matan-nina-11-anos-gaza-cuando-volvia-escuela_202612276b314adeca3ee244ee0d4dde.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Gaza Strip city",
+  "aviso": "El material recibido no recoge la versión del Ejército israelí.",
+  "id": "dc8819cfe1",
+  "fecha": "2026-12-27T20:25:25+00:00",
+  "fuentes": [
+   {
+    "fuente": "lavanguardia",
+    "nombre": "La Vanguardia",
+    "ideologia": "centro",
+    "mirada": "centro",
+    "titulo": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+    "url": "https://www.lavanguardia.com/internacional/20261227/11717708/soldados-israelies-matan-nina-11-anos-gaza-volvia-escuela.html"
+   },
+   {
+    "fuente": "elmundo",
+    "nombre": "El Mundo",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+    "url": "https://www.elmundo.es/internacional/2026/12/27/6b313ebf21efa081538b45a2.html"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+    "url": "https://www.larazon.es/internacional/soldados-israelies-matan-nina-11-anos-gaza-cuando-volvia-escuela_202612276b314adeca3ee244ee0d4dde.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 2
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg/1280px-Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "WAFA in contract with a local company (APAimages)‏‏",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "El PSOE rechaza que Feijóo pida educación a los partidos que no irán a la ronda del Rey",
+  "entradilla": "Los socialistas acusan al líder del PP de usar «el insulto y el bulo» durante años y de abrir el Gobierno a Vox.",
+  "que_ha_pasado": [
+   "El PSOE dijo este domingo que «sonroja» oír a Feijóo pedir educación a quienes no acudirán a la ronda de consultas (Europa Press).",
+   "También le reprocha haber «abierto las puertas del Gobierno a la ultraderecha» (Europa Press).",
+   "La socialista Pilar Bernabé acusó al PP y a Cayetana Álvarez de Toledo de «coartar» la labor de la oposición con el recorte de las subvenciones (La Razón)."
+  ],
+  "por_que_importa": "El cruce anticipa el tono entre los dos mayores partidos ante la investidura y abre un debate sobre la financiación de la oposición.",
+  "categoria": "politica",
+  "etiquetas": [
+   "psoe",
+   "pp",
+   "alberto núñez feijóo",
+   "pilar bernabé",
+   "ronda de consultas"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Es un intercambio de declaraciones; el posible recorte de subvenciones sí tendría efectos institucionales.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Pedir respeto exige haberlo practicado en la oposición. Recortar las subvenciones puede debilitar a los grupos que deben controlar al próximo Gobierno.",
+   "centro": "El PSOE acude a la ronda, así que la discrepancia es sobre el tono y no sobre el trámite. Lo relevante es conocer el detalle del recorte de subvenciones y si afecta a todos por igual.",
+   "derecha": "Pedir que se acuda a una cita constitucional es razonable, lo haga quien lo haga. Reducir subvenciones a los partidos puede defenderse como un ahorro de dinero público."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Defiende la petición de Feijóo como una llamada al respeto institucional."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Es el autor de la crítica: niega autoridad a Feijóo para pedir educación y rechaza el recorte de subvenciones."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechaza que se le califique de ultraderecha y suele pedir que se supriman las subvenciones a los partidos."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Suele compartir la crítica a los pactos del PP con Vox, aunque tiene su propia posición sobre la monarquía."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Critica los acuerdos entre PP y Vox, pero también suele distanciarse del PSOE."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: declaraciones del PSOE",
+    "url": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: declaraciones de Pilar Bernabé sobre las subvenciones",
+    "url": "https://www.larazon.es/espana/psoe-carga-feijoo-meter-vox-gobierno-comer-patatas-prioridad-nacional-remigracion_202612276b310645182d56027dba0fce.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Sede PSOE Ferraz Madrid",
+  "aviso": "La noticia recoge acusaciones de un partido. El material recibido no incluye la respuesta del PP ni el detalle del recorte de subvenciones.",
+  "id": "25b6a1e397",
+  "fecha": "2026-12-27T20:25:26+00:00",
+  "fuentes": [
+   {
+    "fuente": "europapress",
+    "nombre": "Europa Press",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
+    "url": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html"
+   },
+   {
+    "fuente": "theobjective",
+    "nombre": "The Objective",
+    "ideologia": "centro-derecha",
+    "mirada": "derecha",
+    "titulo": "Al PSOE le «sonroja» que Feijóo pida educación tras llevar «años usando el insulto y el bulo»",
+    "url": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox/"
+   },
+   {
+    "fuente": "larazon",
+    "nombre": "La Razón",
+    "ideologia": "derecha",
+    "mirada": "derecha",
+    "titulo": "El PSOE carga contra Feijóo por pedir que se respete al Rey: \"Sonroja que lo haga quien usa el insulto y el bulo\"",
+    "url": "https://www.larazon.es/espana/psoe-carga-feijoo-meter-vox-gobierno-comer-patatas-prioridad-nacional-remigracion_202612276b310645182d56027dba0fce.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 2
+  },
+  "imagen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sede_del_PSOE_%28Madrid%29_01.jpg/1280px-Sede_del_PSOE_%28Madrid%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autor": "Luis García ( Zaqarbal )",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Sede_del_PSOE_(Madrid)_01.jpg"
+  },
+  "generado_por": "claude-suscripcion"
+ },
+ {
+  "titular": "Empieza en Gran Canaria la XXX edición del torneo de fútbol LaLiga FC Futures",
+  "entradilla": "El Estadio de Gran Canaria acoge del 27 al 29 de diciembre el torneo internacional. El Atlético de Madrid defiende el título.",
+  "que_ha_pasado": [
+   "Es el segundo año consecutivo que el torneo se juega en el Estadio de Gran Canaria (Mundo Deportivo).",
+   "El Atlético de Madrid ganó la XXIX edición en este mismo campo (Mundo Deportivo).",
+   "El Atlético llega como campeón de 2025 y 2026 (AS)."
+  ],
+  "por_que_importa": "Es una cita internacional para clubes de fútbol que vuelve a celebrarse en Canarias.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "laliga fc futures",
+   "fútbol",
+   "gran canaria",
+   "atlético de madrid"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Es un evento deportivo de tres días con efecto local.",
+  "ambito": "autonomico",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: fechas y defensor del título",
+    "url": "https://as.com/futbol/videos/sigue-en-directo-laliga-futures-hoy-empieza-todo-f202612-v/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: sede y edición anterior",
+    "url": "https://www.mundodeportivo.com/futbol/20261227/1004266959/xxx-torneo-internacional-laliga-fc-futures.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Estadio de Gran Canaria",
+  "aviso": null,
+  "id": "72fd6d9eb0",
+  "fecha": "2026-12-27T20:25:26+00:00",
+  "fuentes": [
+   {
+    "fuente": "as",
+    "nombre": "AS",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "Sigue en directo LaLiga Futures: hoy empieza todo",
+    "url": "https://as.com/futbol/videos/sigue-en-directo-laliga-futures-hoy-empieza-todo-f202612-v/"
+   },
+   {
+    "fuente": "mundodeportivo",
+    "nombre": "Mundo Deportivo",
+    "ideologia": "sin-linea",
+    "mirada": "centro",
+    "titulo": "XXX Torneo Internacional LaLiga FC Futures",
+    "url": "https://www.mundodeportivo.com/futbol/20261227/1004266959/xxx-torneo-internacional-laliga-fc-futures.html"
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 0
+  },
+  "imagen": null,
+  "generado_por": "claude-suscripcion"
  }
 ]
