@@ -1,962 +1,653 @@
 {
- "956832352d": {
-  "titular": "El Supremo rechaza el recurso de Vox y valida el resultado del 29-N en Melilla",
-  "entradilla": "El Tribunal Supremo desestimó este martes 29 de diciembre el recurso con el que Vox pedía repetir las elecciones generales en Melilla, donde ganó el PSOE.",
+ "89c60b06b2": {
+  "titular": "El Congreso debatirá la investidura de Feijóo el 12 y 13 de enero",
+  "entradilla": "La presidenta del Congreso, Cayetana Álvarez de Toledo, fijó este martes las fechas después de que el Rey propusiera a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno.",
   "que_ha_pasado": [
-   "La Sección Cuarta de la Sala de lo Contencioso-Administrativo declara válidos los resultados y la proclamación de diputados y senadores (infoLibre, elDiario.es).",
-   "La sentencia dice que ninguna de las irregularidades denunciadas está avalada por «indicios objetivos suficientes» para cuestionar la totalidad del resultado (El Mundo).",
-   "El tribunal descarta que un resultado contrario al esperado sea por sí mismo un indicio de fraude (El País).",
-   "La sentencia declara nulos cinco votos que se habían sumado al PSOE en el acta general, sin que eso cambie el resultado (Libertad Digital).",
-   "Vox sospechaba de fraude tras una victoria en la que el PSOE triplicó sus votos de 2023 y se impuso al PP (20minutos)."
+   "El Rey propuso a Feijóo tras cerrar este martes su ronda de consultas con los partidos (Europa Press).",
+   "Feijóo cuenta con 186 escaños, mayoría absoluta, con los votos del PP, Vox y UPN (El Español).",
+   "Se espera que salga elegido en la primera votación y que prometa el cargo ante el Rey el día 14 (Europa Press).",
+   "Feijóo prefiere una coalición con Vox, pero la entrada de ese partido en el Gobierno no está cerrada (infoLibre).",
+   "El candidato anunció una ronda de contactos con todos los grupos salvo Bildu (La Razón)."
   ],
-  "por_que_importa": "Confirma los parlamentarios elegidos por Melilla y evita que los melillenses tengan que volver a votar.",
-  "categoria": "justicia",
+  "por_que_importa": "De esta votación sale el próximo Gobierno de España. Falta por saber con qué programa y si tendrá ministros de Vox.",
+  "categoria": "politica",
   "etiquetas": [
-   "tribunal supremo",
-   "melilla",
+   "alberto núñez feijóo",
+   "investidura",
+   "congreso",
+   "felipe vi",
    "vox",
-   "psoe",
-   "elecciones generales"
+   "cayetana álvarez de toledo"
   ],
-  "impacto": 7,
-  "impacto_motivo": "Resuelve si un resultado electoral es válido, una cuestión básica para la confianza en las instituciones.",
+  "impacto": 8,
+  "impacto_motivo": "Fija cuándo se elige al presidente del Gobierno, que afecta a todos los ciudadanos.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "El Supremo confirma que la sospecha de fraude no tenía base suficiente. Cuestionar unas elecciones sin pruebas sólidas daña la confianza en el voto, sobre todo en una ciudad diversa como Melilla.",
-   "centro": "El sistema ha funcionado en los dos sentidos: un partido ha podido recurrir y un tribunal ha respondido en pocas semanas. La corrección de cinco votos muestra que hubo errores puntuales, pero no una alteración del resultado.",
-   "derecha": "Acudir a los tribunales es la vía correcta cuando hay dudas sobre un cambio de voto tan grande. La sentencia se acata, y es compatible con pedir más controles en el voto y en el recuento."
+   "izquierda": "Los ciudadanos deberían conocer el acuerdo entre PP y Vox antes de la votación, no después. Preocupa que la entrada de Vox en el Gobierno se traduzca en retrocesos en derechos y servicios públicos.",
+   "centro": "Una fecha cerrada y una mayoría clara evitan un bloqueo largo. Queda pendiente lo que permitirá juzgar al nuevo Gobierno: su programa, sus plazos y sus socios.",
+   "derecha": "Las urnas dieron una mayoría amplia al cambio y el calendario la respeta sin demoras. Una coalición con Vox daría estabilidad y permitiría cumplir lo prometido."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "sin posición clara",
-    "argumento": "El material recibido no recoge su reacción. Estimación: acataría la sentencia, que afecta a una ciudad donde había ganado durante tres décadas."
+    "postura": "a favor",
+    "argumento": "Defiende que la mayoría salida de las urnas debe traducirse pronto en un Gobierno y prefiere una coalición con Vox."
    },
    {
     "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Estimación: defendería que la sentencia confirma la limpieza de su victoria en Melilla."
+    "postura": "en contra",
+    "argumento": "Estimación: rechazaría la investidura por el peso de Vox en la mayoría que la sostiene."
    },
    {
     "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Presentó el recurso porque sospechaba de fraude electoral y pedía repetir la votación."
+    "postura": "a favor",
+    "argumento": "Ha confirmado su voto favorable en cualquier circunstancia. Su entrada en el Gobierno sigue en negociación."
    },
    {
     "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Estimación: respaldaría la validez del resultado y rechazaría las acusaciones de fraude sin pruebas."
+    "postura": "en contra",
+    "argumento": "Estimación: se opondría a un Gobierno apoyado en Vox por su efecto en derechos sociales y laborales."
    },
    {
     "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Estimación: consideraría que las acusaciones de fraude buscaban desacreditar el resultado."
+    "postura": "en contra",
+    "argumento": "Estimación: votaría en contra y reclamaría una oposición firme al nuevo Gobierno."
    }
   ],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Sentencia de la Sección Cuarta de la Sala de lo Contencioso-Administrativo del Tribunal Supremo, de 29-12-2026 (citada por los medios; el texto no está entre el material recibido)",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "Europa Press: convocatoria del debate y calendario previsto",
+    "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo: cita de la sentencia sobre la falta de indicios",
-    "url": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html"
+    "descripcion": "El Español: reparto de escaños a favor",
+    "url": "https://www.elespanol.com/espana/politica/20261229/debate-investidura-feijoo-celebrara-enero-lider-pp-buscara-formar-coalicion-vox/1003744510554_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Libertad Digital: anulación de cinco votos",
-    "url": "https://www.libertaddigital.com/espana/2026-12-29/el-supremo-rechaza-repetir-la-votacion-de-las-generales-en-melilla-ante-las-sospechas-de-pucherazo-7510684/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "descripcion": "infoLibre: estado de la negociación con Vox",
+    "url": "https://www.infolibre.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero_1_2243670.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "infoLibre: sección que dicta la sentencia y petición de Vox",
-    "url": "https://www.infolibre.es/justicia/supremo-avala-elecciones-generales-melilla-rechaza-repetirlas-pedia-vox_1_2243650.html"
+    "descripcion": "La Razón: ronda de contactos anunciada por Feijóo",
+    "url": "https://www.larazon.es/espana/feijoo-situa-investidura-antes-15-enero-apuesta-gobernar-vox-mejor-formula_202612296b33cc60a7447d0a78cdf0c4.html"
    }
   ],
   "registro": [
    {
     "id": "hito-elecciones-29n-2026",
-    "actualizacion": "El Tribunal Supremo rechaza el recurso de Vox y declara válidos los resultados del 29-N en Melilla (29-12-2026)."
+    "actualizacion": "El Rey propone a Feijóo como candidato y el Congreso fija el debate de investidura para el 12 y 13 de enero de 2027."
    }
   ],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Tribunal Supremo Madrid",
+  "busqueda_imagen": "Congreso de los Diputados Madrid",
   "aviso": null
  },
- "9ca115eafc": {
-  "titular": "El Real Madrid cede al centrocampista Thiago Pitarch al Racing hasta final de temporada",
-  "entradilla": "Los dos clubes anunciaron el acuerdo este martes 29 de diciembre. El jugador, de 19 años, ya se ha entrenado con el equipo cántabro.",
+ "76062244e2": {
+  "titular": "Detenida una mujer de 37 años por la muerte de su madre en Bollullos Par del Condado, Huelva",
+  "entradilla": "La víctima tenía 66 años. Los hechos ocurrieron este martes hacia las 14:30 y la Guardia Civil investiga las causas.",
   "que_ha_pasado": [
-   "La cesión dura hasta el 30 de junio de 2027 (La Razón).",
-   "Pitarch había jugado 75 minutos con el Real Madrid esta temporada: 11 en dos partidos de Liga y 64 en la Copa ante el Ávila (La Vanguardia).",
-   "El entrenador del Real Madrid, José Mourinho, había dicho que el jugador no saldría en enero (El País).",
-   "El Racing recibe al Athletic el domingo a las 18.30 en El Sardinero, el partido en el que AS sitúa su posible debut."
+   "La detenida, de 37 años, es la hija de la fallecida (elDiario.es).",
+   "Las dos convivían en el mismo domicilio (El Español).",
+   "Los vecinos avisaron a Emergencias al oír a la hija en la calle (El Mundo).",
+   "Agentes de Policía Judicial y Científica se desplazaron a la vivienda (20minutos).",
+   "La investigación sigue abierta y no se descarta ninguna hipótesis (Heraldo de Aragón)."
   ],
-  "por_que_importa": "Da minutos a un jugador joven y refuerza la plantilla del Racing para la segunda mitad de la Liga.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "fútbol",
-   "real madrid",
-   "racing de santander",
-   "thiago pitarch",
-   "laliga"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Movimiento deportivo sin efectos fuera del fútbol.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Anuncio de la cesión por el Real Madrid CF y el Real Racing Club, 29-12-2026 (citado por The Objective)",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: minutos jugados esta temporada",
-    "url": "https://www.lavanguardia.com/deportes/real-madrid/20261229/11718737/thiago-pitarch-cedido-racing-final-temporada.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: duración de la cesión",
-    "url": "https://www.larazon.es/deportes/oficial-real-madrid-luz-verde-salida-thiago-pitarch-tiene-nuevo-equipo_202612296b338831ca3ee244ee0f0e04.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "El Sardinero stadium Santander",
-  "aviso": null
- },
- "5f5f0faa5f": {
-  "titular": "Detenido un hombre de 33 años en Madrid por estrangular a una mujer en un hotel de Tetuán",
-  "entradilla": "La víctima, de 30 años, fue reanimada y está ingresada en estado grave en el hospital de La Paz. Ocurrió hacia las 6.30 de este martes 29 de diciembre.",
-  "que_ha_pasado": [
-   "La Policía Nacional detuvo al hombre en un hotel del distrito de Tetuán (ABC).",
-   "La huésped de una habitación cercana avisó a la recepción (Libertad Digital).",
-   "Policías y sanitarios reanimaron a la mujer, que recuperó el pulso (20minutos).",
-   "La policía investiga qué relación había entre ambos (El País). El Mundo afirma que eran pareja."
-  ],
-  "por_que_importa": "Es una agresión muy grave. Si se confirma que eran pareja, se investigaría como violencia de género.",
+  "por_que_importa": "Es un suceso que afecta a una familia y a un municipio. Las causas aún no se conocen.",
   "categoria": "sucesos",
   "etiquetas": [
-   "madrid",
-   "tetuán",
-   "policía nacional",
-   "violencia contra las mujeres"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta directamente a una víctima, dentro de un problema social amplio.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: detención, edades y lugar",
-    "url": "https://www.abc.es/espana/madrid/policia-samur-reaniman-mujer-anos-tras-sufrir-20261229101111-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: reanimación y traslado",
-    "url": "https://www.20minutos.es/madrid/detenido-un-hombre-por-estrangular-dejar-gravemente-herida-una-mujer-un-hotel-madrid_7078608_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: investigación sobre la relación entre ambos",
-    "url": "https://elpais.com/espana/madrid/2026-12-29/detenido-un-hombre-por-estrangular-y-dejar-inconsciente-a-una-mujer-en-un-hotel-en-madrid.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Hospital La Paz Madrid",
-  "aviso": "Los medios no coinciden sobre la relación entre el detenido y la víctima. La investigación está abierta y el detenido tiene derecho a la presunción de inocencia. El 016 atiende casos de violencia contra las mujeres, es gratuito y funciona las 24 horas."
- },
- "88324e2462": {
-  "titular": "Sale de prisión con fianza de 20.000 euros el acusado de matar al logopeda de su hijo en Valencia",
-  "entradilla": "La Audiencia de Valencia sustituye la prisión provisional por una fianza y otras medidas cautelares. El hombre, de 24 años, confesó el crimen, ocurrido hace seis meses.",
-  "que_ha_pasado": [
-   "El acusado ya ha pagado la fianza y ha quedado en libertad (El País, Las Provincias).",
-   "La Audiencia no aprecia riesgo de fuga ni de que vuelva a delinquir, y valora su arraigo (El Mundo).",
-   "El crimen ocurrió en la clínica Diálogo, donde la víctima trabajaba como logopeda (Diario de Sevilla).",
-   "El hombre justificó el homicidio porque creía que el terapeuta abusaba de su hijo (El País)."
-  ],
-  "por_que_importa": "La libertad provisional no es una absolución: el acusado sigue pendiente de juicio.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "valencia",
-   "audiencia de valencia",
-   "prisión provisional",
+   "huelva",
+   "bollullos par del condado",
+   "guardia civil",
    "homicidio"
   ],
   "impacto": 3,
-  "impacto_motivo": "Afecta a un caso concreto, aunque abre el debate sobre el uso de la prisión provisional.",
+  "impacto_motivo": "Muerte violenta en un entorno familiar, sin efectos generales.",
   "ambito": "local",
-  "visiones": {
-   "izquierda": "La prisión provisional debe ser excepcional y no un castigo anticipado. Si no hay riesgo de fuga ni de reiteración, corresponde la libertad con medidas cautelares, aunque el delito sea muy grave.",
-   "centro": "La decisión se basa en los riesgos que marca la ley, no en la culpabilidad. Es comprensible que cause dolor a la familia de la víctima, y será el juicio el que valore los hechos y los motivos.",
-   "derecha": "Que un homicida confeso quede libre a los seis meses puede restar confianza en la justicia y desproteger a la familia de la víctima. Otros verán razonable que el tribunal pondere su arraigo y las circunstancias del caso."
-  },
+  "visiones": null,
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Resolución de la Audiencia de Valencia que fija la fianza (citada por los medios; el texto no está entre el material recibido)",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: edades, detención e investigación",
+    "url": "https://www.eldiario.es/andalucia/huelva/mujer-mata-madre-bollullos-par-condado-huelva_1_13765086.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo: motivos de la Audiencia",
-    "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/29/6b33a161fdddff79598b457f.html"
+    "descripcion": "La Vanguardia: hora y lugar de los hechos",
+    "url": "https://www.lavanguardia.com/vida/20261229/11718989/mujer-mata-madre-bollullos-par-condado-huelva.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: fianza y medidas cautelares",
-    "url": "https://www.diariodesevilla.es/sociedad/libertad-fianza-20-000-euros_0_2008838964.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: pago de la fianza y versión del acusado",
-    "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-29/el-acusado-de-matar-al-logopeda-que-atendia-a-su-hijo-en-valencia-sale-de-prision-por-el-pago-de-una-fianza-de-20000-euros.html"
+    "descripcion": "20minutos: actuación de la Guardia Civil",
+    "url": "https://www.20minutos.es/andalucia/huelva/detenida-una-mujer-por-presunto-asesinato-su-madre-municipio-onubense-bollullos-par-condado_7078855_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Ciudad de la Justicia Valencia",
-  "aviso": "La creencia del acusado sobre los abusos es su versión de los hechos. La víctima no puede defenderse y el material recibido no recoge ninguna resolución judicial que la confirme."
+  "busqueda_imagen": "Bollullos Par del Condado",
+  "aviso": "La investigación está abierta. La detenida tiene derecho a la presunción de inocencia."
  },
- "d02a18390c": {
-  "titular": "Abascal comunica al Rey que Vox votará a favor de la investidura de Feijóo",
-  "entradilla": "El líder de Vox confirmó este martes 29 de diciembre el apoyo de sus 52 diputados, aunque el acuerdo de programa con el PP sigue sin cerrarse.",
+ "7dce4c9b20": {
+  "titular": "La Agencia Tributaria detecta otro acceso no autorizado a datos personales de contribuyentes",
+  "entradilla": "Hacienda informó este martes de que el 26 de diciembre se consultaron sin permiso nombres, domicilios fiscales y fechas de nacimiento en su sede electrónica.",
   "que_ha_pasado": [
-   "Abascal dijo que «la investidura va a producirse en cualquier circunstancia» (El País).",
-   "Afirmó que las negociaciones con el PP avanzan, pero que en muchos asuntos sus posiciones son «muy distantes» (El País).",
-   "No confirmó ni descartó que Vox entre en el Gobierno y no puso fecha límite al pacto (La Razón).",
-   "Pidió «comprensión» por el secreto de las conversaciones, que tienen en la política exterior uno de sus obstáculos (elDiario.es).",
-   "El Rey termina este martes su ronda de consultas con Feijóo, el previsible candidato (El País)."
+   "En los accesos se usaron certificados electrónicos cualificados válidos (ABC).",
+   "Quedaron a la vista el nombre y los apellidos, datos del domicilio fiscal y la fecha de nacimiento (La Vanguardia).",
+   "La Agencia bloqueó los formularios afectados y reforzó la vigilancia (Heraldo de Aragón).",
+   "Es el segundo aviso de este tipo en unas dos semanas (El Español)."
   ],
-  "por_que_importa": "Despeja la investidura de un nuevo presidente del Gobierno, pero deja sin aclarar con qué programa y con qué socios gobernará.",
-  "categoria": "politica",
+  "por_que_importa": "Los datos expuestos pueden servir para suplantar identidades o preparar fraudes. Conviene desconfiar de mensajes y llamadas que digan ser de Hacienda.",
+  "categoria": "economia",
   "etiquetas": [
-   "santiago abascal",
-   "alberto núñez feijóo",
-   "vox",
-   "pp",
-   "investidura",
-   "felipe vi"
+   "agencia tributaria",
+   "ciberseguridad",
+   "protección de datos",
+   "hacienda"
   ],
-  "impacto": 8,
-  "impacto_motivo": "Define quién presidirá el Gobierno de España.",
+  "impacto": 7,
+  "impacto_motivo": "Afecta a una institución que guarda datos de casi todos los contribuyentes, aunque no se conoce el alcance real.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Vox compromete su voto antes de que se conozca el acuerdo, y los ciudadanos no saben qué se ha cedido a cambio. Un Gobierno que depende de Vox puede suponer retrocesos en igualdad, servicios públicos y autonomías.",
-   "centro": "Dar certeza a la investidura evita un bloqueo largo y es útil para el país. Falta lo principal: publicar el contenido del pacto, sus plazos y si habrá ministros de Vox.",
-   "derecha": "Vox respeta el resultado del 29-N y facilita el cambio de Gobierno sin poner condiciones de última hora. Negociar con discreción y sin prisas puede dar un acuerdo más sólido."
+   "izquierda": "Proteger los datos de los ciudadanos exige invertir más en técnicos y sistemas públicos. La Agencia debe avisar a cada afectado y explicar qué ha fallado.",
+   "centro": "Informar en tres días y cerrar los formularios es una respuesta correcta. Dos incidentes en dos semanas obligan a aclarar cuántas personas están afectadas y cómo se obtuvieron los certificados.",
+   "derecha": "El Estado obliga a entregar datos muy sensibles y tiene que custodiarlos con la máxima exigencia. Dos fallos seguidos piden explicaciones y responsabilidades en la gestión."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "El voto de Vox permite investir a Feijóo. Las dos partes siguen negociando el programa."
+    "postura": "con matices",
+    "argumento": "Estimación: pediría explicaciones al Gobierno en funciones y una revisión de la seguridad de la Agencia."
    },
    {
     "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Ha anunciado que votará en contra porque cree que el pacto traerá recortes y desigualdad."
+    "postura": "con matices",
+    "argumento": "Estimación: destacaría la reacción rápida de la Agencia y apoyaría reforzar la seguridad."
    },
    {
     "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Votará a favor en cualquier circunstancia y condiciona su entrada en el Gobierno a que haya un cambio profundo."
+    "postura": "con matices",
+    "argumento": "Estimación: exigiría responsabilidades y criticaría la cantidad de datos que acumula Hacienda."
    },
    {
     "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: rechazaría un Gobierno apoyado en Vox por su efecto en derechos sociales y laborales."
+    "postura": "con matices",
+    "argumento": "Estimación: pediría más medios públicos de ciberseguridad y aviso a los afectados."
    },
    {
     "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: se opondría a la investidura y pediría movilización frente al nuevo Gobierno."
+    "postura": "con matices",
+    "argumento": "Estimación: reclamaría transparencia y reforzar los sistemas con personal público."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País: declaraciones de Abascal y ronda del Rey",
-    "url": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "descripcion": "ABC: uso de certificados válidos y respuesta de la Agencia",
+    "url": "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: apoyo de los 52 diputados y estado de la negociación",
-    "url": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html"
+    "descripcion": "La Vanguardia: datos expuestos",
+    "url": "https://www.lavanguardia.com/economia/20261229/11719019/agencia-tributaria-detecta-nuevo-ciberataque-sustrajo-mas-datos-personales.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: posible entrada en el Gobierno",
-    "url": "https://www.larazon.es/espana/abascal-confirma-apoyo-ferreo-investidura-feijoo-votare-favor-aunque-lancen-adoquines-cabeza_202612296b339361187d0d4959c31730.html"
+    "descripcion": "El Español: precedente de hace dos semanas",
+    "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261229/agencia-tributaria-avisa-brecha-ciberseguridad-expuesto-datos-personales-contribuyentes/1003744510649_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": {
    "tipo": "hito",
-   "titulo": "Investidura de Feijóo y acuerdo de programa entre PP y Vox",
-   "motivo": "Conviene guardar qué se pacta, cuándo se publica y qué se cumple después."
+   "titulo": "Accesos no autorizados a datos de la Agencia Tributaria en diciembre de 2026",
+   "motivo": "Conviene seguir cuántas personas están afectadas, qué se investiga y qué medidas se toman."
   },
-  "busqueda_imagen": "Palacio de la Zarzuela",
-  "aviso": null
+  "busqueda_imagen": "Agencia Tributaria edificio",
+  "aviso": "No hay cifra oficial de afectados en la información recibida. The Objective habla de «miles» en el titular y de «millones» en el texto, sin que otros medios lo confirmen."
  },
- "88684caa7f": {
-  "titular": "Muere en Roma a los 96 años el cardenal español Julián Herranz, que trabajó para siete papas",
-  "entradilla": "Falleció en la madrugada de este martes 29 de diciembre. Sirvió 66 años en la Curia romana y presidió el Consejo Pontificio para los Textos Legislativos.",
+ "ad71ee7cfb": {
+  "titular": "Google comunica el robo de código de dos de sus modelos de inteligencia artificial, Gemini 4",
+  "entradilla": "La empresa informó este martes al regulador bursátil de EE. UU. de que un atacante entró el 24 y el 25 de diciembre en uno de sus entornos de pruebas.",
   "que_ha_pasado": [
-   "Nació en Baena (Córdoba) y empezó a trabajar en la Curia en 1960, con Juan XXIII (Diario de Sevilla).",
-   "Era el cardenal español de más edad y pertenecía al Opus Dei (ABC).",
-   "Fue colaborador de Josemaría Escrivá y de su sucesor, Álvaro del Portillo (ABC).",
-   "Benedicto XVI le encargó en 2012 investigar el caso Vatileaks, la filtración de documentos del Vaticano (La Razón)."
+   "El atacante obtuvo copias de código de Gemini 4 Hydrogen y Gemini 4 Carbon (elDiario.es).",
+   "Aprovechó una vulnerabilidad relacionada con las credenciales de un empleado (elDiario.es).",
+   "Google no ha explicado cuánto código se llevó ni qué partes (20minutos).",
+   "La compañía dice que no hay indicios de acceso a datos de usuarios o clientes y que sus servicios funcionan con normalidad (Diario de Sevilla).",
+   "Sus equipos de seguridad bloquearon el acceso del intruso (Heraldo de Aragón)."
   ],
-  "por_que_importa": "Fue una de las figuras españolas con más años de trabajo en el gobierno de la Iglesia católica.",
-  "categoria": "sociedad",
+  "por_que_importa": "Los usuarios no tienen que hacer nada, según la empresa. El caso muestra que la tecnología de los grandes modelos de IA también se puede robar.",
+  "categoria": "tecnologia",
   "etiquetas": [
-   "julián herranz",
-   "iglesia católica",
-   "vaticano",
-   "opus dei",
+   "google",
+   "gemini",
+   "inteligencia artificial",
+   "ciberseguridad",
+   "alphabet"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a una tecnología de uso masivo, sin daños conocidos para los usuarios.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Una tecnología con tanto poder está en manos de pocas empresas y su seguridad afecta a todos. Hacen falta reglas públicas y auditorías externas.",
+   "centro": "Google lo ha comunicado al regulador y afirma que no hay datos de usuarios afectados. Falta una verificación independiente y saber cuánto código se sustrajo.",
+   "derecha": "La empresa detectó el ataque, lo frenó e informó al mercado. La prioridad es perseguir a los autores y proteger la propiedad industrial sin frenar la innovación."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Xataka: notificación de Alphabet a la SEC y fechas del ataque",
+    "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: entorno de pruebas afectado",
+    "url": "https://www.abc.es/tecnologia/google-informa-robo-codigo-dos-modelos-recientes-20261229183038-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: situación de los datos de usuarios",
+    "url": "https://www.diariodesevilla.es/tecnologia/ciberataque-google-robo-codigo-gemini_0_2008841942.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: informe ante la Comisión de Bolsa y Valores",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos: lo que Google no ha aclarado",
+    "url": null
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Google headquarters Mountain View",
+  "aviso": "El alcance del robo procede de la propia Google y no está verificado de forma independiente."
+ },
+ "2b77d9411e": {
+  "titular": "España y Francia cierran el caso Prestige con un acuerdo con la aseguradora del petrolero",
+  "entradilla": "El pacto extrajudicial pone fin a las reclamaciones por el vertido de 2002. El importe que recibirá España es confidencial.",
+  "que_ha_pasado": [
+   "El acuerdo se ha firmado con la London Steam-Ship Owners Mutual Insurance Association, aseguradora del barco (Heraldo de Aragón).",
+   "La cantidad bastará para pagar el 100 % de las indemnizaciones pendientes a pequeños afectados, fijadas en 21 millones de euros (elDiario.es).",
+   "Entre quienes aún debían cobrar están la Xunta, mariscadores y empresas del sector del mar (elDiario.es).",
+   "La Audiencia de A Coruña da por «liquidados los derechos de cobro» reconocidos al Estado (El Mundo)."
+  ],
+  "por_que_importa": "Los afectados pendientes podrán cobrar 24 años después. Los ciudadanos no sabrán cuánto ha recuperado el Estado por el vertido.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "prestige",
+   "galicia",
+   "vertido",
+   "indemnizaciones",
+   "medio ambiente"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Cierra uno de los mayores desastres ecológicos de España y afecta a un colectivo amplio en Galicia.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Que cobren los mariscadores y los pequeños afectados es una buena noticia, pero llega muy tarde. Mantener en secreto la cifra impide saber si quien contaminó ha pagado lo que debía.",
+   "centro": "El acuerdo asegura el cobro y evita más años de pleitos con resultado incierto. La confidencialidad es habitual en estos pactos, pero encaja mal cuando se trata de dinero público.",
+   "derecha": "Un acuerdo seguro vale más que una sentencia difícil de ejecutar en el extranjero. Cierra el caso, permite pagar todo lo pendiente a los afectados y ahorra costes judiciales."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Estimación: valoraría que los afectados cobren y que el caso se cierre."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Estimación: defendería el acuerdo, firmado con el Gobierno en funciones, porque cubre todas las indemnizaciones pendientes."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "No hay base suficiente en la información recibida para estimar su postura."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Estimación: apoyaría los pagos y pediría que se publique el importe."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Estimación: criticaría el secreto del acuerdo y pediría que quien contamina pague todo el daño."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: indemnizaciones pendientes y confidencialidad",
+    "url": "https://www.eldiario.es/galicia/espana-francia-firman-acuerdo-aseguradora-prestige-zanjar-reclamaciones-caso-25-anos-despues_1_13763922.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: resolución de la Audiencia de A Coruña",
+    "url": "https://www.elmundo.es/espana/2026/12/29/6b33f4c4e85ece1d6f8b457e.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: firmantes del acuerdo",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/se-cierra-caso-prestige-con-un-acuerdo-extrajudicial-25-anos-despues-desastre-2080760.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Caso Prestige: pago de las indemnizaciones pendientes",
+   "motivo": "Conviene comprobar si los 21 millones pendientes se pagan y cuándo."
+  },
+  "busqueda_imagen": "Costa da Morte Muxía",
+  "aviso": "Varios medios hablan de 25 años. El accidente fue en 2002, hace 24 años."
+ },
+ "195930331a": {
+  "titular": "Muere a los 35 años Ana Gabriela Amato, modelo y esposa del futbolista Julián Quiñones",
+  "entradilla": "Las causas se desconocen por ahora. Quiñones es delantero de la selección mexicana y del Al-Qadsiah saudí.",
+  "que_ha_pasado": [
+   "Amato era modelo, fotógrafa y creadora de contenido, y tenía dos hijos (Heraldo de Aragón).",
+   "Estaba casada con Quiñones desde 2022 (Heraldo de Aragón).",
+   "Las causas de la muerte se desconocen por ahora (Mundo Deportivo).",
+   "La Federación Mexicana de Fútbol, el seleccionador Rafael Márquez y varios clubes enviaron sus condolencias (Mundo Deportivo)."
+  ],
+  "por_que_importa": "Es una pérdida personal que ha tenido eco en el fútbol mexicano.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "ana gabriela amato",
+   "julián quiñones",
+   "méxico",
    "obituario"
   ],
   "impacto": 2,
-  "impacto_motivo": "Es una pérdida relevante para la Iglesia católica, sin efectos prácticos para la mayoría.",
+  "impacto_motivo": "Fallecimiento de una persona conocida, sin efectos generales.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "ABC: fallecimiento y trayectoria",
-    "url": "https://www.abc.es/sociedad/fallece-roma-anos-julian-herranz-cardenal-espanol-20261229104502-nt.html"
+    "descripcion": "Heraldo de Aragón: trayectoria y familia",
+    "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/29/muere-ana-gabriela-amato-mujer-futbolista-julian-quinones-2080580.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: cargos y encargo sobre Vatileaks",
-    "url": "https://www.larazon.es/sociedad/muere-96-anos-cardenal-espanol-julian-herranz-que-trabajo-siete-papas_202612296b339ba7182d56027dbc1b37.html"
+    "descripcion": "Mundo Deportivo: condolencias y causas desconocidas",
+    "url": "https://www.mundodeportivo.com/futbol/20261229/1004267745/conmocion-mexico-muerte-ana-gabriela-amato-conocida-influencer-esposa-julian-quinones.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: origen y llegada a la Curia",
-    "url": "https://www.eldiadecordoba.es/cordoba/muere-roma-cardenal-julian-herranz_0_2008838992.html"
+    "descripcion": "El Español: edad",
+    "url": "https://www.elespanol.com/corazon/celebrities/20261229/tragedia-mexico-muere-ana-gabriela-amato-mujer-futbolista-julian-quinones-anos-forma-subita/1003744510562_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Julián Herranz Casado",
-  "aviso": null
+  "busqueda_imagen": "Estadio Azteca",
+  "aviso": "No se conocen las causas de la muerte."
  },
- "8c65e1b07b": {
-  "titular": "Dabiz Muñoz posa con el vestido que Cristina Pedroche llevó en las últimas Campanadas",
-  "entradilla": "El cocinero publicó este martes 29 de diciembre la foto en Instagram. Es el duodécimo año seguido que lo hace.",
+ "35c2890f68": {
+  "titular": "Caminando Fronteras cuenta 5.735 muertes de migrantes en ruta a España en 2026",
+  "entradilla": "El informe anual de la ONG, publicado este martes, sitúa en la ruta canaria 3.893 de esas víctimas, dos de cada tres.",
   "que_ha_pasado": [
-   "Muñoz lleva el vestido con el que su mujer despidió 2025 (20minutos).",
-   "«Algunas tradiciones ganan con el paso del tiempo», escribió (El Español).",
-   "Pedroche volverá a presentar las Campanadas el 31 de diciembre en Antena 3, La Sexta y Atresplayer (El País)."
+   "Entre los fallecidos hay 510 niños o adolescentes (elDiario.es).",
+   "Las muertes subieron un 61 % respecto a 2025, según elDiario.es.",
+   "La ruta atlántica hacia Canarias es la que más víctimas suma, 3.893 (La Vanguardia).",
+   "Los cruces hacia Ceuta han elevado las muertes en el Estrecho (20minutos).",
+   "La mayoría de las víctimas de la ruta canaria salió de Gambia (El País)."
   ],
-  "por_que_importa": "Es una costumbre de la pareja que cada año precede a uno de los programas más seguidos de la Nochevieja.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "dabiz muñoz",
-   "cristina pedroche",
-   "campanadas",
-   "nochevieja",
-   "televisión"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Curiosidad sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: publicación y emisión de las Campanadas",
-    "url": "https://elpais.com/gente/2026-12-29/dabiz-munoz-cumple-la-tradicion-de-enfundarse-en-el-minivestido-de-las-campanadas-de-cristina-pedroche.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "AS: duodécimo año consecutivo",
-    "url": "https://as.com/tikitakas/famosos/dabiz-munoz-cumple-con-la-tradicion-y-posa-con-el-vestido-de-las-ultimas-campanadas-de-cristina-pedroche-f202612-n/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Puerta del Sol Nochevieja",
-  "aviso": null
- },
- "47bbe5a708": {
-  "titular": "El Cercle d’Economia pide a Feijóo reformas y ve «inaceptable» una recentralización",
-  "entradilla": "La entidad empresarial catalana publicó este martes 29 de diciembre una nota de opinión dirigida al próximo Gobierno, un mes después de las elecciones.",
-  "que_ha_pasado": [
-   "Pide aprovechar «una mayoría parlamentaria amplia» para mejorar la productividad y la gestión de la inmigración (El País).",
-   "Reclama no cambiar de forma unilateral el compromiso europeo, el modelo territorial ni el estado del bienestar, y critica a Vox (La Vanguardia).",
-   "Pide un nuevo modelo de financiación autonómica (El Debate).",
-   "Reconoce el crecimiento de España con Pedro Sánchez y ve necesario un cambio de ciclo que dé estabilidad (elDiario.es)."
-  ],
-  "por_que_importa": "Muestra qué espera del nuevo Gobierno una parte influyente del empresariado catalán.",
-  "categoria": "economia",
-  "etiquetas": [
-   "cercle d’economia",
-   "cataluña",
-   "financiación autonómica",
-   "modelo territorial",
-   "productividad"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Es una opinión sin efecto directo, pero trata asuntos que afectan a todas las autonomías.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Que los empresarios avisen contra la recentralización indica que el autogobierno y el estado del bienestar son consensos amplios. Las reformas deberían repartir mejor el crecimiento de los últimos años.",
-   "centro": "La nota reconoce logros de la etapa anterior y pide reformas a la siguiente, sin elegir bando. Falta concretar cómo sería la nueva financiación y quién la pagaría.",
-   "derecha": "La entidad ve necesario un cambio de ciclo y una mayoría estable para hacer reformas. Revisar competencias para ganar eficiencia e igualdad entre españoles es un debate legítimo, no una amenaza."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Estimación: compartiría las reformas y la estabilidad, y negociaría la financiación con todas las autonomías a la vez."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Estimación: coincidiría en proteger el modelo territorial y destacaría el crecimiento de su etapa."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Estimación: defiende devolver competencias al Estado, lo contrario de lo que pide la entidad."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Estimación: apoyaría el autogobierno y el estado del bienestar, con reservas ante la agenda empresarial."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Estimación: rechazaría la recentralización y desconfiaría de las reformas que pide el empresariado."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: peticiones al nuevo Gobierno",
-    "url": "https://elpais.com/espana/catalunya/2026-12-29/el-cercle-deconomia-avisa-al-nuevo-gobierno-de-que-una-tentacion-recentralizadora-seria-inaceptable.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: consensos que pide mantener",
-    "url": "https://www.lavanguardia.com/economia/20261229/11718635/cercle-d-economia-avisa-nuevo-gobierno-seria-inaceptable-recentralizacion.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: valoración de la etapa anterior",
-    "url": "https://www.eldiario.es/catalunya/cercle-d-economia-celebra-mayoria-parlamentaria-amplia-alerta-vox-no-altere-consensos-democraticos_1_13763557.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Debate: petición de un nuevo modelo de financiación",
-    "url": "https://www.eldebate.com/espana/cataluna/20261229/cercle-deconomia-carga-contra-vox-pide-futuro-gobierno-nuevo-modelo-financiacion-autonomica_496313.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Barcelona Diagonal skyline",
-  "aviso": null
- },
- "af128c5617": {
-  "titular": "EE. UU. defiende en la ONU su ataque a Cuba y la UE pide máxima moderación a todas las partes",
-  "entradilla": "El embajador estadounidense dijo que busca evitar que la isla sea «los hutíes del Caribe». Un comunicado europeo firmado por 26 países expresa preocupación y no nombra a Estados Unidos.",
-  "que_ha_pasado": [
-   "El embajador aseguró que la CIA avisó a La Habana en mayo de que no desarrollara drones ofensivos (Europa Press).",
-   "También dijo que «todas las opciones están sobre la mesa» (Europa Press).",
-   "El comunicado de la UE, que España firma, pide evitar nuevas acciones militares y no contiene una condena del ataque (elDiario.es).",
-   "Prisoners Defenders denuncia una ola de represión en Cuba tras el ataque (Libertad Digital)."
-  ],
-  "por_que_importa": "De la respuesta internacional depende en parte que el conflicto se frene o vaya a más, en un país con muchos lazos con España.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "cuba",
-   "estados unidos",
-   "onu",
-   "unión europea",
-   "drones"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "Es un conflicto armado con riesgo de escalada y España ha fijado posición a través de la UE.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "La UE debería llamar a las cosas por su nombre: un ataque unilateral contra otro país necesita una condena clara. Callar quién atacó debilita la defensa del derecho internacional en otros conflictos.",
-   "centro": "La UE evita romper con Washington y a la vez pide frenar, un equilibrio que puede servir para mediar. Faltan pruebas públicas sobre los drones y datos independientes sobre la represión en la isla.",
-   "derecha": "Washington sostiene que avisó meses antes y que actuó contra una amenaza real cerca de su territorio. La prudencia europea es razonable, y no debe hacer olvidar que el régimen cubano reprime a su población."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Estimación: apoyaría la moderación que pide la UE y reclamaría libertades en Cuba."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Estimación: respaldaría el comunicado europeo, que el Gobierno en funciones ha firmado, y la vía diplomática."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Estimación: vería tibio el comunicado europeo y apoyaría la presión sobre el régimen cubano."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: consideraría insuficiente un comunicado que no condena el ataque."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: pediría una condena expresa y medidas frente a Estados Unidos."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Comunicado de la UE sobre la acción militar contra Cuba, firmado por 26 países (citado por elDiario.es)",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: declaraciones del embajador de EE. UU. ante la ONU",
-    "url": "https://www.europapress.es/internacional/noticia-eeuu-defiende-ataque-contra-cuba-evitar-isla-convierta-huties-caribe-20261229070001.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: texto del comunicado europeo",
-    "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: denuncia de Prisoners Defenders",
-    "url": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-29/ola-de-represion-en-cuba-tras-el-ataque-de-eeuu-el-regimen-la-toma-con-el-pueblo-7510594/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "United Nations Security Council chamber",
-  "aviso": "Las afirmaciones sobre el programa de drones proceden de Estados Unidos y la denuncia de represión, de una organización. El material recibido no incluye una verificación independiente."
- },
- "f4999a380a": {
-  "titular": "Corea del Norte robó en 2026 un récord de 6.993 millones de dólares en criptoactivos, según Seúl",
-  "entradilla": "La inteligencia surcoreana atribuye los robos a la estrategia de Pionyang para esquivar las sanciones internacionales.",
-  "que_ha_pasado": [
-   "La cifra equivale a más de 6.500 millones de euros, según elDiario.es.",
-   "La mayor operación fue el robo de casi 6.000 millones a la plataforma Binance (elDiario.es).",
-   "Se estima que el país dedica unos 8.400 efectivos a operaciones cibernéticas (La Vanguardia)."
-  ],
-  "por_que_importa": "Los robos afectan a usuarios de criptomonedas de todo el mundo y dan ingresos a un país sometido a sanciones.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "corea del norte",
-   "criptomonedas",
-   "ciberseguridad",
-   "binance",
-   "sanciones"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a un colectivo amplio de inversores y a la eficacia de las sanciones internacionales.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "El caso muestra el riesgo de un mercado financiero con poca supervisión. Hacen falta reglas internacionales y más obligaciones para las plataformas que guardan el dinero de la gente.",
-   "centro": "La magnitud del robo pide a la vez mejor seguridad en las plataformas y cooperación entre países. La cifra viene de un solo Gobierno, rival de Pionyang, y conviene contrastarla.",
-   "derecha": "Una dictadura usa el robo para burlar las sanciones. La respuesta debe ser firme: más ciberdefensa, más coordinación entre aliados y persecución de los responsables."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Estimación: apoyaría reforzar la ciberseguridad y las sanciones a Corea del Norte."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Estimación: apoyaría la respuesta coordinada en la UE y la supervisión de los criptoactivos."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "El material recibido no permite estimar una postura concreta."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Estimación: pondría el acento en regular más las plataformas de criptomonedas."
-   },
-   {
-    "partido": "podemos",
-    "postura": "sin posición clara",
-    "argumento": "El material recibido no permite estimar una postura concreta."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Estimación de los servicios de inteligencia de Corea del Sur (citada por los medios)",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: cifra total y efectivos",
-    "url": "https://www.lavanguardia.com/internacional/20261229/11718668/corea-norte-robo-record-6-993-millones-dolares-criptoactivos-2026.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: atribución y robo a Binance",
-    "url": "https://www.eldiario.es/tecnologia/corea-norte-bate-record-6-500-millones-euros-robados-criptomonedas-2026-seul_1_13763886.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Debate: cifra en dólares",
-    "url": "https://www.eldebate.com/internacional/20261229/regimen-pyongyang-robo-record-6993-millones-dolares-criptoactivos-2026-segun-seul_496259.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Pyongyang skyline",
-  "aviso": "La cifra y la autoría proceden de la inteligencia de Corea del Sur. El material recibido no recoge una confirmación independiente."
- },
- "ef83381d6b": {
-  "titular": "Armengol comunica al Rey que el PSOE votará en contra de la investidura de Feijóo",
-  "entradilla": "La presidenta de la gestora del PSOE se reunió con Felipe VI este martes 29 de diciembre y le expresó su preocupación por un Gobierno que calificó de «retrógrado».",
-  "que_ha_pasado": [
-   "Armengol dijo que no respaldarán a un PP «entregado» en ideas y políticas a la extrema derecha (Heraldo de Aragón).",
-   "Sostiene que el pacto con Vox traerá «recortes», «desigualdades» y «menos democracia» (La Razón).",
-   "Criticó la falta de información sobre la negociación: «Llevamos un mes de oscuridad, sin luz ni taquígrafos» (La Razón).",
-   "La reunión forma parte de la ronda de consultas del Rey previa a la investidura (El Español)."
-  ],
-  "por_que_importa": "Fija la posición del principal partido de la izquierda y descarta que el PSOE facilite la investidura para evitar el pacto con Vox.",
-  "categoria": "politica",
-  "etiquetas": [
-   "francina armengol",
-   "psoe",
-   "felipe vi",
-   "investidura",
-   "alberto núñez feijóo"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Define la oposición al próximo Gobierno, aunque no cambia el resultado previsto de la investidura.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Es coherente que el PSOE rechace un programa que depende de Vox y que pida conocerlo antes de la votación. La oposición debe avisar de los riesgos para los servicios públicos y los derechos.",
-   "centro": "Exigir transparencia sobre el pacto es razonable, y también lo es que quien suma mayoría intente gobernar. Las consecuencias que anuncia Armengol solo se podrán valorar cuando se conozca el acuerdo.",
-   "derecha": "El PSOE critica un acuerdo que aún no conoce y no ofrece una alternativa. Si le preocupa la influencia de Vox, podría abstenerse, y los votos del 29-N avalan un cambio de Gobierno."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Estimación: respondería que tiene una mayoría salida de las urnas y que el PSOE podría facilitar la investidura."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Votará en contra de Feijóo porque cree que su pacto con Vox traerá recortes y desigualdad."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Estimación: rechazaría las críticas y defendería que su apoyo responde al mandato de sus votantes."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Estimación: compartiría el rechazo a un Gobierno apoyado en Vox."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Estimación: compartiría el voto en contra y pediría al PSOE una oposición más dura."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: posición trasladada al Rey",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/rey-recibe-francina-armengol-zarzuela-otra-faceta-dice-lider-gestora-psoe-2080613.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: voto en contra y críticas al pacto",
-    "url": "https://www.larazon.es/espana/armengol-traslada-rey-miedo-gobierno-retrogrado-llevamos-mes-oscuridad-luz-taquigrafos_202612296b33a922182d56027dbc29d0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español: ronda de consultas",
-    "url": "https://www.elespanol.com/espana/politica/20261229/ultima-hora-politica-directo-rey-cierra-abascal-armengol-feijoo-ronda-consultas-previa-investidura/1003744509645_10.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Francina Armengol",
-  "aviso": "La postura de cada partido se refiere a la posición que Armengol trasladó al Rey."
- },
- "98c2b9e813": {
-  "titular": "Correos sube un 7,3 % los sellos nacionales y un 5,6 % los paquetes desde el 1 de enero",
-  "entradilla": "Enviar una carta ordinaria de menos de 20 gramos dentro de España costará 1,03 euros, siete céntimos más que en 2026.",
-  "que_ha_pasado": [
-   "Es la primera vez que ese sello supera el euro (La Razón).",
-   "El paquete de menos de un kilo costará 18,05 euros, un 5,62 % más, y el de más de 20 kilos, 50,80 euros, un 5,59 % más (La Razón).",
-   "El paquete internacional de menos de cinco kilos costará 52 euros, un 2,56 % más (El Español).",
-   "La Comisión Nacional de los Mercados y la Competencia afirma que la subida no supone un «problema de asequibilidad» (20minutos).",
-   "Correos asegura que España está entre los países de la UE con las tarifas más económicas (20minutos)."
-  ],
-  "por_que_importa": "Encarece los envíos de particulares y pequeñas empresas, sobre todo de quienes dependen del servicio postal público.",
-  "categoria": "economia",
-  "etiquetas": [
-   "correos",
-   "precios",
-   "servicio postal",
-   "cnmc",
-   "consumo"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a cualquier usuario de Correos, aunque el gasto medio por persona es pequeño.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "El servicio postal es un derecho, sobre todo para mayores y zonas rurales. Es mejor financiarlo bien con dinero público que cargar su coste en quien envía una carta.",
-   "centro": "La subida en céntimos es pequeña y el regulador la ve asumible, pero el porcentaje es alto. Conviene saber si servirá para mejorar el servicio o solo para compensar la caída de las cartas.",
-   "derecha": "Es lógico que el precio se acerque al coste cuando se envían menos cartas, en lugar de que lo pague el contribuyente. A cambio, una empresa pública que sube tarifas debe demostrar que gana en eficiencia."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Estimación: pediría un plan de eficiencia y criticaría la gestión de la empresa pública en la etapa anterior."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Estimación: defendería la subida como necesaria para sostener el servicio, con el respaldo de la CNMC."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Estimación: criticaría que suba el precio de un servicio público y pediría reducir gasto."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Estimación: pediría más financiación pública para no trasladar el coste a los usuarios."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: rechazaría encarecer un servicio público esencial."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Valoración de la CNMC sobre las tarifas postales de 2027 (citada por 20minutos)",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: precio de la carta ordinaria",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/29/economia-correos-sube-precio-sellos-nacionales-paquetes-2027-2080632.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: tarifas de paquetes nacionales",
-    "url": "https://www.larazon.es/economia/correos-dispara-el-precio-de-los-sellos-nacionales-un-7-3-en-2027-y-lleva-al-timbre-a-superar-por-primera-vez-en-la-historia-el-euro_202612296b339001187d0d4959c31341.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español: tarifa internacional",
-    "url": "https://www.elespanol.com/invertia/empresas/20261229/correos-sube-precio-paquetes-sellos-nacionales/1003744509885_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: valoración de la CNMC",
-    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/correos-aumenta-un-7-3-precio-los-sellos-nacionales-un-5-6-paquetes-para-2027_7078643_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Correos buzón España",
-  "aviso": null
- },
- "f85a5286c1": {
-  "titular": "Mueren entre 25 y 30 perros en el incendio de un criadero en El Cuervo, Sevilla",
-  "entradilla": "El fuego afectó a dos contenedores adaptados para alojar y criar animales en una finca del camino de la Encinilla.",
-  "que_ha_pasado": [
-   "Murieron perros adultos y cachorros (Heraldo de Aragón).",
-   "Un viandante y la Policía Local dieron el aviso (Diario de Sevilla).",
-   "Los bomberos de Lebrija apagaron el fuego sin que llegara al resto de la instalación (Libertad Digital)."
-  ],
-  "por_que_importa": "Plantea qué condiciones de seguridad deben cumplir los lugares donde se crían animales.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "el cuervo de sevilla",
-   "incendio",
-   "perros",
-   "bomberos",
-   "bienestar animal"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Suceso local, con interés para el bienestar animal.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: número de animales, lugar y aviso",
-    "url": "https://www.diariodesevilla.es/provincia/incendio-criadero-canino-cuervo-sevilla_0_2008837328.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: contenedores afectados",
-    "url": "https://www.20minutos.es/andalucia/sevilla/mueren-alrededor-30-perros-incendio-un-criadero-canino-cuervo-sevilla_7078606_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: extinción del fuego",
-    "url": "https://www.libertaddigital.com/andalucia/2026-12-29/un-incendio-arrasa-un-criadero-en-sevilla-y-se-cobra-la-vida-de-una-treintena-de-perros-7510595/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "El Cuervo de Sevilla",
-  "aviso": "El material recibido no indica la causa del incendio."
- },
- "d4cdd3d10f": {
-  "titular": "Una avería de señalización en Malagón retrasa los AVE entre Madrid y Andalucía",
-  "entradilla": "La incidencia, ya resuelta, afectó a los trenes en la mañana de este martes 29 de diciembre. Es la segunda en la línea en 24 horas.",
-  "que_ha_pasado": [
-   "Adif situó el fallo en los sistemas de señalización en la zona de Malagón (Ciudad Real) (20minutos).",
-   "El lunes ya hubo retrasos por otra incidencia en el Corredor Sur (Diario de Sevilla).",
-   "La avería del martes quedó solucionada, según Libertad Digital."
-  ],
-  "por_que_importa": "Afecta a viajeros de una de las líneas de alta velocidad más usadas, en plenas fiestas de Navidad.",
+  "por_que_importa": "Mide el coste humano de las rutas migratorias hacia España y sirve para valorar las políticas de rescate, control y vías legales.",
   "categoria": "sociedad",
   "etiquetas": [
-   "ave",
-   "adif",
-   "andalucía",
-   "madrid",
-   "transporte ferroviario"
+   "inmigración",
+   "caminando fronteras",
+   "canarias",
+   "ceuta",
+   "derechos humanos"
   ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a muchos viajeros en días de gran movimiento, aunque de forma temporal.",
+  "impacto": 7,
+  "impacto_motivo": "Miles de muertes en un año y un asunto central del debate público en España.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "La red necesita más inversión en mantenimiento y personal propio. El tren ha ganado viajeros y la infraestructura pública debe crecer al mismo ritmo.",
-   "centro": "Dos fallos en dos días justifican pedir explicaciones, aunque la avería se resolvió en horas. Falta saber si tienen una causa común y cuántos viajeros se vieron afectados.",
-   "derecha": "Los fallos repetidos apuntan a un problema de gestión y mantenimiento. Los viajeros pagan por un servicio puntual y alguien debe responder cuando no se cumple."
+   "izquierda": "Estas muertes se pueden evitar con más rescate y con vías legales y seguras para migrar. Endurecer las fronteras empuja a rutas más largas y peligrosas.",
+   "centro": "Salvar vidas es una obligación y ordenar la inmigración también. Hacen falta datos oficiales comparables, más cooperación con los países de salida y medir qué medidas reducen las muertes.",
+   "derecha": "La forma más eficaz de evitar muertes es que los cayucos no salgan. Eso pide perseguir a las mafias, acuerdos con los países de origen y no enviar mensajes que animen a embarcarse."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Estimación: atribuiría los fallos a la gestión del Gobierno en funciones y pediría explicaciones."
+    "postura": "con matices",
+    "argumento": "Estimación: pediría más control de fronteras, lucha contra las mafias y ayuda europea."
    },
    {
     "partido": "psoe",
     "postura": "con matices",
-    "argumento": "Estimación: destacaría la rapidez de la reparación y la inversión hecha en la red."
+    "argumento": "Estimación: defendería el rescate marítimo y la cooperación con los países africanos."
    },
    {
     "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Estimación: lo presentaría como ejemplo de deterioro de los servicios públicos."
+    "postura": "con matices",
+    "argumento": "Estimación: atribuiría las muertes al efecto llamada y pediría impedir las salidas y las entradas irregulares."
    },
    {
     "partido": "sumar",
     "postura": "con matices",
-    "argumento": "Estimación: pediría más inversión en mantenimiento."
+    "argumento": "Estimación: reclamaría vías legales y seguras y reforzar el salvamento."
    },
    {
     "partido": "podemos",
     "postura": "con matices",
-    "argumento": "Estimación: pediría reforzar Adif y revertir la externalización de trabajos."
+    "argumento": "Estimación: responsabilizaría a la política europea de fronteras y pediría vías legales."
    }
   ],
   "pruebas": [
    {
-    "tipo": "oficial",
-    "descripcion": "Información de Adif sobre la incidencia en Malagón (citada por 20minutos)",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: total, menores y comparación con 2025",
+    "url": "https://www.eldiario.es/desalambre/doble-victimas-ano-5-700-personas-han-muerto-intentando-migrar-espana-2026_1_13764074.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: origen de la avería",
-    "url": "https://www.20minutos.es/nacional/otro-dia-retrasos-los-trenes-entre-madrid-andalucia-por-una-incidencia_7078614_0.html"
+    "descripcion": "La Vanguardia: total y víctimas de la ruta canaria",
+    "url": "https://www.lavanguardia.com/politica/20261229/11719008/oenege-caminando-fronteras-documenta-5-735-muertes-viaje-espana-2026.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: incidencia del día anterior",
-    "url": "https://www.diariodesevilla.es/sevilla/producen-retrasos-ave-madrid-andalucia_0_2008838047.html"
+    "descripcion": "20minutos: reparto por rutas",
+    "url": "https://www.20minutos.es/nacional/una-persona-murio-cada-hora-media-intentando-llegar-espana-2026-5-735-victimas-casi-doble-que-ano-anterior_7078691_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Libertad Digital: resolución de la avería",
-    "url": "https://www.libertaddigital.com/madrid/2026-12-29/nuevos-retrasos-en-el-ave-madrid-andalucia-por-otra-incidencia-la-segunda-en-24-horas-7510737/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "descripcion": "El País: origen de las víctimas",
+    "url": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "AVE Madrid Sevilla train",
-  "aviso": "El material recibido no detalla la duración de los retrasos ni el número de viajeros afectados. Las posturas se refieren a la gestión de la red."
+  "busqueda_imagen": "Cayuco Canarias",
+  "aviso": "Es el recuento de una ONG, no un dato oficial. El titular de El País da 5.375 muertes y los demás medios 5.735. También difiere la comparación con 2025: un 61 % más o «casi el doble», según el medio."
  },
- "8decb2b82c": {
-  "titular": "Dos muertos y cinco heridos, dos de ellos menores, en un accidente en la A-357 en Cártama, Málaga",
-  "entradilla": "El choque múltiple ocurrió hacia las 22.00 del lunes 28 de diciembre en el kilómetro 58,500 de la autovía.",
+ "9fb120a37f": {
+  "titular": "Francesca Eastwood publica la última foto que hizo a su padre, Clint Eastwood, antes de su muerte",
+  "entradilla": "El actor y director murió el 22 de diciembre a los 96 años en su rancho de Carmel, California, por causas naturales.",
   "que_ha_pasado": [
-   "Un turismo se salió de la vía y después chocaron hasta cinco vehículos (Málaga Hoy, del grupo de Diario de Sevilla).",
-   "Varias personas quedaron atrapadas (La Razón).",
-   "Es el segundo accidente mortal en esta autovía en menos de una semana (20minutos)."
+   "Francesca Eastwood compartió la imagen y un mensaje en Instagram (El País).",
+   "La hizo con una cámara que le regaló su padre (20minutos).",
+   "Escribió que su padre «no solo» le pertenece a ella, sino «a todo el mundo» (AS).",
+   "Otra hija, Alison Eastwood, también publicó una foto y destacó la defensa de los animales de su padre (Heraldo de Aragón)."
   ],
-  "por_que_importa": "La repetición de accidentes mortales en la misma autovía interesa a quienes la usan a diario.",
-  "categoria": "sucesos",
+  "por_que_importa": "Es un recuerdo familiar de uno de los directores más conocidos del cine, autor de «Sin perdón» y «Million Dollar Baby».",
+  "categoria": "corazon",
   "etiquetas": [
-   "málaga",
-   "cártama",
-   "a-357",
-   "accidente de tráfico",
-   "seguridad vial"
+   "clint eastwood",
+   "francesca eastwood",
+   "cine",
+   "hollywood"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta a las víctimas y a los usuarios de una vía muy concreta.",
-  "ambito": "local",
+  "impacto": 1,
+  "impacto_motivo": "Curiosidad cultural sin efectos prácticos.",
+  "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: secuencia del accidente",
-    "url": "https://www.malagahoy.es/malaga/muertos-accidente-357-cartama-parque-tecnologico-malaga_0_2008836453.html"
+    "descripcion": "El País: publicación en Instagram",
+    "url": "https://elpais.com/gente/2026-12-29/francesca-hija-de-clint-eastwood-comparte-la-ultima-foto-que-le-hizo-a-su-padre-antes-de-morir-al-final-aun-le-brillaban-los-ojos.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: heridos y personas atrapadas",
-    "url": "https://www.larazon.es/andalucia/malaga/dos-muertos-cinco-heridos-ellos-dos-menores-accidente-trafico-a357-cartama_202612296b33647a187d0d4959c2e80b.html"
+    "descripcion": "20minutos: origen de la imagen",
+    "url": "https://www.20minutos.es/gente/hija-clint-eastwood-publica-ultima-foto-que-le-hizo-antes-su-muerte-no-me-pertenece-solo-mi_7078683_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: segundo accidente mortal en una semana",
-    "url": "https://www.20minutos.es/andalucia/malaga/dos-muertos-varios-heridos-un-accidente-multiple-357-cerca-cartama_7078598_0.html"
+    "descripcion": "Mundo Deportivo: fecha, lugar y causa de la muerte",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261229/1004267844/francesca-hija-clint-eastwood-publica-ultima-foto-padre-final-conservo-ese-brillo-ojos-dct.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Cártama Málaga",
-  "aviso": "El material recibido no indica las causas del accidente."
+  "busqueda_imagen": "Clint Eastwood",
+  "aviso": null
+ },
+ "59786fa77d": {
+  "titular": "Consumo amplía la alerta por semillas tóxicas en pimienta rosa y mezclas de pimientas",
+  "entradilla": "La agencia de seguridad alimentaria, AESAN, añadió este martes más productos a la retirada por la presencia de semillas de «Abrus precatorius», que contienen abrina.",
+  "que_ha_pasado": [
+   "La abrina es una toxina muy potente incluso en dosis extremadamente bajas, según la AESAN (Heraldo de Aragón).",
+   "La alerta afecta a 17 productos, según Heraldo, La Razón y El Debate. El Mundo y 20minutos hablan de 20 marcas.",
+   "Los productos se vendían en las principales cadenas de alimentación como condimento y para acompañar bebidas (El Mundo).",
+   "No es la primera ampliación de esta alerta (La Razón)."
+  ],
+  "por_que_importa": "Quien tenga en casa pimienta rosa o mezclas de pimientas debería comprobar marca y lote en la web de la AESAN y no consumirlas si figuran en la lista.",
+  "categoria": "salud",
+  "etiquetas": [
+   "aesan",
+   "seguridad alimentaria",
+   "pimienta",
+   "consumo",
+   "alerta sanitaria"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Riesgo grave para la salud en productos vendidos en supermercados de toda España.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: productos afectados y toxicidad",
+    "url": "https://www.heraldo.es/noticias/salud/2026/12/29/consumo-vuelve-ampliar-alerta-semillas-toxicas-pimienta-rosa-mezcla-pimientas-con-17-productos-afectados-2080700.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: puntos de venta y usos",
+    "url": "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: ampliación de la retirada",
+    "url": "https://www.larazon.es/salud/consumo-vuelve-ampliar-alerta-semillas-toxicas-pimienta-rosa-mezcla-pimientas-17-productos-afectados_202612296b33c9b4a7447d0a78cdedca.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Pink peppercorns",
+  "aviso": "Los medios no coinciden en el número: 17 productos o 20 marcas. La lista válida es la que publica la AESAN."
+ },
+ "8ec221a4e2": {
+  "titular": "Mongolia entroniza a un niño de 11 años como líder budista, con el respaldo del Dalái Lama",
+  "entradilla": "El menor fue reconocido hace años como décima reencarnación de la tercera figura más importante del budismo tibetano. China sigue la ceremonia con recelo.",
+  "que_ha_pasado": [
+   "El Dalái Lama respalda la ceremonia. Pekín lo considera un separatista (El País).",
+   "El reconocimiento del niño se produjo hace años (El Mundo).",
+   "La Cancillería china pidió a Mongolia que tenga en cuenta «los intereses de China» y se oponga a la «injerencia de fuerzas externas» (Heraldo de Aragón)."
+  ],
+  "por_que_importa": "El nombramiento influye en la relación entre Mongolia y China y en la disputa por quién reconoce a los líderes del budismo tibetano.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "mongolia",
+   "china",
+   "dalái lama",
+   "budismo",
+   "tíbet"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a la comunidad budista y a la relación entre dos países, con poco efecto en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Las comunidades religiosas y los pueblos pequeños deben poder decidir sin presiones de una gran potencia. También importa proteger la infancia de un menor con un cargo así.",
+   "centro": "Mongolia ejerce su libertad religiosa y a la vez depende de una buena relación con China. Queda por ver si Pekín pasa de las palabras a las medidas.",
+   "derecha": "La libertad religiosa y la soberanía de Mongolia están por encima de los intereses de Pekín. China no debería decidir quién dirige una fe fuera de sus fronteras."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: ceremonia y postura de China",
+    "url": "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: reconocimiento del menor",
+    "url": "https://www.elmundo.es/internacional/2026/12/29/6b33d946e85ececb4b8b4573.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: declaración de la Cancillería china",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/29/mongolia-entroniza-un-nino-11-anos-como-lider-budista-entre-los-recelos-china-2080727.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Gandantegchinlen Monastery Ulaanbaatar",
+  "aviso": null
+ },
+ "e2d5bea4ac": {
+  "titular": "Musa explica que rechazó una oferta de cinco años del Real Madrid antes de irse a Dubái",
+  "entradilla": "El jugador bosnio del Dubai Basketball habló antes del partido de Euroliga contra el Real Madrid.",
+  "que_ha_pasado": [
+   "Dzanan Musa dijo que el Madrid le ofreció «seguir cinco años», pero que no estaban «en la misma página» (AS).",
+   "Juega su segunda temporada en el Dubai Basketball, tras una primera marcada por las lesiones (Mundo Deportivo).",
+   "Ganó la Euroliga de 2023 con el Real Madrid (Mundo Deportivo).",
+   "Agradeció el cariño de la afición madridista (AS)."
+  ],
+  "por_que_importa": "Aclara, según el jugador, por qué dejó el Real Madrid uno de los campeones de Europa de 2023.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "dzanan musa",
+   "real madrid",
+   "dubai basketball",
+   "euroliga",
+   "baloncesto"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Declaración deportiva sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: declaraciones del jugador",
+    "url": "https://as.com/baloncesto/euroliga/musa-el-madrid-me-ofrecio-seguir-cinco-anos-pero-no-estabamos-en-la-misma-pagina-f202612-n/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo: entrevista y trayectoria",
+    "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004267834/musa-madrid-me-ofrecio-seguir-cinco-anos-no-estabamos-pagina.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "EuroLeague basketball arena",
+  "aviso": "Es la versión del jugador. La información recibida no incluye la del club."
  }
 }
