@@ -1,825 +1,613 @@
 {
- "584fc6dd77": {
-  "titular": "Prisión provisional para el joven de 21 años detenido por el ciberataque a la DGT",
-  "entradilla": "Un juzgado de guardia de Barcelona ha ordenado prisión provisional, comunicada y sin fianza, para el detenido el martes como presunto autor del ataque informático a la Dirección General de Tráfico.",
+ "e09594ac6f": {
+  "titular": "El Supremo archiva la denuncia contra Sánchez por las revelaciones de Puigdemont sobre la amnistía",
+  "entradilla": "El Tribunal Supremo ha rechazado investigar al presidente del Gobierno en funciones. Considera que lo contado por Carles Puigdemont en la prensa no aporta indicios de delito.",
   "que_ha_pasado": [
-   "La Guardia Civil detuvo el martes 29 de diciembre en Barcelona a un joven de 21 años, en la operación «Gridlock».",
-   "En el registro de su domicilio se hallaron una herramienta de inteligencia artificial que habría usado en el ataque e información de las bases de datos de la DGT, según elDiario.es.",
-   "Se le investiga por acceso ilícito a sistemas informáticos y revelación de secretos.",
-   "La investigación la han llevado la Guardia Civil y el Centro Criptológico Nacional, con la Fiscalía de Madrid.",
-   "La Guardia Civil no descarta relacionarlo con otros ciberataques a la Administración y a grandes empresas."
+   "La denuncia la presentó Manos Limpias después de unas declaraciones de Puigdemont a la prensa sobre la amnistía (Heraldo de Aragón).",
+   "La Sala recuerda que «no basta con una sospecha subjetiva» para abrir una investigación (Heraldo de Aragón).",
+   "El tribunal ya había archivado antes una actuación por el mismo asunto, por falta de pruebas que demostraran una ilegalidad (Libertad Digital).",
+   "La resolución remite al terreno de la responsabilidad política, según Libertad Digital."
   ],
-  "por_que_importa": "El ataque dejó paralizados durante más de una semana trámites como la matriculación de vehículos en toda España. Falta por saber qué datos personales se llevaron.",
+  "por_que_importa": "Cierra esta vía penal contra el presidente en funciones por la amnistía. El debate sobre cómo se negoció la ley queda en el terreno político.",
   "categoria": "justicia",
   "etiquetas": [
-   "dgt",
-   "ciberataque",
-   "guardia civil",
-   "inteligencia artificial",
-   "prisión provisional",
-   "barcelona"
+   "tribunal supremo",
+   "pedro sánchez",
+   "carles puigdemont",
+   "amnistía",
+   "manos limpias"
   ],
-  "impacto": 7,
-  "impacto_motivo": "El ataque ha afectado a un servicio público que usan millones de conductores y a sus datos.",
+  "impacto": 6,
+  "impacto_motivo": "Afecta al presidente en funciones y a una ley de gran alcance, aunque no cambia la situación legal.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "La detención muestra que los cuerpos públicos de investigación funcionan, y el ataque prueba que hay que invertir más en la ciberseguridad de la Administración. También refuerza la necesidad de regular las herramientas de IA capaces de atacar sistemas.",
-   "centro": "La detención es un resultado policial relevante y rápido, pero el investigado conserva la presunción de inocencia. Queda por aclarar el alcance de la filtración y qué fallos de protección tenía la DGT.",
-   "derecha": "La actuación de la Guardia Civil merece reconocimiento y la prisión provisional es proporcionada al daño causado. Que una sola persona pudiera paralizar Tráfico obliga a pedir cuentas a los responsables de proteger esos sistemas."
+   "izquierda": "El archivo confirma que negociar una ley con otros partidos es política, no un delito. También muestra que las denuncias basadas en noticias de prensa no deben servir para mantener a un gobernante bajo sospecha.",
+   "centro": "El tribunal responde solo a si hay indicios de delito, y dice que no. Que no haya delito no resuelve si la negociación se explicó con transparencia a los ciudadanos, algo que corresponde valorar al Parlamento y a los votantes.",
+   "derecha": "Que no haya delito no significa que la conducta sea aceptable. Si la amnistía se pactó a cambio de votos, el Gobierno debe dar explicaciones y asumir una responsabilidad política, aunque los jueces no puedan actuar."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Respaldaría la actuación policial y judicial y pediría explicaciones sobre la protección de los sistemas de la DGT."
+    "postura": "con matices",
+    "argumento": "Probablemente respetará la decisión judicial y mantendrá que la amnistía fue un pago político por la investidura."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Destacaría la eficacia de la Guardia Civil y del Centro Criptológico Nacional en la identificación del sospechoso."
+    "argumento": "Previsiblemente verá en el archivo la prueba de que la ley se tramitó dentro de la legalidad."
    },
    {
     "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Apoyaría la prisión y pediría penas más duras, además de señalar al Gobierno por la vulnerabilidad del sistema."
+    "postura": "en contra",
+    "argumento": "Es probable que critique el archivo, porque siempre ha defendido que la amnistía debía tener consecuencias penales."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Apoyaría la investigación y pondría el acento en la inversión pública en ciberseguridad y la regulación de la IA."
+    "postura": "a favor",
+    "argumento": "Apoyó la amnistía y suele rechazar que se lleven a los tribunales decisiones políticas."
    },
    {
     "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Pediría aclarar qué datos se han filtrado y reforzar los sistemas públicos con medios propios."
+    "postura": "a favor",
+    "argumento": "Apoyó la amnistía y suele denunciar el uso de los tribunales contra rivales políticos."
    }
   ],
   "pruebas": [
    {
     "tipo": "judicial",
-    "descripcion": "Decisión de la plaza 3 del Tribunal de Instancia de Barcelona, en funciones de guardia, recogida por Europa Press.",
-    "url": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de El Mundo sobre los organismos que han participado en la investigación.",
-    "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Ciberataque a la DGT de diciembre de 2026",
-   "motivo": "Causa penal por un ataque que paralizó un servicio público en toda España; conviene seguir su resultado y el alcance de los datos filtrados."
-  },
-  "busqueda_imagen": "Guardia Civil Barcelona",
-  "aviso": "El detenido es un investigado: no hay condena y se presume su inocencia."
- },
- "01818b91d0": {
-  "titular": "La DGT vuelve a matricular vehículos tras el ciberataque y da prioridad a los expedientes completos",
-  "entradilla": "La Dirección General de Tráfico ha empezado este miércoles a recuperar las matriculaciones, interrumpidas por el ataque del 18 de diciembre. El resto de servicios volverá por fases.",
-  "que_ha_pasado": [
-   "La DGT tramita primero las matriculaciones que ya tienen toda la documentación y ampliará el servicio al resto «en los días sucesivos».",
-   "Hay unas 60.000 matriculaciones pendientes, según El Mundo.",
-   "Los servicios telemáticos se reabrirán en tres fases, cuando se garantice la seguridad de la plataforma.",
-   "Los exámenes se mantienen y los plazos de los trámites se han ampliado.",
-   "Tráfico explica que cortó los servicios como medida preventiva para contener el ataque y proteger los datos de los ciudadanos."
-  ],
-  "por_que_importa": "Afecta a quienes han comprado un coche y no pueden circular con él, a concesionarios y gestorías, y a cualquiera con un trámite pendiente en Tráfico.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "dgt",
-   "matriculaciones",
-   "ciberataque",
-   "trámites",
-   "automóvil"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "Decenas de miles de vehículos esperan matrícula y la DGT gestiona más de 5 millones de operaciones diarias.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Cortar los servicios protegió los datos de la ciudadanía, y la ampliación de plazos evita que nadie salga perjudicado. La lección es que los servicios públicos digitales necesitan más inversión y personal propio.",
-   "centro": "La recuperación por fases es prudente y ampliar plazos era necesario. Falta un calendario concreto, saber cuándo se absorberá el atasco y conocer el alcance de la filtración.",
-   "derecha": "Que las matriculaciones vuelvan es una buena noticia, pero más de una semana de parón ha tenido un coste para compradores y empresas. La Administración debe tener planes de contingencia y responder por los perjuicios."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Valoraría la reactivación y reclamaría explicaciones por el tiempo de parada y sus efectos en el sector."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Defendería que el corte fue preventivo y que la vuelta gradual protege los datos de los ciudadanos."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Vería positivo recuperar el servicio y criticaría la gestión del Gobierno en funciones."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Apoyaría la vuelta por fases y pediría más recursos públicos para la seguridad digital."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Apoyaría la reactivación y pediría transparencia sobre los datos expuestos."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Comunicado de la DGT sobre la recuperación de la matriculación, recogido por La Vanguardia.",
-    "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de El Mundo sobre las 60.000 matriculaciones pendientes.",
-    "url": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Dirección General de Tráfico",
-  "aviso": null
- },
- "9f535cc319": {
-  "titular": "Pedro Sánchez hace una ofrenda floral en la tumba de Manuel Azaña en Montauban, Francia",
-  "entradilla": "El presidente del Gobierno en funciones ha viajado este miércoles al sur de Francia con el ministro Ángel Víctor Torres para rendir homenaje al presidente de la Segunda República.",
-  "que_ha_pasado": [
-   "Sánchez ha acudido al cementerio de Montauban con el ministro de Política Territorial y Memoria Democrática en funciones.",
-   "Es la tercera vez que visita la tumba: ya lo hizo en 2019 y en 2021.",
-   "El viaje no se había anunciado. Lo adelantó el diario francés La Dépêche.",
-   "elDiario.es lo describe como una «visita privada» dentro de un acto organizado por el ministerio.",
-   "Será previsiblemente uno de sus últimos viajes como presidente: la investidura de Alberto Núñez Feijóo se debate el 12 y 13 de enero."
-  ],
-  "por_que_importa": "Es un acto simbólico sobre la memoria del exilio republicano, sin efectos prácticos, en el final del mandato de Sánchez.",
-  "categoria": "politica",
-  "etiquetas": [
-   "pedro sánchez",
-   "manuel azaña",
-   "memoria democrática",
-   "segunda república",
-   "francia"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Acto simbólico sin consecuencias directas para los ciudadanos.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Honrar al presidente de la República, que murió en el exilio, es un deber democrático y de reparación. Cerrar el mandato con este gesto es coherente con la política de memoria de estos años.",
-   "centro": "Rendir homenaje a un jefe del Estado enterrado en el exilio es legítimo y no es la primera vez que se hace. También es razonable pedir que los viajes de un presidente en funciones se anuncien con antelación.",
-   "derecha": "Azaña es una figura histórica respetable, pero el momento elegido puede leerse como un mensaje político tras la derrota electoral. Un viaje no anunciado y con medios oficiales debería explicarse con transparencia."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Respetaría la figura de Azaña y cuestionaría la falta de anuncio previo y la oportunidad del viaje."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Lo defendería como reconocimiento al exilio republicano y parte de su política de memoria."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Rechaza las políticas de memoria democrática y criticaría el uso de recursos públicos."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Apoya los actos de reconocimiento a las víctimas y al exilio republicano."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Reivindica la memoria republicana, aunque suele pedir medidas de más alcance que los gestos."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de La Vanguardia sobre el viaje y la ofrenda floral.",
-    "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de La Razón sobre las visitas anteriores de 2019 y 2021.",
-    "url": "https://www.larazon.es/espana/pedro-sanchez-cierra-ano-francia-homenaje-manuel-azana_202612306b34f3cde379b114e4e8bbeb.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Tumba Manuel Azaña Montauban",
-  "aviso": null
- },
- "7cfb3aca09": {
-  "titular": "Muere a los 46 años el actor Carlos Robles al caer de un tejado en un accidente laboral en Toledo",
-  "entradilla": "El intérprete y especialista de acción, conocido por series como «Águila Roja» o «El Internado», falleció el lunes 28 de diciembre mientras trabajaba en una nave industrial de Pepino.",
-  "que_ha_pasado": [
-   "Robles cayó desde unos 10 metros de altura al precipitarse desde el tejado de la nave.",
-   "Los servicios de emergencias solo pudieron confirmar su fallecimiento.",
-   "Trabajó en series como «Águila Roja», «El Internado», «Mar de plástico», «Entrevías» y «El Ministerio del Tiempo».",
-   "En cine participó en películas como «La infiltrada» y «Un funeral de locos»."
-  ],
-  "por_que_importa": "Su muerte recuerda el riesgo de las caídas en altura en el trabajo. Era también conocido por el público de varias series populares.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "carlos robles",
-   "obituario",
-   "accidente laboral",
-   "televisión",
-   "toledo"
-  ],
-  "impacto": 3,
-  "impacto_motivo": "Fallecimiento de una persona conocida en un accidente de trabajo.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de elDiario.es sobre el accidente laboral y la identidad del fallecido.",
-    "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/trabajador-murio-caer-tejado-nave-toledo-actor-carlos-robles_1_13766165.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Obituario de El Mundo con su trayectoria.",
-    "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Talavera de la Reina",
-  "aviso": null
- },
- "a103e2c68c": {
-  "titular": "España propone Móra la Nova, en Tarragona, como sede de una gigafactoría europea de IA",
-  "entradilla": "Un consorcio público-privado ha presentado la candidatura ante la Unión Europea. La posible ampliación a la Comunidad de Madrid queda en conversaciones.",
-  "que_ha_pasado": [
-   "La candidatura se ha registrado ante EuroHPC, el organismo europeo de supercomputación.",
-   "El consorcio lo lidera la SETT, la sociedad pública de inversión tecnológica, con empresas como ACS, Telefónica, Banco Santander y Multiverse Computing. Participa también la Generalitat.",
-   "La SETT aporta 719 millones de euros, según Diario de Sevilla.",
-   "El plan inicial contemplaba una sede compartida entre Cataluña y Madrid.",
-   "La UE quiere instalar hasta siete gigafactorías de IA en Europa."
-  ],
-  "por_que_importa": "Si sale elegida, España alojaría miles de procesadores para entrenar grandes modelos de IA. Supondría inversión y actividad en una comarca de Tarragona, y también un gran consumo de recursos.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "inteligencia artificial",
-   "gigafactoría",
-   "móra la nova",
-   "unión europea",
-   "sett",
-   "inversión"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Inversión tecnológica de cientos de millones con efectos en Cataluña y en la industria española, aún sin adjudicar.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "La inversión pública permite que Europa y España no dependan de las grandes tecnológicas de Estados Unidos. Llevarla a una comarca del interior ayuda al equilibrio territorial, siempre que se vigile el consumo de agua y energía.",
-   "centro": "Competir por esta infraestructura es una apuesta razonable y une a administraciones y empresas. Falta que la UE decida, conocer el coste total y aclarar qué pasa con la parte de Madrid.",
-   "derecha": "Atraer capacidad de computación y grandes empresas es bueno para la competitividad del país. Conviene exigir que el dinero público esté justificado y que la sede se elija por criterios técnicos, sin apartar a Madrid por motivos políticos."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Apoyaría atraer la inversión y pediría explicaciones por dejar en el aire la sede de Madrid."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "La presentaría como resultado de su apuesta por la soberanía tecnológica europea y la colaboración público-privada."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Podría ver positiva la inversión industrial y criticaría el reparto territorial y el papel de la UE."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Apoyaría la soberanía digital con control público y garantías ambientales y laborales."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Cuestionaría el peso de las grandes empresas en un proyecto con dinero público y su consumo de energía."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de La Vanguardia sobre la candidatura y los socios del consorcio.",
-    "url": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de Diario de Sevilla sobre el registro ante EuroHPC y la aportación de la SETT.",
-    "url": "https://www.diariodesevilla.es/tecnologia/mora-nova-aspira-convertirse-gran_0_2008845932.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "medida",
-   "titulo": "Gigafactoría europea de IA en Móra la Nova",
-   "motivo": "Compromete cientos de millones públicos y depende de una decisión de la UE; conviene seguir si se concede y se construye."
-  },
-  "busqueda_imagen": "Móra la Nova",
-  "aviso": null
- },
- "ed618dc18e": {
-  "titular": "El Gobierno en funciones acusa a PP y Vox de negociar sin transparencia la investidura de Feijóo",
-  "entradilla": "La portavoz, Elma Saiz, dice que las negociaciones son «clandestinas» y que las críticas del PP al traspaso de poderes buscan desviar la atención. Vox no ha decidido si entrará en el Gobierno.",
-  "que_ha_pasado": [
-   "Saiz afirma que el Gobierno no sabe «ni de qué están hablando» PP y Vox y que los derechos de los ciudadanos «están en peligro».",
-   "También niega que haya «quejas en privado» sobre el traspaso de poderes, que el PP ha criticado.",
-   "Feijóo da a Vox unos 15 días para decidir si entra en el Gobierno, según El Mundo, y defiende un Ejecutivo «estable».",
-   "Santiago Abascal ha confirmado al Rey su apoyo a la investidura, pero rebaja la expectativa de entrar en el Gobierno: pide «un cambio más profundo».",
-   "El debate de investidura es el 12 y 13 de enero."
-  ],
-  "por_que_importa": "De esta negociación dependen la composición del próximo Gobierno y su programa. El traspaso de poderes afecta a la continuidad de los servicios del Estado.",
-  "categoria": "politica",
-  "etiquetas": [
-   "investidura",
-   "elma saiz",
-   "alberto núñez feijóo",
-   "santiago abascal",
-   "traspaso de poderes"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "Está en juego la formación y el programa del próximo Gobierno de España.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Los ciudadanos tienen derecho a saber qué se pacta antes de la investidura, sobre todo si afecta a derechos. Negociar sin informar impide el control público de un acuerdo que marcará la legislatura.",
-   "centro": "Las negociaciones de investidura suelen ser discretas, con cualquier partido, y lo exigible es que el acuerdo final se publique completo antes de votar. Las quejas sobre el traspaso de poderes deberían concretarse por ambas partes.",
-   "derecha": "Negociar con discreción es normal y las urnas han dado una mayoría que PP y Vox deben gestionar. Un Gobierno en funciones debería centrarse en facilitar un relevo ordenado."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Defendería que negocia con normalidad y que el Gobierno en funciones debe facilitar el traspaso."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Es la posición que expresa la portavoz del Gobierno: reclama transparencia sobre los acuerdos con Vox."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Rechazaría la acusación y diría que negocia para que se aplique su programa electoral de mínimos."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Compartiría la crítica a la falta de información y el temor a recortes de derechos."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Compartiría la crítica al acuerdo entre PP y Vox, aunque también reprocharía al PSOE su gestión."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Declaraciones de Elma Saiz recogidas por Europa Press.",
-    "url": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de El Mundo sobre el plazo de Feijóo a Vox.",
-    "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Declaraciones de Santiago Abascal recogidas por Libertad Digital.",
-    "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/abascal-rebaja-la-expectativa-de-que-vox-entre-en-el-gobierno-por-las-dudas-sobre-el-alcance-del-cambio-con-feijoo-7510792/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Palacio de la Moncloa",
-  "aviso": null
- },
- "e76f3b0587": {
-  "titular": "Air Europa amplía hasta el 4 de enero la cancelación de sus vuelos entre Madrid y La Habana",
-  "entradilla": "La aerolínea, la única española que vuela a Cuba, mantiene la suspensión iniciada el lunes tras el ataque de Estados Unidos. Los afectados pueden cambiar el billete o pedir la devolución.",
-  "que_ha_pasado": [
-   "Air Europa ya había anulado los vuelos desde el lunes 28 de diciembre.",
-   "La compañía sigue la recomendación de la agencia europea de seguridad aérea de evitar el espacio aéreo de la isla.",
-   "Los pasajeros pueden cambiar la fecha gratis hasta el 28 de febrero.",
-   "También se ofrecen bonos o la devolución del importe."
-  ],
-  "por_que_importa": "Afecta a los viajeros con billete en plenas fiestas y a las familias con lazos entre España y Cuba.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "air europa",
-   "cuba",
-   "la habana",
-   "vuelos",
-   "estados unidos"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a los pasajeros de una ruta concreta durante una semana, dentro de una crisis internacional mayor.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de El Confidencial sobre las alternativas a los pasajeros y la recomendación europea.",
-    "url": "https://www.elconfidencial.com/espana/2026-12-30/air-europa-cancela-vuelos-cuba-1tps_4496331/"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de elDiario.es sobre la cancelación y los cambios de billete.",
-    "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Air Europa Boeing 787",
-  "aviso": null
- },
- "996318d8bb": {
-  "titular": "El jefe de IA de Meta se disculpa por insultar a los humanos en una charla privada grabada",
-  "entradilla": "Alexandr Wang dijo ante un grupo de fundadores de empresas que los humanos son «estúpidos» y que la inteligencia artificial será mejor creando negocios. La grabación la ha publicado The New York Times.",
-  "que_ha_pasado": [
-   "Wang, de 29 años, dirige la inteligencia artificial de Meta, la empresa de Facebook, Instagram y WhatsApp.",
-   "La charla fue el pasado verano, ante fundadores de empresas emergentes, según Xataka.",
-   "Afirmó que la IA será «sin duda, mejor que los humanos» a la hora de crear negocios.",
-   "También previó que la IA dejará sin empleo a millones de personas y que los gigantes tecnológicos dominarán la economía, según elDiario.es.",
-   "Wang ha pedido disculpas por sus palabras."
-  ],
-  "por_que_importa": "Muestra cómo ve en privado el futuro del empleo uno de los directivos con más peso en el desarrollo de la IA.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "meta",
-   "alexandr wang",
-   "inteligencia artificial",
-   "empleo",
-   "silicon valley"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Son declaraciones sin efecto directo, pero de un directivo influyente sobre un asunto que afecta al empleo.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Las palabras muestran el riesgo de dejar una tecnología que afecta a millones de empleos en manos de unas pocas empresas. Refuerzan la necesidad de regular la IA y repartir sus beneficios.",
-   "centro": "Los insultos son desafortunados y Wang se ha disculpado. Lo relevante es su previsión sobre el empleo, que es una opinión y no un hecho probado, y que merece un debate con datos.",
-   "derecha": "Es una charla privada y no debería servir para frenar la innovación. La IA puede crear empresas y riqueza, aunque quienes la dirigen deben ser responsables y respetar a las personas."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de Xataka que recoge lo publicado por The New York Times.",
-    "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de elDiario.es sobre la grabación y las disculpas.",
-    "url": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Meta headquarters Menlo Park",
-  "aviso": "Los medios españoles traducen de forma distinta los insultos del original en inglés."
- },
- "b12dd8feef": {
-  "titular": "Lara Álvarez y Francisco Cacho ponen fin a su relación, según su entorno",
-  "entradilla": "La presentadora y el meteorólogo de laSexta habrían roto unas tres semanas después de que se conociera su relación.",
-  "que_ha_pasado": [
-   "La revista ¡Hola! publicó la relación el 9 de diciembre, con fotografías de ambos.",
-   "La ruptura la adelantó Javi Hoyos, presentador de «D Corazón», que cita al entorno de la pareja.",
-   "Los artículos recibidos no recogen declaraciones de ninguno de los dos."
-  ],
-  "por_que_importa": "Es una noticia de crónica social, sin efectos fuera de la vida privada de los protagonistas.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "lara álvarez",
-   "francisco cacho",
-   "lasexta",
-   "televisión"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Curiosidad sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de 20minutos que cita al presentador Javi Hoyos.",
-    "url": "https://www.20minutos.es/gente/lara-alvarez-francisco-cacho-presentador-lasexta-rompen-por-sorpresa-tras-hacerse-publica-su-relacion-no-han-terminado-bien_7078955_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Atresmedia San Sebastián de los Reyes",
-  "aviso": "La información procede del entorno de la pareja; no consta confirmación de los protagonistas."
- },
- "d68366bbb9": {
-  "titular": "La inflación baja al 3,5 % en diciembre, cinco décimas menos, por los carburantes",
-  "entradilla": "El dato adelantado por el INE es el más bajo en seis meses. La inflación subyacente se mantiene en el 2,6 %.",
-  "que_ha_pasado": [
-   "El IPC interanual cierra el año en el 3,5 %, según el avance publicado este miércoles por el Instituto Nacional de Estadística.",
-   "La bajada se debe sobre todo al precio de los carburantes.",
-   "La inflación subyacente se queda en el 2,6 %.",
-   "La inflación seguirá siendo elevada durante buena parte de 2027, según El País."
-  ],
-  "por_que_importa": "Los precios siguen subiendo, pero más despacio. Afecta al poder de compra de todos los hogares y sirve de referencia para revisar salarios y contratos.",
-  "categoria": "economia",
-  "etiquetas": [
-   "inflación",
-   "ipc",
-   "ine",
-   "carburantes",
-   "precios"
-  ],
-  "impacto": 8,
-  "impacto_motivo": "La evolución de los precios afecta a todos los hogares.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "La moderación es una buena noticia, pero un 3,5 % sigue castigando a las rentas bajas. Conviene mantener la protección social y subir los salarios para que no se pierda poder de compra.",
-   "centro": "El dato mejora y la subyacente está contenida, lo que apunta a que la presión viene de la energía. Aun así, la inflación sigue alta y depende de unos carburantes que pueden volver a subir.",
-   "derecha": "La bajada alivia a familias y empresas, pero se debe a los carburantes y no a reformas. Con los precios aún subiendo un 3,5 %, bajar impuestos ayudaría a recuperar poder adquisitivo."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Reconocería la moderación y defendería bajar el IVA de alimentos básicos mientras dure la inflación."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Destacaría la mejora del dato y la contención de la inflación subyacente."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Señalaría que los precios siguen altos y pediría rebajas de impuestos y de costes energéticos."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Valoraría la bajada y pediría subidas salariales y control de los márgenes empresariales."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Pediría intervenir precios básicos, porque la bajada no compensa lo acumulado."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "datos",
-    "descripcion": "Avance del IPC de diciembre de 2026 del Instituto Nacional de Estadística (INE), consultable en su web.",
+    "descripcion": "Resolución de la Sala de lo Penal del Tribunal Supremo que inadmite la denuncia. No hemos tenido acceso al texto; se conoce por la prensa.",
     "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "Información de Heraldo de Aragón sobre el dato avanzado por el INE.",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/30/datos-ipc-diciembre-carburantes-gasolina-ine-2026-2080846.html"
+    "descripcion": "Heraldo de Aragón, 30-12-2026: archivo de la denuncia y cita de la resolución.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/tribunal-supremo-no-ve-delito-pedro-sanchez-las-revelaciones-carles-puigedmont-sobre-amnistia-2080950.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Información de La Razón sobre la inflación subyacente.",
-    "url": "https://www.larazon.es/economia/la-subida-de-los-precios-se-modera-gracias-a-la-bajada-de-los-carburantes-en-el-cierre-del-ano_202612306b34b950e379b114e4e87b37.html"
+    "descripcion": "Libertad Digital, 30-12-2026: archivo anterior y referencia a la responsabilidad política.",
+    "url": "https://www.libertaddigital.com/espana/2026-12-30/el-supremo-descarta-imputar-a-sanchez-por-la-amnistia-a-pesar-de-puigdemont-pero-apela-a-la-responsabilidad-politica-7511340/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    }
   ],
-  "registro": [],
+  "registro": [
+   {
+    "id": "medida-ley-amnistia",
+    "actualizacion": "El Supremo archiva la denuncia de Manos Limpias contra Pedro Sánchez por las revelaciones de Puigdemont sobre la negociación de la ley."
+   }
+  ],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Instituto Nacional de Estadística Madrid",
-  "aviso": "Es un dato adelantado: el INE publica después el definitivo."
+  "busqueda_imagen": "Tribunal Supremo Madrid",
+  "aviso": null
  },
- "e4e3843a09": {
-  "titular": "Instituciones Penitenciarias traslada a Sito Miñanco de la cárcel de A Lama a la de Córdoba",
-  "entradilla": "José Ramón Prado Bugallo, en prisión provisional por la operación Nemiña contra el tráfico de cocaína, deja la prisión de Pontevedra y se aleja de Galicia.",
+ "ce84991b94": {
+  "titular": "La Comunidad de Madrid recurre ante el Constitucional el decreto estatal de vivienda",
+  "entradilla": "El Gobierno de Isabel Díaz Ayuso presentó este miércoles el recurso. Sostiene que el decreto invade competencias autonómicas y obliga a la región a asumir gastos sin su consentimiento.",
   "que_ha_pasado": [
-   "Fue detenido el 6 de diciembre en la primera parte de la operación Nemiña.",
-   "La operación investiga a un grupo dedicado presuntamente a introducir y distribuir cocaína desde Galicia.",
-   "La Razón vincula el caso con la incautación de 5,5 toneladas de cocaína en el Miño.",
-   "Está clasificado como interno de «especial seguimiento».",
-   "En Córdoba ingresará en el módulo 15, el de los primeros grados, según La Vanguardia."
+   "El recurso de inconstitucionalidad se dirige contra el decreto ley de vivienda, conocido como «decreto Maricarmen» (elDiario.es, El Español).",
+   "Madrid cuestiona las medidas para inquilinos vulnerables, la suspensión de desahucios y las nuevas obligaciones de pago para las autonomías (El Español).",
+   "También alega que se vulneran la seguridad jurídica, la autonomía financiera y la igualdad (La Razón).",
+   "La Diputación Permanente del Congreso aprobó el texto en noviembre, según elDiario.es."
   ],
-  "por_que_importa": "El traslado lo aleja de su entorno mientras avanza la investigación por narcotráfico en Galicia.",
-  "categoria": "justicia",
+  "por_que_importa": "Del fallo dependen la protección de inquilinos vulnerables, los desahucios suspendidos y quién paga esas medidas.",
+  "categoria": "politica",
   "etiquetas": [
-   "sito miñanco",
-   "narcotráfico",
-   "prisiones",
-   "galicia",
-   "córdoba",
-   "operación nemiña"
+   "vivienda",
+   "comunidad de madrid",
+   "isabel díaz ayuso",
+   "tribunal constitucional",
+   "desahucios"
   ],
-  "impacto": 4,
-  "impacto_motivo": "Medida penitenciaria individual dentro de una causa relevante contra el narcotráfico.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de El País sobre el traslado y la clasificación del interno.",
-    "url": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de El Confidencial sobre la operación Nemiña.",
-    "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Centro penitenciario A Lama",
-  "aviso": "Está en prisión provisional por esta causa: no hay condena y se presume su inocencia en estos hechos."
- },
- "dc020a95f5": {
-  "titular": "La Fiscalía pide cuatro años de cárcel para José Elías por construir su casa en suelo protegido",
-  "entradilla": "La Fiscalía de Barcelona acusa de un delito urbanístico al presidente de Audax Renovables y dueño de La Sirena por su vivienda de Tiana. Pide también derribarla.",
-  "que_ha_pasado": [
-   "La vivienda tiene 2.782 metros cuadrados y se construyó sin licencia municipal, según la acusación.",
-   "El terreno está en un espacio natural protegido.",
-   "La fiscal de Medio Ambiente de Barcelona, Laura Ricart, pide demoler la casa y las construcciones auxiliares y restituir los terrenos si hay condena.",
-   "La petición la adelantó El Periódico."
-  ],
-  "por_que_importa": "El caso pone a prueba si las normas urbanísticas y ambientales se aplican igual a todos. La decisión corresponde ahora a los tribunales.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "josé elías",
-   "fiscalía",
-   "delito urbanístico",
-   "tiana",
-   "audax renovables",
-   "medio ambiente"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a una persona y a un espacio protegido concreto, con valor de ejemplo sobre la disciplina urbanística.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "La ley ambiental debe aplicarse igual a quien tiene más dinero. Pedir la demolición es lo que evita que construir en suelo protegido salga rentable.",
-   "centro": "La Fiscalía cumple su función al acusar y la defensa podrá responder en el juicio. Conviene esperar a la sentencia y saber también cómo actuó el ayuntamiento durante la obra.",
-   "derecha": "La propiedad privada exige también cumplir las normas, y serán los jueces quienes digan si hubo delito. Cabe debatir si cuatro años de cárcel y el derribo son proporcionados frente a una sanción administrativa."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "sin posición clara",
-    "argumento": "Es un caso individual en manos de los tribunales; respetaría la decisión judicial."
-   },
-   {
-    "partido": "psoe",
-    "postura": "sin posición clara",
-    "argumento": "Es un caso individual en manos de los tribunales; defendería que se cumpla la norma urbanística."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "No consta una posición sobre este caso."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Defendería aplicar la ley ambiental y restaurar el espacio protegido."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Defendería la acusación como muestra de que la ley debe alcanzar también a las grandes fortunas."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Escrito de acusación de la Fiscalía de Barcelona, citado por ABC.",
-    "url": "https://www.abc.es/espana/cataluna/fiscalia-pide-cuatro-anos-carcel-empresario-jose-20261230120255-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Información de elDiario.es sobre la petición fiscal.",
-    "url": "https://www.eldiario.es/catalunya/fiscalia-pide-cuatro-anos-prision-empresario-jose-elias-construir-casa-espacio-protegido_1_13766004.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Tiana Barcelona",
-  "aviso": "Es una petición de la Fiscalía: no hay sentencia y se presume la inocencia del acusado."
- },
- "f34617a002": {
-  "titular": "El Supremo archiva la querella contra los jueces que rechazaron imputar a Mazón por la dana",
-  "entradilla": "El Tribunal Supremo no admite la querella por prevaricación contra los magistrados del Tribunal Superior de Justicia valenciano. Dice que su resolución estaba «fundada con arreglo a derecho».",
-  "que_ha_pasado": [
-   "La querella la presentó la Asociación Preeminencia del Derecho contra los magistrados y el fiscal.",
-   "Los magistrados habían decidido no investigar al expresidente de la Generalitat Valenciana, Carlos Mazón, por la gestión de la dana.",
-   "La Sala de lo Penal avala también la actuación del fiscal.",
-   "El auto señala que no hay «indicio alguno de responsabilidad penal», según El Español y La Razón."
-  ],
-  "por_que_importa": "Cierra la vía penal contra los jueces que tomaron la decisión sobre Mazón. La dana causó una de las mayores tragedias recientes en la Comunitat Valenciana y sus víctimas siguen pendientes de las responsabilidades.",
-  "categoria": "justicia",
-  "etiquetas": [
-   "tribunal supremo",
-   "carlos mazón",
-   "dana",
-   "tsj valenciano",
-   "prevaricación"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta al proceso de responsabilidades por la dana, de gran relevancia en la Comunitat Valenciana.",
+  "impacto": 7,
+  "impacto_motivo": "La norma recurrida se aplica en toda España y afecta a inquilinos, propietarios y autonomías.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Que los jueces no cometieran un delito no significa que la gestión de la dana fuera correcta. Las víctimas tienen derecho a que se aclaren todas las responsabilidades, también las políticas.",
-   "centro": "El Supremo resuelve si los jueces prevaricaron, y concluye que no. Es una pregunta distinta de cómo se gestionó la emergencia, que tiene dimensión política además de penal.",
-   "derecha": "El Supremo respalda que la decisión sobre Mazón se tomó conforme a derecho. Las responsabilidades penales deben basarse en indicios, y no en la presión pública ni en querellas contra jueces."
+   "izquierda": "El decreto protege a familias que pueden perder su casa y desarrolla un derecho recogido en la Constitución. Recurrirlo pone en riesgo esa protección cuando el precio de la vivienda ahoga a muchos hogares.",
+   "centro": "Proteger a los inquilinos vulnerables y respetar el reparto de competencias son dos exigencias compatibles. El Constitucional deberá aclarar si el Estado podía imponer estos gastos, y falta conocer cuánto costarían a cada comunidad.",
+   "derecha": "La vivienda es competencia autonómica y el Estado no puede aprobar medidas y pasar la factura a otros. Suspender desahucios por decreto resta seguridad a los propietarios y puede reducir la oferta de alquiler."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "a favor",
-    "argumento": "Lo presentaría como un respaldo a la decisión de no imputar a Mazón."
+    "argumento": "Gobierna en Madrid y defiende las competencias autonómicas y la seguridad jurídica de los propietarios."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Acataría la resolución e insistiría en la responsabilidad política por la gestión de la dana."
+    "postura": "en contra",
+    "argumento": "Impulsó el decreto desde el Gobierno y lo presenta como un escudo para los inquilinos vulnerables."
    },
    {
     "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Respetaría el archivo y repartiría la responsabilidad de la dana entre las distintas administraciones."
+    "postura": "a favor",
+    "argumento": "Rechaza limitar los desahucios, aunque su motivo es la defensa de la propiedad y no la del modelo autonómico."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Acataría la decisión y reclamaría que se siga investigando la gestión de la emergencia."
+    "postura": "en contra",
+    "argumento": "Defiende la suspensión de desahucios y una mayor intervención pública en la vivienda."
    },
    {
     "partido": "podemos",
     "postura": "en contra",
-    "argumento": "Criticaría que no se investigue al expresidente y pediría justicia para las víctimas."
+    "argumento": "Pide prohibir los desahucios sin alternativa y suele considerar insuficientes las medidas aprobadas."
    }
   ],
   "pruebas": [
    {
     "tipo": "judicial",
-    "descripcion": "Auto de la Sala de lo Penal del Tribunal Supremo que archiva la querella, citado por elDiario.es.",
-    "url": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html"
+    "descripcion": "Recurso de inconstitucionalidad de la Comunidad de Madrid ante el Tribunal Constitucional. No hemos tenido acceso al texto.",
+    "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "Información de La Razón sobre la inadmisión de la querella por prevaricación.",
-    "url": "https://www.larazon.es/espana/supremo-avala-que-impute-mazon-dana-hay-indicios-responsabilidad-penal_202612306b34fa4aca3ee244ee101f4e.html"
+    "descripcion": "elDiario.es, 30-12-2026: presentación del recurso y tramitación del decreto.",
+    "url": "https://www.eldiario.es/madrid/gobierno-ayuso-recurre-constitucional-decreto-vivienda-gobierno-invasion-competencias_1_13766773.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español, 30-12-2026: medidas que cuestiona la Comunidad.",
+    "url": "https://www.elespanol.com/madrid/comunidad/20261230/ayuso-lleva-decreto-maricarmen-constitucional-invasion-competencias-comprometer-cuentas/1003744511657_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón, 30-12-2026: argumentos jurídicos del recurso.",
+    "url": "https://www.larazon.es/madrid/madrid-recurre-constitucional-decreto-estatal-vivienda-invadir-competencias_202612306b34f999a7447d0a78cec8ab.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": {
    "tipo": "juicio",
-   "titulo": "Responsabilidades judiciales por la dana de Valencia",
-   "motivo": "Es un proceso de gran impacto social cuya evolución conviene seguir durante años."
+   "titulo": "Recurso de Madrid ante el Constitucional contra el decreto estatal de vivienda",
+   "motivo": "El fallo decidirá si siguen en vigor la suspensión de desahucios y las obligaciones de pago de las autonomías."
   },
-  "busqueda_imagen": "Tribunal Supremo Madrid",
-  "aviso": "Algunos medios titulan que el Supremo avala no imputar a Mazón. Lo que resuelve es una querella contra los jueces y el fiscal, no una causa contra él."
+  "busqueda_imagen": "Tribunal Constitucional Madrid",
+  "aviso": null
  },
- "133d8f1281": {
-  "titular": "Sergio Lapuente queda eliminado de «Pasapalabra» después de 20 programas",
-  "entradilla": "El concursante perdió en «La Silla Azul» del programa de Antena 3. Su rival, David Trigo, se emocionó al despedirlo.",
+ "fb5f384397": {
+  "titular": "Armengol pide a la militancia del PSOE que defienda el legado de Sánchez y se movilice para mayo",
+  "entradilla": "La presidenta de la gestora socialista ha enviado una carta a los militantes. Les pide empezar a trabajar ya para ganar las elecciones de mayo.",
   "que_ha_pasado": [
-   "Lapuente falló con la palabra «delfín» en la prueba de «La Silla Azul».",
-   "Había participado en 20 entregas del concurso.",
-   "David Trigo dijo que su compañero «ha dejado un vacío muy grande»."
+   "Armengol llama a defender «con la cabeza alta» las políticas del Gobierno de Sánchez (El País, La Vanguardia).",
+   "Describe la nueva etapa como «incierta y compleja» y habla de un «reto mayúsculo» (El País).",
+   "Afirma que el PSOE debe responder a la «embestida reaccionaria» del previsible Gobierno de PP y Vox (Europa Press).",
+   "Sostiene que el partido es «más imprescindible que nunca» para «conservar derechos y libertades» (La Razón)."
   ],
-  "por_que_importa": "Es una noticia de entretenimiento para los seguidores de uno de los concursos conocidos de la televisión.",
+  "por_que_importa": "Marca la línea del PSOE como probable oposición y su mensaje para las elecciones de mayo.",
+  "categoria": "politica",
+  "etiquetas": [
+   "psoe",
+   "francina armengol",
+   "pedro sánchez",
+   "elecciones de mayo",
+   "oposición"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Es un mensaje interno de partido, sin efectos directos, aunque orienta a una de las principales fuerzas del país.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Es lógico reivindicar los derechos y las políticas sociales aprobados en los últimos años cuando pueden revertirse. Una militancia activa ayuda a que haya una oposición fuerte y alternativas en mayo.",
+   "centro": "Todo partido que deja el poder defiende su gestión y prepara las siguientes elecciones. Queda por saber qué autocrítica hará el PSOE y qué propuestas nuevas llevará a las urnas.",
+   "derecha": "El PSOE llama legado a una etapa que muchos votantes han querido cerrar en las urnas. Calificar de reaccionario a un Gobierno que aún no se ha formado evita la autocrítica y cuestiona una mayoría legítima."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Previsiblemente responderá que los ciudadanos ya juzgaron ese legado en las elecciones del 29 de noviembre."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Es la posición de la dirección provisional del partido."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechaza el balance de los gobiernos de Sánchez y pide revertir buena parte de sus leyes."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Comparte la defensa de las medidas que aprobó en coalición, pero compite por parte del mismo electorado."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Coincide en oponerse a PP y Vox, pero suele criticar que el PSOE se quedara corto en vivienda y políticas sociales."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press, 30-12-2026: contenido de la carta de Armengol a la militancia.",
+    "url": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 30-12-2026: citas de la carta.",
+    "url": "https://elpais.com/espana/2026-12-30/armengol-reivindica-el-legado-marcadamente-socialdemocrata-de-sanchez-en-una-carta-a-la-militancia-del-psoe.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón, 30-12-2026: citas de la carta.",
+    "url": "https://www.larazon.es/espana/armengol-pide-militantes-psoe-que-defiendan-legado-sanchez-cabeza-alta-empiecen-movilizarse_202612306b350537ca3ee244ee102e59.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Francina Armengol",
+  "aviso": null
+ },
+ "de63db40b7": {
+  "titular": "Consumo añade sazonadores de The Safron Company y Salsafran a la alerta por semillas tóxicas",
+  "entradilla": "La agencia de seguridad alimentaria, AESAN, amplió este miércoles el aviso a más productos con pimienta rosa. Sanidad recomienda no consumirlos.",
+  "que_ha_pasado": [
+   "La nueva alerta afecta a molinillos y bolsas de sazonadores de The Safron Company JJ y Salsafran (Libertad Digital).",
+   "The Safron Company JJ es una empresa alicantina y la pimienta rosa procedía de Brasil (El Mundo).",
+   "El aviso se suma a los del martes, que afectaban a 20 etiquetas por la posible presencia de semillas de «Abrus precatorius» (La Vanguardia).",
+   "Los productos afectados se están retirando del mercado (20minutos)."
+  ],
+  "por_que_importa": "Quien tenga en casa pimienta rosa o mezclas de pimientas debe comprobar la marca y el lote en los avisos de la AESAN y no consumir los productos afectados.",
+  "categoria": "salud",
+  "etiquetas": [
+   "alerta alimentaria",
+   "aesan",
+   "pimienta rosa",
+   "semillas tóxicas",
+   "consumo"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta a productos de uso común en los hogares y a un riesgo para la salud.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La alerta muestra el valor de unos controles públicos con medios suficientes. Conviene reforzar la inspección de las materias primas importadas y exigir responsabilidades a lo largo de la cadena.",
+   "centro": "Avisar y retirar los productos con rapidez es lo correcto. Falta explicar cómo llegó la semilla a tantos productos y por qué la lista se ha ampliado por partes.",
+   "derecha": "La prioridad es informar con claridad y exigir a lo importado los mismos controles que a lo producido aquí. Las empresas que retiran los lotes y colaboran no deberían cargar con una sospecha general."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "oficial",
+    "descripcion": "Alertas de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN), con marcas y lotes, en su web oficial.",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo, 30-12-2026: empresa y origen del producto.",
+    "url": "https://www.elmundo.es/salud/2026/12/30/6b352857e4d4d813128b4588.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital, 30-12-2026: marcas y formatos afectados.",
+    "url": "https://www.libertaddigital.com/sociedad/2026-12-30/siguen-apareciendo-productos-con-semillas-altamente-toxicas-consumo-alerta-de-otra-marca-de-pimientas-7511327/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Correo, 30-12-2026: respuestas de Sanidad a las dudas sobre la alerta.",
+    "url": "https://www.elcorreo.com/sociedad/salud/sanidad-aclara-dudas-sobre-alerta-alimentaria-semillas-20261230182347-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "pink peppercorns",
+  "aviso": "La lista de productos se ha ampliado varias veces esta semana. Consulte la web de la AESAN para ver las marcas y los lotes actualizados."
+ },
+ "4ffd9b832d": {
+  "titular": "El Papa acepta la renuncia del arzobispo de Rabat, el español Cristóbal López, investigado por abusos",
+  "entradilla": "León XIV ha aceptado este miércoles la renuncia del cardenal, acusado por al menos cinco mujeres. Él niega las acusaciones.",
+  "que_ha_pasado": [
+   "Al menos cinco mujeres adultas le acusan de comportamientos inapropiados y agresiones sexuales (La Vanguardia, La Razón).",
+   "López Romero se apartó en julio de sus funciones públicas y pastorales para «no entorpecer» la investigación del Vaticano (El Español).",
+   "Deja el cargo cinco meses antes de cumplir 75 años (The Objective).",
+   "No se ha informado de en qué punto está la investigación (El País)."
+  ],
+  "por_que_importa": "Afecta a las mujeres que lo acusan y a la confianza en cómo investiga la Iglesia a sus altos cargos.",
+  "categoria": "sociedad",
+  "etiquetas": [
+   "iglesia católica",
+   "león xiv",
+   "cristóbal lópez romero",
+   "abusos sexuales",
+   "rabat"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a un cardenal español y a la respuesta de la Iglesia ante los abusos.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "La renuncia no puede cerrar el caso. Las mujeres que han hablado merecen conocer el resultado de la investigación, y la Iglesia debe colaborar con la justicia civil y dar cuentas en público.",
+   "centro": "Apartarse mientras se investiga protege a las dos partes, y aceptar la renuncia no equivale a declararlo culpable. Falta que el Vaticano explique en qué fase está el proceso y qué ha concluido.",
+   "derecha": "La Iglesia ha actuado: abrió una investigación y el cardenal dejó sus funciones. Debe respetarse la presunción de inocencia, porque él niega los hechos y no consta ninguna condena."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 30-12-2026: aceptación de la renuncia y situación de la investigación.",
+    "url": "https://elpais.com/sociedad/2026-12-30/el-papa-acepta-la-renuncia-del-arzobispo-de-rabat-investigado-por-abusos-sexuales.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 30-12-2026: acusaciones contra el cardenal.",
+    "url": "https://www.lavanguardia.com/vida/20261230/11719593/papa-acepta-dimision-arzobispo-espanol-rabat-investigado-abusos-sexuales.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español, 30-12-2026: retirada voluntaria en julio.",
+    "url": "https://www.elespanol.com/mundo/europa/20261230/papa-leon-xiv-acepta-renuncia-arzobispo-espanol-rabat-investigado-abusos-sexuales-feligresas/1003744512033_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Rabat Cathedral",
+  "aviso": "El cardenal niega las acusaciones y no consta ninguna condena. La aceptación de la renuncia no implica culpabilidad."
+ },
+ "474f93187c": {
+  "titular": "Trump y Putin hablan por teléfono tras un canje de 700 prisioneros entre Rusia y Ucrania",
+  "entradilla": "Los presidentes de Estados Unidos y Rusia conversaron este miércoles sobre Ucrania y Cuba. Trump dice que tiene la impresión de que a Putin «le gustaría poner fin a la guerra».",
+  "que_ha_pasado": [
+   "Rusia y Ucrania canjearon 700 prisioneros, 350 por cada bando, en la frontera entre Ucrania y Bielorrusia (Heraldo de Aragón).",
+   "Es la primera fase de un acuerdo facilitado por Estados Unidos (El Español).",
+   "La llamada se hizo por iniciativa del Kremlin, y los dos líderes también se felicitaron las fiestas (La Razón).",
+   "En enero está prevista en Abu Dabi una nueva ronda de conversaciones a tres bandas para poner fin a la guerra (Libertad Digital)."
+  ],
+  "por_que_importa": "El canje devuelve a casa a cientos de soldados. El avance de la negociación afecta a la seguridad y la economía de toda Europa.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "donald trump",
+   "vladímir putin",
+   "guerra de ucrania",
+   "canje de prisioneros",
+   "cuba"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "La guerra condiciona la seguridad europea, aunque la llamada no ha traído un acuerdo de paz.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Cada prisionero liberado es una buena noticia y la vía diplomática debe seguir. Pero la paz no puede decidirse entre Washington y Moscú sin Ucrania ni Europa, y menos tras el ataque de Estados Unidos a Cuba.",
+   "centro": "El canje es un resultado concreto; la voluntad de paz de Putin es, por ahora, una impresión de Trump. La ronda de Abu Dabi permitirá ver si hay avances reales.",
+   "derecha": "Hablar con Moscú desde una posición de fuerza ha dado un resultado tangible con el canje. Conviene seguir por ese camino, sin fiarse de las palabras de Putin y sin premiar la invasión."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón, 30-12-2026: cifras del canje y contenido de la llamada.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/trump-habla-putin-primera-fase-canje-prisioneros-rusia-ucrania-2080952.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón, 30-12-2026: la llamada partió del Kremlin.",
+    "url": "https://www.larazon.es/internacional/putin-trump-hablan-telefono-ucrania-cuba-felicitan-fiestas_202612306b353db3187d0d4959c47c56.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital, 30-12-2026: declaraciones de Trump y próxima ronda en Abu Dabi.",
+    "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-30/trump-tras-hablar-con-putin-tengo-la-impresion-de-que-le-gustaria-poner-fin-a-la-guerra-de-ucrania-7511343/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Kremlin Moscow",
+  "aviso": "La disposición de Putin a terminar la guerra es una apreciación de Trump, no un compromiso anunciado por Rusia."
+ },
+ "887f712c18": {
+  "titular": "Un ataque ucraniano causa al menos 15 muertos y 40 heridos en la región rusa de Kursk",
+  "entradilla": "El ataque alcanzó este miércoles la ciudad de Lgov, cerca de la frontera, según el gobernador ruso de la región.",
+  "que_ha_pasado": [
+   "El gobernador, Alexandr Jinshtéin, elevó la cifra a 15 muertos en redes sociales (elDiario.es).",
+   "Las autoridades cuentan unas 40 personas heridas (elDiario.es, Heraldo de Aragón).",
+   "La explosión afectó también a una comisaría y mató a varios policías (Heraldo de Aragón).",
+   "En Ucrania, un corte de luz tras un ataque ruso dejó atrapados a 223 mineros, que fueron evacuados (La Vanguardia)."
+  ],
+  "por_que_importa": "La guerra sigue causando muertes a ambos lados de la frontera el mismo día en que Rusia y Ucrania canjeaban prisioneros.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "guerra de ucrania",
+   "rusia",
+   "kursk",
+   "ucrania"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Es un ataque con muchas víctimas en una guerra que condiciona la seguridad europea.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Las víctimas de los dos lados muestran la urgencia de un alto el fuego. Hay que aclarar cuál era el objetivo y exigir a todas las partes que respeten el derecho internacional humanitario.",
+   "centro": "Ucrania tiene derecho a defenderse de la invasión, y ese derecho tiene límites cuando hay civiles en riesgo. Sin una comprobación independiente no se puede saber cuál era el objetivo ni cuántas víctimas eran civiles.",
+   "derecha": "Rusia inició la guerra y Ucrania tiene derecho a responder también en territorio ruso. Las cifras vienen de una autoridad rusa y deben tomarse con cautela hasta que se confirmen."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es, 30-12-2026: balance del gobernador de Kursk.",
+    "url": "https://www.eldiario.es/internacional/15-muertos-ataque-ucraniano-region-rusa-kursk_1_13767341.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón, 30-12-2026: daños en una comisaría.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/mueren-15-personas-unas-40-resultan-heridas-ataque-ucrania-contra-region-rusa-kursk-2080992.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 30-12-2026: aumento de víctimas y mineros evacuados en Ucrania.",
+    "url": "https://www.lavanguardia.com/internacional/20261230/11719460/al-menos-10-muertos-en-la-region-rusa-de-kursk-tras-un-ataque-ucraniano.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Lgov Kursk Oblast",
+  "aviso": "El balance de víctimas procede de las autoridades rusas y no consta una verificación independiente."
+ },
+ "b1b08de993": {
+  "titular": "Los verificadores desmienten vídeos falsos sobre el ataque de Estados Unidos a Cuba",
+  "entradilla": "Maldita.es y Newtral han comprobado que varias imágenes difundidas en redes como reacciones al ataque del 28 de diciembre son anteriores o de otro país.",
+  "que_ha_pasado": [
+   "Un vídeo presentado como una marcha en La Habana contra el ataque es de la Marcha de las Antorchas del 27 de enero de 2026 (Maldita.es).",
+   "Otras imágenes de supuestos cubanos que celebran el ataque son de Venezuela, tras el regreso de María Corina Machado en octubre de 2026 (Newtral).",
+   "También circulan falsos comunicados oficiales (20minutos, que cita a Maldita.es).",
+   "Hay contenidos falsos tanto de protesta como de celebración."
+  ],
+  "por_que_importa": "Ayuda a no compartir imágenes engañosas sobre un conflicto en curso, sea cual sea la opinión de cada uno.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "cuba",
+   "estados unidos",
+   "desinformación",
+   "verificación",
+   "redes sociales"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "La desinformación influye en cómo se percibe un conflicto internacional con mucho seguimiento en España.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Los bulos sirven para justificar una acción militar que varios gobiernos consideran contraria al derecho internacional. Las plataformas deben actuar antes contra los contenidos falsos.",
+   "centro": "Los desmentidos afectan a mensajes a favor y en contra del ataque. Comprobar la fecha y el lugar de un vídeo antes de compartirlo es la mejor defensa.",
+   "derecha": "La falta de prensa libre en Cuba facilita los rumores y la propaganda. La respuesta debe ser más información y más verificación, sin dar a los gobiernos poder para decidir qué se puede publicar."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "experto",
+    "descripcion": "Maldita.es, 30-12-2026: recopilación de bulos sobre el ataque, con el origen de las imágenes.",
+    "url": "https://maldita.es/desinfo/20261230/bulos-desinformaciones-ataque-eeuu-cuba-2026/"
+   },
+   {
+    "tipo": "experto",
+    "descripcion": "Newtral, 30-12-2026: origen venezolano de las imágenes de celebración.",
+    "url": "https://www.newtral.es/cubanos-celebrando/20261230/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos, 30-12-2026: resumen de los desmentidos.",
+    "url": "https://www.20minutos.es/internacional/los-bulos-que-se-han-difundido-sobre-ataque-estados-unidos-cuba-diciembre-2026_7079264_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Havana Malecon",
+  "aviso": null
+ },
+ "db4c87c09e": {
+  "titular": "El consejero delegado de Kering se disculpa por comparar a sus mejores clientes con vacas",
+  "entradilla": "Luca de Meo, al frente del grupo dueño de Gucci, pidió perdón este miércoles tras filtrarse una grabación interna. Las acciones cayeron alrededor de un 4 %.",
+  "que_ha_pasado": [
+   "En la grabación, De Meo compara a los clientes que más gastan con «vacas a las que ordeñar» (ABC).",
+   "También dijo que los compradores estaban «enfermos» (El Mundo).",
+   "El Financial Times publicó las palabras citando a empleados presentes, algunos de los cuales las grabaron (ABC).",
+   "La acción bajó a niveles de 2016 (elDiario.es, El Mundo).",
+   "Los títulos de Kering han perdido un 50 % de su valor en 2026 (El Español)."
+  ],
+  "por_que_importa": "Afecta a los accionistas y a la imagen de un grupo que también posee Yves Saint Laurent y Balenciaga.",
+  "categoria": "economia",
+  "etiquetas": [
+   "kering",
+   "gucci",
+   "luca de meo",
+   "bolsa",
+   "lujo"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Afecta sobre todo a la empresa, a sus accionistas y a sus clientes.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Las palabras muestran una forma de hacer negocio que ve a las personas solo como fuente de ingresos. También enseñan el valor de los empleados que dan a conocer lo que se dice en privado.",
+   "centro": "La disculpa era necesaria, y la caída de un día se suma a un año ya muy malo para la acción. Falta saber si el episodio tendrá efecto en las ventas o en la dirección.",
+   "derecha": "El mercado ha reaccionado en horas, sin necesidad de que intervenga nadie. Los clientes y los accionistas pueden juzgar al directivo, aunque difundir grabaciones internas también daña la confianza en la empresa."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC, 30-12-2026: disculpa y origen de la información en el Financial Times.",
+    "url": "https://www.abc.es/economia/ceo-kering-gucci-disculpa-tras-comparar-clientes-20261230172158-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo, 30-12-2026: contenido del audio.",
+    "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b351c2ce9cf4ab5578b4582.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español, 30-12-2026: evolución de la acción en 2026.",
+    "url": "https://www.elespanol.com/invertia/empresas/20261230/kering-gucci-hunde-bolsa-descalificaciones-ceo-mejores-clientes/1003744511746_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Gucci store",
+  "aviso": "Los medios dan cifras algo distintas de la caída en bolsa: desde casi un 4 % hasta más de un 4 % en el peor momento del día."
+ },
+ "f06cd8ebcc": {
+  "titular": "«La bola negra» supera a «Lo imposible» y es la segunda película española más taquillera",
+  "entradilla": "La cinta de Javier Calvo y Javier Ambrossi, Los Javis, acumula 42,4 millones de euros. Solo tiene por delante a «Ocho apellidos vascos».",
+  "que_ha_pasado": [
+   "La recaudación alcanza los 42.445.000 euros (El País).",
+   "«Ocho apellidos vascos» llegó a los 56 millones (El País).",
+   "La película es un drama basado en el universo de Federico García Lorca (El País).",
+   "Supera a «Lo imposible», dirigida por Juan Antonio Bayona (The Objective)."
+  ],
+  "por_que_importa": "Es un buen dato para el cine español y para las salas, con un drama en un puesto alto de la lista histórica.",
   "categoria": "cultura",
   "etiquetas": [
-   "pasapalabra",
-   "antena 3",
-   "televisión",
-   "concursos"
+   "cine español",
+   "la bola negra",
+   "los javis",
+   "taquilla",
+   "federico garcía lorca"
   ],
-  "impacto": 1,
-  "impacto_motivo": "Curiosidad sin efectos prácticos.",
+  "impacto": 3,
+  "impacto_motivo": "Es un hito para la industria del cine, sin efectos directos en la mayoría de ciudadanos.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Información de 20minutos sobre la eliminación.",
-    "url": "https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html"
+    "descripcion": "El País, 30-12-2026: recaudación acumulada y comparación histórica.",
+    "url": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos, 30-12-2026: puesto en la lista de películas más taquilleras.",
+    "url": "https://www.20minutos.es/cinemania/noticias/bola-negra-supera-imposible-ya-es-segunda-pelicula-espanola-mas-taquillera-historia_7079274_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "plató de televisión",
+  "busqueda_imagen": "Javier Calvo Javier Ambrossi",
   "aviso": null
+ },
+ "5bb65b8c67": {
+  "titular": "El Barcelona de baloncesto pierde 101-75 ante el Efes y su entrenador queda cuestionado",
+  "entradilla": "El equipo azulgrana cerró el año con una derrota en Estambul en la Euroliga. AS sitúa al técnico, Sekulic, al borde de la destitución.",
+  "que_ha_pasado": [
+   "El Efes, que dirige Laso, ganó por 26 puntos (AS).",
+   "Fue el último partido del año para el Barcelona (AS).",
+   "AS señala que podría haber decisiones en la sección en las próximas horas."
+  ],
+  "por_que_importa": "Interesa a los aficionados del Barcelona y a los seguidores de la Euroliga.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "baloncesto",
+   "euroliga",
+   "fc barcelona",
+   "anadolu efes"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Es un resultado deportivo sin efectos fuera de la competición.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS, 30-12-2026: crónica del partido.",
+    "url": "https://as.com/baloncesto/euroliga/sekulic-se-quema-en-el-bosforo-f202612-n/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "EuroLeague basketball",
+  "aviso": "La posible destitución del entrenador procede de un solo medio, AS, y no hay confirmación del club."
  }
 }
