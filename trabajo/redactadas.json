@@ -1,636 +1,825 @@
 {
- "7bbcfd3c6a": {
-  "titular": "Trump reúne a gobiernos latinoamericanos afines un día después del ataque a Cuba y dice que seguirá",
-  "entradilla": "El presidente de Estados Unidos defendió el bombardeo de La Habana ante una quincena de gobiernos aliados. En la ONU, socios de la OTAN se sumaron a las críticas.",
+ "584fc6dd77": {
+  "titular": "Prisión provisional para el joven de 21 años detenido por el ciberataque a la DGT",
+  "entradilla": "Un juzgado de guardia de Barcelona ha ordenado prisión provisional, comunicada y sin fianza, para el detenido el martes como presunto autor del ataque informático a la Dirección General de Tráfico.",
   "que_ha_pasado": [
-   "La reunión fue la del Escudo de las Américas, con una quincena de gobiernos afines (elDiario.es).",
-   "Trump afirmó: «Nunca pediremos permiso por defendernos» y «Vamos a seguir» (elDiario.es).",
-   "La ONU, Reino Unido y Francia cuestionan la legalidad de los bombardeos y advierten del riesgo de una escalada (La Razón).",
-   "La Casa Blanca alega una amenaza militar de La Habana, pero no ha aportado pruebas (La Razón y elDiario.es).",
-   "Putin llamó al presidente cubano, Miguel Díaz-Canel, para condenar el ataque (El Español)."
+   "La Guardia Civil detuvo el martes 29 de diciembre en Barcelona a un joven de 21 años, en la operación «Gridlock».",
+   "En el registro de su domicilio se hallaron una herramienta de inteligencia artificial que habría usado en el ataque e información de las bases de datos de la DGT, según elDiario.es.",
+   "Se le investiga por acceso ilícito a sistemas informáticos y revelación de secretos.",
+   "La investigación la han llevado la Guardia Civil y el Centro Criptológico Nacional, con la Fiscalía de Madrid.",
+   "La Guardia Civil no descarta relacionarlo con otros ciberataques a la Administración y a grandes empresas."
   ],
-  "por_que_importa": "Estados Unidos no descarta más acciones y sus aliados europeos discrepan de la base legal del ataque. En España, el asunto también separa a PNV y PSE-EE, según El Correo.",
-  "categoria": "internacional",
+  "por_que_importa": "El ataque dejó paralizados durante más de una semana trámites como la matriculación de vehículos en toda España. Falta por saber qué datos personales se llevaron.",
+  "categoria": "justicia",
   "etiquetas": [
-   "donald trump",
-   "cuba",
-   "estados unidos",
-   "onu",
-   "otan",
-   "escudo de las américas"
+   "dgt",
+   "ciberataque",
+   "guardia civil",
+   "inteligencia artificial",
+   "prisión provisional",
+   "barcelona"
   ],
   "impacto": 7,
-  "impacto_motivo": "Un ataque militar entre Estados con riesgo de escalada y división entre aliados de la OTAN.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Atacar otro país sin pruebas públicas de una amenaza ni aval de la ONU vulnera el derecho internacional. Si se acepta, cualquier potencia puede invocar el mismo argumento.",
-   "centro": "Un Estado puede defenderse de una amenaza real, pero debe acreditarla. Falta que Washington enseñe sus pruebas y que se aclare qué busca con la operación.",
-   "derecha": "El régimen cubano es una dictadura aliada de rivales de Occidente y Estados Unidos tiene derecho a proteger su seguridad. El respaldo de varios gobiernos de la región muestra que no actúa sin apoyos."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Feijóo ha pedido a Trump contención y respeto al derecho internacional."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Estimación: rechazaría una acción militar sin aval de la ONU. España firmó el comunicado europeo que pide evitar nuevas acciones."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Abascal ha apoyado las acciones que limiten la capacidad ofensiva del régimen cubano."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: condenaría el ataque como una violación del derecho internacional."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: lo consideraría una agresión y pediría una respuesta más dura de España y la UE."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: reunión del Escudo de las Américas y declaraciones de Trump",
-    "url": "https://www.eldiario.es/internacional/trump-exhibe-desafiante-aliados-latinoamericanos-ataque-ilegal-cuba-pediremos-permiso-defendernos_1_13765509.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: dudas de la ONU, Reino Unido y Francia",
-    "url": "https://www.larazon.es/internacional/trump-acorralado-dudas-ataque-cuba_202612296b34230da7447d0a78ce3501.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español: debate en la ONU y llamada de Putin",
-    "url": "https://www.elespanol.com/mundo/20261229/trump-queda-solo-onu-socios-otan-suman-criticas-rusia-china-iran-ataque-cuba/1003744510827_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: declaraciones de Trump ante sus aliados",
-    "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Correo: diferencias entre PNV y PSE-EE",
-    "url": "https://www.elcorreo.com/politica/ataque-trump-cuba-abre-nueva-brecha-pnv-20261229000634-nt.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "United Nations Security Council chamber",
-  "aviso": null
- },
- "7a3f74c811": {
-  "titular": "El gasto en pensiones contributivas marca un récord y supera los 200.000 millones de euros al año",
-  "entradilla": "La Seguridad Social destinó en diciembre 14.610 millones de euros a estas pensiones, un 6,2 % más que un año antes.",
-  "que_ha_pasado": [
-   "La nómina de diciembre fue de 14.610 millones de euros, un máximo (El País y La Vanguardia).",
-   "El aumento interanual fue del 6,26 % (La Vanguardia).",
-   "El gasto del año rebasa los 200.000 millones de euros (El País).",
-   "Las jubilaciones demoradas son ya el 11,3 % de las nuevas altas (La Vanguardia)."
-  ],
-  "por_que_importa": "Afecta a los pensionistas, que cobran esas prestaciones, y a los trabajadores y contribuyentes que las financian.",
-  "categoria": "economia",
-  "etiquetas": [
-   "pensiones",
-   "seguridad social",
-   "gasto público",
-   "jubilación"
-  ],
-  "impacto": 8,
-  "impacto_motivo": "Las pensiones llegan a millones de hogares y son una de las mayores partidas del gasto público.",
+  "impacto_motivo": "El ataque ha afectado a un servicio público que usan millones de conductores y a sus datos.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "El aumento refleja que las pensiones protegen a los mayores frente a la pérdida de poder adquisitivo. La solución es reforzar los ingresos con empleo y cotizaciones, no recortar prestaciones.",
-   "centro": "Hay más gasto y también más gente que retrasa su jubilación, lo que alivia el sistema. Para juzgar su sostenibilidad hay que comparar el gasto con los ingresos por cotizaciones, un dato que estas informaciones no detallan.",
-   "derecha": "Un gasto que crece más de un 6 % al año presiona las cuentas públicas y carga a los trabajadores jóvenes. Hacen falta reformas que garanticen las pensiones futuras sin subir más las cotizaciones."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Estimación: defendería mantener el poder adquisitivo de las pensiones y pediría revisar la sostenibilidad del sistema."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Estimación: presentaría el dato como resultado de la revalorización de las pensiones y destacaría las jubilaciones demoradas."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Estimación: apoyaría proteger las pensiones, pero pediría recortar otras partidas de gasto."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Estimación: defendería el gasto en pensiones y pediría más ingresos de las rentas altas."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Estimación: reclamaría subir más las pensiones mínimas."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "datos",
-    "descripcion": "Nómina de pensiones contributivas de diciembre de 2026, publicada por la Seguridad Social",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: gasto anual y nómina de diciembre",
-    "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: aumento interanual y jubilaciones demoradas",
-    "url": "https://www.lavanguardia.com/economia/20261229/11718686/cuanto-jubilado-medio-cobra-espana.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Seguridad Social edificio España",
-  "aviso": null
- },
- "eda7eb12f5": {
-  "titular": "Se cumplen 25 años del fin del servicio militar obligatorio en España",
-  "entradilla": "El Gobierno anunció en marzo de 2001 el final de la mili. El entonces ministro de Defensa, Federico Trillo, recuerda que quedó suspendida, no abolida.",
-  "que_ha_pasado": [
-   "Trillo anticipó el final el 9 de marzo de 2001 con la frase «Señoras y señores, se acaba la mili» (Europa Press).",
-   "Fue el fin de más de dos siglos de reclutamiento obligatorio (Europa Press).",
-   "En el último sorteo entraron con destino 90.625 jóvenes (Europa Press).",
-   "Trillo recuerda que el servicio quedó «suspendido» y no abolido (Heraldo de Aragón).",
-   "Un teniente general consultado ve «impensable» recuperarlo. Un comandante cree que podría beneficiar más a la sociedad que a las Fuerzas Armadas (La Razón)."
-  ],
-  "por_que_importa": "La mili marcó a generaciones de jóvenes. Que esté suspendida y no abolida influye en cómo podría plantearse su regreso.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "servicio militar",
-   "defensa",
-   "fuerzas armadas",
-   "federico trillo",
-   "insumisión"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Es un aniversario sin efectos inmediatos, aunque toca un debate que afecta a los jóvenes.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "El fin de la mili fue también un logro de los insumisos y objetores que se negaron a hacerla. Recuperarla quitaría libertad a los jóvenes; la defensa debe ser profesional y voluntaria.",
-   "centro": "El modelo profesional sustituyó a uno muy contestado. Si se reabre el debate, conviene separar dos cosas: qué necesitan las Fuerzas Armadas y qué se busca para la sociedad.",
-   "derecha": "Un Gobierno del PP cerró la mili y dio paso a un ejército profesional. Algunos creen que un servicio a la nación reforzaría la disciplina y el compromiso; otros prefieren invertir en profesionales."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: historia del fin de la mili y último sorteo",
-    "url": "https://www.europapress.es/nacional/noticia-25-anos-servicio-militar-obligatorio-insumision-calles-acaba-mili-trillo-20261229092048.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: recuerdos de Federico Trillo",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/25-anos-sin-servicio-militar-obligatorio-insumision-calles-acaba-mili-trillo-2080732.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: opinión de dos militares sobre su regreso",
-    "url": "https://www.larazon.es/espana/defensa/25-anos-mili-espana-que-opinan-militares-recuperarla_202612296b33a610a7447d0a78cdc657.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "soldados Ejército de Tierra España",
-  "aviso": null
- },
- "9c3d4c3a08": {
-  "titular": "La Asamblea de Murcia aprueba, con los votos de PP y Vox, rebajar las multas por contaminar el Mar Menor",
-  "entradilla": "La reforma de la Ley del Mar Menor salió adelante este martes. El PSOE anuncia que la llevará a los tribunales.",
-  "que_ha_pasado": [
-   "Las sanciones bajan entre un 40 % y un 80 %, según El País. El Español habla de hasta 4.000 euros de reducción y de una adaptación a la norma estatal.",
-   "Vox exigía el cambio para apoyar los presupuestos regionales (El País).",
-   "El 29 de diciembre se declaró día hábil en la Asamblea para aprobarla antes de fin de año (elDiario.es).",
-   "El PSOE recurrirá la reforma ante los tribunales (El Español).",
-   "Podemos critica que se elimina el castigo que afectaba al acceso a subvenciones de la agroindustria que contamina (El Español)."
-  ],
-  "por_que_importa": "Cambia lo que pagan quienes contaminan la laguna y afecta a agricultores, vecinos y a la protección de este espacio.",
-  "categoria": "medioambiente",
-  "etiquetas": [
-   "mar menor",
-   "murcia",
-   "pp",
-   "vox",
-   "sanciones",
-   "agricultura"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Modifica la protección de un espacio natural clave para la Región de Murcia.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Bajar las multas abarata contaminar una laguna muy dañada. Hacerlo a cambio de unos presupuestos y en plenas fiestas pone la negociación política por delante del medio ambiente.",
-   "centro": "Ajustar las multas a la norma estatal puede ser razonable si siguen disuadiendo. La clave será medir los vertidos y las sanciones cobradas antes y después del cambio.",
-   "derecha": "Igualar las multas a la norma estatal evita castigar más a los agricultores murcianos que a otros. Se puede proteger la laguna con sanciones proporcionadas y sin ahogar al campo."
+   "izquierda": "La detención muestra que los cuerpos públicos de investigación funcionan, y el ataque prueba que hay que invertir más en la ciberseguridad de la Administración. También refuerza la necesidad de regular las herramientas de IA capaces de atacar sistemas.",
+   "centro": "La detención es un resultado policial relevante y rápido, pero el investigado conserva la presunción de inocencia. Queda por aclarar el alcance de la filtración y qué fallos de protección tenía la DGT.",
+   "derecha": "La actuación de la Guardia Civil merece reconocimiento y la prisión provisional es proporcionada al daño causado. Que una sola persona pudiera paralizar Tráfico obliga a pedir cuentas a los responsables de proteger esos sistemas."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "a favor",
-    "argumento": "Ha votado la reforma, que adapta las multas a la norma estatal."
+    "argumento": "Respaldaría la actuación policial y judicial y pediría explicaciones sobre la protección de los sistemas de la DGT."
    },
    {
     "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Llevará la reforma a los tribunales."
+    "postura": "a favor",
+    "argumento": "Destacaría la eficacia de la Guardia Civil y del Centro Criptológico Nacional en la identificación del sospechoso."
    },
    {
     "partido": "vox",
     "postura": "a favor",
-    "argumento": "Exigió el cambio para apoyar los presupuestos regionales."
+    "argumento": "Apoyaría la prisión y pediría penas más duras, además de señalar al Gobierno por la vulnerabilidad del sistema."
    },
    {
     "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: la vería como un retroceso en la protección de la laguna."
+    "postura": "con matices",
+    "argumento": "Apoyaría la investigación y pondría el acento en la inversión pública en ciberseguridad y la regulación de la IA."
    },
    {
     "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Critica que se elimine el castigo ligado al acceso a subvenciones de la agroindustria que contamina."
+    "postura": "con matices",
+    "argumento": "Pediría aclarar qué datos se han filtrado y reforzar los sistemas públicos con medios propios."
    }
   ],
   "pruebas": [
    {
-    "tipo": "prensa",
-    "descripcion": "El País: porcentajes de rebaja y acuerdo presupuestario",
-    "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-29/pp-y-vox-rebajan-las-sanciones-por-contaminar-el-mar-menor-entre-un-40-y-un-80.html"
+    "tipo": "judicial",
+    "descripcion": "Decisión de la plaza 3 del Tribunal de Instancia de Barcelona, en funciones de guardia, recogida por Europa Press.",
+    "url": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: votación y calendario de la Asamblea",
-    "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español: adaptación a la norma estatal y reacciones",
-    "url": "https://www.elespanol.com/espana/20261229/pp-vox-modifican-ley-mar-menor-adaptar-multas-norma-estatal-reduccion/1003744510615_0.html"
+    "descripcion": "Información de El Mundo sobre los organismos que han participado en la investigación.",
+    "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": {
-   "tipo": "medida",
-   "titulo": "Reforma de las sanciones de la Ley del Mar Menor (Región de Murcia)",
-   "motivo": "Cambia las multas por contaminar y el PSOE anuncia un recurso judicial; conviene seguir sus efectos y el pleito."
+   "tipo": "juicio",
+   "titulo": "Ciberataque a la DGT de diciembre de 2026",
+   "motivo": "Causa penal por un ataque que paralizó un servicio público en toda España; conviene seguir su resultado y el alcance de los datos filtrados."
   },
-  "busqueda_imagen": "Mar Menor laguna Murcia",
-  "aviso": "Los medios describen la rebaja de forma distinta: unos dan porcentajes y otros un importe máximo."
+  "busqueda_imagen": "Guardia Civil Barcelona",
+  "aviso": "El detenido es un investigado: no hay condena y se presume su inocencia."
  },
- "e8baa5314e": {
-  "titular": "Los cargos de la luz bajarán un 5,6 % y los peajes un 4,2 % en 2027",
-  "entradilla": "El BOE ha publicado los costes regulados definitivos de la electricidad. El efecto en el recibo será limitado.",
+ "01818b91d0": {
+  "titular": "La DGT vuelve a matricular vehículos tras el ciberataque y da prioridad a los expedientes completos",
+  "entradilla": "La Dirección General de Tráfico ha empezado este miércoles a recuperar las matriculaciones, interrumpidas por el ataque del 18 de diciembre. El resto de servicios volverá por fases.",
   "que_ha_pasado": [
-   "Los cargos eléctricos se reducen un 5,6 % y los peajes un 4,2 % (Cinco Días).",
-   "La rebaja se explica por una menor deuda pendiente del sistema y por la previsión de recaudar más (Cinco Días).",
-   "Baja con ello la parte fija de la factura (Heraldo de Aragón).",
-   "Estos costes suponen entre el 10 % y el 15 % del recibo (Heraldo de Aragón)."
+   "La DGT tramita primero las matriculaciones que ya tienen toda la documentación y ampliará el servicio al resto «en los días sucesivos».",
+   "Hay unas 60.000 matriculaciones pendientes, según El Mundo.",
+   "Los servicios telemáticos se reabrirán en tres fases, cuando se garantice la seguridad de la plataforma.",
+   "Los exámenes se mantienen y los plazos de los trámites se han ampliado.",
+   "Tráfico explica que cortó los servicios como medida preventiva para contener el ataque y proteger los datos de los ciudadanos."
   ],
-  "por_que_importa": "Hogares y empresas pagarán algo menos por la parte regulada. El total seguirá dependiendo sobre todo del precio de la energía.",
-  "categoria": "economia",
+  "por_que_importa": "Afecta a quienes han comprado un coche y no pueden circular con él, a concesionarios y gestorías, y a cualquiera con un trámite pendiente en Tráfico.",
+  "categoria": "sociedad",
   "etiquetas": [
-   "electricidad",
-   "factura de la luz",
-   "peajes",
-   "cargos",
-   "boe"
+   "dgt",
+   "matriculaciones",
+   "ciberataque",
+   "trámites",
+   "automóvil"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Llega a casi todos los hogares, pero con un efecto pequeño en el recibo.",
+  "impacto": 7,
+  "impacto_motivo": "Decenas de miles de vehículos esperan matrícula y la DGT gestiona más de 5 millones de operaciones diarias.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "Es un alivio para los hogares y muestra que reducir la deuda eléctrica acaba bajando el recibo. Falta que la bajada llegue más a las familias vulnerables.",
-   "centro": "La rebaja es real, pero pequeña en el total de la factura. Conviene comprobar en unos meses si la recaudación prevista se cumple y no reaparece un déficit.",
-   "derecha": "Bajar costes regulados va en la buena dirección para familias e industria. Para notar un alivio mayor habría que reducir también los impuestos y garantizar una energía barata y estable."
+   "izquierda": "Cortar los servicios protegió los datos de la ciudadanía, y la ampliación de plazos evita que nadie salga perjudicado. La lección es que los servicios públicos digitales necesitan más inversión y personal propio.",
+   "centro": "La recuperación por fases es prudente y ampliar plazos era necesario. Falta un calendario concreto, saber cuándo se absorberá el atasco y conocer el alcance de la filtración.",
+   "derecha": "Que las matriculaciones vuelvan es una buena noticia, pero más de una semana de parón ha tenido un coste para compradores y empresas. La Administración debe tener planes de contingencia y responder por los perjuicios."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Estimación: valoraría la bajada, pero la vería insuficiente y pediría menos impuestos en la factura."
+    "argumento": "Valoraría la reactivación y reclamaría explicaciones por el tiempo de parada y sus efectos en el sector."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Estimación: la presentaría como fruto de la reducción de la deuda del sistema."
+    "argumento": "Defendería que el corte fue preventivo y que la vuelta gradual protege los datos de los ciudadanos."
    },
    {
     "partido": "vox",
     "postura": "con matices",
-    "argumento": "Estimación: pediría rebajas mayores y criticaría los costes de la política energética."
+    "argumento": "Vería positivo recuperar el servicio y criticaría la gestión del Gobierno en funciones."
    },
    {
     "partido": "sumar",
     "postura": "a favor",
-    "argumento": "Estimación: la apoyaría y pediría más protección para los hogares vulnerables."
+    "argumento": "Apoyaría la vuelta por fases y pediría más recursos públicos para la seguridad digital."
    },
    {
     "partido": "podemos",
     "postura": "con matices",
-    "argumento": "Estimación: la vería corta y reclamaría más control público sobre las eléctricas."
+    "argumento": "Apoyaría la reactivación y pediría transparencia sobre los datos expuestos."
    }
   ],
   "pruebas": [
    {
     "tipo": "oficial",
-    "descripcion": "Costes regulados de la electricidad para 2027, publicados en el BOE según Cinco Días y Heraldo de Aragón",
-    "url": null
+    "descripcion": "Comunicado de la DGT sobre la recuperación de la matriculación, recogido por La Vanguardia.",
+    "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Cinco Días: porcentajes y motivos de la rebaja",
-    "url": "https://cincodias.elpais.com/companias/2026-12-29/los-cargos-electricos-bajaran-un-56-en-2027-y-los-peajes-se-reduciran-un-42.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: peso de estos costes en el recibo",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/30/parte-fija-factura-luz-bajara-2027-recorte-cargos-peajes-2080762.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: cambios en la factura desde enero",
-    "url": "https://www.larazon.es/tecnologia-consumo/factura-luz-cambia-enero-baja-peajes-cargos-como-calcularlo_202612306b3401bd187d0d4959c387c4.html"
+    "descripcion": "Información de El Mundo sobre las 60.000 matriculaciones pendientes.",
+    "url": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "torre eléctrica alta tensión España",
+  "busqueda_imagen": "Dirección General de Tráfico",
   "aviso": null
  },
- "766d13d92e": {
-  "titular": "El presidente de Ceuta eleva a 150.000 las personas que entraron de forma irregular en julio",
-  "entradilla": "Juan Vivas dio la cifra este martes, referida al 30 y el 31 de julio. Pide al futuro Gobierno que agilice los expedientes de los menores.",
+ "9f535cc319": {
+  "titular": "Pedro Sánchez hace una ofrenda floral en la tumba de Manuel Azaña en Montauban, Francia",
+  "entradilla": "El presidente del Gobierno en funciones ha viajado este miércoles al sur de Francia con el ministro Ángel Víctor Torres para rendir homenaje al presidente de la Segunda República.",
   "que_ha_pasado": [
-   "Vivas calcula unas 150.000 entradas irregulares en dos días (Europa Press).",
-   "De unos 4.000 menores, solo se han tramitado unos 200 expedientes, según el presidente ceutí (La Razón).",
-   "Reclama cambiar la ley para repatriar a menores marroquíes y blindar la frontera (Diario de Sevilla).",
-   "También exige a Marruecos respeto a la soberanía (Diario de Sevilla).",
-   "El Gobierno mantendrá los campamentos de migrantes en Ceuta hasta marzo (Diario de Sevilla)."
+   "Sánchez ha acudido al cementerio de Montauban con el ministro de Política Territorial y Memoria Democrática en funciones.",
+   "Es la tercera vez que visita la tumba: ya lo hizo en 2019 y en 2021.",
+   "El viaje no se había anunciado. Lo adelantó el diario francés La Dépêche.",
+   "elDiario.es lo describe como una «visita privada» dentro de un acto organizado por el ministerio.",
+   "Será previsiblemente uno de sus últimos viajes como presidente: la investidura de Alberto Núñez Feijóo se debate el 12 y 13 de enero."
   ],
-  "por_que_importa": "La gestión de los menores y de la frontera afecta a los migrantes, a los vecinos de Ceuta y a la relación con Marruecos.",
+  "por_que_importa": "Es un acto simbólico sobre la memoria del exilio republicano, sin efectos prácticos, en el final del mandato de Sánchez.",
   "categoria": "politica",
   "etiquetas": [
-   "ceuta",
-   "juan vivas",
-   "inmigración",
-   "menores migrantes",
-   "marruecos",
-   "frontera"
+   "pedro sánchez",
+   "manuel azaña",
+   "memoria democrática",
+   "segunda república",
+   "francia"
   ],
-  "impacto": 7,
-  "impacto_motivo": "Afecta a una ciudad autónoma entera y a la política migratoria y exterior del Estado.",
-  "ambito": "autonomico",
+  "impacto": 3,
+  "impacto_motivo": "Acto simbólico sin consecuencias directas para los ciudadanos.",
+  "ambito": "nacional",
   "visiones": {
-   "izquierda": "Miles de menores siguen esperando una respuesta y su protección es una obligación legal. La salida es dotar de medios a la acogida y repartirla, no facilitar devoluciones sin garantías.",
-   "centro": "Con unos 200 expedientes tramitados de 4.000, el retraso es evidente. Hace falta más personal, un reparto de la acogida y saber cómo se ha calculado la nueva cifra de entradas.",
-   "derecha": "Una entrada de esa magnitud supera a cualquier ciudad y exige una frontera segura. Los menores deberían volver con sus familias cuando sea posible, y Marruecos debe cumplir su parte."
+   "izquierda": "Honrar al presidente de la República, que murió en el exilio, es un deber democrático y de reparación. Cerrar el mandato con este gesto es coherente con la política de memoria de estos años.",
+   "centro": "Rendir homenaje a un jefe del Estado enterrado en el exilio es legítimo y no es la primera vez que se hace. También es razonable pedir que los viajes de un presidente en funciones se anuncien con antelación.",
+   "derecha": "Azaña es una figura histórica respetable, pero el momento elegido puede leerse como un mensaje político tras la derrota electoral. Un viaje no anunciado y con medios oficiales debería explicarse con transparencia."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Vivas, del PP, pide cambiar la ley para repatriar a menores, reforzar la frontera y agilizar los expedientes."
+    "postura": "con matices",
+    "argumento": "Respetaría la figura de Azaña y cuestionaría la falta de anuncio previo y la oportunidad del viaje."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Estimación: defendería la acogida y la cooperación con Marruecos, y rechazaría devoluciones sin garantías."
+    "postura": "a favor",
+    "argumento": "Lo defendería como reconocimiento al exilio republicano y parte de su política de memoria."
    },
    {
     "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Estimación: apoyaría blindar la frontera y las repatriaciones, y pediría medidas más duras."
+    "postura": "en contra",
+    "argumento": "Rechaza las políticas de memoria democrática y criticaría el uso de recursos públicos."
    },
    {
     "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: se opondría a repatriar a menores y pediría más recursos de acogida."
+    "postura": "a favor",
+    "argumento": "Apoya los actos de reconocimiento a las víctimas y al exilio republicano."
    },
    {
     "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: rechazaría endurecer la frontera y pondría el foco en los derechos de los menores."
+    "postura": "a favor",
+    "argumento": "Reivindica la memoria republicana, aunque suele pedir medidas de más alcance que los gestos."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: nueva cifra de entradas",
-    "url": "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html"
+    "descripcion": "Información de La Vanguardia sobre el viaje y la ofrenda floral.",
+    "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: expedientes de menores tramitados",
-    "url": "https://www.larazon.es/espana/vivas-eleva-150000-personas-que-entraron-ceuta-julio-espera-que-futuro-gobierno-agilice-expedientes_202612296b33c586ca3ee244ee0f4da0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: peticiones de Vivas y campamentos",
-    "url": "https://www.diariodesevilla.es/espana/vivas-eleva-150-000-entradas_0_2008839683.html"
+    "descripcion": "Información de La Razón sobre las visitas anteriores de 2019 y 2021.",
+    "url": "https://www.larazon.es/espana/pedro-sanchez-cierra-ano-francia-homenaje-manuel-azana_202612306b34f3cde379b114e4e8bbeb.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Ceuta frontera Tarajal",
-  "aviso": "La cifra de 150.000 entradas es una estimación del presidente de Ceuta. Las informaciones recibidas no incluyen un recuento oficial que la confirme."
- },
- "9e9fecab96": {
-  "titular": "Anthony Davis ficha por los Warriors en un traspaso que lleva a Draymond Green a los Wizards",
-  "entradilla": "Golden State suma al pívot al equipo de Stephen Curry. A cambio, Washington recibe a tres jugadores y una elección de draft.",
-  "que_ha_pasado": [
-   "Los Wizards reciben a Draymond Green, Kristaps Porzingis, Moses Moody y una primera ronda del draft de 2032 (Mundo Deportivo).",
-   "Davis ha sido diez veces All Star (El País).",
-   "El jugador llega lastrado por las lesiones (20minutos).",
-   "Los Warriors ganaron su último anillo en 2022 (El País)."
-  ],
-  "por_que_importa": "Cambia dos equipos de la NBA y pone fin a la etapa de Draymond Green en los Warriors.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "nba",
-   "anthony davis",
-   "golden state warriors",
-   "draymond green",
-   "stephen curry",
-   "washington wizards"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Interesa a los aficionados al baloncesto y no tiene efectos prácticos para el resto.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: detalles del traspaso, adelantado por ESPN",
-    "url": "https://elpais.com/deportes/baloncesto/2026-12-29/los-golden-state-warriors-fichan-a-anthony-davis-procedente-de-los-wizards-a-cambio-de-draymond-green-y-kristap-porzingis.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: jugadores y elección de draft incluidos",
-    "url": "https://www.mundodeportivo.com/baloncesto/nba/20261229/1004268043/bombazo-nba-anthony-davis-traspasado-warriors.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: contexto de Davis y las lesiones",
-    "url": "https://www.20minutos.es/deportes/baloncesto/nba/bombazo-nba-anthony-davis-se-junta-con-stephen-curry-los-warriors-cambio-draymond-green_7078874_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "AS: acuerdo entre Warriors y Wizards",
-    "url": "https://as.com/baloncesto/nba/anthony-davis-traspasado-a-los-warriors-f202612-n/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Anthony Davis basketball",
+  "busqueda_imagen": "Tumba Manuel Azaña Montauban",
   "aviso": null
  },
- "df2fe8b7ff": {
-  "titular": "Mourinho ve a Trent como centrocampista, lo que facilitó la cesión de Thiago, según AS",
-  "entradilla": "El entrenador del Real Madrid aceptó la salida de Thiago Pitarch porque le convence el inglés en el centro del campo, según el diario deportivo.",
+ "7cfb3aca09": {
+  "titular": "Muere a los 46 años el actor Carlos Robles al caer de un tejado en un accidente laboral en Toledo",
+  "entradilla": "El intérprete y especialista de acción, conocido por series como «Águila Roja» o «El Internado», falleció el lunes 28 de diciembre mientras trabajaba en una nave industrial de Pepino.",
   "que_ha_pasado": [
-   "Trent ha jugado dos veces como centrocampista esta temporada: ante el Inter y ante el Real Ávila.",
-   "AS sostiene que esa opción llevó a Mourinho a cambiar de idea y dejar salir a Thiago.",
-   "El Real Madrid anunció el martes la cesión de Thiago Pitarch al Racing hasta final de temporada."
+   "Robles cayó desde unos 10 metros de altura al precipitarse desde el tejado de la nave.",
+   "Los servicios de emergencias solo pudieron confirmar su fallecimiento.",
+   "Trabajó en series como «Águila Roja», «El Internado», «Mar de plástico», «Entrevías» y «El Ministerio del Tiempo».",
+   "En cine participó en películas como «La infiltrada» y «Un funeral de locos»."
   ],
-  "por_que_importa": "Apunta a cómo puede cubrir el Real Madrid el centro del campo en la segunda mitad de la temporada.",
-  "categoria": "deportes",
+  "por_que_importa": "Su muerte recuerda el riesgo de las caídas en altura en el trabajo. Era también conocido por el público de varias series populares.",
+  "categoria": "cultura",
   "etiquetas": [
-   "real madrid",
-   "trent alexander-arnold",
-   "josé mourinho",
-   "thiago pitarch",
-   "fútbol"
+   "carlos robles",
+   "obituario",
+   "accidente laboral",
+   "televisión",
+   "toledo"
   ],
-  "impacto": 1,
-  "impacto_motivo": "Es una decisión deportiva sin efectos fuera del fútbol.",
+  "impacto": 3,
+  "impacto_motivo": "Fallecimiento de una persona conocida en un accidente de trabajo.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "AS: motivos de la salida de Thiago",
-    "url": "https://as.com/futbol/primera/trent-fue-la-llave-de-thiago-f202612-n/"
+    "descripcion": "Información de elDiario.es sobre el accidente laboral y la identidad del fallecido.",
+    "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/trabajador-murio-caer-tejado-nave-toledo-actor-carlos-robles_1_13766165.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Obituario de El Mundo con su trayectoria.",
+    "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Estadio Santiago Bernabéu",
-  "aviso": "Información de una sola fuente (AS), que interpreta los motivos del entrenador."
+  "busqueda_imagen": "Talavera de la Reina",
+  "aviso": null
  },
- "06ae0e0507": {
-  "titular": "Buscan en el mar a Diógenes Vinicius, portero del Santos, tras un percance de su embarcación",
-  "entradilla": "El futbolista brasileño, compañero de Neymar, no había sido localizado cuando se publicó la noticia, en la madrugada de este miércoles.",
+ "a103e2c68c": {
+  "titular": "España propone Móra la Nova, en Tarragona, como sede de una gigafactoría europea de IA",
+  "entradilla": "Un consorcio público-privado ha presentado la candidatura ante la Unión Europea. La posible ampliación a la Comunidad de Madrid queda en conversaciones.",
   "que_ha_pasado": [
-   "La embarcación en la que estaba el portero sufrió un percance (AS).",
-   "Diógenes Vinicius seguía sin ser localizado (AS).",
-   "Es compañero de Neymar en el Santos (AS)."
+   "La candidatura se ha registrado ante EuroHPC, el organismo europeo de supercomputación.",
+   "El consorcio lo lidera la SETT, la sociedad pública de inversión tecnológica, con empresas como ACS, Telefónica, Banco Santander y Multiverse Computing. Participa también la Generalitat.",
+   "La SETT aporta 719 millones de euros, según Diario de Sevilla.",
+   "El plan inicial contemplaba una sede compartida entre Cataluña y Madrid.",
+   "La UE quiere instalar hasta siete gigafactorías de IA en Europa."
   ],
-  "por_que_importa": "Afecta a su familia y a su club. La información puede cambiar en las próximas horas.",
-  "categoria": "sucesos",
+  "por_que_importa": "Si sale elegida, España alojaría miles de procesadores para entrenar grandes modelos de IA. Supondría inversión y actividad en una comarca de Tarragona, y también un gran consumo de recursos.",
+  "categoria": "tecnologia",
   "etiquetas": [
-   "diógenes vinicius",
-   "santos",
-   "brasil",
-   "desaparición",
-   "fútbol"
+   "inteligencia artificial",
+   "gigafactoría",
+   "móra la nova",
+   "unión europea",
+   "sett",
+   "inversión"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Es un suceso que afecta a una persona y a su entorno.",
+  "impacto": 6,
+  "impacto_motivo": "Inversión tecnológica de cientos de millones con efectos en Cataluña y en la industria española, aún sin adjudicar.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La inversión pública permite que Europa y España no dependan de las grandes tecnológicas de Estados Unidos. Llevarla a una comarca del interior ayuda al equilibrio territorial, siempre que se vigile el consumo de agua y energía.",
+   "centro": "Competir por esta infraestructura es una apuesta razonable y une a administraciones y empresas. Falta que la UE decida, conocer el coste total y aclarar qué pasa con la parte de Madrid.",
+   "derecha": "Atraer capacidad de computación y grandes empresas es bueno para la competitividad del país. Conviene exigir que el dinero público esté justificado y que la sede se elija por criterios técnicos, sin apartar a Madrid por motivos políticos."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Apoyaría atraer la inversión y pediría explicaciones por dejar en el aire la sede de Madrid."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "La presentaría como resultado de su apuesta por la soberanía tecnológica europea y la colaboración público-privada."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Podría ver positiva la inversión industrial y criticaría el reparto territorial y el papel de la UE."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Apoyaría la soberanía digital con control público y garantías ambientales y laborales."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Cuestionaría el peso de las grandes empresas en un proyecto con dinero público y su consumo de energía."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de La Vanguardia sobre la candidatura y los socios del consorcio.",
+    "url": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de Diario de Sevilla sobre el registro ante EuroHPC y la aportación de la SETT.",
+    "url": "https://www.diariodesevilla.es/tecnologia/mora-nova-aspira-convertirse-gran_0_2008845932.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "medida",
+   "titulo": "Gigafactoría europea de IA en Móra la Nova",
+   "motivo": "Compromete cientos de millones públicos y depende de una decisión de la UE; conviene seguir si se concede y se construye."
+  },
+  "busqueda_imagen": "Móra la Nova",
+  "aviso": null
+ },
+ "ed618dc18e": {
+  "titular": "El Gobierno en funciones acusa a PP y Vox de negociar sin transparencia la investidura de Feijóo",
+  "entradilla": "La portavoz, Elma Saiz, dice que las negociaciones son «clandestinas» y que las críticas del PP al traspaso de poderes buscan desviar la atención. Vox no ha decidido si entrará en el Gobierno.",
+  "que_ha_pasado": [
+   "Saiz afirma que el Gobierno no sabe «ni de qué están hablando» PP y Vox y que los derechos de los ciudadanos «están en peligro».",
+   "También niega que haya «quejas en privado» sobre el traspaso de poderes, que el PP ha criticado.",
+   "Feijóo da a Vox unos 15 días para decidir si entra en el Gobierno, según El Mundo, y defiende un Ejecutivo «estable».",
+   "Santiago Abascal ha confirmado al Rey su apoyo a la investidura, pero rebaja la expectativa de entrar en el Gobierno: pide «un cambio más profundo».",
+   "El debate de investidura es el 12 y 13 de enero."
+  ],
+  "por_que_importa": "De esta negociación dependen la composición del próximo Gobierno y su programa. El traspaso de poderes afecta a la continuidad de los servicios del Estado.",
+  "categoria": "politica",
+  "etiquetas": [
+   "investidura",
+   "elma saiz",
+   "alberto núñez feijóo",
+   "santiago abascal",
+   "traspaso de poderes"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Está en juego la formación y el programa del próximo Gobierno de España.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Los ciudadanos tienen derecho a saber qué se pacta antes de la investidura, sobre todo si afecta a derechos. Negociar sin informar impide el control público de un acuerdo que marcará la legislatura.",
+   "centro": "Las negociaciones de investidura suelen ser discretas, con cualquier partido, y lo exigible es que el acuerdo final se publique completo antes de votar. Las quejas sobre el traspaso de poderes deberían concretarse por ambas partes.",
+   "derecha": "Negociar con discreción es normal y las urnas han dado una mayoría que PP y Vox deben gestionar. Un Gobierno en funciones debería centrarse en facilitar un relevo ordenado."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "en contra",
+    "argumento": "Defendería que negocia con normalidad y que el Gobierno en funciones debe facilitar el traspaso."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Es la posición que expresa la portavoz del Gobierno: reclama transparencia sobre los acuerdos con Vox."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Rechazaría la acusación y diría que negocia para que se aplique su programa electoral de mínimos."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Compartiría la crítica a la falta de información y el temor a recortes de derechos."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Compartiría la crítica al acuerdo entre PP y Vox, aunque también reprocharía al PSOE su gestión."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Declaraciones de Elma Saiz recogidas por Europa Press.",
+    "url": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de El Mundo sobre el plazo de Feijóo a Vox.",
+    "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Declaraciones de Santiago Abascal recogidas por Libertad Digital.",
+    "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/abascal-rebaja-la-expectativa-de-que-vox-entre-en-el-gobierno-por-las-dudas-sobre-el-alcance-del-cambio-con-feijoo-7510792/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palacio de la Moncloa",
+  "aviso": null
+ },
+ "e76f3b0587": {
+  "titular": "Air Europa amplía hasta el 4 de enero la cancelación de sus vuelos entre Madrid y La Habana",
+  "entradilla": "La aerolínea, la única española que vuela a Cuba, mantiene la suspensión iniciada el lunes tras el ataque de Estados Unidos. Los afectados pueden cambiar el billete o pedir la devolución.",
+  "que_ha_pasado": [
+   "Air Europa ya había anulado los vuelos desde el lunes 28 de diciembre.",
+   "La compañía sigue la recomendación de la agencia europea de seguridad aérea de evitar el espacio aéreo de la isla.",
+   "Los pasajeros pueden cambiar la fecha gratis hasta el 28 de febrero.",
+   "También se ofrecen bonos o la devolución del importe."
+  ],
+  "por_que_importa": "Afecta a los viajeros con billete en plenas fiestas y a las familias con lazos entre España y Cuba.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "air europa",
+   "cuba",
+   "la habana",
+   "vuelos",
+   "estados unidos"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a los pasajeros de una ruta concreta durante una semana, dentro de una crisis internacional mayor.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "AS: desaparición del portero",
-    "url": "https://as.com/futbol/internacional/drama-en-brasil-el-portero-de-santos-desaparece-en-el-mar-f202612-n/"
+    "descripcion": "Información de El Confidencial sobre las alternativas a los pasajeros y la recomendación europea.",
+    "url": "https://www.elconfidencial.com/espana/2026-12-30/air-europa-cancela-vuelos-cuba-1tps_4496331/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de elDiario.es sobre la cancelación y los cambios de billete.",
+    "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Vila Belmiro Santos estadio",
-  "aviso": "Información de una sola fuente y en desarrollo. No se conocen las causas del percance."
+  "busqueda_imagen": "Air Europa Boeing 787",
+  "aviso": null
  },
- "74e810ae71": {
-  "titular": "Ronaldo y Roberto Carlos entran como accionistas en el Inter de Limeira brasileño",
-  "entradilla": "Los dos exfutbolistas forman parte del grupo de accionistas que se ha hecho cargo del club, que viene de dos ascensos seguidos.",
+ "996318d8bb": {
+  "titular": "El jefe de IA de Meta se disculpa por insultar a los humanos en una charla privada grabada",
+  "entradilla": "Alexandr Wang dijo ante un grupo de fundadores de empresas que los humanos son «estúpidos» y que la inteligencia artificial será mejor creando negocios. La grabación la ha publicado The New York Times.",
   "que_ha_pasado": [
-   "Ronaldo y Roberto Carlos son parte de los accionistas que asumen el control del club (AS).",
-   "El Inter de Limeira ha logrado dos ascensos consecutivos (AS)."
+   "Wang, de 29 años, dirige la inteligencia artificial de Meta, la empresa de Facebook, Instagram y WhatsApp.",
+   "La charla fue el pasado verano, ante fundadores de empresas emergentes, según Xataka.",
+   "Afirmó que la IA será «sin duda, mejor que los humanos» a la hora de crear negocios.",
+   "También previó que la IA dejará sin empleo a millones de personas y que los gigantes tecnológicos dominarán la economía, según elDiario.es.",
+   "Wang ha pedido disculpas por sus palabras."
   ],
-  "por_que_importa": "Dos exjugadores muy conocidos pasan a la propiedad de un club modesto de Brasil.",
-  "categoria": "deportes",
+  "por_que_importa": "Muestra cómo ve en privado el futuro del empleo uno de los directivos con más peso en el desarrollo de la IA.",
+  "categoria": "tecnologia",
   "etiquetas": [
-   "ronaldo nazário",
-   "roberto carlos",
-   "inter de limeira",
-   "brasil",
-   "fútbol"
+   "meta",
+   "alexandr wang",
+   "inteligencia artificial",
+   "empleo",
+   "silicon valley"
   ],
-  "impacto": 1,
-  "impacto_motivo": "Es una operación deportiva con interés para aficionados.",
+  "impacto": 4,
+  "impacto_motivo": "Son declaraciones sin efecto directo, pero de un directivo influyente sobre un asunto que afecta al empleo.",
   "ambito": "internacional",
-  "visiones": null,
+  "visiones": {
+   "izquierda": "Las palabras muestran el riesgo de dejar una tecnología que afecta a millones de empleos en manos de unas pocas empresas. Refuerzan la necesidad de regular la IA y repartir sus beneficios.",
+   "centro": "Los insultos son desafortunados y Wang se ha disculpado. Lo relevante es su previsión sobre el empleo, que es una opinión y no un hecho probado, y que merece un debate con datos.",
+   "derecha": "Es una charla privada y no debería servir para frenar la innovación. La IA puede crear empresas y riqueza, aunque quienes la dirigen deben ser responsables y respetar a las personas."
+  },
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "AS: entrada de los exfutbolistas en el accionariado",
-    "url": "https://as.com/futbol/internacional/inicia-la-nueva-aventura-de-ronaldo-y-roberto-carlos-f202612-n/"
+    "descripcion": "Información de Xataka que recoge lo publicado por The New York Times.",
+    "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de elDiario.es sobre la grabación y las disculpas.",
+    "url": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Limeira São Paulo Brasil",
-  "aviso": "Información de una sola fuente. No se detalla qué participación tiene cada uno."
+  "busqueda_imagen": "Meta headquarters Menlo Park",
+  "aviso": "Los medios españoles traducen de forma distinta los insultos del original en inglés."
  },
- "b5c2717aa7": {
-  "titular": "Neymar y Bruna Biancardi tienen su tercera hija en común",
-  "entradilla": "El futbolista brasileño es padre por quinta vez, según publica ¡Hola!.",
+ "b12dd8feef": {
+  "titular": "Lara Álvarez y Francisco Cacho ponen fin a su relación, según su entorno",
+  "entradilla": "La presentadora y el meteorólogo de laSexta habrían roto unas tres semanas después de que se conociera su relación.",
   "que_ha_pasado": [
-   "Es la tercera hija de la pareja (¡Hola!).",
-   "Neymar tiene ya cinco hijos (¡Hola!).",
-   "La pareja ha dado a conocer el nombre de la niña (¡Hola!)."
+   "La revista ¡Hola! publicó la relación el 9 de diciembre, con fotografías de ambos.",
+   "La ruptura la adelantó Javi Hoyos, presentador de «D Corazón», que cita al entorno de la pareja.",
+   "Los artículos recibidos no recogen declaraciones de ninguno de los dos."
   ],
-  "por_que_importa": "Es una noticia personal, de interés para quienes siguen al jugador.",
+  "por_que_importa": "Es una noticia de crónica social, sin efectos fuera de la vida privada de los protagonistas.",
   "categoria": "corazon",
   "etiquetas": [
-   "neymar",
-   "bruna biancardi",
-   "nacimiento",
-   "famosos"
+   "lara álvarez",
+   "francisco cacho",
+   "lasexta",
+   "televisión"
   ],
   "impacto": 1,
-  "impacto_motivo": "Es un asunto familiar sin efectos prácticos.",
-  "ambito": "internacional",
+  "impacto_motivo": "Curiosidad sin efectos prácticos.",
+  "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "¡Hola!: nacimiento de la hija de la pareja",
-    "url": "https://www.hola.com/us/celebrities/20261229943566/neymar-bruna-biancardi-welcome-daughter-mariah/"
+    "descripcion": "Información de 20minutos que cita al presentador Javi Hoyos.",
+    "url": "https://www.20minutos.es/gente/lara-alvarez-francisco-cacho-presentador-lasexta-rompen-por-sorpresa-tras-hacerse-publica-su-relacion-no-han-terminado-bien_7078955_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Neymar Santos",
-  "aviso": "Información de una sola fuente."
+  "busqueda_imagen": "Atresmedia San Sebastián de los Reyes",
+  "aviso": "La información procede del entorno de la pareja; no consta confirmación de los protagonistas."
+ },
+ "d68366bbb9": {
+  "titular": "La inflación baja al 3,5 % en diciembre, cinco décimas menos, por los carburantes",
+  "entradilla": "El dato adelantado por el INE es el más bajo en seis meses. La inflación subyacente se mantiene en el 2,6 %.",
+  "que_ha_pasado": [
+   "El IPC interanual cierra el año en el 3,5 %, según el avance publicado este miércoles por el Instituto Nacional de Estadística.",
+   "La bajada se debe sobre todo al precio de los carburantes.",
+   "La inflación subyacente se queda en el 2,6 %.",
+   "La inflación seguirá siendo elevada durante buena parte de 2027, según El País."
+  ],
+  "por_que_importa": "Los precios siguen subiendo, pero más despacio. Afecta al poder de compra de todos los hogares y sirve de referencia para revisar salarios y contratos.",
+  "categoria": "economia",
+  "etiquetas": [
+   "inflación",
+   "ipc",
+   "ine",
+   "carburantes",
+   "precios"
+  ],
+  "impacto": 8,
+  "impacto_motivo": "La evolución de los precios afecta a todos los hogares.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La moderación es una buena noticia, pero un 3,5 % sigue castigando a las rentas bajas. Conviene mantener la protección social y subir los salarios para que no se pierda poder de compra.",
+   "centro": "El dato mejora y la subyacente está contenida, lo que apunta a que la presión viene de la energía. Aun así, la inflación sigue alta y depende de unos carburantes que pueden volver a subir.",
+   "derecha": "La bajada alivia a familias y empresas, pero se debe a los carburantes y no a reformas. Con los precios aún subiendo un 3,5 %, bajar impuestos ayudaría a recuperar poder adquisitivo."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Reconocería la moderación y defendería bajar el IVA de alimentos básicos mientras dure la inflación."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Destacaría la mejora del dato y la contención de la inflación subyacente."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Señalaría que los precios siguen altos y pediría rebajas de impuestos y de costes energéticos."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Valoraría la bajada y pediría subidas salariales y control de los márgenes empresariales."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Pediría intervenir precios básicos, porque la bajada no compensa lo acumulado."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "datos",
+    "descripcion": "Avance del IPC de diciembre de 2026 del Instituto Nacional de Estadística (INE), consultable en su web.",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de Heraldo de Aragón sobre el dato avanzado por el INE.",
+    "url": "https://www.heraldo.es/noticias/economia/2026/12/30/datos-ipc-diciembre-carburantes-gasolina-ine-2026-2080846.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de La Razón sobre la inflación subyacente.",
+    "url": "https://www.larazon.es/economia/la-subida-de-los-precios-se-modera-gracias-a-la-bajada-de-los-carburantes-en-el-cierre-del-ano_202612306b34b950e379b114e4e87b37.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Instituto Nacional de Estadística Madrid",
+  "aviso": "Es un dato adelantado: el INE publica después el definitivo."
+ },
+ "e4e3843a09": {
+  "titular": "Instituciones Penitenciarias traslada a Sito Miñanco de la cárcel de A Lama a la de Córdoba",
+  "entradilla": "José Ramón Prado Bugallo, en prisión provisional por la operación Nemiña contra el tráfico de cocaína, deja la prisión de Pontevedra y se aleja de Galicia.",
+  "que_ha_pasado": [
+   "Fue detenido el 6 de diciembre en la primera parte de la operación Nemiña.",
+   "La operación investiga a un grupo dedicado presuntamente a introducir y distribuir cocaína desde Galicia.",
+   "La Razón vincula el caso con la incautación de 5,5 toneladas de cocaína en el Miño.",
+   "Está clasificado como interno de «especial seguimiento».",
+   "En Córdoba ingresará en el módulo 15, el de los primeros grados, según La Vanguardia."
+  ],
+  "por_que_importa": "El traslado lo aleja de su entorno mientras avanza la investigación por narcotráfico en Galicia.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "sito miñanco",
+   "narcotráfico",
+   "prisiones",
+   "galicia",
+   "córdoba",
+   "operación nemiña"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Medida penitenciaria individual dentro de una causa relevante contra el narcotráfico.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de El País sobre el traslado y la clasificación del interno.",
+    "url": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de El Confidencial sobre la operación Nemiña.",
+    "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Centro penitenciario A Lama",
+  "aviso": "Está en prisión provisional por esta causa: no hay condena y se presume su inocencia en estos hechos."
+ },
+ "dc020a95f5": {
+  "titular": "La Fiscalía pide cuatro años de cárcel para José Elías por construir su casa en suelo protegido",
+  "entradilla": "La Fiscalía de Barcelona acusa de un delito urbanístico al presidente de Audax Renovables y dueño de La Sirena por su vivienda de Tiana. Pide también derribarla.",
+  "que_ha_pasado": [
+   "La vivienda tiene 2.782 metros cuadrados y se construyó sin licencia municipal, según la acusación.",
+   "El terreno está en un espacio natural protegido.",
+   "La fiscal de Medio Ambiente de Barcelona, Laura Ricart, pide demoler la casa y las construcciones auxiliares y restituir los terrenos si hay condena.",
+   "La petición la adelantó El Periódico."
+  ],
+  "por_que_importa": "El caso pone a prueba si las normas urbanísticas y ambientales se aplican igual a todos. La decisión corresponde ahora a los tribunales.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "josé elías",
+   "fiscalía",
+   "delito urbanístico",
+   "tiana",
+   "audax renovables",
+   "medio ambiente"
+  ],
+  "impacto": 4,
+  "impacto_motivo": "Afecta a una persona y a un espacio protegido concreto, con valor de ejemplo sobre la disciplina urbanística.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "La ley ambiental debe aplicarse igual a quien tiene más dinero. Pedir la demolición es lo que evita que construir en suelo protegido salga rentable.",
+   "centro": "La Fiscalía cumple su función al acusar y la defensa podrá responder en el juicio. Conviene esperar a la sentencia y saber también cómo actuó el ayuntamiento durante la obra.",
+   "derecha": "La propiedad privada exige también cumplir las normas, y serán los jueces quienes digan si hubo delito. Cabe debatir si cuatro años de cárcel y el derribo son proporcionados frente a una sanción administrativa."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "sin posición clara",
+    "argumento": "Es un caso individual en manos de los tribunales; respetaría la decisión judicial."
+   },
+   {
+    "partido": "psoe",
+    "postura": "sin posición clara",
+    "argumento": "Es un caso individual en manos de los tribunales; defendería que se cumpla la norma urbanística."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "No consta una posición sobre este caso."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Defendería aplicar la ley ambiental y restaurar el espacio protegido."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Defendería la acusación como muestra de que la ley debe alcanzar también a las grandes fortunas."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "judicial",
+    "descripcion": "Escrito de acusación de la Fiscalía de Barcelona, citado por ABC.",
+    "url": "https://www.abc.es/espana/cataluna/fiscalia-pide-cuatro-anos-carcel-empresario-jose-20261230120255-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de elDiario.es sobre la petición fiscal.",
+    "url": "https://www.eldiario.es/catalunya/fiscalia-pide-cuatro-anos-prision-empresario-jose-elias-construir-casa-espacio-protegido_1_13766004.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Tiana Barcelona",
+  "aviso": "Es una petición de la Fiscalía: no hay sentencia y se presume la inocencia del acusado."
+ },
+ "f34617a002": {
+  "titular": "El Supremo archiva la querella contra los jueces que rechazaron imputar a Mazón por la dana",
+  "entradilla": "El Tribunal Supremo no admite la querella por prevaricación contra los magistrados del Tribunal Superior de Justicia valenciano. Dice que su resolución estaba «fundada con arreglo a derecho».",
+  "que_ha_pasado": [
+   "La querella la presentó la Asociación Preeminencia del Derecho contra los magistrados y el fiscal.",
+   "Los magistrados habían decidido no investigar al expresidente de la Generalitat Valenciana, Carlos Mazón, por la gestión de la dana.",
+   "La Sala de lo Penal avala también la actuación del fiscal.",
+   "El auto señala que no hay «indicio alguno de responsabilidad penal», según El Español y La Razón."
+  ],
+  "por_que_importa": "Cierra la vía penal contra los jueces que tomaron la decisión sobre Mazón. La dana causó una de las mayores tragedias recientes en la Comunitat Valenciana y sus víctimas siguen pendientes de las responsabilidades.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "tribunal supremo",
+   "carlos mazón",
+   "dana",
+   "tsj valenciano",
+   "prevaricación"
+  ],
+  "impacto": 6,
+  "impacto_motivo": "Afecta al proceso de responsabilidades por la dana, de gran relevancia en la Comunitat Valenciana.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Que los jueces no cometieran un delito no significa que la gestión de la dana fuera correcta. Las víctimas tienen derecho a que se aclaren todas las responsabilidades, también las políticas.",
+   "centro": "El Supremo resuelve si los jueces prevaricaron, y concluye que no. Es una pregunta distinta de cómo se gestionó la emergencia, que tiene dimensión política además de penal.",
+   "derecha": "El Supremo respalda que la decisión sobre Mazón se tomó conforme a derecho. Las responsabilidades penales deben basarse en indicios, y no en la presión pública ni en querellas contra jueces."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Lo presentaría como un respaldo a la decisión de no imputar a Mazón."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Acataría la resolución e insistiría en la responsabilidad política por la gestión de la dana."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Respetaría el archivo y repartiría la responsabilidad de la dana entre las distintas administraciones."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Acataría la decisión y reclamaría que se siga investigando la gestión de la emergencia."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Criticaría que no se investigue al expresidente y pediría justicia para las víctimas."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "judicial",
+    "descripcion": "Auto de la Sala de lo Penal del Tribunal Supremo que archiva la querella, citado por elDiario.es.",
+    "url": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de La Razón sobre la inadmisión de la querella por prevaricación.",
+    "url": "https://www.larazon.es/espana/supremo-avala-que-impute-mazon-dana-hay-indicios-responsabilidad-penal_202612306b34fa4aca3ee244ee101f4e.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "juicio",
+   "titulo": "Responsabilidades judiciales por la dana de Valencia",
+   "motivo": "Es un proceso de gran impacto social cuya evolución conviene seguir durante años."
+  },
+  "busqueda_imagen": "Tribunal Supremo Madrid",
+  "aviso": "Algunos medios titulan que el Supremo avala no imputar a Mazón. Lo que resuelve es una querella contra los jueces y el fiscal, no una causa contra él."
+ },
+ "133d8f1281": {
+  "titular": "Sergio Lapuente queda eliminado de «Pasapalabra» después de 20 programas",
+  "entradilla": "El concursante perdió en «La Silla Azul» del programa de Antena 3. Su rival, David Trigo, se emocionó al despedirlo.",
+  "que_ha_pasado": [
+   "Lapuente falló con la palabra «delfín» en la prueba de «La Silla Azul».",
+   "Había participado en 20 entregas del concurso.",
+   "David Trigo dijo que su compañero «ha dejado un vacío muy grande»."
+  ],
+  "por_que_importa": "Es una noticia de entretenimiento para los seguidores de uno de los concursos conocidos de la televisión.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "pasapalabra",
+   "antena 3",
+   "televisión",
+   "concursos"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Curiosidad sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Información de 20minutos sobre la eliminación.",
+    "url": "https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "plató de televisión",
+  "aviso": null
  }
 }
