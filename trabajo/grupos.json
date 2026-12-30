@@ -1,623 +1,80 @@
 [
  {
-  "id": "584fc6dd77",
+  "id": "4ffd9b832d",
   "articulos": [
    {
-    "id": "62d50171380c",
-    "fuente": "europapress",
-    "titulo": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
-    "entradilla": "La plaza 3 del Tribunal de Instancia de Barcelona, en funciones de guardia, ha ordenado prisión provisional comunicada y sin fianza para el joven detenido el martes como presunto autor del ciberataque que ha afectado a los servicios de la Dirección General de Tráfico (DGT).",
-    "url": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
-    "fecha": "2026-12-30T12:40:39+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "799119d7c6cb",
+    "id": "8d610e909134",
     "fuente": "elpais",
-    "titulo": "Detenido en Barcelona un veinteañero como presunto autor del ciberataque que afectó a la DGT",
-    "entradilla": "El joven utilizó una herramienta de IA para burlar los sistemas de seguridad de Tráfico, que ya está recuperando algunos servicios como la matriculación de vehículos",
-    "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-    "fecha": "2026-12-30T09:19:54+00:00",
+    "titulo": "El Papa acepta la renuncia del arzobispo de Rabat, investigado por abusos sexuales",
+    "entradilla": "El cardenal español Cristóbal López, que ha negado las acusaciones de al menos cinco mujeres, deja el cargo antes de cumplir los 75 años sin que haya trascendido en qué punto se encuentra la investigación",
+    "url": "https://elpais.com/sociedad/2026-12-30/el-papa-acepta-la-renuncia-del-arzobispo-de-rabat-investigado-por-abusos-sexuales.html",
+    "fecha": "2026-12-30T15:51:45+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "0c6fd19cde56",
+    "id": "f7411cf93a93",
     "fuente": "lavanguardia",
-    "titulo": "Detenido un hacker chino en Barcelona como sospechoso del ciberataque contra la DGT",
-    "entradilla": "Al arrestado se le investiga por acceso ilícito a sistemas informáticos y revelación de secretos",
-    "url": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html",
-    "fecha": "2026-12-30T07:36:52+01:00",
+    "titulo": "El Papa acepta la dimisión del arzobispo español de Rabat investigado por abusos sexuales",
+    "entradilla": "El cardenal está acusado por al menos cinco mujeres de comportamientos inapropiados y agresiones sexuales",
+    "url": "https://www.lavanguardia.com/vida/20261230/11719593/papa-acepta-dimision-arzobispo-espanol-rabat-investigado-abusos-sexuales.html",
+    "fecha": "2026-12-30T15:24:43+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "23d8af0652be",
-    "fuente": "eldiario",
-    "titulo": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
-    "entradilla": "Los agentes han hallado en el registro de su domicilio evidencias de la autoría del ataque, como una herramienta de IA utilizada en el mismo, así como información de las bases de datos de la Dirección General de Tráfico El 'apagón' digital de la DGT por un ciberataque paraliza la entrega de vehículos Agentes de la Guardia Civil han detenido a primera hora de este martes a un experto informático co",
-    "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
-    "fecha": "2026-12-29T20:51:28+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "99b2b52c2af5",
-    "fuente": "elconfidencial",
-    "titulo": "Con una IA ofensiva y múltiples operaciones simultáneas: así operaba el detenido en Barcelona por el ciberataque a la DGT",
-    "entradilla": "El uso de inteligencia artificial permitió al sospechoso lanzar ataques a una velocidad y volumen inalcanzables para una intervención exclusivamente humana",
-    "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-ciberataque-dgt-inteligencia-artificial-1tna-1tps_4496010/",
-    "fecha": "2026-12-30T10:41:00+01:00",
-    "medio": "El Confidencial",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "3e7cfdfc4ebe",
-    "fuente": "elmundo",
-    "titulo": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
-    "entradilla": "El Centro Criptológico Nacional y la Guardia Civil han llevado a cabo la investigación con la Fiscalía de Madrid Leer",
-    "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-    "fecha": "2026-12-30T09:56:00+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "52af62ba86e4",
-    "fuente": "abc",
-    "titulo": "El autor del ciberataque a la DGT detenido en Barcelona usó herramientas de IA para maximizar el daño",
-    "entradilla": "La Guardia Civil ha detenido en Barcelona a un joven de origen chino como presunto autor del ciberataque contra la Dirección General de Tráfico (DGT) que desde hace más de una semana mantiene paralizados numerosos trámites administrativos en toda España. La principal novedad de la investigación radica en que el arrestado habría utilizado una herramienta de inteligencia artificial (IA) capaz de aut",
-    "url": "https://www.abc.es/economia/guardia-civil-detiene-barcelona-autor-ciberataque-dgt-20261230081018-nt.html",
-    "fecha": "2026-12-30T10:45:47+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "82a0ed217b1e",
-    "fuente": "xataka",
-    "titulo": "La DGT lleva más de una semana en jaque. El presunto responsable es un joven de 21 años con una herramienta de IA",
-    "entradilla": "Matricular un coche nuevo está siendo una pesadilla en España: tras el ciberataque sufrido por la DGT , las matriculaciones han estado paralizadas. Por lo tanto, los coches que se vendían no podían circular porque el trámite que los hace aptos no estaba disponible. Y sin que aún sepamos qué se llevaron concretamente los atacantes y cuál es el alcance real del hackeo. Lo que sí conocemos es el perf",
-    "url": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
-    "fecha": "2026-12-30T10:00:12+01:00",
-    "medio": "Xataka",
-    "linea": "sin-linea",
-    "nota": 7
-   },
-   {
-    "id": "cb4ae54f2ffa",
-    "fuente": "heraldo",
-    "titulo": "Detenido en Barcelona el presunto autor del ciberataque que ha afectado a los servicios de la DGT",
-    "entradilla": "La detención, enmarcada en la operación 'Gridlock', se produjo tras una entrada y registro en una vivienda de la capital catalana, que permitió obtener evidencias determinantes para confirmar su presunta participación en los hechos investigados.",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/detenido-barcelona-presunto-autor-ciberataque-que-ha-afectado-los-servicios-dgt-2080834.html",
-    "fecha": "2026-12-30T08:50:10+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "eb2a3cfdff3b",
-    "fuente": "20minutos",
-    "titulo": "Detenido en Barcelona un 'hacker' chino de 21 años por el ciberataque a la DGT, que paralizó las matriculaciones",
-    "entradilla": "El arrestado utilizó una herramienta de inteligencia artificial ofensiva capaz de automatizar distintas fases de un ciberataque.",
-    "url": "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
-    "fecha": "2026-12-30T08:10:57+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "c6c43255e0d7",
-    "fuente": "larazon",
-    "titulo": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
-    "entradilla": "Utilizó una herramienta de inteligencia artificial ofensiva capaz de automatizar distintas fases del ataque",
-    "url": "https://www.larazon.es/sociedad/guardia-civil-detiene-barcelona-presunto-autor-ciberataque-dgt_202612306b34b033182d56027dbcc706.html",
-    "fecha": "2026-12-30T08:18:19+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "c39039ab360b",
-    "fuente": "eldebate",
-    "titulo": "Detenido en Barcelona el presunto autor del ciberataque a la DGT",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/motor/20261230/detenido-barcelona-presunto-autor-ciberataque-dgt_496521.html",
-    "fecha": "2026-12-30T08:26:13+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "a4e9eaa1043a",
-    "fuente": "mundodeportivo",
-    "titulo": "Detienen a un hacker chino de 21 años en Barcelona como responsable del ciberataque a la DGT",
-    "entradilla": "La Guardia Civil ha detenido en Barcelona un hacker chino como presunto autor del ciberataque a la Dirección General de Tráfico , el pasado 18 de diciembre, que continuaba imposibilitando la matriculación de nuevos vehículos, los pagos de multa, cambios de nombre, el acceso a la web o la aplicación de miDGT y otras acciones relacionadas con gestiones de Tráfico.",
-    "url": "https://www.mundodeportivo.com/actualidad/20261230/1004268220/detienen-hacker-chino-21-anos-barcelona-responsable-ciberataque-dgt-dct.html",
-    "fecha": "2026-12-30T08:30:41+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "68e481465bb6",
-    "fuente": "diariodesevilla",
-    "titulo": "Detenido en Barcelona por el ciberataque a la DGT con IA ofensiva",
-    "entradilla": "La Guardia Civil arresta a un hombre en la operación 'Gridlock' por el ataque a Tráfico y no descarta vincularlo con otros ciberataques a la Administración y grandes empresas Un ciberataque a Google se salda con el robo de parte del código de Gemini,",
-    "url": "https://www.diariodesevilla.es/sociedad/detenido-barcelona-ciberataque-dgt-ia_0_2008844090.html",
-    "fecha": "2026-12-30T08:38:10+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "f41422ac4435",
-    "fuente": "libertaddigital",
-    "titulo": "La Guardia Civil arresta en Barcelona a un sospechoso del ciberataque a la DGT y halla indicios de IA ofensiva",
-    "entradilla": "Los agentes lo localizaron tras registrar una vivienda en la capital catalana, donde reunieron pruebas contra él.",
-    "url": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-30/la-guardia-civil-arresta-en-barcelona-a-un-sospechoso-del-ciberataque-a-trafico-y-halla-indicios-de-ia-ofensiva-7511025/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-30T08:40:40+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 2,
-   "centro": 8,
-   "derecha": 5
-  },
-  "vertical": null,
-  "relevancia": 19.35
- },
- {
-  "id": "9f535cc319",
-  "articulos": [
-   {
-    "id": "dbf11053bc5b",
-    "fuente": "lavanguardia",
-    "titulo": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña",
-    "entradilla": "El jefe del Ejecutivo en funciones ha viajado a Montauban junto con el ministro de Política Territorial y Memoria Democrática, Ángel Víctor Torres",
-    "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html",
-    "fecha": "2026-12-30T11:54:08+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "d93159bbd567",
-    "fuente": "eldiario",
-    "titulo": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
-    "entradilla": "Según ha adelantado el diario francés La Dèpeche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el ministerio de Memoria Democrática al que Sánchez ha decidido incorporarse Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos” El presidente del Gobierno en funciones, Pedro Sánchez, visita est",
-    "url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
-    "fecha": "2026-12-30T09:52:58+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "a38ca82d94c2",
-    "fuente": "elmundo",
-    "titulo": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
-    "entradilla": "Hasta ahora había mantenido un perfil bajo limitado a lo estrictamente protocolario Leer",
-    "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-    "fecha": "2026-12-30T13:21:11+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "eea1ba97f201",
-    "fuente": "abc",
-    "titulo": "Sánchez despide el año con un homenaje en la tumba de Manuel Azaña en Francia",
-    "entradilla": "El presidente del Gobierno en funciones, Pedro Sánchez , se ha desplazado a Francia para realizar un homenaje y una ofrenda floral este miércoles en la tumba del presidente de la Segunda República española, Manuel Azaña, en el cementerio de Montauban en el sur del país vecino.Sánchez estará acompañado en este acto de Ángel Víctor Torres, ministro de Política Territorial y Memoria Democrática en fu",
-    "url": "https://www.abc.es/espana/sanchez-despide-ano-homenaje-tumba-manuel-azana-20261230114703-nt.html",
-    "fecha": "2026-12-30T13:37:14+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "0b1d47a0ddaa",
-    "fuente": "20minutos",
-    "titulo": "Sánchez visita la tumba de Azaña en Francia a dos semanas de abandonar la Moncloa",
-    "entradilla": "El jefe del Ejecutivo en funciones acude a Montauban junto al ministro Ángel Víctor Torres. Se trata de la tercera vez que visita el sepulcro del presidente de la Segunda República.",
-    "url": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html",
-    "fecha": "2026-12-30T12:11:07+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "3a13898a0d68",
+    "id": "d2a0f051db51",
     "fuente": "elespanol",
-    "titulo": "Sánchez viaja en el Falcon a la tumba de Azaña: se despide del poder estimulando el paralelismo entre la caída de la República y su derrota electoral",
-    "entradilla": "Es la tercera vez que visita la sepultura de Azaña durante un viaje oficial y su último acto elegido antes de dejar la Moncloa. Armengol comparó en rueda de prensa la entrada de Vox al Gobierno con el inicio de la dictadura franquista. Más información: Flores frescas para Azaña y Machado: Sánchez homenajea en Francia al exilio republicano",
-    "url": "https://www.elespanol.com/espana/politica/20261230/sanchez-viaja-francia-despide-moncloa-tumba-azana-dia-despues-encargo-rey-feijoo/1003744511165_0.html",
-    "fecha": "2026-12-30T12:06:06+01:00",
+    "titulo": "El Papa León XIV acepta la renuncia del arzobispo español de Rabat, investigado por abusos sexuales a 5 feligresas",
+    "entradilla": "López Romero anunció en julio que se apartaba voluntariamente de todas sus funciones públicas y pastorales para \"no entorpecer\" las pesquisas del Vaticano. Más información : La acusación sin denuncia de 5 feligresas a monseñor López, el obispo español de Rabat: tachan de abusador al cardenal 'progre'",
+    "url": "https://www.elespanol.com/mundo/europa/20261230/papa-leon-xiv-acepta-renuncia-arzobispo-espanol-rabat-investigado-abusos-sexuales-feligresas/1003744512033_0.html",
+    "fecha": "2026-12-30T19:11:47+01:00",
     "medio": "El Español",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "36aebfbc7d49",
+    "id": "fde5d7858e78",
     "fuente": "theobjective",
-    "titulo": "Sánchez visita la tumba de Azaña como broche simbólico a sus ocho años de Gobierno",
-    "entradilla": "No se había hecho público y ha tenido que ser el diario francés La Dèpeche el que pusiera sobre la pista de la presencia de Pedro Sánchez […]",
-    "url": "https://theobjective.com/espana/politica/2026-12-30/sanchez-visita-tumba-azana/",
-    "fecha": "2026-12-30T11:07:47+00:00",
+    "titulo": "El Papa acepta la renuncia del arzobispo de Rabat, López Romero, investigado por abusos",
+    "entradilla": "El Papa León XIV ha aceptado este miércoles la renuncia del arzobispo cardenal de Rabat, el español Cristóbal López Romero, solo cinco meses antes de llegar […]",
+    "url": "https://theobjective.com/sociedad/2026-12-30/papa-acepta-renuncia-arzobispo-rabat/",
+    "fecha": "2026-12-30T19:23:45+00:00",
     "medio": "The Objective",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "a958e82d62f0",
+    "id": "aa589ac7550f",
     "fuente": "larazon",
-    "titulo": "Pedro Sánchez cierra el año en Francia con un homenaje a Manuel Azaña",
-    "entradilla": "El presidente del Gobierno en funciones ya viajó al país para rendirle homenaje en 2019 y 2021",
-    "url": "https://www.larazon.es/espana/pedro-sanchez-cierra-ano-francia-homenaje-manuel-azana_202612306b34f3cde379b114e4e8bbeb.html",
-    "fecha": "2026-12-30T13:06:37+01:00",
+    "titulo": "León XIV acepta la renuncia del español Cristóbal López Romero como arzobispo de Rabat, investigado por presuntos abusos",
+    "entradilla": "El pasado mes de julio, López Romero decidió dar \"un paso al lado\", al mismo tiempo que negó los hechos, tras las acusaciones de \"comportamientos inadecuados\" de varias mujeres adultas",
+    "url": "https://www.larazon.es/sociedad/leon-xiv-acepta-renuncia-espanol-cristobal-lopez-romero-como-arzobispo-rabat-investigado-presuntos-abusos_202612306b351d5e182d56027dbd4670.html",
+    "fecha": "2026-12-30T16:03:58+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "53ac6b9e762e",
+    "id": "5901b78733b6",
     "fuente": "eldebate",
-    "titulo": "Sánchez viaja a Francia para visitar la tumba de Azaña antes de abandonar la Moncloa",
+    "titulo": "El Papa acepta la renuncia del cardenal López Romero al frente de la archidiócesis de Rabat tras las denuncias por conducta inapropiada",
     "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261230/sanchez-viaja-francia-visitar-tumba-azana-antes-abandonar-moncloa_496579.html",
-    "fecha": "2026-12-30T11:18:57+01:00",
+    "url": "https://www.eldebate.com/religion/iglesia/20261230/papa-acepta-renuncia-cardenal-lopez-romero-frente-archidiocesis-rabat-denuncias-conducta-inapropiada_496614.html",
+    "fecha": "2026-12-30T12:11:20+01:00",
     "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "459197d0d1a4",
+    "id": "ce0641929f83",
     "fuente": "diariodesevilla",
-    "titulo": "Sánchez participa en un acto de homenaje a Manuel Azaña en Montauban (Francia)",
-    "entradilla": "Se trata de uno de los últimos viajes al extranjero que va a hacer como presidente del Gobierno",
-    "url": "https://www.diariodesevilla.es/videos/video-sanchez-participa-acto-homenaje-manuel_8_2008846088.html",
-    "fecha": "2026-12-30T13:44:45+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "54de465d6232",
-    "fuente": "libertaddigital",
-    "titulo": "Sánchez reaparece viajando en Falcon a Francia para poner flores en la tumba de Azaña",
-    "entradilla": "Acompañado por el ministro Ángel Víctor Torres, el líder socialista realizó una ofrenda floral en Montauban dentro de sus escasos actos en funciones.",
-    "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/sanchez-reaparece-viajando-en-falcon-a-francia-para-poner-flores-en-la-tumba-de-azana-7511175/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-30T12:20:17+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 3,
-   "derecha": 7
-  },
-  "vertical": null,
-  "relevancia": 15.27
- },
- {
-  "id": "7cfb3aca09",
-  "articulos": [
-   {
-    "id": "af50818fc811",
-    "fuente": "elpais",
-    "titulo": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
-    "entradilla": "El intérprete y especialista de acción, de 46 años, se encontraba trabajando en una nave industrial de Toledo",
-    "url": "https://elpais.com/cultura/2026-12-30/muere-carlos-robles-actor-de-aguila-roja-o-el-internado-tras-caer-desde-un-tejado-en-un-accidente-laboral.html",
-    "fecha": "2026-12-30T10:55:05+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "f2d13a2f03b5",
-    "fuente": "lavanguardia",
-    "titulo": "Muere Carlos Robles, actor en 'Aguila Roja', tras precipitarse desde el tejado de una nave industrial en Pepino (Toledo)",
-    "entradilla": "El intérprete y especialista de acción participó también en proyectos como 'El Internado' o 'La Infiltrada'",
-    "url": "https://www.lavanguardia.com/gente/20261230/11719278/muere-actor-carlos-robles-precipitarse-tejado-nave-industrial-pepino-toledo.html",
-    "fecha": "2026-12-30T08:16:24+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "38c197ec905b",
-    "fuente": "eldiario",
-    "titulo": "El trabajador que murió al caer desde el tejado de una nave en Toledo era el actor Carlos Robles",
-    "entradilla": "También fue especialista de acción y alcanzó la popularidad tras participar en algunas series conocidas como 'Mar de Plástico', 'Águila Roja' o 'El Internado' Dos accidentes laborales dejan en pueblos de Toledo un muerto y un herido El hombre de 46 años de edad fallecido el pasado lunes, día 28 de diciembre, tras sufrir una caída desde 10 metros de altura al precipitarse desde la nave de un tejado",
-    "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/trabajador-murio-caer-tejado-nave-toledo-actor-carlos-robles_1_13766165.html",
-    "fecha": "2026-12-30T11:14:38+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "cf3bf6f817fe",
-    "fuente": "elmundo",
-    "titulo": "Muere a los 46 años el actor Carlos Robles tras precipitarse del tejado de una nave en Pepino (Toledo)",
-    "entradilla": "El hombre participó en otras producciones como ''Águila Roja', 'El Internado', Acusados', 'Entrevías' y 'El Ministerio del Tiempo'. En la gran pantalla intervino en películas como 'La infiltrada', 'Un funeral de locos' y 'Balas y katanas' Leer",
-    "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html",
-    "fecha": "2026-12-30T12:46:59+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "616f81f15413",
-    "fuente": "heraldo",
-    "titulo": "Muere Carlos Robles, actor de Águila Roja, tras caer desde un tejado en Toledo: \"La causa más previsible y evitable\"",
-    "entradilla": "El intérprete toledano de 46 años, también especialista de acción y presente en El Internado, ha fallecido en un accidente laboral.",
-    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/30/muere-carlos-robles-actor-aguila-roja-caer-tejado-toledo-causa-previsible-evitable-2080841.html",
-    "fecha": "2026-12-30T10:17:37+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "656dc0ed5210",
-    "fuente": "20minutos",
-    "titulo": "Muere el actor Carlos Robles ('Águila Roja') tras caer desde un tejado mientras trabajaba",
-    "entradilla": "El intérprete participó en series como como 'El Internado', 'Mar de plástico' o 'Entrevías', además de trabajar como especialista de acción.",
-    "url": "https://www.20minutos.es/gente/muere-actor-carlos-robles-aguila-roja-tras-caer-desde-un-tejado-mientras-trabajaba_7078948_0.html",
-    "fecha": "2026-12-30T07:30:05+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "7cf14afef224",
-    "fuente": "larazon",
-    "titulo": "Muere el actor Carlos Robles a los 46 años en un trágico accidente laboral",
-    "entradilla": "El intérprete, conocido por sus papeles en \"Águila Roja\", \"El Internado\" y \"Entrevías\", perdió la vida tras precipitarse desde un tejado en Toledo mientras trabajaba.",
-    "url": "https://www.larazon.es/gente/famosos/muere-actor-carlos-robles-46-anos-tragico-accidente-laboral_202612306b34c36eca3ee244ee0fdd5c.html",
-    "fecha": "2026-12-30T09:40:14+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "319f711eeac8",
-    "fuente": "eldebate",
-    "titulo": "Muere el actor Carlos Robles a los 46 años tras precipitarse desde un tejado a 10 metros de altura",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/cine-tv-series/20261230/muere-actor-carlos-robles-46-anos-precipitarse-desde-tejado-10-metros-altura_496578.html",
-    "fecha": "2026-12-30T11:22:27+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "9210952b08c7",
-    "fuente": "as",
-    "titulo": "Muere el actor Carlos Robles (‘Águila Roja’) a los 46 años",
-    "entradilla": "El de Talavera de la Reina también fue parte de producciones como ‘Mar de plástico’, ‘Entrevías’ y ‘Ella es tu padre’.",
-    "url": "https://as.com/meristation/cine/muere-el-actor-carlos-robles-aguila-roja-a-los-46-anos-f202612-n/",
-    "fecha": "2026-12-29T20:36:27+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "673c4fee70d9",
-    "fuente": "libertaddigital",
-    "titulo": "Muere el actor Carlos Robles, de 'Águila Roja' o 'El ministerio del tiempo', tras caer de un tejado",
-    "entradilla": "Los servicios de emergencias solo pudieron confirmar el fallecimiento del intérprete, de 46 años.",
-    "url": "https://www.libertaddigital.com/cultura/cine/2026-12-30/muere-el-actor-carlos-robles-de-aguila-roja-o-el-ministerio-del-tiempo-tras-caer-de-un-tejado-7511019/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-30T08:13:34+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 2,
-   "centro": 4,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 14.32
- },
- {
-  "id": "01818b91d0",
-  "articulos": [
-   {
-    "id": "fa044540d700",
-    "fuente": "lavanguardia",
-    "titulo": "La DGT recupera la matriculación de vehículos tras la detención del hacker detrás del ciberataque",
-    "entradilla": "Prioriza los procedimientos que disponían de toda la documentación requerida para ir ampliando el servicio al resto de vehículos “en los días sucesivos”",
-    "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html",
-    "fecha": "2026-12-30T10:11:47+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "271b9d3a3042",
-    "fuente": "eldiario",
-    "titulo": "La DGT anuncia que ha reanudado la matriculación de vehículos tras el ciberataque",
-    "entradilla": "La Dirección General de Tráfico reitera que reactivará los servicios interrumpidos cuando se garantice la seguridad de la plataforma digital después del hackeo sufrido, por el que hay un detenido en Barcelona La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT La Dirección General de Tráfico (DGT) asegura que ha comenzado a recuperar las matriculaciones de ve",
-    "url": "https://www.eldiario.es/motor/tecnologia/dgt-anuncia-reanudado-matriculacion-vehiculos-ciberataque_1_13765784.html",
-    "fecha": "2026-12-30T09:19:29+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "cc04c25124ec",
-    "fuente": "elmundo",
-    "titulo": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
-    "entradilla": "El gestor de tráfico detalla su operativa temporal hasta que consiga reestablecer sus sistemas Leer",
-    "url": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
-    "fecha": "2026-12-30T10:48:47+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "8854d9b7d1fe",
-    "fuente": "elcorreo",
-    "titulo": "La DGT comienza a retomar la matriculación de vehículos y otros servicios tras el ciberataque",
-    "entradilla": "",
-    "url": "https://www.elcorreo.com/sociedad/dgt-comienza-retomar-matriculacion-vehiculos-servicios-tras-20261230103537-nt.html",
-    "fecha": "2026-12-30T10:57:50+01:00",
-    "medio": "El Correo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "c813abe54607",
-    "fuente": "heraldo",
-    "titulo": "La DGT retoma la matriculación de vehículos tras el ciberataque",
-    "entradilla": "Tráfico recuerda que gestiona más de 5 millones de operaciones diarias y admite el impacto de las restricciones en los canales digitales y los trámites.",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/30/dgt-retoma-matriculacion-vehiculos-tras-ciberataque-2080865.html",
-    "fecha": "2026-12-30T10:59:24+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "867ceaf0d627",
-    "fuente": "20minutos",
-    "titulo": "La DGT comienza a recuperar parte de la matriculación de vehículos tras el ciberataque, pero limita algunos servicios",
-    "entradilla": "La suspensión de los servicios telemáticos se adoptó como medida preventiva para contener el ataque, proteger la información de los ciudadanos y evitar que pudiera comprometer también a otras administraciones y entidades.",
-    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
-    "fecha": "2026-12-30T10:30:57+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "635991513f73",
-    "fuente": "elespanol",
-    "titulo": "La DGT retoma la matriculación de vehículos tras el ciberataque",
-    "entradilla": "Prioriza los expedientes que incorporan toda la documentación. Más información: La DGT amplía los plazos de todos los trámites tras el reciente ciberataque que sufrió",
-    "url": "https://www.elespanol.com/motor/20261230/dgt-retoma-matriculacion-vehiculos-ciberataque/1003744511024_0.html",
-    "fecha": "2026-12-30T10:10:42+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "e91d02e8f2da",
-    "fuente": "mundodeportivo",
-    "titulo": "A partir de hoy, la DGT recupera la matriculación de vehículos tras la detención del hacker chino",
-    "entradilla": "La DGT recupera, al fin, la matriculación de vehículos que quedó congelada tras sufrir un ciberataque el pasado 18 de diciembre. Este martes 29 de diciembre, la Guardia Civil, ha detenido a un hacker chino de 21 años en Barcelona como presunto autor del hackeo que hizo colapsar el sistema.",
-    "url": "https://www.mundodeportivo.com/actualidad/20261230/1004268258/confirmado-partir-hoy-dgt-recupera-matriculacion-vehiculos-detencion-hacker-chino-hizo-caer-sistema-cmt-dct.html",
-    "fecha": "2026-12-30T10:39:35+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "f99727491d25",
-    "fuente": "libertaddigital",
-    "titulo": "La DGT vuelve a matricular vehículos tras el ciberataque y reabrirá sus servicios telemáticos en tres fases",
-    "entradilla": "Tráfico prioriza los expedientes completos, mantiene los exámenes y extiende los plazos de los trámites mientras recupera sus sistemas.",
-    "url": "https://www.libertaddigital.com/libremercado/2026-12-30/la-dgt-vuelve-a-matricular-vehiculos-tras-el-ciberataque-y-reabrira-sus-servicios-telematicos-en-tres-fases-7511117/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-30T11:21:43+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 4,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 13.31
- },
- {
-  "id": "a103e2c68c",
-  "articulos": [
-   {
-    "id": "4fa033009a5e",
-    "fuente": "lavanguardia",
-    "titulo": "España presenta ante la UE la candidatura para la gigafactoría de IA en Móra la Nova",
-    "entradilla": "El consorcio público privado está liderado por la SETT y grandes grupos como ACS, Telefónica, Banco Santander y Multiverse Computing",
-    "url": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html",
-    "fecha": "2026-12-30T09:55:31+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "fa90d9ba485a",
-    "fuente": "eldiario",
-    "titulo": "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
-    "entradilla": "El proyecto, en el que participa el Gobierno y la Generalitat junto con empresas privadas como ACS o Santander, matiza los planes iniciales de crear una multisede entre ambas comunidades Qué son las gigafactorías de IA y por qué el Gobierno ha apostado más de mil millones para traer una a España El consorcio público-privado que impulsa la candidatura española a una de las Gigafactorías de Intelige",
-    "url": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html",
-    "fecha": "2026-12-30T09:44:39+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "20d316bed2e8",
-    "fuente": "heraldo",
-    "titulo": "España propone Móra la Nova en Tarragona para acoger la gigafactoría de IA de la Unión Europea",
-    "entradilla": "La candidatura plantea una infraestructura de computación de alcance europeo y está en conversaciones para ampliar el proyecto en la Comunidad de Madrid.",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/30/espana-presenta-tarragona-candidatura-gigafactoria-europea-inteligencia-artificial-ia-2080869.html",
-    "fecha": "2026-12-30T11:09:52+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "53b94ace40bb",
-    "fuente": "20minutos",
-    "titulo": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
-    "entradilla": "Se prevé que la infraestructura pueda alojar miles de procesadores de última generación para poder entrenar grandes modelos de inteligencia artificial.",
-    "url": "https://www.20minutos.es/cataluna/espana-presenta-formalmente-ante-ue-su-candidatura-para-albergar-gigafactoria-ia-mora-nova_7078997_0.html",
-    "fecha": "2026-12-30T10:16:02+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "eb017544ac16",
-    "fuente": "larazon",
-    "titulo": "España propone Móra la Nova (Tarragona) como sede de la gigafactoría de IA de la UE y deja en el aire la sede compartida con Madrid",
-    "entradilla": "La UE quiere establecer hasta siete gigafábricas de IA en toda Europa",
-    "url": "https://www.larazon.es/economia/espana-presenta-mora-la-nova-tarragona-como-sede-de-su-gran-centro-europeo-de-inteligencia-artificial_202612306b34e1b9ca3ee244ee100103.html",
-    "fecha": "2026-12-30T11:59:37+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "79c0becdb77e",
-    "fuente": "eldebate",
-    "titulo": "España presenta la candidatura de Móra la Nova (Tarragona) para acoger la gigafactoría de IA de la UE",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/cataluna/20261230/espana-presenta-candidatura-mora-nova-tarragona-acoger-gigafactoria-ia-ue_496593.html",
-    "fecha": "2026-12-30T11:42:07+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "35294c200618",
-    "fuente": "diariodesevilla",
-    "titulo": "Móra la Nova aspira a convertirse en el gran centro de IA de España",
-    "entradilla": "El consorcio español registra ante EuroHPC su candidatura para el lote 2 y deja abierta una ampliación a Madrid, con 719 millones de la SETT y siete socios Washington aprieta el cerco a los chips de IA y abre un nuevo choque con Europa",
-    "url": "https://www.diariodesevilla.es/tecnologia/mora-nova-aspira-convertirse-gran_0_2008845932.html",
-    "fecha": "2026-12-30T13:27:54+01:00",
+    "titulo": "El Papa acepta la renuncia del cardenal almeriense López Romero como arzobispo de Rabat",
+    "entradilla": "El prelado almeriense se apartó de sus funciones el pasado mes de julio tras una investigación preliminar del Vaticano por presuntos abusos sexuales a mujeres adultas, unas acusaciones que ha rechazado El Papa nombra a Mario León Dorado, hasta ahora",
+    "url": "https://www.diariodesevilla.es/sociedad/papa-acepta-renuncia-cardenal-almeriense-lopez-romero-arzobispo-rabat_0_2008845571.html",
+    "fecha": "2026-12-30T12:46:09+01:00",
     "medio": "Diario de Sevilla",
     "linea": "centro",
     "nota": 6
@@ -625,324 +82,313 @@
   ],
   "cobertura": {
    "izquierda": 1,
-   "centro": 4,
-   "derecha": 2
+   "centro": 2,
+   "derecha": 4
   },
   "vertical": null,
   "relevancia": 11.31
  },
  {
-  "id": "ed618dc18e",
+  "id": "de63db40b7",
   "articulos": [
    {
-    "id": "d2a5a619ca5c",
-    "fuente": "europapress",
-    "titulo": "El Gobierno cree que Feijóo desvía la atención con el traspaso de poderes ante la negociación \"clandestina\" con Vox",
-    "entradilla": "Ve falta de transparencia de las negociaciones del PP con los de Abascal y alerta: los derechos de los ciudadanos \"están en peligro\"",
-    "url": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html",
-    "fecha": "2026-12-30T07:56:05+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "a2f632a4b02b",
+    "id": "24ffc093b28e",
     "fuente": "lavanguardia",
-    "titulo": "El Gobierno en funciones acusa a PP y Vox de negociar de forma “clandestina”",
-    "entradilla": "Elma Saiz cree que las críticas del PP al traspaso de poderes buscan “desviar la atención para no rendir cuentas”",
-    "url": "https://www.lavanguardia.com/politica/20261230/11719329/gobierno-funciones-acusa-pp-vox-negociar-forma-clandestina.html",
-    "fecha": "2026-12-30T10:06:18+01:00",
+    "titulo": "Consumo amplía la alerta sobre semillas tóxicas a más marcas de pimientas",
+    "entradilla": "La advertencia se suma a las de este martes sobre la posible presencia de Abrus precatorius en 20 etiquetas procedentes de España con materia prima de Brasil",
+    "url": "https://www.lavanguardia.com/vida/20261230/11719763/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-pimientas.html",
+    "fecha": "2026-12-30T18:25:31+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "36a5d2f2577f",
+    "id": "5a43ec20a63f",
+    "fuente": "eldiario",
+    "titulo": "Nueva alerta alimentaria por presencia de semillas \"altamente tóxicas\" en pimienta rosa y mezcla de pimientas: marcas y productos afectados",
+    "entradilla": "Los dos últimos avisos han sido comunicados este martes 29 de diciembre: esta vez, se han visto afectados distintos lotes de pimienta rosa y de mezcla de pimientas Consumo alerta de nuevos productos afectados por la presencia de semillas “altamente tóxicas”: las marcas de sazonadores y aceite que no se deben consumir La Agencia Española de Seguridad Alimentaria (AESAN) ha detectado más lotes de pr",
+    "url": "https://www.eldiario.es/consumoclaro/nueva-alerta-alimentaria-presencia-semillas-altamente-toxicas-pimienta-rosa-mezcla-pimientas-son-marcas-productos-afectados_1_13765981.html",
+    "fecha": "2026-12-30T11:22:01+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "d1bc3dd10080",
     "fuente": "elmundo",
-    "titulo": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-    "entradilla": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros Leer",
-    "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
-    "fecha": "2026-12-30T13:18:08+01:00",
+    "titulo": "Consumo amplía la alerta sobre semillas tóxicas a más marcas de sazonadores con pimientas",
+    "entradilla": "La Aesan lanza una nueva alerta en sazonadores de pimienta rosa procedente de Brasil fabricados por la firma alicantina The Safron Company JJ Leer",
+    "url": "https://www.elmundo.es/salud/2026/12/30/6b352857e4d4d813128b4588.html",
+    "fecha": "2026-12-30T16:50:50+01:00",
     "medio": "El Mundo",
     "linea": "centro-derecha",
     "nota": 7
    },
    {
-    "id": "3884ee509108",
-    "fuente": "elespanol",
-    "titulo": "El primer examen exterior de Feijóo: el pulso con Marruecos y las exigencias de Vox ponen a prueba al nuevo Gobierno",
-    "entradilla": "El nuevo Ejecutivo deberá conciliar la firmeza exigida a Sánchez con las necesidades de España en materia de seguridad y control de fronteras. Más información: Vox propone cerrar la frontera de Ceuta hasta que se expulse a todos los invasores para que no \"entren más espías\" de Rabat",
-    "url": "https://www.elespanol.com/espana/20261230/primer-examen-exterior-feijoo-pulso-marruecos-exigencias-vox-ponen-prueba-nuevo-gobierno/1003744510079_0.html",
-    "fecha": "2026-12-30T05:00:00+01:00",
-    "medio": "El Español",
+    "id": "bb5f979eb217",
+    "fuente": "elcorreo",
+    "titulo": "Sanidad aclara todas las dudas sobre la alerta alimentaria de semillas tóxicas en pimientas, aceites y otros productos",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/sociedad/salud/sanidad-aclara-dudas-sobre-alerta-alimentaria-semillas-20261230182347-nt.html",
+    "fecha": "2026-12-30T18:25:08+01:00",
+    "medio": "El Correo",
     "linea": "centro-derecha",
-    "nota": 6
+    "nota": 7
    },
    {
-    "id": "f1d3712cac2d",
-    "fuente": "larazon",
-    "titulo": "El Gobierno reprocha a PP y Vox que estén negociando de forma \"clandestina\": \"No sabemos ni de qué están hablando\"",
-    "entradilla": "Elma Saiz asegura que Feijóo está intentando \"desviar la atención\" de sus pactos con Abascal a través de las críticas al traspaso de poderes",
-    "url": "https://www.larazon.es/espana/gobierno-reprocha-vox-que-esten-negociando-forma-clandestina-sabemos-que-estan-hablando_202612306b34da90e379b114e4e89cb8.html",
-    "fecha": "2026-12-30T11:18:56+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "9e9c74130ce5",
-    "fuente": "as",
-    "titulo": "Actualidad política, en directo: traspaso de poderes, acuerdos PP-Vox, investidura de Feijóo…",
-    "entradilla": "Sigue la última hora de la actualidad política tras los resultados de las elecciones generales el nombramiento de Feijóo como candidato para la investidura en enero.",
-    "url": "https://as.com/actualidad/politica/actualidad-politica-en-directo-traspaso-de-poderes-acuerdos-pp-vox-investidura-de-feijoo-f202612-d/",
-    "fecha": "2026-12-30T12:39:24+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "c7753507db2b",
-    "fuente": "diariodesevilla",
-    "titulo": "Saiz acusa al PP y Vox de negociar el nuevo Gobierno \"de manera clandestina\"",
-    "entradilla": "La portavoz del Ejecutivo en funciones asegura que no hay \"quejas en privado\" sobre el traspaso de poderes y critica a Feijóo por su \"tibieza\" ante el ataque a Cuba Abascal confirma al Rey su apoyo a Feijóo pero admite que la entrada de Vox en el Gob",
-    "url": "https://www.diariodesevilla.es/espana/saiz-acusa-pp-vox-negociar_0_2008845975.html",
-    "fecha": "2026-12-30T13:31:20+01:00",
-    "medio": "Diario de Sevilla",
+    "id": "6b33f335098d",
+    "fuente": "20minutos",
+    "titulo": "Consumo amplía la alerta sobre presencia de semillas tóxicas a otras dos marcas de sazonadores con pimientas",
+    "entradilla": "Los productos afectados están siendo retirados del mercado y Sanidad recomienda a los consumidores que se abstengan de ingerirlos.",
+    "url": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-con-pimientas_7079260_0.html",
+    "fecha": "2026-12-30T19:02:49+01:00",
+    "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "f05a7b27b62f",
+    "id": "d9fedada7623",
     "fuente": "libertaddigital",
-    "titulo": "Abascal rebaja la expectativa de que Vox entre en el Gobierno por las dudas sobre \"el alcance del cambio\" con Feijóo",
-    "entradilla": "\"Nos gustaría un cambio más profundo\" que incorpore \"nuestro programa electoral de mínimos\".",
-    "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/abascal-rebaja-la-expectativa-de-que-vox-entre-en-el-gobierno-por-las-dudas-sobre-el-alcance-del-cambio-con-feijoo-7510792/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-30T06:38:19+01:00",
+    "titulo": "Siguen apareciendo productos con semillas altamente tóxicas: Consumo alerta de otra marca de pimientas",
+    "entradilla": "La nueva advertencia afecta a molinillos y bolsas de sazonadores de The Safron Company JJ. y Salsafran.",
+    "url": "https://www.libertaddigital.com/sociedad/2026-12-30/siguen-apareciendo-productos-con-semillas-altamente-toxicas-consumo-alerta-de-otra-marca-de-pimientas-7511327/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-30T17:12:59+01:00",
     "medio": "Libertad Digital",
     "linea": "derecha",
     "nota": 5
    }
   ],
   "cobertura": {
-   "izquierda": 0,
-   "centro": 4,
-   "derecha": 4
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 3
   },
   "vertical": null,
-  "relevancia": 10.8
+  "relevancia": 10.33
  },
  {
-  "id": "e76f3b0587",
+  "id": "db4c87c09e",
   "articulos": [
    {
-    "id": "92724b453e17",
-    "fuente": "lavanguardia",
-    "titulo": "Air Europa alarga la cancelación de vuelos a Cuba hasta el 4 de enero",
-    "entradilla": "La aerolínea argumenta la medida en “la situación” en el país tras el ataque de EE.UU. y ofrece varias alternativas a los afectados",
-    "url": "https://www.lavanguardia.com/economia/20261230/11719476/air-europa-vuelos-cuba-madrid-habana-cancelados-cancela-enero.html",
-    "fecha": "2026-12-30T12:37:38+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "b30f22863491",
+    "id": "8c034e34c4cd",
     "fuente": "eldiario",
-    "titulo": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-    "entradilla": "La aerolínea, la única española que vuela a Cuba, toma la decisión después de anular los trayectos desde el lunes, en línea con las recomendaciones de la Agencia de Seguridad Aérea europea; los afectados podrán cambiar sus billetes gratuitamente hasta el 28 de febrero Ni Meliá, ni Iberia: repliegue histórico de las empresas españolas en Cuba por las presiones de Trump Air Europa, la única aerolíne",
-    "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html",
-    "fecha": "2026-12-30T11:24:52+00:00",
+    "titulo": "\"Vacas lecheras\": la filtración de los insultos del CEO de la dueña de Gucci a sus mejores clientes provoca un descalabro en Bolsa",
+    "entradilla": "Kering, también propietaria de Yves Saint Laurent o Balenciaga, se desplomaba a niveles de 2016 tras circular por redes sociales una grabación de su consejero delegado, Luca de Meo Luca de Meo: “Europa regula mientras EEUU incentiva y China planifica” Las acciones del grupo de productos de lujo Kering, propietario de firmas como Gucci, Yves Saint Laurent o Balenciaga, se han desplomado casi un 4% ",
+    "url": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
+    "fecha": "2026-12-30T14:41:00+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "9b81e2d0b7bd",
-    "fuente": "elconfidencial",
-    "titulo": "Air Europa extiende la cancelación de vuelos entre Madrid y La Habana hasta el 4 de enero",
-    "entradilla": "La compañía ofrece cambios gratuitos, bonos o devoluciones a los pasajeros afectados, mientras el organismo europeo recomienda evitar el espacio aéreo de la isla",
-    "url": "https://www.elconfidencial.com/espana/2026-12-30/air-europa-cancela-vuelos-cuba-1tps_4496331/",
-    "fecha": "2026-12-30T12:58:00+01:00",
-    "medio": "El Confidencial",
-    "linea": "centro",
+    "id": "19a2e0c40fc3",
+    "fuente": "elmundo",
+    "titulo": "El CEO de Kering (Gucci) se disculpa después de que un audio comparando a sus clientes con \"vacas a las que ordeñar\" hunda a la empresa en bolsa a niveles de 2016",
+    "entradilla": "La filtración de unas palabras de Luca de Meo en la que también decía que los compradores estaban \"enfermos\" ha provocado un desplome en bolsa Leer",
+    "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b351c2ce9cf4ab5578b4582.html",
+    "fecha": "2026-12-30T20:25:07+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
     "nota": 7
    },
    {
-    "id": "c032bc89ed8f",
-    "fuente": "heraldo",
-    "titulo": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-    "entradilla": "La compañía ha habilitado para sus clientes un cambio de fecha gratuito y disponible hasta el 28 de febrero.",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/air-europa-cancela-todos-sus-vuelos-entre-madrid-habana-hasta-4-enero-2080902.html",
-    "fecha": "2026-12-30T12:59:41+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
+    "id": "196c239727d5",
+    "fuente": "abc",
+    "titulo": "El CEO de Kering (Gucci) se disculpa tras comparar a sus clientes con «vacas a las que ordeñar» y hundir a la empresa en bolsa",
+    "entradilla": "Luca de Meo, consejero delegado del conglomerado de moda francés Kering, propietaria de Gucci, ha pedido disculpas este miércoles después de provocar el hundimiento en bolsa de las acciones de la compañía tras su comparación de los clientes que más gastan con «vacas a las que ordeñar». Según ha informado este martes el Financial Times, citando a empleados presentes, algunos de los cuales grabaron ",
+    "url": "https://www.abc.es/economia/ceo-kering-gucci-disculpa-tras-comparar-clientes-20261230172158-nt.html",
+    "fecha": "2026-12-30T17:55:36+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
     "nota": 7
    },
    {
-    "id": "d6d6b9e54f92",
-    "fuente": "20minutos",
-    "titulo": "Ataque de EEUU a Cuba, en directo | Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-    "entradilla": "Últimas noticias del ataque de EEUU a Cuba: repercusiones políticas, económicas y sociales y reacciones de Donald Trump y Miguel Díaz-Canel.",
-    "url": "https://www.20minutos.es/internacional/directo-ultimas-noticias-eeuu-ataca-cuba-trump-habana_7078959_6.html",
-    "fecha": "2026-12-30T08:29:55+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
+    "id": "401303510fa8",
+    "fuente": "elcorreo",
+    "titulo": "El CEO al frente de Gucci se disculpa tras llamar «enfermos» a sus clientes y causar un desplome en Bolsa",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/economia/ceo-frente-gucci-disculpa-tras-llamar-enfermos-20261230181755-nt.html",
+    "fecha": "2026-12-30T18:34:37+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "5489a69b03c2",
+    "fuente": "elespanol",
+    "titulo": "Kering (Gucci) se hunde hasta un 4% en bolsa tras llamar a sus mejores clientes \"vacas a las que hay que ordeñar\"",
+    "entradilla": "Sus acciones han perdido un 50% de su valor en 2026. Más información: Hugo Boss, otra marca premium en el alambre: ¿qué está pasando en el sector del lujo?",
+    "url": "https://www.elespanol.com/invertia/empresas/20261230/kering-gucci-hunde-bolsa-descalificaciones-ceo-mejores-clientes/1003744511746_0.html",
+    "fecha": "2026-12-30T16:19:38+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "e8bc64e0c429",
+    "id": "78d1865ca78f",
     "fuente": "theobjective",
-    "titulo": "Air Europa cancela sus vuelos entre Madrid y Cuba hasta el 4 de enero por el riesgo aéreo",
-    "entradilla": "Air Europa, la única aerolínea española que opera vuelos a Cuba, ha cancelado sus vuelos previstos entre Madrid y La Habana hasta el lunes, 4 de […]",
-    "url": "https://theobjective.com/economia/transporte/2026-12-30/air-europa-vuelos-madrid-cuba/",
-    "fecha": "2026-12-30T11:34:20+00:00",
+    "titulo": "El CEO de Gucci pide perdón tras caer en bolsa por llamar a sus clientes «vacas lecheras»",
+    "entradilla": "Las acciones del grupo francés de lujo Kering, propietario de Gucci, han sufrido este miércoles una fuerte caída en bolsa tras filtrarse unas polémicas declaraciones de […]",
+    "url": "https://theobjective.com/internacional/2026-12-30/ceo-gucci-perdon-vacas-lecheras/",
+    "fecha": "2026-12-30T17:42:19+00:00",
     "medio": "The Objective",
     "linea": "centro-derecha",
     "nota": 6
+   },
+   {
+    "id": "bb7dfb670e12",
+    "fuente": "larazon",
+    "titulo": "Conmoción en Gucci tras los insultos filtrados de su CEO a sus \"enfermos\" mejores clientes: \"Los ordeñamos como vacas lecheras\"",
+    "entradilla": "Las acciones de su matriz Kering, que cuenta también con otras marcas de lujo como Yves Saint Laurent o Balenciaga, llegaron a perder más de un 4% tras salir a la luz una grabación interna de Luca de Meo",
+    "url": "https://www.larazon.es/economia/la-firma-de-lujo-kering-cae-en-bolsa-tras-las-polemicas-palabras-de-su-ceo-sobre-los-clientes-de-gucci_202612306b353abd187d0d4959c47921.html",
+    "fecha": "2026-12-30T18:19:14+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 1,
-   "centro": 4,
-   "derecha": 1
+   "centro": 0,
+   "derecha": 6
   },
   "vertical": null,
-  "relevancia": 10.37
+  "relevancia": 9.81
  },
  {
-  "id": "996318d8bb",
+  "id": "f06cd8ebcc",
   "articulos": [
    {
-    "id": "444133af1f9c",
+    "id": "c5355c6f78ca",
     "fuente": "elpais",
-    "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-    "entradilla": "Alexandr Wang aseguró ante un grupo de empresarios de Silicon Valley que la inteligencia artificial será mejor que las personas para crear negocios y generar dinero",
-    "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
-    "fecha": "2026-12-30T11:45:46+00:00",
+    "titulo": "‘La bola negra’ supera a ‘Lo imposible’ como segunda película española más taquillera de la historia",
+    "entradilla": "El drama de los Javis, basado en el universo de Federico García Lorca, acumula 42.445.000 euros, solo por detrás de la comedia ‘Ocho apellidos vascos’, que llegó a los 56 millones",
+    "url": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html",
+    "fecha": "2026-12-30T14:31:57+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "7c90e808a956",
-    "fuente": "eldiario",
-    "titulo": "El jefe de IA de Meta llama \"retrasados\" a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
-    "entradilla": "Alexandr Wang, de 29 años, pide disculpas por una una grabación privada en la que prevé que la IA dejará sin empleo a millones de personas y superará a los humanos ganando dinero Hemeroteca - Zuckerberg paga 14.300 millones para entrar en una empresa de IA y fichar a su jefe de 28 años Alexandr Wang, director de Inteligencia Artificial de Meta, calificó de “retrasados” y “muy estúpidos” a los huma",
-    "url": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html",
-    "fecha": "2026-12-30T10:42:42+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "d53c00d7942b",
-    "fuente": "abc",
-    "titulo": "El máximo responsable de IA en Meta llama «retrasados» y «estúpidos» a los humanos",
-    "entradilla": "El máximo responsable de inteligencia artificial de Meta, Alexandr Wang, afirmó en una reunión privada que los seres humanos son «retrasados» y «estúpidos» , según adelantó este miércoles The New York Times . «Somos unos retrasados. Los humanos son tan estúpidos. La IA va a ser, sin duda, mejor que los humanos a la hora de crear negocios», detalló Wang , utilizando también un término despectivo qu",
-    "url": "https://www.abc.es/tecnologia/maximo-responsable-ia-meta-llama-retrasados-estupidos-20261230103157-nt.html",
-    "fecha": "2026-12-30T10:40:39+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "f32f50b09131",
-    "fuente": "xataka",
-    "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
-    "entradilla": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Somos unos auténticos idiotas. Los humanos somos tan estúpidos. La IA va a ser, sin duda, mejor que los humanos a la hora de crear empresas”, dijo Wang según The New York Times , que ",
-    "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
-    "fecha": "2026-12-30T12:07:25+01:00",
-    "medio": "Xataka",
-    "linea": "sin-linea",
-    "nota": 7
-   },
-   {
-    "id": "375fcdee4dfa",
-    "fuente": "elespanol",
-    "titulo": "El jefe de IA de Meta llama \"imbéciles\" a los humanos y opina que la tecnología los acabará sustituyendo",
-    "entradilla": "Alexandr Wang se disculpó por insultos en un audio filtrado donde aseguró que la inteligencia artificial superará a las personas en los negocios. Más información: La Superinteligencia se acerca y este experto en IA avisa: \"Todo se acelerará tanto que el ser humano no podrá entenderlo\"",
-    "url": "https://www.elespanol.com/omicrono/20261230/jefe-ia-meta-llama-imbeciles-humanos-opina-tecnologia-acabara-sustituyendo/1003744510925_0.html",
-    "fecha": "2026-12-30T08:21:20+01:00",
-    "medio": "El Español",
+    "id": "210c76149cad",
+    "fuente": "elmundo",
+    "titulo": "'La bola negra' supera a 'Lo imposible' y ya es la segunda película española más taquillera de la historia",
+    "entradilla": "La película de Los Javis logra una recaudación de 42,4 millones de euros Leer",
+    "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b353d2821efa023508b4582.html",
+    "fecha": "2026-12-30T20:02:54+01:00",
+    "medio": "El Mundo",
     "linea": "centro-derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 2,
-   "centro": 1,
-   "derecha": 2
-  },
-  "vertical": null,
-  "relevancia": 9.4
- },
- {
-  "id": "b12dd8feef",
-  "articulos": [
-   {
-    "id": "c892cfa928c0",
-    "fuente": "lavanguardia",
-    "titulo": "Lara Álvarez y Francisco Cacho, presentador del tiempo de La Sexta, ponen fin a su relación tres semanas después de hacerse pública",
-    "entradilla": "La historia de amor entre los presentadores “no ha terminado bien” después de hacerse públicas unas fotografías en las que aparecían cogidos de la mano",
-    "url": "https://www.lavanguardia.com/gente/20261230/11719325/lara-alvarez-francisco-cacho-presentador-sexta-ponen-relacion-tres-semanas-hacerse-publica.html",
-    "fecha": "2026-12-30T10:03:05+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
+    "nota": 7
    },
    {
-    "id": "bef257cac63f",
+    "id": "0ee8f2aca616",
     "fuente": "20minutos",
-    "titulo": "Lara Álvarez y Francisco Cacho rompen por sorpresa tras conocerse su relación: \"No han terminado bien\"",
-    "entradilla": "Según el presentador de 'D Corazón' Javi Hoyos, el entorno de la ya expareja confirma la ruptura.",
-    "url": "https://www.20minutos.es/gente/lara-alvarez-francisco-cacho-presentador-lasexta-rompen-por-sorpresa-tras-hacerse-publica-su-relacion-no-han-terminado-bien_7078955_0.html",
-    "fecha": "2026-12-30T08:30:43+01:00",
+    "titulo": "'La bola negra' logra superar a 'Lo imposible' y ya es la segunda película española más taquillera",
+    "entradilla": "La cinta de Los Javis acumula 42,4 millones de euros de recaudación y solo tiene por delante a 'Ocho apellidos vascos'.",
+    "url": "https://www.20minutos.es/cinemania/noticias/bola-negra-supera-imposible-ya-es-segunda-pelicula-espanola-mas-taquillera-historia_7079274_0.html",
+    "fecha": "2026-12-30T19:28:10+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "e280a062e3bc",
-    "fuente": "larazon",
-    "titulo": "Lara Álvarez y Francisco Cacho rompen su inesperado romance",
-    "entradilla": "La presentadora asturiana y el meteorólogo de laSexta habrían puesto punto final a una historia que comenzó entre paseos de la mano, complicidad y gestos de cariño por las calles de Madrid.",
-    "url": "https://www.larazon.es/gente/famosos/lara-alvarez-francisco-cacho-rompen-inesperado-romance_202612306b34e444182d56027dbcfddf.html",
-    "fecha": "2026-12-30T12:00:20+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
+    "id": "b241b0e28f11",
+    "fuente": "theobjective",
+    "titulo": "‘La bola negra’ supera a ‘Lo imposible’ y ya es la segunda película española más taquillera",
+    "entradilla": "‘La bola negra’, dirigida por Javier Calvo y Javier Ambrossi (Los Javis), ha superado a ‘Lo imposible’, de Juan Antonio Bayona, y se ha convertido en […]",
+    "url": "https://theobjective.com/cultura/cine/2026-12-30/bola-negra-segunda-pelicula-taquillera/",
+    "fecha": "2026-12-30T18:53:34+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "e878ac4e11c9",
+    "id": "eb759bf9428b",
     "fuente": "eldebate",
-    "titulo": "Lara Álvarez y Francisco Cacho rompen por sorpresa su incipiente relación",
+    "titulo": "'La bola negra', de Los Javis, adelanta a 'Lo imposible' y ya es la segunda película más taquillera en España",
     "entradilla": "",
-    "url": "https://www.eldebate.com/gente/20261230/lara-alvarez-francisco-cacho-rompen-sorpresa-incipiente-relacion_496636.html",
-    "fecha": "2026-12-30T12:52:59+01:00",
+    "url": "https://www.eldebate.com/cine-tv-series/20261230/bola-negra-javis-adelanta-imposible-segunda-pelicula-taquillera-espana_496823.html",
+    "fecha": "2026-12-30T20:31:47+01:00",
     "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 9.32
+ },
+ {
+  "id": "b1b08de993",
+  "articulos": [
+   {
+    "id": "1fe8b2cbe35e",
+    "fuente": "maldita",
+    "titulo": "Bulos sobre el ataque de Estados Unidos a Cuba en diciembre de 2026",
+    "entradilla": "No, este vídeo no es de una manifestación en La Habana tras el ataque de EEUU de diciembre de 2026: son imágenes del 27 de enero de 2026 Este vídeo de una multitud se difunde como si fuera una “marcha de antorchas en Cuba” contra el ataque de Estados Unidos del 28 de diciembre de 2026. Pero es falso, las imágenes no son actuales. Pertenecen a la Marcha de las Antorchas del 27 de enero de 2026 y pr",
+    "url": "https://maldita.es/desinfo/20261230/bulos-desinformaciones-ataque-eeuu-cuba-2026/",
+    "fecha": "2026-12-30T09:48:39+01:00",
+    "medio": "Maldita.es",
+    "linea": "centro",
+    "nota": 8
    },
    {
-    "id": "0f658704fa10",
-    "fuente": "mundodeportivo",
-    "titulo": "Sale a la luz la ruptura de Lara Álvarez y Francisco Cacho, solo 20 días después de hacerse pública su relación",
-    "entradilla": "Era el miércoles 9 de diciembre cuando conocíamos la nueva relación de Lara Álvarez . La revista '¡Hola!' sorprendía anunciando la nueva pareja y acompañando la noticia con imágenes de los dos abrazados por la calle. La presentadora estaba iniciando un romance con Francisco Cacho , rostro habitual de los programas de laSexta.",
-    "url": "https://www.mundodeportivo.com/elotromundo/television/20261229/1004268167/sale-luz-ruptura-lara-alvarez-francisco-cacho-20-dias-hacerse-publica-relacion-no-habria-terminado-historia-dct.html",
-    "fecha": "2026-12-29T22:55:26+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
+    "id": "85cb284db10a",
+    "fuente": "newtral",
+    "titulo": "Estas personas no están celebrando el ataque de Estados Unidos a Cuba",
+    "entradilla": "Son imágenes de Venezuela tras el regreso de María Corina Machado en octubre de 2026.",
+    "url": "https://www.newtral.es/cubanos-celebrando/20261230/",
+    "fecha": "2026-12-30T14:07:21+00:00",
+    "medio": "Newtral",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "e668b687c8d1",
+    "fuente": "heraldo",
+    "titulo": "¿Qué le espera ahora a Cuba tras el ataque de Estados Unidos?",
+    "entradilla": "Al embargo económico, el cerco petrolero y la ampliación de sanciones estadounidenses, se suma ahora una zona de exclusión aérea de facto sobre la isla.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/que-le-espera-ahora-cuba-tras-ataque-estados-unidos-2080812.html",
+    "fecha": "2026-12-30T05:00:00+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "493f2555d0e6",
+    "fuente": "20minutos",
+    "titulo": "Los bulos que se han difundido sobre el ataque de Estados Unidos a Cuba en diciembre de este 2026",
+    "entradilla": "Maldita.es desmiente la difusión de imágenes antiguas, vídeos descontextualizados y falsos comunicados oficiales que circulan en redes sociales.",
+    "url": "https://www.20minutos.es/internacional/los-bulos-que-se-han-difundido-sobre-ataque-estados-unidos-cuba-diciembre-2026_7079264_0.html",
+    "fecha": "2026-12-30T19:03:15+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
     "nota": 6
    },
    {
-    "id": "3fc062888026",
-    "fuente": "diariodesevilla",
-    "titulo": "Lara Álvarez y Francisco Cacho, una relación exprés que tampoco cuaja y ya son muchas",
-    "entradilla": "La presentadora y el meteorólogo de La Sexta habrían decidido poner punto final a su historia de amor, apenas unas semanas después de mostrarse cómplices y cariñosos en unas fotografías Lara Álvarez y el meteorólogo Francisco Cacho, la nueva pareja s",
-    "url": "https://www.diariodesevilla.es/gente/lara-alvarez-francisco-cacho-relacion_0_2008844915.html",
-    "fecha": "2026-12-30T11:15:24+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
+    "id": "85e7168a3f00",
+    "fuente": "theobjective",
+    "titulo": "Escándalo en Estados Unidos: el Gobierno de Pedro Sánchez envió drones a Cuba",
+    "entradilla": "España se ha convertido en uno de los principales proveedores de drones de Cuba. Y lo ha hecho bajo el Gobierno de Pedro Sánchez. Una investigación […]",
+    "url": "https://theobjective.com/internacional/2026-12-30/escandalo-en-eeuu-sanchez-envio-drones-a-cuba/",
+    "fecha": "2026-12-30T17:42:15+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "a0845006c4bb",
+    "fuente": "eldebate",
+    "titulo": "La importancia de la base naval de Guantánamo y el plan de Estados Unidos para Cuba",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/internacional/20261230/importancia-base-naval-guantanamo-plan-estados-unidos-cuba_495816.html",
+    "fecha": "2026-12-30T04:25:00+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
     "nota": 6
    }
   ],
@@ -952,221 +398,109 @@
    "derecha": 2
   },
   "vertical": null,
-  "relevancia": 8.77
+  "relevancia": 8.83
  },
  {
-  "id": "d68366bbb9",
+  "id": "fb5f384397",
   "articulos": [
    {
-    "id": "c580435bea10",
+    "id": "419ec45f2146",
+    "fuente": "europapress",
+    "titulo": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
+    "entradilla": "Afirma que se abre una etapa en el partido, que deberá responder a la \"embestida reaccionaria\" del previsible gobierno de PP y Vox",
+    "url": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html",
+    "fecha": "2026-12-30T10:38:41+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "e926796d4e55",
     "fuente": "elpais",
-    "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-    "entradilla": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
-    "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-    "fecha": "2026-12-30T08:44:28+00:00",
+    "titulo": "Armengol manda una carta a la militancia del PSOE para reivindicar el legado de Sánchez frente a la “embestida reaccionaria” de PP y Vox",
+    "entradilla": "La presidenta de la gestora anima a los militantes a “defender con la cabeza alta” las políticas del Gobierno ante el “reto mayúsculo” de una etapa “incierta y compleja”",
+    "url": "https://elpais.com/espana/2026-12-30/armengol-reivindica-el-legado-marcadamente-socialdemocrata-de-sanchez-en-una-carta-a-la-militancia-del-psoe.html",
+    "fecha": "2026-12-30T13:51:31+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "c580435bea10",
-    "fuente": "cincodias",
-    "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-    "entradilla": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
-    "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-    "fecha": "2026-12-30T08:44:28+00:00",
-    "medio": "Cinco Días",
+    "id": "cdbbaf0fb204",
+    "fuente": "lavanguardia",
+    "titulo": "Armengol arenga a la militancia del PSOE para ganar en las elecciones de mayo",
+    "entradilla": "En una carta a las bases socialistas, la presidenta de la gestora pide defender el legado de Sánchez “con la cabeza alta”",
+    "url": "https://www.lavanguardia.com/politica/20261230/11719734/armengol-arenga-militancia-psoe-ganar-elecciones-mayo.html",
+    "fecha": "2026-12-30T17:44:51+01:00",
+    "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "2b062cf04032",
+    "id": "d4f5aa1dcc04",
+    "fuente": "larazon",
+    "titulo": "Armengol pide a los militantes del PSOE que defiendan el legado de Sánchez \"con la cabeza alta\" y empiecen a movilizarse \"desde ya\"",
+    "entradilla": "La expresidenta del Congreso asegura que el PSOE es \"más imprescindible que nunca\" para luchar por \"conservar derechos y libertades\"",
+    "url": "https://www.larazon.es/espana/armengol-pide-militantes-psoe-que-defiendan-legado-sanchez-cabeza-alta-empiecen-movilizarse_202612306b350537ca3ee244ee102e59.html",
+    "fecha": "2026-12-30T14:21:12+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 8.5
+ },
+ {
+  "id": "887f712c18",
+  "articulos": [
+   {
+    "id": "b163cb2f1260",
+    "fuente": "lavanguardia",
+    "titulo": "Aumenta a 15 el número de muertos en la región rusa de Kursk tras un ataque ucraniano",
+    "entradilla": "Un corte de luz tras un ataque ruso deja atrapados a 223 mineros en Ucrania, luego evacuados",
+    "url": "https://www.lavanguardia.com/internacional/20261230/11719460/al-menos-10-muertos-en-la-region-rusa-de-kursk-tras-un-ataque-ucraniano.html",
+    "fecha": "2026-12-30T12:17:42+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "46bff3479eae",
+    "fuente": "eldiario",
+    "titulo": "Al menos 15 muertos tras un ataque ucraniano en la región rusa de Kursk",
+    "entradilla": "Las autoridades contabilizan al menos 40 personas heridas tras el bombardeo A Putin se le atraviesa el Donbás y Ucrania contraataca en un mal año para Rusia en el frente Al menos 15 personas han muerto en un ataque ucraniano contra la ciudad de Lgov de la región fronteriza rusa de Kursk, según ha informado en redes sociales el gobernador local, Alexandr Jinshtéin. “El número de muertos ha ascendid",
+    "url": "https://www.eldiario.es/internacional/15-muertos-ataque-ucraniano-region-rusa-kursk_1_13767341.html",
+    "fecha": "2026-12-30T18:31:44+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "e6286e23a317",
     "fuente": "heraldo",
-    "titulo": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
-    "entradilla": "Según los datos avanzados este miércoles por el Instituto Nacional de Estadística (INE).",
-    "url": "https://www.heraldo.es/noticias/economia/2026/12/30/datos-ipc-diciembre-carburantes-gasolina-ine-2026-2080846.html",
-    "fecha": "2026-12-30T10:07:05+01:00",
+    "titulo": "Mueren 15 personas y unas 40 resultan heridas en un ataque de Ucrania contra la región rusa de Kursk",
+    "entradilla": "La explosión ha afectado también una comisaría, matando a varios policías.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/mueren-15-personas-unas-40-resultan-heridas-ataque-ucrania-contra-region-rusa-kursk-2080992.html",
+    "fecha": "2026-12-30T18:34:36+01:00",
     "medio": "Heraldo de Aragón",
     "linea": "centro",
     "nota": 7
    },
    {
-    "id": "724de9e4f759",
-    "fuente": "larazon",
-    "titulo": "La subida de los precios se modera al 3,5% gracias a la bajada de los carburantes en el cierre del año",
-    "entradilla": "La inflación subyacente se mantiene en el 2,6%",
-    "url": "https://www.larazon.es/economia/la-subida-de-los-precios-se-modera-gracias-a-la-bajada-de-los-carburantes-en-el-cierre-del-ano_202612306b34b950e379b114e4e87b37.html",
-    "fecha": "2026-12-30T09:00:56+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 8.45
- },
- {
-  "id": "e4e3843a09",
-  "articulos": [
-   {
-    "id": "d44f08213720",
-    "fuente": "elpais",
-    "titulo": "Interior traslada a Sito Miñanco desde la cárcel pontevedresa de A Lama a la de Córdoba",
-    "entradilla": "El narco de Cambados está clasificado desde su reciente encarcelamiento como interno de “especial seguimiento”",
-    "url": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html",
-    "fecha": "2026-12-30T10:09:09+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "eec3490ab300",
-    "fuente": "lavanguardia",
-    "titulo": "Sito Miñanco, trasladado desde A Lama en Pontevedra a la cárcel de Córdoba",
-    "entradilla": "Entre esta tarde y el miércoles será trasladado al módulo 15, el correspondiente a los primeros grados, donde quedará ingresado",
-    "url": "https://www.lavanguardia.com/sucesos/20261230/11719253/sito-minanco-trasladado-lama-pontevedra-carcel-cordoba.html",
-    "fecha": "2026-12-30T03:07:10+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "476c6d4de871",
-    "fuente": "elconfidencial",
-    "titulo": "Prisiones envía a Sito Miñanco lejos de Galicia: a qué cárcel lo trasladan y por qué lo alejan de su tierra",
-    "entradilla": "Sito Miñanco fue detenido el pasado 6 de diciembre en la primera parte de la Operación Nemiña, que destapó un grupo criminal dedicado a introducir y distribuir cocaína desde Galicia, bajo el mando de José Ramón Prado Bugallo",
-    "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/",
-    "fecha": "2026-12-30T08:50:00+01:00",
-    "medio": "El Confidencial",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "3dd22f9cdf7c",
-    "fuente": "larazon",
-    "titulo": "Traslado de máxima seguridad para Sito Miñanco: abandona la cárcel de A Lama rumbo a Córdoba tras la incautación de 5,5 toneladas de cocaína en el Miño",
-    "entradilla": "Instituciones Penitenciarias decide mover al histórico narcotraficante gallego lejos de su entorno habitual mientras permanece en prisión provisional como interno de especial seguimiento por su presunta implicación en la operación Nemiña",
-    "url": "https://www.larazon.es/sociedad/traslado-maxima-seguridad-sito-minanco-abandona-carcel-lama-rumbo-cordoba-incautacion-55-toneladas-cocaina-mino_202612306b34ebd1187d0d4959c41a82.html",
-    "fecha": "2026-12-30T12:32:33+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 8.45
- },
- {
-  "id": "f0795b0a43",
-  "articulos": [
-   {
-    "id": "9b225c064e1e",
-    "fuente": "elpais",
-    "titulo": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-    "entradilla": "El ataque se produjo el 26 de diciembre y expuso las direcciones y fechas de nacimiento de los afectados, según el organismo",
-    "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-    "fecha": "2026-12-29T17:17:55+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "9b225c064e1e",
-    "fuente": "cincodias",
-    "titulo": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-    "entradilla": "El ataque se produjo el 26 de diciembre y expuso las direcciones y fechas de nacimiento de los afectados, según el organismo",
-    "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-    "fecha": "2026-12-29T17:17:55+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "ad708a574b3e",
-    "fuente": "eldiario",
-    "titulo": "La Agencia Tributaria alerta de un segundo acceso no autorizado a datos de los contribuyentes en menos de diez días",
-    "entradilla": "Entre los nuevos datos a los que se ha tenido acceso se encuentran domicilios fiscales y fechas de nacimiento, junto a nombres y apellidos La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales en su web La Agencia Tributaria ha informado este martes de un nuevo acceso no autorizado a datos de los contribuyentes a través de su página web, menos de diez días después de la ",
-    "url": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html",
-    "fecha": "2026-12-29T17:27:06+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "1f6a0c4452a1",
-    "fuente": "elespanol",
-    "titulo": "El segundo robo de datos en 20 días a la Agencia Tributaria dispara las alarmas sobre el secreto de los contribuyentes",
-    "entradilla": "Hacienda advierte que nadie debe pagar una presunta deuda fiscal ni intentar cobrar una devolución sin comprobar que la comunicación sea verdadera. Los autores de ambos asaltos podrían ser los mismos. Más información: La Agencia Tributaria avisa de otra brecha de ciberseguridad que ha expuesto datos personales de los ciudadanos",
-    "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261230/segundo-robo-datos-dias-agencia-tributaria-dispara-alarmas-secreto-contribuyentes/1003744510823_0.html",
-    "fecha": "2026-12-30T05:00:00+01:00",
-    "medio": "El Español",
+    "id": "0def6a7d071d",
+    "fuente": "theobjective",
+    "titulo": "Un ataque ucraniano en la región rusa de Kurks deja al menos 15 muertos y 40 heridos",
+    "entradilla": "Ucrania ha lanzado este miércoles un ataque contra la ciudad de Lgov, en la región fronteriza rusa de Kursk, que ha dejado al menos 15 muertos […]",
+    "url": "https://theobjective.com/internacional/2026-12-30/ucrania-region-kurks-muertos-heridos/",
+    "fecha": "2026-12-30T17:10:32+00:00",
+    "medio": "The Objective",
     "linea": "centro-derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 2,
-   "centro": 1,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 8.45
- },
- {
-  "id": "dc020a95f5",
-  "articulos": [
-   {
-    "id": "6763891976e3",
-    "fuente": "lavanguardia",
-    "titulo": "La Fiscalía pide cuatro años de prisión para José Elías por la construcción ilegal de su casa en Tiana",
-    "entradilla": "La fiscal reclama la demolición del edificio y de las construcciones auxiliares al tratarse de un espacio protegido",
-    "url": "https://www.lavanguardia.com/vida/20261230/11719485/fiscalia-pide-cuatro-anos-prision-jose-elias-construccion-ilegal-vivienda-tiana.html",
-    "fecha": "2026-12-30T12:51:11+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "f7329680b3a0",
-    "fuente": "eldiario",
-    "titulo": "La Fiscalía pide cuatro años de prisión para el empresario José Elías por construir su casa en un espacio protegido",
-    "entradilla": "El propietario de Audax Renovables y La Sirena edificó su mansión de 2.782 metros cuadrados sin disponer de licencia municipal. El ministerio público pide demoler la residencia y restituir los terrenos en caso de condena José Elías, el influencer de la lista Forbes que va al límite y reparte eslóganes para emprendedores La Fiscalía de Barcelona ha solicitado cuatro años de prisión para el empresar",
-    "url": "https://www.eldiario.es/catalunya/fiscalia-pide-cuatro-anos-prision-empresario-jose-elias-construir-casa-espacio-protegido_1_13766004.html",
-    "fecha": "2026-12-30T11:05:00+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "5e5d4713bf42",
-    "fuente": "abc",
-    "titulo": "La Fiscalía pide cuatro años de cárcel para el empresario José Elías por la presunta construcción ilegal de su vivienda",
-    "entradilla": "La Fiscalía ha solicitado cuatro años de cárcel para el empresario José Elías , presidente de Audax Renovables , por un delito urbanístico al construir, presuntamente, de forma ilegal una vivienda en un espacio natural protegido, según ha adelantado este miércoles El Periódico . Además de la prisión, la fiscal de Medio Ambiente de Barcelona, Laura Ricart , también ha pedido la demolición del edifi",
-    "url": "https://www.abc.es/espana/cataluna/fiscalia-pide-cuatro-anos-carcel-empresario-jose-20261230120255-nt.html",
-    "fecha": "2026-12-30T12:33:48+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "9dbbe01ab6a8",
-    "fuente": "mundodeportivo",
-    "titulo": "La Fiscalía solicita 4 años de cárcel para el empresario José Elías por un delito urbanístico",
-    "entradilla": "La fiscal de Medio Ambiente de Barcelona, Laura Ricart, ha solicitado cuatro años de prisión para el empresario José Elías, propietario del grupo de alimentación La Sirena y presidente y accionista de Audax Renovables , según ha avanzado el periodista Jesús G. Albalat en 'EL PERIÓDICO'. El millonario se enfrenta a un delito urbanístico tras la construcción ilegal de su vivienda, de 2.782 metros cu",
-    "url": "https://www.mundodeportivo.com/actualidad/20261230/1004268269/fiscalia-solicita-cuatro-anos-carcel-millonario-jose-elias-delito-urbanistico-jst-dct.html",
-    "fecha": "2026-12-30T11:16:02+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
     "nota": 6
    }
   ],
@@ -1179,62 +513,62 @@
   "relevancia": 8.4
  },
  {
-  "id": "f34617a002",
+  "id": "ce84991b94",
   "articulos": [
    {
-    "id": "2ce0e38accf6",
+    "id": "e101359f1f79",
     "fuente": "eldiario",
-    "titulo": "El Supremo archiva la querella de un abogado contra los jueces que descartaron imputar a Mazón por la dana",
-    "entradilla": "El auto recuerda que la resolución de los magistrados del Tribunal Superior de Justicia de la Comunitat Valenciana estaba \"fundada con arreglo a derecho\" y avala la actuación del fiscal Hemeroteca - El TSJ valenciano confirma su decisión de no investigar a Mazón por la dana La Sala de lo Penal del Tribunal Supremo (TS) ha archivado la querella presentada por la Asociación Preeminencia del Derecho ",
-    "url": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html",
-    "fecha": "2026-12-30T12:19:26+00:00",
+    "titulo": "El Gobierno de Ayuso recurre al Constitucional el decreto de vivienda por invasión de competencias",
+    "entradilla": "Sostiene que el texto, que se aprobó en la Diputación Permanente en noviembre, invade competencias autonómicas, les impone cargas económicas sin consentimiento y vulnera la \"seguridad jurídica\" La Diputación Permanente pone el colofón a la huelga con la aprobación del decreto Ley de vivienda La Comunidad de Madrid ha presentado este miércoles un recurso de inconstitucionalidad ante el Tribunal Con",
+    "url": "https://www.eldiario.es/madrid/gobierno-ayuso-recurre-constitucional-decreto-vivienda-gobierno-invasion-competencias_1_13766773.html",
+    "fecha": "2026-12-30T13:46:48+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "969440cfa087",
+    "id": "60ce1432397b",
     "fuente": "elespanol",
-    "titulo": "El Supremo avala la decisión del TSJ valenciano sobre Mazón por la dana: \"No hay indicio alguno de responsabilidad penal\"",
-    "entradilla": "El alto tribunal archiva una querella contra los jueces y el fiscal que rechazaron imputar al expresidente y defiende sus argumentos. Más información : El agresor de Mazón aporta a la jueza las ayudas que concedió el expresidente a su familia para alegar que sufrió la dana",
-    "url": "https://www.elespanol.com/valencia/20261230/supremo-avala-decision-tsj-valenciano-mazon-dana-no-indicio-alguno-responsabilidad-penal/1003744511272_0.html",
-    "fecha": "2026-12-30T13:16:56+01:00",
+    "titulo": "Ayuso lleva el decreto Maricarmen al Constitucional por invasión de competencias y comprometer sus cuentas",
+    "entradilla": "La Comunidad cuestiona las medidas de protección a inquilinos vulnerables, la suspensión de desahucios y las nuevas obligaciones de pago a las autonomías. Más información: Madrid invertirá 2,4 millones en el \"gran parque forestal del sur\": 300 hectáreas de espacios deportivos o parques",
+    "url": "https://www.elespanol.com/madrid/comunidad/20261230/ayuso-lleva-decreto-maricarmen-constitucional-invasion-competencias-comprometer-cuentas/1003744511657_0.html",
+    "fecha": "2026-12-30T15:33:11+01:00",
     "medio": "El Español",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "5c312dbcbd34",
-    "fuente": "theobjective",
-    "titulo": "El Tribunal Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
-    "entradilla": "El Tribunal Supremo ha avalado la decisión del Tribunal Suprerior de Justicia de la Comunidad Valenciana de no imputar al expresidente de la Generalitat, Carlos Mazón, […]",
-    "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-avala-mazon-dana-valencia/",
-    "fecha": "2026-12-30T12:38:11+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "2a063d262d57",
+    "id": "f08ae0c960bc",
     "fuente": "larazon",
-    "titulo": "El Supremo avala a los jueces que no imputaron a Mazón por la dana: \"No hay indicios de responsabilidad penal\"",
-    "entradilla": "Inadmite la querella interpuesta por prevaricación contra los magistrados del TSJ valenciano que declinaron imputar al expresidente de la Generalitat",
-    "url": "https://www.larazon.es/espana/supremo-avala-que-impute-mazon-dana-hay-indicios-responsabilidad-penal_202612306b34fa4aca3ee244ee101f4e.html",
-    "fecha": "2026-12-30T13:34:20+01:00",
+    "titulo": "Madrid recurre ante el Constitucional el decreto estatal de vivienda por invadir competencias",
+    "entradilla": "Asegura que impone cargas económicas sin consentimiento y vulnera la seguridad jurídica, la autonomía financiera y la igualdad",
+    "url": "https://www.larazon.es/madrid/madrid-recurre-constitucional-decreto-estatal-vivienda-invadir-competencias_202612306b34f999a7447d0a78cec8ab.html",
+    "fecha": "2026-12-30T13:35:15+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "ce61edc498ab",
+    "id": "53aca553c2fc",
     "fuente": "eldebate",
-    "titulo": "El Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
+    "titulo": "Ayuso consuma su amenaza y lleva al Constitucional el decreto Maricarmen por invasión de competencias",
     "entradilla": "",
-    "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/supremo-avala-no-imputar-carlos-mazon-dana-valencia_496638.html",
-    "fecha": "2026-12-30T13:13:44+01:00",
+    "url": "https://www.eldebate.com/espana/madrid/20261230/ayuso-consuma-amenaza-lleva-constitucional-decreto-maricarmen-invasion-competencias_496649.html",
+    "fecha": "2026-12-30T13:10:35+01:00",
     "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
+   },
+   {
+    "id": "4f81baadf448",
+    "fuente": "libertaddigital",
+    "titulo": "Ayuso recurre ante el Constitucional el decreto Maricarmen",
+    "entradilla": "La Comunidad entiende que invade sus competencias y vulnera la seguridad jurídica y la autonomía financiera.",
+    "url": "https://www.libertaddigital.com/madrid/2026-12-30/ayuso-recurre-ante-el-constitucional-el-decreto-maricarmen-7511230/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-30T13:27:20+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
    }
   ],
   "cobertura": {
@@ -1243,51 +577,266 @@
    "derecha": 4
   },
   "vertical": null,
-  "relevancia": 7.74
+  "relevancia": 7.7
  },
  {
-  "id": "133d8f1281",
+  "id": "474f93187c",
   "articulos": [
    {
-    "id": "d681deb1d552",
-    "fuente": "elpais",
-    "titulo": "‘Pasapalabra’ vive uno de sus momentos más emocionantes: las lágrimas de David Trigo ante la eliminación de su rival",
-    "entradilla": "El concurso de Antena 3 despide a Sergio Lapuente tras 20 entregas",
-    "url": "https://elpais.com/television/2026-12-30/pasapalabra-vive-uno-de-sus-momentos-mas-emocionantes-las-lagrimas-de-david-trigo-ante-la-eliminacion-de-su-rival.html",
-    "fecha": "2026-12-30T08:45:25+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "35e183d0f422",
-    "fuente": "elcorreo",
-    "titulo": "Las lágrimas de David en 'Pasapalabra': «Ha dejado un vacío muy grande»",
-    "entradilla": "",
-    "url": "https://www.elcorreo.com/gente-estilo/lagrimas-david-pasapalabra-dejado-vacio-grande-20261230081323-nt.html",
-    "fecha": "2026-12-30T08:13:23+01:00",
-    "medio": "El Correo",
-    "linea": "centro-derecha",
+    "id": "1cc92dd34195",
+    "fuente": "heraldo",
+    "titulo": "Trump y Putin hablan de Cuba y se felicitan las fiestas tras primera fase de canje de prisioneros entre Rusia y Ucrania",
+    "entradilla": "Ambos países completaron este miércoles el canje de 700 prisioneros, 350 por cada bando, en la frontera entre Ucrania y Bielorrusia.",
+    "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/trump-habla-putin-primera-fase-canje-prisioneros-rusia-ucrania-2080952.html",
+    "fecha": "2026-12-30T16:05:44+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
     "nota": 7
    },
    {
-    "id": "b9512f26c4c6",
+    "id": "cb8a52e35a9e",
+    "fuente": "elespanol",
+    "titulo": "Trump asegura que a Putin \"le gustaría terminar la guerra\" tras el reciente canje de prisioneros entre Rusia y Ucrania",
+    "entradilla": "Moscú y Kiev han iniciado este miércoles la primera fase de la liberación de cientos de soldados tras un acuerdo facilitado por EEUU. Más información: La extraña disculpa del Kremlin: Putin confirma a Finlandia que el misil de crucero era ruso y asegura que se desvió por error",
+    "url": "https://www.elespanol.com/mundo/america/eeuu/20261230/trump-asegura-putin-gustaria-terminar-guerra-reciente-canje-prisioneros-rusia-ucrania/1003744511775_0.html",
+    "fecha": "2026-12-30T17:18:16+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "d964221d26e5",
+    "fuente": "theobjective",
+    "titulo": "Trump tiene la «firme impresión» de que a Putin «le gustaría poner fin a la guerra» en Ucrania",
+    "entradilla": "El presidente de Estados Unidos, Donald Trump, ha dicho haber mantenido este miércoles una conversación telefónica sobre Ucrania con su homólogo ruso, Vladimir Putin, a quien, […]",
+    "url": "https://theobjective.com/internacional/2026-12-30/trump-impresion-fin-guerra-ucrania/",
+    "fecha": "2026-12-30T18:35:51+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "909b631d0009",
+    "fuente": "larazon",
+    "titulo": "Putin y Trump hablan por teléfono de Ucrania y Cuba y se felicitan las fiestas",
+    "entradilla": "Por iniciativa del Kremlin, los dos líderes intercambiaron felicitaciones y desearon a los pueblos de ambos países \"prosperidad y todo lo mejor\"",
+    "url": "https://www.larazon.es/internacional/putin-trump-hablan-telefono-ucrania-cuba-felicitan-fiestas_202612306b353db3187d0d4959c47c56.html",
+    "fecha": "2026-12-30T18:22:19+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "aa985e878abc",
+    "fuente": "libertaddigital",
+    "titulo": "Trump, tras hablar con Putin: \"Tengo la impresión de que le gustaría poner fin a la guerra de Ucrania\"",
+    "entradilla": "Está previsto que en enero se celebre en Abu Dabi una nueva ronda de conversaciones trilaterales para poner fin a la guerra de Ucrania.",
+    "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-30/trump-tras-hablar-con-putin-tengo-la-impresion-de-que-le-gustaria-poner-fin-a-la-guerra-de-ucrania-7511343/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-30T18:38:18+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 4
+  },
+  "vertical": null,
+  "relevancia": 7.7
+ },
+ {
+  "id": "e09594ac6f",
+  "articulos": [
+   {
+    "id": "ab6a33db4c65",
+    "fuente": "heraldo",
+    "titulo": "El Tribunal Supremo no ve delito de Pedro Sánchez en las revelaciones de Carles Puigedmont sobre la amnistía",
+    "entradilla": "La Sala archiva la denuncia de Manos Limpias tras las confesiones en prensa del expresident y recuerda que \"no basta con una sospecha subjetiva\" para investigar.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/tribunal-supremo-no-ve-delito-pedro-sanchez-las-revelaciones-carles-puigedmont-sobre-amnistia-2080950.html",
+    "fecha": "2026-12-30T15:59:58+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "3b376f108182",
     "fuente": "20minutos",
-    "titulo": "Lágrimas en 'Pasapalabra' tras la eliminación de Sergio Lapuente después de 20 programas",
-    "entradilla": "El concursante ha abandonado el programa tras fallar la palabra 'delfín' en 'La Silla Azul', una eliminación que ha emocionado especialmente a su compañero.",
-    "url": "https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html",
-    "fecha": "2026-12-30T12:36:48+01:00",
+    "titulo": "El Supremo no ve indicios de delito de Pedro Sánchez en las revelaciones sobre la amnistía de Puigdemont",
+    "entradilla": "El alto tribunal archiva la denuncia de Manos Limpias tras considerar que las revelaciones de Puigdemont no aportan indicios de delito.",
+    "url": "https://www.20minutos.es/nacional/supremo-no-ve-indicios-delito-sanchez-las-relevaciones-puigdemont-sobre-amnistia_7079187_0.html",
+    "fecha": "2026-12-30T16:11:29+01:00",
     "medio": "20minutos",
     "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "f56f07be1561",
+    "fuente": "theobjective",
+    "titulo": "El Supremo no ve delito de Sánchez en las revelaciones de Puigdemont sobre la amnistía",
+    "entradilla": "El Tribunal Supremo ha rechazado investigar al presidente del Gobierno en funciones, Pedro Sánchez, en relación con las últimas revelaciones del expresidente de la Generalitat Carles […]",
+    "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-delito-sanchez-revelaciones-puigedmont/",
+    "fecha": "2026-12-30T16:53:16+00:00",
+    "medio": "The Objective",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "731e2fbff4ac",
+    "fuente": "eldebate",
+    "titulo": "El Supremo rechaza investigar a Sánchez por las revelaciones de Puigdemont sobre la amnistía",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/espana/20261230/supremo-rechaza-investigar-sanchez-revelaciones-puigdemont-sobre-amnistia_496716.html",
+    "fecha": "2026-12-30T15:53:51+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "9d1b9b9e70cf",
+    "fuente": "libertaddigital",
+    "titulo": "El Supremo descarta imputar a Sánchez por la Amnistía a pesar de Puigdemont pero apela a la responsabilidad política",
+    "entradilla": "Inadmite la denuncia recordando que ya se archivó su posible actuación ilícita por la falta de hechos de prueba que permitan demostrar la ilegalidad.",
+    "url": "https://www.libertaddigital.com/espana/2026-12-30/el-supremo-descarta-imputar-a-sanchez-por-la-amnistia-a-pesar-de-puigdemont-pero-apela-a-la-responsabilidad-politica-7511340/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-30T18:37:45+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 7.7
+ },
+ {
+  "id": "995abf2f32",
+  "articulos": [
+   {
+    "id": "4ed9ca67d4f4",
+    "fuente": "as",
+    "titulo": "Fulham - Arsenal, en directo: Premier League, hoy en vivo",
+    "entradilla": "Fulham - Arsenal, en directo: Premier League, hoy en vivo",
+    "url": "https://as.com/futbol/internacional/fulham-arsenal-en-directo-premier-league-hoy-en-vivo-f202612-n/",
+    "fecha": "2026-12-30T19:11:53+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "dc4201213ac3",
+    "fuente": "mundodeportivo",
+    "titulo": "Aston Villa - Liverpool, en directo",
+    "entradilla": "",
+    "url": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268123/aston-villa-liverpool-directo-premier-league.html",
+    "fecha": "2026-12-30T20:15:00+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
     "nota": 6
    }
   ],
   "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 1
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 0
   },
-  "vertical": null,
-  "relevancia": 7.4
+  "vertical": "deportes",
+  "relevancia": 3.2
+ },
+ {
+  "id": "5bb65b8c67",
+  "articulos": [
+   {
+    "id": "5bb65b8c67c8",
+    "fuente": "as",
+    "titulo": "Sekulic se quema en el Bósforo",
+    "entradilla": "En una actuación humillante para su afición, los azulgrana, con su entrenador al borde de la destitución, cierran el año arrastrándose contra el Efes de Laso: 101-75. Las próximas horas podrían traer decisiones drásticas en la sección.",
+    "url": "https://as.com/baloncesto/euroliga/sekulic-se-quema-en-el-bosforo-f202612-n/",
+    "fecha": "2026-12-30T19:29:09+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": "deportes",
+  "relevancia": 2.2
+ },
+ {
+  "id": "11a238360d",
+  "articulos": [
+   {
+    "id": "11a238360d52",
+    "fuente": "as",
+    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+    "entradilla": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+    "url": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+    "fecha": "2026-12-30T20:07:33+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": "deportes",
+  "relevancia": 2.2
+ },
+ {
+  "id": "5859e7fa94",
+  "articulos": [
+   {
+    "id": "5859e7fa942a",
+    "fuente": "hola",
+    "titulo": "Katherine Schwarzenegger’s postpartum advice: Here’s what she thinks about accepting help and setting boundaries",
+    "entradilla": "Katherine Schwarzenegger shared postpartum advice with a first-time mom in labor, explaining why accepting help and saying no to a newborn visit can go hand in hand",
+    "url": "https://www.hola.com/us/celebrities/20261230943767/katherine-schwarzeneggers-postpartum-advice/",
+    "fecha": "2026-12-30T19:36:57+00:00",
+    "medio": "¡Hola!",
+    "linea": "sin-linea",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": "corazon",
+  "relevancia": 2.0
+ },
+ {
+  "id": "109280c4b2",
+  "articulos": [
+   {
+    "id": "109280c4b2a6",
+    "fuente": "hola",
+    "titulo": "Who will play Lisa Marie Presley in the ‘Michael’ sequel? What we know about the next chapter",
+    "entradilla": "The sequel could offer audiences a glimpse into a very different chapter of the superstar's life.",
+    "url": "https://www.hola.com/us/entertainment/20261230943766/who-will-play-lisa-marie-presley-in-michael-sequel/",
+    "fecha": "2026-12-30T19:34:44+00:00",
+    "medio": "¡Hola!",
+    "linea": "sin-linea",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": "corazon",
+  "relevancia": 2.0
  }
 ]
