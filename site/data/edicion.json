@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:56:38+00:00",
+ "actualizado": "2026-12-30T20:23:35+00:00",
  "noticias": [
   {
    "titular": "Estados Unidos bombardea una instalación militar y un astillero en La Habana",
@@ -5288,12 +5288,20 @@
      "mirada": "centro",
      "titulo": "El ataque de Trump socava el 'trono' de la cerveza española en Cuba",
      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ataque-trump-socava-trono-cerveza-espanola-cuba_7078764_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump envía una carta al Congreso para notificar el ataque a Cuba del pasado lunes",
+     "url": "https://theobjective.com/internacional/2026-12-30/trump-carta-congreso-ataque-cuba/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
     "centro": 2,
-    "derecha": 3
+    "derecha": 4
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg/1280px-United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6079,12 +6087,68 @@
      "mirada": "derecha",
      "titulo": "Tragedia en Brasil: mueren tres personas y desaparece el portero del Santos tras un accidente náutico",
      "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-30/buscan-a-diogenes-vinicius-portero-del-santos-tras-el-accidente-de-dos-lanchas-en-buzios-que-costo-la-vida-a-su-hijo-7511042/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Diógenes Vinicius, portero del Santos, en un accidente marítimo en Río de Janeiro",
+     "url": "https://elpais.com/deportes/2026-12-30/muere-diogenes-vinicius-portero-del-club-santos-en-un-accidente-maritimo-en-rio-de-janeiro.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Diogenes Vinicius da Silva, portero del Santos, tras un accidente mortal de barco",
+     "url": "https://www.eldiario.es/spin/deportes/muere-diogenes-vinicius-da-silva-portero-santos-accidente-mortal-barco-pm_1_13766752.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Conmoción en Brasil: muere el portero del Santos, Diógenes Vinicius da Silva, tras un accidente de dos lanchas en el mar",
+     "url": "https://www.heraldo.es/noticias/deportes/2026/12/30/muere-portero-santos-diogenes-vinicius-da-silva-conmocion-brasil-accidente-lanchas-mar-2080935.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Tragedia en Brasil: muere Diógenes Vinícius, portero del Santos, junto a su hijo de 11 meses en un accidente náutico",
+     "url": "https://www.elespanol.com/deportes/futbol/20261230/tragedia-brasil-desaparece-diogenes-vinicius-portero-companero-neymar-santos-accidente-nautico/1003744511029_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere el portero del Santos brasileño en un accidente marítimo",
+     "url": "https://www.eldebate.com/deportes/futbol/20261230/hallan-vida-cuerpo-portero-santos-brasileno-murio-accidente-maritimo_496702.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El fútbol brasileño consternado por la muerte de portero del Santos",
+     "url": "https://www.mundodeportivo.com/futbol/20261230/1004268398/futbol-brasileno-consternado-muerte-portero-santos.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Hallan muerto al portero del Santos Diógenes Vinicius tras un accidente marítimo en Brasil",
+     "url": "https://www.diariodesevilla.es/deportes/diogenes-vinicius-portero-santos-hallado_0_2008847838.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 1
+    "izquierda": 2,
+    "centro": 6,
+    "derecha": 3
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Vila_Belmiro_pre-match_Santos_vs_Gr%C3%AAmio_2021.jpg/1280px-Vila_Belmiro_pre-match_Santos_vs_Gr%C3%AAmio_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6726,11 +6790,27 @@
      "mirada": "derecha",
      "titulo": "Sánchez reaparece viajando en Falcon a Francia para poner flores en la tumba de Azaña",
      "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/sanchez-reaparece-viajando-en-falcon-a-francia-para-poner-flores-en-la-tumba-de-azana-7511175/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Pedro Sánchez participa en Montauban (Francia) en un homenaje a Manuel Azaña, en el último viaje como presidente de Gobierno",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/sanchez-participa-montauban-francia-homenaje-manuel-azana-2080919.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Sánchez regresa a la tumba de Azaña en uno de sus últimos actos como presidente",
+     "url": "https://www.infolibre.es/politica/sanchez-regresa-tumba-azana-ultimos-actos-presidente_1_2243735.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
+    "izquierda": 2,
+    "centro": 4,
     "derecha": 7
    },
    "imagen": null,
@@ -6857,11 +6937,19 @@
      "mirada": "derecha",
      "titulo": "Muere el actor Carlos Robles, de 'Águila Roja' o 'El ministerio del tiempo', tras caer de un tejado",
      "url": "https://www.libertaddigital.com/cultura/cine/2026-12-30/muere-el-actor-carlos-robles-de-aguila-roja-o-el-ministerio-del-tiempo-tras-caer-de-un-tejado-7511019/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere el actor Carlos Robles ('Águila Roja') a los 46 años tras caer desde un tejado",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261230/1004268320/muere-actor-carlos-robles-aguila-roja-entrevias-46-anos-caer-tejado-dct.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 4,
+    "centro": 5,
     "derecha": 4
    },
    "imagen": null,
@@ -7000,11 +7088,19 @@
      "mirada": "centro",
      "titulo": "Móra la Nova aspira a convertirse en el gran centro de IA de España",
      "url": "https://www.diariodesevilla.es/tecnologia/mora-nova-aspira-convertirse-gran_0_2008845932.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
+     "url": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 4,
+    "centro": 5,
     "derecha": 2
    },
    "imagen": {
@@ -7352,12 +7448,44 @@
      "mirada": "derecha",
      "titulo": "El jefe de IA de Meta llama \"imbéciles\" a los humanos y opina que la tecnología los acabará sustituyendo",
      "url": "https://www.elespanol.com/omicrono/20261230/jefe-ia-meta-llama-imbeciles-humanos-opina-tecnologia-acabara-sustituyendo/1003744510925_0.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Alexandr Wang, jefe de IA de Meta a los 29 años, llama \"retrasados\" a los humanos",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos",
+     "url": "https://www.heraldo.es/noticias/comunicacion/2026/12/30/jefe-ia-meta-disculpa-llamar-retrasados-humanos-2080982.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El jefe de IA de Meta se disculpa tras hablar de un futuro en el que la IA nos sustituirá en el trabajo",
+     "url": "https://www.20minutos.es/tecnologia/inteligencia-artificial/alexandr-wang-jefe-ia-meta-disculpa-llamar-estupidos-humanos_7079057_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Se filtra un audio del jefe de IA de Meta llamando «estúpidos» y «retrasados» a los humanos",
+     "url": "https://www.eldebate.com/tecnologia/20261230/filtra-audio-jefe-ia-meta-llamando-estupidos-retrasados-humanos_496744.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 1,
-    "derecha": 2
+    "centro": 3,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7761,12 +7889,44 @@
      "mirada": "centro",
      "titulo": "La Fiscalía solicita 4 años de cárcel para el empresario José Elías por un delito urbanístico",
      "url": "https://www.mundodeportivo.com/actualidad/20261230/1004268269/fiscalia-solicita-cuatro-anos-carcel-millonario-jose-elias-delito-urbanistico-jst-dct.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Fiscalía pide 4 años de prisión para el empresario José Elías por levantar su casa en suelo protegido",
+     "url": "https://elpais.com/espana/catalunya/2026-12-30/la-fiscalia-pide-4-anos-de-prision-para-el-empresario-jose-elias-por-levantar-su-casa-en-suelo-protegid.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Piden cuatro años de cárcel para José Elías, propietario de La Sirena, por levantar su mansión en suelo protegido",
+     "url": "https://www.20minutos.es/cataluna/barcelona/piden-cuatro-anos-carcel-para-empresario-jose-elias-dueno-sirena-por-levantar-su-mansion-suelo-protegido_7079238_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Fiscalía pide 4 años para el empresario José Elías por construir su casa en espacio protegido",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-30/fiscalia-empresario-jose-elias-contruir-casa/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Fiscalía pide 4 años de cárcel para José Elías, el propietario de La Sirena, por levantar su casa en suelo protegido",
+     "url": "https://www.eldebate.com/espana/20261230/fiscalia-pide-4-anos-carcel-jose-elias-propietario-sirena-levantar-casa-suelo-protegido_496770.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
+    "izquierda": 2,
+    "centro": 3,
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7886,12 +8046,44 @@
      "mirada": "derecha",
      "titulo": "El Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
      "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/supremo-avala-no-imputar-carlos-mazon-dana-valencia_496638.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Supremo archiva una denuncia contra los jueces que rechazaron investigar a Mazón",
+     "url": "https://www.lavanguardia.com/politica/20261230/11719604/supremo-archiva-denuncia-jueces-rechazaron-investigar-mazon.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Revés en el Supremo para la querella contra los jueces que no investigaron a Carlos Mazón por la dana: qué se les reprochaba y por qué no prospera",
+     "url": "https://www.elconfidencial.com/espana/2026-12-30/supremo-archiva-denuncia-tsj-valencia-1tps_4496466/"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Supremo rechaza investigar a los jueces que no imputaron a Mazón por la dana",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/supremo-rechaza-investigar-jueces-imputaron-mazon-dana-20261230135614-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Supremo avala la decisión de no imputar a Carlos Mazón por la dana: \"No podía ser otra\"",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/supremo-avala-decision-imputar-carlos-mazon-dana-valencia-2080959.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 0,
-    "derecha": 4
+    "centro": 3,
+    "derecha": 5
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
