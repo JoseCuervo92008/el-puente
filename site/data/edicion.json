@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:25:34+00:00",
+ "actualizado": "2026-12-30T06:53:35+00:00",
  "noticias": [
   {
    "titular": "El candidato estudiantil Radomir Saicic gana las presidenciales de Serbia con cerca del 83 % de los votos",
@@ -323,11 +323,19 @@
      "mirada": "derecha",
      "titulo": "Abascal pide a Feijóo «garantías» de que habrá «un Gobierno y no dos» si Vox entra",
      "url": "https://www.eldebate.com/espana/20261229/abascal-pide-feijoo-garantias-habra-gobierno-no-dos-vox-entra_496320.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El acuerdo de PP y Vox entra en terreno incierto: Feijóo empuja para gobernar juntos pero Abascal no descarta un apoyo \"ley a ley\"",
+     "url": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 5,
+    "centro": 6,
     "derecha": 6
    },
    "imagen": {
@@ -1942,11 +1950,19 @@
      "mirada": "centro",
      "titulo": "Ayuso carga contra quienes critican el ataque militar de Estados Unidos contra Cuba",
      "url": "https://www.mundodeportivo.com/actualidad/20261229/1004267824/ayuso-carga-quienes-critican-ataque-militar-estados-unidos-cuba-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Comercio de drones entre España y Cuba en el foco de la tensión con Estados Unidos",
+     "url": "https://www.diariodesevilla.es/espana/comercio-drones-espana-cuba-foco_0_2008839957.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 7,
+    "centro": 8,
     "derecha": 3
    },
    "imagen": {
@@ -3739,12 +3755,20 @@
      "mirada": "centro",
      "titulo": "Muere en Roma a los 96 años el cardenal español Julián Herranz, que trabajó para 7 papas",
      "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/muere-roma-96-cardenal-espanol-julian-herranz-trabajo-7-papas-2080696.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Fallece en Roma a los 96 años Julián Herranz, el cardenal español más veterano",
+     "url": "https://www.elcorreo.com/sociedad/fallece-roma-anos-julian-herranz-cardenal-espanol-20261230010138-nt.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 3,
-    "derecha": 5
+    "derecha": 6
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -4994,12 +5018,20 @@
      "mirada": "derecha",
      "titulo": "Feijóo propone la semana del 11 de enero para la investidura y pide a Abascal una coalición de Gobierno",
      "url": "https://www.libertaddigital.com/espana/politica/2026-12-29/feijoo-propone-la-semana-del-11-de-enero-para-la-investidura-y-pide-a-abascal-una-coalicion-de-gobierno-7510880/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo, candidato a la investidura",
+     "url": "https://www.eldebate.com/opinion/20261229/feijoo-candidato-investidura_496381.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
     "centro": 6,
-    "derecha": 4
+    "derecha": 5
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -5538,12 +5570,20 @@
      "mirada": "derecha",
      "titulo": "Se cierra el caso Prestige tras un acuerdo con la aseguradora más de 24 años después de la catástrofe",
      "url": "https://www.eldebate.com/espana/galicia/20261229/cierra-caso-prestige-acuerdo-aseguradora-24-anos-despues-catastrofe_496484.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un acuerdo extrajudicial pone fin al caso del Prestige 24 años más tarde",
+     "url": "https://www.larazon.es/sociedad/acuerdo-extrajudicial-pone-fin-caso-prestige-24-anos-mas-tarde_202612296b341cafa7447d0a78ce31ff.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 2,
-    "derecha": 3
+    "derecha": 4
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mux%C3%ADa_Costa_da_Morte_camino_de_madera_a_la_playa.jpg/1280px-Mux%C3%ADa_Costa_da_Morte_camino_de_madera_a_la_playa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
