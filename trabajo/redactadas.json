@@ -1,613 +1,631 @@
 {
- "e09594ac6f": {
-  "titular": "El Supremo archiva la denuncia contra Sánchez por las revelaciones de Puigdemont sobre la amnistía",
-  "entradilla": "El Tribunal Supremo ha rechazado investigar al presidente del Gobierno en funciones. Considera que lo contado por Carles Puigdemont en la prensa no aporta indicios de delito.",
+ "f8d7b34323": {
+  "titular": "Una explosión en una vivienda de Carabanchel, en Madrid, deja nueve heridos, cuatro de ellos policías",
+  "entradilla": "La explosión ocurrió hacia las 20:00 del miércoles 30 de diciembre en la calle Mercedes Arteaga. Una mujer fue trasladada al hospital y el resto recibió atención en el lugar.",
   "que_ha_pasado": [
-   "La denuncia la presentó Manos Limpias después de unas declaraciones de Puigdemont a la prensa sobre la amnistía (Heraldo de Aragón).",
-   "La Sala recuerda que «no basta con una sospecha subjetiva» para abrir una investigación (Heraldo de Aragón).",
-   "El tribunal ya había archivado antes una actuación por el mismo asunto, por falta de pruebas que demostraran una ilegalidad (Libertad Digital).",
-   "La resolución remite al terreno de la responsabilidad política, según Libertad Digital."
+   "La explosión y el incendio posterior afectaron a tres viviendas (El Debate).",
+   "Entre los nueve heridos hay cuatro policías (La Vanguardia, La Razón) y dos menores (El Debate).",
+   "Una mujer con un traumatismo craneoencefálico moderado y quemaduras leves fue llevada al Hospital de Getafe (La Razón, Libertad Digital).",
+   "Los bomberos rescataron a cinco vecinos: cuatro del piso afectado y uno de la quinta planta (El País)."
   ],
-  "por_que_importa": "Cierra esta vía penal contra el presidente en funciones por la amnistía. El debate sobre cómo se negoció la ley queda en el terreno político.",
-  "categoria": "justicia",
+  "por_que_importa": "Afecta a los vecinos del edificio y a los agentes que intervinieron. Las informaciones consultadas no indican la causa de la explosión.",
+  "categoria": "sucesos",
   "etiquetas": [
-   "tribunal supremo",
-   "pedro sánchez",
-   "carles puigdemont",
-   "amnistía",
-   "manos limpias"
+   "madrid",
+   "carabanchel",
+   "explosión",
+   "bomberos",
+   "policía"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Suceso con nueve heridos, limitado a un edificio.",
+  "ambito": "local",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 30-12-2026: rescate de cinco vecinos y personas intoxicadas por humo.",
+    "url": "https://elpais.com/espana/madrid/2026-12-30/una-explosion-en-una-vivienda-de-madrid-deja-nueve-intoxicados-por-humo-y-una-mujer-hospitalizada.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 30-12-2026: hora, lugar y número de heridos.",
+    "url": "https://www.lavanguardia.com/local/madrid/20261230/11719855/nueve-heridos-cuatro-policias-explosion-vivienda-madrid.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Debate, 30-12-2026: tres viviendas afectadas y dos menores entre los heridos.",
+    "url": "https://www.eldebate.com/espana/madrid/20261230/explosion-e-incendio-carabanchel-deja-nueve-heridos-entre-ellos-cuatro-policias-dos-menores-afecta-tres-viviendas_496834.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital, 31-12-2026: traslado de una mujer al Hospital de Getafe.",
+    "url": "https://www.libertaddigital.com/madrid/2026-12-31/nueve-heridos-entre-ellos-cuatro-policias-en-una-explosion-en-una-vivienda-de-carabanchel-7511386/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Bomberos Madrid camión",
+  "aviso": "Los medios describen el balance de forma distinta: El País habla de nueve intoxicados por humo y una mujer hospitalizada; los demás, de nueve heridos en total."
+ },
+ "5d6d372efb": {
+  "titular": "La San Silvestre Vallecana reúne hoy a 42.000 corredores en Madrid, con cortes de tráfico",
+  "entradilla": "La carrera popular de 10 kilómetros se celebra este jueves 31 de diciembre entre el Bernabéu y Vallecas. Es la primera edición sin su creador, Sabugueiro.",
+  "que_ha_pasado": [
+   "Participan 42.000 atletas entre la prueba popular y la de élite (Marca).",
+   "El recorrido popular tiene 10 kilómetros y une dos estadios de fútbol de la capital (ABC).",
+   "En la élite figuran, entre otros, Jimmy Gressier, Klara Luka, Marta García, Jesús Ramos y Laura Luengo (Marca).",
+   "Hay calles cortadas al tráfico durante el día; las primeras restricciones empezaron el miércoles (El Confidencial).",
+   "Decenas de localidades de Aragón celebran también su propia San Silvestre (Heraldo de Aragón)."
+  ],
+  "por_que_importa": "Quien se mueva hoy por Madrid debe contar con calles cortadas. Es una de las carreras populares más multitudinarias de España.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "san silvestre vallecana",
+   "atletismo",
+   "madrid",
+   "tráfico",
+   "nochevieja"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Moviliza a 42.000 corredores y altera el tráfico de Madrid durante un día.",
+  "ambito": "local",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El Confidencial, 31-12-2026: horarios, zonas y calles cortadas.",
+    "url": "https://www.elconfidencial.com/espana/madrid/2026-12-31/1qrt-cortes-trafico-madrid-hoy-nochevieja-san-silvestre-calles-horarios_4494756/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC, 31-12-2026: recorrido de la prueba popular.",
+    "url": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Marca, 30-12-2026: participantes y recuerdo a su creador.",
+    "url": "https://www.marca.com/atletismo/san-silvestre-vallecana/2026/12/30/san-silvestre-2026-memoria-sabugueiro.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón, 30-12-2026: guía de las San Silvestre aragonesas.",
+    "url": "https://www.heraldo.es/noticias/deportes/2026/12/30/guia-todas-las-san-silvestre-aragonesas-horarios-recorridos-localidades-2080845.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "San Silvestre Vallecana",
+  "aviso": null
+ },
+ "f0509ba809": {
+  "titular": "El empleo público sube en casi 70.000 personas en un año y llega a 3,7 millones de trabajadores",
+  "entradilla": "El dato es del tercer trimestre de 2026 y procede de una nueva estadística de Hacienda. Es la primera que cuenta de forma homogénea a quienes trabajan en administraciones y empresas públicas.",
+  "que_ha_pasado": [
+   "Las administraciones y empresas públicas sumaban 3,7 millones de trabajadores en el tercer trimestre (El País).",
+   "Son casi 70.000 más que un año antes (El País).",
+   "Hacienda estrena con estos datos una estadística que permite comparar todas las administraciones con el mismo criterio (El País).",
+   "En Castilla y León hay 226.542 empleados públicos, un 1,39 % más que hace un año (La Razón).",
+   "La administración autonómica concentra el 54,8 % de los trabajadores públicos en esa comunidad (La Razón)."
+  ],
+  "por_que_importa": "El empleo público sostiene servicios como la sanidad y la educación, y se paga con impuestos. Una estadística homogénea permite debatir su tamaño con datos comparables.",
+  "categoria": "economia",
+  "etiquetas": [
+   "empleo público",
+   "ministerio de hacienda",
+   "administraciones públicas",
+   "castilla y león",
+   "estadística"
   ],
   "impacto": 6,
-  "impacto_motivo": "Afecta al presidente en funciones y a una ley de gran alcance, aunque no cambia la situación legal.",
+  "impacto_motivo": "Afecta a 3,7 millones de trabajadores y al gasto público, aunque el dato no cambia ninguna norma.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "El archivo confirma que negociar una ley con otros partidos es política, no un delito. También muestra que las denuncias basadas en noticias de prensa no deben servir para mantener a un gobernante bajo sospecha.",
-   "centro": "El tribunal responde solo a si hay indicios de delito, y dice que no. Que no haya delito no resuelve si la negociación se explicó con transparencia a los ciudadanos, algo que corresponde valorar al Parlamento y a los votantes.",
-   "derecha": "Que no haya delito no significa que la conducta sea aceptable. Si la amnistía se pactó a cambio de votos, el Gobierno debe dar explicaciones y asumir una responsabilidad política, aunque los jueces no puedan actuar."
+   "izquierda": "Más plantilla pública puede significar más médicos, profesores y cuidadores, y menos listas de espera. El dato debe leerse junto a las necesidades de una población que crece y envejece.",
+   "centro": "La cifra total no dice si el aumento está justificado: falta saber en qué servicios se ha contratado y con qué resultados. Disponer de una estadística homogénea es un avance para poder evaluarlo.",
+   "derecha": "Cada puesto público es un gasto estable que pagan familias y empresas. Antes de ampliar plantillas conviene medir la productividad, eliminar duplicidades y reforzar solo los servicios esenciales."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Probablemente respetará la decisión judicial y mantendrá que la amnistía fue un pago político por la investidura."
+    "argumento": "Probablemente pedirá revisar la eficiencia del gasto y dar prioridad a servicios como la sanidad; también gobierna comunidades que contratan personal público."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Previsiblemente verá en el archivo la prueba de que la ley se tramitó dentro de la legalidad."
+    "argumento": "Previsiblemente presentará el aumento como un refuerzo de los servicios públicos y destacará la transparencia de la nueva estadística."
    },
    {
     "partido": "vox",
     "postura": "en contra",
-    "argumento": "Es probable que critique el archivo, porque siempre ha defendido que la amnistía debía tener consecuencias penales."
+    "argumento": "Suele defender una administración más pequeña y criticar las duplicidades del Estado autonómico."
    },
    {
     "partido": "sumar",
     "postura": "a favor",
-    "argumento": "Apoyó la amnistía y suele rechazar que se lleven a los tribunales decisiones políticas."
+    "argumento": "Defiende ampliar las plantillas públicas y reducir la temporalidad."
    },
    {
     "partido": "podemos",
     "postura": "a favor",
-    "argumento": "Apoyó la amnistía y suele denunciar el uso de los tribunales contra rivales políticos."
+    "argumento": "Defiende reforzar los servicios públicos con más personal y gestión directa."
    }
   ],
   "pruebas": [
    {
-    "tipo": "judicial",
-    "descripcion": "Resolución de la Sala de lo Penal del Tribunal Supremo que inadmite la denuncia. No hemos tenido acceso al texto; se conoce por la prensa.",
+    "tipo": "datos",
+    "descripcion": "Nueva estadística de empleo público del Ministerio de Hacienda, tercer trimestre de 2026. No hemos tenido acceso al documento; se conoce por la prensa.",
     "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón, 30-12-2026: archivo de la denuncia y cita de la resolución.",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/tribunal-supremo-no-ve-delito-pedro-sanchez-las-revelaciones-carles-puigedmont-sobre-amnistia-2080950.html"
+    "descripcion": "El País, 30-12-2026: total de empleados públicos y aumento anual.",
+    "url": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Libertad Digital, 30-12-2026: archivo anterior y referencia a la responsabilidad política.",
-    "url": "https://www.libertaddigital.com/espana/2026-12-30/el-supremo-descarta-imputar-a-sanchez-por-la-amnistia-a-pesar-de-puigdemont-pero-apela-a-la-responsabilidad-politica-7511340/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "descripcion": "La Razón, 30-12-2026: datos de Castilla y León.",
+    "url": "https://www.larazon.es/castilla-y-leon/castilla-leon-alcanza-tercer-trimestre-ano-226542-empleados-publicos-139-mas-que-hace-ano_202612306b355139187d0d4959c48d6b.html"
    }
   ],
-  "registro": [
-   {
-    "id": "medida-ley-amnistia",
-    "actualizacion": "El Supremo archiva la denuncia de Manos Limpias contra Pedro Sánchez por las revelaciones de Puigdemont sobre la negociación de la ley."
-   }
-  ],
+  "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Tribunal Supremo Madrid",
+  "busqueda_imagen": "Ministerio de Hacienda Madrid",
   "aviso": null
  },
- "ce84991b94": {
-  "titular": "La Comunidad de Madrid recurre ante el Constitucional el decreto estatal de vivienda",
-  "entradilla": "El Gobierno de Isabel Díaz Ayuso presentó este miércoles el recurso. Sostiene que el decreto invade competencias autonómicas y obliga a la región a asumir gastos sin su consentimiento.",
+ "46473c52e3": {
+  "titular": "Al menos 52 mujeres han sido asesinadas por sus parejas o exparejas en España en 2026",
+  "entradilla": "El balance del año suma también tres menores asesinados en crímenes vicarios. Más de la mitad de las mujeres murieron a manos de su expareja o de una pareja en fase de ruptura.",
   "que_ha_pasado": [
-   "El recurso de inconstitucionalidad se dirige contra el decreto ley de vivienda, conocido como «decreto Maricarmen» (elDiario.es, El Español).",
-   "Madrid cuestiona las medidas para inquilinos vulnerables, la suspensión de desahucios y las nuevas obligaciones de pago para las autonomías (El Español).",
-   "También alega que se vulneran la seguridad jurídica, la autonomía financiera y la igualdad (La Razón).",
-   "La Diputación Permanente del Congreso aprobó el texto en noviembre, según elDiario.es."
+   "Al menos 52 mujeres han sido asesinadas este año por sus parejas o exparejas (elDiario.es, 20minutos, La Razón).",
+   "Tres menores, de 3, 10 y 12 años, fueron víctimas de crímenes vicarios (elDiario.es).",
+   "El 55,8 % de las mujeres fueron asesinadas por su expareja o pareja en fase de ruptura (La Razón).",
+   "La primera víctima del año fue Pilar, de 38 años, asesinada el 4 de enero en Quesada, Jaén (elDiario.es).",
+   "2026 cierra como uno de los años con más víctimas de la última década (20minutos)."
   ],
-  "por_que_importa": "Del fallo dependen la protección de inquilinos vulnerables, los desahucios suspendidos y quién paga esas medidas.",
-  "categoria": "politica",
+  "por_que_importa": "Equivale a una mujer asesinada por semana. El dato de las rupturas señala un momento de especial riesgo en el que centrar la protección.",
+  "categoria": "sociedad",
   "etiquetas": [
-   "vivienda",
-   "comunidad de madrid",
-   "isabel díaz ayuso",
-   "tribunal constitucional",
-   "desahucios"
+   "violencia de género",
+   "violencia vicaria",
+   "balance 2026",
+   "protección a las víctimas"
   ],
   "impacto": 7,
-  "impacto_motivo": "La norma recurrida se aplica en toda España y afecta a inquilinos, propietarios y autonomías.",
+  "impacto_motivo": "Es un problema social grave y persistente que afecta a la seguridad de las mujeres y de sus hijos en todo el país.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "El decreto protege a familias que pueden perder su casa y desarrolla un derecho recogido en la Constitución. Recurrirlo pone en riesgo esa protección cuando el precio de la vivienda ahoga a muchos hogares.",
-   "centro": "Proteger a los inquilinos vulnerables y respetar el reparto de competencias son dos exigencias compatibles. El Constitucional deberá aclarar si el Estado podía imponer estos gastos, y falta conocer cuánto costarían a cada comunidad.",
-   "derecha": "La vivienda es competencia autonómica y el Estado no puede aprobar medidas y pasar la factura a otros. Suspender desahucios por decreto resta seguridad a los propietarios y puede reducir la oferta de alquiler."
+   "izquierda": "Estos asesinatos tienen una raíz común en la desigualdad y el control sobre las mujeres. Piden más recursos especializados, educación en igualdad y una respuesta firme frente a quienes niegan el problema.",
+   "centro": "La cifra obliga a revisar qué falla en la protección, sobre todo durante las rupturas. Falta saber cuántas víctimas habían denunciado y qué medidas tenían para decidir qué corregir.",
+   "derecha": "La prioridad es proteger a las víctimas y castigar con dureza a los agresores. Tras años de leyes y presupuesto, toca evaluar qué medidas funcionan y corregir las que no evitan muertes."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Gobierna en Madrid y defiende las competencias autonómicas y la seguridad jurídica de los propietarios."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Impulsó el decreto desde el Gobierno y lo presenta como un escudo para los inquilinos vulnerables."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Rechaza limitar los desahucios, aunque su motivo es la defensa de la propiedad y no la del modelo autonómico."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Defiende la suspensión de desahucios y una mayor intervención pública en la vivienda."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Pide prohibir los desahucios sin alternativa y suele considerar insuficientes las medidas aprobadas."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "judicial",
-    "descripcion": "Recurso de inconstitucionalidad de la Comunidad de Madrid ante el Tribunal Constitucional. No hemos tenido acceso al texto.",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es, 30-12-2026: presentación del recurso y tramitación del decreto.",
-    "url": "https://www.eldiario.es/madrid/gobierno-ayuso-recurre-constitucional-decreto-vivienda-gobierno-invasion-competencias_1_13766773.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español, 30-12-2026: medidas que cuestiona la Comunidad.",
-    "url": "https://www.elespanol.com/madrid/comunidad/20261230/ayuso-lleva-decreto-maricarmen-constitucional-invasion-competencias-comprometer-cuentas/1003744511657_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón, 30-12-2026: argumentos jurídicos del recurso.",
-    "url": "https://www.larazon.es/madrid/madrid-recurre-constitucional-decreto-estatal-vivienda-invadir-competencias_202612306b34f999a7447d0a78cec8ab.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": {
-   "tipo": "juicio",
-   "titulo": "Recurso de Madrid ante el Constitucional contra el decreto estatal de vivienda",
-   "motivo": "El fallo decidirá si siguen en vigor la suspensión de desahucios y las obligaciones de pago de las autonomías."
-  },
-  "busqueda_imagen": "Tribunal Constitucional Madrid",
-  "aviso": null
- },
- "fb5f384397": {
-  "titular": "Armengol pide a la militancia del PSOE que defienda el legado de Sánchez y se movilice para mayo",
-  "entradilla": "La presidenta de la gestora socialista ha enviado una carta a los militantes. Les pide empezar a trabajar ya para ganar las elecciones de mayo.",
-  "que_ha_pasado": [
-   "Armengol llama a defender «con la cabeza alta» las políticas del Gobierno de Sánchez (El País, La Vanguardia).",
-   "Describe la nueva etapa como «incierta y compleja» y habla de un «reto mayúsculo» (El País).",
-   "Afirma que el PSOE debe responder a la «embestida reaccionaria» del previsible Gobierno de PP y Vox (Europa Press).",
-   "Sostiene que el partido es «más imprescindible que nunca» para «conservar derechos y libertades» (La Razón)."
-  ],
-  "por_que_importa": "Marca la línea del PSOE como probable oposición y su mensaje para las elecciones de mayo.",
-  "categoria": "politica",
-  "etiquetas": [
-   "psoe",
-   "francina armengol",
-   "pedro sánchez",
-   "elecciones de mayo",
-   "oposición"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Es un mensaje interno de partido, sin efectos directos, aunque orienta a una de las principales fuerzas del país.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Es lógico reivindicar los derechos y las políticas sociales aprobados en los últimos años cuando pueden revertirse. Una militancia activa ayuda a que haya una oposición fuerte y alternativas en mayo.",
-   "centro": "Todo partido que deja el poder defiende su gestión y prepara las siguientes elecciones. Queda por saber qué autocrítica hará el PSOE y qué propuestas nuevas llevará a las urnas.",
-   "derecha": "El PSOE llama legado a una etapa que muchos votantes han querido cerrar en las urnas. Calificar de reaccionario a un Gobierno que aún no se ha formado evita la autocrítica y cuestiona una mayoría legítima."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Previsiblemente responderá que los ciudadanos ya juzgaron ese legado en las elecciones del 29 de noviembre."
+    "postura": "con matices",
+    "argumento": "Apoya la lucha contra la violencia de género y probablemente pedirá evaluar la eficacia de los sistemas de protección."
    },
    {
     "partido": "psoe",
     "postura": "a favor",
-    "argumento": "Es la posición de la dirección provisional del partido."
+    "argumento": "Previsiblemente defenderá mantener y reforzar las leyes y los recursos específicos contra la violencia de género."
    },
    {
     "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Rechaza el balance de los gobiernos de Sánchez y pide revertir buena parte de sus leyes."
+    "postura": "con matices",
+    "argumento": "Condena los asesinatos, pero rechaza la legislación específica de género y suele pedir penas más duras para cualquier agresor."
    },
    {
     "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Comparte la defensa de las medidas que aprobó en coalición, pero compite por parte del mismo electorado."
+    "postura": "a favor",
+    "argumento": "Defiende más recursos de prevención, atención y educación en igualdad."
    },
    {
     "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Coincide en oponerse a PP y Vox, pero suele criticar que el PSOE se quedara corto en vivienda y políticas sociales."
+    "postura": "a favor",
+    "argumento": "Pide más recursos y cambios en la justicia para proteger a las mujeres y a sus hijos."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press, 30-12-2026: contenido de la carta de Armengol a la militancia.",
-    "url": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html"
+    "descripcion": "elDiario.es, 30-12-2026: número de víctimas, menores asesinados y nombres.",
+    "url": "https://www.eldiario.es/sociedad/son-nombres-victimas-violencia-machista-2026_1_13766547.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País, 30-12-2026: citas de la carta.",
-    "url": "https://elpais.com/espana/2026-12-30/armengol-reivindica-el-legado-marcadamente-socialdemocrata-de-sanchez-en-una-carta-a-la-militancia-del-psoe.html"
+    "descripcion": "20minutos, 31-12-2026: comparación con la última década.",
+    "url": "https://www.20minutos.es/nacional/una-mujer-asesinada-cada-semana-2026-violencia-machista-persiste-mientras-crece-su-normalizacion-entre-los-jovenes_7078273_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón, 30-12-2026: citas de la carta.",
-    "url": "https://www.larazon.es/espana/armengol-pide-militantes-psoe-que-defiendan-legado-sanchez-cabeza-alta-empiecen-movilizarse_202612306b350537ca3ee244ee102e59.html"
+    "descripcion": "La Razón, 30-12-2026: porcentaje de casos en fase de ruptura.",
+    "url": "https://www.larazon.es/sociedad/balance-violencia-machista-2026-menos-52-mujeres-asesinadas_202612306b351c13a7447d0a78cef5fa.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Francina Armengol",
+  "busqueda_imagen": "minuto silencio violencia género",
+  "aviso": "Son cifras de prensa a 30 y 31 de diciembre, dadas como «al menos». El balance oficial puede variar. La postura de cada partido se refiere a mantener políticas específicas contra la violencia de género."
+ },
+ "4679b4bf86": {
+  "titular": "Telecinco cancela «Vamos a ver», el programa de Patricia Pardo, después de Navidad",
+  "entradilla": "La cadena dejará de emitir el programa cuando terminen las fiestas. Lo sustituirá «Forum: La vida a juicio».",
+  "que_ha_pasado": [
+   "«Vamos a ver» dejará de emitirse después de Navidad (20minutos, AS).",
+   "Su lugar lo ocupará «Forum: La vida a juicio» (20minutos, AS).",
+   "Patricia Pardo dijo: «No estoy en mi mejor momento, igual que este programa» (Las Provincias).",
+   "Telecinco cierra 2026 con su mínimo histórico anual de audiencia y sin ningún mes por encima del 10 % de cuota (Mundo Deportivo)."
+  ],
+  "por_que_importa": "Afecta a la audiencia y al equipo del programa. Forma parte de los cambios de Telecinco para recuperar espectadores.",
+  "categoria": "corazon",
+  "etiquetas": [
+   "telecinco",
+   "patricia pardo",
+   "mediaset",
+   "televisión",
+   "audiencias"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Cambio de programación sin efectos prácticos fuera de la cadena y su equipo.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos, 30-12-2026: cancelación y programa sustituto.",
+    "url": "https://www.20minutos.es/television/telecinco-cancela-vamos-ver-programa-patricia-pardo-no-estoy-mi-mejor-momento-me-refugio-mi-marido-fe_7079270_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "AS, 30-12-2026: fecha de cierre y sustituto.",
+    "url": "https://as.com/tikitakas/television/telecinco-fulmina-vamos-a-ver-el-programa-de-patricia-pardo-f202612-n/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Mundo Deportivo, 30-12-2026: datos de audiencia de la cadena.",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261230/1004268419/confirmado-pleno-directo-telecinco-fulmina-definitivamente-programas-diarios-anos-emision-dct.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Las Provincias, 30-12-2026: declaraciones de la presentadora.",
+    "url": "https://www.lasprovincias.es/culturas/tv/telecinco-fulmina-vamos-ver-patricia-pardo-rompe-20261230231928-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Mediaset España Fuencarral",
   "aviso": null
  },
- "de63db40b7": {
-  "titular": "Consumo añade sazonadores de The Safron Company y Salsafran a la alerta por semillas tóxicas",
-  "entradilla": "La agencia de seguridad alimentaria, AESAN, amplió este miércoles el aviso a más productos con pimienta rosa. Sanidad recomienda no consumirlos.",
+ "c0eeed2ee1": {
+  "titular": "Tugan Sokhiev dirige por primera vez el Concierto de Año Nuevo de Viena",
+  "entradilla": "La Filarmónica de Viena ofrece su concierto el 1 de enero en la Sala Dorada del Musikverein. Trece de sus músicos actuarán después en Madrid.",
   "que_ha_pasado": [
-   "La nueva alerta afecta a molinillos y bolsas de sazonadores de The Safron Company JJ y Salsafran (Libertad Digital).",
-   "The Safron Company JJ es una empresa alicantina y la pimienta rosa procedía de Brasil (El Mundo).",
-   "El aviso se suma a los del martes, que afectaban a 20 etiquetas por la posible presencia de semillas de «Abrus precatorius» (La Vanguardia).",
-   "Los productos afectados se están retirando del mercado (20minutos)."
+   "Es la primera vez que Tugan Sokhiev dirige este concierto (Libertad Digital).",
+   "La cita es el 1 de enero de 2027 en la Sala Dorada del Musikverein de Viena (La Razón).",
+   "Trece músicos de la orquesta tocarán este fin de semana en el Auditorio Nacional de Madrid (La Razón).",
+   "La Real Orquesta Sinfónica de Sevilla dará su propio concierto de Año Nuevo los días 3 y 4 de enero en el Teatro de la Maestranza (Diario de Sevilla)."
   ],
-  "por_que_importa": "Quien tenga en casa pimienta rosa o mezclas de pimientas debe comprobar la marca y el lote en los avisos de la AESAN y no consumir los productos afectados.",
-  "categoria": "salud",
+  "por_que_importa": "Es una de las citas de música clásica más seguidas del mundo, y este año hay opciones para escuchar conciertos similares en Madrid y Sevilla.",
+  "categoria": "cultura",
   "etiquetas": [
-   "alerta alimentaria",
-   "aesan",
-   "pimienta rosa",
-   "semillas tóxicas",
-   "consumo"
+   "concierto de año nuevo",
+   "filarmónica de viena",
+   "tugan sokhiev",
+   "música clásica"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Acontecimiento cultural de gran audiencia, sin efectos prácticos.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital, 30-12-2026: debut de Tugan Sokhiev.",
+    "url": "https://www.libertaddigital.com/cultura/musica/2026-12-30/tugan-sokhiev-dirigira-por-primera-vez-el-concierto-de-ano-nuevo-de-viena-asi-sera-la-cita-musical-de-2027-7510669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón, 31-12-2026: actuación de trece músicos en Madrid.",
+    "url": "https://www.larazon.es/madrid/como-disfrutar-madrid-concierto-ano-nuevo-propios-musicos-filarmonica-viena_202612316b35e182e379b114e4e9815e.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla, 30-12-2026: fechas del concierto de Sevilla.",
+    "url": "https://www.diariodesevilla.es/ocio/concierto-ano-nuevo-real-orquesta-sinfonica-sevilla_0_2008844860.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Musikverein Goldener Saal",
+  "aviso": null
+ },
+ "b0e7ebd872": {
+  "titular": "Las gasolineras deberán mostrar desde el 1 de enero un cartel con los descuentos al combustible",
+  "entradilla": "La Agencia Tributaria ha publicado el modelo de cartel. La ayuda es de 20 céntimos por litro de diésel y 15 por litro de gasolina, y se mantiene durante enero.",
+  "que_ha_pasado": [
+   "Desde el 1 de enero de 2027 las estaciones de servicio deben colocar el cartel en un lugar visible (La Razón).",
+   "El modelo lo ha publicado la Agencia Tributaria (La Razón).",
+   "El descuento es de 20 céntimos por litro de diésel y de 15 céntimos por litro de gasolina (Xataka, La Razón).",
+   "La prórroga de las ayudas hasta finales de enero se confirmó el 21 de diciembre (Xataka).",
+   "La medida se aplica desde que empezaron las tensiones en el estrecho de Ormuz, a principios de 2026 (Xataka)."
+  ],
+  "por_que_importa": "Los conductores podrán comprobar en la gasolinera qué rebaja les corresponde. La ayuda abarata el depósito, pero su final está previsto para dentro de un mes.",
+  "categoria": "economia",
+  "etiquetas": [
+   "gasolina",
+   "diésel",
+   "agencia tributaria",
+   "ayudas al combustible",
+   "estrecho de ormuz"
   ],
   "impacto": 6,
-  "impacto_motivo": "Afecta a productos de uso común en los hogares y a un riesgo para la salud.",
+  "impacto_motivo": "Afecta al gasto de millones de conductores, aunque la novedad es informativa y la ayuda es temporal.",
   "ambito": "nacional",
   "visiones": {
-   "izquierda": "La alerta muestra el valor de unos controles públicos con medios suficientes. Conviene reforzar la inspección de las materias primas importadas y exigir responsabilidades a lo largo de la cadena.",
-   "centro": "Avisar y retirar los productos con rapidez es lo correcto. Falta explicar cómo llegó la semilla a tantos productos y por qué la lista se ha ampliado por partes.",
-   "derecha": "La prioridad es informar con claridad y exigir a lo importado los mismos controles que a lo producido aquí. Las empresas que retiran los lotes y colaboran no deberían cargar con una sospecha general."
+   "izquierda": "La ayuda protege a quienes dependen del coche para trabajar, y el cartel permite vigilar que el descuento llega al cliente. A medio plazo, el dinero debería concentrarse en las rentas bajas y en el transporte público.",
+   "centro": "Informar del descuento con un cartel común facilita que el consumidor lo compruebe. Queda por saber cuánto cuesta la ayuda, si llega más a quien más la necesita y qué pasará cuando acabe enero.",
+   "derecha": "Aliviar el coste del combustible es positivo para familias, autónomos y transportistas. Una rebaja estable de impuestos sería más sencilla que prórrogas mes a mes y nuevas obligaciones para las gasolineras."
   },
-  "posturas": [],
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Probablemente apoyará el alivio a los conductores, pero preferirá rebajas de impuestos más estables."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Previsiblemente defenderá la prórroga como protección frente a la subida causada por la crisis de Ormuz."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Suele pedir una bajada general de los impuestos a los carburantes en lugar de ayudas temporales."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Apoya proteger a los hogares, aunque suele pedir que las ayudas se dirijan a las rentas bajas y al transporte público."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Apoya aliviar a las familias y suele reclamar control de precios y más impuestos a las energéticas."
+   }
+  ],
   "pruebas": [
    {
     "tipo": "oficial",
-    "descripcion": "Alertas de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN), con marcas y lotes, en su web oficial.",
+    "descripcion": "Modelo de cartel publicado por la Agencia Tributaria y citado en el BOE según La Razón. No hemos tenido acceso al texto.",
     "url": null
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo, 30-12-2026: empresa y origen del producto.",
-    "url": "https://www.elmundo.es/salud/2026/12/30/6b352857e4d4d813128b4588.html"
+    "descripcion": "La Razón, 31-12-2026: obligación del cartel y modelo de la Agencia Tributaria.",
+    "url": "https://www.larazon.es/economia/boe-confirma-1-enero-2027-gasolineras-colocar-cartel-rebajas-gasolina-diesel_202612316b354943e379b114e4e9179e.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Libertad Digital, 30-12-2026: marcas y formatos afectados.",
-    "url": "https://www.libertaddigital.com/sociedad/2026-12-30/siguen-apareciendo-productos-con-semillas-altamente-toxicas-consumo-alerta-de-otra-marca-de-pimientas-7511327/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Correo, 30-12-2026: respuestas de Sanidad a las dudas sobre la alerta.",
-    "url": "https://www.elcorreo.com/sociedad/salud/sanidad-aclara-dudas-sobre-alerta-alimentaria-semillas-20261230182347-nt.html"
+    "descripcion": "Xataka, 30-12-2026: prórroga de la ayuda e importes.",
+    "url": "https://www.xataka.com/movilidad/oficial-cartel-que-veras-gasolineras-a-partir-1-enero-para-informar-descuentos-diesel-gasolina"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "pink peppercorns",
-  "aviso": "La lista de productos se ha ampliado varias veces esta semana. Consulte la web de la AESAN para ver las marcas y los lotes actualizados."
- },
- "4ffd9b832d": {
-  "titular": "El Papa acepta la renuncia del arzobispo de Rabat, el español Cristóbal López, investigado por abusos",
-  "entradilla": "León XIV ha aceptado este miércoles la renuncia del cardenal, acusado por al menos cinco mujeres. Él niega las acusaciones.",
-  "que_ha_pasado": [
-   "Al menos cinco mujeres adultas le acusan de comportamientos inapropiados y agresiones sexuales (La Vanguardia, La Razón).",
-   "López Romero se apartó en julio de sus funciones públicas y pastorales para «no entorpecer» la investigación del Vaticano (El Español).",
-   "Deja el cargo cinco meses antes de cumplir 75 años (The Objective).",
-   "No se ha informado de en qué punto está la investigación (El País)."
-  ],
-  "por_que_importa": "Afecta a las mujeres que lo acusan y a la confianza en cómo investiga la Iglesia a sus altos cargos.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "iglesia católica",
-   "león xiv",
-   "cristóbal lópez romero",
-   "abusos sexuales",
-   "rabat"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Afecta a un cardenal español y a la respuesta de la Iglesia ante los abusos.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "La renuncia no puede cerrar el caso. Las mujeres que han hablado merecen conocer el resultado de la investigación, y la Iglesia debe colaborar con la justicia civil y dar cuentas en público.",
-   "centro": "Apartarse mientras se investiga protege a las dos partes, y aceptar la renuncia no equivale a declararlo culpable. Falta que el Vaticano explique en qué fase está el proceso y qué ha concluido.",
-   "derecha": "La Iglesia ha actuado: abrió una investigación y el cardenal dejó sus funciones. Debe respetarse la presunción de inocencia, porque él niega los hechos y no consta ninguna condena."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País, 30-12-2026: aceptación de la renuncia y situación de la investigación.",
-    "url": "https://elpais.com/sociedad/2026-12-30/el-papa-acepta-la-renuncia-del-arzobispo-de-rabat-investigado-por-abusos-sexuales.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia, 30-12-2026: acusaciones contra el cardenal.",
-    "url": "https://www.lavanguardia.com/vida/20261230/11719593/papa-acepta-dimision-arzobispo-espanol-rabat-investigado-abusos-sexuales.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español, 30-12-2026: retirada voluntaria en julio.",
-    "url": "https://www.elespanol.com/mundo/europa/20261230/papa-leon-xiv-acepta-renuncia-arzobispo-espanol-rabat-investigado-abusos-sexuales-feligresas/1003744512033_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Rabat Cathedral",
-  "aviso": "El cardenal niega las acusaciones y no consta ninguna condena. La aceptación de la renuncia no implica culpabilidad."
- },
- "474f93187c": {
-  "titular": "Trump y Putin hablan por teléfono tras un canje de 700 prisioneros entre Rusia y Ucrania",
-  "entradilla": "Los presidentes de Estados Unidos y Rusia conversaron este miércoles sobre Ucrania y Cuba. Trump dice que tiene la impresión de que a Putin «le gustaría poner fin a la guerra».",
-  "que_ha_pasado": [
-   "Rusia y Ucrania canjearon 700 prisioneros, 350 por cada bando, en la frontera entre Ucrania y Bielorrusia (Heraldo de Aragón).",
-   "Es la primera fase de un acuerdo facilitado por Estados Unidos (El Español).",
-   "La llamada se hizo por iniciativa del Kremlin, y los dos líderes también se felicitaron las fiestas (La Razón).",
-   "En enero está prevista en Abu Dabi una nueva ronda de conversaciones a tres bandas para poner fin a la guerra (Libertad Digital)."
-  ],
-  "por_que_importa": "El canje devuelve a casa a cientos de soldados. El avance de la negociación afecta a la seguridad y la economía de toda Europa.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "donald trump",
-   "vladímir putin",
-   "guerra de ucrania",
-   "canje de prisioneros",
-   "cuba"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "La guerra condiciona la seguridad europea, aunque la llamada no ha traído un acuerdo de paz.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Cada prisionero liberado es una buena noticia y la vía diplomática debe seguir. Pero la paz no puede decidirse entre Washington y Moscú sin Ucrania ni Europa, y menos tras el ataque de Estados Unidos a Cuba.",
-   "centro": "El canje es un resultado concreto; la voluntad de paz de Putin es, por ahora, una impresión de Trump. La ronda de Abu Dabi permitirá ver si hay avances reales.",
-   "derecha": "Hablar con Moscú desde una posición de fuerza ha dado un resultado tangible con el canje. Conviene seguir por ese camino, sin fiarse de las palabras de Putin y sin premiar la invasión."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón, 30-12-2026: cifras del canje y contenido de la llamada.",
-    "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/trump-habla-putin-primera-fase-canje-prisioneros-rusia-ucrania-2080952.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón, 30-12-2026: la llamada partió del Kremlin.",
-    "url": "https://www.larazon.es/internacional/putin-trump-hablan-telefono-ucrania-cuba-felicitan-fiestas_202612306b353db3187d0d4959c47c56.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital, 30-12-2026: declaraciones de Trump y próxima ronda en Abu Dabi.",
-    "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-30/trump-tras-hablar-con-putin-tengo-la-impresion-de-que-le-gustaria-poner-fin-a-la-guerra-de-ucrania-7511343/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Kremlin Moscow",
-  "aviso": "La disposición de Putin a terminar la guerra es una apreciación de Trump, no un compromiso anunciado por Rusia."
- },
- "887f712c18": {
-  "titular": "Un ataque ucraniano causa al menos 15 muertos y 40 heridos en la región rusa de Kursk",
-  "entradilla": "El ataque alcanzó este miércoles la ciudad de Lgov, cerca de la frontera, según el gobernador ruso de la región.",
-  "que_ha_pasado": [
-   "El gobernador, Alexandr Jinshtéin, elevó la cifra a 15 muertos en redes sociales (elDiario.es).",
-   "Las autoridades cuentan unas 40 personas heridas (elDiario.es, Heraldo de Aragón).",
-   "La explosión afectó también a una comisaría y mató a varios policías (Heraldo de Aragón).",
-   "En Ucrania, un corte de luz tras un ataque ruso dejó atrapados a 223 mineros, que fueron evacuados (La Vanguardia)."
-  ],
-  "por_que_importa": "La guerra sigue causando muertes a ambos lados de la frontera el mismo día en que Rusia y Ucrania canjeaban prisioneros.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "guerra de ucrania",
-   "rusia",
-   "kursk",
-   "ucrania"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Es un ataque con muchas víctimas en una guerra que condiciona la seguridad europea.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Las víctimas de los dos lados muestran la urgencia de un alto el fuego. Hay que aclarar cuál era el objetivo y exigir a todas las partes que respeten el derecho internacional humanitario.",
-   "centro": "Ucrania tiene derecho a defenderse de la invasión, y ese derecho tiene límites cuando hay civiles en riesgo. Sin una comprobación independiente no se puede saber cuál era el objetivo ni cuántas víctimas eran civiles.",
-   "derecha": "Rusia inició la guerra y Ucrania tiene derecho a responder también en territorio ruso. Las cifras vienen de una autoridad rusa y deben tomarse con cautela hasta que se confirmen."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es, 30-12-2026: balance del gobernador de Kursk.",
-    "url": "https://www.eldiario.es/internacional/15-muertos-ataque-ucraniano-region-rusa-kursk_1_13767341.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón, 30-12-2026: daños en una comisaría.",
-    "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/mueren-15-personas-unas-40-resultan-heridas-ataque-ucrania-contra-region-rusa-kursk-2080992.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia, 30-12-2026: aumento de víctimas y mineros evacuados en Ucrania.",
-    "url": "https://www.lavanguardia.com/internacional/20261230/11719460/al-menos-10-muertos-en-la-region-rusa-de-kursk-tras-un-ataque-ucraniano.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Lgov Kursk Oblast",
-  "aviso": "El balance de víctimas procede de las autoridades rusas y no consta una verificación independiente."
- },
- "b1b08de993": {
-  "titular": "Los verificadores desmienten vídeos falsos sobre el ataque de Estados Unidos a Cuba",
-  "entradilla": "Maldita.es y Newtral han comprobado que varias imágenes difundidas en redes como reacciones al ataque del 28 de diciembre son anteriores o de otro país.",
-  "que_ha_pasado": [
-   "Un vídeo presentado como una marcha en La Habana contra el ataque es de la Marcha de las Antorchas del 27 de enero de 2026 (Maldita.es).",
-   "Otras imágenes de supuestos cubanos que celebran el ataque son de Venezuela, tras el regreso de María Corina Machado en octubre de 2026 (Newtral).",
-   "También circulan falsos comunicados oficiales (20minutos, que cita a Maldita.es).",
-   "Hay contenidos falsos tanto de protesta como de celebración."
-  ],
-  "por_que_importa": "Ayuda a no compartir imágenes engañosas sobre un conflicto en curso, sea cual sea la opinión de cada uno.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "cuba",
-   "estados unidos",
-   "desinformación",
-   "verificación",
-   "redes sociales"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "La desinformación influye en cómo se percibe un conflicto internacional con mucho seguimiento en España.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Los bulos sirven para justificar una acción militar que varios gobiernos consideran contraria al derecho internacional. Las plataformas deben actuar antes contra los contenidos falsos.",
-   "centro": "Los desmentidos afectan a mensajes a favor y en contra del ataque. Comprobar la fecha y el lugar de un vídeo antes de compartirlo es la mejor defensa.",
-   "derecha": "La falta de prensa libre en Cuba facilita los rumores y la propaganda. La respuesta debe ser más información y más verificación, sin dar a los gobiernos poder para decidir qué se puede publicar."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "experto",
-    "descripcion": "Maldita.es, 30-12-2026: recopilación de bulos sobre el ataque, con el origen de las imágenes.",
-    "url": "https://maldita.es/desinfo/20261230/bulos-desinformaciones-ataque-eeuu-cuba-2026/"
-   },
-   {
-    "tipo": "experto",
-    "descripcion": "Newtral, 30-12-2026: origen venezolano de las imágenes de celebración.",
-    "url": "https://www.newtral.es/cubanos-celebrando/20261230/"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos, 30-12-2026: resumen de los desmentidos.",
-    "url": "https://www.20minutos.es/internacional/los-bulos-que-se-han-difundido-sobre-ataque-estados-unidos-cuba-diciembre-2026_7079264_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Havana Malecon",
+  "busqueda_imagen": "gasolinera España surtidor",
   "aviso": null
  },
- "db4c87c09e": {
-  "titular": "El consejero delegado de Kering se disculpa por comparar a sus mejores clientes con vacas",
-  "entradilla": "Luca de Meo, al frente del grupo dueño de Gucci, pidió perdón este miércoles tras filtrarse una grabación interna. Las acciones cayeron alrededor de un 4 %.",
+ "132f2d477a": {
+  "titular": "Musetti gana a Djokovic la final del Six Kings Slam y se lleva seis millones de dólares",
+  "entradilla": "El tenista italiano venció al serbio por 6-2, 5-7 y 7-6 (7/4) en Riad. Había entrado en el torneo de exhibición como sustituto de última hora.",
   "que_ha_pasado": [
-   "En la grabación, De Meo compara a los clientes que más gastan con «vacas a las que ordeñar» (ABC).",
-   "También dijo que los compradores estaban «enfermos» (El Mundo).",
-   "El Financial Times publicó las palabras citando a empleados presentes, algunos de los cuales las grabaron (ABC).",
-   "La acción bajó a niveles de 2016 (elDiario.es, El Mundo).",
-   "Los títulos de Kering han perdido un 50 % de su valor en 2026 (El Español)."
+   "Lorenzo Musetti ganó la final a Novak Djokovic por 6-2, 5-7 y 7-6 (7/4) (La Razón).",
+   "El ganador recibe seis millones de dólares, el mayor premio económico del tenis (Marca).",
+   "Musetti participó como sustituto de última hora (20minutos).",
+   "El torneo es una exhibición que se juega en Riad, Arabia Saudí (La Razón)."
   ],
-  "por_que_importa": "Afecta a los accionistas y a la imagen de un grupo que también posee Yves Saint Laurent y Balenciaga.",
-  "categoria": "economia",
+  "por_que_importa": "Es un torneo amistoso. Su premio muestra el peso económico de Arabia Saudí en el tenis.",
+  "categoria": "deportes",
   "etiquetas": [
-   "kering",
-   "gucci",
-   "luca de meo",
-   "bolsa",
-   "lujo"
+   "tenis",
+   "lorenzo musetti",
+   "novak djokovic",
+   "six kings slam",
+   "arabia saudí"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Afecta sobre todo a la empresa, a sus accionistas y a sus clientes.",
+  "impacto": 2,
+  "impacto_motivo": "Resultado deportivo de exhibición, sin efectos prácticos.",
   "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Las palabras muestran una forma de hacer negocio que ve a las personas solo como fuente de ingresos. También enseñan el valor de los empleados que dan a conocer lo que se dice en privado.",
-   "centro": "La disculpa era necesaria, y la caída de un día se suma a un año ya muy malo para la acción. Falta saber si el episodio tendrá efecto en las ventas o en la dirección.",
-   "derecha": "El mercado ha reaccionado en horas, sin necesidad de que intervenga nadie. Los clientes y los accionistas pueden juzgar al directivo, aunque difundir grabaciones internas también daña la confianza en la empresa."
-  },
+  "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "ABC, 30-12-2026: disculpa y origen de la información en el Financial Times.",
-    "url": "https://www.abc.es/economia/ceo-kering-gucci-disculpa-tras-comparar-clientes-20261230172158-nt.html"
+    "descripcion": "La Razón, 30-12-2026: resultado de la final.",
+    "url": "https://www.larazon.es/deportes/musetti-lleva-premio-gordo-six-kings-slam-djokovic_202612306b357ac5187d0d4959c4b09f.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo, 30-12-2026: contenido del audio.",
-    "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b351c2ce9cf4ab5578b4582.html"
+    "descripcion": "20minutos, 30-12-2026: entrada como sustituto.",
+    "url": "https://www.20minutos.es/deportes/tenis/lorenzo-musetti-se-lleva-los-seis-millones-dolares-six-kings-slam-tras-imponerse-final-novak-djokovic_7079332_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Español, 30-12-2026: evolución de la acción en 2026.",
-    "url": "https://www.elespanol.com/invertia/empresas/20261230/kering-gucci-hunde-bolsa-descalificaciones-ceo-mejores-clientes/1003744511746_0.html"
+    "descripcion": "Marca, 30-12-2026: cuantía del premio.",
+    "url": "https://www.marca.com/tenis/2026/12/30/musetti-traza-camino-perfecto-riad-le-quita-raqueta-dorada-djokovic.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Gucci store",
-  "aviso": "Los medios dan cifras algo distintas de la caída en bolsa: desde casi un 4 % hasta más de un 4 % en el peor momento del día."
+  "busqueda_imagen": "Lorenzo Musetti tennis",
+  "aviso": null
  },
- "f06cd8ebcc": {
-  "titular": "«La bola negra» supera a «Lo imposible» y es la segunda película española más taquillera",
-  "entradilla": "La cinta de Javier Calvo y Javier Ambrossi, Los Javis, acumula 42,4 millones de euros. Solo tiene por delante a «Ocho apellidos vascos».",
+ "082f871933": {
+  "titular": "La edad de jubilación de 66 años y diez meses deja de aplicarse en 2027",
+  "entradilla": "La edad legal ordinaria cambia con el nuevo año. Quienes hayan cotizado más de 38 años y medio podrán seguir jubilándose a los 65.",
   "que_ha_pasado": [
-   "La recaudación alcanza los 42.445.000 euros (El País).",
-   "«Ocho apellidos vascos» llegó a los 56 millones (El País).",
-   "La película es un drama basado en el universo de Federico García Lorca (El País).",
-   "Supera a «Lo imposible», dirigida por Juan Antonio Bayona (The Objective)."
+   "La edad de 66 años y diez meses, vigente en 2026, llega a su fin (El País).",
+   "La edad legal se mantiene en los 65 años para quienes superan los 38 años y medio cotizados (El País).",
+   "El cambio se aplica a las jubilaciones de 2027 (El País)."
   ],
-  "por_que_importa": "Es un buen dato para el cine español y para las salas, con un drama en un puesto alto de la lista histórica.",
-  "categoria": "cultura",
+  "por_que_importa": "Afecta a quienes planean jubilarse en 2027: los años cotizados determinan a qué edad pueden hacerlo. Conviene comprobar la vida laboral antes de decidir la fecha.",
+  "categoria": "economia",
   "etiquetas": [
-   "cine español",
-   "la bola negra",
-   "los javis",
-   "taquilla",
-   "federico garcía lorca"
+   "jubilación",
+   "pensiones",
+   "seguridad social",
+   "cotización"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Es un hito para la industria del cine, sin efectos directos en la mayoría de ciudadanos.",
+  "impacto": 7,
+  "impacto_motivo": "La edad de jubilación afecta a la mayoría de los trabajadores a lo largo de su vida.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Quien empezó a trabajar joven conserva la jubilación a los 65, y eso es justo. Pero retrasar la edad pesa más sobre los empleos duros y las carreras con interrupciones, que son más frecuentes entre las mujeres.",
+   "centro": "Adaptar la edad a una vida más larga ayuda a pagar las pensiones, y mantener los 65 años para carreras largas lo compensa en parte. Falta valorar si basta para sostener el sistema y cómo tratar los trabajos más exigentes.",
+   "derecha": "Con más pensionistas y menos nacimientos, trabajar algo más es necesario para que el sistema sea sostenible. También conviene premiar el esfuerzo de cotizar y facilitar que quien quiera siga trabajando."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Probablemente respetará el calendario y pedirá más medidas para garantizar la sostenibilidad del sistema."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Previsiblemente defenderá el calendario junto con la revalorización de las pensiones."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "No hay base suficiente en el material recibido para estimar su postura sobre este cambio."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Suele pedir más protección para carreras largas y trabajos penosos."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Ha defendido rebajar la edad de jubilación a los 65 años."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 31-12-2026: cambio de la edad legal de jubilación en 2027.",
+    "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Seguridad Social oficina España",
+  "aviso": "Información de una sola fuente: El País y Cinco Días publican el mismo artículo. El resumen recibido no detalla la nueva edad exacta; consúltela en la Seguridad Social."
+ },
+ "13a376a726": {
+  "titular": "El Estado ha confiscado más de 1.500 inmuebles por narcotráfico y blanqueo en dos décadas",
+  "entradilla": "Algunos de esos inmuebles tienen ahora un uso social. Otros llevan años pendientes de desalojo, según un reportaje de El País.",
+  "que_ha_pasado": [
+   "El Estado ha confiscado más de 1.500 inmuebles por tráfico de drogas y blanqueo en veinte años (El País).",
+   "Una parte se dedica a fines sociales (El País).",
+   "Otros llevan años a la espera de desalojo, como el chalé de Marcial Dorado en A Illa de Arousa, Pontevedra (El País).",
+   "El reportaje repasa también el pazo de los Charlines (El País)."
+  ],
+  "por_que_importa": "Convertir bienes del narcotráfico en recursos públicos devuelve parte del daño a la sociedad. Los retrasos reducen ese beneficio.",
+  "categoria": "justicia",
+  "etiquetas": [
+   "narcotráfico",
+   "blanqueo",
+   "bienes decomisados",
+   "galicia",
+   "uso social"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a la lucha contra el narcotráfico y a las entidades que pueden usar estos inmuebles.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Dar uso social a estas casas repara a los barrios y familias que sufrieron la droga. Hacen falta más medios para que los inmuebles no pasen años vacíos u ocupados por los condenados.",
+   "centro": "El decomiso funciona como castigo y como fuente de recursos, y los casos con uso social lo demuestran. Falta saber cuántos de los 1.500 inmuebles siguen sin destino y por qué se retrasan los desalojos.",
+   "derecha": "Quitar el patrimonio a los narcotraficantes es una de las formas más eficaces de combatirlos. La ley pierde fuerza si las sentencias tardan años en ejecutarse, por lo que urge agilizar los desalojos."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Defiende la mano firme contra el narcotráfico y probablemente pedirá más agilidad en los decomisos."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Previsiblemente destacará el uso social de los bienes decomisados."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Defiende endurecer la lucha contra el narcotráfico y ejecutar las condenas sin demora."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Es probable que apoye destinar más inmuebles a vivienda y servicios sociales."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Es probable que apoye el uso social de los inmuebles confiscados."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 31-12-2026: número de inmuebles confiscados, usos y casos pendientes.",
+    "url": "https://elpais.com/eps/2026-12-31/narcopatrimonio-al-servicio-de-todos-del-pazo-de-los-charlines-a-la-mansion-del-narco-que-se-cambio-las-huellas-dactilares.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Pazo Baión Vilanova de Arousa",
+  "aviso": "Información de una sola fuente: El País y Cinco Días publican el mismo reportaje."
+ },
+ "0e3412f058": {
+  "titular": "El Quesos El Hidalgo Manzanares se clasifica para la Copa de España de fútbol sala",
+  "entradilla": "El equipo ganó a Gvtarra Magna Xota con un gol de Leandrinho a 1,7 segundos del final. Es el sexto clasificado para el torneo.",
+  "que_ha_pasado": [
+   "Leandrinho marcó el gol de la victoria a 1,7 segundos del final (Marca).",
+   "Manzanares consigue la sexta plaza para la Copa de España (Marca).",
+   "El resultado deja fuera a O Parrulo Ferrol, que perdió 5-2 en Murcia (Marca).",
+   "O Parrulo se habría clasificado, pese a su derrota, si Manzanares no hubiera ganado (Marca)."
+  ],
+  "por_que_importa": "Decide una de las plazas del torneo de copa del fútbol sala español.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "fútbol sala",
+   "manzanares",
+   "copa de españa",
+   "o parrulo ferrol"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El País, 30-12-2026: recaudación acumulada y comparación histórica.",
-    "url": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos, 30-12-2026: puesto en la lista de películas más taquilleras.",
-    "url": "https://www.20minutos.es/cinemania/noticias/bola-negra-supera-imposible-ya-es-segunda-pelicula-espanola-mas-taquillera-historia_7079274_0.html"
+    "descripcion": "Marca, 30-12-2026: resultado y clasificación.",
+    "url": "https://www.marca.com/futbol/futbol-sala/primera-division/2026/12/30/quesos-hidalgo-manzanares-saca-sexto-billete-copa-espana-s-m-rey.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Javier Calvo Javier Ambrossi",
-  "aviso": null
- },
- "5bb65b8c67": {
-  "titular": "El Barcelona de baloncesto pierde 101-75 ante el Efes y su entrenador queda cuestionado",
-  "entradilla": "El equipo azulgrana cerró el año con una derrota en Estambul en la Euroliga. AS sitúa al técnico, Sekulic, al borde de la destitución.",
-  "que_ha_pasado": [
-   "El Efes, que dirige Laso, ganó por 26 puntos (AS).",
-   "Fue el último partido del año para el Barcelona (AS).",
-   "AS señala que podría haber decisiones en la sección en las próximas horas."
-  ],
-  "por_que_importa": "Interesa a los aficionados del Barcelona y a los seguidores de la Euroliga.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "baloncesto",
-   "euroliga",
-   "fc barcelona",
-   "anadolu efes"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Es un resultado deportivo sin efectos fuera de la competición.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "AS, 30-12-2026: crónica del partido.",
-    "url": "https://as.com/baloncesto/euroliga/sekulic-se-quema-en-el-bosforo-f202612-n/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "EuroLeague basketball",
-  "aviso": "La posible destitución del entrenador procede de un solo medio, AS, y no hay confirmación del club."
+  "busqueda_imagen": "fútbol sala pabellón",
+  "aviso": "Información de una sola fuente (Marca)."
  }
 }
