@@ -61,7 +61,6 @@ def integrar() -> None:
     grupos = {g["id"]: g for g in leer_json(TRABAJO / "grupos.json", [])}
     redactadas = leer_json(TRABAJO / "redactadas.json", {})
     edicion = publicar.cargar_edicion()
-    anteriores = list(edicion["noticias"])
     registro = seguimiento.cargar()
     ids_registro = {e["id"] for e in registro["elementos"]}
     ids_partidos = {p["id"] for p in partidos()}
@@ -93,12 +92,12 @@ def integrar() -> None:
         seguimiento.aplicar(registro, n)
         edicion["noticias"].append(n)
         ok += 1
-    # Con las fotos de la edición nueva ya pedidas, se reintentan las que faltaban de antes
-    fotos = imagenes.completar(anteriores)
+    # Se reintentan las fotos que faltan, de esta edición y de las anteriores
+    fotos = imagenes.completar(edicion["noticias"])
     seguimiento.guardar(registro)
     publicar.guardar_edicion(edicion)
     publicar.copiar_estaticos()
-    print(f"{ok} noticias nuevas integradas; {len(edicion['noticias'])} vigentes; {fotos} fotos añadidas a noticias anteriores.")
+    print(f"{ok} noticias nuevas integradas; {len(edicion['noticias'])} vigentes; {fotos} fotos recuperadas en los reintentos.")
 
 
 def main() -> None:

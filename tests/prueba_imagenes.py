@@ -29,6 +29,7 @@ def buscar(*respuestas):
     """Devuelve la foto elegida, las esperas hechas y los parámetros de cada petición."""
     imagenes._ultima = imagenes._esperado = 0.0
     imagenes._agotado = False
+    imagenes._sin_fotos.clear()
     with mock.patch.object(imagenes.requests, "get", side_effect=respuestas) as get, \
             mock.patch.object(imagenes.time, "sleep") as dormir:
         n = imagenes.buscar("Clint Eastwood")
@@ -49,8 +50,8 @@ def main():
     saturado = respuesta({"error": {"code": "cirrussearch-too-busy-error", "info": "x"}})
     n, _, params = buscar(saturado, respuesta(bien))
     assert n and [p["generator"] for p in params] == ["search", "search"]
-    n, _, params = buscar(saturado, saturado, saturado, respuesta(bien))
-    assert n and params[3]["gcmtitle"] == "Category:Clint Eastwood"
+    n, _, params = buscar(saturado, saturado, respuesta(bien))
+    assert n and params[2]["gcmtitle"] == "Category:Clint Eastwood"
 
     # Los datos de las fotos llegan en una segunda respuesta
     n, _, params = buscar(
@@ -74,12 +75,16 @@ def main():
         {"fecha": "2026-12-25", "busqueda_imagen": "b", "imagen": None},
         {"fecha": "2026-12-25", "busqueda_imagen": "c", "imagen": {"url": "x"}},
     ]
-    with mock.patch.object(imagenes, "buscar", side_effect=lambda q: {"url": q}) as b:
+    imagenes._esperado = 0.0
+    imagenes._sin_fotos.clear()
+    fallos = iter([None, {"url": "b"}])  # falla en la primera ronda y acierta en la segunda
+    with mock.patch.object(imagenes, "buscar", side_effect=lambda q: next(fallos)) as b, \
+            mock.patch.object(imagenes.time, "sleep"):
         assert imagenes.completar(noticias, maximo=1) == 1
-        assert [c.args[0] for c in b.call_args_list] == ["b"]
+        assert [c.args[0] for c in b.call_args_list] == ["b", "b"]
         # Con los reintentos agotados no se hacen más peticiones
         imagenes._agotado = True
-        assert imagenes.completar(noticias) == 0 and b.call_count == 1
+        assert imagenes.completar(noticias) == 0 and b.call_count == 2
     with mock.patch.object(imagenes.requests, "get") as get:
         assert imagenes.buscar("a") is None and not get.called
     imagenes._agotado = False

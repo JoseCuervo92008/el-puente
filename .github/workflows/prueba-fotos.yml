@@ -18,5 +18,8 @@ jobs:
           logging.basicConfig(level=logging.INFO, format="%(message)s")
           Q = ["Juzgados Plaza de Castilla Madrid", "Abrus precatorius seeds", "Finnish Air Force F/A-18 Hornet", "athletics running track", "Iberia Airbus A350", "Medina Sidonia Cádiz", "Mutriku puerto", "ambulancia SUMMA 112 Madrid", "Palau de la Generalitat de Catalunya", "semiconductor wafer", "snowstorm New England", "Old Trafford stadium"]
           t = time.time()
-          print("RESULTADO", sum(bool(imagenes.buscar(q)) for q in Q), "de", len(Q), round(time.time() - t), "s")
+          N = [{"fecha": "x", "busqueda_imagen": q, "imagen": imagenes.buscar(q)} for q in Q]
+          a = sum(bool(n["imagen"]) for n in N)
+          imagenes.completar(N)
+          print("RESULTADO", a, "->", sum(bool(n["imagen"]) for n in N), "de", len(Q), round(time.time() - t), "s")
           P

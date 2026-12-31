@@ -28,6 +28,7 @@ PRESUPUESTO = 300  # espera total por reintentos en una edición, para no eterni
 _ultima = 0.0
 _esperado = 0.0
 _agotado = False
+_sin_fotos: set[str] = set()  # consultas que Commons sí respondió, sin foto válida
 
 
 SATURADO = "cirrussearch-too-busy-error"
@@ -70,7 +71,7 @@ def _peticion(params: dict) -> dict:
 
 
 def _con_reintentos(params: dict) -> dict:
-    """Con el buscador saturado se insiste menos, porque queda la vía de las categorías."""
+    """Con el buscador saturado se insiste menos, porque quedan las categorías y las rondas de completar()."""
     global _esperado, _agotado
     if _agotado:
         raise CommonsNoDisponible("reintentos agotados en esta edición")
@@ -78,7 +79,7 @@ def _con_reintentos(params: dict) -> dict:
         try:
             return _peticion(params)
         except CommonsNoDisponible as e:
-            if intento == len(ESPERAS) or (e.codigo == SATURADO and intento >= 2):
+            if intento == len(ESPERAS) or (e.codigo == SATURADO and intento >= 1):
                 raise
             espera = min(MAX_ESPERA, max(ESPERAS[intento], e.espera or 0))
             if _esperado + espera > PRESUPUESTO:
@@ -165,28 +166,42 @@ def buscar(consulta: str) -> dict | None:
     if not consulta:
         return None
     motivos = []
+    fallo = False
     # La búsqueda acierta más; la categoría es el recurso si falla
     for nombre, via in (("búsqueda", _por_busqueda), ("categoría", _por_categoria)):
         try:
             foto, motivo = _elegir(via(consulta))
         except (CommonsNoDisponible, requests.RequestException) as e:
-            foto, motivo = None, str(e)
+            foto, motivo, fallo = None, str(e), True
         if foto:
             log.info("Foto para '%s' por %s: %s", consulta, nombre, foto["origen"])
             return foto
         motivos.append(f"{nombre}: {motivo}")
+    if not fallo:
+        _sin_fotos.add(consulta)
     log.warning("Sin foto para '%s'. %s", consulta, "; ".join(motivos))
     return None
 
 
-def completar(noticias: list[dict], maximo: int = 15) -> int:
-    """Busca foto para noticias vigentes que se quedaron sin ella, empezando por las más recientes."""
+def completar(noticias: list[dict], maximo: int = 20, rondas: int = 5, pausa: int = 20) -> int:
+    """Busca foto para las noticias vigentes que no la tienen, empezando por las más recientes.
+
+    La saturación de Commons va y viene, así que se dan varias rondas separadas en el tiempo.
+    """
+    global _esperado
     pendientes = [n for n in noticias if not n.get("imagen") and n.get("busqueda_imagen")]
     pendientes.sort(key=lambda n: n["fecha"], reverse=True)
+    pendientes = pendientes[:maximo]
     puestas = 0
-    for n in pendientes[:maximo]:
-        if _agotado:
+    for _ in range(rondas):
+        pendientes = [n for n in pendientes if not n["imagen"] and n["busqueda_imagen"] not in _sin_fotos]
+        if not pendientes or _agotado or _esperado + pausa > PRESUPUESTO:
             break
-        n["imagen"] = buscar(n["busqueda_imagen"])
-        puestas += bool(n["imagen"])
+        _esperado += pausa
+        time.sleep(pausa)
+        for n in pendientes:
+            if _agotado:
+                break
+            n["imagen"] = buscar(n["busqueda_imagen"])
+            puestas += bool(n["imagen"])
     return puestas
