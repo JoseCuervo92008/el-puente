@@ -25,6 +25,7 @@ PRESUPUESTO = 300  # espera total por reintentos en una edición, para no eterni
 
 _ultima = 0.0
 _esperado = 0.0
+_agotado = False
 
 
 class CommonsNoDisponible(Exception):
@@ -54,7 +55,8 @@ def _peticion(params: dict) -> dict:
         datos = r.json()
     except ValueError as e:
         raise CommonsNoDisponible("la respuesta no es JSON", espera) from e
-    # MediaWiki también comunica errores con un HTTP 200 y un objeto «error»
+    # MediaWiki también comunica errores con un HTTP 200 y un objeto «error»,
+    # como «cirrussearch-too-busy-error» cuando el buscador está saturado
     if "error" in datos:
         error = datos["error"]
         raise CommonsNoDisponible(f"error de la API: {error.get('code')} {error.get('info', '')}"[:200], espera)
@@ -62,7 +64,9 @@ def _peticion(params: dict) -> dict:
 
 
 def _con_reintentos(params: dict) -> dict:
-    global _esperado
+    global _esperado, _agotado
+    if _agotado:
+        raise CommonsNoDisponible("reintentos agotados en esta edición")
     for intento in range(len(ESPERAS) + 1):
         try:
             return _peticion(params)
@@ -71,6 +75,7 @@ def _con_reintentos(params: dict) -> dict:
                 raise
             espera = min(MAX_ESPERA, max(ESPERAS[intento], e.espera or 0))
             if _esperado + espera > PRESUPUESTO:
+                _agotado = True  # no insistir más en esta edición
                 raise
             log.info("Commons: %s; reintento en %d s", e, espera)
             _esperado += espera
@@ -132,3 +137,16 @@ def buscar(consulta: str) -> dict | None:
         consulta, len(paginas), sin_datos, licencia_no_valida, pequenas,
     )
     return None
+
+
+def completar(noticias: list[dict], maximo: int = 15) -> int:
+    """Busca foto para noticias vigentes que se quedaron sin ella, empezando por las más recientes."""
+    pendientes = [n for n in noticias if not n.get("imagen") and n.get("busqueda_imagen")]
+    pendientes.sort(key=lambda n: n["fecha"], reverse=True)
+    puestas = 0
+    for n in pendientes[:maximo]:
+        if _agotado:
+            break
+        n["imagen"] = buscar(n["busqueda_imagen"])
+        puestas += bool(n["imagen"])
+    return puestas

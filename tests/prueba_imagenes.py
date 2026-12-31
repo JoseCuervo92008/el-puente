@@ -28,6 +28,7 @@ def foto(indice=1, licencia="CC BY-SA 4.0", ancho=2000):
 def buscar(*respuestas):
     """Devuelve la foto elegida, las esperas hechas y los parámetros de cada petición."""
     imagenes._ultima = imagenes._esperado = 0.0
+    imagenes._agotado = False
     with mock.patch.object(imagenes.requests, "get", side_effect=respuestas) as get, \
             mock.patch.object(imagenes.time, "sleep") as dormir:
         n = imagenes.buscar("Clint Eastwood")
@@ -45,7 +46,7 @@ def main():
     assert n and 20 in esperas, esperas
 
     # Error con HTTP 200: antes parecía una búsqueda sin resultados
-    n, _, _ = buscar(respuesta({"error": {"code": "ratelimited", "info": "x"}}), respuesta(bien))
+    n, _, _ = buscar(respuesta({"error": {"code": "cirrussearch-too-busy-error", "info": "x"}}), respuesta(bien))
     assert n
 
     # Los datos de las fotos llegan en una segunda respuesta
@@ -63,6 +64,22 @@ def main():
     paginas = {"1": foto(1, "Fair use"), "2": foto(2, ancho=300)}
     n, _, params = buscar(respuesta({"query": {"pages": paginas}}))
     assert n is None and len(params) == 1
+
+    # Las noticias anteriores sin foto se completan, primero las más recientes
+    noticias = [
+        {"fecha": "2026-12-24", "busqueda_imagen": "a", "imagen": None},
+        {"fecha": "2026-12-25", "busqueda_imagen": "b", "imagen": None},
+        {"fecha": "2026-12-25", "busqueda_imagen": "c", "imagen": {"url": "x"}},
+    ]
+    with mock.patch.object(imagenes, "buscar", side_effect=lambda q: {"url": q}) as b:
+        assert imagenes.completar(noticias, maximo=1) == 1
+        assert [c.args[0] for c in b.call_args_list] == ["b"]
+        # Con los reintentos agotados no se hacen más peticiones
+        imagenes._agotado = True
+        assert imagenes.completar(noticias) == 0 and b.call_count == 1
+    with mock.patch.object(imagenes.requests, "get") as get:
+        assert imagenes.buscar("a") is None and not get.called
+    imagenes._agotado = False
 
     print("Todo correcto.")
 
