@@ -87,7 +87,11 @@ Principios (obligatorios):
 8. Pruebas: prioriza fuentes oficiales y contrastables (BOE, resoluciones judiciales, INE, Eurostat, Banco de España, datos del Gobierno). Las opiniones de expertos y la prensa valen menos como prueba.
 
 Escala de impacto social:
-1-2 curiosidad sin efectos prácticos · 3-4 afecta a pocas personas o a un territorio pequeño · 5-6 afecta a un colectivo amplio o a una comunidad autónoma · 7-8 afecta a la mayoría de ciudadanos o a una institución clave del Estado · 9-10 cambio histórico o estructural para el país.
+1-2 curiosidad sin efectos prácticos · 3-4 afecta a pocas personas o a un territorio pequeño · 5-6 afecta a un colectivo amplio o a una comunidad autónoma · 7-8 afecta a la mayoría de ciudadanos o a una institución clave del Estado · 9 cambio histórico o estructural para el país, o crisis internacional de primer orden · 10 hecho excepcional que marca una época, en España o fuera: un ataque militar que abre un conflicto entre dos Estados, el inicio de una guerra, un golpe de Estado o una catástrofe con víctimas masivas.
+Cómo aplicarla:
+- Un hecho internacional no baja de nota por ocurrir fuera de España: mide su gravedad, no solo su efecto directo sobre los españoles.
+- El 10 es para la noticia que cuenta el hecho en sí. Las reacciones, declaraciones, desmentidos y efectos secundarios se puntúan por su propio alcance. Tampoco son un 10 una amenaza, un ataque sin confirmar ni cada nuevo episodio de una guerra ya en curso.
+- La nota es la misma sea cual sea el país, el gobierno o el partido que actúa.
 """
 
 
