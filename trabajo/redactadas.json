@@ -1,874 +1,839 @@
 {
- "33fb9e7e3f": {
-  "titular": "Feijóo iniciará el 7 de enero los contactos con los partidos para su investidura, sin EH Bildu",
-  "entradilla": "El candidato del PP ha enviado este jueves una carta a los grupos del Congreso para reunirse con ellos antes del debate del 12 y 13 de enero.",
+ "ba56c53315": {
+  "titular": "Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+  "entradilla": "Salvamento Marítimo rescató este jueves a las 155 personas que viajaban en un cayuco localizado a unas 12 millas al sur de La Restinga. Entre ellas hay cuatro menores.",
   "que_ha_pasado": [
-   "La carta se ha enviado a todos los grupos parlamentarios menos a EH Bildu (ABC).",
-   "El PP explica la exclusión «por no condenar los años de sufrimiento» causados por el terrorismo (El Mundo).",
-   "Feijóo dice que quiere «escuchar sus planteamientos» y explicarles su «proyecto político» (El País).",
-   "Los votos para la investidura ya están garantizados, según Libertad Digital.",
-   "EH Bildu ha respondido con ironía a su exclusión (El Confidencial)."
+   "La Guardia Civil localizó la embarcación al mediodía tras detectar un eco en el Sistema Integrado de Vigilancia Exterior.",
+   "El cayuco estaba a la deriva y sin combustible.",
+   "El Centro de Salvamento Marítimo de Tenerife coordinó el rescate y los ocupantes fueron trasladados al puerto de La Restinga.",
+   "A bordo viajaban personas de Gambia, Senegal, Malí, Mauritania, Guinea Conakry, Guinea Bisáu, Burkina Faso y Costa de Marfil."
   ],
-  "por_que_importa": "Son las últimas reuniones previstas antes de que el Congreso vote al próximo presidente del Gobierno.",
-  "categoria": "politica",
+  "por_que_importa": "Afecta a las personas rescatadas y a los servicios de emergencia y acogida de El Hierro, uno de los puntos de llegada de la ruta atlántica.",
+  "categoria": "sociedad",
   "etiquetas": [
-   "alberto núñez feijóo",
-   "investidura",
-   "congreso",
-   "pp",
-   "eh bildu"
+   "migración",
+   "el hierro",
+   "canarias",
+   "salvamento marítimo",
+   "guardia civil"
   ],
-  "impacto": 6,
-  "impacto_motivo": "Es un paso previo a elegir Gobierno, aunque la mayoría necesaria ya está anunciada.",
-  "ambito": "nacional",
+  "impacto": 4,
+  "impacto_motivo": "Rescate de 155 personas, con efecto directo en los servicios de una isla pequeña.",
+  "ambito": "autonomico",
   "visiones": {
-   "izquierda": "Un candidato a presidir el país debería hablar con todas las fuerzas elegidas en las urnas. Dejar fuera a una excluye también a sus votantes, y la ronda aporta poco si el acuerdo con Vox no se conoce.",
-   "centro": "Reunirse con los grupos antes de la votación es una práctica útil, aunque la mayoría esté asegurada. Falta saber si de las citas saldrá algún acuerdo concreto y cuándo se publicará el programa pactado.",
-   "derecha": "Feijóo ofrece diálogo a casi toda la Cámara pese a tener los votos. No reunirse con quien no condena el terrorismo es una posición de principios y de respeto a las víctimas."
+   "izquierda": "El rescate muestra el valor de un servicio público de salvamento bien dotado. La falta de vías legales y seguras empuja a miles de personas a una ruta muy peligrosa, y la respuesta debe centrarse en salvar vidas y acoger con dignidad.",
+   "centro": "La detección y el rescate funcionaron. Queda por resolver cómo reducir las salidas, repartir la acogida entre territorios y tramitar con rapidez cada caso, con asilo para quien tenga derecho y retorno para quien no.",
+   "derecha": "Salvar vidas es una obligación, pero la mejor forma de evitar tragedias es impedir que los cayucos salgan. Eso exige más control de fronteras, acuerdos con los países de origen y perseguir a las mafias, sin cargar a Canarias con toda la presión."
   },
   "posturas": [
    {
     "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Defiende escuchar a los grupos y explorar puntos de encuentro, salvo con EH Bildu por no condenar el terrorismo."
+    "postura": "con matices",
+    "argumento": "Respalda el rescate y pide más control de fronteras, más presencia europea y cooperación con los países de origen."
    },
    {
     "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Acudirá a la cita, pero pide conocer lo que el PP negocia con Vox."
+    "postura": "a favor",
+    "argumento": "Defiende la labor de Salvamento Marítimo y combinar rescate, acogida y cooperación con África."
    },
    {
     "partido": "vox",
     "postura": "con matices",
-    "argumento": "Estimación: compartiría la exclusión de EH Bildu y daría prioridad a cerrar su propio acuerdo con el PP."
+    "argumento": "Suele aceptar el auxilio en el mar, pero reclama la devolución de quienes llegan de forma irregular."
    },
    {
     "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: criticaría la exclusión de un grupo con representación parlamentaria."
+    "postura": "a favor",
+    "argumento": "Pide reforzar el salvamento y abrir vías legales y seguras."
    },
    {
     "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: rechazaría la exclusión y vería la ronda como un trámite sin contenido."
+    "postura": "a favor",
+    "argumento": "Defiende el rescate como obligación y critica las políticas de cierre de fronteras."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Europa Press: anuncio de la ronda de contactos",
-    "url": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html"
+    "descripcion": "elDiario.es: «Salvamento rescata a más de un centenar de personas de un cayuco a la deriva y sin combustible cerca de El Hierro»",
+    "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-centenar-personas-cayuco-el-hierro-canarias_1_13768626.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: contenido de la carta",
-    "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html"
+    "descripcion": "La Vanguardia: «Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro»",
+    "url": "https://www.lavanguardia.com/vida/20261231/11720384/rescatadas-155-personas-cayuco-deriva-combustible-sur-hierro.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo: motivo de la exclusión de EH Bildu",
-    "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html"
+    "descripcion": "Heraldo de Aragón: «Rescatan a 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro»",
+    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/31/rescate-cayuco-inmigrantes-deriva-hierro-canarias-2081102.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Salvamento Marítimo Canarias",
+  "aviso": null
+ },
+ "c89cfc728b": {
+  "titular": "PSOE, PNV, UPN y CC irán a la ronda de Feijóo; ERC, BNG y Compromís la rechazan",
+  "entradilla": "Alberto Núñez Feijóo iniciará el 7 de enero los contactos con los grupos antes de su investidura, prevista para el 12 y 13 de enero. Ha convocado a todos salvo a EH Bildu.",
+  "que_ha_pasado": [
+   "PSOE, PNV, UPN y Coalición Canaria acudirán a las reuniones.",
+   "ERC, BNG y Compromís no irán. Junts tampoco asistirá de forma presencial, según Europa Press.",
+   "Frente Amplio lo está estudiando y Adelante Andalucía no lo ha decidido.",
+   "El BNG habla de «escenificación propagandística» y Compromís de «propuesta hipócrita». ERC lamenta, además, la exclusión de EH Bildu."
+  ],
+  "por_que_importa": "De estas reuniones y del acuerdo con Vox dependen los apoyos con los que Feijóo llegará al debate de investidura.",
+  "categoria": "politica",
+  "etiquetas": [
+   "investidura",
+   "alberto núñez feijóo",
+   "congreso",
+   "grupos parlamentarios",
+   "pactos"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Forma parte del proceso para elegir al presidente del Gobierno, aunque las reuniones no deciden por sí solas el resultado.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Dejar fuera a EH Bildu excluye a votantes representados en el Congreso. Una ronda de contactos aporta poco si el programa ya se negocia con Vox, y los grupos tienen derecho a no participar en ella.",
+   "centro": "Que el candidato hable con los grupos es una práctica normal y útil, y asistir no obliga a apoyarle. También es legítimo no ir. Falta conocer qué ofrece Feijóo a cada uno y qué ha acordado con Vox.",
+   "derecha": "El candidato cumple al ofrecer diálogo a grupos que no piensan apoyarle. Quien rechaza la reunión renuncia a defender allí a sus votantes, y excluir a EH Bildu responde a que no ha roto de forma suficiente con el pasado de ETA."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Presenta la ronda como muestra de diálogo con todos los grupos con los que considera posible hablar."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Acudirá por respeto institucional, sin que eso suponga apoyar la investidura."
+   },
+   {
+    "partido": "vox",
+    "postura": "sin posición clara",
+    "argumento": "Su atención está en la negociación propia con el PP, y no consta en estas informaciones su posición sobre la ronda."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Frente Amplio estudia si acude. Rechaza el programa de PP y Vox."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Se opone a la investidura y es probable que vea la ronda como un trámite sin contenido."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: «PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan»",
+    "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Confidencial: fechas del debate y reacción de EH Bildu",
-    "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/"
+    "descripcion": "Heraldo de Aragón: «PSOE, PNV y UPN acudirán a la ronda de contactos convocada por Feijóo, mientras ERC, Junts, BNG y Compromís le plantan»",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/psoe-pnv-upn-acudiran-ronda-contactos-convocada-por-feijoo-mientras-erc-bng-compromis-le-plantan-2081106.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: «El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan»",
+    "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: «Compromís confirma que tampoco irá a la ronda de contactos con Feijóo»",
+    "url": "https://www.larazon.es/comunidad-valenciana/compromis-confirma-que-tampoco-ira-ronda-contactos-feijoo_202612316b367d0be379b114e4e9fd92.html"
    }
   ],
   "registro": [
    {
     "id": "hito-elecciones-29n-2026",
-    "actualizacion": "Feijóo convoca a los grupos, salvo EH Bildu, a reuniones desde el 7 de enero, antes del debate de investidura."
+    "actualizacion": "Feijóo convoca desde el 7 de enero a los grupos, salvo EH Bildu, antes del debate de investidura del 12 y 13 de enero."
    }
   ],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Palacio Congreso Diputados Madrid",
+  "busqueda_imagen": "Congreso de los Diputados",
   "aviso": null
  },
- "d7eb6348c0": {
-  "titular": "El PSOE irá a la ronda de contactos de Feijóo; ERC, BNG y Compromís la rechazan",
-  "entradilla": "Los socialistas aceptan la invitación del candidato y le piden que publique lo que negocia con Vox. Los otros tres partidos anunciaron este jueves que no asistirán.",
+ "5e6f5a76f1": {
+  "titular": "Al menos 23 muertos al caer un autobús por un barranco en el noreste de Turquía",
+  "entradilla": "El vehículo se salió de la carretera la madrugada de este jueves y cayó unos 50 metros. Los pasajeros viajaban a Georgia para pasar la Nochevieja.",
   "que_ha_pasado": [
-   "Arcadi España confirmó que el PSOE acudirá por respeto institucional (La Razón).",
-   "El dirigente ve «increíble» que Feijóo vaya a la investidura sin hacer público su pacto con Vox (20minutos).",
-   "ERC, Compromís y BNG no irán por la exclusión de EH Bildu y por considerar la cita una «escenificación propagandística» (El País)."
+   "Hay al menos 23 muertos y una veintena de heridos.",
+   "En el autobús viajaban 48 personas, según Libertad Digital.",
+   "El accidente ocurrió en una zona montañosa cubierta de nieve.",
+   "El autobús formaba parte de un convoy que se dirigía a Georgia."
   ],
-  "por_que_importa": "Muestra qué partidos mantienen abierta la conversación con el candidato y cuáles no, a menos de dos semanas de la votación.",
-  "categoria": "politica",
+  "por_que_importa": "Afecta a las víctimas y a sus familias. Las informaciones recibidas no aclaran la causa del accidente.",
+  "categoria": "sucesos",
   "etiquetas": [
-   "psoe",
-   "erc",
-   "bng",
-   "compromís",
-   "investidura",
-   "alberto núñez feijóo"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Define la relación entre el futuro Gobierno y la oposición, sin cambiar el resultado previsto.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Ir a la reunión y exigir transparencia son compatibles. Los ciudadanos tienen derecho a conocer un pacto de gobierno antes de que se vote, y vetar a un grupo resta valor a la ronda.",
-   "centro": "Asistir facilita el diálogo y pedir el acuerdo por escrito es razonable. También es habitual que una negociación abierta no se publique hasta cerrarse. Falta saber si se conocerá antes del 12 de enero.",
-   "derecha": "El candidato invita al diálogo y varios partidos lo rechazan antes de escucharle. Un acuerdo se presenta cuando está cerrado, y el debate de investidura es el lugar para explicarlo."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Convoca la ronda y sostiene que sirve para escuchar a los grupos y buscar puntos de encuentro."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Acude por respeto institucional y reclama que se publique el pacto con Vox."
-   },
-   {
-    "partido": "vox",
-    "postura": "sin posición clara",
-    "argumento": "El material recibido no recoge su reacción a las respuestas de los demás partidos."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Estimación: coincidiría en pedir que se conozca el acuerdo entre PP y Vox."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: pediría una oposición firme y daría poco valor a la reunión."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: respuesta del PSOE, ERC, Compromís y BNG",
-    "url": "https://elpais.com/espana/2026-12-31/el-psoe-acudira-a-la-ronda-de-contactos-de-feijoo-pero-critica-la-opacidad-de-sus-negociaciones-con-vox-de-que-quiere-hablar.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: motivos del PSOE para asistir",
-    "url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: declaraciones de Arcadi España",
-    "url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Congreso de los Diputados hemiciclo",
-  "aviso": null
- },
- "1aa0ef0e63": {
-  "titular": "Adif limita a 120 km/h unos 20 kilómetros de la línea de alta velocidad Madrid-Sevilla",
-  "entradilla": "La restricción temporal afecta al tramo entre Malagón y Calatrava, en Ciudad Real, por el estado de la vía.",
-  "que_ha_pasado": [
-   "La limitación se fijó el lunes en 25 kilómetros y se ha acortado a 20 con los trabajos de mantenimiento (20minutos).",
-   "La línea suma ocho limitaciones de velocidad hacia Sevilla y cinco hacia Madrid (La Vanguardia).",
-   "La línea reabrió hace dos semanas, tras casi dos meses cerrada por el accidente de Urda, en el que murieron 69 personas (ABC).",
-   "Adif ha pedido permiso al juzgado para hacer tres obras de mantenimiento en el tramo de Adamuz (El País)."
-  ],
-  "por_que_importa": "Los viajeros entre Madrid y Andalucía pueden tardar más. La limitación es una medida de seguridad mientras se repara la vía.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "adif",
-   "alta velocidad",
-   "madrid-sevilla",
-   "ciudad real",
-   "seguridad ferroviaria"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a los viajeros de una de las principales líneas del país, con un accidente grave reciente.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Reducir la velocidad cuando la vía lo requiere es poner la seguridad por delante. La respuesta de fondo es más inversión pública en mantenimiento y más personal.",
-   "centro": "Limitar la velocidad es una precaución correcta y el tramo afectado ya se ha reducido. Aun así, trece limitaciones en una línea recién reabierta exigen explicaciones y un calendario de obras.",
-   "derecha": "Que una línea reabierta hace dos semanas necesite restricciones cuestiona cómo se ha mantenido. Los viajeros merecen saber quién responde y cuándo se recuperará el servicio normal."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Estimación: pediría explicaciones al Gobierno en funciones por el estado de la red."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Estimación: defendería la limitación como medida de prudencia mientras se hacen las obras."
-   },
-   {
-    "partido": "vox",
-    "postura": "en contra",
-    "argumento": "Estimación: lo atribuiría a una mala gestión de la infraestructura."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Estimación: apoyaría la precaución y pediría más inversión en mantenimiento."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Estimación: pediría reforzar Adif con más medios y personal propio."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Documento de Adif sobre la limitación temporal de velocidad, citado por ABC",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: evolución del tramo afectado",
-    "url": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: número de limitaciones en la línea",
-    "url": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: antecedentes de la línea",
-    "url": "https://www.abc.es/espana/andalucia/adif-limita-velocidad-kilometros-linea-madrid-sevilla-20261231094109-nts.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: obras pendientes en Adamuz",
-    "url": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "AVE high speed railway Spain",
-  "aviso": "Los medios no coinciden en la longitud: unos hablan de 20 kilómetros y otros de 23. Las posturas se refieren a la gestión de la red."
- },
- "8fefcb9b41": {
-  "titular": "Trump firma la ley que prohíbe vender coches chinos en Estados Unidos durante 15 años",
-  "entradilla": "La norma, aprobada en diciembre por las dos cámaras del Congreso estadounidense, estará en vigor al menos hasta 2042 y se podrá prorrogar.",
-  "que_ha_pasado": [
-   "La Ley de Seguridad de Vehículos Conectados impide también importar y fabricar marcas con más de un 25 % de capital chino (20minutos).",
-   "Incluye restricciones a determinados programas informáticos y componentes (El Mundo).",
-   "La prohibición podrá prorrogarse indefinidamente (El País).",
-   "Sus impulsores la justifican por la seguridad y la defensa de la industria (La Vanguardia)."
-  ],
-  "por_que_importa": "Cierra uno de los mayores mercados del mundo a los fabricantes chinos y puede aumentar la tensión comercial con Pekín.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "estados unidos",
-   "china",
-   "donald trump",
-   "automóvil",
-   "comercio"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Cambia el comercio mundial del automóvil, con efectos en España solo indirectos.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Proteger el empleo industrial y los datos de los conductores es legítimo. El riesgo es encarecer el coche eléctrico y frenar la reducción de emisiones.",
-   "centro": "Un coche conectado recoge datos y plantea dudas de seguridad reales, pero la ley también protege a los fabricantes locales. Falta saber cómo responderá China y qué efecto tendrá en los precios.",
-   "derecha": "Un país tiene derecho a proteger su tecnología y su industria ante un competidor que recibe ayudas de su Estado. La objeción liberal es que cerrar el mercado reduce la competencia y la elección del consumidor."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Estimación: defendería reglas de comercio justas y una respuesta europea común."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Estimación: preferiría resolver las disputas comerciales mediante negociación europea."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Estimación: vería con buenos ojos proteger la industria nacional frente a China."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Estimación: apoyaría proteger el empleo industrial, sin frenar el coche eléctrico asequible."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: lo leería como una medida de confrontación con China."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Ley de Seguridad de Vehículos Conectados de Estados Unidos, citada por 20minutos",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: límite del 25 % de capital chino",
-    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: tramitación y alcance de la ley",
-    "url": "https://www.elmundo.es/economia/2026/12/31/6b3627e3e9cf4ac7388b4589.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: duración y posible prórroga",
-    "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Chinese electric car BYD",
-  "aviso": null
- },
- "7c0f694d0f": {
-  "titular": "Rusia y Ucrania canjean otros 700 prisioneros y Moscú acusa a Kiev de violar la tregua",
-  "entradilla": "Cada país entregó este jueves a 350 prisioneros de guerra. Es el segundo canje en dos días y coincide con el alto el fuego de Año Nuevo.",
-  "que_ha_pasado": [
-   "El intercambio contó con el apoyo de Estados Unidos y Emiratos Árabes Unidos (20minutos).",
-   "Rusia denuncia más de 400 violaciones ucranianas de la tregua, con drones y artillería (El Debate, ABC).",
-   "Moscú reconoce que hay menos combates (La Vanguardia).",
-   "La tregua es la segunda de las tres acordadas con mediación de Estados Unidos (elDiario.es)."
-  ],
-  "por_que_importa": "Setecientas personas vuelven a casa. El cumplimiento de la tregua mide si hay margen para negociar el final de la guerra.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "rusia",
-   "ucrania",
-   "prisioneros de guerra",
-   "tregua",
-   "estados unidos"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "La guerra condiciona la seguridad y la economía de toda Europa.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Cada canje y cada día con menos combates salva vidas y da la razón a la diplomacia. Hay que apoyar la negociación sin olvidar que Rusia es el país que invadió.",
-   "centro": "El canje es un resultado comprobable y positivo. Las acusaciones sobre la tregua proceden solo de Rusia en el material recibido y no están verificadas de forma independiente.",
-   "derecha": "La mediación de Estados Unidos da resultados concretos. Conviene mantener la firmeza y el apoyo a Ucrania, porque las acusaciones de Moscú pueden servir para justificar nuevos ataques."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Estimación: valoraría el canje y mantendría el apoyo a Ucrania."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Estimación: respaldaría la tregua y una paz acordada con Ucrania y la Unión Europea."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Estimación: apoyaría una salida negociada con mediación de Estados Unidos."
-   },
-   {
-    "partido": "sumar",
-    "postura": "a favor",
-    "argumento": "Estimación: defendería ampliar el alto el fuego y la vía diplomática."
-   },
-   {
-    "partido": "podemos",
-    "postura": "a favor",
-    "argumento": "Estimación: pediría una negociación de paz y el fin del envío de armas."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Comunicado del Ministerio de Defensa ruso sobre la tregua, citado por ABC",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: canje y mediadores",
-    "url": "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: descenso de los combates",
-    "url": "https://www.lavanguardia.com/internacional/20261231/11720168/rusia-acusa-ucrania-violar-tregua-ano-nuevo-moscu-y-kyiv-completan-mayor-canje-de-prisioneros-de-la-guerra.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: calendario de treguas",
-    "url": "https://www.eldiario.es/internacional/entra-vigor-tregua-ano-nuevo-rusia-ucrania_1_13767597.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Ukraine prisoner exchange",
-  "aviso": "Las violaciones de la tregua son una acusación de Rusia sin verificación independiente. El material recibido no incluye la versión de Ucrania. Los medios difieren sobre si habrá más canjes en enero."
- },
- "55b8ae4be0": {
-  "titular": "Al menos 65 muertos por una avalancha de nieve en la Cachemira administrada por India",
-  "entradilla": "El alud alcanzó una aldea remota del valle de Gurez, cerca de la frontera con Pakistán. Hay decenas de desaparecidos.",
-  "que_ha_pasado": [
-   "El balance más alto es de 65 muertos (El País, El Mundo); otros medios lo sitúan en al menos 60 (ABC, La Razón).",
-   "Varias decenas de personas están desaparecidas, según el vicejefe del Gobierno regional (ABC).",
-   "Las nevadas dificultan el rescate (La Vanguardia) y han dejado aisladas a miles de personas (El País).",
-   "El temporal ya había causado antes entre 25 y 30 muertes en la región (El Mundo, La Razón)."
-  ],
-  "por_que_importa": "Es una de las peores consecuencias de un temporal que mantiene incomunicadas a miles de personas en el Himalaya.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "cachemira",
-   "india",
-   "avalancha",
-   "temporal",
-   "himalaya"
+   "turquía",
+   "accidente de tráfico",
+   "autobús",
+   "georgia"
   ],
   "impacto": 4,
-  "impacto_motivo": "Tragedia con muchas víctimas, sin efectos directos en España.",
+  "impacto_motivo": "Accidente con muchas víctimas, sin efectos directos en España según la información disponible.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "oficial",
-    "descripcion": "Balance del Gobierno regional de Jammu y Cachemira, citado por ABC",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: «Al menos 23 muertos y una veintena de heridos en un accidente de bus en Turquía»",
+    "url": "https://www.lavanguardia.com/internacional/20261231/11720055/turquia-accidente-bus-tortum-muertos-tiflis.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: víctimas y población aislada",
-    "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
+    "descripcion": "El País: «Al menos 23 muertos en un accidente de autobús en el noreste de Turquía»",
+    "url": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "ABC: lugar del alud y desaparecidos",
-    "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: víctimas anteriores del temporal",
-    "url": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
+    "descripcion": "Libertad Digital: «Muere una veintena de personas al caer por un barranco un autobús turístico en Turquía»",
+    "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-31/muere-una-veintena-de-personas-al-caer-por-un-barranco-un-autobus-turistico-en-turquia-7511460/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Gurez valley Kashmir",
+  "busqueda_imagen": "Erzurum mountains snow",
   "aviso": "El número de víctimas es provisional y puede cambiar."
  },
- "72998422af": {
-  "titular": "Detenido un hombre de 41 años en Zuera, Zaragoza, por el presunto acoso a 33 niñas",
-  "entradilla": "La Guardia Civil le atribuye haber seguido y grabado a menores de entre 9 y 12 años y haber amenazado de muerte a sus padres.",
+ "06adf8137c": {
+  "titular": "Courtois sufre un esguince de tobillo y estará entre tres y cuatro semanas de baja",
+  "entradilla": "El portero del Real Madrid se lesionó este jueves el tobillo derecho en el entrenamiento a puerta abierta de fin de año.",
   "que_ha_pasado": [
-   "La investigación empezó con una denuncia colectiva (20minutos).",
-   "El detenido presuntamente seguía y grababa a las niñas junto a instalaciones deportivas (Heraldo de Aragón).",
-   "Los agentes intervinieron en su domicilio 21 discos duros y memorias USB (elDiario.es).",
-   "También usaba gafas inteligentes, según 20minutos."
+   "Es un esguince de grado 2 sin afectación del peroné, según AS.",
+   "La lesión se produjo en una mala caída.",
+   "El entrenamiento se celebró en el estadio Alfredo Di Stéfano ante unos 4.000 aficionados.",
+   "Se perderá al menos cinco partidos, según Libertad Digital."
   ],
-  "por_que_importa": "Afecta a 33 menores de una misma localidad y a sus familias, y muestra que la denuncia conjunta puso en marcha la investigación.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "zuera",
-   "zaragoza",
-   "guardia civil",
-   "acoso",
-   "menores"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Hecho grave que afecta a un grupo de familias de un municipio.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "oficial",
-    "descripcion": "Información de la Guardia Civil sobre la detención, citada por elDiario.es",
-    "url": null
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: material intervenido",
-    "url": "https://www.eldiario.es/aragon/politica/detenido-hombre-zuera-acosar-presuntamente-33-ninas-amenazar-muerte-progenitores_1_13767759.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Heraldo de Aragón: lugar de los hechos",
-    "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/31/detenido-acosar-33-ninas-entre-9-12-anos-pueblo-zaragoza-amenazar-muerte-sus-padres-2081065.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: origen de la investigación",
-    "url": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Guardia Civil vehículo",
-  "aviso": "El hombre está detenido y no ha sido juzgado: se presume su inocencia."
- },
- "9f261d9fde": {
-  "titular": "Santiago abre la Puerta Santa y comienza el Año Santo Compostelano 2027",
-  "entradilla": "El arzobispo Francisco José Prieto proclamó este jueves la apertura. El papa León XIV envió un mensaje a los peregrinos.",
-  "que_ha_pasado": [
-   "El Papa animó a acoger a quienes lleguen a Santiago «con fe y sin ella» (elDiario.es).",
-   "El mensaje no anunció una visita papal, que se esperaba (elDiario.es).",
-   "El Año Santo se celebra cuando el 25 de julio cae en domingo; el próximo será en 2032 (20minutos)."
-  ],
-  "por_que_importa": "Abre un año de gran llegada de peregrinos y visitantes, con efecto en el turismo y los servicios de Galicia.",
-  "categoria": "cultura",
-  "etiquetas": [
-   "santiago de compostela",
-   "xacobeo 2027",
-   "camino de santiago",
-   "león xiv",
-   "galicia"
-  ],
-  "impacto": 5,
-  "impacto_motivo": "Tiene efecto económico y social en toda Galicia durante un año.",
-  "ambito": "autonomico",
-  "visiones": {
-   "izquierda": "Es una oportunidad cultural y económica que debe repartirse bien. Hace falta planificar para que el turismo no encarezca la vivienda ni sature la ciudad.",
-   "centro": "El Año Santo une tradición religiosa, cultura y economía. Falta conocer en detalle el programa de la Xunta y cómo se gestionará la llegada de visitantes.",
-   "derecha": "El Camino es parte de la identidad cristiana e histórica de España y de Europa. El Xacobeo da proyección a Galicia y actividad a sus negocios."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: ceremonia y mensaje del Papa",
-    "url": "https://www.eldiario.es/galicia/arranca-santiago-ano-santo-2027-puerta-santa-abierta_1_13762589.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: calendario de los años santos",
-    "url": "https://www.20minutos.es/galicia/coruna/apertura-puerta-perdon-catedral-santiago-compostela-marca-despegue-ano-santo-2027_7079471_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: homilía del arzobispo",
-    "url": "https://www.larazon.es/sociedad/arranca-ano-santo-compostelano-2027-puerta-santa-esta-abierta_202612316b364b44a7447d0a78cfef88.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Puerta Santa Catedral Santiago",
-  "aviso": null
- },
- "cdbf948362": {
-  "titular": "La CIA concluye que los drones cubanos no podían llegar a Estados Unidos, según CNN y CBS",
-  "entradilla": "El análisis contradice uno de los argumentos con los que Donald Trump justificó el bombardeo del lunes en La Habana.",
-  "que_ha_pasado": [
-   "Los aparatos no tenían autonomía suficiente para llegar al territorio continental de EE. UU. (elDiario.es, infoLibre).",
-   "Trump había presentado el programa militar cubano como una amenaza grave para su país (20minutos).",
-   "También alegó un riesgo para los buques mercantes de la región (La Razón).",
-   "Estados Unidos recomienda a sus ciudadanos abandonar Cuba (El Mundo)."
-  ],
-  "por_que_importa": "Afecta a la justificación de un ataque militar y a la información con la que se tomó la decisión.",
-  "categoria": "internacional",
-  "etiquetas": [
-   "cia",
-   "cuba",
-   "estados unidos",
-   "donald trump",
-   "drones"
-  ],
-  "impacto": 7,
-  "impacto_motivo": "Cuestiona la base de una acción militar con consecuencias internacionales.",
-  "ambito": "internacional",
-  "visiones": {
-   "izquierda": "Si los servicios de inteligencia no veían esa amenaza, el ataque pierde su principal justificación. Un bombardeo sin peligro inminente vulnera el derecho internacional.",
-   "centro": "La conclusión de la CIA rebate un argumento concreto, el del alcance, no todos los que dio la Casa Blanca. El informe se conoce por filtraciones y falta su texto completo.",
-   "derecha": "Que los drones no llegaran al continente no elimina el riesgo para los barcos de la zona. Un programa militar de un régimen hostil a poca distancia es una preocupación legítima."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "con matices",
-    "argumento": "Estimación: criticaría al régimen cubano y pediría respeto a la legalidad internacional."
-   },
-   {
-    "partido": "psoe",
-    "postura": "en contra",
-    "argumento": "Estimación: vería reforzado su rechazo a una acción militar unilateral."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Estimación: daría más peso a la amenaza del régimen cubano que al alcance de los drones."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: condenaría el ataque y pediría explicaciones a Estados Unidos."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Estimación: lo consideraría una prueba de que el ataque no tenía justificación."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "infoLibre: conclusiones de la CIA según CBS News y CNN",
-    "url": "https://www.infolibre.es/internacional/cia-concluye-drones-cubanos-no-podian-alcanzar-territorio-eeuu_1_2243764.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "elDiario.es: autonomía de los drones",
-    "url": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: justificación de Trump",
-    "url": "https://www.20minutos.es/internacional/cia-contradice-trump-concluye-que-los-drones-cubanos-no-podian-alcanzar-territorio-estadounidense_7079351_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: riesgo alegado para los buques",
-    "url": "https://www.larazon.es/internacional/cia-concluye-que-drones-cubanos-podian-alcanzar-territorio_202612316b363264a7447d0a78cfd5ec.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "CIA headquarters Langley",
-  "aviso": "El informe se conoce por las cadenas CNN y CBS. El material recibido no incluye el documento original."
- },
- "6211018a74": {
-  "titular": "Un ciberataque resta unos 600 millones de euros en ventas a los supermercados Woolworths de Australia",
-  "entradilla": "Los sistemas de distribución y gestión de la cadena llevan más de dos semanas afectados.",
-  "que_ha_pasado": [
-   "La empresa cerró la venta por internet y tuvo problemas de suministro (Cinco Días).",
-   "La compañía sigue trabajando para recuperar la normalidad (La Vanguardia).",
-   "La cifra varía: Cinco Días habla de 650 millones y La Vanguardia y Libertad Digital, de casi 600."
-  ],
-  "por_que_importa": "Muestra que un fallo informático provocado puede afectar al suministro de alimentos de un país.",
-  "categoria": "tecnologia",
-  "etiquetas": [
-   "ciberataque",
-   "woolworths",
-   "australia",
-   "supermercados",
-   "ciberseguridad"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a consumidores australianos; en España sirve como aviso para empresas de distribución.",
-  "ambito": "internacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Cinco Días: impacto en ingresos y operaciones",
-    "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Vanguardia: situación de la compañía",
-    "url": "https://www.lavanguardia.com/dinero/20261231/11720100/woolworths-ciberataque-ventas-600-millones-ia.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Libertad Digital: coste en euros",
-    "url": "https://www.libertaddigital.com/libremercado/negocios/2026-12-31/los-ciberataques-costaron-casi-600-millones-de-euros-a-la-cadena-de-supermercados-australiana-woolworths-7511553/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Woolworths supermarket Australia",
-  "aviso": "Los medios dan cifras distintas y el material recibido no aclara si se debe a la moneda o al cálculo."
- },
- "1fcdb6dc4f": {
-  "titular": "Verificadores desmienten dos bulos sobre el padre de Cayetana Álvarez de Toledo y la dictadura argentina",
-  "entradilla": "Maldita.es y Newtral no hallan pruebas de que el padre de la presidenta del Congreso tuviera relación con el régimen de Videla.",
-  "que_ha_pasado": [
-   "Su nombre no aparece entre los imputados en los juicios de la ESMA, el centro de detención de la dictadura (Maldita.es).",
-   "Tampoco hay rastro de que se encargara de los «vuelos de la muerte», como afirman mensajes difundidos (Maldita.es).",
-   "El hombre que aparece junto a Videla en una foto difundida es otra persona, Patricio Peralta Ramos (Newtral).",
-   "Peralta Ramos era primo segundo de la madre de la presidenta del Congreso (Newtral)."
-  ],
-  "por_que_importa": "Ayuda a separar la crítica política legítima de acusaciones falsas sobre la familia de un cargo público.",
-  "categoria": "politica",
-  "etiquetas": [
-   "verificación",
-   "bulos",
-   "cayetana álvarez de toledo",
-   "congreso",
-   "argentina"
-  ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta a la reputación de una autoridad del Estado y a la calidad del debate público.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "La memoria de las víctimas de la dictadura argentina exige rigor. A un cargo público se le critica por sus decisiones, no con datos falsos sobre su familia.",
-   "centro": "Dos verificadores independientes llegan a conclusiones compatibles. No encontrar rastro no equivale a una prueba absoluta, pero quien acusa es quien debe aportar pruebas.",
-   "derecha": "Es una acusación muy grave difundida sin pruebas contra la familia de una dirigente. Los bulos deben desmentirse con la misma firmeza sea quien sea el afectado."
-  },
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Maldita.es: comprobación sobre los juicios de la ESMA",
-    "url": "https://maldita.es/desinfo/20261231/el-padre-de-cayetana-alvarez-de-toledo-fue-el-encargado-de-los-aviones-de-la-muerte-durante-el-gobierno-de-videla/"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Newtral: identificación del hombre de la fotografía",
-    "url": "https://www.newtral.es/foto-padre-cayetana-alvarez-de-toledo-dictador-videla/20261230/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Palacio de las Cortes Madrid",
-  "aviso": "La noticia se basa en las dos verificaciones. Los otros artículos enlazados tratan de la presidenta del Congreso, pero no de este desmentido."
- },
- "df2133cc38": {
-  "titular": "España cierra 2026 como el país de la UE con más directivas pendientes de aplicar, con 84",
-  "entradilla": "Son normas europeas que todavía no se han incorporado a la legislación española, según un análisis de Newtral.",
-  "que_ha_pasado": [
-   "España tiene 84 directivas europeas pendientes de trasladar a su legislación (Newtral).",
-   "Es la cifra más alta entre los países de la Unión Europea (Newtral).",
-   "Una directiva obliga a cada Estado a adaptar sus leyes dentro de un plazo."
-  ],
-  "por_que_importa": "El retraso puede privar a ciudadanos y empresas de derechos o reglas ya aprobados en Europa, y exponer a España a sanciones.",
-  "categoria": "politica",
-  "etiquetas": [
-   "unión europea",
-   "directivas",
-   "legislación",
-   "congreso"
-  ],
-  "impacto": 6,
-  "impacto_motivo": "Afecta a normas de muchos sectores y al cumplimiento de España con la UE.",
-  "ambito": "nacional",
-  "visiones": {
-   "izquierda": "Muchas directivas amplían derechos laborales, ambientales y de consumo. Retrasarlas perjudica a quienes más los necesitan, y hace falta una mayoría que las apruebe.",
-   "centro": "El dato señala un problema de funcionamiento que implica a Gobierno y Parlamento. Falta saber cuántas están fuera de plazo y qué parte del retraso se debe a la falta de acuerdos.",
-   "derecha": "Un Gobierno debe cumplir sus obligaciones con Europa y evitar multas que pagan los contribuyentes. También conviene trasladar las normas sin añadir más burocracia de la exigida."
-  },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "en contra",
-    "argumento": "Estimación: atribuiría el retraso a la falta de actividad legislativa del Gobierno saliente."
-   },
-   {
-    "partido": "psoe",
-    "postura": "con matices",
-    "argumento": "Estimación: admitiría el retraso y lo vincularía a la falta de mayorías en el Congreso."
-   },
-   {
-    "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Estimación: cuestionaría que la UE imponga tantas normas a los Estados."
-   },
-   {
-    "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Estimación: pediría acelerar las directivas sociales y ambientales."
-   },
-   {
-    "partido": "podemos",
-    "postura": "con matices",
-    "argumento": "Estimación: daría prioridad a las que amplían derechos y revisaría las demás."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "datos",
-    "descripcion": "Newtral: recuento de directivas pendientes por país",
-    "url": "https://www.newtral.es/directivas-pendientes-ue-espana-union-europea/20261231/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "European Commission Berlaymont building",
-  "aviso": "Información de una sola fuente. Los otros artículos enlazados son balances de 2026 sobre otros temas. Las posturas se refieren al retraso."
- },
- "32b7f1c15c": {
-  "titular": "Courtois se retira lesionado del último entrenamiento del año del Real Madrid",
-  "entradilla": "El portero belga sintió dolor en el tobillo derecho durante la sesión abierta al público de este jueves en el estadio Alfredo Di Stéfano.",
-  "que_ha_pasado": [
-   "Dejó el entrenamiento cuando habían pasado unos 15 minutos (Mundo Deportivo).",
-   "Fue atendido por los servicios médicos y no pudo continuar (ABC).",
-   "Salió del campo cojeando (La Vanguardia).",
-   "El equipo prepara el partido de Liga contra el Getafe (20minutos)."
-  ],
-  "por_que_importa": "El Real Madrid puede perder a su portero titular para el próximo partido de Liga.",
+  "por_que_importa": "El Real Madrid pierde a su portero titular durante buena parte de enero.",
   "categoria": "deportes",
   "etiquetas": [
-   "real madrid",
    "thibaut courtois",
+   "real madrid",
    "fútbol",
-   "laliga"
+   "lesiones"
   ],
   "impacto": 2,
-  "impacto_motivo": "Interesa a los aficionados, sin efectos prácticos para el resto.",
+  "impacto_motivo": "Afecta a un club y a sus aficionados.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "ABC: lesión y atención médica",
-    "url": "https://www.abc.es/deportes/futbol/courtois-lesiona-entrenamiento-puerta-abierta-real-madrid-20261231113452-nt.html"
+    "descripcion": "AS: «Casi un mes sin Courtois»",
+    "url": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: momento de la retirada",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268594/courtois-retira-entrenamiento-navideno-real-madrid-molestias.html"
+    "descripcion": "El Mundo: «Thibaut Courtois sufre un esguince en el tobillo derecho y estará un mes de baja»",
+    "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/31/6b365730fdddff111b8b4572.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: próximo partido",
-    "url": "https://www.20minutos.es/deportes/futbol/entrenamiento-real-madrid-puertas-abiertas-directo-sigue-ultima-hora-ultima-sesion-2026-los-mourinho_7079396_0.html"
+    "descripcion": "El País: «Thibaut Courtois, al menos tres semanas de baja»",
+    "url": "https://elpais.com/deportes/futbol/2026-12-31/thibaut-courtois-al-menos-tres-semanas-de-baja.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Thibaut Courtois Real Madrid",
-  "aviso": "El material recibido no incluye un parte médico: no se conoce el alcance de la lesión."
+  "busqueda_imagen": "Thibaut Courtois",
+  "aviso": "Los medios difieren en el plazo: de «al menos tres semanas» a «un mes»."
  },
- "bc52338873": {
-  "titular": "Muere un hombre de 37 años en el incendio de una vivienda en Xàtiva, Valencia",
-  "entradilla": "El fuego se declaró hacia las 21:54 del miércoles en la calle de la Reina.",
+ "f0f0618409": {
+  "titular": "El Ibex 35 sube un 12,8 % en 2026 y suma cuatro años seguidos de ganancias",
+  "entradilla": "La Bolsa española cerró este jueves el último día del año. En 2026 superó los 20.000 puntos, con Repsol como el valor que más subió.",
   "que_ha_pasado": [
-   "La muerte la confirmó el Consorcio Provincial de Bomberos (The Objective).",
-   "Acudieron tres dotaciones de bomberos de Alzira y Xàtiva (20minutos).",
-   "También se movilizaron una unidad del SAMU y otra de Soporte Vital Básico (20minutos)."
+   "El índice acumula cuatro ejercicios al alza, en los que ha duplicado su valor, según El Mundo.",
+   "Repsol encabezó las subidas, con un 85 %, en un año de petróleo caro por la guerra de Irán.",
+   "Los bancos perdieron fuelle y hubo mucha volatilidad, según Cinco Días.",
+   "Las dudas sobre la rentabilidad de la inteligencia artificial pesaron en las bolsas. El Ibex apenas tiene empresas de ese sector."
   ],
-  "por_que_importa": "Es una muerte en un incendio doméstico. Los medios consultados no indican la causa del fuego.",
+  "por_que_importa": "Afecta a los ahorradores con acciones, fondos o planes de pensiones y a la financiación de las grandes empresas. No mide por sí solo la situación de los hogares.",
+  "categoria": "economia",
+  "etiquetas": [
+   "ibex 35",
+   "bolsa",
+   "repsol",
+   "petróleo",
+   "inversión"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Influye en el ahorro de un colectivo amplio, con efecto indirecto en el resto de la economía.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "La Bolsa sube mientras muchas familias soportan la inflación y la vivienda cara. Que la empresa que más gana sea una petrolera en plena crisis energética refuerza la idea de gravar los beneficios extraordinarios.",
+   "centro": "Es un buen dato para el ahorro y la confianza en las empresas españolas. Conviene no confundirlo con la marcha de toda la economía: parte de la subida viene del petróleo, que a la vez encarece la vida.",
+   "derecha": "Cuatro años de subidas muestran la fortaleza de las empresas españolas. Cuando ganan valor, ganan también millones de pequeños ahorradores, y la mejor política es darles estabilidad e impuestos moderados."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Valora la fortaleza empresarial y defiende rebajas fiscales para el ahorro y la inversión."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Puede leer el dato como confianza en la economía durante sus años de gobierno."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Celebra la buena marcha de las empresas nacionales, pero pone el foco en la pérdida de poder adquisitivo."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Señala que los beneficios deben llegar a los salarios y pide gravar los extraordinarios."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Critica que las energéticas ganen con la guerra y pide mayores impuestos a sus beneficios."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Cinco Días: «El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA»",
+    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: «El Ibex cierra 2026 con un alza del 12,8% y pone el broche a un ciclo de subidas de cuatro años que llevan a la bolsa española a duplicar su valor»",
+    "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: «El Ibex 35 cierra 2026 con un alza del 13%, con Repsol en cabeza (+85%) y encadena cuatro ejercicios de subidas»",
+    "url": "https://www.larazon.es/economia/el-ibex-35-cierra-2026-con-un-alza-del-13-con-repsol-en-cabeza-85-y-encadena-cuatro-ejercicios-de-subidas_202612316b365b06ca3ee244ee11473a.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: «El Ibex cierra 2026 con subida anual del 12,8%»",
+    "url": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Bolsa de Madrid",
+  "aviso": null
+ },
+ "b1481e32bb": {
+  "titular": "Oceanía y Asia reciben 2027 con fuegos artificiales y drones",
+  "entradilla": "La isla de Kiritimati, en Kiribati, fue el primer lugar en entrar en el nuevo año. Después lo celebraron Australia y otros países de Oceanía y Asia.",
+  "que_ha_pasado": [
+   "Kiritimati, también llamada Isla Navidad, está en la región micronesia del Pacífico.",
+   "Sídney recibió 2027 con sus fuegos artificiales.",
+   "Las celebraciones avanzan hacia el oeste según los husos horarios."
+  ],
+  "por_que_importa": "Es una celebración compartida en todo el mundo, sin efectos prácticos más allá de la fiesta.",
+  "categoria": "sociedad",
+  "etiquetas": [
+   "año nuevo",
+   "nochevieja",
+   "sídney",
+   "kiribati"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Celebración sin consecuencias prácticas.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Heraldo de Aragón: «Las imágenes más espectaculares de las celebraciones de Año Nuevo 2027 alrededor del mundo»",
+    "url": "https://www.heraldo.es/internacional/fotos-celebraciones-fiestas-ano-nuevo-mundo-2027-2081111-1.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: «Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes»",
+    "url": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: «Sídney, \"capital mundial del Año Nuevo\", recibe 2027 con fuegos artificiales»",
+    "url": "https://www.larazon.es/internacional/sidney-capital-mundial-ano-nuevo-recibe-2027-fuegos-artificiales_202612316b36a57c187d0d4959c59e67.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Sydney New Year fireworks",
+  "aviso": null
+ },
+ "c5bb588fd0": {
+  "titular": "Prisión provisional para la detenida por el robo ligado a la muerte de la pianista Rosa Capilla",
+  "entradilla": "La mujer está investigada por robo con violencia y estafa continuada. Tenía parte de los objetos sustraídos a la víctima, vecina de Vilassar de Mar (Barcelona).",
+  "que_ha_pasado": [
+   "La prisión es comunicada y sin fianza.",
+   "Otros dos detenidos, menores de edad, ya estaban internados en régimen cerrado por orden de un juez de menores.",
+   "La pianista murió tras un robo violento, según las informaciones publicadas."
+  ],
+  "por_que_importa": "La medida es cautelar y busca asegurar la investigación. La culpabilidad la decidirá, en su caso, un juicio.",
   "categoria": "sucesos",
   "etiquetas": [
-   "xàtiva",
-   "valencia",
-   "incendio",
-   "bomberos"
+   "rosa capilla",
+   "vilassar de mar",
+   "prisión provisional",
+   "robo con violencia",
+   "tribunales"
   ],
   "impacto": 3,
-  "impacto_motivo": "Suceso con una víctima mortal y alcance local.",
+  "impacto_motivo": "Caso grave que afecta a una familia y a un municipio.",
   "ambito": "local",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
-    "tipo": "oficial",
-    "descripcion": "Información del Consorcio Provincial de Bomberos de Valencia, citada por The Objective",
-    "url": null
+    "tipo": "prensa",
+    "descripcion": "El País: «Prisión provisional para la detenida que tenía objetos robados a la fallecida pianista Rosa Capilla»",
+    "url": "https://elpais.com/espana/catalunya/2026-12-31/prision-provisional-para-la-detenida-que-tenia-objetos-robados-a-la-fallecida-pianista-rosa-capilla.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Vanguardia: hora y lugar del incendio",
-    "url": "https://www.lavanguardia.com/local/valencia/20261231/11720138/fallece-hombre-37-anos-incendio-vivienda-xativa.html"
+    "descripcion": "20minutos: «Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento»",
+    "url": "https://www.20minutos.es/cataluna/barcelona/prision-para-detenida-por-muerte-pianista-rosa-capilla-tras-un-robo-violento_7079564_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: servicios de emergencia movilizados",
-    "url": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html"
+    "descripcion": "Libertad Digital: «Prisión para la detenida por la muerte de una pianista de Vilassar por un robo violento»",
+    "url": "https://www.libertaddigital.com/sucesos/2026-12-31/prision-para-la-detenida-por-la-muerte-de-una-pianista-de-vilassar-por-un-robo-violento-7511668/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Xàtiva Valencia",
-  "aviso": "Uno de los artículos enlazados, sobre una condena por construir sin licencia, trata de otro caso."
+  "busqueda_imagen": "Vilassar de Mar",
+  "aviso": "Todos los investigados tienen derecho a la presunción de inocencia. Algunos medios hablan de asesinato, pero los delitos que se atribuyen a esta mujer son robo con violencia y estafa."
+ },
+ "ca49e824cc": {
+  "titular": "Pérez Llorca reclamará a Feijóo agua, financiación e infraestructuras para la Comunitat Valenciana",
+  "entradilla": "El presidente de la Generalitat dijo en su discurso de fin de año que mantendrá ante el próximo Gobierno, de su mismo partido, las peticiones que hizo al de Sánchez.",
+  "que_ha_pasado": [
+   "Pide reformar la financiación autonómica, agua del trasvase Tajo-Segura y obras públicas pendientes.",
+   "Anunció nuevas rebajas de impuestos en 2027, año de elecciones autonómicas y locales.",
+   "También citó más viviendas y la puesta en marcha de la protonterapia contra el cáncer en el hospital La Fe.",
+   "Otros presidentes autonómicos se dirigieron a Feijóo: Azcón ofreció diálogo, Page dijo que defenderá la igualdad, y Chivite y Barbón, que no darán «ni un paso atrás»."
+  ],
+  "por_que_importa": "La financiación autonómica determina el dinero disponible para sanidad, educación y servicios sociales. El trasvase afecta al regadío del sureste.",
+  "categoria": "politica",
+  "etiquetas": [
+   "juanfran pérez llorca",
+   "generalitat valenciana",
+   "financiación autonómica",
+   "trasvase tajo-segura",
+   "impuestos"
+  ],
+  "impacto": 5,
+  "impacto_motivo": "Afecta a los servicios públicos y al agua de una comunidad autónoma.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "La infrafinanciación valenciana es real y hay que corregirla. Pero anunciar rebajas de impuestos a la vez que se pide más dinero al Estado debilita la reclamación y puede restar recursos a la sanidad y la educación.",
+   "centro": "Mantener la misma exigencia con un Gobierno del propio partido es coherente, y se podrá comprobar con hechos. Falta saber cómo encajarán las peticiones de comunidades con intereses opuestos en agua y financiación.",
+   "derecha": "Exigir a los propios lo mismo que a los rivales muestra lealtad a los ciudadanos. Pedir un reparto justo es compatible con bajar impuestos, porque deja más renta a las familias y favorece la actividad."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Respalda reformar la financiación y bajar impuestos, aunque debe conciliar las demandas de todas sus comunidades."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Comparte la reforma de la financiación, pero critica las rebajas fiscales y pedirá hechos al nuevo Gobierno."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Apoya el trasvase y bajar impuestos, pero cuestiona el modelo autonómico."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Pide mejor financiación para la Comunitat Valenciana y rechaza las bajadas de impuestos."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Rechaza las rebajas fiscales y prioriza el gasto en servicios públicos."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: «Llorca anuncia en su discurso de fin de año que reclamará a Feijóo «agua y financiación»»",
+    "url": "https://www.abc.es/espana/comunidad-valenciana/llorca-anuncia-discurso-fin-ano-reclamara-feijoo-20261231141141-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: «Pérez Llorca reafirma en su discurso de fin de año que reclamará a Feijóo lo mismo que a Sánchez: agua, financiación e infraestructuras»",
+    "url": "https://www.larazon.es/comunidad-valenciana/perez-llorca-reafirma-discurso-fin-ano-que-reclamara-feijoo-mismo-que-sanchez-agua-financiacion-infraestructuras_202612316b365be9a7447d0a78d00020.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Las Provincias: «Pérez Llorca da por superada la etapa de la dana y promete «firmeza» para reclamar a Feijóo un nuevo modelo de financiación»",
+    "url": "https://www.lasprovincias.es/politica/perez-llorca-superada-etapa-dana-promete-firmeza-20261231141136-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: «Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"»",
+    "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "promesa",
+   "titulo": "Nuevas rebajas de impuestos en la Comunitat Valenciana en 2027",
+   "motivo": "Anuncio del presidente autonómico en su discurso de fin de año que se puede comprobar durante 2027."
+  },
+  "busqueda_imagen": "Palau de la Generalitat Valenciana",
+  "aviso": null
+ },
+ "8b7dc5052c": {
+  "titular": "Las Campanadas de 2026: Pedroche y Chicote en Atresmedia y un trío nuevo en RTVE",
+  "entradilla": "RTVE estrena presentadores en la Puerta del Sol, Atresmedia repite pareja y Mediaset emite su señal conjunta desde fuera de Madrid.",
+  "que_ha_pasado": [
+   "TVE recupera «La casa de la música» en su programación de Nochevieja.",
+   "También vuelven José Mota y «Cachitos».",
+   "Las cadenas autonómicas emiten sus propias campanadas y hay opciones para verlas por internet.",
+   "En Madrid, la iglesia de San Ildefonso celebra una cita vecinal que reproduce las campanadas de Sol desde 2019."
+  ],
+  "por_que_importa": "Sirve para elegir cómo seguir esta noche el cambio de año.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "campanadas",
+   "nochevieja",
+   "televisión",
+   "rtve",
+   "atresmedia"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Información práctica de entretenimiento.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: «Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena»",
+    "url": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital: «Quién da las Campanadas en cada cadena: de la sorpresa en RTVE al reto de Pedroche y Chicote»",
+    "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-31/quien-da-las-campanadas-en-cada-cadena-de-la-sorpresa-en-rtve-al-reto-de-pedroche-y-chicote-7511434/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Cinco Días: «Cómo ver las Campanadas de Nochevieja 2026 online desde cualquier lugar»",
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-31/como-ver-las-campanadas-de-nochevieja-2026-online.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es: «Las otras campanadas en el centro de Madrid por Nochevieja: tradición vecinal y uvas en una iglesia del siglo XIX»",
+    "url": "https://www.eldiario.es/madrid/somos/malasana/campanadas-centro-madrid-nochevieja-tradicion-vecinal-uvas-iglesia-siglo-xix_1_13761302.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Puerta del Sol reloj",
+  "aviso": null
+ },
+ "87268ec67a": {
+  "titular": "Irán dice estar «más preparado que nunca» para la guerra mientras Trump estudia reanudar los ataques",
+  "entradilla": "El presidente de Estados Unidos se reunió con sus responsables de seguridad nacional para valorar si reanuda los combates. Irán respondió este jueves.",
+  "que_ha_pasado": [
+   "El ministro iraní de Exteriores respondió a la reunión, según Diario de Sevilla.",
+   "El presidente iraní, Masud Pezeshkián, afirma que Estados Unidos quiere humillar a su país, según Libertad Digital.",
+   "Los dos países mantienen una disputa por el estrecho de Ormuz.",
+   "Las conversaciones de paz no registran avances."
+  ],
+  "por_que_importa": "Una reanudación de la guerra pondría en riesgo a la población de la zona y podría encarecer el petróleo, con efecto en los precios en España.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "irán",
+   "estados unidos",
+   "donald trump",
+   "estrecho de ormuz",
+   "guerra"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Una nueva fase de la guerra afectaría a la seguridad internacional y al precio de la energía. Por ahora no hay decisión anunciada.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "Reanudar los ataques causaría más víctimas civiles y agravaría la crisis energética. La salida es la negociación con respaldo de la ONU, no la presión militar, sin que eso suponga avalar al régimen iraní.",
+   "centro": "Las declaraciones de ambos lados pueden ser presión negociadora o el paso previo a una escalada. No hay una decisión conocida, y lo prioritario es mantener abierto el diálogo y asegurar el paso por Ormuz.",
+   "derecha": "Irán es una amenaza para la región y para la navegación por Ormuz. Mantener creíble la opción militar puede ser la forma de obligarle a negociar, y ceder ante sus advertencias premiaría la intimidación."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Defiende la alianza con Estados Unidos y la libre navegación, y pide coordinación europea."
+   },
+   {
+    "partido": "psoe",
+    "postura": "en contra",
+    "argumento": "Rechaza una nueva escalada y pide diplomacia y respeto al derecho internacional."
+   },
+   {
+    "partido": "vox",
+    "postura": "con matices",
+    "argumento": "Es muy crítico con el régimen iraní y cercano a Trump, y pone por delante el interés de España."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Rechaza los ataques y pide que España no colabore en ellos."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Se opone a la guerra y al uso de las bases en España para operaciones militares."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: «Irán advierte a Trump de que está “más preparado que nunca” para la guerra»",
+    "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: «Irán desafía a EEUU y asegura estar preparado para una guerra»",
+    "url": "https://www.diariodesevilla.es/mundo/iran-desafia-eeuu-asegura-preparado_0_2008851470.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital: «Irán lanza un serio aviso a Estados Unidos: \"Estamos más preparados que nunca para la guerra\"»",
+    "url": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-31/iran-lanza-un-serio-aviso-a-estados-unidos-estamos-mas-preparados-que-nunca-para-la-guerra-7511669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Strait of Hormuz",
+  "aviso": null
+ },
+ "c789ea5bb1": {
+  "titular": "PP y Vox llegan a 2027 con diferencias sobre las leyes de violencia de género",
+  "entradilla": "El PP prometió mantener el Pacto de Estado contra la Violencia de Género y Vox plantea derogar las «leyes de género». Los dos negocian la próxima legislatura.",
+  "que_ha_pasado": [
+   "Feijóo se somete a la investidura el 12 y 13 de enero.",
+   "Santiago Abascal ha confirmado al Rey su apoyo a Feijóo, según Diario de Sevilla, pero aún no se sabe si Vox entrará en el Gobierno.",
+   "Otros asuntos de igualdad pendientes son las pulseras telemáticas, el veto al burka y al niqab en espacios públicos y la ley contra la trata.",
+   "No se ha anunciado un acuerdo entre ambos partidos sobre estas materias."
+  ],
+  "por_que_importa": "Las decisiones afectarán a la protección de las víctimas de violencia de género y a las leyes de igualdad.",
+  "categoria": "politica",
+  "etiquetas": [
+   "igualdad",
+   "violencia de género",
+   "pp",
+   "vox",
+   "investidura"
+  ],
+  "impacto": 7,
+  "impacto_motivo": "Puede cambiar leyes que protegen a un colectivo muy amplio en todo el país.",
+  "ambito": "nacional",
+  "visiones": {
+   "izquierda": "Las leyes contra la violencia de género protegen a mujeres que sufren una violencia específica. Derogarlas sería un retroceso, y el PP debe aclarar por escrito que no negociará ese punto.",
+   "centro": "El Pacto de Estado nació de un acuerdo amplio y tiene valor conservarlo. También es legítimo evaluar qué funciona y qué no, como las pulseras. Falta conocer el texto que acuerden PP y Vox.",
+   "derecha": "Proteger a las víctimas es compatible con revisar leyes que no han dado el resultado esperado. Una parte defiende mantener el Pacto y mejorar los medios. Otra pide leyes que protejan por igual a toda víctima de violencia en el hogar."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Prometió mantener el Pacto de Estado y propone mejorar los medios de protección."
+   },
+   {
+    "partido": "psoe",
+    "postura": "a favor",
+    "argumento": "Defiende el Pacto de Estado y rechaza cualquier retroceso en las leyes de igualdad."
+   },
+   {
+    "partido": "vox",
+    "postura": "en contra",
+    "argumento": "Plantea derogar las leyes de género y sustituirlas por normas sobre violencia intrafamiliar."
+   },
+   {
+    "partido": "sumar",
+    "postura": "a favor",
+    "argumento": "Pide ampliar las leyes de igualdad y rechaza negociar con Vox sobre ellas."
+   },
+   {
+    "partido": "podemos",
+    "postura": "a favor",
+    "argumento": "Defiende las leyes actuales y pide reforzarlas."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "Europa Press: «Retos en Igualdad para 2027 ¿Qué traerá el Gobierno de Feijóo con el apoyo de Vox?»",
+    "url": "https://www.europapress.es/epsocial/igualdad/noticia-retos-igualdad-2027-traera-gobierno-feijoo-apoyo-vox-20261231120249.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón: «Retos en igualdad para el 2027: Pacto de Estado contra la Violencia de Género, pulseras, burka y ley contra la trata»",
+    "url": "https://www.larazon.es/sociedad/retos-igualdad-2027-pacto-estado-violencia-genero-pulseras-burka-ley-trata_202612316b368ffa187d0d4959c58d8a.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla: «Vox sigue deshojando la margarita de si entrar o no en el Gobierno»",
+    "url": "https://www.diariodesevilla.es/espana/vox-sigue-deshojando-margarita-si_0_2008848948.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: «Tamara Falcó, sobre si Vox debe entrar en el Gobierno del PP presidido por Feijóo: «Al final los que deciden son los votantes»»",
+    "url": "https://www.abc.es/play/television/noticias/tamara-falco-contundente-sobre-vox-debe-entrar-20261231103149-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "promesa",
+   "titulo": "Mantener el Pacto de Estado contra la Violencia de Género",
+   "motivo": "Promesa del PP antes de las elecciones generales que se podrá contrastar con lo que acuerde con Vox."
+  },
+  "busqueda_imagen": "Ministerio de Igualdad Madrid",
+  "aviso": "Las posturas de este bloque se refieren a mantener el Pacto de Estado y las leyes actuales. Son informaciones de análisis: no hay ninguna medida aprobada."
+ },
+ "61e98cd44e": {
+  "titular": "Muere a los 99 años Peter Walker, actor y uno de los «Hombres Marlboro»",
+  "entradilla": "El intérprete estadounidense murió el 12 de diciembre en un centro médico de veteranos de West Haven, en Connecticut. Su familia lo ha comunicado ahora.",
+  "que_ha_pasado": [
+   "Fue uno de los primeros modelos de la campaña publicitaria del «Hombre Marlboro».",
+   "Trabajó en televisión, cine y teatro musical, con papeles en Hollywood y Broadway.",
+   "Participó en la serie «The Twilight Zone».",
+   "Su sobrina, la actriz Susan Thomas Walker, comunicó el fallecimiento."
+  ],
+  "por_que_importa": "Fue uno de los rostros de una de las campañas publicitarias más conocidas del siglo XX.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "peter walker",
+   "obituario",
+   "publicidad",
+   "cine",
+   "televisión"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Obituario de interés cultural.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC: «Muere el actor Peter Walker, uno de los ‘Hombre Marlboro’, a los 99 años»",
+    "url": "https://www.abc.es/gente/muere-actor-peter-walker-hombre-marlboro-anos-20261231164556-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "AS: «Muere Peter Walker (‘The Twilight Zone’), el legendario Hombre Marlboro»",
+    "url": "https://as.com/meristation/cine/muere-peter-walker-the-twilight-zone-el-legendario-hombre-marlboro-f202612-n/"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia: «Muere a los 99 años Peter Walker, uno de los icónicos ‘Hombres Marlboro’»",
+    "url": "https://www.lavanguardia.com/gente/20261231/11720204/muere-99-anos-peter-walker-iconicos-hombres-marlboro.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Broadway theatre New York",
+  "aviso": null
+ },
+ "2f5c3362ed": {
+  "titular": "Castilla y León rectifica y mantendrá abierto el Centro del Lobo de Sanabria con toda su plantilla",
+  "entradilla": "La Junta anunció este jueves que no cerrará las instalaciones, como había previsto de forma temporal. Seguirán abiertas al público desde el 1 de enero.",
+  "que_ha_pasado": [
+   "La Consejería de Agricultura, dirigida por Vox, había planeado un cierre temporal.",
+   "El plan dejaba el cuidado de los animales a personal sin experiencia, según El País.",
+   "La Junta asegura ahora que seguirán atendidos por los profesionales que los conocen.",
+   "La Consejería anuncia también un plan para impulsar la economía y el empleo en la comarca."
+  ],
+  "por_que_importa": "Afecta a los trabajadores del centro, al bienestar de los animales y al turismo de una comarca rural de Zamora.",
+  "categoria": "medioambiente",
+  "etiquetas": [
+   "lobo ibérico",
+   "sanabria",
+   "zamora",
+   "junta de castilla y león",
+   "empleo rural"
+  ],
+  "impacto": 3,
+  "impacto_motivo": "Afecta a un centro y a una comarca pequeña.",
+  "ambito": "autonomico",
+  "visiones": {
+   "izquierda": "La rectificación es buena noticia y muestra que la protesta y la vigilancia pública sirven. El plan inicial ponía en riesgo a los animales y el empleo, y convendrá comprobar que la continuidad es estable.",
+   "centro": "Corregir una decisión a tiempo es positivo. Falta saber cuánto dura la garantía para la plantilla, con qué presupuesto y qué contiene el plan para la comarca.",
+   "derecha": "La Junta ha escuchado y ha dado una solución que mantiene el centro, el empleo y las visitas. Añadir un plan económico para Sanabria responde a lo que más necesita la zona: actividad y población."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "a favor",
+    "argumento": "Preside la Junta y defiende la continuidad del centro y el plan para la comarca."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Apoya que siga abierto, pero critica que se planteara el cierre."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Dirige la consejería y defiende la solución junto al impulso económico de la zona."
+   },
+   {
+    "partido": "sumar",
+    "postura": "con matices",
+    "argumento": "Celebra la continuidad y pide garantías para la plantilla y la protección del lobo."
+   },
+   {
+    "partido": "podemos",
+    "postura": "con matices",
+    "argumento": "Apoya mantener el centro y critica la gestión inicial de la consejería."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País: «La Junta de Castilla y León rectifica y anuncia que mantendrá abierto el centro del lobo con sus actuales trabajadores»",
+    "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-anuncia-que-mantendra-abierto-el-centro-del-lobo-y-a-sus-trabajadores.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo: «La Junta de Castilla y León garantiza la continuidad del Centro del Lobo de Sanabria y sin cierres al público desde el 1 de enero»",
+    "url": "https://www.elmundo.es/ciencia/2026/12/31/6b368460fdddffaf448b459a.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español: «La Junta confirma la continuidad del Centro del Lobo de Sanabria y mantendrá a toda su plantilla»",
+    "url": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261231/junta-confirma-continuidad-centro-lobo-sanabria-mantendra-toda-plantilla/1003744512937_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "The Objective: «La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico»",
+    "url": "https://theobjective.com/espana/castilla-y-leon/2026-12-31/junta-de-castilla-y-leon-centro-del-lobo-iberico-rodriguez-de-la-fuente/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": {
+   "tipo": "medida",
+   "titulo": "Plan de actividad económica y empleo para Sanabria",
+   "motivo": "Anunciado por la Junta junto a la continuidad del Centro del Lobo; aún no se conocen plazos ni presupuesto."
+  },
+  "busqueda_imagen": "Iberian wolf Sanabria",
+  "aviso": null
  }
 }
