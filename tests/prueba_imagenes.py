@@ -45,9 +45,12 @@ def main():
     n, esperas, _ = buscar(respuesta(estado=429, cabeceras={"Retry-After": "20"}), respuesta(bien))
     assert n and 20 in esperas, esperas
 
-    # Error con HTTP 200: antes parecía una búsqueda sin resultados
-    n, _, _ = buscar(respuesta({"error": {"code": "cirrussearch-too-busy-error", "info": "x"}}), respuesta(bien))
-    assert n
+    # Buscador saturado (HTTP 200 con error): se prueba la categoría y, si no hay, se insiste con la búsqueda
+    saturado = respuesta({"error": {"code": "cirrussearch-too-busy-error", "info": "x"}})
+    n, _, params = buscar(saturado, respuesta(bien))
+    assert n and params[1]["gcmtitle"] == "Category:Clint Eastwood"
+    n, _, params = buscar(saturado, respuesta({}), saturado, respuesta(bien))
+    assert n and [p["generator"] for p in params] == ["search", "categorymembers", "search", "search"]
 
     # Los datos de las fotos llegan en una segunda respuesta
     n, _, params = buscar(
@@ -58,12 +61,12 @@ def main():
 
     # Se agotan los reintentos sin romper la edición
     n, _, params = buscar(*[respuesta(estado=429) for _ in range(9)])
-    assert n is None and len(params) == 4, len(params)
+    assert n is None and len(params) == 8, len(params)
 
     # Las fotos sin licencia libre o pequeñas se siguen descartando
     paginas = {"1": foto(1, "Fair use"), "2": foto(2, ancho=300)}
-    n, _, params = buscar(respuesta({"query": {"pages": paginas}}))
-    assert n is None and len(params) == 1
+    n, _, params = buscar(respuesta({"query": {"pages": paginas}}), respuesta({}))
+    assert n is None and len(params) == 2
 
     # Las noticias anteriores sin foto se completan, primero las más recientes
     noticias = [

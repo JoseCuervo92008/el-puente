@@ -11,9 +11,11 @@ import time
 
 import requests
 
-from .comun import USER_AGENT, limpiar_html
+from .comun import limpiar_html
 
 log = logging.getLogger(__name__)
+# Wikimedia pide que los bots se identifiquen con una dirección de contacto
+AGENTE = "ElPuenteBot/0.1 (https://josecuervo92008.github.io/el-puente/)"
 API = "https://commons.wikimedia.org/w/api.php"
 LICENCIAS_OK = re.compile(r"^(public domain|pd|cc0|cc by(-sa)? [0-9.]+)", re.I)
 
@@ -28,11 +30,15 @@ _esperado = 0.0
 _agotado = False
 
 
+SATURADO = "cirrussearch-too-busy-error"
+
+
 class CommonsNoDisponible(Exception):
     """Fallo pasajero de Commons (límite de peticiones, saturación o red)."""
 
-    def __init__(self, motivo: str, espera: float | None = None):
+    def __init__(self, motivo: str, espera: float | None = None, codigo: str = ""):
         super().__init__(motivo)
+        self.codigo = codigo
         self.espera = espera
 
 
@@ -41,7 +47,7 @@ def _peticion(params: dict) -> dict:
     global _ultima
     time.sleep(max(0.0, _ultima + PAUSA - time.monotonic()))
     try:
-        r = requests.get(API, params=params, headers={"User-Agent": USER_AGENT}, timeout=20)
+        r = requests.get(API, params=params, headers={"User-Agent": AGENTE}, timeout=20)
     except requests.RequestException as e:
         raise CommonsNoDisponible(f"red: {type(e).__name__}") from e
     finally:
@@ -59,11 +65,12 @@ def _peticion(params: dict) -> dict:
     # como «cirrussearch-too-busy-error» cuando el buscador está saturado
     if "error" in datos:
         error = datos["error"]
-        raise CommonsNoDisponible(f"error de la API: {error.get('code')} {error.get('info', '')}"[:200], espera)
+        raise CommonsNoDisponible(f"error de la API: {error.get('code')} {error.get('info', '')}"[:200], espera, error.get("code", ""))
     return datos
 
 
-def _con_reintentos(params: dict) -> dict:
+def _con_reintentos(params: dict, insistir: bool = True) -> dict:
+    """Con insistir=False, un buscador saturado falla a la primera para probar antes otra vía."""
     global _esperado, _agotado
     if _agotado:
         raise CommonsNoDisponible("reintentos agotados en esta edición")
@@ -71,7 +78,7 @@ def _con_reintentos(params: dict) -> dict:
         try:
             return _peticion(params)
         except CommonsNoDisponible as e:
-            if intento == len(ESPERAS):
+            if intento == len(ESPERAS) or (e.codigo == SATURADO and not insistir):
                 raise
             espera = min(MAX_ESPERA, max(ESPERAS[intento], e.espera or 0))
             if _esperado + espera > PRESUPUESTO:
@@ -83,34 +90,50 @@ def _con_reintentos(params: dict) -> dict:
     raise AssertionError("inalcanzable")
 
 
-def _paginas(consulta: str) -> list[dict]:
-    """Resultados de la búsqueda, siguiendo «continue» si la API reparte los datos de las fotos."""
+def _paginas(generador: dict, insistir: bool = True) -> list[dict]:
+    """Fotos de una búsqueda o categoría, siguiendo «continue» si la API reparte sus datos."""
     params = {
-        "action": "query", "format": "json", "generator": "search",
-        "gsrsearch": f"{consulta} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 10,
+        "action": "query", "format": "json", **generador,
         "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1200,
     }
     paginas: dict[str, dict] = {}
     seguir: dict = {}
     for _ in range(5):
-        datos = _con_reintentos({**params, **seguir})
+        datos = _con_reintentos({**params, **seguir}, insistir)
         for pid, p in ((datos.get("query") or {}).get("pages") or {}).items():
             paginas.setdefault(pid, {}).update(p)
         seguir = datos.get("continue") or {}
-        # «gsroffset» solo pide más resultados; el resto completa los que ya tenemos
-        if not seguir or "gsroffset" in seguir:
+        # Estos solo piden más resultados; el resto completa los que ya tenemos
+        if not seguir or "gsroffset" in seguir or "gcmcontinue" in seguir:
             break
     return sorted(paginas.values(), key=lambda p: p.get("index", 99))
 
 
-def buscar(consulta: str) -> dict | None:
-    if not consulta:
-        return None
-    try:
-        paginas = _paginas(consulta)
-    except (CommonsNoDisponible, requests.RequestException) as e:
-        log.warning("Sin foto para '%s': Commons no disponible (%s)", consulta, e)
-        return None
+def _por_busqueda(consulta: str, insistir: bool) -> list[dict]:
+    return _paginas({
+        "generator": "search", "gsrsearch": f"{consulta} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 10,
+    }, insistir)
+
+
+def _por_categoria(consulta: str) -> list[dict]:
+    """Fotos de la categoría que se llama como la consulta, o como ella sin su última palabra.
+
+    No usa el buscador de Commons, así que funciona aunque esté saturado.
+    """
+    palabras = consulta.split()
+    nombres = [consulta] + ([" ".join(palabras[:-1])] if len(palabras) > 2 else [])
+    for nombre in nombres:
+        paginas = _paginas({
+            "generator": "categorymembers", "gcmtitle": f"Category:{nombre}", "gcmtype": "file", "gcmlimit": 20,
+        })
+        if paginas:
+            # Primero las que llevan el nombre en el título: suelen mostrar justo eso
+            return sorted(paginas, key=lambda p: nombre.lower() not in p.get("title", "").lower())
+    return []
+
+
+def _elegir(paginas: list[dict]) -> tuple[dict | None, str]:
+    """La primera foto con licencia libre y tamaño suficiente, o el motivo de que no haya ninguna."""
     sin_datos = licencia_no_valida = pequenas = 0
     for p in paginas:
         info = (p.get("imageinfo") or [{}])[0]
@@ -131,11 +154,36 @@ def buscar(consulta: str) -> dict | None:
             "licencia": licencia,
             "licencia_url": (meta.get("LicenseUrl") or {}).get("value"),
             "origen": info.get("descriptionurl"),
-        }
-    log.warning(
-        "Sin foto para '%s': %d resultados (%d sin datos, %d con licencia no válida, %d pequeñas)",
-        consulta, len(paginas), sin_datos, licencia_no_valida, pequenas,
+        }, ""
+    return None, (
+        f"{len(paginas)} resultados: {sin_datos} sin datos, "
+        f"{licencia_no_valida} con licencia no válida, {pequenas} pequeñas"
     )
+
+
+def buscar(consulta: str) -> dict | None:
+    if not consulta:
+        return None
+    motivos = []
+    vias = (
+        ("búsqueda", lambda: _por_busqueda(consulta, insistir=False)),
+        ("categoría", lambda: _por_categoria(consulta)),
+        ("búsqueda con reintentos", lambda: _por_busqueda(consulta, insistir=True)),
+    )
+    saturado = False
+    for nombre, via in vias:
+        if nombre == "búsqueda con reintentos" and not saturado:
+            break
+        try:
+            foto, motivo = _elegir(via())
+        except (CommonsNoDisponible, requests.RequestException) as e:
+            foto, motivo = None, str(e)
+            saturado = saturado or getattr(e, "codigo", "") == SATURADO
+        if foto:
+            log.info("Foto para '%s' por %s: %s", consulta, nombre, foto["origen"])
+            return foto
+        motivos.append(f"{nombre}: {motivo}")
+    log.warning("Sin foto para '%s'. %s", consulta, "; ".join(motivos))
     return None
 
 
