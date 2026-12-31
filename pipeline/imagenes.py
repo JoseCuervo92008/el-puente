@@ -69,8 +69,8 @@ def _peticion(params: dict) -> dict:
     return datos
 
 
-def _con_reintentos(params: dict, insistir: bool = True) -> dict:
-    """Con insistir=False, un buscador saturado falla a la primera para probar antes otra vía."""
+def _con_reintentos(params: dict) -> dict:
+    """Con el buscador saturado se insiste menos, porque queda la vía de las categorías."""
     global _esperado, _agotado
     if _agotado:
         raise CommonsNoDisponible("reintentos agotados en esta edición")
@@ -78,7 +78,7 @@ def _con_reintentos(params: dict, insistir: bool = True) -> dict:
         try:
             return _peticion(params)
         except CommonsNoDisponible as e:
-            if intento == len(ESPERAS) or (e.codigo == SATURADO and not insistir):
+            if intento == len(ESPERAS) or (e.codigo == SATURADO and intento >= 2):
                 raise
             espera = min(MAX_ESPERA, max(ESPERAS[intento], e.espera or 0))
             if _esperado + espera > PRESUPUESTO:
@@ -90,7 +90,7 @@ def _con_reintentos(params: dict, insistir: bool = True) -> dict:
     raise AssertionError("inalcanzable")
 
 
-def _paginas(generador: dict, insistir: bool = True) -> list[dict]:
+def _paginas(generador: dict) -> list[dict]:
     """Fotos de una búsqueda o categoría, siguiendo «continue» si la API reparte sus datos."""
     params = {
         "action": "query", "format": "json", **generador,
@@ -99,7 +99,7 @@ def _paginas(generador: dict, insistir: bool = True) -> list[dict]:
     paginas: dict[str, dict] = {}
     seguir: dict = {}
     for _ in range(5):
-        datos = _con_reintentos({**params, **seguir}, insistir)
+        datos = _con_reintentos({**params, **seguir})
         for pid, p in ((datos.get("query") or {}).get("pages") or {}).items():
             paginas.setdefault(pid, {}).update(p)
         seguir = datos.get("continue") or {}
@@ -109,10 +109,10 @@ def _paginas(generador: dict, insistir: bool = True) -> list[dict]:
     return sorted(paginas.values(), key=lambda p: p.get("index", 99))
 
 
-def _por_busqueda(consulta: str, insistir: bool) -> list[dict]:
+def _por_busqueda(consulta: str) -> list[dict]:
     return _paginas({
         "generator": "search", "gsrsearch": f"{consulta} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 10,
-    }, insistir)
+    })
 
 
 def _por_categoria(consulta: str) -> list[dict]:
@@ -165,20 +165,12 @@ def buscar(consulta: str) -> dict | None:
     if not consulta:
         return None
     motivos = []
-    vias = (
-        ("búsqueda", lambda: _por_busqueda(consulta, insistir=False)),
-        ("categoría", lambda: _por_categoria(consulta)),
-        ("búsqueda con reintentos", lambda: _por_busqueda(consulta, insistir=True)),
-    )
-    saturado = False
-    for nombre, via in vias:
-        if nombre == "búsqueda con reintentos" and not saturado:
-            break
+    # La búsqueda acierta más; la categoría es el recurso si falla
+    for nombre, via in (("búsqueda", _por_busqueda), ("categoría", _por_categoria)):
         try:
-            foto, motivo = _elegir(via())
+            foto, motivo = _elegir(via(consulta))
         except (CommonsNoDisponible, requests.RequestException) as e:
             foto, motivo = None, str(e)
-            saturado = saturado or getattr(e, "codigo", "") == SATURADO
         if foto:
             log.info("Foto para '%s' por %s: %s", consulta, nombre, foto["origen"])
             return foto
