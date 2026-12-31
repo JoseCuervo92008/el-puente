@@ -1,1388 +1,6 @@
 {
- "actualizado": "2026-12-31T20:23:28+00:00",
+ "actualizado": "2026-12-31T20:26:12+00:00",
  "noticias": [
-  {
-   "titular": "El Congreso debatirá la investidura de Feijóo el 12 y 13 de enero",
-   "entradilla": "La presidenta del Congreso, Cayetana Álvarez de Toledo, fijó este martes las fechas después de que el Rey propusiera a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno.",
-   "que_ha_pasado": [
-    "El Rey propuso a Feijóo tras cerrar este martes su ronda de consultas con los partidos (Europa Press).",
-    "Feijóo cuenta con 186 escaños, mayoría absoluta, con los votos del PP, Vox y UPN (El Español).",
-    "Se espera que salga elegido en la primera votación y que prometa el cargo ante el Rey el día 14 (Europa Press).",
-    "Feijóo prefiere una coalición con Vox, pero la entrada de ese partido en el Gobierno no está cerrada (infoLibre).",
-    "El candidato anunció una ronda de contactos con todos los grupos salvo Bildu (La Razón)."
-   ],
-   "por_que_importa": "De esta votación sale el próximo Gobierno de España. Falta por saber con qué programa y si tendrá ministros de Vox.",
-   "categoria": "politica",
-   "etiquetas": [
-    "alberto núñez feijóo",
-    "investidura",
-    "congreso",
-    "felipe vi",
-    "vox",
-    "cayetana álvarez de toledo"
-   ],
-   "impacto": 8,
-   "impacto_motivo": "Fija cuándo se elige al presidente del Gobierno, que afecta a todos los ciudadanos.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Los ciudadanos deberían conocer el acuerdo entre PP y Vox antes de la votación, no después. Preocupa que la entrada de Vox en el Gobierno se traduzca en retrocesos en derechos y servicios públicos.",
-    "centro": "Una fecha cerrada y una mayoría clara evitan un bloqueo largo. Queda pendiente lo que permitirá juzgar al nuevo Gobierno: su programa, sus plazos y sus socios.",
-    "derecha": "Las urnas dieron una mayoría amplia al cambio y el calendario la respeta sin demoras. Una coalición con Vox daría estabilidad y permitiría cumplir lo prometido."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Defiende que la mayoría salida de las urnas debe traducirse pronto en un Gobierno y prefiere una coalición con Vox."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Estimación: rechazaría la investidura por el peso de Vox en la mayoría que la sostiene."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Ha confirmado su voto favorable en cualquier circunstancia. Su entrada en el Gobierno sigue en negociación."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Estimación: se opondría a un Gobierno apoyado en Vox por su efecto en derechos sociales y laborales."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Estimación: votaría en contra y reclamaría una oposición firme al nuevo Gobierno."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: convocatoria del debate y calendario previsto",
-     "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español: reparto de escaños a favor",
-     "url": "https://www.elespanol.com/espana/politica/20261229/debate-investidura-feijoo-celebrara-enero-lider-pp-buscara-formar-coalicion-vox/1003744510554_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "infoLibre: estado de la negociación con Vox",
-     "url": "https://www.infolibre.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero_1_2243670.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: ronda de contactos anunciada por Feijóo",
-     "url": "https://www.larazon.es/espana/feijoo-situa-investidura-antes-15-enero-apuesta-gobernar-vox-mejor-formula_202612296b33cc60a7447d0a78cdf0c4.html"
-    }
-   ],
-   "registro": [
-    {
-     "id": "hito-elecciones-29n-2026",
-     "actualizacion": "El Rey propone a Feijóo como candidato y el Congreso fija el debate de investidura para el 12 y 13 de enero de 2027."
-    }
-   ],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Congreso de los Diputados Madrid",
-   "aviso": null,
-   "id": "89c60b06b2",
-   "fecha": "2026-12-29T20:25:31+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Álvarez de Toledo convoca el debate de investidura de Feijóo para el 12 y 13 de enero",
-     "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Álvarez de Toledo fija la investidura de Feijóo para el 12 y 13 de enero",
-     "url": "https://www.lavanguardia.com/politica/20261229/11718969/alvarez-toledo-fija-investidura-feijoo-12-13-enero.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
-     "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
-     "url": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Feijóo se someterá a la investidura el 12 y 13 de enero y presiona a Vox para que entre en el Gobierno",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/feijoo-presidenta-congreso-voluntad-someterse-investidura-gobierno-enero-2080693.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El debate de investidura de Feijóo será los días 12 y 13 de enero",
-     "url": "https://www.infolibre.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero_1_2243670.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
-     "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El debate de investidura de Feijóo se celebrará el 12 y 13 de enero: el líder del PP buscará formar coalición con Vox",
-     "url": "https://www.elespanol.com/espana/politica/20261229/debate-investidura-feijoo-celebrara-enero-lider-pp-buscara-formar-coalicion-vox/1003744510554_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo fija su investidura el 12 y 13 de enero y apuesta por gobernar con Vox: \"Es la mejor fórmula\"",
-     "url": "https://www.larazon.es/espana/feijoo-situa-investidura-antes-15-enero-apuesta-gobernar-vox-mejor-formula_202612296b33cc60a7447d0a78cdf0c4.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Ya hay fecha para el debate de investidura de Feijóo: será los días 12 y 13 de enero",
-     "url": "https://www.mundodeportivo.com/actualidad/20261229/1004267926/rey-propone-feijoo-candidato-investidura-presidente-gobierno-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El debate de investidura se celebrará los días 12 y 13 de enero",
-     "url": "https://www.diariodesevilla.es/espana/abascal-garantiza-rey-investidura-feijoo_0_2008838779.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo propone la semana del 11 de enero para la investidura y pide a Abascal una coalición de Gobierno",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-29/feijoo-propone-la-semana-del-11-de-enero-para-la-investidura-y-pide-a-abascal-una-coalicion-de-gobierno-7510880/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo, candidato a la investidura",
-     "url": "https://www.eldebate.com/opinion/20261229/feijoo-candidato-investidura_496381.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-     "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-     "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 3,
-    "centro": 7,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Detenida una mujer de 37 años por la muerte de su madre en Bollullos Par del Condado, Huelva",
-   "entradilla": "La víctima tenía 66 años. Los hechos ocurrieron este martes hacia las 14:30 y la Guardia Civil investiga las causas.",
-   "que_ha_pasado": [
-    "La detenida, de 37 años, es la hija de la fallecida (elDiario.es).",
-    "Las dos convivían en el mismo domicilio (El Español).",
-    "Los vecinos avisaron a Emergencias al oír a la hija en la calle (El Mundo).",
-    "Agentes de Policía Judicial y Científica se desplazaron a la vivienda (20minutos).",
-    "La investigación sigue abierta y no se descarta ninguna hipótesis (Heraldo de Aragón)."
-   ],
-   "por_que_importa": "Es un suceso que afecta a una familia y a un municipio. Las causas aún no se conocen.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "huelva",
-    "bollullos par del condado",
-    "guardia civil",
-    "homicidio"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Muerte violenta en un entorno familiar, sin efectos generales.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: edades, detención e investigación",
-     "url": "https://www.eldiario.es/andalucia/huelva/mujer-mata-madre-bollullos-par-condado-huelva_1_13765086.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: hora y lugar de los hechos",
-     "url": "https://www.lavanguardia.com/vida/20261229/11718989/mujer-mata-madre-bollullos-par-condado-huelva.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: actuación de la Guardia Civil",
-     "url": "https://www.20minutos.es/andalucia/huelva/detenida-una-mujer-por-presunto-asesinato-su-madre-municipio-onubense-bollullos-par-condado_7078855_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Bollullos Par del Condado",
-   "aviso": "La investigación está abierta. La detenida tiene derecho a la presunción de inocencia.",
-   "id": "76062244e2",
-   "fecha": "2026-12-29T20:25:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Una mujer mata a su madre en Bollullos Par del Condado (Huelva)",
-     "url": "https://www.lavanguardia.com/vida/20261229/11718989/mujer-mata-madre-bollullos-par-condado-huelva.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Una mujer mata a su madre en Bollullos Par del Condado (Huelva)",
-     "url": "https://www.eldiario.es/andalucia/huelva/mujer-mata-madre-bollullos-par-condado-huelva_1_13765086.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Una mujer mata en una vivienda a su madre de 66 años en Bollullos Par del Condado (Huelva) y lo grita en plena calle",
-     "url": "https://www.elmundo.es/andalucia/2026/12/29/6b33f2ece4d4d8320c8b45bb.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Una mujer mata a su madre en Bollullos Par del Condado (Huelva)",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/mujer-mata-su-madre-bollullos-par-condado-huelva-2080759.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenida una mujer por el asesinato de su madre en el municipio onubense de Bollullos Par del Condado",
-     "url": "https://www.20minutos.es/andalucia/huelva/detenida-una-mujer-por-presunto-asesinato-su-madre-municipio-onubense-bollullos-par-condado_7078855_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Detenida en Bollullos Par del Condado (Huelva) por la muerte de su madre: \"Decía que tenía a Satanás\"",
-     "url": "https://www.elespanol.com/sevilla/20261229/detenida-bollullos-par-condado-huelva-muerte-madre-decia-satanas/1003744510804_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Una mujer de 37 años mata a su madre en Bollullos Par del Condado (Huelva) porque «tenía a Satanás»",
-     "url": "https://www.eldebate.com/espana/andalucia/20261229/mujer-37-anos-mata-madre-bollullos-par-condado-huelva_496456.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenida una mujer por matar presuntamente a su madre en Bollullos Par del Condado",
-     "url": "https://www.huelvainformacion.es/provincia/detenida-mujer-matar-presuntamente-madre-bollullos-condado_0_2008841152.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Agencia Tributaria detecta otro acceso no autorizado a datos personales de contribuyentes",
-   "entradilla": "Hacienda informó este martes de que el 26 de diciembre se consultaron sin permiso nombres, domicilios fiscales y fechas de nacimiento en su sede electrónica.",
-   "que_ha_pasado": [
-    "En los accesos se usaron certificados electrónicos cualificados válidos (ABC).",
-    "Quedaron a la vista el nombre y los apellidos, datos del domicilio fiscal y la fecha de nacimiento (La Vanguardia).",
-    "La Agencia bloqueó los formularios afectados y reforzó la vigilancia (Heraldo de Aragón).",
-    "Es el segundo aviso de este tipo en unas dos semanas (El Español)."
-   ],
-   "por_que_importa": "Los datos expuestos pueden servir para suplantar identidades o preparar fraudes. Conviene desconfiar de mensajes y llamadas que digan ser de Hacienda.",
-   "categoria": "economia",
-   "etiquetas": [
-    "agencia tributaria",
-    "ciberseguridad",
-    "protección de datos",
-    "hacienda"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Afecta a una institución que guarda datos de casi todos los contribuyentes, aunque no se conoce el alcance real.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Proteger los datos de los ciudadanos exige invertir más en técnicos y sistemas públicos. La Agencia debe avisar a cada afectado y explicar qué ha fallado.",
-    "centro": "Informar en tres días y cerrar los formularios es una respuesta correcta. Dos incidentes en dos semanas obligan a aclarar cuántas personas están afectadas y cómo se obtuvieron los certificados.",
-    "derecha": "El Estado obliga a entregar datos muy sensibles y tiene que custodiarlos con la máxima exigencia. Dos fallos seguidos piden explicaciones y responsabilidades en la gestión."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Estimación: pediría explicaciones al Gobierno en funciones y una revisión de la seguridad de la Agencia."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Estimación: destacaría la reacción rápida de la Agencia y apoyaría reforzar la seguridad."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Estimación: exigiría responsabilidades y criticaría la cantidad de datos que acumula Hacienda."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Estimación: pediría más medios públicos de ciberseguridad y aviso a los afectados."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Estimación: reclamaría transparencia y reforzar los sistemas con personal público."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: uso de certificados válidos y respuesta de la Agencia",
-     "url": "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: datos expuestos",
-     "url": "https://www.lavanguardia.com/economia/20261229/11719019/agencia-tributaria-detecta-nuevo-ciberataque-sustrajo-mas-datos-personales.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español: precedente de hace dos semanas",
-     "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261229/agencia-tributaria-avisa-brecha-ciberseguridad-expuesto-datos-personales-contribuyentes/1003744510649_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "hito",
-    "titulo": "Accesos no autorizados a datos de la Agencia Tributaria en diciembre de 2026",
-    "motivo": "Conviene seguir cuántas personas están afectadas, qué se investiga y qué medidas se toman."
-   },
-   "busqueda_imagen": "Agencia Tributaria edificio",
-   "aviso": "No hay cifra oficial de afectados en la información recibida. The Objective habla de «miles» en el titular y de «millones» en el texto, sin que otros medios lo confirmen.",
-   "id": "7dce4c9b20",
-   "fecha": "2026-12-29T20:25:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Agencia Tributaria detecta un nuevo ciberataque que sustrajo más datos personales",
-     "url": "https://www.lavanguardia.com/economia/20261229/11719019/agencia-tributaria-detecta-nuevo-ciberataque-sustrajo-mas-datos-personales.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Agencia Tributaria avisa de otra brecha de seguridad que ha expuesto datos personales de contribuyentes",
-     "url": "https://www.elmundo.es/economia/2026/12/29/6b33ea23fdddff79598b458c.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Agencia Tributaria informa de un segundo ciberataque: accedieron a datos del domicilio fiscal",
-     "url": "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/29/agencia-tributaria-detecta-nuevos-accesos-no-autorizados-datos-personales-su-sede-electronica-2080747.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Agencia Tributaria avisa de una nueva brecha de seguridad que ha expuesto varios datos personales",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/agencia-tributaria-avisa-otra-brecha-seguridad-que-ha-expuesto-datos-personales-contribuyentes_7078850_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Agencia Tributaria avisa de otra brecha de ciberseguridad que ha expuesto datos personales de los ciudadanos",
-     "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261229/agencia-tributaria-avisa-brecha-ciberseguridad-expuesto-datos-personales-contribuyentes/1003744510649_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La Agencia Tributaria sufre otro ciberataque que logra robar miles de datos personales",
-     "url": "https://theobjective.com/tecnologia/2026-12-29/agencia-tributaria-ciberataque-datos-personales/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Agencia Tributaria avisa de otra brecha de seguridad que ha expuesto datos personales a los ciberdelincuentes",
-     "url": "https://www.larazon.es/economia/la-agencia-tributaria-avisa-de-otra-brecha-de-seguridad-que-ha-expuesto-datos-personales-a-los-ciberdelincuentes_202612296b33ea0a187d0d4959c37184.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Agencia Tributaria desvela otra brecha de seguridad que ha expuesto datos personales",
-     "url": "https://www.eldebate.com/economia/20261229/agencia-tributaria-desvela-otra-brecha-seguridad-expuesto-datos-personales_496464.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 6
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Delegaci%C3%B3n_de_Hacienda%2C_Cartagena.jpg/1280px-Delegaci%C3%B3n_de_Hacienda%2C_Cartagena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "P4K1T0",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Delegaci%C3%B3n_de_Hacienda,_Cartagena.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Google comunica el robo de código de dos de sus modelos de inteligencia artificial, Gemini 4",
-   "entradilla": "La empresa informó este martes al regulador bursátil de EE. UU. de que un atacante entró el 24 y el 25 de diciembre en uno de sus entornos de pruebas.",
-   "que_ha_pasado": [
-    "El atacante obtuvo copias de código de Gemini 4 Hydrogen y Gemini 4 Carbon (elDiario.es).",
-    "Aprovechó una vulnerabilidad relacionada con las credenciales de un empleado (elDiario.es).",
-    "Google no ha explicado cuánto código se llevó ni qué partes (20minutos).",
-    "La compañía dice que no hay indicios de acceso a datos de usuarios o clientes y que sus servicios funcionan con normalidad (Diario de Sevilla).",
-    "Sus equipos de seguridad bloquearon el acceso del intruso (Heraldo de Aragón)."
-   ],
-   "por_que_importa": "Los usuarios no tienen que hacer nada, según la empresa. El caso muestra que la tecnología de los grandes modelos de IA también se puede robar.",
-   "categoria": "tecnologia",
-   "etiquetas": [
-    "google",
-    "gemini",
-    "inteligencia artificial",
-    "ciberseguridad",
-    "alphabet"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta a una tecnología de uso masivo, sin daños conocidos para los usuarios.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Una tecnología con tanto poder está en manos de pocas empresas y su seguridad afecta a todos. Hacen falta reglas públicas y auditorías externas.",
-    "centro": "Google lo ha comunicado al regulador y afirma que no hay datos de usuarios afectados. Falta una verificación independiente y saber cuánto código se sustrajo.",
-    "derecha": "La empresa detectó el ataque, lo frenó e informó al mercado. La prioridad es perseguir a los autores y proteger la propiedad industrial sin frenar la innovación."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Xataka: notificación de Alphabet a la SEC y fechas del ataque",
-     "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: entorno de pruebas afectado",
-     "url": "https://www.abc.es/tecnologia/google-informa-robo-codigo-dos-modelos-recientes-20261229183038-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Diario de Sevilla: situación de los datos de usuarios",
-     "url": "https://www.diariodesevilla.es/tecnologia/ciberataque-google-robo-codigo-gemini_0_2008841942.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: informe ante la Comisión de Bolsa y Valores",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: lo que Google no ha aclarado",
-     "url": null
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Google headquarters Mountain View",
-   "aviso": "El alcance del robo procede de la propia Google y no está verificado de forma independiente.",
-   "id": "ad71ee7cfb",
-   "fecha": "2026-12-29T20:25:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
-     "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
-     "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Google informa del robo de código de los dos modelos más recientes de Gemini",
-     "url": "https://www.abc.es/tecnologia/google-informa-robo-codigo-dos-modelos-recientes-20261229183038-nt.html"
-    },
-    {
-     "fuente": "xataka",
-     "nombre": "Xataka",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-     "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Google confirma el primer robo conocido de código de un gran modelo de IA en un ciberataque contra Gemini",
-     "url": "https://www.larazon.es/tecnologia/google-confirma-primer-robo-conocido-codigo-gran-modelo-ciberataque-gemini_202612296b3407ef187d0d4959c38d27.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Un ciberataque a Google se salda con el robo de parte del código de Gemini, su inteligencia artificial",
-     "url": "https://www.diariodesevilla.es/tecnologia/ciberataque-google-robo-codigo-gemini_0_2008841942.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Google sufrió un ciberataque en Navidad en el que un intruso copió el código de dos modelos de Gemini",
-     "url": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-30/google-sufrio-un-ciberataque-en-navidad-en-el-que-un-intruso-copio-el-codigo-de-dos-modelos-de-gemini-7511184/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "España y Francia cierran el caso Prestige con un acuerdo con la aseguradora del petrolero",
-   "entradilla": "El pacto extrajudicial pone fin a las reclamaciones por el vertido de 2002. El importe que recibirá España es confidencial.",
-   "que_ha_pasado": [
-    "El acuerdo se ha firmado con la London Steam-Ship Owners Mutual Insurance Association, aseguradora del barco (Heraldo de Aragón).",
-    "La cantidad bastará para pagar el 100 % de las indemnizaciones pendientes a pequeños afectados, fijadas en 21 millones de euros (elDiario.es).",
-    "Entre quienes aún debían cobrar están la Xunta, mariscadores y empresas del sector del mar (elDiario.es).",
-    "La Audiencia de A Coruña da por «liquidados los derechos de cobro» reconocidos al Estado (El Mundo)."
-   ],
-   "por_que_importa": "Los afectados pendientes podrán cobrar 24 años después. Los ciudadanos no sabrán cuánto ha recuperado el Estado por el vertido.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "prestige",
-    "galicia",
-    "vertido",
-    "indemnizaciones",
-    "medio ambiente"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Cierra uno de los mayores desastres ecológicos de España y afecta a un colectivo amplio en Galicia.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Que cobren los mariscadores y los pequeños afectados es una buena noticia, pero llega muy tarde. Mantener en secreto la cifra impide saber si quien contaminó ha pagado lo que debía.",
-    "centro": "El acuerdo asegura el cobro y evita más años de pleitos con resultado incierto. La confidencialidad es habitual en estos pactos, pero encaja mal cuando se trata de dinero público.",
-    "derecha": "Un acuerdo seguro vale más que una sentencia difícil de ejecutar en el extranjero. Cierra el caso, permite pagar todo lo pendiente a los afectados y ahorra costes judiciales."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Estimación: valoraría que los afectados cobren y que el caso se cierre."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Estimación: defendería el acuerdo, firmado con el Gobierno en funciones, porque cubre todas las indemnizaciones pendientes."
-    },
-    {
-     "partido": "vox",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente en la información recibida para estimar su postura."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Estimación: apoyaría los pagos y pediría que se publique el importe."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Estimación: criticaría el secreto del acuerdo y pediría que quien contamina pague todo el daño."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: indemnizaciones pendientes y confidencialidad",
-     "url": "https://www.eldiario.es/galicia/espana-francia-firman-acuerdo-aseguradora-prestige-zanjar-reclamaciones-caso-25-anos-despues_1_13763922.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: resolución de la Audiencia de A Coruña",
-     "url": "https://www.elmundo.es/espana/2026/12/29/6b33f4c4e85ece1d6f8b457e.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: firmantes del acuerdo",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/se-cierra-caso-prestige-con-un-acuerdo-extrajudicial-25-anos-despues-desastre-2080760.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Caso Prestige: pago de las indemnizaciones pendientes",
-    "motivo": "Conviene comprobar si los 21 millones pendientes se pagan y cuándo."
-   },
-   "busqueda_imagen": "Costa da Morte Muxía",
-   "aviso": "Varios medios hablan de 25 años. El accidente fue en 2002, hace 24 años.",
-   "id": "2b77d9411e",
-   "fecha": "2026-12-29T20:25:32+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "España y Francia firman un acuerdo con la aseguradora del Prestige para zanjar las reclamaciones del caso 25 años después",
-     "url": "https://www.eldiario.es/galicia/espana-francia-firman-acuerdo-aseguradora-prestige-zanjar-reclamaciones-caso-25-anos-despues_1_13763922.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Se cierra el 'caso Prestige' 25 años después del accidente tras un acuerdo extrajudicial de España y Francia con la aseguradora del petrolero",
-     "url": "https://www.elmundo.es/espana/2026/12/29/6b33f4c4e85ece1d6f8b457e.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Se cierra el caso Prestige con un acuerdo extrajudicial 24 años después del desastre",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/se-cierra-caso-prestige-con-un-acuerdo-extrajudicial-25-anos-despues-desastre-2080760.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "España y Francia llegan a un acuerdo con la aseguradora del Prestige que concluye el caso judicial 25 años después",
-     "url": "https://www.20minutos.es/nacional/espana-francia-llegan-un-acuerdo-con-aseguradora-prestige-que-da-por-concluido-caso-judicial-25-anos-despues_7078859_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Se cierra el caso Prestige con un acuerdo extrajudicial 25 años después del accidente",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-29/cierra-caso-prestige-acuerdo-extrajudicial/"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Se cierra el caso Prestige tras un acuerdo con la aseguradora más de 24 años después de la catástrofe",
-     "url": "https://www.eldebate.com/espana/galicia/20261229/cierra-caso-prestige-acuerdo-aseguradora-24-anos-despues-catastrofe_496484.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Un acuerdo extrajudicial pone fin al caso del Prestige 24 años más tarde",
-     "url": "https://www.larazon.es/sociedad/acuerdo-extrajudicial-pone-fin-caso-prestige-24-anos-mas-tarde_202612296b341cafa7447d0a78ce31ff.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 4
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mux%C3%ADa_Costa_da_Morte_camino_de_madera_a_la_playa.jpg/1280px-Mux%C3%ADa_Costa_da_Morte_camino_de_madera_a_la_playa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Tanja Freibott",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Mux%C3%ADa_Costa_da_Morte_camino_de_madera_a_la_playa.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere a los 35 años Ana Gabriela Amato, modelo y esposa del futbolista Julián Quiñones",
-   "entradilla": "Las causas se desconocen por ahora. Quiñones es delantero de la selección mexicana y del Al-Qadsiah saudí.",
-   "que_ha_pasado": [
-    "Amato era modelo, fotógrafa y creadora de contenido, y tenía dos hijos (Heraldo de Aragón).",
-    "Estaba casada con Quiñones desde 2022 (Heraldo de Aragón).",
-    "Las causas de la muerte se desconocen por ahora (Mundo Deportivo).",
-    "La Federación Mexicana de Fútbol, el seleccionador Rafael Márquez y varios clubes enviaron sus condolencias (Mundo Deportivo)."
-   ],
-   "por_que_importa": "Es una pérdida personal que ha tenido eco en el fútbol mexicano.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "ana gabriela amato",
-    "julián quiñones",
-    "méxico",
-    "obituario"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Fallecimiento de una persona conocida, sin efectos generales.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: trayectoria y familia",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/29/muere-ana-gabriela-amato-mujer-futbolista-julian-quinones-2080580.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: condolencias y causas desconocidas",
-     "url": "https://www.mundodeportivo.com/futbol/20261229/1004267745/conmocion-mexico-muerte-ana-gabriela-amato-conocida-influencer-esposa-julian-quinones.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español: edad",
-     "url": "https://www.elespanol.com/corazon/celebrities/20261229/tragedia-mexico-muere-ana-gabriela-amato-mujer-futbolista-julian-quinones-anos-forma-subita/1003744510562_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio Azteca",
-   "aviso": "No se conocen las causas de la muerte.",
-   "id": "195930331a",
-   "fecha": "2026-12-29T20:25:33+00:00",
-   "fuentes": [
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere Ana Gabriela Amato, la mujer del futbolista méxicano Julián Quiñones",
-     "url": "https://www.elmundo.es/deportes/2026/12/29/6b337bd8e9cf4a6b6f8b459f.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Ana Gabriela Amato, la mujer del futbolista Julián Quiñones",
-     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/29/muere-ana-gabriela-amato-mujer-futbolista-julian-quinones-2080580.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Ana Gabriela Amato, la mujer del futbolista mexicano Julián Quiñones",
-     "url": "https://www.20minutos.es/gente/muere-ana-gabriela-amato-mujer-futbolista-julian-quinones_7078547_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Tragedia en México: muere de forma súbita Ana Gabriela Amato, mujer del futbolista Julián Quiñones, a los 35 años",
-     "url": "https://www.elespanol.com/corazon/celebrities/20261229/tragedia-mexico-muere-ana-gabriela-amato-mujer-futbolista-julian-quinones-anos-forma-subita/1003744510562_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere repentinamente la mujer del nominado al Balón de Oro Julián Quiñones",
-     "url": "https://www.eldebate.com/gente/20261229/muere-repentinamente-mujer-nominado-balon-oro-julian-quinones_496497.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Conmoción en México por la muerte de la esposa de Julián Quiñones",
-     "url": "https://www.mundodeportivo.com/futbol/20261229/1004267745/conmocion-mexico-muerte-ana-gabriela-amato-conocida-influencer-esposa-julian-quinones.html"
-    },
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Ana Gabriela Amato, wife of World Cup star Julián Quiñones, dies right after Christmas",
-     "url": "https://www.hola.com/us/celebrities/20261229943441/ana-gabriela-amato-wife-world-cup-star-julian-quinones-dies/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 4,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Caminando Fronteras cuenta 5.735 muertes de migrantes en ruta a España en 2026",
-   "entradilla": "El informe anual de la ONG, publicado este martes, sitúa en la ruta canaria 3.893 de esas víctimas, dos de cada tres.",
-   "que_ha_pasado": [
-    "Entre los fallecidos hay 510 niños o adolescentes (elDiario.es).",
-    "Las muertes subieron un 61 % respecto a 2025, según elDiario.es.",
-    "La ruta atlántica hacia Canarias es la que más víctimas suma, 3.893 (La Vanguardia).",
-    "Los cruces hacia Ceuta han elevado las muertes en el Estrecho (20minutos).",
-    "La mayoría de las víctimas de la ruta canaria salió de Gambia (El País)."
-   ],
-   "por_que_importa": "Mide el coste humano de las rutas migratorias hacia España y sirve para valorar las políticas de rescate, control y vías legales.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "inmigración",
-    "caminando fronteras",
-    "canarias",
-    "ceuta",
-    "derechos humanos"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Miles de muertes en un año y un asunto central del debate público en España.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Estas muertes se pueden evitar con más rescate y con vías legales y seguras para migrar. Endurecer las fronteras empuja a rutas más largas y peligrosas.",
-    "centro": "Salvar vidas es una obligación y ordenar la inmigración también. Hacen falta datos oficiales comparables, más cooperación con los países de salida y medir qué medidas reducen las muertes.",
-    "derecha": "La forma más eficaz de evitar muertes es que los cayucos no salgan. Eso pide perseguir a las mafias, acuerdos con los países de origen y no enviar mensajes que animen a embarcarse."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Estimación: pediría más control de fronteras, lucha contra las mafias y ayuda europea."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Estimación: defendería el rescate marítimo y la cooperación con los países africanos."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Estimación: atribuiría las muertes al efecto llamada y pediría impedir las salidas y las entradas irregulares."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Estimación: reclamaría vías legales y seguras y reforzar el salvamento."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Estimación: responsabilizaría a la política europea de fronteras y pediría vías legales."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: total, menores y comparación con 2025",
-     "url": "https://www.eldiario.es/desalambre/doble-victimas-ano-5-700-personas-han-muerto-intentando-migrar-espana-2026_1_13764074.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: total y víctimas de la ruta canaria",
-     "url": "https://www.lavanguardia.com/politica/20261229/11719008/oenege-caminando-fronteras-documenta-5-735-muertes-viaje-espana-2026.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: reparto por rutas",
-     "url": "https://www.20minutos.es/nacional/una-persona-murio-cada-hora-media-intentando-llegar-espana-2026-5-735-victimas-casi-doble-que-ano-anterior_7078691_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: origen de las víctimas",
-     "url": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Cayuco Canarias",
-   "aviso": "Es el recuento de una ONG, no un dato oficial. El titular de El País da 5.375 muertes y los demás medios 5.735. También difiere la comparación con 2025: un 61 % más o «casi el doble», según el medio.",
-   "id": "35c2890f68",
-   "fecha": "2026-12-29T20:25:33+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La ONG Caminando Fronteras denuncia que en 2026 han muerto 5.375 personas tratando de llegar a España",
-     "url": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La oenegé Caminando fronteras documenta 5.735 muertes en el viaje hacia España en el 2026",
-     "url": "https://www.lavanguardia.com/politica/20261229/11719008/oenege-caminando-fronteras-documenta-5-735-muertes-viaje-espana-2026.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Casi el doble de víctimas en un año: más de 5.700 personas han muerto intentando migrar a España en 2026",
-     "url": "https://www.eldiario.es/desalambre/doble-victimas-ano-5-700-personas-han-muerto-intentando-migrar-espana-2026_1_13764074.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Una persona murió cada hora intentando llegar a España en 2026: 5.735 víctimas, casi el doble que el año anterior",
-     "url": "https://www.20minutos.es/nacional/una-persona-murio-cada-hora-media-intentando-llegar-espana-2026-5-735-victimas-casi-doble-que-ano-anterior_7078691_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "3.900 subsaharianos han muerto en 2026 en el Atlántico tratando de llegar a Canarias",
-     "url": "https://theobjective.com/sociedad/suceso/2026-12-29/subsaharianos-muerto-2026-canarias/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Francesca Eastwood publica la última foto que hizo a su padre, Clint Eastwood, antes de su muerte",
-   "entradilla": "El actor y director murió el 22 de diciembre a los 96 años en su rancho de Carmel, California, por causas naturales.",
-   "que_ha_pasado": [
-    "Francesca Eastwood compartió la imagen y un mensaje en Instagram (El País).",
-    "La hizo con una cámara que le regaló su padre (20minutos).",
-    "Escribió que su padre «no solo» le pertenece a ella, sino «a todo el mundo» (AS).",
-    "Otra hija, Alison Eastwood, también publicó una foto y destacó la defensa de los animales de su padre (Heraldo de Aragón)."
-   ],
-   "por_que_importa": "Es un recuerdo familiar de uno de los directores más conocidos del cine, autor de «Sin perdón» y «Million Dollar Baby».",
-   "categoria": "corazon",
-   "etiquetas": [
-    "clint eastwood",
-    "francesca eastwood",
-    "cine",
-    "hollywood"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Curiosidad cultural sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: publicación en Instagram",
-     "url": "https://elpais.com/gente/2026-12-29/francesca-hija-de-clint-eastwood-comparte-la-ultima-foto-que-le-hizo-a-su-padre-antes-de-morir-al-final-aun-le-brillaban-los-ojos.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: origen de la imagen",
-     "url": "https://www.20minutos.es/gente/hija-clint-eastwood-publica-ultima-foto-que-le-hizo-antes-su-muerte-no-me-pertenece-solo-mi_7078683_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: fecha, lugar y causa de la muerte",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261229/1004267844/francesca-hija-clint-eastwood-publica-ultima-foto-padre-final-conservo-ese-brillo-ojos-dct.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Clint Eastwood",
-   "aviso": null,
-   "id": "9fb120a37f",
-   "fecha": "2026-12-29T20:25:33+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Francesca, hija de Clint Eastwood, comparte la última foto que le hizo a su padre antes de morir: “Al final, aún le brillaban los ojos”",
-     "url": "https://elpais.com/gente/2026-12-29/francesca-hija-de-clint-eastwood-comparte-la-ultima-foto-que-le-hizo-a-su-padre-antes-de-morir-al-final-aun-le-brillaban-los-ojos.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La hija de Clint Eastwood comparte la última foto que tomó del actor antes de su muerte",
-     "url": "https://www.lavanguardia.com/gente/20261229/11718706/hija-clint-eastwood-comparte-ultima-foto-tomo-actor-muerte-mi-papa-me-pertenece-mi.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Alison Eastwood comparte una emotiva foto de su padre tras su muerte: \"El mundo lo conocía como un tipo duro, pero yo siempre lo recordaré por su tierno corazón\"",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/29/alison-eastwood-comparte-emotiva-foto-padre-clint-eastwood-muerte-mundo-conocia-como-tipo-duro-siempre-recordare-tierno-corazon-2080633.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La hija de Clint Eastwood publica la última foto que le hizo antes de su muerte: \"No me pertenece solo a mí\"",
-     "url": "https://www.20minutos.es/gente/hija-clint-eastwood-publica-ultima-foto-que-le-hizo-antes-su-muerte-no-me-pertenece-solo-mi_7078683_0.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Sale a la luz la última foto de Clint Eastwood: “Mi padre no solo me pertenece a mí, pertenece a todo el mundo”",
-     "url": "https://as.com/meristation/cine/sale-a-la-luz-la-ultima-foto-de-clint-eastwood-mi-padre-no-solo-me-pertenece-a-mi-pertenece-a-todo-el-mundo-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Francesca, hija de Clint Eastwood, publica la última foto de su padre: \"Hasta el final conservó ese brillo en los ojos\"",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261229/1004267844/francesca-hija-clint-eastwood-publica-ultima-foto-padre-final-conservo-ese-brillo-ojos-dct.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 5,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Consumo amplía la alerta por semillas tóxicas en pimienta rosa y mezclas de pimientas",
-   "entradilla": "La agencia de seguridad alimentaria, AESAN, añadió este martes más productos a la retirada por la presencia de semillas de «Abrus precatorius», que contienen abrina.",
-   "que_ha_pasado": [
-    "La abrina es una toxina muy potente incluso en dosis extremadamente bajas, según la AESAN (Heraldo de Aragón).",
-    "La alerta afecta a 17 productos, según Heraldo, La Razón y El Debate. El Mundo y 20minutos hablan de 20 marcas.",
-    "Los productos se vendían en las principales cadenas de alimentación como condimento y para acompañar bebidas (El Mundo).",
-    "No es la primera ampliación de esta alerta (La Razón)."
-   ],
-   "por_que_importa": "Quien tenga en casa pimienta rosa o mezclas de pimientas debería comprobar marca y lote en la web de la AESAN y no consumirlas si figuran en la lista.",
-   "categoria": "salud",
-   "etiquetas": [
-    "aesan",
-    "seguridad alimentaria",
-    "pimienta",
-    "consumo",
-    "alerta sanitaria"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Riesgo grave para la salud en productos vendidos en supermercados de toda España.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: productos afectados y toxicidad",
-     "url": "https://www.heraldo.es/noticias/salud/2026/12/29/consumo-vuelve-ampliar-alerta-semillas-toxicas-pimienta-rosa-mezcla-pimientas-con-17-productos-afectados-2080700.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: puntos de venta y usos",
-     "url": "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: ampliación de la retirada",
-     "url": "https://www.larazon.es/salud/consumo-vuelve-ampliar-alerta-semillas-toxicas-pimienta-rosa-mezcla-pimientas-17-productos-afectados_202612296b33c9b4a7447d0a78cdedca.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Pink peppercorns",
-   "aviso": "Los medios no coinciden en el número: 17 productos o 20 marcas. La lista válida es la que publica la AESAN.",
-   "id": "59786fa77d",
-   "fecha": "2026-12-29T20:25:33+00:00",
-   "fuentes": [
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Consumo eleva la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas",
-     "url": "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Consumo vuelve a ampliar alerta por semillas tóxicas en pimienta rosa y mezcla de pimientas, con 17 productos afectados",
-     "url": "https://www.heraldo.es/noticias/salud/2026/12/29/consumo-vuelve-ampliar-alerta-semillas-toxicas-pimienta-rosa-mezcla-pimientas-con-17-productos-afectados-2080700.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Consumo amplía la alerta sobre semillas altamente tóxicas a 20 marcas de sazonadores con pimientas",
-     "url": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Consumo vuelve a ampliar alerta por semillas tóxicas en pimienta rosa y mezcla de pimientas, con 17 productos afectados",
-     "url": "https://www.larazon.es/salud/consumo-vuelve-ampliar-alerta-semillas-toxicas-pimienta-rosa-mezcla-pimientas-17-productos-afectados_202612296b33c9b4a7447d0a78cdedca.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La alerta sanitaria por semillas tóxicas en pimienta se amplía a 17 productos afectados",
-     "url": "https://www.eldebate.com/sociedad/20261229/alerta-sanitaria-semillas-toxicas-pimienta-amplia-17-productos-afectados_496382.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Mongolia entroniza a un niño de 11 años como líder budista, con el respaldo del Dalái Lama",
-   "entradilla": "El menor fue reconocido hace años como décima reencarnación de la tercera figura más importante del budismo tibetano. China sigue la ceremonia con recelo.",
-   "que_ha_pasado": [
-    "El Dalái Lama respalda la ceremonia. Pekín lo considera un separatista (El País).",
-    "El reconocimiento del niño se produjo hace años (El Mundo).",
-    "La Cancillería china pidió a Mongolia que tenga en cuenta «los intereses de China» y se oponga a la «injerencia de fuerzas externas» (Heraldo de Aragón)."
-   ],
-   "por_que_importa": "El nombramiento influye en la relación entre Mongolia y China y en la disputa por quién reconoce a los líderes del budismo tibetano.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "mongolia",
-    "china",
-    "dalái lama",
-    "budismo",
-    "tíbet"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a la comunidad budista y a la relación entre dos países, con poco efecto en España.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Las comunidades religiosas y los pueblos pequeños deben poder decidir sin presiones de una gran potencia. También importa proteger la infancia de un menor con un cargo así.",
-    "centro": "Mongolia ejerce su libertad religiosa y a la vez depende de una buena relación con China. Queda por ver si Pekín pasa de las palabras a las medidas.",
-    "derecha": "La libertad religiosa y la soberanía de Mongolia están por encima de los intereses de Pekín. China no debería decidir quién dirige una fe fuera de sus fronteras."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: ceremonia y postura de China",
-     "url": "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: reconocimiento del menor",
-     "url": "https://www.elmundo.es/internacional/2026/12/29/6b33d946e85ececb4b8b4573.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: declaración de la Cancillería china",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/29/mongolia-entroniza-un-nino-11-anos-como-lider-budista-entre-los-recelos-china-2080727.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Gandantegchinlen Monastery Ulaanbaatar",
-   "aviso": null,
-   "id": "8ec221a4e2",
-   "fecha": "2026-12-29T20:25:33+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Mongolia entroniza a un niño de 11 años como líder budista espiritual",
-     "url": "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La entronización de un niño de 11 años como nuevo líder espiritual del budismo tibetano en Mongolia que pone en jarras a China",
-     "url": "https://www.elmundo.es/internacional/2026/12/29/6b33d946e85ececb4b8b4573.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Mongolia entroniza a un niño de 11 años como líder budista entre los recelos de China",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/29/mongolia-entroniza-un-nino-11-anos-como-lider-budista-entre-los-recelos-china-2080727.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg/1280px-Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Pierre André Leclercq",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Musa explica que rechazó una oferta de cinco años del Real Madrid antes de irse a Dubái",
-   "entradilla": "El jugador bosnio del Dubai Basketball habló antes del partido de Euroliga contra el Real Madrid.",
-   "que_ha_pasado": [
-    "Dzanan Musa dijo que el Madrid le ofreció «seguir cinco años», pero que no estaban «en la misma página» (AS).",
-    "Juega su segunda temporada en el Dubai Basketball, tras una primera marcada por las lesiones (Mundo Deportivo).",
-    "Ganó la Euroliga de 2023 con el Real Madrid (Mundo Deportivo).",
-    "Agradeció el cariño de la afición madridista (AS)."
-   ],
-   "por_que_importa": "Aclara, según el jugador, por qué dejó el Real Madrid uno de los campeones de Europa de 2023.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "dzanan musa",
-    "real madrid",
-    "dubai basketball",
-    "euroliga",
-    "baloncesto"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Declaración deportiva sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: declaraciones del jugador",
-     "url": "https://as.com/baloncesto/euroliga/musa-el-madrid-me-ofrecio-seguir-cinco-anos-pero-no-estabamos-en-la-misma-pagina-f202612-n/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: entrevista y trayectoria",
-     "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004267834/musa-madrid-me-ofrecio-seguir-cinco-anos-no-estabamos-pagina.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "EuroLeague basketball arena",
-   "aviso": "Es la versión del jugador. La información recibida no incluye la del club.",
-   "id": "e2d5bea4ac",
-   "fecha": "2026-12-29T20:25:34+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Musa: “El Madrid me ofreció seguir cinco años, pero no estábamos en la misma página”",
-     "url": "https://as.com/baloncesto/euroliga/musa-el-madrid-me-ofrecio-seguir-cinco-anos-pero-no-estabamos-en-la-misma-pagina-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Musa: \"El Madrid me ofreció seguir cinco años, pero no estábamos en la misma página\"",
-     "url": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004267834/musa-madrid-me-ofrecio-seguir-cinco-anos-no-estabamos-pagina.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Trump reúne a gobiernos latinoamericanos afines un día después del ataque a Cuba y dice que seguirá",
    "entradilla": "El presidente de Estados Unidos defendió el bombardeo de La Habana ante una quincena de gobiernos aliados. En la ONU, socios de la OTAN se sumaron a las críticas.",
@@ -8661,6 +7279,1562 @@
     "izquierda": 0,
     "centro": 2,
     "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+   "entradilla": "Salvamento Marítimo rescató este jueves a las 155 personas que viajaban en un cayuco localizado a unas 12 millas al sur de La Restinga. Entre ellas hay cuatro menores.",
+   "que_ha_pasado": [
+    "La Guardia Civil localizó la embarcación al mediodía tras detectar un eco en el Sistema Integrado de Vigilancia Exterior.",
+    "El cayuco estaba a la deriva y sin combustible.",
+    "El Centro de Salvamento Marítimo de Tenerife coordinó el rescate y los ocupantes fueron trasladados al puerto de La Restinga.",
+    "A bordo viajaban personas de Gambia, Senegal, Malí, Mauritania, Guinea Conakry, Guinea Bisáu, Burkina Faso y Costa de Marfil."
+   ],
+   "por_que_importa": "Afecta a las personas rescatadas y a los servicios de emergencia y acogida de El Hierro, uno de los puntos de llegada de la ruta atlántica.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "migración",
+    "el hierro",
+    "canarias",
+    "salvamento marítimo",
+    "guardia civil"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Rescate de 155 personas, con efecto directo en los servicios de una isla pequeña.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "El rescate muestra el valor de un servicio público de salvamento bien dotado. La falta de vías legales y seguras empuja a miles de personas a una ruta muy peligrosa, y la respuesta debe centrarse en salvar vidas y acoger con dignidad.",
+    "centro": "La detección y el rescate funcionaron. Queda por resolver cómo reducir las salidas, repartir la acogida entre territorios y tramitar con rapidez cada caso, con asilo para quien tenga derecho y retorno para quien no.",
+    "derecha": "Salvar vidas es una obligación, pero la mejor forma de evitar tragedias es impedir que los cayucos salgan. Eso exige más control de fronteras, acuerdos con los países de origen y perseguir a las mafias, sin cargar a Canarias con toda la presión."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Respalda el rescate y pide más control de fronteras, más presencia europea y cooperación con los países de origen."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende la labor de Salvamento Marítimo y combinar rescate, acogida y cooperación con África."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Suele aceptar el auxilio en el mar, pero reclama la devolución de quienes llegan de forma irregular."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Pide reforzar el salvamento y abrir vías legales y seguras."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Defiende el rescate como obligación y critica las políticas de cierre de fronteras."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: «Salvamento rescata a más de un centenar de personas de un cayuco a la deriva y sin combustible cerca de El Hierro»",
+     "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-centenar-personas-cayuco-el-hierro-canarias_1_13768626.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: «Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro»",
+     "url": "https://www.lavanguardia.com/vida/20261231/11720384/rescatadas-155-personas-cayuco-deriva-combustible-sur-hierro.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: «Rescatan a 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro»",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/31/rescate-cayuco-inmigrantes-deriva-hierro-canarias-2081102.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Salvamento Marítimo Canarias",
+   "aviso": null,
+   "id": "ba56c53315",
+   "fecha": "2026-12-31T20:26:10+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+     "url": "https://elpais.com/espana/2026-12-31/rescatadas-155-personas-de-un-cayuco-a-la-deriva-y-sin-combustible-al-sur-de-el-hierro.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+     "url": "https://www.lavanguardia.com/vida/20261231/11720384/rescatadas-155-personas-cayuco-deriva-combustible-sur-hierro.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Salvamento rescata a más de un centenar de personas de un cayuco a la deriva y sin combustible cerca de El Hierro",
+     "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-centenar-personas-cayuco-el-hierro-canarias_1_13768626.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rescatan a 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/31/rescate-cayuco-inmigrantes-deriva-hierro-canarias-2081102.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rescatan a 155 personas de un cayuco a la deriva y sin combustible en El Hierro",
+     "url": "https://www.20minutos.es/canarias/rescatan-155-personas-un-cayuco-deriva-sin-combustible-sur-hierro_7079558_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Rescatados 155 inmigrantes que viajaban hasta El Hierro a bordo de un cayuco",
+     "url": "https://theobjective.com/sociedad/suceso/2026-12-31/rescatados-155-inmigrantes-el-hierro-cayuco/"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rescatan a 155 inmigrantes que iban a bordo de un cayuco a la deriva al sur de El Hierro",
+     "url": "https://www.eldebate.com/espana/20261231/rescatan-155-inmigrantes-iban-bordo-cayuco-deriva-sur-hierro_497060.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "PSOE, PNV, UPN y CC irán a la ronda de Feijóo; ERC, BNG y Compromís la rechazan",
+   "entradilla": "Alberto Núñez Feijóo iniciará el 7 de enero los contactos con los grupos antes de su investidura, prevista para el 12 y 13 de enero. Ha convocado a todos salvo a EH Bildu.",
+   "que_ha_pasado": [
+    "PSOE, PNV, UPN y Coalición Canaria acudirán a las reuniones.",
+    "ERC, BNG y Compromís no irán. Junts tampoco asistirá de forma presencial, según Europa Press.",
+    "Frente Amplio lo está estudiando y Adelante Andalucía no lo ha decidido.",
+    "El BNG habla de «escenificación propagandística» y Compromís de «propuesta hipócrita». ERC lamenta, además, la exclusión de EH Bildu."
+   ],
+   "por_que_importa": "De estas reuniones y del acuerdo con Vox dependen los apoyos con los que Feijóo llegará al debate de investidura.",
+   "categoria": "politica",
+   "etiquetas": [
+    "investidura",
+    "alberto núñez feijóo",
+    "congreso",
+    "grupos parlamentarios",
+    "pactos"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Forma parte del proceso para elegir al presidente del Gobierno, aunque las reuniones no deciden por sí solas el resultado.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Dejar fuera a EH Bildu excluye a votantes representados en el Congreso. Una ronda de contactos aporta poco si el programa ya se negocia con Vox, y los grupos tienen derecho a no participar en ella.",
+    "centro": "Que el candidato hable con los grupos es una práctica normal y útil, y asistir no obliga a apoyarle. También es legítimo no ir. Falta conocer qué ofrece Feijóo a cada uno y qué ha acordado con Vox.",
+    "derecha": "El candidato cumple al ofrecer diálogo a grupos que no piensan apoyarle. Quien rechaza la reunión renuncia a defender allí a sus votantes, y excluir a EH Bildu responde a que no ha roto de forma suficiente con el pasado de ETA."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Presenta la ronda como muestra de diálogo con todos los grupos con los que considera posible hablar."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Acudirá por respeto institucional, sin que eso suponga apoyar la investidura."
+    },
+    {
+     "partido": "vox",
+     "postura": "sin posición clara",
+     "argumento": "Su atención está en la negociación propia con el PP, y no consta en estas informaciones su posición sobre la ronda."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Frente Amplio estudia si acude. Rechaza el programa de PP y Vox."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Se opone a la investidura y es probable que vea la ronda como un trámite sin contenido."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: «PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan»",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: «PSOE, PNV y UPN acudirán a la ronda de contactos convocada por Feijóo, mientras ERC, Junts, BNG y Compromís le plantan»",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/psoe-pnv-upn-acudiran-ronda-contactos-convocada-por-feijoo-mientras-erc-bng-compromis-le-plantan-2081106.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: «El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan»",
+     "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: «Compromís confirma que tampoco irá a la ronda de contactos con Feijóo»",
+     "url": "https://www.larazon.es/comunidad-valenciana/compromis-confirma-que-tampoco-ira-ronda-contactos-feijoo_202612316b367d0be379b114e4e9fd92.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "hito-elecciones-29n-2026",
+     "actualizacion": "Feijóo convoca desde el 7 de enero a los grupos, salvo EH Bildu, antes del debate de investidura del 12 y 13 de enero."
+    }
+   ],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados",
+   "aviso": null,
+   "id": "c89cfc728b",
+   "fecha": "2026-12-31T20:26:10+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Junts se suma a ERC y BNG y tampoco acudirá a la cita con Feijóo",
+     "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+     "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "PSOE, PNV y UPN acudirán a la ronda de contactos convocada por Feijóo, mientras ERC, Junts, BNG y Compromís le plantan",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/psoe-pnv-upn-acudiran-ronda-contactos-convocada-por-feijoo-mientras-erc-bng-compromis-le-plantan-2081106.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Compromís confirma que tampoco irá a la ronda de contactos con Feijóo",
+     "url": "https://www.larazon.es/comunidad-valenciana/compromis-confirma-que-tampoco-ira-ronda-contactos-feijoo_202612316b367d0be379b114e4e9fd92.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC, el BNG y Compromís rechazan ir",
+     "url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Al menos 23 muertos al caer un autobús por un barranco en el noreste de Turquía",
+   "entradilla": "El vehículo se salió de la carretera la madrugada de este jueves y cayó unos 50 metros. Los pasajeros viajaban a Georgia para pasar la Nochevieja.",
+   "que_ha_pasado": [
+    "Hay al menos 23 muertos y una veintena de heridos.",
+    "En el autobús viajaban 48 personas, según Libertad Digital.",
+    "El accidente ocurrió en una zona montañosa cubierta de nieve.",
+    "El autobús formaba parte de un convoy que se dirigía a Georgia."
+   ],
+   "por_que_importa": "Afecta a las víctimas y a sus familias. Las informaciones recibidas no aclaran la causa del accidente.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "turquía",
+    "accidente de tráfico",
+    "autobús",
+    "georgia"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Accidente con muchas víctimas, sin efectos directos en España según la información disponible.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: «Al menos 23 muertos y una veintena de heridos en un accidente de bus en Turquía»",
+     "url": "https://www.lavanguardia.com/internacional/20261231/11720055/turquia-accidente-bus-tortum-muertos-tiflis.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: «Al menos 23 muertos en un accidente de autobús en el noreste de Turquía»",
+     "url": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: «Muere una veintena de personas al caer por un barranco un autobús turístico en Turquía»",
+     "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-31/muere-una-veintena-de-personas-al-caer-por-un-barranco-un-autobus-turistico-en-turquia-7511460/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Erzurum mountains snow",
+   "aviso": "El número de víctimas es provisional y puede cambiar.",
+   "id": "5e6f5a76f1",
+   "fecha": "2026-12-31T20:26:10+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Al menos 23 muertos en un accidente de autobús en el noreste de Turquía",
+     "url": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al menos 23 muertos y una veintena de heridos en un accidente de bus en Turquía",
+     "url": "https://www.lavanguardia.com/internacional/20261231/11720055/turquia-accidente-bus-tortum-muertos-tiflis.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 23 muertos al caer un autobús por un barranco de 50 metros en Turquía",
+     "url": "https://www.elcorreo.com/internacional/asia/muertos-caer-autobus-barranco-metros-turquia-20261231111240-ntrc.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 23 muertos en un accidente de autobús en el este de Turquía",
+     "url": "https://www.eldebate.com/internacional/20261231/menos-23-muertos-accidente-autobus-este-turquia_496866.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 23 muertos al caer un autobús por un barranco de 50 metros en Turquía",
+     "url": "https://www.lasprovincias.es/internacional/asia/muertos-caer-autobus-barranco-metros-turquia-20261231111240-ntrc.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere una veintena de personas al caer por un barranco un autobús turístico en Turquía",
+     "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-31/muere-una-veintena-de-personas-al-caer-por-un-barranco-un-autobus-turistico-en-turquia-7511460/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/T%C3%BCrkiye%27_nin_en_y%C3%BCksek_yerinden_Erzurum%27_dan_k%C4%B1%C5%9Fa_inat_bir_yayla_manzaras%C4%B1.jpg/1280px-T%C3%BCrkiye%27_nin_en_y%C3%BCksek_yerinden_Erzurum%27_dan_k%C4%B1%C5%9Fa_inat_bir_yayla_manzaras%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ulkuhan Soysal",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkiye%27_nin_en_y%C3%BCksek_yerinden_Erzurum%27_dan_k%C4%B1%C5%9Fa_inat_bir_yayla_manzaras%C4%B1.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Courtois sufre un esguince de tobillo y estará entre tres y cuatro semanas de baja",
+   "entradilla": "El portero del Real Madrid se lesionó este jueves el tobillo derecho en el entrenamiento a puerta abierta de fin de año.",
+   "que_ha_pasado": [
+    "Es un esguince de grado 2 sin afectación del peroné, según AS.",
+    "La lesión se produjo en una mala caída.",
+    "El entrenamiento se celebró en el estadio Alfredo Di Stéfano ante unos 4.000 aficionados.",
+    "Se perderá al menos cinco partidos, según Libertad Digital."
+   ],
+   "por_que_importa": "El Real Madrid pierde a su portero titular durante buena parte de enero.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "thibaut courtois",
+    "real madrid",
+    "fútbol",
+    "lesiones"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Afecta a un club y a sus aficionados.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: «Casi un mes sin Courtois»",
+     "url": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: «Thibaut Courtois sufre un esguince en el tobillo derecho y estará un mes de baja»",
+     "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/31/6b365730fdddff111b8b4572.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: «Thibaut Courtois, al menos tres semanas de baja»",
+     "url": "https://elpais.com/deportes/futbol/2026-12-31/thibaut-courtois-al-menos-tres-semanas-de-baja.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Thibaut Courtois",
+   "aviso": "Los medios difieren en el plazo: de «al menos tres semanas» a «un mes».",
+   "id": "06adf8137c",
+   "fecha": "2026-12-31T20:26:10+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Thibaut Courtois, al menos tres semanas de baja",
+     "url": "https://elpais.com/deportes/futbol/2026-12-31/thibaut-courtois-al-menos-tres-semanas-de-baja.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Thibaut Courtois sufre un esguince en el tobillo derecho y estará un mes de baja",
+     "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/31/6b365730fdddff111b8b4572.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Courtois sufre un esguince en el tobillo derecho y podría estar casi un mes de baja",
+     "url": "https://www.eldebate.com/deportes/futbol/20261231/courtois-sufre-esguince-tobillo-derecho-podria-estar-casi-mes-baja_497000.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Casi un mes sin Courtois",
+     "url": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Se confirma la lesión de Courtois y el tiempo que estará de baja",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268684/confirma-lesion-courtois-estara-baja.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Courtois enciende todas las alarmas: esguince de tobillo y tres semanas de baja",
+     "url": "https://www.libertaddigital.com/deportes/liga/2026-12-31/courtois-enciende-todas-las-alarmas-en-el-real-madrid-posible-esguince-de-tobillo-y-seria-duda-ante-el-getafe-7511615/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Ibex 35 sube un 12,8 % en 2026 y suma cuatro años seguidos de ganancias",
+   "entradilla": "La Bolsa española cerró este jueves el último día del año. En 2026 superó los 20.000 puntos, con Repsol como el valor que más subió.",
+   "que_ha_pasado": [
+    "El índice acumula cuatro ejercicios al alza, en los que ha duplicado su valor, según El Mundo.",
+    "Repsol encabezó las subidas, con un 85 %, en un año de petróleo caro por la guerra de Irán.",
+    "Los bancos perdieron fuelle y hubo mucha volatilidad, según Cinco Días.",
+    "Las dudas sobre la rentabilidad de la inteligencia artificial pesaron en las bolsas. El Ibex apenas tiene empresas de ese sector."
+   ],
+   "por_que_importa": "Afecta a los ahorradores con acciones, fondos o planes de pensiones y a la financiación de las grandes empresas. No mide por sí solo la situación de los hogares.",
+   "categoria": "economia",
+   "etiquetas": [
+    "ibex 35",
+    "bolsa",
+    "repsol",
+    "petróleo",
+    "inversión"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Influye en el ahorro de un colectivo amplio, con efecto indirecto en el resto de la economía.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La Bolsa sube mientras muchas familias soportan la inflación y la vivienda cara. Que la empresa que más gana sea una petrolera en plena crisis energética refuerza la idea de gravar los beneficios extraordinarios.",
+    "centro": "Es un buen dato para el ahorro y la confianza en las empresas españolas. Conviene no confundirlo con la marcha de toda la economía: parte de la subida viene del petróleo, que a la vez encarece la vida.",
+    "derecha": "Cuatro años de subidas muestran la fortaleza de las empresas españolas. Cuando ganan valor, ganan también millones de pequeños ahorradores, y la mejor política es darles estabilidad e impuestos moderados."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Valora la fortaleza empresarial y defiende rebajas fiscales para el ahorro y la inversión."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Puede leer el dato como confianza en la economía durante sus años de gobierno."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Celebra la buena marcha de las empresas nacionales, pero pone el foco en la pérdida de poder adquisitivo."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Señala que los beneficios deben llegar a los salarios y pide gravar los extraordinarios."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Critica que las energéticas ganen con la guerra y pide mayores impuestos a sus beneficios."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: «El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA»",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: «El Ibex cierra 2026 con un alza del 12,8% y pone el broche a un ciclo de subidas de cuatro años que llevan a la bolsa española a duplicar su valor»",
+     "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: «El Ibex 35 cierra 2026 con un alza del 13%, con Repsol en cabeza (+85%) y encadena cuatro ejercicios de subidas»",
+     "url": "https://www.larazon.es/economia/el-ibex-35-cierra-2026-con-un-alza-del-13-con-repsol-en-cabeza-85-y-encadena-cuatro-ejercicios-de-subidas_202612316b365b06ca3ee244ee11473a.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: «El Ibex cierra 2026 con subida anual del 12,8%»",
+     "url": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Bolsa de Madrid",
+   "aviso": null,
+   "id": "f0f0618409",
+   "fecha": "2026-12-31T20:26:10+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Ibex cierra 2026 con subida anual del 12,8%",
+     "url": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El Ibex cierra 2026 con un alza del 12,8% y pone el broche a un ciclo de subidas de cuatro años que llevan a la bolsa española a duplicar su valor",
+     "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El Ibex 35 cierra 2026 con un alza del 13%, con Repsol en cabeza (+85%) y encadena cuatro ejercicios de subidas",
+     "url": "https://www.larazon.es/economia/el-ibex-35-cierra-2026-con-un-alza-del-13-con-repsol-en-cabeza-85-y-encadena-cuatro-ejercicios-de-subidas_202612316b365b06ca3ee244ee11473a.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Oceanía y Asia reciben 2027 con fuegos artificiales y drones",
+   "entradilla": "La isla de Kiritimati, en Kiribati, fue el primer lugar en entrar en el nuevo año. Después lo celebraron Australia y otros países de Oceanía y Asia.",
+   "que_ha_pasado": [
+    "Kiritimati, también llamada Isla Navidad, está en la región micronesia del Pacífico.",
+    "Sídney recibió 2027 con sus fuegos artificiales.",
+    "Las celebraciones avanzan hacia el oeste según los husos horarios."
+   ],
+   "por_que_importa": "Es una celebración compartida en todo el mundo, sin efectos prácticos más allá de la fiesta.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "año nuevo",
+    "nochevieja",
+    "sídney",
+    "kiribati"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Celebración sin consecuencias prácticas.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: «Las imágenes más espectaculares de las celebraciones de Año Nuevo 2027 alrededor del mundo»",
+     "url": "https://www.heraldo.es/internacional/fotos-celebraciones-fiestas-ano-nuevo-mundo-2027-2081111-1.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: «Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes»",
+     "url": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: «Sídney, \"capital mundial del Año Nuevo\", recibe 2027 con fuegos artificiales»",
+     "url": "https://www.larazon.es/internacional/sidney-capital-mundial-ano-nuevo-recibe-2027-fuegos-artificiales_202612316b36a57c187d0d4959c59e67.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Sydney New Year fireworks",
+   "aviso": null,
+   "id": "b1481e32bb",
+   "fecha": "2026-12-31T20:26:10+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
+     "url": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El 2027 ha llegado: así se celebra el nuevo año en el mundo",
+     "url": "https://www.lavanguardia.com/internacional/20261231/11720226/ano-nuevo-2027-mundo-planeta-recorrido-imagenes.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Las imágenes más espectaculares de las celebraciones de Año Nuevo 2027 alrededor del mundo",
+     "url": "https://www.heraldo.es/internacional/fotos-celebraciones-fiestas-ano-nuevo-mundo-2027-2081111-1.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Sídney, \"capital mundial del Año Nuevo\", recibe 2027 con fuegos artificiales",
+     "url": "https://www.larazon.es/internacional/sidney-capital-mundial-ano-nuevo-recibe-2027-fuegos-artificiales_202612316b36a57c187d0d4959c59e67.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "2027: el mundo ante el abismo de un nuevo orden",
+     "url": "https://www.libertaddigital.com/defensa/2026-12-31/enrique-navarro-2027-el-mundo-ante-el-abismo-de-un-nuevo-orden-7511149/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Prisión provisional para la detenida por el robo ligado a la muerte de la pianista Rosa Capilla",
+   "entradilla": "La mujer está investigada por robo con violencia y estafa continuada. Tenía parte de los objetos sustraídos a la víctima, vecina de Vilassar de Mar (Barcelona).",
+   "que_ha_pasado": [
+    "La prisión es comunicada y sin fianza.",
+    "Otros dos detenidos, menores de edad, ya estaban internados en régimen cerrado por orden de un juez de menores.",
+    "La pianista murió tras un robo violento, según las informaciones publicadas."
+   ],
+   "por_que_importa": "La medida es cautelar y busca asegurar la investigación. La culpabilidad la decidirá, en su caso, un juicio.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "rosa capilla",
+    "vilassar de mar",
+    "prisión provisional",
+    "robo con violencia",
+    "tribunales"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Caso grave que afecta a una familia y a un municipio.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: «Prisión provisional para la detenida que tenía objetos robados a la fallecida pianista Rosa Capilla»",
+     "url": "https://elpais.com/espana/catalunya/2026-12-31/prision-provisional-para-la-detenida-que-tenia-objetos-robados-a-la-fallecida-pianista-rosa-capilla.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: «Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento»",
+     "url": "https://www.20minutos.es/cataluna/barcelona/prision-para-detenida-por-muerte-pianista-rosa-capilla-tras-un-robo-violento_7079564_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: «Prisión para la detenida por la muerte de una pianista de Vilassar por un robo violento»",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-31/prision-para-la-detenida-por-la-muerte-de-una-pianista-de-vilassar-por-un-robo-violento-7511668/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Vilassar de Mar",
+   "aviso": "Todos los investigados tienen derecho a la presunción de inocencia. Algunos medios hablan de asesinato, pero los delitos que se atribuyen a esta mujer son robo con violencia y estafa.",
+   "id": "c5bb588fd0",
+   "fecha": "2026-12-31T20:26:10+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Prisión provisional para la detenida que tenía objetos robados a la fallecida pianista Rosa Capilla",
+     "url": "https://elpais.com/espana/catalunya/2026-12-31/prision-provisional-para-la-detenida-que-tenia-objetos-robados-a-la-fallecida-pianista-rosa-capilla.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento",
+     "url": "https://www.20minutos.es/cataluna/barcelona/prision-para-detenida-por-muerte-pianista-rosa-capilla-tras-un-robo-violento_7079564_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión para la mujer detenida por el asesinato de la pianista Rosa Capilla en Vilassar de Mar",
+     "url": "https://www.larazon.es/cataluna/prision-mujer-detenida-asesinato-pianista-rosa-capilla-vilassar-mar_202612316b36a02cca3ee244ee117f4c.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Agreden a un menor detenido por la muerte de Rosa Capilla tras jactarse de lo ocurrido",
+     "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261231/agreden-menor-detenido-muerte-rosa-capilla-jactarse-ocurrido_497005.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión para la detenida por la muerte de una pianista de Vilassar por un robo violento",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-31/prision-para-la-detenida-por-la-muerte-de-una-pianista-de-vilassar-por-un-robo-violento-7511668/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vilassar_de_Mar_-_Pla%C3%A7a_1_d%27Octubre.jpg/1280px-Vilassar_de_Mar_-_Pla%C3%A7a_1_d%27Octubre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Jove",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Vilassar_de_Mar_-_Pla%C3%A7a_1_d%27Octubre.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Pérez Llorca reclamará a Feijóo agua, financiación e infraestructuras para la Comunitat Valenciana",
+   "entradilla": "El presidente de la Generalitat dijo en su discurso de fin de año que mantendrá ante el próximo Gobierno, de su mismo partido, las peticiones que hizo al de Sánchez.",
+   "que_ha_pasado": [
+    "Pide reformar la financiación autonómica, agua del trasvase Tajo-Segura y obras públicas pendientes.",
+    "Anunció nuevas rebajas de impuestos en 2027, año de elecciones autonómicas y locales.",
+    "También citó más viviendas y la puesta en marcha de la protonterapia contra el cáncer en el hospital La Fe.",
+    "Otros presidentes autonómicos se dirigieron a Feijóo: Azcón ofreció diálogo, Page dijo que defenderá la igualdad, y Chivite y Barbón, que no darán «ni un paso atrás»."
+   ],
+   "por_que_importa": "La financiación autonómica determina el dinero disponible para sanidad, educación y servicios sociales. El trasvase afecta al regadío del sureste.",
+   "categoria": "politica",
+   "etiquetas": [
+    "juanfran pérez llorca",
+    "generalitat valenciana",
+    "financiación autonómica",
+    "trasvase tajo-segura",
+    "impuestos"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a los servicios públicos y al agua de una comunidad autónoma.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "La infrafinanciación valenciana es real y hay que corregirla. Pero anunciar rebajas de impuestos a la vez que se pide más dinero al Estado debilita la reclamación y puede restar recursos a la sanidad y la educación.",
+    "centro": "Mantener la misma exigencia con un Gobierno del propio partido es coherente, y se podrá comprobar con hechos. Falta saber cómo encajarán las peticiones de comunidades con intereses opuestos en agua y financiación.",
+    "derecha": "Exigir a los propios lo mismo que a los rivales muestra lealtad a los ciudadanos. Pedir un reparto justo es compatible con bajar impuestos, porque deja más renta a las familias y favorece la actividad."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Respalda reformar la financiación y bajar impuestos, aunque debe conciliar las demandas de todas sus comunidades."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Comparte la reforma de la financiación, pero critica las rebajas fiscales y pedirá hechos al nuevo Gobierno."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Apoya el trasvase y bajar impuestos, pero cuestiona el modelo autonómico."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Pide mejor financiación para la Comunitat Valenciana y rechaza las bajadas de impuestos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Rechaza las rebajas fiscales y prioriza el gasto en servicios públicos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: «Llorca anuncia en su discurso de fin de año que reclamará a Feijóo «agua y financiación»»",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/llorca-anuncia-discurso-fin-ano-reclamara-feijoo-20261231141141-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: «Pérez Llorca reafirma en su discurso de fin de año que reclamará a Feijóo lo mismo que a Sánchez: agua, financiación e infraestructuras»",
+     "url": "https://www.larazon.es/comunidad-valenciana/perez-llorca-reafirma-discurso-fin-ano-que-reclamara-feijoo-mismo-que-sanchez-agua-financiacion-infraestructuras_202612316b365be9a7447d0a78d00020.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Las Provincias: «Pérez Llorca da por superada la etapa de la dana y promete «firmeza» para reclamar a Feijóo un nuevo modelo de financiación»",
+     "url": "https://www.lasprovincias.es/politica/perez-llorca-superada-etapa-dana-promete-firmeza-20261231141136-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: «Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"»",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "promesa",
+    "titulo": "Nuevas rebajas de impuestos en la Comunitat Valenciana en 2027",
+    "motivo": "Anuncio del presidente autonómico en su discurso de fin de año que se puede comprobar durante 2027."
+   },
+   "busqueda_imagen": "Palau de la Generalitat Valenciana",
+   "aviso": null,
+   "id": "ca49e824cc",
+   "fecha": "2026-12-31T20:26:11+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Pérez Llorca asegura que seguirá firme en sus demandas al gobierno de Feijóo",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-31/perez-llorca-asegura-que-seguira-firme-en-sus-reivindicaciones-al-gobierno-de-feijoo.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Pérez Llorca asegura que \"seguirá reclamando\" con \"firmeza\" la reforma de la financiación al nuevo Gobierno de Feijóo",
+     "url": "https://www.eldiario.es/comunitat-valenciana/politica/perez-llorca-asegura-seguira-reclamando-firmeza-reforma-financiacion-nuevo-gobierno-feijoo_1_13768398.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Llorca anuncia en su discurso de fin de año que reclamará a Feijóo «agua y financiación»",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/llorca-anuncia-discurso-fin-ano-reclamara-feijoo-20261231141141-nt.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Pérez Llorca reafirma en su discurso de fin de año que reclamará a Feijóo lo mismo que a Sánchez: agua, financiación e infraestructuras",
+     "url": "https://www.larazon.es/comunidad-valenciana/perez-llorca-reafirma-discurso-fin-ano-que-reclamara-feijoo-mismo-que-sanchez-agua-financiacion-infraestructuras_202612316b365be9a7447d0a78d00020.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Pérez Llorca da por superada la etapa de la dana y promete «firmeza» para reclamar a Feijóo un nuevo modelo de financiación",
+     "url": "https://www.lasprovincias.es/politica/perez-llorca-superada-etapa-dana-promete-firmeza-20261231141136-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 0,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Valencia_Palau_de_la_Generalitat_Valenciana_from_the_southeast.jpg/1280px-Valencia_Palau_de_la_Generalitat_Valenciana_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ymblanter",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Valencia_Palau_de_la_Generalitat_Valenciana_from_the_southeast.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Las Campanadas de 2026: Pedroche y Chicote en Atresmedia y un trío nuevo en RTVE",
+   "entradilla": "RTVE estrena presentadores en la Puerta del Sol, Atresmedia repite pareja y Mediaset emite su señal conjunta desde fuera de Madrid.",
+   "que_ha_pasado": [
+    "TVE recupera «La casa de la música» en su programación de Nochevieja.",
+    "También vuelven José Mota y «Cachitos».",
+    "Las cadenas autonómicas emiten sus propias campanadas y hay opciones para verlas por internet.",
+    "En Madrid, la iglesia de San Ildefonso celebra una cita vecinal que reproduce las campanadas de Sol desde 2019."
+   ],
+   "por_que_importa": "Sirve para elegir cómo seguir esta noche el cambio de año.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "campanadas",
+    "nochevieja",
+    "televisión",
+    "rtve",
+    "atresmedia"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Información práctica de entretenimiento.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: «Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena»",
+     "url": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: «Quién da las Campanadas en cada cadena: de la sorpresa en RTVE al reto de Pedroche y Chicote»",
+     "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-31/quien-da-las-campanadas-en-cada-cadena-de-la-sorpresa-en-rtve-al-reto-de-pedroche-y-chicote-7511434/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días: «Cómo ver las Campanadas de Nochevieja 2026 online desde cualquier lugar»",
+     "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-31/como-ver-las-campanadas-de-nochevieja-2026-online.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: «Las otras campanadas en el centro de Madrid por Nochevieja: tradición vecinal y uvas en una iglesia del siglo XIX»",
+     "url": "https://www.eldiario.es/madrid/somos/malasana/campanadas-centro-madrid-nochevieja-tradicion-vecinal-uvas-iglesia-siglo-xix_1_13761302.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Puerta del Sol reloj",
+   "aviso": null,
+   "id": "8b7dc5052c",
+   "fecha": "2026-12-31T20:26:11+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena",
+     "url": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cómo ver las Campanadas de Nochevieja 2026 online desde cualquier lugar",
+     "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-31/como-ver-las-campanadas-de-nochevieja-2026-online.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Las otras campanadas en el centro de Madrid por Nochevieja: tradición vecinal y uvas en una iglesia del siglo XIX",
+     "url": "https://www.eldiario.es/madrid/somos/malasana/campanadas-centro-madrid-nochevieja-tradicion-vecinal-uvas-iglesia-siglo-xix_1_13761302.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Quién da las Campanadas en cada cadena: de la sorpresa en RTVE al reto de Pedroche y Chicote",
+     "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-31/quien-da-las-campanadas-en-cada-cadena-de-la-sorpresa-en-rtve-al-reto-de-pedroche-y-chicote-7511434/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_%21%21%21.jpg/1280px-Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_%21%21%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_!!!.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Irán dice estar «más preparado que nunca» para la guerra mientras Trump estudia reanudar los ataques",
+   "entradilla": "El presidente de Estados Unidos se reunió con sus responsables de seguridad nacional para valorar si reanuda los combates. Irán respondió este jueves.",
+   "que_ha_pasado": [
+    "El ministro iraní de Exteriores respondió a la reunión, según Diario de Sevilla.",
+    "El presidente iraní, Masud Pezeshkián, afirma que Estados Unidos quiere humillar a su país, según Libertad Digital.",
+    "Los dos países mantienen una disputa por el estrecho de Ormuz.",
+    "Las conversaciones de paz no registran avances."
+   ],
+   "por_que_importa": "Una reanudación de la guerra pondría en riesgo a la población de la zona y podría encarecer el petróleo, con efecto en los precios en España.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "irán",
+    "estados unidos",
+    "donald trump",
+    "estrecho de ormuz",
+    "guerra"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Una nueva fase de la guerra afectaría a la seguridad internacional y al precio de la energía. Por ahora no hay decisión anunciada.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Reanudar los ataques causaría más víctimas civiles y agravaría la crisis energética. La salida es la negociación con respaldo de la ONU, no la presión militar, sin que eso suponga avalar al régimen iraní.",
+    "centro": "Las declaraciones de ambos lados pueden ser presión negociadora o el paso previo a una escalada. No hay una decisión conocida, y lo prioritario es mantener abierto el diálogo y asegurar el paso por Ormuz.",
+    "derecha": "Irán es una amenaza para la región y para la navegación por Ormuz. Mantener creíble la opción militar puede ser la forma de obligarle a negociar, y ceder ante sus advertencias premiaría la intimidación."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defiende la alianza con Estados Unidos y la libre navegación, y pide coordinación europea."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Rechaza una nueva escalada y pide diplomacia y respeto al derecho internacional."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es muy crítico con el régimen iraní y cercano a Trump, y pone por delante el interés de España."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechaza los ataques y pide que España no colabore en ellos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Se opone a la guerra y al uso de las bases en España para operaciones militares."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: «Irán advierte a Trump de que está “más preparado que nunca” para la guerra»",
+     "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: «Irán desafía a EEUU y asegura estar preparado para una guerra»",
+     "url": "https://www.diariodesevilla.es/mundo/iran-desafia-eeuu-asegura-preparado_0_2008851470.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital: «Irán lanza un serio aviso a Estados Unidos: \"Estamos más preparados que nunca para la guerra\"»",
+     "url": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-31/iran-lanza-un-serio-aviso-a-estados-unidos-estamos-mas-preparados-que-nunca-para-la-guerra-7511669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Strait of Hormuz",
+   "aviso": null,
+   "id": "87268ec67a",
+   "fecha": "2026-12-31T20:26:12+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
+     "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
+     "url": "https://www.larazon.es/internacional/iran-advierte-trump-que-esta-mas-preparado-que-nunca-guerra_202612316b368464ca3ee244ee116aa2.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Irán desafía a EEUU y asegura estar preparado para una guerra",
+     "url": "https://www.diariodesevilla.es/mundo/iran-desafia-eeuu-asegura-preparado_0_2008851470.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Irán lanza un serio aviso a Estados Unidos: \"Estamos más preparados que nunca para la guerra\"",
+     "url": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-31/iran-lanza-un-serio-aviso-a-estados-unidos-estamos-mas-preparados-que-nunca-para-la-guerra-7511669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "PP y Vox llegan a 2027 con diferencias sobre las leyes de violencia de género",
+   "entradilla": "El PP prometió mantener el Pacto de Estado contra la Violencia de Género y Vox plantea derogar las «leyes de género». Los dos negocian la próxima legislatura.",
+   "que_ha_pasado": [
+    "Feijóo se somete a la investidura el 12 y 13 de enero.",
+    "Santiago Abascal ha confirmado al Rey su apoyo a Feijóo, según Diario de Sevilla, pero aún no se sabe si Vox entrará en el Gobierno.",
+    "Otros asuntos de igualdad pendientes son las pulseras telemáticas, el veto al burka y al niqab en espacios públicos y la ley contra la trata.",
+    "No se ha anunciado un acuerdo entre ambos partidos sobre estas materias."
+   ],
+   "por_que_importa": "Las decisiones afectarán a la protección de las víctimas de violencia de género y a las leyes de igualdad.",
+   "categoria": "politica",
+   "etiquetas": [
+    "igualdad",
+    "violencia de género",
+    "pp",
+    "vox",
+    "investidura"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Puede cambiar leyes que protegen a un colectivo muy amplio en todo el país.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Las leyes contra la violencia de género protegen a mujeres que sufren una violencia específica. Derogarlas sería un retroceso, y el PP debe aclarar por escrito que no negociará ese punto.",
+    "centro": "El Pacto de Estado nació de un acuerdo amplio y tiene valor conservarlo. También es legítimo evaluar qué funciona y qué no, como las pulseras. Falta conocer el texto que acuerden PP y Vox.",
+    "derecha": "Proteger a las víctimas es compatible con revisar leyes que no han dado el resultado esperado. Una parte defiende mantener el Pacto y mejorar los medios. Otra pide leyes que protejan por igual a toda víctima de violencia en el hogar."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Prometió mantener el Pacto de Estado y propone mejorar los medios de protección."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Defiende el Pacto de Estado y rechaza cualquier retroceso en las leyes de igualdad."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Plantea derogar las leyes de género y sustituirlas por normas sobre violencia intrafamiliar."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Pide ampliar las leyes de igualdad y rechaza negociar con Vox sobre ellas."
+    },
+    {
+     "partido": "podemos",
+     "postura": "a favor",
+     "argumento": "Defiende las leyes actuales y pide reforzarlas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: «Retos en Igualdad para 2027 ¿Qué traerá el Gobierno de Feijóo con el apoyo de Vox?»",
+     "url": "https://www.europapress.es/epsocial/igualdad/noticia-retos-igualdad-2027-traera-gobierno-feijoo-apoyo-vox-20261231120249.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: «Retos en igualdad para el 2027: Pacto de Estado contra la Violencia de Género, pulseras, burka y ley contra la trata»",
+     "url": "https://www.larazon.es/sociedad/retos-igualdad-2027-pacto-estado-violencia-genero-pulseras-burka-ley-trata_202612316b368ffa187d0d4959c58d8a.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: «Vox sigue deshojando la margarita de si entrar o no en el Gobierno»",
+     "url": "https://www.diariodesevilla.es/espana/vox-sigue-deshojando-margarita-si_0_2008848948.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: «Tamara Falcó, sobre si Vox debe entrar en el Gobierno del PP presidido por Feijóo: «Al final los que deciden son los votantes»»",
+     "url": "https://www.abc.es/play/television/noticias/tamara-falco-contundente-sobre-vox-debe-entrar-20261231103149-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "promesa",
+    "titulo": "Mantener el Pacto de Estado contra la Violencia de Género",
+    "motivo": "Promesa del PP antes de las elecciones generales que se podrá contrastar con lo que acuerde con Vox."
+   },
+   "busqueda_imagen": "Ministerio de Igualdad Madrid",
+   "aviso": "Las posturas de este bloque se refieren a mantener el Pacto de Estado y las leyes actuales. Son informaciones de análisis: no hay ninguna medida aprobada.",
+   "id": "c789ea5bb1",
+   "fecha": "2026-12-31T20:26:12+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Retos en Igualdad para 2027 ¿Qué traerá el Gobierno de Feijóo con el apoyo de Vox?",
+     "url": "https://www.europapress.es/epsocial/igualdad/noticia-retos-igualdad-2027-traera-gobierno-feijoo-apoyo-vox-20261231120249.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El año en el que Vox apuntalará el Gobierno de Feijóo",
+     "url": "https://www.lavanguardia.com/politica/20261231/11719678/ano-pp-llego.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Tamara Falcó, sobre si Vox debe entrar en el Gobierno del PP presidido por Feijóo: «Al final los que deciden son los votantes»",
+     "url": "https://www.abc.es/play/television/noticias/tamara-falco-contundente-sobre-vox-debe-entrar-20261231103149-nt.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Retos en igualdad para el 2027: Pacto de Estado contra la Violencia de Género, pulseras, burka y ley contra la trata",
+     "url": "https://www.larazon.es/sociedad/retos-igualdad-2027-pacto-estado-violencia-genero-pulseras-burka-ley-trata_202612316b368ffa187d0d4959c58d8a.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vox sigue deshojando la margarita de si entrar o no en el Gobierno",
+     "url": "https://www.diariodesevilla.es/espana/vox-sigue-deshojando-margarita-si_0_2008848948.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere a los 99 años Peter Walker, actor y uno de los «Hombres Marlboro»",
+   "entradilla": "El intérprete estadounidense murió el 12 de diciembre en un centro médico de veteranos de West Haven, en Connecticut. Su familia lo ha comunicado ahora.",
+   "que_ha_pasado": [
+    "Fue uno de los primeros modelos de la campaña publicitaria del «Hombre Marlboro».",
+    "Trabajó en televisión, cine y teatro musical, con papeles en Hollywood y Broadway.",
+    "Participó en la serie «The Twilight Zone».",
+    "Su sobrina, la actriz Susan Thomas Walker, comunicó el fallecimiento."
+   ],
+   "por_que_importa": "Fue uno de los rostros de una de las campañas publicitarias más conocidas del siglo XX.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "peter walker",
+    "obituario",
+    "publicidad",
+    "cine",
+    "televisión"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Obituario de interés cultural.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: «Muere el actor Peter Walker, uno de los ‘Hombre Marlboro’, a los 99 años»",
+     "url": "https://www.abc.es/gente/muere-actor-peter-walker-hombre-marlboro-anos-20261231164556-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: «Muere Peter Walker (‘The Twilight Zone’), el legendario Hombre Marlboro»",
+     "url": "https://as.com/meristation/cine/muere-peter-walker-the-twilight-zone-el-legendario-hombre-marlboro-f202612-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: «Muere a los 99 años Peter Walker, uno de los icónicos ‘Hombres Marlboro’»",
+     "url": "https://www.lavanguardia.com/gente/20261231/11720204/muere-99-anos-peter-walker-iconicos-hombres-marlboro.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Broadway theatre New York",
+   "aviso": null,
+   "id": "61e98cd44e",
+   "fecha": "2026-12-31T20:26:12+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere a los 99 años Peter Walker, uno de los icónicos ‘Hombres Marlboro’",
+     "url": "https://www.lavanguardia.com/gente/20261231/11720204/muere-99-anos-peter-walker-iconicos-hombres-marlboro.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere el actor Peter Walker, uno de los ‘Hombre Marlboro’, a los 99 años",
+     "url": "https://www.abc.es/gente/muere-actor-peter-walker-hombre-marlboro-anos-20261231164556-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere a los 99 años Peter Walker, uno de los míticos 'Hombre Marlboro'",
+     "url": "https://www.20minutos.es/gente/muere-peter-walker-hombre-marlboro_7079344_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 99 años Peter Walker, el actor que personificó al 'hombre Marlboro' en los años 50",
+     "url": "https://www.eldebate.com/cine-tv-series/20261231/muere-99-anos-peter-walker-actor-personifico-hombre-marlboro-anos-50_497032.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere Peter Walker (‘The Twilight Zone’), el legendario Hombre Marlboro",
+     "url": "https://as.com/meristation/cine/muere-peter-walker-the-twilight-zone-el-legendario-hombre-marlboro-f202612-n/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Castilla y León rectifica y mantendrá abierto el Centro del Lobo de Sanabria con toda su plantilla",
+   "entradilla": "La Junta anunció este jueves que no cerrará las instalaciones, como había previsto de forma temporal. Seguirán abiertas al público desde el 1 de enero.",
+   "que_ha_pasado": [
+    "La Consejería de Agricultura, dirigida por Vox, había planeado un cierre temporal.",
+    "El plan dejaba el cuidado de los animales a personal sin experiencia, según El País.",
+    "La Junta asegura ahora que seguirán atendidos por los profesionales que los conocen.",
+    "La Consejería anuncia también un plan para impulsar la economía y el empleo en la comarca."
+   ],
+   "por_que_importa": "Afecta a los trabajadores del centro, al bienestar de los animales y al turismo de una comarca rural de Zamora.",
+   "categoria": "medioambiente",
+   "etiquetas": [
+    "lobo ibérico",
+    "sanabria",
+    "zamora",
+    "junta de castilla y león",
+    "empleo rural"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afecta a un centro y a una comarca pequeña.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "La rectificación es buena noticia y muestra que la protesta y la vigilancia pública sirven. El plan inicial ponía en riesgo a los animales y el empleo, y convendrá comprobar que la continuidad es estable.",
+    "centro": "Corregir una decisión a tiempo es positivo. Falta saber cuánto dura la garantía para la plantilla, con qué presupuesto y qué contiene el plan para la comarca.",
+    "derecha": "La Junta ha escuchado y ha dado una solución que mantiene el centro, el empleo y las visitas. Añadir un plan económico para Sanabria responde a lo que más necesita la zona: actividad y población."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Preside la Junta y defiende la continuidad del centro y el plan para la comarca."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Apoya que siga abierto, pero critica que se planteara el cierre."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Dirige la consejería y defiende la solución junto al impulso económico de la zona."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Celebra la continuidad y pide garantías para la plantilla y la protección del lobo."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Apoya mantener el centro y critica la gestión inicial de la consejería."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: «La Junta de Castilla y León rectifica y anuncia que mantendrá abierto el centro del lobo con sus actuales trabajadores»",
+     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-anuncia-que-mantendra-abierto-el-centro-del-lobo-y-a-sus-trabajadores.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: «La Junta de Castilla y León garantiza la continuidad del Centro del Lobo de Sanabria y sin cierres al público desde el 1 de enero»",
+     "url": "https://www.elmundo.es/ciencia/2026/12/31/6b368460fdddffaf448b459a.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: «La Junta confirma la continuidad del Centro del Lobo de Sanabria y mantendrá a toda su plantilla»",
+     "url": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261231/junta-confirma-continuidad-centro-lobo-sanabria-mantendra-toda-plantilla/1003744512937_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: «La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico»",
+     "url": "https://theobjective.com/espana/castilla-y-leon/2026-12-31/junta-de-castilla-y-leon-centro-del-lobo-iberico-rodriguez-de-la-fuente/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "medida",
+    "titulo": "Plan de actividad económica y empleo para Sanabria",
+    "motivo": "Anunciado por la Junta junto a la continuidad del Centro del Lobo; aún no se conocen plazos ni presupuesto."
+   },
+   "busqueda_imagen": "Iberian wolf Sanabria",
+   "aviso": null,
+   "id": "2f5c3362ed",
+   "fecha": "2026-12-31T20:26:12+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La Junta de Castilla y León rectifica y anuncia que mantendrá abierto el centro del lobo con sus actuales trabajadores",
+     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-anuncia-que-mantendra-abierto-el-centro-del-lobo-y-a-sus-trabajadores.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta de Castilla y León garantiza la continuidad del Centro del Lobo de Sanabria y sin cierres al público desde el 1 de enero",
+     "url": "https://www.elmundo.es/ciencia/2026/12/31/6b368460fdddffaf448b459a.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta confirma la continuidad del Centro del Lobo de Sanabria y mantendrá a toda su plantilla",
+     "url": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261231/junta-confirma-continuidad-centro-lobo-sanabria-mantendra-toda-plantilla/1003744512937_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico",
+     "url": "https://theobjective.com/espana/castilla-y-leon/2026-12-31/junta-de-castilla-y-leon-centro-del-lobo-iberico-rodriguez-de-la-fuente/"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico",
+     "url": "https://www.libertaddigital.com/castilla-leon/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-mantendra-abierto-el-centro-del-lobo-iberico-7511667/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 0,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
