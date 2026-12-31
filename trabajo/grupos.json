@@ -1,812 +1,111 @@
 [
  {
-  "id": "33fb9e7e3f",
+  "id": "ba56c53315",
   "articulos": [
    {
-    "id": "d6143eadc5fb",
-    "fuente": "europapress",
-    "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-    "entradilla": "El presidente del PP, Alberto Núñez Feijóo, iniciará a partir del 7 de enero una ronda de contactos con la vista puesta en la investidura que ya anunció el pasado martes tras su reunión con el Rey en la Zarzuela, según han informado fuentes del partido este jueves.",
-    "url": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
-    "fecha": "2026-12-31T08:37:01+00:00",
-    "medio": "Europa Press",
-    "linea": "sin-linea",
-    "nota": 8
-   },
-   {
-    "id": "baf1ac2a8521",
+    "id": "9a522861ad69",
     "fuente": "elpais",
-    "titulo": "Feijóo convoca a todos los partidos, salvo Bildu, a una ronda de contactos desde el 7 enero",
-    "entradilla": "El líder del PP envía una carta a los grupos en el Congreso para “escuchar sus planteamientos” y explicarles su “proyecto político”. El PSOE afirma que irá, mientras que ERC, Compromís y BNG rechazan acudir",
-    "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html",
-    "fecha": "2026-12-31T12:40:58+00:00",
+    "titulo": "Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+    "entradilla": "Los migrantes, entre los que se encuentran cuatro menores, han sido trasladados al puerto de La Restinga",
+    "url": "https://elpais.com/espana/2026-12-31/rescatadas-155-personas-de-un-cayuco-a-la-deriva-y-sin-combustible-al-sur-de-el-hierro.html",
+    "fecha": "2026-12-31T16:46:39+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "fdea77d2606d",
-    "fuente": "elconfidencial",
-    "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-    "entradilla": "El candidato propuesto por el rey Felipe VI prevé reunirse con todas las fuerzas del Congreso salvo EH Bildu antes del debate fijado para los días 12 y 13 de enero. La coalición abertzale ha respondido con ironía a su exclusión, mientras que el cale",
-    "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/",
-    "fecha": "2026-12-31T10:46:00+01:00",
-    "medio": "El Confidencial",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "28bf3f7f74a2",
-    "fuente": "elmundo",
-    "titulo": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
-    "entradilla": "El líder del PP se dirige por carta a las fuerzas parlamentarias para anunciarles los encuentros y emplazarse a \"escuchar sus planteamientos\" Leer",
-    "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html",
-    "fecha": "2026-12-31T09:54:44+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "6d85efb79236",
-    "fuente": "abc",
-    "titulo": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
-    "entradilla": "Nuevo año y nuevo Gobierno a la vista. El presidente del Partido Popular, Alberto Núñez Feijóo, ha enviado una carta a los grupos parlamentarios -a todos, menos a EH Bildu- para iniciar una ronda de contactos a partir del 7 de enero con la vista puesta en la investidura.Fuentes de la formación han explicado que el partido que encabeza Arnaldo Otegi ha quedado fuera de estos contactos por no conden",
-    "url": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
-    "fecha": "2026-12-31T12:50:00+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "6afd38da8acc",
-    "fuente": "heraldo",
-    "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-    "entradilla": "El presidente del PP, Alberto Núñez Feijóo, iniciará a partir del 7 de enero una ronda de contactos con la vista puesta en la investidura que ya anunció el pasado martes tras su reunión con el R...",
-    "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/feijoo-iniciara-ronda-contactos-con-los-grupos-parlamentarios-cara-investidura-7-enero-2081067.html",
-    "fecha": "2026-12-31T09:55:12+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "853bac063368",
-    "fuente": "20minutos",
-    "titulo": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-    "entradilla": "Se va a dirigir por carta a los grupos parlamentarios excepto a Bildu, que \"no será contactado por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\".",
-    "url": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-    "fecha": "2026-12-31T09:40:36+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "e82c4ca7c34f",
-    "fuente": "elespanol",
-    "titulo": "ERC y BNG boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Ningún partido debería acudir\"",
-    "entradilla": "Feijóo excluyó de estos contactos a Bildu, \"por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\". Más información: Feijóo convoca una ronda de consultas para el 7, dando por hecho que antes habrá cerrado el acuerdo con Vox",
-    "url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
-    "fecha": "2026-12-31T13:16:15+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "5f1bc7e6e6dc",
-    "fuente": "theobjective",
-    "titulo": "Rufián avanza que ERC no acudirá a los contactos con Feijóo por su veto a Bildu",
-    "entradilla": "El portavoz de ERC en el Congreso, Gabriel Rufián, ha rechazado este jueves acudir a la ronda de contactos que ha anunciado el líder del PP, […]",
-    "url": "https://theobjective.com/espana/politica/2026-12-31/rufian-erc-contactos-feijoo-bildu/",
-    "fecha": "2026-12-31T11:59:48+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "2f8783336911",
-    "fuente": "larazon",
-    "titulo": "Feijóo abrirá el 7 de enero la ronda de contactos para su investidura, de la que excluye a Bildu",
-    "entradilla": "El propósito del líder popular es escuchar los planteamientos de los distintos grupos, darles a conocer las líneas maestras de su proyecto político y explorar posibles espacios de entendimiento",
-    "url": "https://www.larazon.es/espana/feijoo-abrira-7-enero-ronda-contactos-investidura-que-excluye-bildu_202612316b3621d1ca3ee244ee111288.html",
-    "fecha": "2026-12-31T10:35:30+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "9979ae5a7cd1",
-    "fuente": "eldebate",
-    "titulo": "Feijóo manda una carta a los grupos para iniciar a partir del 7 la ronda de contactos para su investidura",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261231/feijoo-pide-grupos-iniciar-partir-dia-7-contactos-investidura_496855.html",
-    "fecha": "2026-12-31T09:28:55+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "d00f2f422097",
-    "fuente": "libertaddigital",
-    "titulo": "Feijóo arranca el 7 de enero la ronda para su investidura y cierra la puerta a Bildu por no condenar a ETA",
-    "entradilla": "Feijóo, con los votos para su investidura garantizados, convoca a los grupos parlamentarios para \"explorar puntos de encuentro\".",
-    "url": "https://www.libertaddigital.com/espana/politica/2026-12-31/feijoo-arranca-el-7-de-enero-la-ronda-para-su-investidura-y-cierra-la-puerta-a-bildu-por-no-condenar-a-eta-7511456/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-31T10:05:40+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 4,
-   "derecha": 7
-  },
-  "vertical": null,
-  "relevancia": 16.32
- },
- {
-  "id": "1aa0ef0e63",
-  "articulos": [
-   {
-    "id": "f7b5c7841e3a",
-    "fuente": "elpais",
-    "titulo": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
-    "entradilla": "La empresa pide permiso al juzgado para realizar tres obras de mantenimiento en el tramo de Adamuz",
-    "url": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
-    "fecha": "2026-12-31T09:36:24+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "3fb61e9bb397",
+    "id": "53b1c34fd16c",
     "fuente": "lavanguardia",
-    "titulo": "Adif limita la velocidad en un tramo de la línea Madrid-Sevilla por el “estado de la vía”",
-    "entradilla": "La vía presenta ocho limitaciones de velocidad sentido Sevilla y cinco sentido Madrid",
-    "url": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html",
-    "fecha": "2026-12-31T10:25:23+01:00",
+    "titulo": "Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+    "entradilla": "La embarcación fue localizada por la Guardia Civil tras detectar un eco en el Sistema Integrado de Vigilancia Exterior",
+    "url": "https://www.lavanguardia.com/vida/20261231/11720384/rescatadas-155-personas-cayuco-deriva-combustible-sur-hierro.html",
+    "fecha": "2026-12-31T18:11:44+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "2ab1b7a5f0cc",
+    "id": "f857062313db",
     "fuente": "eldiario",
-    "titulo": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-    "entradilla": "Se trata de una Limitación Temporal de Velocidad (LTV) que afecta a un tramo en Ciudad Real donde se llevarán a cabo trabajos de mantenimiento. Claves de los descuentos al transporte y de los abonos para viajeros habituales en 2027 Adif ha limitado la velocidad a 120 kilómetros por hora (km/h) en un tramo de 20 kilómetros (km) en la línea de alta velocidad Madrid-Andalucía, según ha confirmado el ",
-    "url": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
-    "fecha": "2026-12-31T11:22:56+00:00",
+    "titulo": "Salvamento rescata a más de un centenar de personas de un cayuco a la deriva y sin combustible cerca de El Hierro",
+    "entradilla": "La embarcación, en la que viajaban cuatro menores, fue localizada este jueves al mediodía por el Sistema Integrado de Vigilancia Exterior (SIVE) La ruta migratoria hacia Canarias se cobra en 2026 la mayor catástrofe de su historia Salvamento Marítimo ha acudido al rescate este jueves de un cayuco con 155 personas a bordo que fue localizado a unas 12 millas al sur de La Restinga (El Hierro) , a la ",
+    "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-centenar-personas-cayuco-el-hierro-canarias_1_13768626.html",
+    "fecha": "2026-12-31T16:16:57+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "1d3db2d24ef8",
-    "fuente": "abc",
-    "titulo": "Adif limita la velocidad en 23 kilómetros de la línea Madrid - Sevilla por «el estado de la vía»",
-    "entradilla": "Hace dos semanas se reabrió la línea de alta velocidad entre Madrid y Sevilla, tras permanecer cerrada casi dos meses por el accidente ferroviario de Urda que se cobró la vida de 69 personas. Este jueves 31 de diciembre, la línea vuelve a sufrir reducciones de velocidad, concretamente en el tramo comprendido entre Malagón y Calatrava, sentido Madrid.En un documento publicado por Adif, al que ha ac",
-    "url": "https://www.abc.es/espana/andalucia/adif-limita-velocidad-kilometros-linea-madrid-sevilla-20261231094109-nts.html",
-    "fecha": "2026-12-31T09:41:09+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
+    "id": "2c48e4f08e7f",
+    "fuente": "heraldo",
+    "titulo": "Rescatan a 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
+    "entradilla": "A bordo de la embarcación viajaban personas de Gambia, Senegal, Malí, Mauritania, Guinea Conakry, Guinea Bisáu, Burkina Faso y Costa de Marfil.",
+    "url": "https://www.heraldo.es/noticias/sociedad/2026/12/31/rescate-cayuco-inmigrantes-deriva-hierro-canarias-2081102.html",
+    "fecha": "2026-12-31T18:05:14+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
     "nota": 7
    },
    {
-    "id": "968f933a546f",
+    "id": "ea492fbf56c9",
     "fuente": "20minutos",
-    "titulo": "Adif limita a 120 km/h la velocidad de los trenes de Alta Velocidad en un tramo de 20 kilómetros de la línea Madrid-Sevilla",
-    "entradilla": "El tramo afectado por esta nueva limitación de velocidad se sitúa entre Malagón y Calatrava y se fijó el lunes pasado a lo largo de 25 kilómetros, que se han acortado a medida que se han realizado trabajos de mantenimiento.",
-    "url": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html",
-    "fecha": "2026-12-31T13:05:52+01:00",
+    "titulo": "Rescatan a 155 personas de un cayuco a la deriva y sin combustible en El Hierro",
+    "entradilla": "Las acciones fueron coordinadas por el Centro de Salvamento Marítimo de Tenerife, trasladando a los rescatados al puerto de La Restinga.",
+    "url": "https://www.20minutos.es/canarias/rescatan-155-personas-un-cayuco-deriva-sin-combustible-sur-hierro_7079558_0.html",
+    "fecha": "2026-12-31T17:17:14+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "a6920a54cf37",
-    "fuente": "elespanol",
-    "titulo": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-    "entradilla": "Se trata de una limitación temporal de velocidad (LTV). Más información: La Agencia de Seguridad Ferroviaria alertó de fallos de comunicación entre Adif y los maquinistas como los de Urda tras Adamuz",
-    "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261231/adif-limita-velocidad-kmh-kilometros-linea-alta-madrid-andalucia/1003744512575_0.html",
-    "fecha": "2026-12-31T12:19:39+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "d953434fb4ed",
+    "id": "baca2d7506f8",
     "fuente": "theobjective",
-    "titulo": "ADIF limita a 120 km/h la velocidad en 20 kilómetros de la línea Madrid-Andalucía",
-    "entradilla": "ADIF ha limitado la velocidad a 120 kilómetros por hora (km/h) en un tramo de 20 kilómetros (km) en la línea de alta velocidad Madrid-Andalucía, según […]",
-    "url": "https://theobjective.com/economia/transporte/2026-12-31/adif-velocidad-linea-madrid-andalucia/",
-    "fecha": "2026-12-31T11:22:57+00:00",
+    "titulo": "Rescatados 155 inmigrantes que viajaban hasta El Hierro a bordo de un cayuco",
+    "entradilla": "Salvamento Marítimo ha rescatado en el mediodía de este jueves un total de 155 inmigrantes a bordo de un cayuco que fue localizado a la deriva […]",
+    "url": "https://theobjective.com/sociedad/suceso/2026-12-31/rescatados-155-inmigrantes-el-hierro-cayuco/",
+    "fecha": "2026-12-31T16:19:44+00:00",
     "medio": "The Objective",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "2d062fddb769",
-    "fuente": "diariodesevilla",
-    "titulo": "Adif limita a 120 km/h la vía Madrid-Sevilla entre Malagón y Calatrava",
-    "entradilla": "La línea, reabierta tras el accidente de Urda, suma ocho limitaciones de velocidad hacia Sevilla y cinco hacia Madrid por obras y defectos en la vía Semaf pide investigar un delito contra la seguridad de los trabajadores en Adamuz",
-    "url": "https://www.diariodesevilla.es/sevilla/adif-limita-120-km-h_0_2008851382.html",
-    "fecha": "2026-12-31T11:06:12+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "85c4e560d178",
-    "fuente": "libertaddigital",
-    "titulo": "Adif limita la velocidad en 23 kilómetros de la línea Madrid - Sevilla por \"el estado de la vía\"",
-    "entradilla": "Esta situación aumenta la desconfianza de los ciudadanos tras las últimas incidencias registradas.",
-    "url": "https://www.libertaddigital.com/espana/2026-12-31/adif-limita-la-velocidad-en-23-kilometros-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-7511490/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-31T10:47:56+01:00",
-    "medio": "Libertad Digital",
+    "id": "698914fd4fda",
+    "fuente": "eldebate",
+    "titulo": "Rescatan a 155 inmigrantes que iban a bordo de un cayuco a la deriva al sur de El Hierro",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/espana/20261231/rescatan-155-inmigrantes-iban-bordo-cayuco-deriva-sur-hierro_497060.html",
+    "fecha": "2026-12-31T17:15:45+01:00",
+    "medio": "El Debate",
     "linea": "derecha",
-    "nota": 5
+    "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 2,
    "centro": 3,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 13.31
- },
- {
-  "id": "8fefcb9b41",
-  "articulos": [
-   {
-    "id": "ad2c0f8a971c",
-    "fuente": "elpais",
-    "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-    "entradilla": "La prohibición, que podrá prorrogarse indefinidamente, eleva la tensión comercial con Pekín y busca proteger a los fabricantes estadounidenses",
-    "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-    "fecha": "2026-12-31T12:06:15+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "f1969d737d8f",
-    "fuente": "lavanguardia",
-    "titulo": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
-    "entradilla": "La seguridad y la defensa de la industria, entre los grandes argumentos para impulsar la medida",
-    "url": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
-    "fecha": "2026-12-31T06:38:33+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "ad2c0f8a971c",
-    "fuente": "cincodias",
-    "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-    "entradilla": "La prohibición, que podrá prorrogarse indefinidamente, eleva la tensión comercial con Pekín y busca proteger a los fabricantes estadounidenses",
-    "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-    "fecha": "2026-12-31T12:06:15+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "3902b4258dfc",
-    "fuente": "elmundo",
-    "titulo": "Trump firma la ley que prohíbe la venta de vehículos chinos en EEUU durante 15 años",
-    "entradilla": "La iniciativa fue aprobada por la Cámara de Representantes y el Senado en diciembre y también y contempla restricciones sobre determinados programas informáticos y componentes de hardware Leer",
-    "url": "https://www.elmundo.es/economia/2026/12/31/6b3627e3e9cf4ac7388b4589.html",
-    "fecha": "2026-12-31T11:19:00+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "2041f283dc76",
-    "fuente": "20minutos",
-    "titulo": "Trump veta la compra de coches chinos en EEUU por los próximos 15 años",
-    "entradilla": "La nueva Ley de Seguridad de Vehículos Conectados impide también la importación y fabricación de marcas con más de un 25% de capital chino.",
-    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html",
-    "fecha": "2026-12-31T09:51:20+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "552f2d91e636",
-    "fuente": "elespanol",
-    "titulo": "Trump impone un bloqueo de 15 años a los vehículos chinos en EEUU con una ley que apela a la \"seguridad nacional\"",
-    "entradilla": "La medida busca limitar la presencia de tecnologías extranjeras en el sector automovilístico por motivos de seguridad nacional. Más información: Estados Unidos pide retirar varios cifrados de internet tras haberse detectado vulnerabilidades con IA",
-    "url": "https://www.elespanol.com/mundo/america/eeuu/20261231/trump-impone-bloqueo-anos-vehiculos-chinos-eeuu-nueva-ley-frenar-expansion/1003744512183_0.html",
-    "fecha": "2026-12-31T08:13:28+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "ebe5cf59b1a9",
-    "fuente": "libertaddigital",
-    "titulo": "Trump prohíbe los coches chinos en EEUU hasta 2042",
-    "entradilla": "El Gobierno estadounidense firma una ley que prohíbe fabricar o vender coches de origen chino durante 15 años.",
-    "url": "https://www.libertaddigital.com/libremercado/2026-12-31/trump-prohibe-los-coches-chinos-en-eeuu-hasta-2042-7511569/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-31T12:58:22+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 3,
-   "derecha": 3
+   "derecha": 2
   },
   "vertical": null,
   "relevancia": 11.37
  },
  {
-  "id": "7c0f694d0f",
+  "id": "c89cfc728b",
   "articulos": [
    {
-    "id": "9a4541bfad23",
-    "fuente": "lavanguardia",
-    "titulo": "Rusia acusa a Ucrania de violar la tregua de Año Nuevo, pero reconoce menos combates",
-    "entradilla": "Moscú y Kyiv completan el mayor canje de prisioneros de la guerra, liberando a los últimos 350 cautivos por bando",
-    "url": "https://www.lavanguardia.com/internacional/20261231/11720168/rusia-acusa-ucrania-violar-tregua-ano-nuevo-moscu-y-kyiv-completan-mayor-canje-de-prisioneros-de-la-guerra.html",
-    "fecha": "2026-12-31T11:41:20+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
+    "id": "b488bb1582c7",
+    "fuente": "europapress",
+    "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+    "entradilla": "Junts dice que no acudirá presencial, Adelante Andalucía no lo ha decidido y CC sí irá, mientras que Frente Amplio lo está estudiando",
+    "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
+    "fecha": "2026-12-31T17:07:16+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
     "nota": 8
    },
-   {
-    "id": "a283a7e88e5d",
-    "fuente": "eldiario",
-    "titulo": "Entra en vigor la tregua por Año Nuevo entre Rusia y Ucrania",
-    "entradilla": "El nuevo alto el fuego llega después de un canje de prisioneros entre Moscú y Kiev, en el marco de un acuerdo sobre un intercambio masivo que continuará en enero Al menos 15 muertos tras un ataque ucraniano en la región rusa de Kursk La tregua por Año Nuevo entre Rusia y Ucrania, la segunda de un total de tres altos el fuego acordados entre las partes con la mediación de Estados Unidos, ha entrado",
-    "url": "https://www.eldiario.es/internacional/entra-vigor-tregua-ano-nuevo-rusia-ucrania_1_13767597.html",
-    "fecha": "2026-12-30T21:31:13+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "1c1836f4a26d",
-    "fuente": "abc",
-    "titulo": "Rusia acusa a Ucrania de violar la tregua con ataques de drones y artillería",
-    "entradilla": "El ejército ruso ha acusado este jueves a Kiev de violar la tregua de fin de año con cientos de ataques con drones y artillería. En principio, la tregua se alargaría desde el 30 de diciembre hasta el 2 de enero. «Las fuerzas armadas ucranianas siguen efectuando disparos de artillería y atacando las posiciones de nuestras tropas con drones en algunos sectores», afirman desde el Ministerio ruso de D",
-    "url": "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html",
-    "fecha": "2026-12-31T11:20:41+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "9f707e1e5f26",
-    "fuente": "20minutos",
-    "titulo": "Rusia y Ucrania intercambian otros 700 prisioneros y Moscú acusa a Kiev de violar la tregua de Año Nuevo más de 400 veces",
-    "entradilla": "El canje, el segundo en dos días, ha contado con el apoyo de EEUU y Emiratos Árabes Unidos.",
-    "url": "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html",
-    "fecha": "2026-12-31T11:39:42+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "ae847faaeea4",
-    "fuente": "theobjective",
-    "titulo": "Rusia y Ucrania intercambian 350 prisioneros de guerra por cada bando",
-    "entradilla": "Las autoridades de Rusia y Ucrania han hecho efectivo este jueves, tal y como estaba previsto, el intercambio de 350 prisioneros de guerra por cada una […]",
-    "url": "https://theobjective.com/internacional/2026-12-31/rusia-ucrania-prisioneros-guerra-bando/",
-    "fecha": "2026-12-31T10:33:06+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "ed182286286c",
-    "fuente": "larazon",
-    "titulo": "Rusia y Ucrania efectúan el segundo canje de 350 prisioneros de guerra de cada bando",
-    "entradilla": "El intercambio se produjo durante la segunda tregua navideña acordada entre las partes con mediación de EE UU, que arrancó esta medianoche",
-    "url": "https://www.larazon.es/internacional/rusia-ucrania-efectuan-segundo-canje-350-prisioneros-guerra-cada-bando_202612316b36396cca3ee244ee112802.html",
-    "fecha": "2026-12-31T12:15:56+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "356853c48ae3",
-    "fuente": "eldebate",
-    "titulo": "Rusia denuncia más de 400 violaciones ucranianas tras el inicio de la tregua por Año Nuevo",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/internacional/20261231/rusia-denuncia-400-violaciones-ucranianas-durante-tregua-ano-nuevo_496915.html",
-    "fecha": "2026-12-31T11:59:11+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 11.31
- },
- {
-  "id": "55b8ae4be0",
-  "articulos": [
-   {
-    "id": "e5e7fa4de6d1",
-    "fuente": "elpais",
-    "titulo": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-    "entradilla": "Las fuertes nevadas que afectan a la región del Himalaya, las mayores en décadas, provocan múltiples aludes y dejan aisladas a miles de personas",
-    "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-    "fecha": "2026-12-31T10:45:05+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "6ec2d28cd976",
-    "fuente": "lavanguardia",
-    "titulo": "Al menos 65 muertos en una avalancha en Cachemira",
-    "entradilla": "Las fuertes nevadas de las últimas jornadas dificultan las tareas de rescate",
-    "url": "https://www.lavanguardia.com/internacional/20261231/11720081/avalancha-cachemira-entierra-personas-mueren.html",
-    "fecha": "2026-12-31T09:30:53+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "55970fa6e7b3",
-    "fuente": "elmundo",
-    "titulo": "Decenas de muertos por un alud de nieve en la Cachemira india",
-    "entradilla": "Al menos 65 personas han muerto. Las intensas nevadas y lluvias torrenciales de los últimos días habían dejado ya al menos otros 25 muertos en esta región del Himalaya Leer",
-    "url": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
-    "fecha": "2026-12-31T13:10:46+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "1588246b1338",
-    "fuente": "abc",
-    "titulo": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
-    "entradilla": "Al menos 60 personas han muerto y varias decenas están desaparecidas tras una avalancha en una aldea remota de la parte del valle de Cachemira administrada por India, en una localidad del valle de Gurez, cerca de la frontera con Pakistán, según ha informado el vicejefe del gobierno regional, Surinder Kumar Choudhary.El ministro principal de Jammu y Cachemira, Omar Abdulá, ha expresado que «aún no ",
-    "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
-    "fecha": "2026-12-31T12:36:34+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "9e80658f1c10",
-    "fuente": "larazon",
-    "titulo": "Las autoridades indias informan de al menos 60 muertos en una avalancha en Cachemira",
-    "entradilla": "La peor tormenta invernal en más de medio siglo golpea la región administrada por India, donde las intensas nevadas y lluvias ya han causado al menos 30 fallecidos",
-    "url": "https://www.larazon.es/internacional/autoridades-indias-temen-60-muertos-avalancha-cachemira_202612316b362583a7447d0a78cfc982.html",
-    "fecha": "2026-12-31T10:50:59+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "d21cede15400",
-    "fuente": "eldebate",
-    "titulo": "Autoridades indias temen unos 65 muertos tras una avalancha de nieve en Cachemira",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261231/autoridades-indias-temen-65-muertos-avalancha-nieve-cachemira_496931.html",
-    "fecha": "2026-12-31T11:55:22+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 10.4
- },
- {
-  "id": "72998422af",
-  "articulos": [
-   {
-    "id": "e29ba59e69a5",
-    "fuente": "elpais",
-    "titulo": "Detenido un hombre por acoso continuado a 33 niñas en Zuera (Zaragoza)",
-    "entradilla": "Los investigadores constataron que el arrestado, de 41 años, se dedicaba a seguir a las menores y grabarlas con su teléfono móvil",
-    "url": "https://elpais.com/sociedad/2026-12-31/detenido-un-hombre-por-acoso-continuado-a-33-ninas-en-zuera-zaragoza.html",
-    "fecha": "2026-12-31T09:13:19+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "a2501defea5d",
-    "fuente": "lavanguardia",
-    "titulo": "Detenido por grabar y acosar a 33 niñas y amenazar a sus padres en Zuera, Zaragoza",
-    "entradilla": "El hombre seguía a las menores, de entre 9 y 12 años, en instalaciones deportivas",
-    "url": "https://www.lavanguardia.com/sucesos/20261231/11720090/detenido-grabar-acosar-menores-zuera-zaragoza-padres.html",
-    "fecha": "2026-12-31T09:48:42+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "f64ed315696a",
-    "fuente": "eldiario",
-    "titulo": "Detenido un hombre en Zuera por acosar presuntamente a 33 niñas y amenazar de muerte a sus progenitores",
-    "entradilla": "La Guardia Civil sostiene que las seguía y las grababa con el móvil, también a través de las ventanas de un complejo deportivo, y ha intervenido en su domicilio 21 discos duros y memorias USB La Guardia Civil ha detenido en Zuera (Zaragoza) a un vecino de la localidad de 41 años como presunto autor del acoso continuado a 33 niñas de entre 9 y 12 años, a las que supuestamente seguía y grababa con s",
-    "url": "https://www.eldiario.es/aragon/politica/detenido-hombre-zuera-acosar-presuntamente-33-ninas-amenazar-muerte-progenitores_1_13767759.html",
-    "fecha": "2026-12-31T08:23:03+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "2d85eea0d3d3",
-    "fuente": "heraldo",
-    "titulo": "Detenido por acosar a 33 niñas de entre 9 y 12 años en un pueblo de Zaragoza y amenazar de muerte a sus padres",
-    "entradilla": "El hombre, de 41 años, seguía a las menores y las grababa con su teléfono móvil en las inmediaciones de las instalaciones deportivas de la localidad.",
-    "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/31/detenido-acosar-33-ninas-entre-9-12-anos-pueblo-zaragoza-amenazar-muerte-sus-padres-2081065.html",
-    "fecha": "2026-12-31T09:24:22+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "939f0e3f63e1",
-    "fuente": "20minutos",
-    "titulo": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
-    "entradilla": "La investigación se inició a raíz de una denuncia colectiva que alertaba de que esta persona se dedicaba a seguir y a grabar a pequeñas de 9 a 12 años.",
-    "url": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html",
-    "fecha": "2026-12-31T10:00:13+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "63c89dc8fab3",
-    "fuente": "eldebate",
-    "titulo": "Detenido en Zuera (Zaragoza) un hombre por acosar y grabar en la calle a 33 niñas y amenazar de muerte a sus padres",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/20261231/detenido-zuera-hombre-acosar-grabar-calle-33-ninas-amenazar-muerte-padres_496921.html",
-    "fecha": "2026-12-31T12:12:16+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 2,
-   "centro": 3,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 10.4
- },
- {
-  "id": "9f261d9fde",
-  "articulos": [
-   {
-    "id": "3e8357487dcb",
-    "fuente": "eldiario",
-    "titulo": "Arranca en Santiago el Año Santo 2027: \"¡La Puerta Santa está abierta!\"",
-    "entradilla": "Un mensaje del papa León XIV –en el que se esperaba que anunciase una visita de la que sigue sin haber noticias– animó a la Iglesia a acoger a los peregrinos que llegan a Santiago \"con fe y sin ella\" A 27 días del primer Xacobeo “real” desde 2010, nadie sabe lo que tiene preparado la Xunta para su gran apuesta turística “¡La Puerta Santa está abierta!”, ha proclamado este jueves el arzobispo de Sa",
-    "url": "https://www.eldiario.es/galicia/arranca-santiago-ano-santo-2027-puerta-santa-abierta_1_13762589.html",
-    "fecha": "2026-12-31T12:25:38+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "35bdc3a46d46",
-    "fuente": "elmundo",
-    "titulo": "Santiago abre su Puerta Santa y da comienzo al Xacobeo 2027, el gran año de Galicia",
-    "entradilla": "Leer",
-    "url": "https://www.elmundo.es/galicia/2026/12/31/6b36294efc6c8305428b4573.html",
-    "fecha": "2026-12-31T12:12:17+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "f686cbb758cc",
-    "fuente": "20minutos",
-    "titulo": "La apertura de la Puerta del Perdón en Santiago de Compostela marca el despegue del Año Santo 2027",
-    "entradilla": "El Xacobeo se celebra cada vez que el día 25 de julio, cuando se conmemora la festividad de Santiago, cae en domingo. Volverá a suceder en el año 2032.",
-    "url": "https://www.20minutos.es/galicia/coruna/apertura-puerta-perdon-catedral-santiago-compostela-marca-despegue-ano-santo-2027_7079471_0.html",
-    "fecha": "2026-12-31T12:40:59+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "338907f2c9c3",
-    "fuente": "theobjective",
-    "titulo": "León XIV anima a acoger a los peregrinos del Año Santo 2027 en Santiago",
-    "entradilla": "El papa León XIV ha animado este jueves a la Iglesia y a los fieles compostelanos a acoger y recibir a los peregrinos que «con fe […]",
-    "url": "https://theobjective.com/sociedad/2026-12-31/leon-peregrinos-ano-santo/",
-    "fecha": "2026-12-31T11:49:58+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "97a43e7d1315",
-    "fuente": "larazon",
-    "titulo": "Arranca el Año Santo Compostelano 2027: \"¡La Puerta Santa está abierta!\"",
-    "entradilla": "El arzobispo de Santiago, Francisco José Prieto, ha dirigido la homilía de esta mañana",
-    "url": "https://www.larazon.es/sociedad/arranca-ano-santo-compostelano-2027-puerta-santa-esta-abierta_202612316b364b44a7447d0a78cfef88.html",
-    "fecha": "2026-12-31T13:32:04+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "b650f307a134",
-    "fuente": "eldebate",
-    "titulo": "El Papa pide acoger en Santiago a los peregrinos «con fe y sin ella» durante el Año Santo 2027",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/galicia/20261231/papa-pide-acoger-santiago-peregrinos-fe-ella-durante-ano-santo-2027_496964.html",
-    "fecha": "2026-12-31T12:59:21+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 1,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 10.27
- },
- {
-  "id": "cdbf948362",
-  "articulos": [
-   {
-    "id": "022dda625eec",
-    "fuente": "eldiario",
-    "titulo": "La CIA contradice a Trump y niega que los drones cubanos pudieran alcanzar EEUU",
-    "entradilla": "Un análisis del espionaje estadounidense desvelado por las cadenas CNN y CBS asegura que los aparatos no tenían autonomía suficiente para llegar al continente Rudimentarios, antiguos y baratos: así son los drones que usó Trump para presentar a Cuba como una amenaza La Agencia Central de Inteligencia (CIA) de EEUU estima que los drones de fabricación cubana que Donald Trump esgrimió como supuesta a",
-    "url": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html",
-    "fecha": "2026-12-31T09:38:19+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "643cdb01f3f0",
-    "fuente": "elmundo",
-    "titulo": "La CIA rebate a Trump y concluye que los drones cubanos no podían alcanzar el territorio estadounidense",
-    "entradilla": "EEUU recomienda a sus ciudadanos abandonar Cuba Leer",
-    "url": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
-    "fecha": "2026-12-31T09:52:37+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "ace14b711540",
-    "fuente": "infolibre",
-    "titulo": "La CIA concluye que los drones cubanos no podían alcanzar territorio de EEUU",
-    "entradilla": "La Agencia Central de Inteligencia (CIA) evaluó que los drones de fabricación cubana no tenían la capacidad para alcanzar el territorio continental de Estados Unidos, según informaron las cadenas CBS News y CNN, y recoge EFE. Las conclusiones de la agencia de seguridad estadounidense contradicen las advertencias del presidente Donald Trump sobre la amenaza que representaba el supuesto programa mil",
-    "url": "https://www.infolibre.es/internacional/cia-concluye-drones-cubanos-no-podian-alcanzar-territorio-eeuu_1_2243764.html",
-    "fecha": "2026-12-31T10:48:09+00:00",
-    "medio": "infoLibre",
-    "linea": "izquierda",
-    "nota": 6
-   },
-   {
-    "id": "9c21304ab4b7",
-    "fuente": "20minutos",
-    "titulo": "La CIA contradice a Trump y concluye que los drones cubanos no podían alcanzar territorio estadounidense",
-    "entradilla": "El presidente estadounidense justificó los bombardeos del lunes en La Habana por la grave amenaza que, según él, representaba el programa militar cubano para su país.",
-    "url": "https://www.20minutos.es/internacional/cia-contradice-trump-concluye-que-los-drones-cubanos-no-podian-alcanzar-territorio-estadounidense_7079351_0.html",
-    "fecha": "2026-12-31T08:38:24+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "183b70d72866",
-    "fuente": "larazon",
-    "titulo": "La CIA concluye que los drones cubanos no podían alcanzar territorio de EE UU",
-    "entradilla": "Trump justificó el bombardeo en que esos aparatos suponían un grave riesgo para EE UU y los buques mercantes que circulaban por la región",
-    "url": "https://www.larazon.es/internacional/cia-concluye-que-drones-cubanos-podian-alcanzar-territorio_202612316b363264a7447d0a78cfd5ec.html",
-    "fecha": "2026-12-31T11:45:56+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "72d987ea2b71",
-    "fuente": "libertaddigital",
-    "titulo": "La CIA cree que los drones cubanos, cuyas fotos filtraron funcionarios del régimen, no alcanzarían EEUU",
-    "entradilla": "Las fotografías del armamento cubano fueron filtradas por funcionarios del régimen.",
-    "url": "https://www.libertaddigital.com/internacional/europa/2026-12-31/la-cia-creia-que-los-drones-cubanos-no-alcanzarian-eeuu-segun-cnn-y-cbs-7511410/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-31T08:56:37+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 2,
-   "centro": 1,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 10.23
- },
- {
-  "id": "6211018a74",
-  "articulos": [
-   {
-    "id": "7cc1ede1d794",
-    "fuente": "elpais",
-    "titulo": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
-    "entradilla": "Los sistemas de distribución y gestión se han visto afectados durante más de dos semanas, forzando el cierre de la venta online y provocando problemas de suministro",
-    "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
-    "fecha": "2026-12-31T08:16:20+00:00",
-    "medio": "El País",
-    "linea": "centro-izquierda",
-    "nota": 8
-   },
-   {
-    "id": "eb11ef547cb3",
-    "fuente": "lavanguardia",
-    "titulo": "Agujero de casi 600 millones en el gigante australiano Woolworths por el ciberataque",
-    "entradilla": "La compañía sigue trabajando para restablecer la normalidad en su actividad",
-    "url": "https://www.lavanguardia.com/dinero/20261231/11720100/woolworths-ciberataque-ventas-600-millones-ia.html",
-    "fecha": "2026-12-31T10:13:40+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "7cc1ede1d794",
-    "fuente": "cincodias",
-    "titulo": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
-    "entradilla": "Los sistemas de distribución y gestión se han visto afectados durante más de dos semanas, forzando el cierre de la venta online y provocando problemas de suministro",
-    "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
-    "fecha": "2026-12-31T08:16:20+00:00",
-    "medio": "Cinco Días",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "46c94d68a9e1",
-    "fuente": "libertaddigital",
-    "titulo": "Los ciberataques costaron casi 600 millones de euros a la cadena de supermercados Woolworths",
-    "entradilla": "Las pérdidas se debieron a las interrupciones en sus operaciones y los problemas de abastecimiento.",
-    "url": "https://www.libertaddigital.com/libremercado/negocios/2026-12-31/los-ciberataques-costaron-casi-600-millones-de-euros-a-la-cadena-de-supermercados-australiana-woolworths-7511553/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2026-12-31T12:24:51+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 8.45
- },
- {
-  "id": "542204de36",
-  "articulos": [
    {
     "id": "d690b67c8c3b",
     "fuente": "lavanguardia",
-    "titulo": "BNG y ERC no acudirán a la cita con Feijóo antes de la investidura",
+    "titulo": "Junts se suma a ERC y BNG y tampoco acudirá a la cita con Feijóo",
     "entradilla": "Las reuniones empezarán a partir del jueves de la próxima semana, cinco días antes de la celebración del pleno de investidura",
     "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
     "fecha": "2026-12-31T09:30:04+01:00",
@@ -826,20 +125,31 @@
     "nota": 7
    },
    {
-    "id": "65779fa718df",
-    "fuente": "theobjective",
-    "titulo": "El BNG se une a ERC en el rechazo a Feijóo y no irá a la ronda de partidos «propagandística»",
-    "entradilla": "El BNG se une a ERC y planta al que será próximo presidente del Gobierno con el apoyo de Vox, Alberto Núñez Feijóo. Lo ha adelantado […]",
-    "url": "https://theobjective.com/espana/politica/2026-12-31/bng-rechazo-feijoo-partidos-propagandistica/",
-    "fecha": "2026-12-31T12:31:57+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
+    "id": "1d21f069263d",
+    "fuente": "heraldo",
+    "titulo": "PSOE, PNV y UPN acudirán a la ronda de contactos convocada por Feijóo, mientras ERC, Junts, BNG y Compromís le plantan",
+    "entradilla": "El presidente del PP iniciará a partir del 7 de enero las reuniones con los grupos parlamentarios de cara a su investidura como presidente del Gobierno, prevista para los días 12 y 13 de enero.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/psoe-pnv-upn-acudiran-ronda-contactos-convocada-por-feijoo-mientras-erc-bng-compromis-le-plantan-2081106.html",
+    "fecha": "2026-12-31T18:24:03+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "e873ccd1685d",
+    "fuente": "larazon",
+    "titulo": "Compromís confirma que tampoco irá a la ronda de contactos con Feijóo",
+    "entradilla": "Afirma que es una \"propuesta hipócrita\" al tener ya pactada \"una agenda reaccionaria y de recortes\"",
+    "url": "https://www.larazon.es/comunidad-valenciana/compromis-confirma-que-tampoco-ira-ronda-contactos-feijoo_202612316b367d0be379b114e4e9fd92.html",
+    "fecha": "2026-12-31T17:04:27+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
     "nota": 6
    },
    {
     "id": "4a8f23933811",
     "fuente": "eldebate",
-    "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC y el BNG rechazan ir",
+    "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC, el BNG y Compromís rechazan ir",
     "entradilla": "",
     "url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
     "fecha": "2026-12-31T13:32:07+01:00",
@@ -850,170 +160,549 @@
   ],
   "cobertura": {
    "izquierda": 1,
-   "centro": 1,
+   "centro": 3,
    "derecha": 2
   },
   "vertical": null,
-  "relevancia": 8.35
+  "relevancia": 10.4
  },
  {
-  "id": "1fcdb6dc4f",
+  "id": "5e6f5a76f1",
   "articulos": [
    {
-    "id": "b4d774424d67",
-    "fuente": "maldita",
-    "titulo": "No hay rastro de que el padre de Cayetana Álvarez de Toledo fuese el encargado de los “vuelos de la muerte” de la dictadura argentina de Videla",
-    "entradilla": "El nombre y apellidos “Juan Illán Álvarez de Toledo” no aparece entre los imputados por los juicios de la ESMA y no hay rastro de su relación con la dictadura militar de Videla Los crímenes contra los derechos humanos cometidos durante este periodo se juzgaron en el proceso judicial conocido como Megacausa ESMA (siglas que se relacionan con la Escuela de Mecánica de la Armada , un espacio actualme",
-    "url": "https://maldita.es/desinfo/20261231/el-padre-de-cayetana-alvarez-de-toledo-fue-el-encargado-de-los-aviones-de-la-muerte-durante-el-gobierno-de-videla/",
-    "fecha": "2026-12-31T10:13:18+01:00",
-    "medio": "Maldita.es",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "a75a52924132",
-    "fuente": "newtral",
-    "titulo": "En esta fotografía no aparece el padre de Cayetana Álvarez de Toledo junto al dictador argentino Videla",
-    "entradilla": "El hombre señalado en las publicaciones, Patricio Peralta Ramos, era primo segundo de la madre de la presidenta del Congreso.",
-    "url": "https://www.newtral.es/foto-padre-cayetana-alvarez-de-toledo-dictador-videla/20261230/",
-    "fecha": "2026-12-30T16:21:35+00:00",
-    "medio": "Newtral",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "6495786d713c",
-    "fuente": "infolibre",
-    "titulo": "Cayetana Álvarez de Toledo y los Santos Inocentes",
-    "entradilla": "Para mí el nombramiento de Cayetana como tercera autoridad del Estado representa el símbolo de la España feudal que desde la Edad Media y después desde los Reyes Católicos (mentados hace unos días precisamente por el diputado de más edad al comienzo de la sesión constitutiva de las nuevas Cortes) han dominado España convirtiéndola en lo que, acertadamente, el periodista Villarroya ha bautizado com",
-    "url": "https://www.infolibre.es/club-infolibre/librepensadores/cayetana-alvarez-toledo-santos-inocentes_129_2243304.html",
-    "fecha": "2026-12-31T05:01:01+00:00",
-    "medio": "infoLibre",
-    "linea": "izquierda",
-    "nota": 6
-   },
-   {
-    "id": "23ad9121bb92",
-    "fuente": "larazon",
-    "titulo": "Francina Armengol anuncia una ofensiva política y jurídica para frenar los planes de Cayetana Álvarez de Toledo sobre las lenguas cooficiales",
-    "entradilla": "La presidenta de la gestora del PSOE considera un retroceso la propuesta de eliminar el uso de las lenguas cooficiales en el Congreso e insta al PP a reconsiderar su postura",
-    "url": "https://www.larazon.es/espana/francina-armengol-anuncia-ofensiva-politica-juridica-frenar-planes-cayetana-alvarez-toledo-lenguas-cooficiales_202612316b360abb187d0d4959c514ee.html",
-    "fecha": "2026-12-31T09:02:00+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 8.35
- },
- {
-  "id": "df2133cc38",
-  "articulos": [
-   {
-    "id": "167e9c837b3c",
-    "fuente": "eldiario",
-    "titulo": "España cierra 2026 como el quinto mejor país del mundo en el deporte de élite",
-    "entradilla": "España únicamente se sitúa por detrás de Estados Unidos, Francia, Gran Bretaña e Italia en una clasificación que analiza el rendimiento deportivo de 206 países España gana su segundo mundial: el último baile fue colectivo El 2026 ha sido un gran año para España en el ámbito deportivo, y muestra de ello es que lo despide estando en el top 5 de las grandes potencias deportivas del planeta. Así lo ce",
-    "url": "https://www.eldiario.es/spin/deportes/espana-cierra-2026-quinto-mejor-pais-mundo-deporte-elite-pm_1_13766692.html",
-    "fecha": "2026-12-31T09:59:58+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "a7433574d744",
-    "fuente": "newtral",
-    "titulo": "España cierra 2026 como el país de la UE con más directivas pendientes de transponer",
-    "entradilla": "Con 84 normas europeas pendientes de aplicar a su legislación nacional, España lidera entre los países de la UE.",
-    "url": "https://www.newtral.es/directivas-pendientes-ue-espana-union-europea/20261231/",
-    "fecha": "2026-12-31T05:15:00+00:00",
-    "medio": "Newtral",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "e60166b23efd",
-    "fuente": "heraldo",
-    "titulo": "Las mejores fotos de las principales noticias de 2026 en España y el Mundo",
-    "entradilla": "Las mejores fotos de las principales noticias de 2026 en España y el Mundo",
-    "url": "https://www.heraldo.es/nacional/las-mejores-fotos-las-principales-noticias-2026-espana-mundo-2080421-1.html",
-    "fecha": "2026-12-31T05:00:00+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "3fe412ad2f07",
-    "fuente": "eldebate",
-    "titulo": "Los 15 mejores libros de historia de 2026 para viajar al pasado de España y del mundo",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/historia/20261231/15-mejores-libros-historia-2026-viajar-pasado-espana-mundo_494896.html",
-    "fecha": "2026-12-31T04:25:00+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 8.35
- },
- {
-  "id": "d7eb6348c0",
-  "articulos": [
-   {
-    "id": "560c33b38217",
+    "id": "a478c9e36168",
     "fuente": "elpais",
-    "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo, pero critica la opacidad de sus negociaciones con Vox: “¿De qué quiere hablar?”",
-    "entradilla": "ERC, Compromís y BNG anuncian que no asistirán al encuentro por el veto a EH Bildu y por considerarlo una “escenificación propagandística”",
-    "url": "https://elpais.com/espana/2026-12-31/el-psoe-acudira-a-la-ronda-de-contactos-de-feijoo-pero-critica-la-opacidad-de-sus-negociaciones-con-vox-de-que-quiere-hablar.html",
-    "fecha": "2026-12-31T12:40:08+00:00",
+    "titulo": "Al menos 23 muertos en un accidente de autobús en el noreste de Turquía",
+    "entradilla": "El vehículo, que formaba parte de un convoy que viajaba a Georgia para pasar la Nochevieja, se ha despeñado en una zona montañosa y muy nevada",
+    "url": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html",
+    "fecha": "2026-12-31T13:45:14+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "348b9423b944",
+    "id": "14c22e815042",
+    "fuente": "lavanguardia",
+    "titulo": "Al menos 23 muertos y una veintena de heridos en un accidente de bus en Turquía",
+    "entradilla": "El vehículo se salió de la carretera y cayó unos 50 metros por un barranco",
+    "url": "https://www.lavanguardia.com/internacional/20261231/11720055/turquia-accidente-bus-tortum-muertos-tiflis.html",
+    "fecha": "2026-12-31T07:33:21+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "d03a4988f38d",
+    "fuente": "elcorreo",
+    "titulo": "Al menos 23 muertos al caer un autobús por un barranco de 50 metros en Turquía",
+    "entradilla": "Los viajeros se dirigían a Georgia para pasar la Nochevieja y el vehículo se despeñó en una zona montañosa cubierta de nieve",
+    "url": "https://www.elcorreo.com/internacional/asia/muertos-caer-autobus-barranco-metros-turquia-20261231111240-ntrc.html",
+    "fecha": "2026-12-31T11:12:41+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "9b912ca9e0b8",
+    "fuente": "eldebate",
+    "titulo": "Al menos 23 muertos en un accidente de autobús en el este de Turquía",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/internacional/20261231/menos-23-muertos-accidente-autobus-este-turquia_496866.html",
+    "fecha": "2026-12-31T10:02:12+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "7d7761b93891",
+    "fuente": "lasprovincias",
+    "titulo": "Al menos 23 muertos al caer un autobús por un barranco de 50 metros en Turquía",
+    "entradilla": "Los viajeros se dirigían a Georgia para pasar la Nochevieja y el vehículo se despeñó en una zona montañosa cubierta de nieve",
+    "url": "https://www.lasprovincias.es/internacional/asia/muertos-caer-autobus-barranco-metros-turquia-20261231111240-ntrc.html",
+    "fecha": "2026-12-31T11:12:41+01:00",
+    "medio": "Las Provincias",
+    "linea": "centro-derecha",
+    "nota": 6
+   },
+   {
+    "id": "0ce4da0951b2",
+    "fuente": "libertaddigital",
+    "titulo": "Muere una veintena de personas al caer por un barranco un autobús turístico en Turquía",
+    "entradilla": "El autobús cayó de madrugada por un barranco. En él viajaban 48 personas.",
+    "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-31/muere-una-veintena-de-personas-al-caer-por-un-barranco-un-autobus-turistico-en-turquia-7511460/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-31T10:19:21+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 4
+  },
+  "vertical": null,
+  "relevancia": 10.33
+ },
+ {
+  "id": "06adf8137c",
+  "articulos": [
+   {
+    "id": "93807df3d64d",
+    "fuente": "elpais",
+    "titulo": "Thibaut Courtois, al menos tres semanas de baja",
+    "entradilla": "El portero belga del Real Madrid sufre en el entrenamiento de este jueves un esguince en el tobillo derecho",
+    "url": "https://elpais.com/deportes/futbol/2026-12-31/thibaut-courtois-al-menos-tres-semanas-de-baja.html",
+    "fecha": "2026-12-31T13:21:07+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "24f7205f5f08",
+    "fuente": "elmundo",
+    "titulo": "Thibaut Courtois sufre un esguince en el tobillo derecho y estará un mes de baja",
+    "entradilla": "El portero del Real Madrid se lesionó en el entrenamiento abierto de final de año, ante 4.000 aficionados Leer",
+    "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/31/6b365730fdddff111b8b4572.html",
+    "fecha": "2026-12-31T14:25:43+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "a05e8f38d8cc",
+    "fuente": "eldebate",
+    "titulo": "Courtois sufre un esguince en el tobillo derecho y podría estar casi un mes de baja",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/deportes/futbol/20261231/courtois-sufre-esguince-tobillo-derecho-podria-estar-casi-mes-baja_497000.html",
+    "fecha": "2026-12-31T14:18:31+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "c3801fb6053f",
+    "fuente": "as",
+    "titulo": "Casi un mes sin Courtois",
+    "entradilla": "Sufre un esguince de grado 2, sin afectación del peroné, en el tobillo derecho. Sucedió en una mala caída durante el entrenamiento con público. Entre tres y cuatro semanas de baja.",
+    "url": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/",
+    "fecha": "2026-12-31T12:55:42+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "b138e1999990",
+    "fuente": "mundodeportivo",
+    "titulo": "Se confirma la lesión de Courtois y el tiempo que estará de baja",
+    "entradilla": "La nota negativa de una mañana llena de ilusión y buen ambiente en el Estadio Alfredo Di Stéfano con el entrenamiento a puerta abierta del Real Madrid la puso Thibaut Courtois con su lesión en el tobillo derecho.",
+    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268684/confirma-lesion-courtois-estara-baja.html",
+    "fecha": "2026-12-31T14:08:10+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "1d8860d9ca91",
+    "fuente": "libertaddigital",
+    "titulo": "Courtois enciende todas las alarmas: esguince de tobillo y tres semanas de baja",
+    "entradilla": "El cancerbero belga, que se retiró con evidentes gestos de dolor y una importante cojera, se perderá al menos cinco partidos con el Real Madrid.",
+    "url": "https://www.libertaddigital.com/deportes/liga/2026-12-31/courtois-enciende-todas-las-alarmas-en-el-real-madrid-posible-esguince-de-tobillo-y-seria-duda-ante-el-getafe-7511615/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-31T14:02:17+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 10.27
+ },
+ {
+  "id": "f0f0618409",
+  "articulos": [
+   {
+    "id": "7353ebb9e89e",
+    "fuente": "elpais",
+    "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+    "entradilla": "La Bolsa encadena cuatro ejercicios al alza y se vuelve a colocar entre las mejores del mundo, pese a la pérdida de fuelle de los bancos y una volatilidad extrema",
+    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+    "fecha": "2026-12-31T13:03:19+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "a93ffb23214f",
+    "fuente": "lavanguardia",
+    "titulo": "El Ibex cierra 2026 con subida anual del 12,8%",
+    "entradilla": "La guerra de Irán, el encarecimiento del petróleo y las dudas sobre la rentabilidad de la inteligencia artificial han marcado el ejercicio bursátil",
+    "url": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html",
+    "fecha": "2026-12-31T14:19:00+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "7353ebb9e89e",
+    "fuente": "cincodias",
+    "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+    "entradilla": "La Bolsa encadena cuatro ejercicios al alza y se vuelve a colocar entre las mejores del mundo, pese a la pérdida de fuelle de los bancos y una volatilidad extrema",
+    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+    "fecha": "2026-12-31T13:03:19+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "f8368748ad8a",
+    "fuente": "elmundo",
+    "titulo": "El Ibex cierra 2026 con un alza del 12,8% y pone el broche a un ciclo de subidas de cuatro años que llevan a la bolsa española a duplicar su valor",
+    "entradilla": "La ausencia de IA entre sus cotizadas protege ganancias para el Ibex en 2026, el año de la conquista de los 20.000 puntos. Repsol brilla con el petróleo disparado tras estallar la guerra en Irán Leer",
+    "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
+    "fecha": "2026-12-31T14:09:02+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "a750931e07ae",
+    "fuente": "larazon",
+    "titulo": "El Ibex 35 cierra 2026 con un alza del 13%, con Repsol en cabeza (+85%) y encadena cuatro ejercicios de subidas",
+    "entradilla": "El año ha estado marcado por las tensiones geopolíticas y comerciales, la incertidumbre tecnológica y las dudas sobre la rentabilidad de las inversiones en inteligencia artificial",
+    "url": "https://www.larazon.es/economia/el-ibex-35-cierra-2026-con-un-alza-del-13-con-repsol-en-cabeza-85-y-encadena-cuatro-ejercicios-de-subidas_202612316b365b06ca3ee244ee11473a.html",
+    "fecha": "2026-12-31T14:39:22+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 9.48
+ },
+ {
+  "id": "b1481e32bb",
+  "articulos": [
+   {
+    "id": "d999c977440f",
+    "fuente": "elpais",
+    "titulo": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
+    "entradilla": "El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos.",
+    "url": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html",
+    "fecha": "2026-12-31T19:48:09+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "a50aae439585",
+    "fuente": "lavanguardia",
+    "titulo": "El 2027 ha llegado: así se celebra el nuevo año en el mundo",
+    "entradilla": "El año nuevo recorre el planeta: los husos horarios convierten a los australianos en unos de los primeros en poder decir que viven en el 2027",
+    "url": "https://www.lavanguardia.com/internacional/20261231/11720226/ano-nuevo-2027-mundo-planeta-recorrido-imagenes.html",
+    "fecha": "2026-12-31T12:59:40+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "2aee57ca3802",
+    "fuente": "heraldo",
+    "titulo": "Las imágenes más espectaculares de las celebraciones de Año Nuevo 2027 alrededor del mundo",
+    "entradilla": "La remota isla de Kiritimati, también conocida como Isla Navidad y situada en el este de la nación insular de Kiribati, en la región micronesia del Pacífico, se convirtió en el primer lugar en dar la bienvenida a 2027. Las celebraciones se han extendido después a Oceanía y Asia, entre fuegos artificiales y abrazos, para dar la vuelta al mundo.",
+    "url": "https://www.heraldo.es/internacional/fotos-celebraciones-fiestas-ano-nuevo-mundo-2027-2081111-1.html",
+    "fecha": "2026-12-31T19:18:21+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "bff49521a505",
+    "fuente": "larazon",
+    "titulo": "Sídney, \"capital mundial del Año Nuevo\", recibe 2027 con fuegos artificiales",
+    "entradilla": "El planeta despide un año marcado por los conflictos en Oriente Medio, la escalada de las tensiones internacionales, los fenómenos climáticos extremos y los temores sobre la inteligencia artificial, mientras se prepara para un 2027 cargado de incertidumbre política",
+    "url": "https://www.larazon.es/internacional/sidney-capital-mundial-ano-nuevo-recibe-2027-fuegos-artificiales_202612316b36a57c187d0d4959c59e67.html",
+    "fecha": "2026-12-31T19:57:00+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "432ebe3260b7",
+    "fuente": "libertaddigital",
+    "titulo": "2027: el mundo ante el abismo de un nuevo orden",
+    "entradilla": "El nuevo año amenaza con un nuevo desorden global: democracias debilitadas, tensiones en Europa, Asia y Oriente Medio y crisis superpuestas.",
+    "url": "https://www.libertaddigital.com/defensa/2026-12-31/enrique-navarro-2027-el-mundo-ante-el-abismo-de-un-nuevo-orden-7511149/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-31T06:00:21+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 9.36
+ },
+ {
+  "id": "c5bb588fd0",
+  "articulos": [
+   {
+    "id": "0de00cbaf3bc",
+    "fuente": "elpais",
+    "titulo": "Prisión provisional para la detenida que tenía objetos robados a la fallecida pianista Rosa Capilla",
+    "entradilla": "Un juez de menores ya había ordenado el internamiento en régimen cerrado para los dos supuestos ladrones",
+    "url": "https://elpais.com/espana/catalunya/2026-12-31/prision-provisional-para-la-detenida-que-tenia-objetos-robados-a-la-fallecida-pianista-rosa-capilla.html",
+    "fecha": "2026-12-31T18:35:04+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "d9242f526b39",
     "fuente": "20minutos",
-    "titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
-    "entradilla": "Arcadi España ve \"increíble\" que el líder del PP se presente a la investidura sin hacer público su pacto con los de Abascal.",
-    "url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
-    "fecha": "2026-12-31T13:23:34+01:00",
+    "titulo": "Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento",
+    "entradilla": "La acusada ha recibido prisión provisional, comunicada y sin fianza y está imputada por delitos de robo con violencia y estafa continuada.",
+    "url": "https://www.20minutos.es/cataluna/barcelona/prision-para-detenida-por-muerte-pianista-rosa-capilla-tras-un-robo-violento_7079564_0.html",
+    "fecha": "2026-12-31T18:32:51+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "2cca22ee2c9d",
-    "fuente": "theobjective",
-    "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo, pero exige conocer su pacto con Vox",
-    "entradilla": "El PSOE acudirá a la ronda de contactos convocada por el candidato a la investidura, Alberto Núñez Feijóo, si bien se ha preguntado de qué van […]",
-    "url": "https://theobjective.com/espana/politica/2026-12-31/psoe-ronda-contactos-feijoo-vox/",
-    "fecha": "2026-12-31T12:14:57+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "f8af834e67e4",
+    "id": "11866680def9",
     "fuente": "larazon",
-    "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo y le exige que haga público su pacto con Vox",
-    "entradilla": "Arcadi España confirma que los socialistas aceptarán la invitación del líder del PP por respeto institucional, pero reclaman conocer el contenido de las negociaciones con Abascal.",
-    "url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html",
-    "fecha": "2026-12-31T13:27:17+01:00",
+    "titulo": "Prisión para la mujer detenida por el asesinato de la pianista Rosa Capilla en Vilassar de Mar",
+    "entradilla": "La detenida tenía en su poder parte de los objetos sustraídos a la víctima",
+    "url": "https://www.larazon.es/cataluna/prision-mujer-detenida-asesinato-pianista-rosa-capilla-vilassar-mar_202612316b36a02cca3ee244ee117f4c.html",
+    "fecha": "2026-12-31T19:34:20+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
+   },
+   {
+    "id": "ed36d67665a7",
+    "fuente": "eldebate",
+    "titulo": "Agreden a un menor detenido por la muerte de Rosa Capilla tras jactarse de lo ocurrido",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261231/agreden-menor-detenido-muerte-rosa-capilla-jactarse-ocurrido_497005.html",
+    "fecha": "2026-12-31T14:52:58+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "ac3a1e823311",
+    "fuente": "libertaddigital",
+    "titulo": "Prisión para la detenida por la muerte de una pianista de Vilassar por un robo violento",
+    "entradilla": "Los otros dos acusados, internados en un centro de menores.",
+    "url": "https://www.libertaddigital.com/sucesos/2026-12-31/prision-para-la-detenida-por-la-muerte-de-una-pianista-de-vilassar-por-un-robo-violento-7511668/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-31T18:40:32+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 1,
+   "derecha": 3
+  },
+  "vertical": null,
+  "relevancia": 9.24
+ },
+ {
+  "id": "ca49e824cc",
+  "articulos": [
+   {
+    "id": "ac3be3c880fa",
+    "fuente": "elpais",
+    "titulo": "Pérez Llorca asegura que seguirá firme en sus demandas al gobierno de Feijóo",
+    "entradilla": "El presidente valenciano avanza nuevas rebajas de impuestos en 2027, un año de elecciones autonómicas y locales",
+    "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-31/perez-llorca-asegura-que-seguira-firme-en-sus-reivindicaciones-al-gobierno-de-feijoo.html",
+    "fecha": "2026-12-31T13:07:11+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "47c74c81e8aa",
+    "fuente": "eldiario",
+    "titulo": "Pérez Llorca asegura que \"seguirá reclamando\" con \"firmeza\" la reforma de la financiación al nuevo Gobierno de Feijóo",
+    "entradilla": "El presidente de la Generalitat asegura en su discurso de fin de año: \"No vamos a rebajar la firmeza de nuestras reivindicaciones ante el próximo gobierno. Que nadie lo dude\" Un dossier del PP sobre corrupción, los líos de su entorno y la guerra interna complican la candidatura de Pérez Llorca a la Generalitat El presidente de la Generalitat Valenciana, Juanfran Pérez Llorca, afirma que “seguirá r",
+    "url": "https://www.eldiario.es/comunitat-valenciana/politica/perez-llorca-asegura-seguira-reclamando-firmeza-reforma-financiacion-nuevo-gobierno-feijoo_1_13768398.html",
+    "fecha": "2026-12-31T13:13:15+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "3950bce6f574",
+    "fuente": "elmundo",
+    "titulo": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
+    "entradilla": "Los socialistas Chivite y Barbón advierten que no darán \"ni un paso atrás\" y que la victoria electoral \"no es un cheque en blanco\" y Pradales pide la implicación de los vascos en la defensa de \"derechos y libertades\" Leer",
+    "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
+    "fecha": "2026-12-31T14:16:46+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "25798072a838",
+    "fuente": "abc",
+    "titulo": "Llorca anuncia en su discurso de fin de año que reclamará a Feijóo «agua y financiación»",
+    "entradilla": "El presidente de la Generalitat Valenciana, Juanfran Pérez Llorca, ha anunciado en su discurso de fin de año que reivindicará al nuevo Gobierno de Alberto Núñez Feijóo «el agua, la financiación y las infraestructuras», en referencia al trasvase Tajo-Segura, el déficit de las transferencias de fondos a esta autonomía y algunas obras públicas pendientes.Grabado en tres escenarios distintos (el Palau",
+    "url": "https://www.abc.es/espana/comunidad-valenciana/llorca-anuncia-discurso-fin-ano-reclamara-feijoo-20261231141141-nt.html",
+    "fecha": "2026-12-31T14:45:36+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "0a102eefd926",
+    "fuente": "larazon",
+    "titulo": "Pérez Llorca reafirma en su discurso de fin de año que reclamará a Feijóo lo mismo que a Sánchez: agua, financiación e infraestructuras",
+    "entradilla": "\"No pedimos privilegios. Pedimos justicia”, ha dicho el presidente de la Generalitat valenciana en un vídeo desde las tres provincias: en el Palau de la Generalitat, un azarbe de Orihuela y el Castillo de Peñíscola",
+    "url": "https://www.larazon.es/comunidad-valenciana/perez-llorca-reafirma-discurso-fin-ano-que-reclamara-feijoo-mismo-que-sanchez-agua-financiacion-infraestructuras_202612316b365be9a7447d0a78d00020.html",
+    "fecha": "2026-12-31T14:43:05+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "3bbf6d495878",
+    "fuente": "lasprovincias",
+    "titulo": "Pérez Llorca da por superada la etapa de la dana y promete «firmeza» para reclamar a Feijóo un nuevo modelo de financiación",
+    "entradilla": "El president señala en su discurso de Fin de Año los hitos del próximo curso: la llegada de los cuadros de Sorolla, la puesta en marcha de la protonterapia contra el cáncer en La Fe, más viviendas y nuevas bajadas de impuestos",
+    "url": "https://www.lasprovincias.es/politica/perez-llorca-superada-etapa-dana-promete-firmeza-20261231141136-nt.html",
+    "fecha": "2026-12-31T17:45:01+01:00",
+    "medio": "Las Provincias",
+    "linea": "centro-derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 0,
+   "derecha": 4
+  },
+  "vertical": null,
+  "relevancia": 8.87
+ },
+ {
+  "id": "8b7dc5052c",
+  "articulos": [
+   {
+    "id": "0b8c7c620291",
+    "fuente": "elpais",
+    "titulo": "Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena",
+    "entradilla": "TVE apostará por la vuelta de ‘La casa de la música’ y un ecléctico grupo, mientras que Atresmedia mantiene sus clásicos. También vuelve José Mota o ‘Cachitos’...",
+    "url": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html",
+    "fecha": "2026-12-31T19:44:52+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "a94b3d2b0fb0",
+    "fuente": "cincodias",
+    "titulo": "Cómo ver las Campanadas de Nochevieja 2026 online desde cualquier lugar",
+    "entradilla": "Te contamos todas las opciones posibles para comerte las 12 uvas donde te apetezca",
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-31/como-ver-las-campanadas-de-nochevieja-2026-online.html",
+    "fecha": "2026-12-31T17:30:00+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "6f4c08ee5101",
+    "fuente": "eldiario",
+    "titulo": "Las otras campanadas en el centro de Madrid por Nochevieja: tradición vecinal y uvas en una iglesia del siglo XIX",
+    "entradilla": "La cita, que se celebra desde 2019 con el campanero Luis Baldó al frente en la iglesia de San Ildefonso, reproduce el repique, los cuartos y las doce campanadas de Sol Por qué se toman las uvas en la Puerta del Sol: la tradición de Nochevieja que nació de la rebeldía del pueblo madrileño Cada 31 de diciembre, miles de personas se reúnen frente al reloj de la Puerta del Sol para escuchar las doce c",
+    "url": "https://www.eldiario.es/madrid/somos/malasana/campanadas-centro-madrid-nochevieja-tradicion-vecinal-uvas-iglesia-siglo-xix_1_13761302.html",
+    "fecha": "2026-12-30T20:00:06+00:00",
+    "medio": "elDiario.es",
+    "linea": "izquierda",
+    "nota": 7
+   },
+   {
+    "id": "a2122660d90c",
+    "fuente": "libertaddigital",
+    "titulo": "Quién da las Campanadas en cada cadena: de la sorpresa en RTVE al reto de Pedroche y Chicote",
+    "entradilla": "La Nochevieja de 2026 llega con un tablero televisivo que mezcla continuidad, relevos y cambios de postal para recibir el 2027. Mientras Atresmedia vuelve a blindar su tándem más reconocible, RTVE apuesta por un trío de estreno en la Puerta del Sol y Mediaset traslada su señal conjunta lejos de Madrid, a lo que se suma el escaparate de las cadenas autonómicas y nuevas propuestas en abierto.",
+    "url": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-31/quien-da-las-campanadas-en-cada-cadena-de-la-sorpresa-en-rtve-al-reto-de-pedroche-y-chicote-7511434/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-31T09:21:45+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 2,
+   "centro": 1,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 8.4
+ },
+ {
+  "id": "87268ec67a",
+  "articulos": [
+   {
+    "id": "fbb75ed56198",
+    "fuente": "elpais",
+    "titulo": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
+    "entradilla": "El presidente de Estados Unidos se ha reunido con responsables de seguridad nacional para sopesar la reanudación de los combates",
+    "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html",
+    "fecha": "2026-12-31T11:58:28+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "c38620dc70d2",
+    "fuente": "larazon",
+    "titulo": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
+    "entradilla": "El presidente de EE UU se ha reúne con sus responsables de seguridad nacional para sopesar la reanudación de los ataques",
+    "url": "https://www.larazon.es/internacional/iran-advierte-trump-que-esta-mas-preparado-que-nunca-guerra_202612316b368464ca3ee244ee116aa2.html",
+    "fecha": "2026-12-31T17:35:48+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "8c841a195497",
+    "fuente": "diariodesevilla",
+    "titulo": "Irán desafía a EEUU y asegura estar preparado para una guerra",
+    "entradilla": "El ministro iraní de Exteriores responde a la reunión de Trump con su equipo de seguridad sobre reanudar los ataques, en plena disputa por Ormuz y sin avances en la paz Irán empieza a romper el bloqueo naval y ordena atacar buques de EE.UU",
+    "url": "https://www.diariodesevilla.es/mundo/iran-desafia-eeuu-asegura-preparado_0_2008851470.html",
+    "fecha": "2026-12-31T11:16:49+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "623841a75f94",
+    "fuente": "libertaddigital",
+    "titulo": "Irán lanza un serio aviso a Estados Unidos: \"Estamos más preparados que nunca para la guerra\"",
+    "entradilla": "El presidente iraní, Masoud Pezeshkian, asegura que Estados Unidos quiere humillar a su país.",
+    "url": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-31/iran-lanza-un-serio-aviso-a-estados-unidos-estamos-mas-preparados-que-nunca-para-la-guerra-7511669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-31T18:49:32+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
    }
   ],
   "cobertura": {
@@ -1022,63 +711,130 @@
    "derecha": 2
   },
   "vertical": null,
-  "relevancia": 8.3
+  "relevancia": 8.25
  },
  {
-  "id": "32b7f1c15c",
+  "id": "c789ea5bb1",
   "articulos": [
    {
-    "id": "b2792641e8b8",
+    "id": "639618931560",
+    "fuente": "europapress",
+    "titulo": "Retos en Igualdad para 2027 ¿Qué traerá el Gobierno de Feijóo con el apoyo de Vox?",
+    "entradilla": "Mantener el Pacto de Estado contra la Violencia de Género -tal y como prometió el PP antes de ganar las elecciones generales- o derogar las \"leyes de género\", planteamiento de Vox, marcará, junto con las pulseras telemáticas, el veto al burka y el niqab en espacios públicos y el destino de las leyes pendientes de la pasada legislatura, los principales retos en igualdad para 2027 si ambas formacion",
+    "url": "https://www.europapress.es/epsocial/igualdad/noticia-retos-igualdad-2027-traera-gobierno-feijoo-apoyo-vox-20261231120249.html",
+    "fecha": "2026-12-31T11:02:49+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "e49bcdd9d4c3",
     "fuente": "lavanguardia",
-    "titulo": "Courtois se lesiona en el entrenamiento de puertas abiertas",
-    "entradilla": "El portero del Real Madrid da el susto en la última sesión del año y abandona el campo cojeando",
-    "url": "https://www.lavanguardia.com/deportes/real-madrid/20261231/11720147/courtois-lesiona-entrenamiento-puertas-abiertas.html",
-    "fecha": "2026-12-31T11:16:00+01:00",
+    "titulo": "El año en el que Vox apuntalará el Gobierno de Feijóo",
+    "entradilla": "Feijóo deberá encajar su programa regeneracionista con lo acordado con Vox, la nueva frugalidad europea y las urgencias como la vivienda o las infraestructuras",
+    "url": "https://www.lavanguardia.com/politica/20261231/11719678/ano-pp-llego.html",
+    "fecha": "2026-12-31T06:00:00+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "a38dddffa2bb",
+    "id": "c9a3ef7f208d",
     "fuente": "abc",
-    "titulo": "Courtois se lesiona en el entrenamiento a puerta abierta del Real Madrid",
-    "entradilla": "Preocupación en el Real Madrid. Thibaut Courtois ha tenido que abandonar el entrenamiento a puerta abierta del Real Madrid, celebrado este jueves 31 de diciembre en el estadio Alfredo Di Stéfano, tras ser atendido por los servicios médicos.Durante los primeros minutos de la sesión, el guardameta belga sintió un fuerte dolor en la zona del tobillo derecho que le impidió continuar y dejó el césped c",
-    "url": "https://www.abc.es/deportes/futbol/courtois-lesiona-entrenamiento-puerta-abierta-real-madrid-20261231113452-nt.html",
-    "fecha": "2026-12-31T11:49:28+01:00",
+    "titulo": "Tamara Falcó, sobre si Vox debe entrar en el Gobierno del PP presidido por Feijóo: «Al final los que deciden son los votantes»",
+    "entradilla": "El debate de investidura de Alberto Núñez Feijóo ya tiene fecha en el calendario después de que el rey Felipe VI propusiera al líder del PP como candidato . La presidenta del Congreso, Cayetana Álvarez de Toledo , ha fijado el pleno para los próximos días 12 y 13 de enero , aunque, por el momento, todavía no hay acuerdo con Vox de cara a esta próxima legislatura.Su líder, Santiago Abascal , garant",
+    "url": "https://www.abc.es/play/television/noticias/tamara-falco-contundente-sobre-vox-debe-entrar-20261231103149-nt.html",
+    "fecha": "2026-12-31T11:02:35+01:00",
     "medio": "ABC",
     "linea": "derecha",
     "nota": 7
    },
    {
-    "id": "947c59acdfb8",
+    "id": "cb27255fa162",
+    "fuente": "larazon",
+    "titulo": "Retos en igualdad para el 2027: Pacto de Estado contra la Violencia de Género, pulseras, burka y ley contra la trata",
+    "entradilla": "Vox apuesta por derogar leyes",
+    "url": "https://www.larazon.es/sociedad/retos-igualdad-2027-pacto-estado-violencia-genero-pulseras-burka-ley-trata_202612316b368ffa187d0d4959c58d8a.html",
+    "fecha": "2026-12-31T18:25:14+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "205ee55af9f7",
+    "fuente": "diariodesevilla",
+    "titulo": "Vox sigue deshojando la margarita de si entrar o no en el Gobierno",
+    "entradilla": "Feijóo cambia el año esperando la decisión de Abascal sobre el modo en que respaldará al próximo Ejecutivo La ministra de Inclusión en funciones critica la “clandestinidad” de las conversaciones Abascal confirma al Rey su apoyo a Feijóo pero admite",
+    "url": "https://www.diariodesevilla.es/espana/vox-sigue-deshojando-margarita-si_0_2008848948.html",
+    "fecha": "2026-12-30T22:25:26+01:00",
+    "medio": "Diario de Sevilla",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 3,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 7.9
+ },
+ {
+  "id": "61e98cd44e",
+  "articulos": [
+   {
+    "id": "a332a6fe9d1d",
+    "fuente": "lavanguardia",
+    "titulo": "Muere a los 99 años Peter Walker, uno de los icónicos ‘Hombres Marlboro’",
+    "entradilla": "Más allá de su imagen de cowboy, el actor disfrutó de una larga carrera en Hollywood y Broadway",
+    "url": "https://www.lavanguardia.com/gente/20261231/11720204/muere-99-anos-peter-walker-iconicos-hombres-marlboro.html",
+    "fecha": "2026-12-31T12:12:08+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "c79d9d288497",
+    "fuente": "abc",
+    "titulo": "Muere el actor Peter Walker, uno de los ‘Hombre Marlboro’, a los 99 años",
+    "entradilla": "El mundo del cine y la televisión estadounidense se viste de luto para despedir a uno de los rostros más reconocibles de la publicidad del siglo XX. Peter Walker , actor de Hollywood y uno de los primeros modelos que dieron vida al icónico 'Hombre Marlboro' , ha fallecido a los 99 años.El intérprete murió el pasado 12 de diciembre en el Centro Médico de Veteranos de West Haven, en Connecticut, don",
+    "url": "https://www.abc.es/gente/muere-actor-peter-walker-hombre-marlboro-anos-20261231164556-nt.html",
+    "fecha": "2026-12-31T17:11:15+01:00",
+    "medio": "ABC",
+    "linea": "derecha",
+    "nota": 7
+   },
+   {
+    "id": "5352480727fa",
     "fuente": "20minutos",
-    "titulo": "El Real Madrid despide 2026 con su afición y con máxima preocupación por Courtois: el belga abandonó lesionado el entrenamiento",
-    "entradilla": "Los blancos completaron su último entrenamiento del año, para seguir preparando el partido de Liga ante el Getafe, en una jornada de puertas abiertas para los socios.",
-    "url": "https://www.20minutos.es/deportes/futbol/entrenamiento-real-madrid-puertas-abiertas-directo-sigue-ultima-hora-ultima-sesion-2026-los-mourinho_7079396_0.html",
-    "fecha": "2026-12-31T10:45:11+01:00",
+    "titulo": "Muere a los 99 años Peter Walker, uno de los míticos 'Hombre Marlboro'",
+    "entradilla": "El modelo y actor, fallecido a los 99 años, tuvo una reconocida carrera en la televisión y el teatro musical.",
+    "url": "https://www.20minutos.es/gente/muere-peter-walker-hombre-marlboro_7079344_0.html",
+    "fecha": "2026-12-31T07:30:08+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "1b765bab0240",
+    "id": "9bdca01a310e",
     "fuente": "eldebate",
-    "titulo": "Alarma en el Real Madrid: Courtois abandona el último entrenamiento del año con molestias en el tobillo derecho",
+    "titulo": "Muere a los 99 años Peter Walker, el actor que personificó al 'hombre Marlboro' en los años 50",
     "entradilla": "",
-    "url": "https://www.eldebate.com/deportes/futbol/la-liga/20261231/alarma-real-madrid-courtois-abandona-ultimo-entrenamiento-ano-molestias-tobillo-derecho_496913.html",
-    "fecha": "2026-12-31T11:21:04+01:00",
+    "url": "https://www.eldebate.com/cine-tv-series/20261231/muere-99-anos-peter-walker-actor-personifico-hombre-marlboro-anos-50_497032.html",
+    "fecha": "2026-12-31T16:31:44+01:00",
     "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "9376cafe3413",
-    "fuente": "mundodeportivo",
-    "titulo": "Courtois se retira del entrenamiento navideño del Real Madrid con molestias",
-    "entradilla": "En mitad de un clima festivo y navideño por la presencia de los aficionados en el entrenamiento del Real Madrid, Thibaut Courtois puso la nota negativa al tener que retirarse de la sesión al sentir unas molestias en su tobillo derecho pasados unos 15 minutos de sesión.",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268594/courtois-retira-entrenamiento-navideno-real-madrid-molestias.html",
-    "fecha": "2026-12-31T10:55:54+01:00",
-    "medio": "Mundo Deportivo",
+    "id": "01040f447252",
+    "fuente": "as",
+    "titulo": "Muere Peter Walker (‘The Twilight Zone’), el legendario Hombre Marlboro",
+    "entradilla": "Su sobrina, la actriz Susan Thomas Walker (’El padre del año’), ha comunicado el fallecimiento del estadounidense.",
+    "url": "https://as.com/meristation/cine/muere-peter-walker-the-twilight-zone-el-legendario-hombre-marlboro-f202612-n/",
+    "fecha": "2026-12-31T07:10:01+00:00",
+    "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
    }
@@ -1092,70 +848,116 @@
   "relevancia": 7.82
  },
  {
-  "id": "bc52338873",
+  "id": "2f5c3362ed",
   "articulos": [
    {
-    "id": "4ba3b6d71620",
-    "fuente": "lavanguardia",
-    "titulo": "Fallece un hombre de 37 años en el incendio de una vivienda en Xàtiva",
-    "entradilla": "El fuego en la vivienda fue declarado sobre las 21.54 horas de este miércoles en la calle de La Reina de Xàtiva",
-    "url": "https://www.lavanguardia.com/local/valencia/20261231/11720138/fallece-hombre-37-anos-incendio-vivienda-xativa.html",
-    "fecha": "2026-12-31T11:05:58+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
+    "id": "a4d6b6ffe332",
+    "fuente": "elpais",
+    "titulo": "La Junta de Castilla y León rectifica y anuncia que mantendrá abierto el centro del lobo con sus actuales trabajadores",
+    "entradilla": "La Consejería de Agricultura, gestionada por Vox, había planeado el cierre temporal y dejar el cuidado de los animales a personal sin experiencia",
+    "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-anuncia-que-mantendra-abierto-el-centro-del-lobo-y-a-sus-trabajadores.html",
+    "fecha": "2026-12-31T15:44:29+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "529c313f73fd",
-    "fuente": "20minutos",
-    "titulo": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
-    "entradilla": "Hasta el lugar del suceso se han movilizado tres dotaciones de bomberos de Alzira y Xàtiva, así como una unidad del SAMU y una de Soporta Vital Básico.",
-    "url": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html",
-    "fecha": "2026-12-31T11:53:05+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
+    "id": "04b1428c1d61",
+    "fuente": "elmundo",
+    "titulo": "La Junta de Castilla y León garantiza la continuidad del Centro del Lobo de Sanabria y sin cierres al público desde el 1 de enero",
+    "entradilla": "\"Los animales seguirán atendidos por los profesionales que los conocen, con todas las garantías de bienestar y seguridad, y el público podrá seguir disfrutando del centro conforme a la programación establecida\" Leer",
+    "url": "https://www.elmundo.es/ciencia/2026/12/31/6b368460fdddffaf448b459a.html",
+    "fecha": "2026-12-31T17:41:44+01:00",
+    "medio": "El Mundo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "8f978f13d356",
+    "fuente": "elespanol",
+    "titulo": "La Junta confirma la continuidad del Centro del Lobo de Sanabria y mantendrá a toda su plantilla",
+    "entradilla": "La Consejería anuncia también un plan para impulsar la actividad económica y el empleo en la comarca. Más información: Pino anuncia que las visitas al Centro del Lobo se reanudarán \"a la mayor brevedad\" y promete un plan para Sanabria",
+    "url": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261231/junta-confirma-continuidad-centro-lobo-sanabria-mantendra-toda-plantilla/1003744512937_0.html",
+    "fecha": "2026-12-31T16:42:34+01:00",
+    "medio": "El Español",
+    "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "ca0457b109e0",
+    "id": "fd6056b79465",
     "fuente": "theobjective",
-    "titulo": "Muere un hombre de 37 años en el incendio de una vivienda en Valencia",
-    "entradilla": "Un hombre de 37 años ha fallecido a consecuencia de un incendio en una vivienda de Xàtiva (Valencia), según ha informado el Consorcio Provincial de Bomberos […]",
-    "url": "https://theobjective.com/sociedad/suceso/2026-12-31/muere-hombre-incendio-vivienda-valencia/",
-    "fecha": "2026-12-31T11:35:26+00:00",
+    "titulo": "La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico",
+    "entradilla": "La Junta de Castilla y León ha anunciado este jueves que finalmente no cerrará las instalaciones del Centro del Lobo Ibérico Félix Rodríguez de la Fuente, […]",
+    "url": "https://theobjective.com/espana/castilla-y-leon/2026-12-31/junta-de-castilla-y-leon-centro-del-lobo-iberico-rodriguez-de-la-fuente/",
+    "fecha": "2026-12-31T16:54:33+00:00",
     "medio": "The Objective",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "1f0a93870f3b",
-    "fuente": "larazon",
-    "titulo": "Condenan a un hombre a casi dos años de prisión y 3.840 euros de multa tras levantar sin licencia una vivienda, un porche y un almacén en una finca rústica protegida: demolerá todo con su dinero",
-    "entradilla": "El tribunal considera que las construcciones no pueden legalizarse porque la parcela está protegida por el riesgo de contaminación de los cursos de agua y confirma que el acusado deberá asumir el coste del derribo y la reposición del terreno",
-    "url": "https://www.larazon.es/sociedad/condenan-hombre-dos-anos-prision-3840-euros-multa-levantar-licencia-vivienda-porche-almacen-finca-rustica-protegida-demolera-dinero-b50m_202612316b362c5da7447d0a78cfd001.html",
-    "fecha": "2026-12-31T11:20:13+01:00",
-    "medio": "La Razón",
+    "id": "0b16ca2c0b7f",
+    "fuente": "libertaddigital",
+    "titulo": "La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico",
+    "entradilla": "La prioridad para la Junta es que los animales sigan atendidos por los profesionales que los conocen.",
+    "url": "https://www.libertaddigital.com/castilla-leon/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-mantendra-abierto-el-centro-del-lobo-iberico-7511667/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2026-12-31T18:36:07+01:00",
+    "medio": "Libertad Digital",
     "linea": "derecha",
-    "nota": 6
-   },
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 0,
+   "derecha": 4
+  },
+  "vertical": null,
+  "relevancia": 7.78
+ },
+ {
+  "id": "57219c7177",
+  "articulos": [
    {
-    "id": "6112de76ca2a",
-    "fuente": "lasprovincias",
-    "titulo": "Muere un hombre de 37 años en el incendio de una vivienda en Xàtiva",
-    "entradilla": "",
-    "url": "https://www.lasprovincias.es/sucesos/muere-persona-incendio-vivienda-xativa-20261231101828-nt.html",
-    "fecha": "2026-12-31T13:33:18+01:00",
-    "medio": "Las Provincias",
-    "linea": "centro-derecha",
+    "id": "57219c7177ed",
+    "fuente": "marca",
+    "titulo": "Se acaba un 2026 de oro...",
+    "entradilla": "Así vienen los periódicos deportivos del último día del año, el 31 de diciembre de 2026.",
+    "url": "https://www.marca.com/futbol/album/2026/12/31/portadas-dia.html",
+    "fecha": "2026-12-31T01:20:07+01:00",
+    "medio": "Marca",
+    "linea": "sin-linea",
     "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 0,
-   "centro": 2,
-   "derecha": 3
+   "centro": 1,
+   "derecha": 0
   },
-  "vertical": null,
-  "relevancia": 7.78
+  "vertical": "deportes",
+  "relevancia": 2.2
+ },
+ {
+  "id": "0017e04a5a",
+  "articulos": [
+   {
+    "id": "0017e04a5a9e",
+    "fuente": "marca",
+    "titulo": "\"Esto es algo inigualable\"",
+    "entradilla": "Fabián se sincera con MARCA. Un largo y duro camino hasta la cima, el impacto de Luis Enrique y De la Fuente en su crecimiento, su trabajo en la sombra, el papel de su madre y su familia...",
+    "url": "https://www.marca.com/futbol/seleccion/2026/12/31/fabian-ruiz-oro-futbol-espanol-miro-copas-aun-me-creo.html",
+    "fecha": "2026-12-31T00:16:25+01:00",
+    "medio": "Marca",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 0
+  },
+  "vertical": "deportes",
+  "relevancia": 2.2
  }
 ]
