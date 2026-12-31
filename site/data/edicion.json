@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T12:56:49+00:00",
+ "actualizado": "2026-12-31T20:23:28+00:00",
  "noticias": [
   {
    "titular": "El Congreso debatirá la investidura de Feijóo el 12 y 13 de enero",
@@ -5908,12 +5908,36 @@
      "mirada": "centro",
      "titulo": "El 2026, un año para la historia del deporte español: la segunda estrella, el décimo de Márquez, Alcaraz completa el Grand Slam...",
      "url": "https://www.20minutos.es/deportes/2026-un-ano-para-historia-deporte-espanol-segunda-estrella-decimo-marquez-alcaraz-completa-grand-slam_7076664_0.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "El extraterrestre y la emperatriz conquistan Vallecas",
+     "url": "https://as.com/masdeporte/atletismo/el-extraterrestre-y-la-emperatriz-conquistan-vallecas-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Marta García logra el triplete de victorias en la San Silvestre Vallecana 2026",
+     "url": "https://www.mundodeportivo.com/running/20261231/1004268773/marta-garcia-logra-triplete-victorias-san-silvestre-vallecana-2026.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Miles de corredores toman las calles de Valencia en la San Silvestre",
+     "url": "https://www.lasprovincias.es/sociedad/a-la-carrera/miles-corredores-toman-calles-valencia-san-silvestre-20261230211752-nt.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 5,
-    "derecha": 3
+    "centro": 7,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6331,11 +6355,19 @@
      "mirada": "izquierda",
      "titulo": "Guía para seguir el concierto de Año Nuevo aunque no entiendas la música clásica",
      "url": "https://www.eldiario.es/cultura/musica/guia-seguir-concierto-ano-nuevo-no-entiendas-musica-clasica_1_13765117.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "¿A qué hora es el Concierto de Año Nuevo 2027 en Viena? Horarios, TV programa, director y cómo ver en directo",
+     "url": "https://as.com/tikitakas/television/a-que-hora-es-el-concierto-de-ano-nuevo-2027-en-viena-horarios-tv-programa-director-y-como-ver-en-directo-f202612-n/"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 1,
+    "centro": 2,
     "derecha": 3
    },
    "imagen": null,
@@ -6950,12 +6982,28 @@
      "mirada": "derecha",
      "titulo": "Feijóo arranca el 7 de enero la ronda para su investidura y cierra la puerta a Bildu por no condenar a ETA",
      "url": "https://www.libertaddigital.com/espana/politica/2026-12-31/feijoo-arranca-el-7-de-enero-la-ronda-para-su-investidura-y-cierra-la-puerta-a-bildu-por-no-condenar-a-eta-7511456/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La ronda de Feijóo para su investidura, de la que excluye a Bildu, divide a los partidos",
+     "url": "https://www.elcorreo.com/politica/feijoo-cita-grupos-parlamentarios-bildu-investidura-20261231093052-ntrc.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La ronda de Feijóo para su investidura, de la que excluye a Bildu, divide a los partidos",
+     "url": "https://www.lasprovincias.es/politica/feijoo-cita-grupos-parlamentarios-bildu-investidura-20261231093052-ntrc.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 4,
-    "derecha": 7
+    "derecha": 9
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7242,12 +7290,44 @@
      "mirada": "derecha",
      "titulo": "Adif limita la velocidad en 23 kilómetros de la línea Madrid - Sevilla por \"el estado de la vía\"",
      "url": "https://www.libertaddigital.com/espana/2026-12-31/adif-limita-la-velocidad-en-23-kilometros-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-7511490/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+     "url": "https://www.elcorreo.com/economia/adif-limita-velocidad-120-kmh-kilometros-linea-20261231131152-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Adif baja temporalmente la velocidad máxima de circulación en la línea de alta velocidad Madrid-Sevilla",
+     "url": "https://www.heraldo.es/noticias/economia/2026/12/31/adif-baja-velocidad-circulacion-linea-alta-velocidad-madrid-sevilla-2081107.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Nuevo contratiempo en la línea de alta velocidad Madrid-Andalucía: velocidad limitada a 120 km/h",
+     "url": "https://www.larazon.es/economia/nuevo-contratiempo-en-la-linea-de-alta-velocidad-madrid-andalucia-velocidad-limitada-a-120-km-h_202612316b368c47ca3ee244ee11703e.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+     "url": "https://www.lasprovincias.es/economia/adif-limita-velocidad-120-kmh-kilometros-linea-20261231131152-ntrc.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 3,
-    "derecha": 4
+    "centro": 4,
+    "derecha": 7
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7389,12 +7469,20 @@
      "mirada": "derecha",
      "titulo": "Trump prohíbe los coches chinos en EEUU hasta 2042",
      "url": "https://www.libertaddigital.com/libremercado/2026-12-31/trump-prohibe-los-coches-chinos-en-eeuu-hasta-2042-7511569/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump prohíbe los coches chinos en los EE.UU. durante los próximos 15 años",
+     "url": "https://www.eldebate.com/motor/20261231/trump-prohibe-coches-chinos-eeuu-durante-proximos-15-anos_496881.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 3,
-    "derecha": 3
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7645,12 +7733,52 @@
      "mirada": "derecha",
      "titulo": "Autoridades indias temen unos 65 muertos tras una avalancha de nieve en Cachemira",
      "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261231/autoridades-indias-temen-65-muertos-avalancha-nieve-cachemira_496931.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 65 muertos en una avalancha en la región india de Cachemira",
+     "url": "https://www.elcorreo.com/internacional/asia/decenas-muertos-avalancha-region-india-cachemira-20261231122948-ntrc.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud de nieve",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/31/alud-nieve-aldea-cachemira-arrasada-muertos-2081099.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud",
+     "url": "https://www.20minutos.es/internacional/menos-40-muertos-por-un-alud-cachemira-administrada-por-india_7079454_0.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Al menos 65 muertos en una avalancha en la región india de Cachemira",
+     "url": "https://www.lasprovincias.es/internacional/asia/decenas-muertos-avalancha-region-india-cachemira-20261231122948-ntrc.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Tragedia en la India: más de 65 muertos en una aldea de la Cachemira arrasada por un alud de nieve",
+     "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-31/tragedia-en-la-india-mas-de-65-muertos-en-una-aldea-de-la-cachemira-arrasada-por-un-alud-de-nieve-7511660/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
-    "derecha": 4
+    "centro": 3,
+    "derecha": 7
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -7754,12 +7882,28 @@
      "mirada": "derecha",
      "titulo": "Detenido en Zuera (Zaragoza) un hombre por acosar y grabar en la calle a 33 niñas y amenazar de muerte a sus padres",
      "url": "https://www.eldebate.com/espana/20261231/detenido-zuera-hombre-acosar-grabar-calle-33-ninas-amenazar-muerte-padres_496921.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido en Zaragoza por acosar a 33 niñas de entre 9 y 12 años y amenazar de muerte a sus padres",
+     "url": "https://www.elcorreo.com/sociedad/detenido-zaragoza-acosar-ninas-anos-amenazar-muerte-20261231104703-ntrc.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenido en Zaragoza por acosar a 33 niñas de entre 9 y 12 años y amenazar de muerte a sus padres",
+     "url": "https://www.lasprovincias.es/sociedad/detenido-zaragoza-acosar-ninas-anos-amenazar-muerte-20261231104703-ntrc.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
     "centro": 3,
-    "derecha": 1
+    "derecha": 3
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg/1280px-Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8006,11 +8150,19 @@
      "mirada": "derecha",
      "titulo": "La CIA cree que los drones cubanos, cuyas fotos filtraron funcionarios del régimen, no alcanzarían EEUU",
      "url": "https://www.libertaddigital.com/internacional/europa/2026-12-31/la-cia-creia-que-los-drones-cubanos-no-alcanzarian-eeuu-segun-cnn-y-cbs-7511410/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La CIA contradice a Trump y concluye que drones cubanos no podían alcanzar territorio de Estados Unidos",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/31/cia-contradice-trump-concluye-que-drones-cubanos-no-podian-alcanzar-territorio-estados-unidos-2081112.html"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 1,
+    "centro": 2,
     "derecha": 3
    },
    "imagen": {
@@ -8393,12 +8545,28 @@
      "mirada": "centro",
      "titulo": "Courtois se retira del entrenamiento navideño del Real Madrid con molestias",
      "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268594/courtois-retira-entrenamiento-navideno-real-madrid-molestias.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Courtois cae lesionado durante el entrenamiento de puertas abiertas del Real Madrid",
+     "url": "https://www.elcorreo.com/deportes/futbol/liga-primera/courtois-cae-lesionado-entrenamiento-puertas-abiertas-real-20261231110308-ntrc.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Courtois cae lesionado durante el entrenamiento de puertas abiertas del Real Madrid",
+     "url": "https://www.lasprovincias.es/deportes/futbol/liga-primera/courtois-cae-lesionado-entrenamiento-puertas-abiertas-real-20261231110308-ntrc.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
     "centro": 3,
-    "derecha": 2
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
