@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:02:38+00:00",
+ "actualizado": "2027-01-01T20:23:19+00:00",
  "noticias": [
   {
    "titular": "El Supremo archiva la denuncia contra Sánchez por las revelaciones de Puigdemont sobre la amnistía",
@@ -1921,12 +1921,20 @@
      "mirada": "centro",
      "titulo": "Viena vive su concierto de Año Nuevo más polémico con llamamientos al boicot a causa de su director",
      "url": "https://www.20minutos.es/musica/llega-concierto-ano-nuevo-mas-polemico-filarmonica-viena_7079591_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Felipe VI y Letizia arrancan 2027 con un mensaje de Año Nuevo que apela a la \"convivencia\" y al \"respeto\"",
+     "url": "https://www.elespanol.com/corazon/casas-reales/20270101/felipe-vi-letizia-arrancan-mensaje-ano-nuevo-apela-respeto-cita-oficial-junto-leonor/1003744513405_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 3,
     "centro": 4,
-    "derecha": 5
+    "derecha": 6
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6181,12 +6189,36 @@
      "mirada": "centro",
      "titulo": "Así quedan las pensiones en España desde el 1 de enero: cuánto cobrarán los jubilados en 2027",
      "url": "https://www.diariodesevilla.es/economia/quedan-pensiones-espana-1-enero_0_2008855533.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Calendario de días festivos del 2027: dos 'megapuentes' a la vista",
+     "url": "https://www.lavanguardia.com/vida/20270101/11720543/calendario-dias-festivos-2027-dos-mega-puentes-vista.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Así queda el calendario laboral de 2027: hay nueve festivos comunes, con varios fines de semana largos",
+     "url": "https://www.20minutos.es/nacional/calendario-laboral-2027-tendra-9-festivos-comunes-toda-espana-con-varios-fines-semana-largos_7079677_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Comunidad de Madrid fija su calendario de 2027 con festivos en San José y la Asunción y sin puente del 2 de Mayo",
+     "url": "https://www.libertaddigital.com/madrid/2027-01-01/la-comunidad-de-madrid-fija-su-calendario-de-2027-con-festivos-en-san-jose-y-la-asuncion-y-sin-puente-del-2-de-mayo-7511689/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
     "izquierda": 2,
-    "centro": 6,
-    "derecha": 4
+    "centro": 8,
+    "derecha": 5
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Autopista_-_AP-41.jpg/1280px-Autopista_-_AP-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7244,12 +7276,44 @@
      "mirada": "derecha",
      "titulo": "Cinco detenidos en Mallorca por agredir sexualmente a una menor borracha y drogada",
      "url": "https://www.libertaddigital.com/sucesos/2027-01-01/cinco-detenidos-en-mallorca-por-agredir-sexualmente-a-una-menor-indefensa-en-sineu-7511704/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Detenidos cuatro menores y un adulto por violar en grupo a una adolescente en Mallorca",
+     "url": "https://elpais.com/sociedad/2027-01-01/detenidos-cuatro-menores-y-un-adulto-por-violar-en-grupo-a-una-adolescente-en-mallorca.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una chica ebria y drogada",
+     "url": "https://www.heraldo.es/noticias/nacional/2027/01/01/cuatro-menores-un-adulto-detenidos-sineu-mallorca-agredir-sexualmente-chica-ebria-drogada-2081179.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cuatro menores y un adulto, detenidos por agresión sexual a una menor que estaba ebria en Sineu",
+     "url": "https://www.20minutos.es/baleares/cuatro-menores-un-adulto-detenidos-por-agresion-sexual-una-menor-ebria-sineu_7079642_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Detenidos cinco jóvenes de 15, 17 y 23 años por una presunta violación grupal a una adolescente en Mallorca",
+     "url": "https://www.eldebate.com/espana/baleares/20270101/detenidos-cinco-jovenes-15-17-23-anos-presunta-violacion-grupal-adolescente-mallorca_497211.html"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 3
+    "izquierda": 2,
+    "centro": 4,
+    "derecha": 4
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg/1280px-Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7552,11 +7616,19 @@
      "mirada": "derecha",
      "titulo": "Cinco personas, entre ellas dos bebés de un año, heridas por inhalación de humo tras un incendio en Benetússer",
      "url": "https://www.larazon.es/comunidad-valenciana/cinco-personas-ellas-dos-bebes-ano-heridas-inhalacion-humo-incendio-benetusser_202701016b377f5d187d0d4959c6362a.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer (Valencia)",
+     "url": "https://www.lavanguardia.com/local/valencia/20270101/11720527/dos-bebes-cinco-heridos-inhalacion-incendio-benetusser-valencia.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
+    "centro": 2,
     "derecha": 2
    },
    "imagen": {
@@ -7641,12 +7713,52 @@
      "mirada": "centro",
      "titulo": "Muere un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent",
      "url": "https://www.20minutos.es/comunidad-valenciana/alicante/muere-un-bebe-18-meses-tras-caer-una-piscina-un-domicilio-crevillent_7079623_0.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Fallece un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent",
+     "url": "https://www.lavanguardia.com/local/valencia/20270101/11720559/fallece-bebe-18-meses-caer-piscina-domicilio-crevillent.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent (Alicante)",
+     "url": "https://www.elmundo.es/comunidad-valenciana/alicante/2027/01/01/6b37b88fe85ece2a698b457e.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Fallece un bebé de 18 meses tras caer a una piscina en Crevillent (Alicante)",
+     "url": "https://www.larazon.es/comunidad-valenciana/alicante/fallece-bebe-18-meses-caer-piscina-crevillent-alicante_202701016b37d899182d56027dbf754f.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina en la localidad alicantina de Crevillente",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/muere-bebe-18-meses-caer-piscina-localidad-alicantina-crevillente_497178.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un niño de un año y medio muere tras caer a una piscina privada en Crevillent",
+     "url": "https://www.lasprovincias.es/alicante/nino-ano-medio-muere-tras-caer-piscina-20270101134142-nt.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 3,
-    "derecha": 1
+    "centro": 4,
+    "derecha": 5
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/20240214101938_Crevillente_cmt_NS_Los_Dolores.jpg/1280px-20240214101938_Crevillente_cmt_NS_Los_Dolores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7875,12 +7987,36 @@
      "mirada": "derecha",
      "titulo": "Aitana Alejandra, la bebé que nace con las Campanadas",
      "url": "https://www.lasprovincias.es/comunitat/aitana-alejandra-primer-bebe-ano-comunitat-20270101113911-nt.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española nacida en 2027",
+     "url": "https://www.lavanguardia.com/vida/20270101/11720523/vera-nina-nacida-madrid-primera-bebe-espanola-nacida-2027.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+     "url": "https://www.heraldo.es/noticias/sociedad/2027/01/01/vera-una-nina-nacida-madrid-primera-bebe-espanola-2027-2081183.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Vera, la primera bebé de 2027 en España nace a medianoche en Madrid",
+     "url": "https://theobjective.com/espana/2027-01-01/vera-primera-bebe-medianoche-madrid/"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
-    "derecha": 4
+    "centro": 4,
+    "derecha": 5
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Puerta_de_Hierro_Hospital.jpg/1280px-Puerta_de_Hierro_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
