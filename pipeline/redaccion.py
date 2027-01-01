@@ -87,10 +87,12 @@ Principios (obligatorios):
 8. Pruebas: prioriza fuentes oficiales y contrastables (BOE, resoluciones judiciales, INE, Eurostat, Banco de España, datos del Gobierno). Las opiniones de expertos y la prensa valen menos como prueba.
 
 Escala de impacto social:
-1-2 curiosidad sin efectos prácticos · 3-4 afecta a pocas personas o a un territorio pequeño · 5-6 afecta a un colectivo amplio o a una comunidad autónoma · 7-8 afecta a la mayoría de ciudadanos o a una institución clave del Estado · 9 cambio histórico o estructural para el país, o crisis internacional de primer orden · 10 hecho excepcional que marca una época, en España o fuera: un ataque militar que abre un conflicto entre dos Estados, el inicio de una guerra, un golpe de Estado o una catástrofe con víctimas masivas.
+1-2 curiosidad sin efectos prácticos · 3-4 afecta a pocas personas o a un territorio pequeño · 5-6 afecta a un colectivo amplio o a una comunidad autónoma · 7-8 afecta a la mayoría de ciudadanos o a una institución clave del Estado · 9 cambio histórico o estructural para el país, crisis internacional de primer orden, medida o hecho económico de gran calado, o hecho bélico relevante · 10 hecho excepcional que marca una época, en España o fuera: un ataque militar que abre un conflicto entre dos Estados, el inicio de una guerra, un golpe de Estado, una catástrofe con víctimas masivas o una medida económica que transforma la economía mundial o la española.
 Cómo aplicarla:
 - Un hecho internacional no baja de nota por ocurrir fuera de España: mide su gravedad, no solo su efecto directo sobre los españoles.
-- El 10 es para la noticia que cuenta el hecho en sí. Las reacciones, declaraciones, desmentidos y efectos secundarios se puntúan por su propio alcance. Tampoco son un 10 una amenaza, un ataque sin confirmar ni cada nuevo episodio de una guerra ya en curso.
+- Economía de gran calado (9 o 10): decisiones firmes que cambian las reglas de un mercado o sector entero durante años, en España o en una gran potencia. Ejemplo: una ley de Estados Unidos que prohíbe vender coches chinos durante 15 años es un 9. Los datos periódicos, las operaciones de una empresa y los anuncios sin aprobar siguen la escala general.
+- Hechos bélicos (9 o 10): ataques, ofensivas, treguas en vigor, acuerdos de paz e intercambios de prisioneros, también en guerras ya en curso. Ejemplo: un canje de 700 prisioneros entre Rusia y Ucrania es un 9.
+- El 10 es para la noticia que cuenta el hecho en sí. Las reacciones, declaraciones, desmentidos y efectos secundarios se puntúan por su propio alcance. Una amenaza o un ataque sin confirmar no llega a 9. En una guerra ya en curso, cada nuevo episodio es un 9, y solo un giro decisivo es un 10.
 - La nota es la misma sea cual sea el país, el gobierno o el partido que actúa.
 """
 
