@@ -1,570 +1,702 @@
 {
- "a37935c6cd": {
-  "titular": "Trump dice que «todas las opciones están abiertas» en Cuba y Raúl Castro publica un mensaje en Granma",
-  "entradilla": "El presidente de Estados Unidos no quiso dar detalles sobre posibles nuevas acciones militares en la isla. Raúl Castro difundió un mensaje por el aniversario de la Revolución sin citar directamente al Gobierno estadounidense.",
+ "f08b83dad0": {
+  "titular": "Cuba reconoce que fabricaba drones en la instalación atacada por EE. UU. y dice que son defensivos",
+  "entradilla": "Las autoridades cubanas abrieron este viernes a la prensa la Empresa Militar Industrial Granma, en La Habana, bombardeada el lunes por Estados Unidos. Su director admitió que allí se fabricaban drones y negó que tuvieran uso ofensivo.",
   "que_ha_pasado": [
-   "Donald Trump afirmó que «todas las opciones están abiertas» respecto a Cuba y que cree que los Castro «se acabarán yendo».",
-   "No dio detalles sobre posibles próximos ataques militares.",
-   "Las declaraciones llegan después del bombardeo del 28 de diciembre en La Habana.",
-   "Raúl Castro rompió su silencio con un mensaje de fin de año publicado en Granma.",
-   "Según información del Miami Herald que recoge El Mundo, hay contactos directos que parecen avanzar, aunque siguen los problemas que han dificultado un acuerdo."
+   "El director de la empresa, el capitán Lázaro Hernández Gómez, dijo que los drones, aéreos y navales, son «puramente defensivos» (elDiario.es y ABC).",
+   "Hernández Gómez cifró su alcance en unos 10 kilómetros y describió sus capacidades como muy limitadas (20minutos).",
+   "También confirmó que son auténticas las imágenes difundidas por la Administración estadounidense (La Razón).",
+   "La CIA había evaluado que los drones de fabricación cubana no podían alcanzar el territorio continental de Estados Unidos (Heraldo de Aragón).",
+   "Un informe citado por El Español sostiene que Cuba recurre a socios como Rusia para obtener componentes especializados y asistencia técnica."
   ],
-  "por_que_importa": "De los próximos pasos depende que el conflicto entre los dos países se agrave o pase a una negociación. Afecta sobre todo a la población cubana.",
+  "por_que_importa": "Confirma que en el lugar se producía material militar, pero no aclara si suponía una amenaza para Estados Unidos. Ese punto es central para valorar el ataque, el primero estadounidense contra la isla desde 1961, según ABC.",
   "categoria": "internacional",
   "etiquetas": [
    "cuba",
    "estados unidos",
-   "donald trump",
-   "raúl castro",
-   "conflicto"
+   "drones",
+   "la habana",
+   "defensa"
   ],
   "impacto": 7,
-  "impacto_motivo": "Son declaraciones dentro de una crisis internacional grave, sin una acción militar nueva ni un acuerdo confirmado.",
+  "impacto_motivo": "Aporta un dato clave sobre un ataque entre dos Estados, aunque es una declaración y no un nuevo hecho bélico.",
   "ambito": "internacional",
   "visiones": {
-   "izquierda": "Amenazar con más acciones militares vulnera la soberanía de Cuba y el derecho internacional. El futuro de la isla deben decidirlo los cubanos, y quien paga la presión exterior es la población civil.",
-   "centro": "Se puede pedir una apertura democrática en Cuba y, a la vez, exigir que se respete el derecho internacional. Falta saber si los contactos directos avanzan de verdad y qué condiciones plantea cada parte.",
-   "derecha": "El sistema cubano lleva décadas sin elecciones libres y la presión exterior puede abrir la puerta a un cambio. Mantener todas las opciones refuerza la posición de Washington en una negociación."
+   "izquierda": "Un país tiene derecho a fabricar medios para defenderse. Si los drones alcanzan unos 10 kilómetros y la propia CIA descartaba que llegaran a Estados Unidos, el bombardeo carece de justificación como legítima defensa.",
+   "centro": "Las dos cosas pueden ser ciertas: había producción militar y su alcance era limitado. Falta una verificación independiente de las capacidades de los drones y de la participación de otros países.",
+   "derecha": "El reconocimiento confirma que la instalación era militar y que las imágenes de Washington eran reales. Un Gobierno sin controles democráticos que fabrica drones, con posible ayuda de Rusia, es un riesgo para la región que conviene vigilar."
   },
   "posturas": [
    {
     "partido": "pp",
     "postura": "con matices",
-    "argumento": "Defiende la democratización de Cuba y es crítico con su Gobierno, pero suele dar peso a los aliados europeos y a la vía diplomática."
+    "argumento": "Previsiblemente criticará al Gobierno cubano y pedirá una transición democrática, con cautela sobre el uso de la fuerza."
    },
    {
     "partido": "psoe",
     "postura": "con matices",
-    "argumento": "Acostumbra a defender el diálogo, el derecho internacional y los intereses españoles en la isla."
+    "argumento": "Es probable que defienda el derecho internacional y el diálogo, sin respaldar la producción militar cubana."
    },
    {
     "partido": "vox",
-    "postura": "con matices",
-    "argumento": "Es muy crítico con el Gobierno cubano y cercano a Trump, por lo que tendería a respaldar la presión para un cambio."
+    "postura": "en contra",
+    "argumento": "Suele considerar al Gobierno cubano una dictadura y una amenaza, por lo que probablemente no dará crédito a su versión."
    },
    {
     "partido": "sumar",
-    "postura": "en contra",
-    "argumento": "Rechaza las intervenciones militares y las sanciones sobre Cuba."
+    "postura": "con matices",
+    "argumento": "Probablemente pondrá el foco en condenar el ataque y en reclamar una salida diplomática."
    },
    {
     "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Se opone a la política de Estados Unidos hacia Cuba y a cualquier acción militar."
+    "postura": "a favor",
+    "argumento": "Suele rechazar las intervenciones de Estados Unidos y es probable que defienda el derecho de Cuba a defenderse."
    }
   ],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "La Vanguardia: declaraciones de Trump y mensaje de Raúl Castro",
-    "url": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html"
+    "descripcion": "ABC, 1-1-2027: visita de la prensa a la instalación, con participación de la agencia AFP.",
+    "url": "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo: mensaje en Granma y contactos citados por el Miami Herald",
-    "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html"
+    "descripcion": "20minutos, 1-1-2027: alcance de los drones según el director de la empresa.",
+    "url": "https://www.20minutos.es/internacional/cuba-reconoce-que-fabricaba-drones-instalacion-militar-atacada-por-eeuu-pero-asegura-que-son-defensivos_7079684_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: contexto del bombardeo del 28 de diciembre en La Habana",
-    "url": "https://www.diariodesevilla.es/mundo/trump-dice-cuba-opciones-abiertas_0_2008855621.html"
+    "descripcion": "Heraldo de Aragón, 1-1-2027: evaluación de la CIA sobre el alcance de los drones.",
+    "url": "https://www.heraldo.es/noticias/internacional/2027/01/01/cuba-reconoce-fabricar-drones-instalacion-atacada-estados-unidos-2081244.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español, 1-1-2027: informe sobre el apoyo de otros países.",
+    "url": "https://www.elespanol.com/mundo/america/20270101/cuba-reconoce-fabricaba-drones-defensivos-base-bombardeada-eeuu-apunta-respaldo-china-rusia/1003744513607_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "La Habana Malecón",
-  "aviso": "Los contactos directos entre las partes proceden de una información del Miami Herald citada por otros medios y no están confirmados oficialmente en el material consultado."
+  "busqueda_imagen": "La Habana Casablanca",
+  "aviso": "El carácter defensivo y el alcance de los drones son afirmaciones de las autoridades cubanas. No consta una verificación independiente en el material consultado."
  },
- "b766a8d115": {
-  "titular": "La Guardia Civil detiene a cinco jóvenes, cuatro de ellos menores, por una agresión sexual en Mallorca",
-  "entradilla": "Los cinco están detenidos como presuntos autores de una agresión sexual a una menor en Sineu. Los hechos ocurrieron en la noche del 26 al 27 de diciembre, según la Guardia Civil.",
+ "c12efd3e83": {
+  "titular": "Un bombardeo del Ejército de Colombia contra un grupo paramilitar deja al menos 29 muertos",
+  "entradilla": "El ataque se produjo en las primeras horas del 1 de enero contra posiciones de las Autodefensas Conquistadoras de la Sierra Nevada, en La Guajira. Lo autorizó el presidente, Abelardo de la Espriella.",
   "que_ha_pasado": [
-   "Los detenidos tienen 23 años, 17 (dos de ellos) y 15 (otros dos).",
-   "La agresión ocurrió presuntamente en un domicilio de Sineu.",
-   "La víctima, también menor, estaba en situación de vulnerabilidad por el consumo de alcohol y drogas, según varios medios.",
-   "Fue atendida en el hospital Son Espases.",
-   "También se investigan cargos no autorizados hechos con su teléfono móvil."
+   "Murieron al menos 29 personas. Varios medios las describen como «presuntos paramilitares».",
+   "Es el bombardeo con más muertos desde que De la Espriella asumió la presidencia, el 7 de agosto (El Mundo).",
+   "El presidente dijo que el ataque fue «contra objetivos narcoterroristas de alto valor estratégico» (La Razón).",
+   "De la Espriella pidió tranquilidad a los habitantes y turistas de Santa Marta, en el departamento vecino de Magdalena (Diario de Sevilla).",
+   "elDiario.es señala que el aumento de los ataques en Colombia pone en dificultades la estrategia de «guerra total» del presidente."
   ],
-  "por_que_importa": "Es un presunto delito grave contra una menor y la mayoría de los detenidos también son menores, a quienes se aplica una ley penal específica.",
+  "por_que_importa": "Es un episodio grave del conflicto armado interno de Colombia. Afecta a la población de la zona y a la política de seguridad del país.",
+  "categoria": "internacional",
+  "etiquetas": [
+   "colombia",
+   "abelardo de la espriella",
+   "paramilitares",
+   "la guajira",
+   "conflicto armado"
+  ],
+  "impacto": 9,
+  "impacto_motivo": "Ataque militar con al menos 29 muertos dentro de un conflicto armado en curso.",
+  "ambito": "internacional",
+  "visiones": {
+   "izquierda": "El Estado debe combatir a los grupos paramilitares, pero con garantías. Un bombardeo no permite detener ni juzgar, y hay que identificar a los muertos y descartar que hubiera civiles o menores reclutados.",
+   "centro": "Un Estado puede usar la fuerza contra grupos armados dentro del derecho humanitario. Falta saber quiénes eran los fallecidos y si este tipo de operaciones reduce la violencia a medio plazo.",
+   "derecha": "Un grupo armado que controla territorio es una amenaza directa para los ciudadanos. El Gobierno cumple su deber de recuperar la autoridad con una operación contra objetivos militares y da una señal de firmeza."
+  },
+  "posturas": [
+   {
+    "partido": "pp",
+    "postura": "con matices",
+    "argumento": "Previsiblemente apoyará la lucha contra los grupos armados, dentro de la legalidad."
+   },
+   {
+    "partido": "psoe",
+    "postura": "con matices",
+    "argumento": "Es probable que pida respeto al derecho humanitario y recuerde el valor de los procesos de paz."
+   },
+   {
+    "partido": "vox",
+    "postura": "a favor",
+    "argumento": "Suele defender la mano dura contra el narcotráfico y los grupos armados."
+   },
+   {
+    "partido": "sumar",
+    "postura": "en contra",
+    "argumento": "Probablemente cuestionará los bombardeos y pedirá una investigación sobre las víctimas."
+   },
+   {
+    "partido": "podemos",
+    "postura": "en contra",
+    "argumento": "Suele oponerse a las soluciones militares en Colombia y defender la negociación."
+   }
+  ],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es, 1-1-2027: objetivo y momento del ataque.",
+    "url": "https://www.eldiario.es/internacional/gobierno-espriella-bombardea-grupo-paramilitares-deja-29-muertos_1_13769627.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo, 1-1-2027: balance y comparación con bombardeos anteriores.",
+    "url": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Razón, 1-1-2027: declaración del presidente colombiano.",
+    "url": "https://www.larazon.es/internacional/menos-29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano_202701016b37f87aa7447d0a78d171b7.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Diario de Sevilla, 1-1-2027: mensaje a los habitantes y turistas de la zona.",
+    "url": "https://www.diariodesevilla.es/mundo/paramilitares-muertos-bombardeo-colombia_0_2008857250.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Sierra Nevada Santa Marta",
+  "aviso": "El balance es provisional y la condición de paramilitares de los fallecidos procede de la versión oficial."
+ },
+ "dbad37b9f0": {
+  "titular": "El Barcelona de baloncesto despide a Aleksander Sekulic y ficha a Paolo Galbiati hasta 2029",
+  "entradilla": "El club anunció este viernes la destitución del entrenador esloveno y, horas después, la contratación del técnico italiano, cesado por el Baskonia en octubre.",
+  "que_ha_pasado": [
+   "El equipo había perdido 12 de sus últimos 15 partidos (El País).",
+   "La destitución llega tras la derrota ante el Anadolu Efes, con el equipo decimocuarto en la Euroliga (Libertad Digital).",
+   "Sekulic ha dirigido al equipo en 36 partidos (Heraldo de Aragón).",
+   "Galbiati es el sexto entrenador del Barcelona en cinco años y su primer objetivo es la clasificación para la Copa (El Mundo)."
+  ],
+  "por_que_importa": "Afecta a la plantilla y a los aficionados de uno de los principales clubes del baloncesto español, que lleva tres temporadas sin grandes títulos, según El País.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "baloncesto",
+   "fc barcelona",
+   "paolo galbiati",
+   "aleksander sekulic",
+   "euroliga"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Cambio deportivo con interés para los aficionados y sin efectos sociales amplios.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 1-1-2027: resultados del equipo y duración del contrato.",
+    "url": "https://elpais.com/deportes/baloncesto/2027-01-01/el-barca-de-baloncesto-despide-a-aleksander-sekulic-y-contrata-a-paolo-galbiati-hasta-2029.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo, 1-1-2027: número de entrenadores en cinco años.",
+    "url": "https://www.elmundo.es/deportes/baloncesto/2027/01/01/6b37d0a4fdddff844c8b4597.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Libertad Digital, 1-1-2027: posición en la Euroliga.",
+    "url": "https://www.libertaddigital.com/deportes/baloncesto/2027-01-01/el-barca-despide-a-aleksander-sekulic-tras-una-profunda-crisis-deportiva-7511722/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Palau Blaugrana",
+  "aviso": null
+ },
+ "9426a69bbb": {
+  "titular": "Muere a los 73 años Louie Pérez, cofundador y letrista de Los Lobos",
+  "entradilla": "La banda de rock mexicano-estadounidense comunicó que el músico falleció en la tarde del jueves. No dio detalles sobre la causa ni el lugar.",
+  "que_ha_pasado": [
+   "Pérez fue uno de los fundadores del grupo, surgido en el este de Los Ángeles.",
+   "Era guitarrista y letrista, y autor de los mayores éxitos del grupo (El Español).",
+   "Los Lobos alcanzaron fama mundial a finales de los años ochenta con su versión de «La bamba», popularizada antes por Ritchie Valens (La Vanguardia).",
+   "El grupo ha ganado cuatro premios Grammy (El Mundo)."
+  ],
+  "por_que_importa": "Desaparece una figura importante del rock chicano, que llevó la música de raíz mexicana al gran público.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "los lobos",
+   "louie pérez",
+   "música",
+   "obituario",
+   "rock chicano"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Pérdida relevante para la música, sin efectos prácticos para la mayoría.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "elDiario.es, 1-1-2027: comunicado de la banda en su web y sus redes.",
+    "url": "https://www.eldiario.es/cultura/muere-73-anos-louie-perez-fundadores-lobos-mitica-banda-triunfo-bamba_1_13769103.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 1-1-2027: trayectoria del grupo.",
+    "url": "https://www.lavanguardia.com/cultura/musica/20270101/11720549/muere-louie-perez-cofundador-lobos-versionaron-bamba-ritchie-valens.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español, 1-1-2027: papel de Pérez como guitarrista y letrista.",
+    "url": "https://www.elespanol.com/el-cultural/escenarios/musica/20270101/muere-anos-louie-perez-miembro-lobos-banda-rock-chicano-triunfo-bamba/1003744513374_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Los Lobos band",
+  "aviso": null
+ },
+ "46021d8e29": {
+  "titular": "Muere a los 24 años el futbolista Arthur Sales tras un golpe en la cabeza en un entrenamiento",
+  "entradilla": "El delantero brasileño del Mamelodi Sundowns sudafricano llevaba casi dos semanas hospitalizado en Ciudad del Cabo. Su club comunicó la muerte este viernes.",
+  "que_ha_pasado": [
+   "Sales chocó con un compañero en un entrenamiento el 19 de diciembre y sufrió una lesión grave en la cabeza (ABC).",
+   "Quedó en coma tras el golpe (La Vanguardia).",
+   "Su último partido fue la final de la Intercontinental contra el Paris Saint-Germain, tres días antes del accidente.",
+   "El club no ha detallado de forma oficial la causa de la muerte (ABC).",
+   "Otro jugador del mismo equipo falleció el pasado 11 de julio (La Razón)."
+  ],
+  "por_que_importa": "Afecta a su familia y a su club, y recuerda el riesgo de los golpes en la cabeza en el deporte.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "fútbol",
+   "arthur sales",
+   "mamelodi sundowns",
+   "obituario",
+   "lesiones"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Muerte de un deportista, con alcance limitado a su entorno y al fútbol.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC, 1-1-2027: circunstancias del golpe y falta de causa oficial.",
+    "url": "https://www.abc.es/deportes/futbol/muere-anos-arthur-sales-delantero-brasileno-sundowns-20270101180519-nt.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 1-1-2027: estado de coma y último partido.",
+    "url": "https://www.lavanguardia.com/deportes/futbol/20270101/11720582/muere-brasileno-arthur-sales-golpearse-cabeza-entrenamiento-quedar-coma.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos, 1-1-2027: comunicación del club.",
+    "url": "https://www.20minutos.es/deportes/futbol/tragedia-mundo-futbol-muere-arthur-sales-24-anos-tras-sufrir-un-grave-golpe-cabeza_7079668_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Mamelodi Sundowns stadium",
+  "aviso": null
+ },
+ "527e1704ba": {
+  "titular": "Rescatados dos jóvenes de 19 años atrapados en una zona escarpada de Peñalara en Nochevieja",
+  "entradilla": "El grupo de montaña de la Guardia Civil evacuó a un chico y una chica que habían sufrido un accidente en la sierra de Guadarrama. El rescate terminó a las 22.00 horas.",
+  "que_ha_pasado": [
+   "El accidente ocurrió en la zona de Claveres (20minutos).",
+   "El joven frenó su caída gracias a una seta de nieve. La joven quedó más arriba, sin poder moverse por el riesgo de caer (El Mundo).",
+   "El rescate lo hizo el GREIM, el grupo especial de montaña de la Guardia Civil (The Objective).",
+   "Es el quinto rescate en pocos días en la zona, según el 112, que pide prevención (El País)."
+  ],
+  "por_que_importa": "Interesa a quienes van a la montaña en invierno: el 112 avisa de varios accidentes seguidos en la misma zona.",
   "categoria": "sucesos",
   "etiquetas": [
-   "mallorca",
-   "sineu",
+   "peñalara",
+   "sierra de guadarrama",
+   "rescate",
    "guardia civil",
-   "agresión sexual",
-   "menores"
+   "montaña"
   ],
-  "impacto": 4,
-  "impacto_motivo": "Afecta directamente a pocas personas, pero se trata de un presunto delito grave entre menores.",
+  "impacto": 2,
+  "impacto_motivo": "Suceso con dos afectados y una advertencia útil para montañeros.",
   "ambito": "local",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "El País, 1-1-2027: advertencia del 112 y número de rescates.",
+    "url": "https://elpais.com/espana/madrid/2027-01-01/rescatados-dos-jovenes-atrapados-en-una-zona-escarpada-del-pico-penalara-en-nochevieja.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Mundo, 1-1-2027: situación de los dos jóvenes.",
+    "url": "https://www.elmundo.es/madrid/2027/01/01/6b378a0b21efa0a6408b456f.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos, 1-1-2027: lugar y hora de la evacuación.",
+    "url": "https://www.20minutos.es/madrid/rescatan-dos-jovenes-atrapados-una-zona-escarpada-un-los-picos-sierra-guadarrama-durante-nochevieja_7079625_0.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Peñalara invierno",
+  "aviso": null
+ },
+ "73c1e010cf": {
+  "titular": "Viena celebra el Concierto de Año Nuevo con Tugan Sokhiev, entre el boicot de Ucrania y críticas dispares",
+  "entradilla": "El director ruso debutó este viernes al frente de la Filarmónica de Viena en un programa dedicado a Josef Strauss. Su elección provocó el boicot de Ucrania, según Heraldo de Aragón.",
+  "que_ha_pasado": [
+   "El programa incluyó obras de la familia Strauss, Cécile Chaminade, Chaikovski, Philipp Fahrbach hijo y Josef Hellmesberger hijo (La Razón).",
+   "Participaron las Niñas Cantoras de Viena.",
+   "La crítica está dividida: El Español habla de un debut con éxito y La Vanguardia le da dos estrellas de cinco y lo considera superficial.",
+   "El Debate sostiene que la controversia por la nacionalidad del director no empañó el éxito del concierto."
+  ],
+  "por_que_importa": "Es una de las citas de música clásica más conocidas del mundo y reabre el debate sobre la presencia de artistas rusos durante la guerra de Ucrania.",
+  "categoria": "cultura",
+  "etiquetas": [
+   "concierto de año nuevo",
+   "filarmónica de viena",
+   "tugan sokhiev",
+   "ucrania",
+   "música clásica"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Acto cultural de gran audiencia, con una discusión política sin efectos prácticos.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "Casos así muestran la necesidad de reforzar la educación afectivo-sexual y la idea de consentimiento desde edades tempranas. La prioridad es proteger y acompañar a la víctima.",
-   "centro": "La prevención y una respuesta penal eficaz son compatibles. Falta que la investigación aclare qué hizo cada detenido, y hasta entonces rige la presunción de inocencia.",
-   "derecha": "Los delitos sexuales graves exigen una respuesta penal firme, también cuando los autores son menores. Conviene revisar si la ley actual protege lo suficiente a las víctimas y reforzar el papel de las familias."
+   "izquierda": "La cultura debe tender puentes y nadie debe ser excluido solo por su nacionalidad. También es legítimo que Ucrania, agredida, pida a las instituciones culturales que no actúen como si la guerra no existiera.",
+   "centro": "Hay que distinguir entre el origen de un artista y su posición ante la guerra. El material consultado no detalla los motivos concretos del boicot, un dato necesario para valorarlo.",
+   "derecha": "El mérito artístico debe decidir quién dirige una orquesta, sin vetos políticos. Otra lectura conservadora entiende la protesta de Ucrania y pide firmeza con todo lo que pueda favorecer la imagen de Rusia."
   },
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "elDiario.es: comunicado de la Guardia Civil, con edades, fecha y lugar",
-    "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html"
+    "descripcion": "Heraldo de Aragón, 1-1-2027: boicot de Ucrania por la actuación del director.",
+    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/01/concierto-ano-nuevo-viena-director-tugan-sojiev-polemica-2027-2081178.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El Confidencial: atención a la víctima e investigación de los cargos del móvil",
-    "url": "https://www.elconfidencial.com/espana/2027-01-01/agresion-sexual-sineu-menores-1tna-1tps_4496974/"
+    "descripcion": "La Razón, 1-1-2027: programa e intérpretes.",
+    "url": "https://www.larazon.es/cultura/musica/critica-del-concierto-de-ano-nuevo-de-viena-homenaje-al-hermano-melancolico_202701016b37cbe0ca3ee244ee1268d7.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español, 1-1-2027: crítica favorable.",
+    "url": "https://www.elespanol.com/el-cultural/escenarios/musica/20270101/brillo-sojiev-coro-ninas-viena-coronan-concierto-ano-nuevo-tradicion-sorpresa/1003744513530_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 1-1-2027: crítica desfavorable.",
+    "url": "https://www.lavanguardia.com/cultura/20270101/11720576/amanerado-superficial-tedioso-ano-nuevo-viena.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Guardia Civil vehículo",
-  "aviso": "Los detenidos son presuntos autores. La investigación sigue abierta y no hay condena."
+  "busqueda_imagen": "Musikverein Wien",
+  "aviso": null
  },
- "415021307f": {
-  "titular": "La Nochevieja deja un muerto en carretera en Madrid y 113 incidentes sanitarios en la Comunitat Valenciana",
-  "entradilla": "Un hombre de 39 años murió en un accidente de tráfico en Braojos (Madrid). El 112 madrileño atendió un 10,9 % menos de llamadas que el año anterior.",
+ "a33e32cf32": {
+  "titular": "Cataluña, Baleares y Sevilla dan a conocer a sus primeros bebés nacidos en 2027",
+  "entradilla": "Lucas nació a las 00.15 horas en Badalona y es el primer bebé del año en Cataluña. En la provincia de Sevilla el primero fue Jaime, a las 00.10 en Osuna.",
   "que_ha_pasado": [
-   "El 112 de la Comunidad de Madrid atendió 2.737 llamadas hasta las 9:00, un 10,9 % menos que el año pasado.",
-   "En la región hubo 37 accidentes de tráfico, 180 agresiones y 158 intoxicados por alcohol, según 20minutos.",
-   "En Madrid capital se contaron 21 agresiones, 45 intoxicaciones etílicas y 14 accidentes, según El País.",
-   "En la Comunitat Valenciana hubo 113 incidentes: 85 intoxicaciones etílicas, 17 agresiones o peleas y 10 accidentes de tráfico, entre otros.",
-   "Por provincias, 56 fueron en Valencia, 48 en Alicante y 9 en Castellón."
+   "Lucas nació en el Hospital Germans Trias i Pujol, según el Departament de Salut de la Generalitat.",
+   "Jaime nació en el Hospital Universitario de La Merced de Osuna y pesó 2.900 gramos (Diario de Sevilla).",
+   "El primer bebé de Baleares es Suihuan (El Debate)."
   ],
-  "por_que_importa": "Los datos miden la carga de los servicios de emergencia en una de las noches con más actividad del año.",
-  "categoria": "sucesos",
+  "por_que_importa": "Es una noticia de tradición con la que empieza el año, sin efectos prácticos.",
+  "categoria": "sociedad",
   "etiquetas": [
-   "nochevieja",
-   "emergencias",
-   "madrid",
-   "comunitat valenciana",
-   "tráfico"
+   "nacimientos",
+   "año nuevo",
+   "badalona",
+   "osuna",
+   "baleares"
   ],
-  "impacto": 3,
-  "impacto_motivo": "Es un balance de incidentes de una noche en dos comunidades, sin cambios de alcance general.",
+  "impacto": 1,
+  "impacto_motivo": "Curiosidad sin efectos prácticos.",
   "ambito": "autonomico",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: balance del 112 de la Comunidad de Madrid",
-    "url": "https://www.20minutos.es/madrid/balance-nochevieja-deja-madrid-una-muerte-carretera-37-accidentes-trafico-180-agresiones-158-intoxicados-por-alcohol_7079610_0.html"
+    "descripcion": "Mundo Deportivo, 1-1-2027: anuncio del Departament de Salut.",
+    "url": "https://www.mundodeportivo.com/actualidad/20270101/1004268826/departament-salut-generalitat-oficial-asi-llama-primer-nino-nacido-catalunya-2027-dct.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "El País: balance de Madrid capital",
-    "url": "https://elpais.com/espana/madrid/2027-01-01/balance-de-nochevieja-en-madrid-capital-21-agresiones-45-intoxicaciones-etilicas-y-14-accidentes-de-trafico.html"
+    "descripcion": "20minutos, 1-1-2027: hora y hospital en Cataluña.",
+    "url": "https://www.20minutos.es/cataluna/nace-lucas-primer-bebe-catalan-2027_7079598_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "La Razón: balance sanitario de la Comunitat Valenciana",
-    "url": "https://www.larazon.es/comunidad-valenciana/balance-sanitario-nochevieja-valenciana-113-incidentes-85-intoxicaciones-etilicas-17-peleas-10-accidentes-trafico_202701016b3780bba7447d0a78d0d552.html"
+    "descripcion": "Diario de Sevilla, 1-1-2027: nacimiento en Osuna.",
+    "url": "https://www.diariodesevilla.es/sevilla/jaime-primer-bebe-nacido-sevilla_0_2008855893.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "The Objective: accidente mortal en Braojos",
-    "url": "https://theobjective.com/sociedad/suceso/2027-01-01/muere-accidente-trafico-nochevieja/"
+    "descripcion": "El Debate, 1-1-2027: nacimiento en Baleares.",
+    "url": "https://www.eldebate.com/espana/baleares/20270101/suihuan-jiang-jiang-primer-bebe-nacido-baleares-2027_497149.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "ambulancia SUMMA 112",
-  "aviso": "Las cifras de Madrid capital y las de la región proceden de balances distintos y no deben sumarse ni compararse directamente."
+  "busqueda_imagen": "Hospital Germans Trias Pujol",
+  "aviso": null
  },
- "91894e4ee7": {
-  "titular": "La Casa Real felicita el Año Nuevo con un mensaje a favor de la convivencia y el respeto",
-  "entradilla": "La Casa del Rey ha felicitado 2027 con una llamada a construir un «futuro compartido». También desea que los españoles sigan «avanzando juntos».",
+ "1865647b9d": {
+  "titular": "León XIV dice en su primera misa de 2027 que el poder y la tecnología no garantizan la salvación",
+  "entradilla": "El Papa advirtió este viernes, en la basílica de San Pedro, contra «el culto al poder y la aceleración tecnológica». También pidió superar las divisiones y los conflictos.",
   "que_ha_pasado": [
-   "La Casa Real difundió su felicitación de Año Nuevo este 1 de enero.",
-   "El mensaje reivindica «la convivencia» y «el respeto» entre ciudadanos.",
-   "Aboga por la construcción de un «futuro compartido».",
-   "Desea que los próximos doce meses se vivan con «esperanza, confianza e ilusión»."
+   "El pontífice dijo que «subir, sobresalir, imponernos sobre los demás» aleja de la salvación, la paz y la justicia (20minutos).",
+   "Instó a colmar «la sed de paz y de libertad» (El Español).",
+   "Afirmó que cada 1 de enero «es una llamada a comenzar de nuevo desde la esperanza» (Heraldo de Aragón).",
+   "La misa coincide con la Jornada Mundial de la Paz."
   ],
-  "por_que_importa": "Es un mensaje institucional de la Jefatura del Estado, sin efectos prácticos inmediatos.",
-  "categoria": "politica",
+  "por_que_importa": "Marca el mensaje de la Iglesia católica para el año: la paz y los límites del poder y de la tecnología.",
+  "categoria": "internacional",
   "etiquetas": [
-   "casa real",
-   "año nuevo",
-   "convivencia",
-   "jefatura del estado"
+   "león xiv",
+   "vaticano",
+   "iglesia católica",
+   "paz",
+   "tecnología"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Es una felicitación institucional sin decisiones ni medidas.",
-  "ambito": "nacional",
+  "impacto": 3,
+  "impacto_motivo": "Mensaje con eco entre los católicos, sin decisiones ni efectos inmediatos.",
+  "ambito": "internacional",
   "visiones": {
-   "izquierda": "La convivencia es un objetivo compartido, pero necesita derechos y políticas sociales, no solo mensajes. Una parte de la izquierda añade que la Jefatura del Estado debería ser elegida por los ciudadanos.",
-   "centro": "El mensaje encaja con el papel moderador que la Constitución asigna al Rey. Su efecto depende de que los partidos lo trasladen a su forma de actuar.",
-   "derecha": "La Corona cumple su función de símbolo de unidad y permanencia del Estado. Recordar lo que une a los españoles es útil en un momento de división política."
+   "izquierda": "El mensaje coincide con quienes piden límites al poder de los Gobiernos y de las grandes tecnológicas. El progreso debe medirse por la justicia y la paz que produce, no solo por su velocidad.",
+   "centro": "Es un mensaje moral, no un programa político, y cada lado puede encontrar en él algo propio. No propone medidas concretas sobre la tecnología ni sobre los conflictos.",
+   "derecha": "El Papa recuerda que ni el Estado ni la técnica sustituyen a la fe y a los valores. La innovación es positiva, pero necesita una base moral y el respeto a la dignidad de la persona."
   },
-  "posturas": [
-   {
-    "partido": "pp",
-    "postura": "a favor",
-    "argumento": "Respalda a la Corona y sus llamadas a la convivencia dentro de la Constitución."
-   },
-   {
-    "partido": "psoe",
-    "postura": "a favor",
-    "argumento": "Apoya el papel institucional de la Corona y suele compartir los mensajes de convivencia."
-   },
-   {
-    "partido": "vox",
-    "postura": "a favor",
-    "argumento": "Defiende la monarquía y la unidad nacional, aunque puede pedir mensajes más firmes sobre esta."
-   },
-   {
-    "partido": "sumar",
-    "postura": "con matices",
-    "argumento": "Comparte la idea de convivencia, pero es un espacio de tradición republicana."
-   },
-   {
-    "partido": "podemos",
-    "postura": "en contra",
-    "argumento": "Defiende la república y cuestiona el papel político de la Corona."
-   }
-  ],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: contenido de la felicitación",
-    "url": "https://www.europapress.es/nacional/noticia-casa-real-felicita-ano-nuevo-reivindica-convivencia-respeto-construccion-futuro-compartido-20270101131706.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: citas del mensaje de la Casa del Rey",
-    "url": "https://www.larazon.es/espana/casa-real-felicita-ano-nuevo-2027-nueva-apelacion-convivencia-espanoles_202701016b37a192ca3ee244ee122c92.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Palacio de la Zarzuela",
-  "aviso": null
- },
- "f212550b0d": {
-  "titular": "Cinco heridos por inhalación de humo, dos de ellos bebés, en un incendio en Benetússer (Valencia)",
-  "entradilla": "Un incendio en una vivienda de Benetússer ha dejado cinco heridos por inhalación de humo. Todos fueron trasladados al Hospital Doctor Peset de Valencia.",
-  "que_ha_pasado": [
-   "El fuego se produjo en una vivienda de la localidad.",
-   "Los heridos son una mujer de 33 años, una niña de un año y tres varones de 35, 14 y un año.",
-   "Los cinco fueron atendidos por inhalación de humo.",
-   "Todos fueron trasladados al Hospital Universitario Doctor Peset."
-  ],
-  "por_que_importa": "Afecta a las cinco personas heridas. Las fuentes consultadas no indican la causa del fuego ni la gravedad de los heridos.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "benetússer",
-   "valencia",
-   "incendio",
-   "emergencias"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Suceso local con cinco heridos y sin fallecidos.",
-  "ambito": "local",
-  "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "El Mundo: edades de los heridos",
-    "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html"
+    "descripcion": "20minutos, 1-1-2027: citas de la homilía.",
+    "url": "https://www.20minutos.es/internacional/papa-afirma-primera-homilia-2027-que-culto-poder-aceleracion-tecnologica-no-da-salvacion_7079614_0.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "20minutos: traslado al Hospital Doctor Peset",
-    "url": "https://www.20minutos.es/comunidad-valenciana/un-incendio-una-vivienda-benetusser-deja-cinco-heridos-por-inhalacion-humos-entre-ellos-dos-bebes_7079613_0.html"
+    "descripcion": "Heraldo de Aragón, 1-1-2027: mensaje sobre el 1 de enero.",
+    "url": "https://www.heraldo.es/noticias/internacional/2027/01/01/papa-leon-xiv-afirma-que-culto-poder-aceleracion-tecnologica-no-dan-salvacion-2081142.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Español, 1-1-2027: llamamiento a la paz.",
+    "url": "https://www.elespanol.com/mundo/europa/20270101/leon-xiv-advierte-culto-poder-aceleracion-tecnologica-ningun-modo-pueden-garantizar-salvacion/1003744513504_0.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "bomberos Valencia camión",
+  "busqueda_imagen": "Basílica San Pedro Vaticano",
   "aviso": null
  },
- "db5d959596": {
-  "titular": "Muere un niño de 18 meses tras caer a una piscina privada en Crevillent (Alicante)",
-  "entradilla": "El accidente ocurrió el jueves 31 de diciembre en un domicilio particular. Los sanitarios intentaron reanimarlo sin éxito.",
+ "535c2cf4b2": {
+  "titular": "Muere a los 82 años António Damásio, neurocientífico que estudió el papel de las emociones",
+  "entradilla": "El investigador portugués, premio Príncipe de Asturias, falleció en Nochevieja en Los Ángeles por complicaciones de una gripe A.",
   "que_ha_pasado": [
-   "El centro de urgencias (CICU) recibió el aviso hacia las 14:30.",
-   "Se movilizó una unidad del SAMU.",
-   "Cuando llegaron los sanitarios, el menor ya estaba fuera del agua.",
-   "Se le practicaron maniobras avanzadas de reanimación, pero falleció.",
-   "La autopsia deberá aclarar las circunstancias."
+   "Estudió cómo influyen las emociones en la toma de decisiones (El País).",
+   "El reconocimiento internacional le llegó en 1994 con el libro «El error de Descartes» (ABC).",
+   "Acercó al gran público conocimientos antes reservados a los especialistas (ABC)."
   ],
-  "por_que_importa": "Es una muerte infantil en un entorno doméstico. Las circunstancias están pendientes de la autopsia.",
-  "categoria": "sucesos",
-  "etiquetas": [
-   "crevillent",
-   "alicante",
-   "piscinas",
-   "seguridad infantil"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Suceso local con una víctima, sin efectos generales.",
-  "ambito": "local",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: aviso al CICU y actuación del SAMU",
-    "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/muere-nino-meses-caer-piscina-privada-alicante-20270101121628-nt.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Confidencial: maniobras de reanimación y autopsia",
-    "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2027-01-01/bebe-fallece-piscina-crevillent-1tna-1tps_4497012/"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Crevillent",
-  "aviso": null
- },
- "8816729ef6": {
-  "titular": "El 98577, primer premio del Cupón Extra de Navidad de la ONCE, con 90 premios de 600.000 euros",
-  "entradilla": "La ONCE ha celebrado este 1 de enero su primer sorteo extraordinario de 2027. Reparte 86 millones de euros en premios.",
-  "que_ha_pasado": [
-   "El primer premio es el 98577: 600.000 euros para cada uno de los 90 cupones, uno por serie.",
-   "El 29117 obtiene el primer premio adicional, de 60.000 euros al cupón.",
-   "El 10453 obtiene el segundo premio adicional, de 30.000 euros al cupón.",
-   "El sorteo reparte en total unos 86 millones de euros."
-  ],
-  "por_que_importa": "Interesa a quienes compraron un cupón para este sorteo.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "once",
-   "cupón extra de navidad",
-   "sorteos",
-   "loterías"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Solo tiene efectos para las personas premiadas.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "ABC: números premiados",
-    "url": "https://www.abc.es/loterias/once/sorteo-cupon-extra-navidad-once-hoy-directo-20270101093000-di.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: reparto del primer premio por series",
-    "url": "https://www.larazon.es/sociedad/98577-primer-premio-cupon-extra-navidad-once_202701016b377cd4e379b114e4ea9f80.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Español: importe total repartido",
-    "url": "https://www.elespanol.com/loterias/20270101/sorteo-cupon-extra-navidad-once-directo-horario-premios-resultados-seguir-sorteo-ano-nuevo/1003744512986_10.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "cupón ONCE quiosco",
-  "aviso": "Los números proceden de la prensa. Comprueba tu cupón en los canales oficiales de la ONCE antes de tirarlo o cobrarlo."
- },
- "568cce49ec": {
-  "titular": "Vera, nacida a las 00:00 en Majadahonda, es la primera bebé de 2027 en España",
-  "entradilla": "La niña nació en el Hospital Puerta de Hierro de Majadahonda (Madrid) y pesó 2,980 kilos. En la Comunitat Valenciana, Aitana Alejandra también nació con las campanadas.",
-  "que_ha_pasado": [
-   "Vera nació a las 00:00 del 1 de enero en un hospital público madrileño.",
-   "Pesó 2,980 kilos.",
-   "20minutos incluye también entre los primeros bebés del año a Aitana Alejandra, nacida en Valencia.",
-   "Un minuto después de las campanadas nació otro bebé en Almería."
-  ],
-  "por_que_importa": "Es una noticia de celebración, sin efectos prácticos para el resto de la población.",
-  "categoria": "sociedad",
-  "etiquetas": [
-   "nacimientos",
-   "año nuevo",
-   "majadahonda",
-   "hospital puerta de hierro"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Curiosidad de Año Nuevo sin efectos prácticos.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "Europa Press: hora, hospital y peso",
-    "url": "https://www.europapress.es/sociedad/noticia-vera-nina-nacida-madrid-primera-bebe-espanola-2025-20270101121102.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: nacimientos de Madrid y Valencia",
-    "url": "https://www.20minutos.es/nacional/vera-primera-bebe-nacida-2027-espana_7079595_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El Mundo: nacimiento en Almería un minuto después",
-    "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "Hospital Puerta de Hierro Majadahonda",
-  "aviso": null
- },
- "25142ccff9": {
-  "titular": "«La bola negra» llega a Movistar Plus tras ser la segunda película española más taquillera, según El País",
-  "entradilla": "La película de Javier Calvo y Javier Ambrossi está disponible en la plataforma desde el 1 de enero. Representa a España en la carrera por los Óscar.",
-  "que_ha_pasado": [
-   "La película, producción original de Movistar Plus, se estrena en la plataforma en exclusiva para España.",
-   "Según El País, es el segundo título más taquillero del cine español, por detrás de «Ocho apellidos vascos».",
-   "La Academia de Cine la seleccionó para representar a España en los próximos Óscar.",
-   "También destaca en la temporada de premios internacionales."
-  ],
-  "por_que_importa": "Una de las películas españolas con más público en salas pasa a poder verse en casa, mediante suscripción.",
+  "por_que_importa": "Sus estudios ayudaron a entender que la razón y las emociones trabajan juntas, una idea que llegó también al público general.",
   "categoria": "cultura",
   "etiquetas": [
-   "cine español",
-   "la bola negra",
-   "javier calvo",
-   "javier ambrossi",
-   "movistar plus"
+   "antónio damásio",
+   "neurociencia",
+   "ciencia",
+   "obituario",
+   "premio príncipe de asturias"
   ],
-  "impacto": 2,
-  "impacto_motivo": "Interesa al público del cine, sin efectos sociales generales.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: llegada a la plataforma y datos de taquilla",
-    "url": "https://elpais.com/television/2026-12-31/la-bola-negra-llega-este-1-de-enero-a-movistar-plus-tras-batir-record-de-taquilla-en-espana.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: estreno y selección para los Óscar",
-    "url": "https://www.mundodeportivo.com/elotromundo/television/20270101/1004268861/llega-hoy-1-enero-2027-movistar-plus-estreno-espanol-esperado-perfecta-ver-sola-tarde-tvp-dct.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "sala de cine butacas",
-  "aviso": null
- },
- "31fab98154": {
-  "titular": "El jefe de Ducati dice que Marc Márquez renunció a seguir compitiendo pese al dinero que podía ganar",
-  "entradilla": "Davide Tardozzi afirma que el equipo entendió la retirada del piloto y que «no le interesaba» el dinero. Márquez anunció su adiós en el Gran Premio de Valencia de 2026.",
-  "que_ha_pasado": [
-   "Marc Márquez se retiró tras ganar su décimo título mundial.",
-   "Las lesiones y la diplopia, un problema de visión doble, motivaron su decisión, según Mundo Deportivo.",
-   "Tardozzi cuenta que el piloto sufrió mucho en las últimas carreras y que tras Indonesia «estaba agotado».",
-   "El responsable de Ducati sostiene que habría podido ganar muchos millones si hubiera continuado."
-  ],
-  "por_que_importa": "Aporta la versión de su equipo sobre la retirada de uno de los pilotos con más títulos del motociclismo.",
-  "categoria": "deportes",
-  "etiquetas": [
-   "marc márquez",
-   "ducati",
-   "motogp",
-   "davide tardozzi",
-   "motociclismo"
-  ],
-  "impacto": 2,
-  "impacto_motivo": "Son declaraciones deportivas sin efectos fuera del motociclismo.",
+  "impacto": 3,
+  "impacto_motivo": "Pérdida de una figura influyente de la ciencia, sin efectos prácticos inmediatos.",
   "ambito": "internacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "AS: entrevista al jefe del equipo oficial de Ducati",
-    "url": "https://as.com/motor/motociclismo/a-marquez-no-le-interesaba-el-dinero-f202701-n/"
+    "descripcion": "El País, 1-1-2027: trayectoria y campo de estudio.",
+    "url": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html"
    },
    {
     "tipo": "prensa",
-    "descripcion": "Mundo Deportivo: declaraciones de Tardozzi y contexto de la retirada",
-    "url": "https://www.mundodeportivo.com/motor/motogp/20261231/1004268592/davide-tardozzi-capo-ducati-oficial-marc-marquez-dijo-haber-seguido-compitiendo-otros-dos-anos-haberse-embolsado-millones-dinero-no-le-interesaba.html"
+    "descripcion": "La Vanguardia, 1-1-2027: lugar y causa de la muerte.",
+    "url": "https://www.lavanguardia.com/vida/20270101/11720562/muere-neurocientifico-portugues-antonio-damasio-premio-principe-asturias.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC, 1-1-2027: fecha de la muerte y obra.",
+    "url": "https://www.abc.es/sociedad/muere-antonio-damasio-neurocientifico-portugues-unio-razon-20270101201812-nt.html"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Marc Márquez Ducati",
-  "aviso": "Es la versión del jefe del equipo; las fuentes consultadas no recogen nuevas declaraciones del piloto."
+  "busqueda_imagen": "António Damásio",
+  "aviso": null
  },
- "dd91e954d8": {
-  "titular": "Antena 3 tarda más de 40 minutos en entregar por teléfono 100.000 euros en las Campanadas",
-  "entradilla": "Cristina Pedroche y Alberto Chicote hicieron más de 50 llamadas sin respuesta durante el programa. El premio fue para un hombre de Extremadura.",
+ "98db2c6266": {
+  "titular": "Los Mossos controlan los accesos a una «rave» sin autorización en la Granja d'Escarp (Lleida)",
+  "entradilla": "La policía catalana vigila desde fuera una fiesta con cientos de asistentes y trata de identificar a los organizadores. No se han registrado incidentes.",
   "que_ha_pasado": [
-   "El concurso telefónico «Campanadas a lo grande» repartía 100.000 euros a una persona.",
-   "Los presentadores tardaron más de 40 minutos en lograr que alguien respondiera, según varios medios.",
-   "Hubo más de 50 intentos fallidos, según Diario de Sevilla.",
-   "El ganador fue un hombre de Extremadura."
+   "La fiesta se celebra en un paraje apartado a las afueras del municipio (El Confidencial).",
+   "Los agentes han acordonado los accesos para evitar que lleguen más personas (20minutos).",
+   "Hay cientos de asistentes, españoles y extranjeros (El Debate).",
+   "No consta ningún altercado ni aviso de seguridad ciudadana (La Vanguardia)."
   ],
-  "por_que_importa": "Es una anécdota televisiva de la Nochevieja, sin efectos prácticos salvo para el ganador.",
-  "categoria": "corazon",
+  "por_que_importa": "Afecta a los vecinos de la zona y plantea cómo actuar ante fiestas sin permiso cuando no hay incidentes.",
+  "categoria": "sucesos",
   "etiquetas": [
-   "campanadas",
-   "cristina pedroche",
-   "alberto chicote",
-   "atresmedia",
-   "televisión"
+   "mossos d'esquadra",
+   "lleida",
+   "granja d'escarp",
+   "fiesta ilegal",
+   "seguridad"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Hecho local, sin heridos ni altercados.",
+  "ambito": "local",
+  "visiones": {
+   "izquierda": "Controlar los accesos sin cargar evita heridos y es proporcionado si no hay incidentes. La respuesta debe centrarse en los organizadores y en la seguridad de los asistentes.",
+   "centro": "La contención reduce riesgos, pero la norma debe cumplirse. Habrá que ver si se identifica a los responsables y si hay daños en el terreno.",
+   "derecha": "Una fiesta sin permiso no debería poder celebrarse mientras otros negocios cumplen la ley. Si no hay desalojo ni sanciones, el mensaje es que incumplir sale gratis."
+  },
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "La Vanguardia, 1-1-2027: ausencia de altercados.",
+    "url": "https://www.lavanguardia.com/local/lleida/20270101/11720570/mossos-vigilan-accesos-rave-autorizacion-granja-d-escarp.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "20minutos, 1-1-2027: cierre de accesos y búsqueda de organizadores.",
+    "url": "https://www.20minutos.es/cataluna/lleida/los-mossos-d-esquadra-acordonan-todos-los-accesos-una-rave-ilegal-lleida-para-evitar-que-acudan-mas-personas_7079666_0.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "El Debate, 1-1-2027: número y procedencia de los asistentes.",
+    "url": "https://www.eldebate.com/espana/cataluna/20270101/mossos-vigilan-rave-ilegal-cientos-asistentes-espanoles-extranjeros-granja-descarp-lerida_497261.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Granja d'Escarp",
+  "aviso": null
+ },
+ "deab615b4c": {
+  "titular": "Muere a los 83 años Julio Segura, presidente de la CNMV entre 2007 y 2012",
+  "entradilla": "El economista dirigió el supervisor de los mercados durante la crisis financiera de 2008. La CNMV comunicó su fallecimiento este viernes.",
+  "que_ha_pasado": [
+   "Entró en la CNMV como consejero un año antes de presidirla (ABC).",
+   "Fue consejero del Banco de España durante 16 años (Cinco Días).",
+   "También fue dirigente del PCE (Diario de Sevilla).",
+   "El Debate le atribuye la modernización del organismo."
+  ],
+  "por_que_importa": "Ocupó puestos clave en la supervisión de los mercados y del sistema financiero durante una etapa de crisis.",
+  "categoria": "economia",
+  "etiquetas": [
+   "julio segura",
+   "cnmv",
+   "banco de españa",
+   "obituario",
+   "mercados"
+  ],
+  "impacto": 2,
+  "impacto_motivo": "Fallecimiento de una figura relevante de la economía pública, sin efectos prácticos.",
+  "ambito": "nacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "oficial",
+    "descripcion": "Mensaje de condolencia de la CNMV en redes sociales. Se conoce por la prensa.",
+    "url": null
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "Cinco Días, 1-1-2027: cargos en la CNMV y el Banco de España.",
+    "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-01/muere-julio-segura-expresidente-de-la-cnmv-a-los-83-anos.html"
+   },
+   {
+    "tipo": "prensa",
+    "descripcion": "ABC, 1-1-2027: comunicado de la CNMV y trayectoria.",
+    "url": "https://www.abc.es/economia/muere-julio-segura-expresidente-cnmv-anos-20270101175529-nt.html"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "CNMV Madrid edificio",
+  "aviso": null
+ },
+ "5a222c615c": {
+  "titular": "Cristiano Ronaldo no marca en la derrota del Al Nassr ante el Al Hilal y sigue en 992 goles",
+  "entradilla": "El delantero portugués fue sustituido por decisión técnica. La derrota aleja a su equipo del título, según AS.",
+  "que_ha_pasado": [
+   "El Al Nassr perdió contra el Al Hilal.",
+   "Cristiano no terminó el partido. AS atribuye el cambio a una decisión técnica.",
+   "El futbolista se queda en 992 goles."
+  ],
+  "por_que_importa": "Interesa a los aficionados al fútbol: el jugador está a ocho goles de los 1.000.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "cristiano ronaldo",
+   "al nassr",
+   "al hilal",
+   "fútbol"
   ],
   "impacto": 1,
-  "impacto_motivo": "Curiosidad televisiva sin efectos sociales.",
+  "impacto_motivo": "Resultado deportivo sin efectos sociales.",
+  "ambito": "internacional",
+  "visiones": null,
+  "posturas": [],
+  "pruebas": [
+   {
+    "tipo": "prensa",
+    "descripcion": "AS, 1-1-2027: resultado, sustitución y cifra de goles.",
+    "url": "https://as.com/futbol/internacional/cristiano-doble-ko-f202701-n/"
+   }
+  ],
+  "registro": [],
+  "sugerencia_registro": null,
+  "busqueda_imagen": "Al Nassr stadium Riyadh",
+  "aviso": "Información de una sola fuente, que no detalla el marcador en el material consultado."
+ },
+ "acf72decfc": {
+  "titular": "Trent Alexander-Arnold, con una sobrecarga, es baja casi segura del Real Madrid ante el Getafe",
+  "entradilla": "El defensa inglés tiene molestias en la pierna derecha y muy pocas opciones de jugar, según AS. Tampoco estará Huijsen.",
+  "que_ha_pasado": [
+   "Trent sufre una sobrecarga en la pierna derecha.",
+   "AS considera que tiene «escasísimas opciones» de llegar al partido.",
+   "Huijsen está en la recta final de su recuperación y tampoco llega."
+  ],
+  "por_que_importa": "Interesa a los aficionados: el Real Madrid pierde dos defensas para su próximo partido contra el Getafe.",
+  "categoria": "deportes",
+  "etiquetas": [
+   "real madrid",
+   "trent alexander-arnold",
+   "dean huijsen",
+   "getafe",
+   "fútbol"
+  ],
+  "impacto": 1,
+  "impacto_motivo": "Información deportiva sin efectos sociales.",
   "ambito": "nacional",
   "visiones": null,
   "posturas": [],
   "pruebas": [
    {
     "tipo": "prensa",
-    "descripcion": "Diario de Sevilla: número de intentos, duración y ganador",
-    "url": "https://www.diariodesevilla.es/television/cristina-pedroche-alberto-chicote-regalan_0_2008855215.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "El País: desarrollo del concurso de Atresmedia",
-    "url": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html"
+    "descripcion": "AS, 1-1-2027: estado físico de los dos jugadores.",
+    "url": "https://as.com/futbol/primera/sin-trent-ante-el-getafe-f202701-n/"
    }
   ],
   "registro": [],
   "sugerencia_registro": null,
-  "busqueda_imagen": "Puerta del Sol reloj Nochevieja",
-  "aviso": null
- },
- "4240760724": {
-  "titular": "Laura Escanes presenta las Campanadas de TV3 con un vestido inspirado en la modista Asunción Bastida",
-  "entradilla": "El diseño, de Ze García, toma como referencia la alta costura de los años 50. Eran las cuartas Campanadas de Escanes.",
-  "que_ha_pasado": [
-   "Laura Escanes despidió el año en TV3.",
-   "El vestido es de Ze García, con quien repite por segunda vez.",
-   "Se inspira en la alta costura de los años 50 y en la diseñadora catalana Asunción Bastida.",
-   "Bastida es protagonista de una exposición en Barcelona, según La Razón."
-  ],
-  "por_que_importa": "Recupera la figura de una creadora de la moda española del siglo XX. No tiene efectos prácticos.",
-  "categoria": "corazon",
-  "etiquetas": [
-   "laura escanes",
-   "campanadas",
-   "tv3",
-   "moda",
-   "asunción bastida"
-  ],
-  "impacto": 1,
-  "impacto_motivo": "Curiosidad de moda y televisión sin efectos sociales.",
-  "ambito": "nacional",
-  "visiones": null,
-  "posturas": [],
-  "pruebas": [
-   {
-    "tipo": "prensa",
-    "descripcion": "20minutos: diseñador e inspiración del vestido",
-    "url": "https://www.20minutos.es/mujer/moda/laura-escanes-glamour-alta-costura-espanola-campanadas-2026-vestido-inspirado-50_7079148_0.html"
-   },
-   {
-    "tipo": "prensa",
-    "descripcion": "La Razón: trayectoria de Asunción Bastida y exposición",
-    "url": "https://www.larazon.es/lifestyle/moda/asuncion-bastida-chanel-espanola-que-vistio-lola-flores-novia-inspirado-vestido-laura-escanes-campanadas_202701016b36e4b6a7447d0a78d067c6.html"
-   }
-  ],
-  "registro": [],
-  "sugerencia_registro": null,
-  "busqueda_imagen": "alta costura años 50 vestido",
-  "aviso": null
+  "busqueda_imagen": "Estadio Santiago Bernabéu",
+  "aviso": "Información de una sola fuente. El club no la ha confirmado en el material consultado."
  }
 }
