@@ -92,10 +92,12 @@ def integrar() -> None:
         seguimiento.aplicar(registro, n)
         edicion["noticias"].append(n)
         ok += 1
+    # Se reintentan las fotos que faltan, de esta edición y de las anteriores
+    fotos = imagenes.completar(edicion["noticias"])
     seguimiento.guardar(registro)
     publicar.guardar_edicion(edicion)
     publicar.copiar_estaticos()
-    print(f"{ok} noticias nuevas integradas; {len(edicion['noticias'])} vigentes.")
+    print(f"{ok} noticias nuevas integradas; {len(edicion['noticias'])} vigentes; {fotos} fotos recuperadas en los reintentos.")
 
 
 def main() -> None:
