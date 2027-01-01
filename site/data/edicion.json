@@ -1,1165 +1,6 @@
 {
- "actualizado": "2026-12-31T20:26:12+00:00",
+ "actualizado": "2027-01-01T06:56:15+00:00",
  "noticias": [
-  {
-   "titular": "Trump reúne a gobiernos latinoamericanos afines un día después del ataque a Cuba y dice que seguirá",
-   "entradilla": "El presidente de Estados Unidos defendió el bombardeo de La Habana ante una quincena de gobiernos aliados. En la ONU, socios de la OTAN se sumaron a las críticas.",
-   "que_ha_pasado": [
-    "La reunión fue la del Escudo de las Américas, con una quincena de gobiernos afines (elDiario.es).",
-    "Trump afirmó: «Nunca pediremos permiso por defendernos» y «Vamos a seguir» (elDiario.es).",
-    "La ONU, Reino Unido y Francia cuestionan la legalidad de los bombardeos y advierten del riesgo de una escalada (La Razón).",
-    "La Casa Blanca alega una amenaza militar de La Habana, pero no ha aportado pruebas (La Razón y elDiario.es).",
-    "Putin llamó al presidente cubano, Miguel Díaz-Canel, para condenar el ataque (El Español)."
-   ],
-   "por_que_importa": "Estados Unidos no descarta más acciones y sus aliados europeos discrepan de la base legal del ataque. En España, el asunto también separa a PNV y PSE-EE, según El Correo.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "donald trump",
-    "cuba",
-    "estados unidos",
-    "onu",
-    "otan",
-    "escudo de las américas"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Un ataque militar entre Estados con riesgo de escalada y división entre aliados de la OTAN.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Atacar otro país sin pruebas públicas de una amenaza ni aval de la ONU vulnera el derecho internacional. Si se acepta, cualquier potencia puede invocar el mismo argumento.",
-    "centro": "Un Estado puede defenderse de una amenaza real, pero debe acreditarla. Falta que Washington enseñe sus pruebas y que se aclare qué busca con la operación.",
-    "derecha": "El régimen cubano es una dictadura aliada de rivales de Occidente y Estados Unidos tiene derecho a proteger su seguridad. El respaldo de varios gobiernos de la región muestra que no actúa sin apoyos."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Feijóo ha pedido a Trump contención y respeto al derecho internacional."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Estimación: rechazaría una acción militar sin aval de la ONU. España firmó el comunicado europeo que pide evitar nuevas acciones."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Abascal ha apoyado las acciones que limiten la capacidad ofensiva del régimen cubano."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Estimación: condenaría el ataque como una violación del derecho internacional."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Estimación: lo consideraría una agresión y pediría una respuesta más dura de España y la UE."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: reunión del Escudo de las Américas y declaraciones de Trump",
-     "url": "https://www.eldiario.es/internacional/trump-exhibe-desafiante-aliados-latinoamericanos-ataque-ilegal-cuba-pediremos-permiso-defendernos_1_13765509.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: dudas de la ONU, Reino Unido y Francia",
-     "url": "https://www.larazon.es/internacional/trump-acorralado-dudas-ataque-cuba_202612296b34230da7447d0a78ce3501.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español: debate en la ONU y llamada de Putin",
-     "url": "https://www.elespanol.com/mundo/20261229/trump-queda-solo-onu-socios-otan-suman-criticas-rusia-china-iran-ataque-cuba/1003744510827_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: declaraciones de Trump ante sus aliados",
-     "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Correo: diferencias entre PNV y PSE-EE",
-     "url": "https://www.elcorreo.com/politica/ataque-trump-cuba-abre-nueva-brecha-pnv-20261229000634-nt.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "United Nations Security Council chamber",
-   "aviso": null,
-   "id": "7bbcfd3c6a",
-   "fecha": "2026-12-30T06:55:50+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su ataque contra Cuba",
-     "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El ataque de Trump a Cuba consolida una nueva era de peligro",
-     "url": "https://cincodias.elpais.com/opinion/2026-12-30/el-ataque-de-trump-a-cuba-consolida-una-nueva-era-de-peligro.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Trump se exhibe desafiante junto a sus aliados latinoamericanos tras el ataque ilegal a Cuba: \"Nunca pediremos permiso por defendernos\"",
-     "url": "https://www.eldiario.es/internacional/trump-exhibe-desafiante-aliados-latinoamericanos-ataque-ilegal-cuba-pediremos-permiso-defendernos_1_13765509.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El ataque de Trump a Cuba abre una nueva brecha entre PNV y PSE-EE",
-     "url": "https://www.elcorreo.com/politica/ataque-trump-cuba-abre-nueva-brecha-pnv-20261229000634-nt.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump se queda solo en la ONU: sus socios de la OTAN se suman a las críticas de Rusia, China e Irán por su ataque a Cuba",
-     "url": "https://www.elespanol.com/mundo/20261229/trump-queda-solo-onu-socios-otan-suman-criticas-rusia-china-iran-ataque-cuba/1003744510827_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Trump, acorralado por las dudas sobre el ataque a Cuba",
-     "url": "https://www.larazon.es/internacional/trump-acorralado-dudas-ataque-cuba_202612296b34230da7447d0a78ce3501.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El ataque de Trump socava el 'trono' de la cerveza española en Cuba",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ataque-trump-socava-trono-cerveza-espanola-cuba_7078764_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump envía una carta al Congreso para notificar el ataque a Cuba del pasado lunes",
-     "url": "https://theobjective.com/internacional/2026-12-30/trump-carta-congreso-ataque-cuba/"
-    },
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
-     "url": "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Cuba: ¿ahogará Trump la democratización desde dentro?",
-     "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261231/11719603/cuba-ahogara-trump-democratizacion.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump notificó al Congreso de EE. UU. del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/30/trump-notifico-congreso-ee-uu-ataque-cuba-un-dia-despues-bombardeo-pero-dentro-tiempo-estipulado-2081056.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Trump envía una carta al Congreso para notificar el ataque a Cuba del pasado lunes",
-     "url": "https://www.eldebate.com/internacional/20261230/trump-envia-carta-congreso-notificar-ataque-cuba-pasado-lunes_496828.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 5,
-    "derecha": 5
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg/1280px-United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Jdforrester",
-    "licencia": "CC BY 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El gasto en pensiones contributivas marca un récord y supera los 200.000 millones de euros al año",
-   "entradilla": "La Seguridad Social destinó en diciembre 14.610 millones de euros a estas pensiones, un 6,2 % más que un año antes.",
-   "que_ha_pasado": [
-    "La nómina de diciembre fue de 14.610 millones de euros, un máximo (El País y La Vanguardia).",
-    "El aumento interanual fue del 6,26 % (La Vanguardia).",
-    "El gasto del año rebasa los 200.000 millones de euros (El País).",
-    "Las jubilaciones demoradas son ya el 11,3 % de las nuevas altas (La Vanguardia)."
-   ],
-   "por_que_importa": "Afecta a los pensionistas, que cobran esas prestaciones, y a los trabajadores y contribuyentes que las financian.",
-   "categoria": "economia",
-   "etiquetas": [
-    "pensiones",
-    "seguridad social",
-    "gasto público",
-    "jubilación"
-   ],
-   "impacto": 8,
-   "impacto_motivo": "Las pensiones llegan a millones de hogares y son una de las mayores partidas del gasto público.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "El aumento refleja que las pensiones protegen a los mayores frente a la pérdida de poder adquisitivo. La solución es reforzar los ingresos con empleo y cotizaciones, no recortar prestaciones.",
-    "centro": "Hay más gasto y también más gente que retrasa su jubilación, lo que alivia el sistema. Para juzgar su sostenibilidad hay que comparar el gasto con los ingresos por cotizaciones, un dato que estas informaciones no detallan.",
-    "derecha": "Un gasto que crece más de un 6 % al año presiona las cuentas públicas y carga a los trabajadores jóvenes. Hacen falta reformas que garanticen las pensiones futuras sin subir más las cotizaciones."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Estimación: defendería mantener el poder adquisitivo de las pensiones y pediría revisar la sostenibilidad del sistema."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Estimación: presentaría el dato como resultado de la revalorización de las pensiones y destacaría las jubilaciones demoradas."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Estimación: apoyaría proteger las pensiones, pero pediría recortar otras partidas de gasto."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Estimación: defendería el gasto en pensiones y pediría más ingresos de las rentas altas."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Estimación: reclamaría subir más las pensiones mínimas."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "datos",
-     "descripcion": "Nómina de pensiones contributivas de diciembre de 2026, publicada por la Seguridad Social",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: gasto anual y nómina de diciembre",
-     "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: aumento interanual y jubilaciones demoradas",
-     "url": "https://www.lavanguardia.com/economia/20261229/11718686/cuanto-jubilado-medio-cobra-espana.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Seguridad Social edificio España",
-   "aviso": null,
-   "id": "7a3f74c811",
-   "fecha": "2026-12-30T06:55:51+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
-     "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El gasto en pensiones marca nuevo récord en diciembre tras crecer un 6,26%, hasta 14.610 millones",
-     "url": "https://www.lavanguardia.com/economia/20261229/11718686/cuanto-jubilado-medio-cobra-espana.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
-     "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Se cumplen 25 años del fin del servicio militar obligatorio en España",
-   "entradilla": "El Gobierno anunció en marzo de 2001 el final de la mili. El entonces ministro de Defensa, Federico Trillo, recuerda que quedó suspendida, no abolida.",
-   "que_ha_pasado": [
-    "Trillo anticipó el final el 9 de marzo de 2001 con la frase «Señoras y señores, se acaba la mili» (Europa Press).",
-    "Fue el fin de más de dos siglos de reclutamiento obligatorio (Europa Press).",
-    "En el último sorteo entraron con destino 90.625 jóvenes (Europa Press).",
-    "Trillo recuerda que el servicio quedó «suspendido» y no abolido (Heraldo de Aragón).",
-    "Un teniente general consultado ve «impensable» recuperarlo. Un comandante cree que podría beneficiar más a la sociedad que a las Fuerzas Armadas (La Razón)."
-   ],
-   "por_que_importa": "La mili marcó a generaciones de jóvenes. Que esté suspendida y no abolida influye en cómo podría plantearse su regreso.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "servicio militar",
-    "defensa",
-    "fuerzas armadas",
-    "federico trillo",
-    "insumisión"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Es un aniversario sin efectos inmediatos, aunque toca un debate que afecta a los jóvenes.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "El fin de la mili fue también un logro de los insumisos y objetores que se negaron a hacerla. Recuperarla quitaría libertad a los jóvenes; la defensa debe ser profesional y voluntaria.",
-    "centro": "El modelo profesional sustituyó a uno muy contestado. Si se reabre el debate, conviene separar dos cosas: qué necesitan las Fuerzas Armadas y qué se busca para la sociedad.",
-    "derecha": "Un Gobierno del PP cerró la mili y dio paso a un ejército profesional. Algunos creen que un servicio a la nación reforzaría la disciplina y el compromiso; otros prefieren invertir en profesionales."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: historia del fin de la mili y último sorteo",
-     "url": "https://www.europapress.es/nacional/noticia-25-anos-servicio-militar-obligatorio-insumision-calles-acaba-mili-trillo-20261229092048.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: recuerdos de Federico Trillo",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/25-anos-sin-servicio-militar-obligatorio-insumision-calles-acaba-mili-trillo-2080732.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: opinión de dos militares sobre su regreso",
-     "url": "https://www.larazon.es/espana/defensa/25-anos-mili-espana-que-opinan-militares-recuperarla_202612296b33a610a7447d0a78cdc657.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "soldados Ejército de Tierra España",
-   "aviso": null,
-   "id": "eda7eb12f5",
-   "fecha": "2026-12-30T06:55:51+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "25 años sin servicio militar obligatorio: de la insumisión en las calles al \"se acaba la mili\" de Trillo",
-     "url": "https://www.europapress.es/nacional/noticia-25-anos-servicio-militar-obligatorio-insumision-calles-acaba-mili-trillo-20261229092048.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "25 años sin servicio militar obligatorio: de la insumisión en las calles al \"se acaba la mili\" de Trillo",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/29/25-anos-sin-servicio-militar-obligatorio-insumision-calles-acaba-mili-trillo-2080732.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "25 años sin mili en España: ¿qué opinan los militares sobre recuperarla?",
-     "url": "https://www.larazon.es/espana/defensa/25-anos-mili-espana-que-opinan-militares-recuperarla_202612296b33a610a7447d0a78cdc657.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Soldado_reemplazo.jpg/1280px-Soldado_reemplazo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "P4K1T0",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Soldado_reemplazo.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Asamblea de Murcia aprueba, con los votos de PP y Vox, rebajar las multas por contaminar el Mar Menor",
-   "entradilla": "La reforma de la Ley del Mar Menor salió adelante este martes. El PSOE anuncia que la llevará a los tribunales.",
-   "que_ha_pasado": [
-    "Las sanciones bajan entre un 40 % y un 80 %, según El País. El Español habla de hasta 4.000 euros de reducción y de una adaptación a la norma estatal.",
-    "Vox exigía el cambio para apoyar los presupuestos regionales (El País).",
-    "El 29 de diciembre se declaró día hábil en la Asamblea para aprobarla antes de fin de año (elDiario.es).",
-    "El PSOE recurrirá la reforma ante los tribunales (El Español).",
-    "Podemos critica que se elimina el castigo que afectaba al acceso a subvenciones de la agroindustria que contamina (El Español)."
-   ],
-   "por_que_importa": "Cambia lo que pagan quienes contaminan la laguna y afecta a agricultores, vecinos y a la protección de este espacio.",
-   "categoria": "medioambiente",
-   "etiquetas": [
-    "mar menor",
-    "murcia",
-    "pp",
-    "vox",
-    "sanciones",
-    "agricultura"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Modifica la protección de un espacio natural clave para la Región de Murcia.",
-   "ambito": "autonomico",
-   "visiones": {
-    "izquierda": "Bajar las multas abarata contaminar una laguna muy dañada. Hacerlo a cambio de unos presupuestos y en plenas fiestas pone la negociación política por delante del medio ambiente.",
-    "centro": "Ajustar las multas a la norma estatal puede ser razonable si siguen disuadiendo. La clave será medir los vertidos y las sanciones cobradas antes y después del cambio.",
-    "derecha": "Igualar las multas a la norma estatal evita castigar más a los agricultores murcianos que a otros. Se puede proteger la laguna con sanciones proporcionadas y sin ahogar al campo."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Ha votado la reforma, que adapta las multas a la norma estatal."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Llevará la reforma a los tribunales."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Exigió el cambio para apoyar los presupuestos regionales."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Estimación: la vería como un retroceso en la protección de la laguna."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Critica que se elimine el castigo ligado al acceso a subvenciones de la agroindustria que contamina."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: porcentajes de rebaja y acuerdo presupuestario",
-     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-29/pp-y-vox-rebajan-las-sanciones-por-contaminar-el-mar-menor-entre-un-40-y-un-80.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: votación y calendario de la Asamblea",
-     "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Español: adaptación a la norma estatal y reacciones",
-     "url": "https://www.elespanol.com/espana/20261229/pp-vox-modifican-ley-mar-menor-adaptar-multas-norma-estatal-reduccion/1003744510615_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "medida",
-    "titulo": "Reforma de las sanciones de la Ley del Mar Menor (Región de Murcia)",
-    "motivo": "Cambia las multas por contaminar y el PSOE anuncia un recurso judicial; conviene seguir sus efectos y el pleito."
-   },
-   "busqueda_imagen": "Mar Menor laguna Murcia",
-   "aviso": "Los medios describen la rebaja de forma distinta: unos dan porcentajes y otros un importe máximo.",
-   "id": "9c3d4c3a08",
-   "fecha": "2026-12-30T06:55:51+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "PP y Vox rebajan las sanciones por contaminar el Mar Menor entre un 40% y un 80%",
-     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-29/pp-y-vox-rebajan-las-sanciones-por-contaminar-el-mar-menor-entre-un-40-y-un-80.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "PP y Vox rebajan las sanciones por contaminar el Mar Menor",
-     "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "PP y Vox modifican la Ley del Mar Menor para adaptar las multas a la norma estatal con hasta 4.000€ de reducción",
-     "url": "https://www.elespanol.com/espana/20261229/pp-vox-modifican-ley-mar-menor-adaptar-multas-norma-estatal-reduccion/1003744510615_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 0,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mar_Menor._Vista_a%C3%A9rea.jpg/1280px-Mar_Menor._Vista_a%C3%A9rea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Jose A.",
-    "licencia": "CC BY 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Mar_Menor._Vista_a%C3%A9rea.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Los cargos de la luz bajarán un 5,6 % y los peajes un 4,2 % en 2027",
-   "entradilla": "El BOE ha publicado los costes regulados definitivos de la electricidad. El efecto en el recibo será limitado.",
-   "que_ha_pasado": [
-    "Los cargos eléctricos se reducen un 5,6 % y los peajes un 4,2 % (Cinco Días).",
-    "La rebaja se explica por una menor deuda pendiente del sistema y por la previsión de recaudar más (Cinco Días).",
-    "Baja con ello la parte fija de la factura (Heraldo de Aragón).",
-    "Estos costes suponen entre el 10 % y el 15 % del recibo (Heraldo de Aragón)."
-   ],
-   "por_que_importa": "Hogares y empresas pagarán algo menos por la parte regulada. El total seguirá dependiendo sobre todo del precio de la energía.",
-   "categoria": "economia",
-   "etiquetas": [
-    "electricidad",
-    "factura de la luz",
-    "peajes",
-    "cargos",
-    "boe"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Llega a casi todos los hogares, pero con un efecto pequeño en el recibo.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Es un alivio para los hogares y muestra que reducir la deuda eléctrica acaba bajando el recibo. Falta que la bajada llegue más a las familias vulnerables.",
-    "centro": "La rebaja es real, pero pequeña en el total de la factura. Conviene comprobar en unos meses si la recaudación prevista se cumple y no reaparece un déficit.",
-    "derecha": "Bajar costes regulados va en la buena dirección para familias e industria. Para notar un alivio mayor habría que reducir también los impuestos y garantizar una energía barata y estable."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Estimación: valoraría la bajada, pero la vería insuficiente y pediría menos impuestos en la factura."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Estimación: la presentaría como fruto de la reducción de la deuda del sistema."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Estimación: pediría rebajas mayores y criticaría los costes de la política energética."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Estimación: la apoyaría y pediría más protección para los hogares vulnerables."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Estimación: la vería corta y reclamaría más control público sobre las eléctricas."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Costes regulados de la electricidad para 2027, publicados en el BOE según Cinco Días y Heraldo de Aragón",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Cinco Días: porcentajes y motivos de la rebaja",
-     "url": "https://cincodias.elpais.com/companias/2026-12-29/los-cargos-electricos-bajaran-un-56-en-2027-y-los-peajes-se-reduciran-un-42.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: peso de estos costes en el recibo",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/30/parte-fija-factura-luz-bajara-2027-recorte-cargos-peajes-2080762.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: cambios en la factura desde enero",
-     "url": "https://www.larazon.es/tecnologia-consumo/factura-luz-cambia-enero-baja-peajes-cargos-como-calcularlo_202612306b3401bd187d0d4959c387c4.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "torre eléctrica alta tensión España",
-   "aviso": null,
-   "id": "e8baa5314e",
-   "fecha": "2026-12-30T06:55:52+00:00",
-   "fuentes": [
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Los cargos eléctricos bajarán un 5,6% en 2027 y los peajes se reducirán un 4,2%",
-     "url": "https://cincodias.elpais.com/companias/2026-12-29/los-cargos-electricos-bajaran-un-56-en-2027-y-los-peajes-se-reduciran-un-42.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La parte fija de la factura de la luz bajará en 2027 por el recorte de cargos y peajes",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/30/parte-fija-factura-luz-bajara-2027-recorte-cargos-peajes-2080762.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La factura de la luz cambia en enero: qué baja en los peajes y cargos y cómo calcularlo",
-     "url": "https://www.larazon.es/tecnologia-consumo/factura-luz-cambia-enero-baja-peajes-cargos-como-calcularlo_202612306b3401bd187d0d4959c387c4.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/M-torre-de-alta-tension-sandoval-de-la-reina-julio-2025-a.jpg/1280px-M-torre-de-alta-tension-sandoval-de-la-reina-julio-2025-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "MottaW",
-    "licencia": "CC BY 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:M-torre-de-alta-tension-sandoval-de-la-reina-julio-2025-a.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El presidente de Ceuta eleva a 150.000 las personas que entraron de forma irregular en julio",
-   "entradilla": "Juan Vivas dio la cifra este martes, referida al 30 y el 31 de julio. Pide al futuro Gobierno que agilice los expedientes de los menores.",
-   "que_ha_pasado": [
-    "Vivas calcula unas 150.000 entradas irregulares en dos días (Europa Press).",
-    "De unos 4.000 menores, solo se han tramitado unos 200 expedientes, según el presidente ceutí (La Razón).",
-    "Reclama cambiar la ley para repatriar a menores marroquíes y blindar la frontera (Diario de Sevilla).",
-    "También exige a Marruecos respeto a la soberanía (Diario de Sevilla).",
-    "El Gobierno mantendrá los campamentos de migrantes en Ceuta hasta marzo (Diario de Sevilla)."
-   ],
-   "por_que_importa": "La gestión de los menores y de la frontera afecta a los migrantes, a los vecinos de Ceuta y a la relación con Marruecos.",
-   "categoria": "politica",
-   "etiquetas": [
-    "ceuta",
-    "juan vivas",
-    "inmigración",
-    "menores migrantes",
-    "marruecos",
-    "frontera"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Afecta a una ciudad autónoma entera y a la política migratoria y exterior del Estado.",
-   "ambito": "autonomico",
-   "visiones": {
-    "izquierda": "Miles de menores siguen esperando una respuesta y su protección es una obligación legal. La salida es dotar de medios a la acogida y repartirla, no facilitar devoluciones sin garantías.",
-    "centro": "Con unos 200 expedientes tramitados de 4.000, el retraso es evidente. Hace falta más personal, un reparto de la acogida y saber cómo se ha calculado la nueva cifra de entradas.",
-    "derecha": "Una entrada de esa magnitud supera a cualquier ciudad y exige una frontera segura. Los menores deberían volver con sus familias cuando sea posible, y Marruecos debe cumplir su parte."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Vivas, del PP, pide cambiar la ley para repatriar a menores, reforzar la frontera y agilizar los expedientes."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Estimación: defendería la acogida y la cooperación con Marruecos, y rechazaría devoluciones sin garantías."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Estimación: apoyaría blindar la frontera y las repatriaciones, y pediría medidas más duras."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Estimación: se opondría a repatriar a menores y pediría más recursos de acogida."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Estimación: rechazaría endurecer la frontera y pondría el foco en los derechos de los menores."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: nueva cifra de entradas",
-     "url": "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: expedientes de menores tramitados",
-     "url": "https://www.larazon.es/espana/vivas-eleva-150000-personas-que-entraron-ceuta-julio-espera-que-futuro-gobierno-agilice-expedientes_202612296b33c586ca3ee244ee0f4da0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Diario de Sevilla: peticiones de Vivas y campamentos",
-     "url": "https://www.diariodesevilla.es/espana/vivas-eleva-150-000-entradas_0_2008839683.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Ceuta frontera Tarajal",
-   "aviso": "La cifra de 150.000 entradas es una estimación del presidente de Ceuta. Las informaciones recibidas no incluyen un recuento oficial que la confirme.",
-   "id": "766d13d92e",
-   "fecha": "2026-12-30T06:55:53+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
-     "url": "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
-     "url": "https://www.larazon.es/espana/vivas-eleva-150000-personas-que-entraron-ceuta-julio-espera-que-futuro-gobierno-agilice-expedientes_202612296b33c586ca3ee244ee0f4da0.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Vivas eleva a 150.000 las entradas irregulares en el asalto masivo a Ceuta",
-     "url": "https://www.diariodesevilla.es/espana/vivas-eleva-150-000-entradas_0_2008839683.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Anthony Davis ficha por los Warriors en un traspaso que lleva a Draymond Green a los Wizards",
-   "entradilla": "Golden State suma al pívot al equipo de Stephen Curry. A cambio, Washington recibe a tres jugadores y una elección de draft.",
-   "que_ha_pasado": [
-    "Los Wizards reciben a Draymond Green, Kristaps Porzingis, Moses Moody y una primera ronda del draft de 2032 (Mundo Deportivo).",
-    "Davis ha sido diez veces All Star (El País).",
-    "El jugador llega lastrado por las lesiones (20minutos).",
-    "Los Warriors ganaron su último anillo en 2022 (El País)."
-   ],
-   "por_que_importa": "Cambia dos equipos de la NBA y pone fin a la etapa de Draymond Green en los Warriors.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "nba",
-    "anthony davis",
-    "golden state warriors",
-    "draymond green",
-    "stephen curry",
-    "washington wizards"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Interesa a los aficionados al baloncesto y no tiene efectos prácticos para el resto.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: detalles del traspaso, adelantado por ESPN",
-     "url": "https://elpais.com/deportes/baloncesto/2026-12-29/los-golden-state-warriors-fichan-a-anthony-davis-procedente-de-los-wizards-a-cambio-de-draymond-green-y-kristap-porzingis.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: jugadores y elección de draft incluidos",
-     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261229/1004268043/bombazo-nba-anthony-davis-traspasado-warriors.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: contexto de Davis y las lesiones",
-     "url": "https://www.20minutos.es/deportes/baloncesto/nba/bombazo-nba-anthony-davis-se-junta-con-stephen-curry-los-warriors-cambio-draymond-green_7078874_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: acuerdo entre Warriors y Wizards",
-     "url": "https://as.com/baloncesto/nba/anthony-davis-traspasado-a-los-warriors-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Anthony Davis basketball",
-   "aviso": null,
-   "id": "9e9fecab96",
-   "fecha": "2026-12-30T06:55:53+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Los Golden State Warriors fichan a Anthony Davis procedente de los Wizards a cambio de Draymond Green y Kristap Porzingis",
-     "url": "https://elpais.com/deportes/baloncesto/2026-12-29/los-golden-state-warriors-fichan-a-anthony-davis-procedente-de-los-wizards-a-cambio-de-draymond-green-y-kristap-porzingis.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Bombazo en la NBA: Davis se junta con Stephen Curry en los Warriors a cambio de Draymond Green",
-     "url": "https://www.20minutos.es/deportes/baloncesto/nba/bombazo-nba-anthony-davis-se-junta-con-stephen-curry-los-warriors-cambio-draymond-green_7078874_0.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Anthony Davis, traspasado a los Warriors",
-     "url": "https://as.com/baloncesto/nba/anthony-davis-traspasado-a-los-warriors-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Bombazo en la NBA: ¡Anthony Davis, traspasado a los Warriors!",
-     "url": "https://www.mundodeportivo.com/baloncesto/nba/20261229/1004268043/bombazo-nba-anthony-davis-traspasado-warriors.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/20140814_World_Basketball_Festival_Anthony_Davis_%282%29_cropped.jpg/1280px-20140814_World_Basketball_Festival_Anthony_Davis_%282%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "TonyTheTiger",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:20140814_World_Basketball_Festival_Anthony_Davis_(2)_cropped.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Mourinho ve a Trent como centrocampista, lo que facilitó la cesión de Thiago, según AS",
-   "entradilla": "El entrenador del Real Madrid aceptó la salida de Thiago Pitarch porque le convence el inglés en el centro del campo, según el diario deportivo.",
-   "que_ha_pasado": [
-    "Trent ha jugado dos veces como centrocampista esta temporada: ante el Inter y ante el Real Ávila.",
-    "AS sostiene que esa opción llevó a Mourinho a cambiar de idea y dejar salir a Thiago.",
-    "El Real Madrid anunció el martes la cesión de Thiago Pitarch al Racing hasta final de temporada."
-   ],
-   "por_que_importa": "Apunta a cómo puede cubrir el Real Madrid el centro del campo en la segunda mitad de la temporada.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "trent alexander-arnold",
-    "josé mourinho",
-    "thiago pitarch",
-    "fútbol"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Es una decisión deportiva sin efectos fuera del fútbol.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: motivos de la salida de Thiago",
-     "url": "https://as.com/futbol/primera/trent-fue-la-llave-de-thiago-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Estadio Santiago Bernabéu",
-   "aviso": "Información de una sola fuente (AS), que interpreta los motivos del entrenador.",
-   "id": "df2fe8b7ff",
-   "fecha": "2026-12-30T06:55:53+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Trent fue la llave de Thiago",
-     "url": "https://as.com/futbol/primera/trent-fue-la-llave-de-thiago-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Buscan en el mar a Diógenes Vinicius, portero del Santos, tras un percance de su embarcación",
-   "entradilla": "El futbolista brasileño, compañero de Neymar, no había sido localizado cuando se publicó la noticia, en la madrugada de este miércoles.",
-   "que_ha_pasado": [
-    "La embarcación en la que estaba el portero sufrió un percance (AS).",
-    "Diógenes Vinicius seguía sin ser localizado (AS).",
-    "Es compañero de Neymar en el Santos (AS)."
-   ],
-   "por_que_importa": "Afecta a su familia y a su club. La información puede cambiar en las próximas horas.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "diógenes vinicius",
-    "santos",
-    "brasil",
-    "desaparición",
-    "fútbol"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Es un suceso que afecta a una persona y a su entorno.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: desaparición del portero",
-     "url": "https://as.com/futbol/internacional/drama-en-brasil-el-portero-de-santos-desaparece-en-el-mar-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Vila Belmiro Santos estadio",
-   "aviso": "Información de una sola fuente y en desarrollo. No se conocen las causas del percance.",
-   "id": "06ae0e0507",
-   "fecha": "2026-12-30T06:55:53+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Drama en Brasil: el portero de Santos desaparece en el mar",
-     "url": "https://as.com/futbol/internacional/drama-en-brasil-el-portero-de-santos-desaparece-en-el-mar-f202612-n/"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Desaparece el portero del Santos y mueren su bebé, su madre y la niñera en un accidente de lancha",
-     "url": "https://www.lavanguardia.com/deportes/20261230/11719261/portero-santos-diogenes-vinicius-muere-familia-accidente-lancha-brasil.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Tragedia en Brasil: desaparece el portero del Santos y mueren su hijo de un año y su madre en un accidente de lancha",
-     "url": "https://www.20minutos.es/deportes/futbol/diogenes-vinicius-portero-santos-neymar-desaparecido-un-accidente-lancha-que-ha-dejado-menos-tres-muertos_7078978_0.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Tragedia en Brasil: mueren tres personas y desaparece el portero del Santos tras un accidente náutico",
-     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-30/buscan-a-diogenes-vinicius-portero-del-santos-tras-el-accidente-de-dos-lanchas-en-buzios-que-costo-la-vida-a-su-hijo-7511042/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere Diógenes Vinicius, portero del Santos, en un accidente marítimo en Río de Janeiro",
-     "url": "https://elpais.com/deportes/2026-12-30/muere-diogenes-vinicius-portero-del-club-santos-en-un-accidente-maritimo-en-rio-de-janeiro.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere Diogenes Vinicius da Silva, portero del Santos, tras un accidente mortal de barco",
-     "url": "https://www.eldiario.es/spin/deportes/muere-diogenes-vinicius-da-silva-portero-santos-accidente-mortal-barco-pm_1_13766752.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Conmoción en Brasil: muere el portero del Santos, Diógenes Vinicius da Silva, tras un accidente de dos lanchas en el mar",
-     "url": "https://www.heraldo.es/noticias/deportes/2026/12/30/muere-portero-santos-diogenes-vinicius-da-silva-conmocion-brasil-accidente-lanchas-mar-2080935.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Tragedia en Brasil: muere Diógenes Vinícius, portero del Santos, junto a su hijo de 11 meses en un accidente náutico",
-     "url": "https://www.elespanol.com/deportes/futbol/20261230/tragedia-brasil-desaparece-diogenes-vinicius-portero-companero-neymar-santos-accidente-nautico/1003744511029_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere el portero del Santos brasileño en un accidente marítimo",
-     "url": "https://www.eldebate.com/deportes/futbol/20261230/hallan-vida-cuerpo-portero-santos-brasileno-murio-accidente-maritimo_496702.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El fútbol brasileño consternado por la muerte de portero del Santos",
-     "url": "https://www.mundodeportivo.com/futbol/20261230/1004268398/futbol-brasileno-consternado-muerte-portero-santos.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Hallan muerto al portero del Santos Diógenes Vinicius tras un accidente marítimo en Brasil",
-     "url": "https://www.diariodesevilla.es/deportes/diogenes-vinicius-portero-santos-hallado_0_2008847838.html"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Tragedia en Brasil: muere Diógenes, portero del Santos, junto a su madre y su hijo de 11 meses",
-     "url": "https://www.marca.com/futbol/2026/12/30/tragedia-brasil-muere-diogenes-portero-santos-hijo-11-meses-madre.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 7,
-    "derecha": 3
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Vila_Belmiro_pre-match_Santos_vs_Gr%C3%AAmio_2021.jpg/1280px-Vila_Belmiro_pre-match_Santos_vs_Gr%C3%AAmio_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "BrazilianDude70",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Vila_Belmiro_pre-match_Santos_vs_Gr%C3%AAmio_2021.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Ronaldo y Roberto Carlos entran como accionistas en el Inter de Limeira brasileño",
-   "entradilla": "Los dos exfutbolistas forman parte del grupo de accionistas que se ha hecho cargo del club, que viene de dos ascensos seguidos.",
-   "que_ha_pasado": [
-    "Ronaldo y Roberto Carlos son parte de los accionistas que asumen el control del club (AS).",
-    "El Inter de Limeira ha logrado dos ascensos consecutivos (AS)."
-   ],
-   "por_que_importa": "Dos exjugadores muy conocidos pasan a la propiedad de un club modesto de Brasil.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "ronaldo nazário",
-    "roberto carlos",
-    "inter de limeira",
-    "brasil",
-    "fútbol"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Es una operación deportiva con interés para aficionados.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "AS: entrada de los exfutbolistas en el accionariado",
-     "url": "https://as.com/futbol/internacional/inicia-la-nueva-aventura-de-ronaldo-y-roberto-carlos-f202612-n/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Limeira São Paulo Brasil",
-   "aviso": "Información de una sola fuente. No se detalla qué participación tiene cada uno.",
-   "id": "74e810ae71",
-   "fecha": "2026-12-30T06:55:54+00:00",
-   "fuentes": [
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Inicia la nueva aventura de Ronaldo y Roberto Carlos",
-     "url": "https://as.com/futbol/internacional/inicia-la-nueva-aventura-de-ronaldo-y-roberto-carlos-f202612-n/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Neymar y Bruna Biancardi tienen su tercera hija en común",
-   "entradilla": "El futbolista brasileño es padre por quinta vez, según publica ¡Hola!.",
-   "que_ha_pasado": [
-    "Es la tercera hija de la pareja (¡Hola!).",
-    "Neymar tiene ya cinco hijos (¡Hola!).",
-    "La pareja ha dado a conocer el nombre de la niña (¡Hola!)."
-   ],
-   "por_que_importa": "Es una noticia personal, de interés para quienes siguen al jugador.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "neymar",
-    "bruna biancardi",
-    "nacimiento",
-    "famosos"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Es un asunto familiar sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "¡Hola!: nacimiento de la hija de la pareja",
-     "url": "https://www.hola.com/us/celebrities/20261229943566/neymar-bruna-biancardi-welcome-daughter-mariah/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Neymar Santos",
-   "aviso": "Información de una sola fuente.",
-   "id": "b5c2717aa7",
-   "fecha": "2026-12-30T06:55:54+00:00",
-   "fuentes": [
-    {
-     "fuente": "hola",
-     "nombre": "¡Hola!",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Neymar becomes a father of five as Bruna Biancardi gives birth and reveals her name",
-     "url": "https://www.hola.com/us/celebrities/20261229943566/neymar-bruna-biancardi-welcome-daughter-mariah/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Prisión provisional para el joven de 21 años detenido por el ciberataque a la DGT",
    "entradilla": "Un juzgado de guardia de Barcelona ha ordenado prisión provisional, comunicada y sin fianza, para el detenido el martes como presunto autor del ataque informático a la Dirección General de Tráfico.",
@@ -4981,12 +3822,36 @@
      "mirada": "centro",
      "titulo": "¿A qué hora es el Concierto de Año Nuevo 2027 en Viena? Horarios, TV programa, director y cómo ver en directo",
      "url": "https://as.com/tikitakas/television/a-que-hora-es-el-concierto-de-ano-nuevo-2027-en-viena-horarios-tv-programa-director-y-como-ver-en-directo-f202612-n/"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Horóscopo de 2027: así será el nuevo año según tu signo del zodiaco",
+     "url": "https://www.heraldo.es/noticias/sociedad/2027/01/01/horoscopo-asi-sera-nuevo-ano-signo-zodiaco-2027-2080844.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "¿Quién fue Cécile Chaminade, la compositora que sonará en el Concierto de Año Nuevo de 2027?",
+     "url": "https://www.infolibre.es/cultura/cecile-chaminade-compositora-sonara-concierto-ano-nuevo-2027_1_2243734.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Concierto de Año Nuevo 2027 de la Filarmónica de Viena: Hora, programación y dónde ver por TV",
+     "url": "https://www.lasprovincias.es/culturas/tv/concierto-ano-nuevo-2027-filarmonica-viena-hora-20261230010701-nt.html"
     }
    ],
    "cobertura": {
-    "izquierda": 2,
-    "centro": 2,
-    "derecha": 3
+    "izquierda": 3,
+    "centro": 3,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -5734,12 +4599,60 @@
      "mirada": "derecha",
      "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo y le exige que haga público su pacto con Vox",
      "url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html"
+    },
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "ERC, Junts, BNG y Compromís no acudirán a la cita con Feijóo antes de la investidura",
+     "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+     "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "PSOE, PNV y UPN acudirán a la ronda de contactos convocada por Feijóo, mientras ERC, Junts, BNG y Compromís le plantan",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/psoe-pnv-upn-acudiran-ronda-contactos-convocada-por-feijoo-mientras-erc-bng-compromis-le-plantan-2081106.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo choca con el muro de la izquierda radical que arropa a Bildu: Compromís, BNG y ERC le plantarán y Colau lo piensa",
+     "url": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rufián plantará a Feijóo en defensa de Bildu y el BNG y Compromís se suman al boicot",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-31/rufian-plantara-a-feijoo-en-defensa-de-bildu-y-el-bng-se-suma-al-boicot-7511599/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     }
    ],
    "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 2
+    "izquierda": 2,
+    "centro": 4,
+    "derecha": 4
    },
    "imagen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -6776,12 +5689,28 @@
      "mirada": "centro",
      "titulo": "La CIA contradice a Trump y concluye que drones cubanos no podían alcanzar territorio de Estados Unidos",
      "url": "https://www.heraldo.es/noticias/internacional/2026/12/31/cia-contradice-trump-concluye-que-drones-cubanos-no-podian-alcanzar-territorio-estados-unidos-2081112.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+     "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La CIA desmiente a Trump al negar que los drones cubanos tuvieran capacidad para alcanzar EE UU",
+     "url": "https://www.lasprovincias.es/internacional/eeuu/cia-desmiente-trump-negar-drones-cubanos-supusieran-20261231104528-ntrc.html"
     }
    ],
    "cobertura": {
-    "izquierda": 2,
+    "izquierda": 3,
     "centro": 2,
-    "derecha": 3
+    "derecha": 4
    },
    "imagen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Aerial_view_of_CIA_headquarters%2C_Langley%2C_Virginia_14271v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -8091,12 +7020,28 @@
      "mirada": "derecha",
      "titulo": "Prisión para la detenida por la muerte de una pianista de Vilassar por un robo violento",
      "url": "https://www.libertaddigital.com/sucesos/2026-12-31/prision-para-la-detenida-por-la-muerte-de-una-pianista-de-vilassar-por-un-robo-violento-7511668/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión para la detenida por la muerte de la pianista de Vilassar de Mar por un robo con violencia",
+     "url": "https://www.elconfidencial.com/espana/2026-12-31/prision-mujer-robo-mortal-rosa-capilla-1tna-1tps_4496872/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Prisión provisional para la detenida por la muerte de Rosa Capilla, la pianista de 93 años de Vilassar de Mar (Barcelona) víctima de un robo violento en Navidad",
+     "url": "https://www.elmundo.es/cataluna/2026/12/31/6b36a06de85ecec2698b45c5.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 1,
-    "derecha": 3
+    "centro": 2,
+    "derecha": 4
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vilassar_de_Mar_-_Pla%C3%A7a_1_d%27Octubre.jpg/1280px-Vilassar_de_Mar_-_Pla%C3%A7a_1_d%27Octubre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8598,12 +7543,20 @@
      "mirada": "centro",
      "titulo": "Vox sigue deshojando la margarita de si entrar o no en el Gobierno",
      "url": "https://www.diariodesevilla.es/espana/vox-sigue-deshojando-margarita-si_0_2008848948.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los retos de Feijóo en 2027: las reformas inmediatas que impulsará",
+     "url": "https://www.eldebate.com/espana/20270101/retos-feijoo-2027-reformas-inmediatas-impulsara_493182.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
     "centro": 3,
-    "derecha": 2
+    "derecha": 3
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -8829,12 +7782,908 @@
      "mirada": "derecha",
      "titulo": "La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico",
      "url": "https://www.libertaddigital.com/castilla-leon/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-mantendra-abierto-el-centro-del-lobo-iberico-7511667/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico Félix Rodríguez de la Fuente",
+     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/31/junta-castilla-leon-rectifica-abierto-centro-lobo-iberico-felix-rodriguez-fuente-2081121.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 0,
+    "centro": 1,
     "derecha": 4
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Los peajes de las autopistas estatales en concesión suben entre un 4,54 % y un 5,67 % en 2027",
+   "entradilla": "El Ministerio de Transportes ha actualizado las tarifas de 2027 de las autopistas estatales en concesión. Las que gestiona la empresa pública SEITT suben un 2 %.",
+   "que_ha_pasado": [
+    "Las tarifas de las autopistas estatales en concesión suben entre un 4,54 % y un 5,67 % desde el 1 de enero de 2027.",
+    "El porcentaje depende de las condiciones de cada concesión.",
+    "La subida llega tras eliminarse las subvenciones, según Europa Press.",
+    "Las vías gestionadas por SEITT, entre ellas las antiguas radiales de Madrid, suben un 2 %.",
+    "Las vías de SEITT siguen siendo gratuitas entre las 00:00 y las 6:00."
+   ],
+   "por_que_importa": "Encarece los viajes de los conductores y transportistas que usan autopistas estatales de pago.",
+   "categoria": "economia",
+   "etiquetas": [
+    "peajes",
+    "autopistas",
+    "ministerio de transportes",
+    "seitt",
+    "precios"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a un colectivo amplio, los usuarios de autopistas estatales de pago, pero no a la mayoría de los ciudadanos.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Las subvenciones a los peajes las pagan todos los contribuyentes, también quienes no usan esas vías. Mantener la gratuidad nocturna y una subida menor en las autopistas de gestión pública muestra la utilidad de que el Estado las controle.",
+    "centro": "Retirar la ayuda acerca el precio al coste real, pero la subida la asume el usuario. Falta saber cuánto se ahorra el Estado y si parte del tráfico se irá a carreteras gratuitas con más riesgo.",
+    "derecha": "La subida encarece el transporte y reduce la renta de familias, autónomos y empresas que necesitan el coche. Si se retira una ayuda, debería compensarse con menos impuestos o con mejores carreteras alternativas."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Suele pedir que se alivien los costes de conductores y transportistas, aunque también defiende el modelo de concesiones."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "La actualización la aprueba el Ministerio de Transportes del Gobierno en funciones, que aplica las condiciones de cada concesión."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Acostumbra a rechazar las subidas de costes que recaen en conductores, autónomos y transportistas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Defiende la gestión pública de las autopistas y que se priorice el transporte colectivo."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Rechaza el modelo de concesiones privadas y defiende recuperar las autopistas para la gestión pública."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: subida de los peajes estatales en 2027 y tarifas de SEITT",
+     "url": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: resolución del Ministerio de Transportes sobre los peajes de 2027",
+     "url": "https://www.mundodeportivo.com/actualidad/20261231/1004268742/oficial-gobierno-sube-precio-peajes-autopistas-espana-partir-1-enero-2027-dct.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "autopista peaje España",
+   "aviso": null,
+   "id": "521430af43",
+   "fecha": "2027-01-01T06:56:14+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los peajes de autopistas estatales subirán entre un 4,54% y un 5,67% en 2027 tras eliminarse las subvenciones",
+     "url": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los peajes de las autopistas estatales suben entre un 4,54% y un 5,67% en 2027",
+     "url": "https://www.larazon.es/economia/los-peajes-de-las-autopistas-estatales-suben-entre-un-4-54-y-un-5-67-en-2027_202612316b366fc5187d0d4959c571db.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Sube el precio de los peajes de estas autopistas en España a partir del 1 de enero de 2027",
+     "url": "https://www.mundodeportivo.com/actualidad/20261231/1004268742/oficial-gobierno-sube-precio-peajes-autopistas-espana-partir-1-enero-2027-dct.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Begoña Gómez será juzgada por un jurado popular y Zapatero y Cerdán declararán en 2027",
+   "entradilla": "El calendario judicial de 2027 incluye el juicio a Begoña Gómez y las declaraciones de José Luis Rodríguez Zapatero y Santos Cerdán. La Audiencia Nacional reunirá la mayoría de los casos más seguidos, según Europa Press.",
+   "que_ha_pasado": [
+    "Begoña Gómez, esposa del expresidente Pedro Sánchez, afronta en 2027 un juicio con jurado popular.",
+    "Están previstas las declaraciones del expresidente José Luis Rodríguez Zapatero y de Santos Cerdán.",
+    "La Audiencia Nacional concentrará los casos con más repercusión pública.",
+    "El Tribunal Supremo se centrará en la causa de Alvise Pérez y en resolver sobre la llamada «ley de nietos»."
+   ],
+   "por_que_importa": "Son procesos que afectan a dirigentes y exdirigentes políticos y a personas de su entorno. Sus resultados permitirán comprobar qué acusaciones se sostienen ante un tribunal.",
+   "categoria": "justicia",
+   "etiquetas": [
+    "tribunales",
+    "audiencia nacional",
+    "tribunal supremo",
+    "begoña gómez",
+    "zapatero",
+    "santos cerdán"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Afecta a la confianza en instituciones clave del Estado, aunque aún no hay decisiones nuevas.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Declarar o ir a juicio no equivale a ser culpable, y la presunción de inocencia vale para todos. Conviene vigilar que las causas avancen por pruebas y no por su utilidad política.",
+    "centro": "Hay procesos que afectan a figuras de distinto signo, y todos merecen el mismo trato. Lo relevante serán las pruebas y las sentencias, no el número de titulares.",
+    "derecha": "Que personas cercanas al poder respondan ante los tribunales demuestra que nadie está por encima de la ley. Los ciudadanos tienen derecho a que las responsabilidades se aclaren sin retrasos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Defiende que los procesos sigan hasta el final y que se depuren responsabilidades políticas."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Afirma respetar a la justicia, pero ha cuestionado el fundamento de la causa contra Begoña Gómez."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Pide la máxima exigencia penal en las causas que afectan al entorno del anterior Gobierno."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Reclama ejemplaridad frente a la corrupción y respeto a la presunción de inocencia."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Exige actuar contra la corrupción y, a la vez, denuncia el uso político de algunos procesos judiciales."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: repaso de los procesos judiciales previstos en 2027",
+     "url": "https://www.europapress.es/nacional/noticia-tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular-20261231110000.html"
+    }
+   ],
+   "registro": [
+    {
+     "id": "juicio-begona-gomez",
+     "actualizacion": "El juicio, con jurado popular, figura entre los procesos previstos para 2027, según Europa Press."
+    }
+   ],
+   "sugerencia_registro": {
+    "tipo": "juicio",
+    "titulo": "Causa en la que está citado a declarar José Luis Rodríguez Zapatero",
+    "motivo": "Afecta a un expresidente del Gobierno y su declaración está prevista para 2027."
+   },
+   "busqueda_imagen": "Audiencia Nacional Madrid",
+   "aviso": "Es un repaso de previsiones de una agencia de noticias: las fechas y los trámites pueden cambiar. Las personas citadas tienen derecho a la presunción de inocencia.",
+   "id": "d89ab94234",
+   "fecha": "2027-01-01T06:56:14+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Cerdán al juicio de Begoña Gómez con jurado popular",
+     "url": "https://www.europapress.es/nacional/noticia-tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular-20261231110000.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Santos Cerdán al juicio de Begoña Gómez con jurado popular",
+     "url": "https://www.heraldo.es/noticias/nacional/2027/01/01/los-tribunales-2027-las-declaraciones-zapatero-santos-cerdan-juicio-begona-gomez-con-jurado-popular-2081127.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Cerdán al juicio de Begoña Gómez con jurado popular",
+     "url": "https://www.larazon.es/espana/tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular_202612316b366e03e379b114e4e9f141.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Ayuso ve en 2026 el inicio de una «reconstrucción nacional» y pide recibir 2027 «sin miedo»",
+   "entradilla": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, reivindicó en su mensaje de Fin de Año el papel de Madrid en el «cambio que llega a España» tras las elecciones generales.",
+   "que_ha_pasado": [
+    "Ayuso dijo que 2026 «nos abre las puertas hacia una nueva etapa de reconstrucción nacional».",
+    "Definió Madrid como «una región abierta, de integración y de oportunidades».",
+    "Habló de «aires de cambio» en España, Venezuela y Cuba, según Heraldo de Aragón.",
+    "Avanzó proyectos para 2027 en vivienda, transporte, sanidad y seguridad, según Libertad Digital.",
+    "Cerró el discurso con una cita de Joaquín Sabina."
+   ],
+   "por_que_importa": "Marca las prioridades del Gobierno madrileño para 2027 y su posición ante el cambio político nacional.",
+   "categoria": "politica",
+   "etiquetas": [
+    "isabel díaz ayuso",
+    "comunidad de madrid",
+    "mensaje de fin de año",
+    "pp"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Es un discurso institucional, sin medidas de efecto inmediato.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "Hablar de «reconstrucción nacional» supone que el país estaba destruido, algo que los avances sociales de estos años desmienten. Un mensaje institucional debería dirigirse también a quienes votaron otra cosa y detenerse en los problemas de vivienda y sanidad de Madrid.",
+    "centro": "El mensaje combina una llamada a la integración con una lectura política del resultado electoral. Lo que permitirá valorarlo es el detalle, el presupuesto y el plazo de los proyectos anunciados para 2027.",
+    "derecha": "Madrid ha defendido un modelo de libertad y crecimiento, y es lógico que reivindique su parte en el cambio. El mensaje mira al futuro, con proyectos concretos en servicios públicos."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Comparte la idea de que las elecciones abren una nueva etapa y presenta Madrid como ejemplo de gestión."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Rechaza que España necesite una reconstrucción y defiende el balance de los gobiernos de Sánchez."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Coincide en la necesidad de un cambio, pero suele pedir al PP que vaya más lejos en sus políticas."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Critica la gestión madrileña de la sanidad pública y de la vivienda."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Considera que el modelo de Madrid favorece a las rentas altas y debilita los servicios públicos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: mensaje de Fin de Año de la presidenta madrileña",
+     "url": "https://www.elmundo.es/madrid/2026/12/31/6b363eef21efa07e6c8b45b0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: declaraciones de Ayuso sobre España, Venezuela y Cuba",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/mensaje-ayuso-presidenta-madrid-fin-ano-2027-2081119.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Real Casa de Correos Madrid",
+   "aviso": null,
+   "id": "784a7562da",
+   "fecha": "2027-01-01T06:56:14+00:00",
+   "fuentes": [
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Ayuso reivindica el papel de Madrid en el \"cambio que llega a España\": \"El 2026 nos abre las puertas hacia una nueva etapa de reconstrucción nacional\"",
+     "url": "https://www.elmundo.es/madrid/2026/12/31/6b363eef21efa07e6c8b45b0.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Ayuso reivindica el papel de Madrid en el cambio que llega a España en 2027 y pide un futuro sin bandos",
+     "url": "https://www.abc.es/espana/madrid/ayuso-reivindica-papel-madrid-cambio-llega-espana-20261231210437-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Ayuso llama a encarar 2027 \"sin miedo\" y con \"aires de cambio\" en España, Venezuela y Cuba",
+     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/mensaje-ayuso-presidenta-madrid-fin-ano-2027-2081119.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Ayuso celebra la nueva etapa de «reconstrucción nacional» que se abre con Feijóo y cita a Sabina en su mensaje de fin de año",
+     "url": "https://www.eldebate.com/espana/madrid/20261231/ayuso-celebra-nueva-etapa-reconstruccion-nacional-abre-feijoo-cita-sabina-mensaje-fin-ano_496919.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Ayuso anima a despedir la era Sánchez \"sin miedo\" y reivindica a Madrid como pieza clave del \"cambio que llega a España\"",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-31/ayuso-anima-a-despedir-la-era-sanchez-sin-miedo-y-reivindica-a-madrid-como-pieza-clave-del-cambio-que-llega-a-espana-7511584/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Real_Casa_de_Correos%2C_Madrid%2C_Espa%C3%B1a%2C_2023-01-03%2C_DD_81.jpg/1280px-Real_Casa_de_Correos%2C_Madrid%2C_Espa%C3%B1a%2C_2023-01-03%2C_DD_81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Real_Casa_de_Correos,_Madrid,_Espa%C3%B1a,_2023-01-03,_DD_81.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Juanma Moreno pide que 2027 sea un año de «reconciliación social y política»",
+   "entradilla": "El presidente de la Junta de Andalucía llamó al diálogo en su mensaje de Nochevieja y reclamó al nuevo Gobierno que viajar en tren «vuelva a ser seguro».",
+   "que_ha_pasado": [
+    "Moreno pronunció el mensaje desde el pueblo de Federico García Lorca.",
+    "Defendió el diálogo, la estabilidad y la moderación, y pidió serenidad en el debate político.",
+    "Recordó a las víctimas de Adamuz y Urda.",
+    "Reclamó al nuevo Gobierno mejoras en la seguridad del tren.",
+    "Pidió a Feijóo que aplique la «vía andaluza», según El Debate."
+   ],
+   "por_que_importa": "Fija el tono del Gobierno andaluz ante la nueva etapa nacional y pone la seguridad ferroviaria entre sus peticiones.",
+   "categoria": "politica",
+   "etiquetas": [
+    "juanma moreno",
+    "junta de andalucía",
+    "mensaje de fin de año",
+    "seguridad ferroviaria",
+    "pp"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Es un discurso institucional sin medidas inmediatas, aunque incluye una petición sobre la seguridad del tren.",
+   "ambito": "autonomico",
+   "visiones": {
+    "izquierda": "La llamada al diálogo es positiva, pero debe notarse en los acuerdos con la oposición y en la sanidad y la educación públicas. La reconciliación pide también que su propio partido rebaje el tono.",
+    "centro": "Rebajar la tensión es un objetivo que comparten muchos votantes de todos los partidos. Falta concretar qué acuerdos propone y qué inversiones pide para el tren.",
+    "derecha": "Andalucía muestra que la estabilidad y la moderación dan resultados y pueden servir de modelo nacional. Exigir trenes seguros es defender un servicio básico, gobierne quien gobierne."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Presenta la gestión andaluza como ejemplo de moderación y estabilidad."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Puede compartir la llamada al diálogo, pero critica la gestión de la Junta en los servicios públicos."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Apoya exigir seguridad en el tren, pero suele desconfiar de los pactos con la izquierda."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Respalda el diálogo y reclama más inversión en sanidad pública y ferrocarril."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Considera que el discurso moderado de la Junta no se corresponde con sus políticas en los servicios públicos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: mensaje de Fin de Año del presidente andaluz",
+     "url": "https://www.diariodesevilla.es/andalucia/juanma-moreno-pide-reconciliacion-social_0_2008853704.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: petición de Moreno sobre la seguridad del tren",
+     "url": "https://www.larazon.es/andalucia/juanma-moreno-pueblo-federico-garcia-lorca-pide-reconciliacion-social-politica_202612316b36b719182d56027dbe8afd.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de San Telmo Sevilla",
+   "aviso": null,
+   "id": "ea30f6846b",
+   "fecha": "2027-01-01T06:56:14+00:00",
+   "fuentes": [
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Juanma Moreno pide derribar los muros en su mensaje de Nochevieja: «2027 debe ser de reconciliación social y política»",
+     "url": "https://www.abc.es/espana/andalucia/juanma-moreno-pide-batir-muros-mensaje-nochevieja-20261231210230-nts.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Juanma Moreno, desde el pueblo de Federico García Lorca, pide \"reconciliación social y política\"",
+     "url": "https://www.larazon.es/andalucia/juanma-moreno-pueblo-federico-garcia-lorca-pide-reconciliacion-social-politica_202612316b36b719182d56027dbe8afd.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Moreno pide a Feijóo que aplique la «vía andaluza» para recuperar «la reconciliación social y política»",
+     "url": "https://www.eldebate.com/espana/andalucia/20261231/moreno-le-pide-feijoo-aplique-via-andaluza-recuperar-reconciliacion-social-politica_496910.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Juanma Moreno pide “reconciliación social y política” para 2027",
+     "url": "https://www.diariodesevilla.es/andalucia/juanma-moreno-pide-reconciliacion-social_0_2008853704.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Palacio_de_San_Telmo%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_74.JPG/1280px-Palacio_de_San_Telmo%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_74.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_San_Telmo,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_74.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Evacuada la catedral de Estrasburgo tras un aviso de bomba y detenido un hombre desarmado",
+   "entradilla": "La catedral francesa fue desalojada el 31 de diciembre después de que un hombre entrara gritando «Alá es el más grande». El detenido no llevaba armas y tiene problemas psiquiátricos, según 20minutos.",
+   "que_ha_pasado": [
+    "Un hombre empezó a gritar al entrar en la catedral de Estrasburgo.",
+    "Parte de la gente que estaba delante del edificio echó a correr.",
+    "Un aviso de bomba y la actitud del hombre llevaron a desalojar el templo, según Libertad Digital.",
+    "El detenido no iba armado, tiene antecedentes policiales y problemas psiquiátricos, según 20minutos."
+   ],
+   "por_que_importa": "Provocó el desalojo de un lugar muy visitado en Nochevieja. Las informaciones recibidas no mencionan heridos.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "estrasburgo",
+    "francia",
+    "catedral",
+    "seguridad"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Afectó a las personas presentes en un lugar concreto y el detenido no iba armado.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Los datos conocidos apuntan a un problema de salud mental, no a un atentado. Conviene no vincular el suceso con toda una religión y reforzar la atención psiquiátrica.",
+    "centro": "Desalojar por precaución es razonable aunque después no haya armas. Queda por conocer el motivo del detenido y el origen del aviso de bomba.",
+    "derecha": "Francia ha sufrido atentados yihadistas, también en Estrasburgo, y la respuesta rápida está justificada. Que el detenido tuviera antecedentes obliga a revisar el seguimiento de personas que pueden ser un riesgo."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: detención y situación del arrestado",
+     "url": "https://www.20minutos.es/internacional/una-alerta-bomba-obliga-evacuar-catedral-estrasburgo-detienen-un-hombre-que-grito-ala-es-mas-grande_7079557_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón: evacuación de la catedral",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/31/evacuada-catedral-estrasburgo-francia-hombre-grito-ala-grande-2081105.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Catedral de Estrasburgo",
+   "aviso": "Información inicial: no se ha confirmado el motivo del detenido ni consta en lo recibido el resultado de la investigación del aviso de bomba.",
+   "id": "c73cf0584c",
+   "fecha": "2027-01-01T06:56:14+00:00",
+   "fuentes": [
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Evacuada la catedral de Estrasburgo por un hombre que gritó \"Alá es el más grande\"",
+     "url": "https://www.heraldo.es/noticias/internacional/2026/12/31/evacuada-catedral-estrasburgo-francia-hombre-grito-ala-grande-2081105.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Evacuada la catedral de Estrasburgo por un hombre que gritó en medio del templo \"Alá es grande\"",
+     "url": "https://www.20minutos.es/internacional/una-alerta-bomba-obliga-evacuar-catedral-estrasburgo-detienen-un-hombre-que-grito-ala-es-mas-grande_7079557_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Evacuan la catedral de Estrasburgo por la irrupción de un hombre que gritó 'Alá es el más grande'",
+     "url": "https://www.eldebate.com/internacional/20261231/evacuan-catedral-estrasburgo-irrupcion-hombre-grito-ala-grande_497069.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Evacuada la catedral de Estrasburgo por un hombre que gritó 'Alá es el más grande'",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-31/evacuada-la-catedral-de-estrasburgo-por-un-hombre-que-grito-ala-es-el-mas-grande-7511653/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Cristina Pedroche da las Campanadas con un vestido de fibra óptica dedicado a la lucha contra el cáncer",
+   "entradilla": "La presentadora llevó en Atresmedia un diseño en blanco y negro de la firma valenciana Isabel Sanchís, hecho con el centro tecnológico AITEX, en homenaje a la Asociación Española Contra el Cáncer.",
+   "que_ha_pasado": [
+    "El vestido lleva 250 metros de fibra óptica y 20 luces LED.",
+    "Tiene cuatro piezas y requirió más de 200 horas de trabajo.",
+    "El estilista Josie se encargó de la dirección creativa.",
+    "Es el decimotercer estilismo de Pedroche en las Campanadas."
+   ],
+   "por_que_importa": "Es uno de los momentos televisivos más seguidos de la Nochevieja y este año da visibilidad a la lucha contra el cáncer.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "cristina pedroche",
+    "campanadas",
+    "moda",
+    "isabel sanchís",
+    "contra el cáncer"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Es una noticia de entretenimiento, con un mensaje solidario y sin efectos prácticos directos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: diseño del vestido y homenaje a la Asociación Española Contra el Cáncer",
+     "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: detalles técnicos del vestido",
+     "url": "https://www.elmundo.es/yodona/moda/2027/01/01/6b361e53fc6c833f638b4585.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Puerta del Sol Nochevieja",
+   "aviso": null,
+   "id": "3dacaf1832",
+   "fecha": "2027-01-01T06:56:15+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
+     "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cristina Pedroche lleva las Campanadas a otro nivel con un vestido con luz propia",
+     "url": "https://www.lavanguardia.com/gente/20270101/11720174/cristina-pedroche-lleva-campanadas-nivel-vestido-luz-propia.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Los detalles del vestido de Cristina Pedroche en las campanadas 2026: 250 metros de fibra óptica, 20 luces led y volúmenes arquitectónicos en un diseño de alta costura de Isabel Sanchís",
+     "url": "https://www.elmundo.es/yodona/moda/2027/01/01/6b361e53fc6c833f638b4585.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Cristina Pedroche brilla con un vestido lumínico en las Campanadas 2026",
+     "url": "https://www.abc.es/estilo/moda/cristina-pedroche-brilla-vestido-luminico-campanadas-2026-20270101235958-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El vestido de Cristina Pedroche en las Campanadas 2027: todos los detalles de su vestido y el 'loco' sorteo de 100.000 euros",
+     "url": "https://www.elcorreo.com/bizkaiadmoda/moda/vestido-cristina-pedroche-campanadas-2027-estilismo-esperado-20261231234219-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Campanadas 2026: Cristina Pedroche es la reina de la noche con un vestido iluminado por 250 metros de fibra óptica",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/01/vestido-cristina-pedroche-silvia-abril-campanadas-fin-ano-2026-2081128.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cristina Pedroche es la reina de las Campanadas con un vestido iluminado por 250 metros de fibra óptica",
+     "url": "https://www.20minutos.es/mujer/moda/cristina-pedroche-campanadas-2026-vestido-iluminado-250-metros-fibra-optica_7079124_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Cristina Pedroche, un rayo de luz en las Campanadas 2026: su rompedor diseño luciérnaga de 250 metros de fibra óptica",
+     "url": "https://www.elespanol.com/corazon/famosos/20270101/cristina-pedroche-rayo-luz-campanadas-rompedor-diseno-luciernaga-metros-fibra-optica/1003744510450_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Cristina Pedroche hace historia en las Campanadas: más de 200 horas de trabajo y hasta 250 metros de fibra óptica en su vestido",
+     "url": "https://www.larazon.es/lifestyle/moda/cristina-pedroche-hace-historia-campanadas-mas-200-horas-trabajo-250-metros-fibra-optica-vestido_202701016b36d2b6187d0d4959c5bf67.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Así es el vestido de Cristina Pedroche para las Campanadas 2026: luz, tecnología y un mensaje muy especial",
+     "url": "https://as.com/tikitakas/estilo/asi-es-el-vestido-de-cristina-pedroche-para-las-campanadas-2026-luz-tecnologia-y-un-mensaje-muy-especial-f202612-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "De Laura Escanes a Cristina Pedroche: todos los rostros que darán las campanadas en televisión",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20261231/1004267859/laura-escanes-cristina-pedroche-todos-rostros-daran-campanadas-television-galeria-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El vestido de luces de Cristina Pedroche para recibir el nuevo año",
+     "url": "https://www.diariodesevilla.es/television/vestido-luces-cristina-pedroche-recibir_0_2008854379.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Cristina Pedroche sorprende con un vestido de una diseñadora valenciana en las Campanadas 2026-2027",
+     "url": "https://www.lasprovincias.es/culturas/tv/cristina-pedroche-sorprende-vestido-firmado-disenadora-valenciana-20261231001316-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Los secretos del vestido de Pedroche: luces LED, 250 metros de fibra óptica y un emotivo mensaje",
+     "url": "https://www.libertaddigital.com/chic/entretenimiento/2027-01-01/los-secretos-del-vestido-de-pedroche-luces-led-250-metros-de-fibra-optica-y-un-emotivo-mensaje-7511679/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 6,
+    "derecha": 7
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/V%C3%ADspera_Nochevieja_Sol.jpg/1280px-V%C3%ADspera_Nochevieja_Sol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Tinou Bao from San Francisco, USA",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:V%C3%ADspera_Nochevieja_Sol.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Cristiano Ronaldo, De Bruyne y Van Dijk, entre los futbolistas que acaban contrato en junio",
+   "entradilla": "Los jugadores cuyo contrato termina el 30 de junio de 2027 ya pueden negociar con otros equipos, porque les quedan menos de seis meses de vínculo.",
+   "que_ha_pasado": [
+    "AS incluye en su lista a Cristiano Ronaldo, Kevin De Bruyne, Virgil van Dijk y João Félix.",
+    "La normativa permite hablar con otros clubes cuando faltan menos de seis meses para el final del contrato.",
+    "Si no renuevan, podrán cambiar de equipo sin que se pague un traspaso."
+   ],
+   "por_que_importa": "Abre la negociación de fichajes sin coste de traspaso para la próxima temporada.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "fútbol",
+    "fichajes",
+    "cristiano ronaldo",
+    "de bruyne",
+    "van dijk"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Solo afecta a los clubes, los jugadores y los aficionados al fútbol.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: jugadores que acaban contrato en 2027",
+     "url": "https://as.com/futbol/fotorrelato/grandes-jugadores-que-acaban-contrato-en-2027-f202612-f/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: norma sobre la negociación en los últimos seis meses de contrato",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/20270101/1004268685/10-mejores-futbolistas-acaban-contrato-junio-2027.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "football stadium pitch",
+   "aviso": "Son listas elaboradas por dos diarios deportivos. Algunos jugadores pueden renovar antes de junio.",
+   "id": "b17786d95a",
+   "fecha": "2027-01-01T06:56:15+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Grandes jugadores que acaban contrato en 2027",
+     "url": "https://as.com/futbol/fotorrelato/grandes-jugadores-que-acaban-contrato-en-2027-f202612-f/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los 10 mejores futbolistas que acaban contrato en junio de 2027",
+     "url": "https://www.mundodeportivo.com/futbol/fichajes/20270101/1004268685/10-mejores-futbolistas-acaban-contrato-junio-2027.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Arnold Schwarzenegger y su exmujer Maria Shriver celebran juntos la Navidad con sus hijos",
+   "entradilla": "El actor y exgobernador de California y Maria Shriver se reunieron en Navidad con los hijos que tienen en común, según ¡Hola!.",
+   "que_ha_pasado": [
+    "Hay fotos familiares del encuentro navideño.",
+    "Joseph Baena, otro hijo del actor, no aparece en las imágenes.",
+    "La información no explica el motivo de su ausencia."
+   ],
+   "por_que_importa": "Es una noticia de vida social, sin efectos para el público general.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "arnold schwarzenegger",
+    "maria shriver",
+    "navidad",
+    "famosos"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola!: reunión navideña de la familia",
+     "url": "https://www.hola.com/us/celebrities/20261231943924/arnold-schwarzenegger-maria-shriver-christmas-joseph-baena/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Arnold Schwarzenegger",
+   "aviso": "Información de una sola fuente.",
+   "id": "641f548ce4",
+   "fecha": "2027-01-01T06:56:15+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Arnold Schwarzenegger reunites with ex-wife Maria Shriver and kids with Joseph Baena is absent",
+     "url": "https://www.hola.com/us/celebrities/20261231943924/arnold-schwarzenegger-maria-shriver-christmas-joseph-baena/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Bella Hadid agradece a sus amigos su apoyo en 2026 al hablar de su 30.º cumpleaños",
+   "entradilla": "La modelo ha contado cómo vivió su 30.º cumpleaños y ha dedicado un mensaje a sus amigos más cercanos, según ¡Hola!.",
+   "que_ha_pasado": [
+    "Hadid habla de su llegada a los 30 años.",
+    "Dedica un homenaje a sus amistades más cercanas.",
+    "Explica quiénes la ayudaron en algunos de los momentos más difíciles de 2026."
+   ],
+   "por_que_importa": "Es una noticia de vida social, sin efectos para el público general.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "bella hadid",
+    "moda",
+    "cumpleaños",
+    "famosos"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad sin efectos prácticos.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "¡Hola!: declaraciones de Bella Hadid sobre su cumpleaños",
+     "url": "https://www.hola.com/us/celebrities/20261231943923/bella-hadid-30th-birthday/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Bella Hadid",
+   "aviso": "Información de una sola fuente.",
+   "id": "f0095501b8",
+   "fecha": "2027-01-01T06:56:15+00:00",
+   "fuentes": [
+    {
+     "fuente": "hola",
+     "nombre": "¡Hola!",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Bella Hadid shares what made her 30th birthday so special",
+     "url": "https://www.hola.com/us/celebrities/20261231943923/bella-hadid-30th-birthday/"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 0
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
