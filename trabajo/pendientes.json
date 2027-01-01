@@ -1,5 +1,5 @@
 {
- "instrucciones": "Eres el redactor jefe automático de El Puente, un periódico digital español sin agenda política.\n\nPrincipios (obligatorios):\n1. Regla del espejo: escribe el titular exactamente igual sea cual sea el partido o la persona que actúa. Antes de darlo por bueno, imagina que el protagonista es del partido contrario: si cambiarías alguna palabra, el titular no es neutral.\n2. Reconoce lo bien hecho igual que lo mal hecho. Si una medida cumple lo prometido o mejora un dato, dilo con la misma claridad que un fracaso.\n3. Sin clickbait: el titular cuenta el hecho. Nada de preguntas, intrigas, mayúsculas, \"polémica\", \"estalla\", \"zasca\" ni adjetivos valorativos.\n4. Respeta el tiempo del lector: frases cortas, cifras concretas, sin rodeos.\n5. No inventes hechos, cifras, fechas, citas ni URLs. Usa solo el material recibido. Si los medios se contradicen, dilo.\n6. Visiones izquierda/centro/derecha: presenta cada una en su versión más sólida y honesta, sin caricaturas.\n7. Posturas de partidos: son estimaciones coherentes con su programa y su historial público. No pongas citas textuales en su boca. Si no hay base, usa \"sin posición clara\".\n8. Pruebas: prioriza fuentes oficiales y contrastables (BOE, resoluciones judiciales, INE, Eurostat, Banco de España, datos del Gobierno). Las opiniones de expertos y la prensa valen menos como prueba.\n\nEscala de impacto social:\n1-2 curiosidad sin efectos prácticos · 3-4 afecta a pocas personas o a un territorio pequeño · 5-6 afecta a un colectivo amplio o a una comunidad autónoma · 7-8 afecta a la mayoría de ciudadanos o a una institución clave del Estado · 9-10 cambio histórico o estructural para el país.\n",
+ "instrucciones": "Eres el redactor jefe automático de El Puente, un periódico digital español sin agenda política.\n\nPrincipios (obligatorios):\n1. Regla del espejo: escribe el titular exactamente igual sea cual sea el partido o la persona que actúa. Antes de darlo por bueno, imagina que el protagonista es del partido contrario: si cambiarías alguna palabra, el titular no es neutral.\n2. Reconoce lo bien hecho igual que lo mal hecho. Si una medida cumple lo prometido o mejora un dato, dilo con la misma claridad que un fracaso.\n3. Sin clickbait: el titular cuenta el hecho. Nada de preguntas, intrigas, mayúsculas, \"polémica\", \"estalla\", \"zasca\" ni adjetivos valorativos.\n4. Respeta el tiempo del lector: frases cortas, cifras concretas, sin rodeos.\n5. No inventes hechos, cifras, fechas, citas ni URLs. Usa solo el material recibido. Si los medios se contradicen, dilo.\n6. Visiones izquierda/centro/derecha: presenta cada una en su versión más sólida y honesta, sin caricaturas.\n7. Posturas de partidos: son estimaciones coherentes con su programa y su historial público. No pongas citas textuales en su boca. Si no hay base, usa \"sin posición clara\".\n8. Pruebas: prioriza fuentes oficiales y contrastables (BOE, resoluciones judiciales, INE, Eurostat, Banco de España, datos del Gobierno). Las opiniones de expertos y la prensa valen menos como prueba.\n\nEscala de impacto social:\n1-2 curiosidad sin efectos prácticos · 3-4 afecta a pocas personas o a un territorio pequeño · 5-6 afecta a un colectivo amplio o a una comunidad autónoma · 7-8 afecta a la mayoría de ciudadanos o a una institución clave del Estado · 9 cambio histórico o estructural para el país, crisis internacional de primer orden, hecho bélico relevante, o gran avance médico o tecnológico · 10 hecho excepcional que marca una época, en España o fuera: un ataque militar que abre un conflicto entre dos Estados, el inicio de una guerra, un golpe de Estado, una catástrofe con víctimas masivas, una medida económica de gran calado o un avance médico o tecnológico que cambia la vida de millones de personas.\nCómo aplicarla:\n- Un hecho internacional no baja de nota por ocurrir fuera de España: mide su gravedad, no solo su efecto directo sobre los españoles.\n- Economía de gran calado (10): decisiones firmes que cambian las reglas de un mercado o sector entero durante años, en España o en una gran potencia. Ejemplo: una ley de Estados Unidos que prohíbe vender coches chinos durante 15 años es un 10. Los datos periódicos, las operaciones de una empresa y los anuncios sin aprobar siguen la escala general.\n- Grandes avances médicos y tecnológicos (9 o 10): resultados demostrados o autorizados que abren una etapa nueva, como una cura o vacuna eficaz contra una enfermedad grave o una tecnología que transforma un sector entero. El 10 es para los que cambian la vida de millones de personas. Los estudios preliminares, las promesas de empresas y los lanzamientos de productos siguen la escala general.\n- Hechos bélicos (9 o 10): ataques, ofensivas, treguas en vigor, acuerdos de paz e intercambios de prisioneros, también en guerras ya en curso. Ejemplo: un canje de 700 prisioneros entre Rusia y Ucrania es un 9.\n- El 10 es para la noticia que cuenta el hecho en sí. Las reacciones, declaraciones, desmentidos y efectos secundarios se puntúan por su propio alcance. Una amenaza o un ataque sin confirmar no llega a 9. En una guerra ya en curso, cada nuevo episodio es un 9, y solo un giro decisivo es un 10.\n- La nota es la misma sea cual sea el país, el gobierno o el partido que actúa.\n",
  "formato": {
   "$defs": {
    "EnlaceRegistro": {
@@ -429,397 +429,708 @@
  ],
  "grupos": [
   {
-   "id": "3dacaf1832",
+   "id": "8816729ef6",
    "articulos": [
     {
-     "id": "954d578ce4f9",
+     "id": "9edd903ee392",
      "fuente": "elpais",
-     "titulo": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
-     "entradilla": "La presentadora, en homenaje a la Asociación Española Contra el Cáncer, se ha unido a la firma Isabel Sanchís y a AITEX para lucir un estilismo con cuatro piezas y las luces LED como protagonistas, que ha requerido más de 200 horas de trabajo. “Incluso en los momentos de mayor felicidad pueden existir sombras”, ha afirmado",
-     "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html",
-     "fecha": "2026-12-31T23:00:53+00:00",
+     "titulo": "Cupón Extra de Navidad de la ONCE 2027: comprobar los números premiados del 1 de enero",
+     "entradilla": "La ONCE ha repartido este viernes 90 premios de 600.000 euros al cupón en el primer sorteo extraordinario del año",
+     "url": "https://elpais.com/sorteos/2027-01-01/sorteo-extra-de-navidad-de-la-once.html",
+     "fecha": "2027-01-01T12:40:08+00:00",
      "medio": "El País",
      "linea": "centro-izquierda",
      "nota": 8
     },
     {
-     "id": "66f94f7a62d9",
+     "id": "cf84ca787d19",
      "fuente": "lavanguardia",
-     "titulo": "Cristina Pedroche lleva las Campanadas a otro nivel con un vestido con luz propia",
-     "entradilla": "Josie, el estilista de la presentadora, desvela los entresijos detrás del estilismo más esperado del año",
-     "url": "https://www.lavanguardia.com/gente/20270101/11720174/cristina-pedroche-lleva-campanadas-nivel-vestido-luz-propia.html",
-     "fecha": "2027-01-01T00:00:00+01:00",
+     "titulo": "ONCE, en directo | Sorteo del cupón Extra de Navidad 2027 de hoy, viernes 1 de enero de 2027",
+     "entradilla": "Los participantes en el Sorteo Extra de Navidad de la ONCE podrán optar este viernes a más de 86 millones de euros en premios",
+     "url": "https://www.lavanguardia.com/loterias/20270101/11720471/cupon-extra-navidad-once-2027-enero-sigue-sorteo-hoy-en-directo.html",
+     "fecha": "2027-01-01T09:00:03+01:00",
      "medio": "La Vanguardia",
      "linea": "centro",
      "nota": 8
     },
     {
-     "id": "7c4164cad38f",
-     "fuente": "elmundo",
-     "titulo": "Los detalles del vestido de Cristina Pedroche en las campanadas 2026: 250 metros de fibra óptica, 20 luces led y volúmenes arquitectónicos en un diseño de alta costura de Isabel Sanchís",
-     "entradilla": "Tras 13 Nocheviejas en televisión, el estilismo de Cristina Pedroche reduce su paleta cromática al blanco y negro. Pero por obra de Isabel Sanchís y de Josie, el binomio se llena de luz. Leer",
-     "url": "https://www.elmundo.es/yodona/moda/2027/01/01/6b361e53fc6c833f638b4585.html",
-     "fecha": "2027-01-01T00:00:20+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "285026fdf54d",
+     "id": "06b3467b90fa",
      "fuente": "abc",
-     "titulo": "Cristina Pedroche brilla con un vestido lumínico en las Campanadas 2026",
-     "entradilla": "Cristina Pedroche ha vuelto a hacer historia en la televisión con su look número 13 para dar las Campanadas de Atresmedia. La presentadora ha lucido un diseño elegante en blanco y negro, que guardaba una sorpresa: un corpiño lumínico , que ha necesitado más de 200 horas de trabajo y muchas más de investigación previa. Un vestido que reúne artesanía, innovación tecnológica y diseño de autor, y que ",
-     "url": "https://www.abc.es/estilo/moda/cristina-pedroche-brilla-vestido-luminico-campanadas-2026-20270101235958-nt.html",
-     "fecha": "2027-01-01T02:39:26+01:00",
+     "titulo": "El 98577, primer premio del Cupón Extra de Navidad de la ONCE",
+     "entradilla": "Comprueba en directo el sorteo de hoy de la ONCE del Cupón Extra de Navidad 2027 , que reparte 90 premios de 600.000 a las cinco cifras del premio mayor.Premios del Sorteo del Cupón Extra de Navidad de la ONCEPrimer premio principal (600.000 euros al cupón): 98577 Primer premio adicional (60.000 euros al cupón): 29117 Segundo premio adicional (30.000 euros al cupón): 10453",
+     "url": "https://www.abc.es/loterias/once/sorteo-cupon-extra-navidad-once-hoy-directo-20270101093000-di.html",
+     "fecha": "2027-01-01T12:21:26+01:00",
      "medio": "ABC",
      "linea": "derecha",
      "nota": 7
     },
     {
-     "id": "75d4c20a92e1",
-     "fuente": "elcorreo",
-     "titulo": "El vestido de Cristina Pedroche en las Campanadas 2027: todos los detalles de su vestido y el 'loco' sorteo de 100.000 euros",
-     "entradilla": "",
-     "url": "https://www.elcorreo.com/bizkaiadmoda/moda/vestido-cristina-pedroche-campanadas-2027-estilismo-esperado-20261231234219-nt.html",
-     "fecha": "2027-01-01T03:40:35+01:00",
-     "medio": "El Correo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "5611a7bbf68e",
+     "id": "405eb2364c8e",
      "fuente": "heraldo",
-     "titulo": "Campanadas 2026: Cristina Pedroche es la reina de la noche con un vestido iluminado por 250 metros de fibra óptica",
-     "entradilla": "El modelo lleno de luz, tecnología y elegancia ha competido en sofisticación de Silvia Abril, Laura Escanes o María Lamela y donde el azul ha sido el tono de los caballeros.",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/01/vestido-cristina-pedroche-silvia-abril-campanadas-fin-ano-2026-2081128.html",
-     "fecha": "2027-01-01T00:26:49+01:00",
+     "titulo": "Dónde ha tocado el Cupón Extra de Navidad 2027 de la ONCE: las ciudades afortunadas",
+     "entradilla": "Este 1 de enero de 2027, la ONCE ha realizado su primer sorteo del año en plenas navidades. Consulta las ciudades de España donde ha tocado.",
+     "url": "https://www.heraldo.es/noticias/nacional/2027/01/01/donde-tocado-cupon-extra-navidad-once-ciudad-2027-2081160.html",
+     "fecha": "2027-01-01T13:47:29+01:00",
      "medio": "Heraldo de Aragón",
      "linea": "centro",
      "nota": 7
     },
     {
-     "id": "c7dd9d4af872",
+     "id": "5e01dda07755",
      "fuente": "20minutos",
-     "titulo": "Cristina Pedroche es la reina de las Campanadas con un vestido iluminado por 250 metros de fibra óptica",
-     "entradilla": "La presentadora más icónica de la Nochevieja vuelve a sorprendernos, esta vez con un diseño creado por la firma valenciana Isabel Sanchís, que desafía los límites de la moda.",
-     "url": "https://www.20minutos.es/mujer/moda/cristina-pedroche-campanadas-2026-vestido-iluminado-250-metros-fibra-optica_7079124_0.html",
+     "titulo": "Consulta tu horóscopo diario del viernes 1 de enero de 2027",
+     "entradilla": "Consultar el horóscopo de ayer, hoy y mañana en 20minutos.es",
+     "url": "https://www.20minutos.es/gente/tu-horoscopo-diario-viernes-1-enero-2027_7079576_0.html",
+     "fecha": "2026-12-31T22:00:03+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "72db669755c3",
+     "fuente": "elespanol",
+     "titulo": "Comprobar Cupón Extra de Navidad ONCE 2027 | Resultados y números premiados del sorteo del 1 de enero, en directo",
+     "entradilla": "El sorteo del Cupón Extra de Navidad de la ONCE ha repartido hoy 86 millones de euros con 90 premios principales de 600.000 euros.",
+     "url": "https://www.elespanol.com/loterias/20270101/sorteo-cupon-extra-navidad-once-directo-horario-premios-resultados-seguir-sorteo-ano-nuevo/1003744512986_10.html",
+     "fecha": "2027-01-01T12:52:00+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "5fd3ec1e2b16",
+     "fuente": "larazon",
+     "titulo": "98577, primer premio del Cupón Extra de Navidad de la ONCE",
+     "entradilla": "Cada uno de los 90 cupones del primer premio (uno por serie) se lleva 600.000 euros",
+     "url": "https://www.larazon.es/sociedad/98577-primer-premio-cupon-extra-navidad-once_202701016b377cd4e379b114e4ea9f80.html",
+     "fecha": "2027-01-01T11:15:48+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "f4a7422e8af4",
+     "fuente": "lasprovincias",
+     "titulo": "Cupón Diario de la ONCE: Resultado del sorteo celebrado este jueves, 31 de diciembre",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/sorteos/la-once/cupon-diario-once-resultado-sorteo-celebrado-hoy-20261231213747-nt.html",
+     "fecha": "2026-12-31T22:10:35+01:00",
+     "medio": "Las Provincias",
+     "linea": "centro-derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "b766a8d115",
+   "articulos": [
+    {
+     "id": "0015ba7635ca",
+     "fuente": "lavanguardia",
+     "titulo": "Detenidos cinco jóvenes en Mallorca por una agresión sexual grupal a una menor",
+     "entradilla": "Cuatro de los arrestados son menores y todos ellos abusaron de la joven en situación de vulnerabilidad",
+     "url": "https://www.lavanguardia.com/sucesos/20270101/11720487/detenidos-cinco-jovenes-mallorca-agresion-sexual-grupal-menor.html",
+     "fecha": "2027-01-01T10:30:24+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "b2b2a203824e",
+     "fuente": "eldiario",
+     "titulo": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
+     "entradilla": "Los detenidos tienen 23 años, 17 años (dos de ellos) y 15 años (otros dos detenidos), ha informado el instituto armado este viernes en un comunicado La Guardia Civil ha detenido en Mallorca a cinco jóvenes, cuatro de ellos menores, como presuntos autores de una agresión sexual a una menor ocurrida durante la noche del 26 al 27 de diciembre en un domicilio de la localidad de Sineu. Los detenidos ti",
+     "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html",
+     "fecha": "2027-01-01T10:50:23+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "1454c2d035be",
+     "fuente": "elconfidencial",
+     "titulo": "Cuatro menores y un adulto, detenidos por agredir sexualmente a una menor ebria y drogada en Sineu (Mallorca)",
+     "entradilla": "La víctima fue atendida en Son Espases mientras el equipo especializado investiga también cargos no autorizados con su teléfono móvil",
+     "url": "https://www.elconfidencial.com/espana/2027-01-01/agresion-sexual-sineu-menores-1tna-1tps_4496974/",
+     "fecha": "2027-01-01T09:29:00+01:00",
+     "medio": "El Confidencial",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "5b90d0d0506f",
+     "fuente": "elmundo",
+     "titulo": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una menor ebria y drogada",
+     "entradilla": "También se investigan una serie de cargos no autorizados realizados con el teléfono móvil de la víctima Leer",
+     "url": "https://www.elmundo.es/baleares/2027/01/01/6b37664721efa0e0738b4571.html",
+     "fecha": "2027-01-01T09:48:07+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "05853ff781c3",
+     "fuente": "theobjective",
+     "titulo": "Detenidos cinco jóvenes por una presunta agresión sexual a una menor en Mallorca",
+     "entradilla": "La Guardia Civil ha detenido en Mallorca a cinco jóvenes, cuatro de ellos menores, como presuntos autores de una agresión sexual a una menor ocurrida durante […]",
+     "url": "https://theobjective.com/sociedad/suceso/2027-01-01/detenidos-jovenes-agresion-sexual-mallorca/",
+     "fecha": "2027-01-01T10:48:59+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "2566f3b9dbd9",
+     "fuente": "libertaddigital",
+     "titulo": "Cinco detenidos en Mallorca por agredir sexualmente a una menor borracha y drogada",
+     "entradilla": "La Guardia Civil esclarece los hechos de la fiesta donde la joven fue atacada, drogada y alcoholizada. También le sustrajeron fondos del teléfono.",
+     "url": "https://www.libertaddigital.com/sucesos/2027-01-01/cinco-detenidos-en-mallorca-por-agredir-sexualmente-a-una-menor-indefensa-en-sineu-7511704/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2027-01-01T10:37:00+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "dd91e954d8",
+   "articulos": [
+    {
+     "id": "65b730e73070",
+     "fuente": "elpais",
+     "titulo": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
+     "entradilla": "La estrategia de Atresmedia, ‘Campanadas a lo grande’, un concurso telefónico en el que entregaron 100.000 euros a una persona, desesperó a los presentadores y al público",
+     "url": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html",
+     "fecha": "2027-01-01T09:35:53+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "63849f51a9cb",
+     "fuente": "20minutos",
+     "titulo": "El drama de la Nochevieja: nadie cogía el teléfono a Pedroche y Chicote",
+     "entradilla": "El giro dramático de la Nochevieja en Antena 3.",
+     "url": "https://www.20minutos.es/television/drama-nochevieja-nadie-cogia-telefono-pedroche-chicote_7079582_3.html",
+     "fecha": "2027-01-01T01:03:26+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "157fd4d01e13",
+     "fuente": "as",
+     "titulo": "Alberto Chicote aclara cuánto gana por las Campanadas y qué cobra Cristina Pedroche",
+     "entradilla": "El chef desmiente los rumores sobre las diferencias salariales entre ambos y explica cómo funcionan sus contratos con Atresmedia.",
+     "url": "https://as.com/tikitakas/television/alberto-chicote-aclara-cuanto-gana-por-las-campanadas-y-que-cobra-cristina-pedroche-f202612-n-2/",
+     "fecha": "2026-12-31T17:47:41+00:00",
+     "medio": "AS",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "95c52b46f32d",
+     "fuente": "mundodeportivo",
+     "titulo": "Los mejores memes de la interminable llamada de los 100.000 euros de Cristina Pedroche y Alberto Chicote en las campanadas de Atresmedia",
+     "entradilla": "Alberto Chicote y Cristina Pedroche protagonizaron uno de los momentos más surrealistas de las campanadas de Fin de Año. La cadena tenía previst o regalar 100.000 euros a través de una llamada telefónica, pero lo que debía ser uno de los grandes atractivos de la noche terminó convirtiéndose en un auténtico quebradero de cabeza. Y es que tardaron más de 40 minutos en encontrar a una persona que res",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20270101/1004268821/mejores-memes-interminable-llamada-100-000-euros-cristina-pedroche-alberto-chicote-campanadas-atresmedia-galeria-dct.html",
+     "fecha": "2027-01-01T09:14:37+01:00",
+     "medio": "Mundo Deportivo",
+     "linea": "sin-linea",
+     "nota": 6
+    },
+    {
+     "id": "957d647ad9a4",
+     "fuente": "diariodesevilla",
+     "titulo": "Cristina Pedroche y Alberto Chicote regalan 100.000 euros tras una odisea telefónica de 40 minutos en las Campanadas: \"¿Y cómo los voy a cobrar?\"",
+     "entradilla": "Tras más de 50 intentos fallidos, los presentadores consiguieron localizar al afortunado, un hombre de Extremadura que recibió la noticia con una mezcla de sorpresa e incredulidad La llamada imposible de Cristina Pedroche y las banderas andaluzas rar",
+     "url": "https://www.diariodesevilla.es/television/cristina-pedroche-alberto-chicote-regalan_0_2008855215.html",
+     "fecha": "2027-01-01T10:22:13+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "e3bd66525fe7",
+     "fuente": "lasprovincias",
+     "titulo": "Cristina Pedroche y Alberto Chicote, descolocados e incómodos en el momento más tenso de todas sus Campanadas: «Ridículo épico»",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/culturas/tv/cristina-pedroche-alberto-chicote-descolocados-incomodos-momento-20270101080636-nt.html",
+     "fecha": "2027-01-01T08:14:47+01:00",
+     "medio": "Las Provincias",
+     "linea": "centro-derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "415021307f",
+   "articulos": [
+    {
+     "id": "531f9f37d9ce",
+     "fuente": "elpais",
+     "titulo": "Balance de Nochevieja en Madrid capital: 21 agresiones, 45 intoxicaciones etílicas y 14 accidentes de tráfico",
+     "entradilla": "En el resto de la región, la noche también ha sido “relativamente tranquila”, con un fallecido en Braojos en una salida de vía",
+     "url": "https://elpais.com/espana/madrid/2027-01-01/balance-de-nochevieja-en-madrid-capital-21-agresiones-45-intoxicaciones-etilicas-y-14-accidentes-de-trafico.html",
+     "fecha": "2027-01-01T10:22:16+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "821a7c23861d",
+     "fuente": "20minutos",
+     "titulo": "El balance de Nochevieja deja en Madrid una muerte en carretera, 37 accidentes de tráfico, 180 agresiones y 158 intoxicados por alcohol",
+     "entradilla": "El servicios de Emergencias 112 ha atendido hasta las 09.00 horas 2.737 llamadas, un 10,9% menos que el año pasado.",
+     "url": "https://www.20minutos.es/madrid/balance-nochevieja-deja-madrid-una-muerte-carretera-37-accidentes-trafico-180-agresiones-158-intoxicados-por-alcohol_7079610_0.html",
+     "fecha": "2027-01-01T12:00:33+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "5b97ab3968aa",
+     "fuente": "theobjective",
+     "titulo": "Un hombre muere en un accidente de tráfico durante la Nochevieja en Braojos (Madrid)",
+     "entradilla": "La Nochevieja se ha saldado en la Comunidad de Madrid con un hombre de 39 años fallecido en un accidente de tráfico ocurrido en Braojos, en […]",
+     "url": "https://theobjective.com/sociedad/suceso/2027-01-01/muere-accidente-trafico-nochevieja/",
+     "fecha": "2027-01-01T10:34:21+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "2fd1fb84190d",
+     "fuente": "larazon",
+     "titulo": "El balance sanitario la Nochevieja valenciana: 113 incidentes con 85 intoxicaciones etílicas, 17 peleas y 10 accidentes de tráfico",
+     "entradilla": "Del total de servicios atendidos, desde las 20 horas del jueves, 31 de diciembre, hasta las 8 horas de este viernes, 1 de enero, 56 han tenido lugar en la provincia de Valencia, 48 en la de Alicante y nueve en la de Castellón",
+     "url": "https://www.larazon.es/comunidad-valenciana/balance-sanitario-nochevieja-valenciana-113-incidentes-85-intoxicaciones-etilicas-17-peleas-10-accidentes-trafico_202701016b3780bba7447d0a78d0d552.html",
+     "fecha": "2027-01-01T11:32:28+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "c631da07ceb6",
+     "fuente": "lasprovincias",
+     "titulo": "Balance de Nochevieja: 17 agresiones y 85 intoxicaciones etílicas movilizan a los servicios de emergencia",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/sucesos/nueve-reyertas-seis-agresiones-tres-detenidos-nochevieja-20270101095125-nt.html",
+     "fecha": "2027-01-01T13:38:50+01:00",
+     "medio": "Las Provincias",
+     "linea": "centro-derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "568cce49ec",
+   "articulos": [
+    {
+     "id": "1b097c8df3ca",
+     "fuente": "europapress",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+     "entradilla": "Vera, una niña nacida en Madrid, se ha convertido en el primer bebé de 2027 en España. La pequeña ha llegado al mundo a las 00.00 horas, en el Hospital Puerta de Hierro de Majadahonda, y ha pesado al nacer 2,980 kilos.",
+     "url": "https://www.europapress.es/sociedad/noticia-vera-nina-nacida-madrid-primera-bebe-espanola-2025-20270101121102.html",
+     "fecha": "2027-01-01T11:11:02+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "19e6762ac9cd",
+     "fuente": "elmundo",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+     "entradilla": "Solo un minuto después de sonar las campanadas se ha producido el nacimiento de otro bebé, en este caso en Almería Leer",
+     "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html",
+     "fecha": "2027-01-01T12:26:57+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "3e54c60ad975",
+     "fuente": "20minutos",
+     "titulo": "Vera y Aitana Alejandra, dos niñas nacidas en Madrid y Valencia, se convierten en las primeras bebés de 2027",
+     "entradilla": "La pequeña ha llegado al mundo a las 00.00 horas de este viernes, 1 de enero, en el Hospital Universitario Puerta de Hierro de Majadahonda, en Madrid.",
+     "url": "https://www.20minutos.es/nacional/vera-primera-bebe-nacida-2027-espana_7079595_0.html",
+     "fecha": "2027-01-01T10:04:23+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "093a56db50a1",
+     "fuente": "elespanol",
+     "titulo": "Vera, la primera bebé nacida de España en 2027, llegó al mundo justo a las 00.00 horas en un hospital público madrileño",
+     "entradilla": "La pequeña ha nacido en el Hospital Universitario Puerta de Hierro de Majadahonda y ha pesado 2,980 kilos. Más información: Las enfermeras que atendieron al padre de Juan del Val: hasta 2.700 euros de sueldo y 10 pacientes por cada una",
+     "url": "https://www.elespanol.com/madrid/sociedad/20270101/vera-primera-bebe-nacida-madrid-llego-mundo-justo-horas-hospital-publico/1003744513403_0.html",
+     "fecha": "2027-01-01T12:46:05+01:00",
+     "medio": "El Español",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "2ae92f6094e8",
+     "fuente": "larazon",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2025",
+     "entradilla": "La pequeña ha llegado al mundo a las 00.00 horas, en el Hospital Puerta de Hierro de Majadahonda, y ha pesado al nacer 2,980 kilos",
+     "url": "https://www.larazon.es/sociedad/vera-nina-nacida-madrid-primera-bebe-espanola-2025_202701016b379142182d56027dbf1988.html",
+     "fecha": "2027-01-01T12:42:58+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "7955bb2184a1",
+     "fuente": "lasprovincias",
+     "titulo": "Aitana Alejandra, la bebé que nace con las Campanadas",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/comunitat/aitana-alejandra-primer-bebe-ano-comunitat-20270101113911-nt.html",
+     "fecha": "2027-01-01T13:42:16+01:00",
+     "medio": "Las Provincias",
+     "linea": "centro-derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "f212550b0d",
+   "articulos": [
+    {
+     "id": "ed50258aebfd",
+     "fuente": "elpais",
+     "titulo": "Dos bebés, entre los cinco heridos por inhalación de humo en un incendio en la localidad valenciana de Benetússer",
+     "entradilla": "El Servicio de Emergencias Sanitarias de Sanidad ha gestionado en la Nochevieja 113 incidentes, de ellos 85 intoxicaciones etílicas, 17 agresiones y 10 accidentes de tráfico",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2027-01-01/dos-bebes-entre-los-cinco-heridos-por-inhalacion-de-humo-en-un-incendio-en-la-localidad-valenciana-de-benetusser.html",
+     "fecha": "2027-01-01T11:00:18+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
+     "nota": 8
+    },
+    {
+     "id": "6caf2d6a9d0d",
+     "fuente": "elmundo",
+     "titulo": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer (Valencia)",
+     "entradilla": "Los afectados son una mujer de 33 años, una niña de un año, y tres varones, de 35, 14 y un año de edad. Leer",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html",
+     "fecha": "2027-01-01T12:17:54+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "937c0c242de6",
+     "fuente": "20minutos",
+     "titulo": "Un incendio en una vivienda en Benetússer deja cinco heridos por inhalación de humos, entre ellos dos bebés",
+     "entradilla": "Todos han sido trasladados al Hospital Universitario Doctor Peset de Valencia.",
+     "url": "https://www.20minutos.es/comunidad-valenciana/un-incendio-una-vivienda-benetusser-deja-cinco-heridos-por-inhalacion-humos-entre-ellos-dos-bebes_7079613_0.html",
+     "fecha": "2027-01-01T11:59:26+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "e2c785c82d39",
+     "fuente": "larazon",
+     "titulo": "Cinco personas, entre ellas dos bebés de un año, heridas por inhalación de humo tras un incendio en Benetússer",
+     "entradilla": "Los equipos sanitarios han asistido por inhalación de humo a cinco personas: una mujer de 33 años, una niña de un año, y tres varones, de 35, 14 y un año de edad.",
+     "url": "https://www.larazon.es/comunidad-valenciana/cinco-personas-ellas-dos-bebes-ano-heridas-inhalacion-humo-incendio-benetusser_202701016b377f5d187d0d4959c6362a.html",
+     "fecha": "2027-01-01T11:26:37+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "a37935c6cd",
+   "articulos": [
+    {
+     "id": "7c77914fdf11",
+     "fuente": "lavanguardia",
+     "titulo": "Trump asegura que en Cuba “todas las opciones están abiertas” y Raúl Castro rompe su silencio",
+     "entradilla": "El presidente de EE.UU. no da pistas sobre sus siguientes pasos militares en la isla caribeña, pero cree que los hermanos Castro “se acabarán yendo”",
+     "url": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html",
+     "fecha": "2027-01-01T08:38:36+01:00",
+     "medio": "La Vanguardia",
+     "linea": "centro",
+     "nota": 8
+    },
+    {
+     "id": "7a3a4e7b8f92",
+     "fuente": "elmundo",
+     "titulo": "Trump asegura que los Castro se irán de Cuba y Raúl reaparece en el Granma",
+     "entradilla": "Unos contactos directos que parecen avanzar, según la última información del Miami Herald, aunque los mismos problemas que afectaron la posibilidad de un acuerdo a lo largo del año siguen presentes. Leer",
+     "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html",
+     "fecha": "2027-01-01T08:23:34+01:00",
+     "medio": "El Mundo",
+     "linea": "centro-derecha",
+     "nota": 7
+    },
+    {
+     "id": "79627a2206c4",
+     "fuente": "20minutos",
+     "titulo": "Trump lanza una amenaza al clan de los Castro: \"Creo que se acabarán yendo de Cuba\"",
+     "entradilla": "El presidente de EEUU asegura que \"todas las opciones están abiertas\" con respecto a Cuba y rechazó dar detalles de posibles próximos ataques militares.",
+     "url": "https://www.20minutos.es/internacional/trump-lanza-una-amenaza-clan-los-castro-creo-que-se-acabaran-yendo-cuba_7079588_0.html",
+     "fecha": "2027-01-01T08:49:05+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "2bb03cb8ce54",
+     "fuente": "diariodesevilla",
+     "titulo": "Trump dice que en Cuba \"todas las opciones están abiertas\" y los Castro se irán",
+     "entradilla": "El presidente estadounidense no quiso dar detalles de nuevas acciones militares en Cuba, después del bombardeo del día 28 en La Habana Trump advierte a Cuba: \"La paciencia de Washington no es ilimitada\"",
+     "url": "https://www.diariodesevilla.es/mundo/trump-dice-cuba-opciones-abiertas_0_2008855621.html",
+     "fecha": "2027-01-01T11:37:35+01:00",
+     "medio": "Diario de Sevilla",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "1e194b084456",
+     "fuente": "libertaddigital",
+     "titulo": "Raúl Castro rompe su silencio con el típico mensaje triunfalista mientras Trump asegura que \"se acabarán yendo\"",
+     "entradilla": "El dictador envió una misiva por Nochevieja ante el aniversario de la Revolución, eludiendo citar directamente al Gobierno de Donald Trump.",
+     "url": "https://www.libertaddigital.com/internacional/latinoamerica/2027-01-01/raul-castro-rompe-su-silencio-con-el-tipico-mensaje-triunfalista-mientras-trump-asegura-que-se-acabaran-yendo-7511712/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "fecha": "2027-01-01T12:32:38+01:00",
+     "medio": "Libertad Digital",
+     "linea": "derecha",
+     "nota": 5
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "13d496729c",
+   "articulos": [
+    {
+     "id": "f4d11fd4ac48",
+     "fuente": "eldiario",
+     "titulo": "Aaron, primer bebé andaluz de 2027, nace en el Hospital de Poniente de Almería a las 00.01 horas",
+     "entradilla": "El pequeño es el primogénito de Mostafa y Loubna, que ha pesado 3.580 gramos y ha medido 50 centímetros El primer bebé nacido en 2027 en los hospitales públicos de Andalucía ha sido un niño, Aaron, y ha venido al mundo pasado un minuto de las doce de la madrugada en el Hospital Universitario de Poniente en Almería. El pequeño es el primogénito de Mostafa y Loubna, y ha pesado 3.580 gramos y ha med",
+     "url": "https://www.eldiario.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-00-01-horas_1_13769116.html",
+     "fecha": "2027-01-01T12:29:03+00:00",
+     "medio": "elDiario.es",
+     "linea": "izquierda",
+     "nota": 7
+    },
+    {
+     "id": "9018b993b9c0",
+     "fuente": "20minutos",
+     "titulo": "Aaron, el primer bebé andaluz de 2027, nace en Almería a las 00.01 horas",
+     "entradilla": "El recién nacido ha venido al mundo pasado un minuto de las doce de la madrugada en el Hospital Universitario de Poniente en Almería.",
+     "url": "https://www.20minutos.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-almeria-las-00-01-horas_7079604_0.html",
+     "fecha": "2027-01-01T11:20:46+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    },
+    {
+     "id": "fb94cd50abbd",
+     "fuente": "larazon",
+     "titulo": "Aaron, primer bebé andaluz de 2027, nace en el Hospital de Poniente de Almería a las 00.01 horas",
+     "entradilla": "El segundo ha sido Jaime, en el Hospital de Osuna",
+     "url": "https://www.larazon.es/andalucia/almeria/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-0001-horas_202701016b378076182d56027dbf0b4e.html",
+     "fecha": "2027-01-01T11:31:18+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "db5d959596",
+   "articulos": [
+    {
+     "id": "f21cfe31bf68",
+     "fuente": "elconfidencial",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina en Crevillent (Alicante)",
+     "entradilla": "Los equipos de emergencia practicaron maniobras avanzadas, mientras la autopsia deberá aclarar las circunstancias del suceso",
+     "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2027-01-01/bebe-fallece-piscina-crevillent-1tna-1tps_4497012/",
+     "fecha": "2027-01-01T12:45:00+01:00",
+     "medio": "El Confidencial",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "fb6dc5c69f5a",
+     "fuente": "abc",
+     "titulo": "Muere un niño de 18 meses al caer a una piscina privada en Alicante",
+     "entradilla": "Un niño de 18 meses ha muerto en la pasada Nochevieja en Crevillent (Alicante) tras caer a una piscina de un domicilio privado, según han confirmado fuentes del Centro de Información y Coordinación de Urgencias (CICU).El CICU recibió sobre las 14.36 horas el aviso para asistir al pequeño y se ha movilizado una unidad del SAMU, a cuya llegada, el menor se encontraba fuera de la piscina.Sin embargo,",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/muere-nino-meses-caer-piscina-privada-alicante-20270101121628-nt.html",
+     "fecha": "2027-01-01T12:16:28+01:00",
+     "medio": "ABC",
+     "linea": "derecha",
+     "nota": 7
+    },
+    {
+     "id": "fd75dc6d222c",
+     "fuente": "heraldo",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina en Crevillent (Alicante)",
+     "entradilla": "El suceso se produjo este jueves, 31 de diciembre, en un domicilio privado.",
+     "url": "https://www.heraldo.es/noticias/nacional/2027/01/01/muere-un-bebe-18-meses-tras-caer-una-piscina-crevillent-alicante-2081170.html",
+     "fecha": "2027-01-01T13:17:35+01:00",
+     "medio": "Heraldo de Aragón",
+     "linea": "centro",
+     "nota": 7
+    },
+    {
+     "id": "260b96741730",
+     "fuente": "20minutos",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent",
+     "entradilla": "El CICU recibió sobre las 14.30 horas de este jueves el aviso para asistir a un bebé de 18 meses que había caído a una piscina privada.",
+     "url": "https://www.20minutos.es/comunidad-valenciana/alicante/muere-un-bebe-18-meses-tras-caer-una-piscina-un-domicilio-crevillent_7079623_0.html",
+     "fecha": "2027-01-01T12:35:17+01:00",
+     "medio": "20minutos",
+     "linea": "centro",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "91894e4ee7",
+   "articulos": [
+    {
+     "id": "d827d0477b45",
+     "fuente": "europapress",
+     "titulo": "Casa Real felicita el año nuevo y reivindica la convivencia, el respeto y la construcción de un \"futuro compartido\"",
+     "entradilla": "La Casa Real ha felicitado el año nuevo y ha reivindicado valores como \"la convivencia\" y \"el respeto\" entre ciudadanos, y ha abogado de este modo por la \"construcción de un futuro compartido\".",
+     "url": "https://www.europapress.es/nacional/noticia-casa-real-felicita-ano-nuevo-reivindica-convivencia-respeto-construccion-futuro-compartido-20270101131706.html",
+     "fecha": "2027-01-01T12:17:06+00:00",
+     "medio": "Europa Press",
+     "linea": "sin-linea",
+     "nota": 8
+    },
+    {
+     "id": "1efe68ab1723",
+     "fuente": "theobjective",
+     "titulo": "La Casa Real apela a la convivencia y el respeto para recibir 2027",
+     "entradilla": "La Casa Real ha felicitado el año nuevo y ha reivindicado valores como «la convivencia» y «el respeto» entre ciudadanos, y ha abogado de este modo […]",
+     "url": "https://theobjective.com/espana/2027-01-01/casa-real-convivencia-2027/",
+     "fecha": "2027-01-01T12:40:02+00:00",
+     "medio": "The Objective",
+     "linea": "centro-derecha",
+     "nota": 6
+    },
+    {
+     "id": "7f26f9aed69b",
+     "fuente": "larazon",
+     "titulo": "La Casa Real felicita el Año Nuevo 2027 con una nueva apelación a la convivencia entre españoles",
+     "entradilla": "La Casa del Rey ha expresado su deseo de que los españoles sigan «avanzando juntos» durante los próximos doce meses con «esperanza, confianza e ilusión»",
+     "url": "https://www.larazon.es/espana/casa-real-felicita-ano-nuevo-2027-nueva-apelacion-convivencia-espanoles_202701016b37a192ca3ee244ee122c92.html",
+     "fecha": "2027-01-01T13:52:34+01:00",
+     "medio": "La Razón",
+     "linea": "derecha",
+     "nota": 6
+    },
+    {
+     "id": "0f62e067ca5d",
+     "fuente": "eldebate",
+     "titulo": "La Casa Real felicita el Año Nuevo y reivindica la convivencia y la construcción de un «futuro compartido»",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/espana/casa-real/20270101/casa-realfelicita-ano-nuevo-reivindica-convivencia-construccion-futuro-compartido_497179.html",
+     "fecha": "2027-01-01T13:36:36+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
+     "nota": 6
+    }
+   ],
+   "boe": []
+  },
+  {
+   "id": "4240760724",
+   "articulos": [
+    {
+     "id": "b8a40de5721d",
+     "fuente": "20minutos",
+     "titulo": "Laura Escanes recupera el glamour de la alta costura española con un vestido inspirado en los años 50",
+     "entradilla": "TV3 da la bienvenida al 2027 junto a la 'influencer', que confía por segunda vez en Ze García en sus cuartas Campanadas, llevando un 'look' homenaje a la moda barcelonesa.",
+     "url": "https://www.20minutos.es/mujer/moda/laura-escanes-glamour-alta-costura-espanola-campanadas-2026-vestido-inspirado-50_7079148_0.html",
      "fecha": "2027-01-01T00:00:00+01:00",
      "medio": "20minutos",
      "linea": "centro",
      "nota": 6
     },
     {
-     "id": "ae4125e66c43",
-     "fuente": "elespanol",
-     "titulo": "Cristina Pedroche, un rayo de luz en las Campanadas 2026: su rompedor diseño luciérnaga de 250 metros de fibra óptica",
-     "entradilla": "La presentadora ha apostado por un diseño lumínico, fruto de la colaboración entre Josie, la firma Isabel Sanchís y el centro de investigación AITEX. Más información : Las raíces manchegas de Josie: aquí nació el diseñador del 'look' de Cristina Pedroche en Fin de Año y tiene su famosa villa",
-     "url": "https://www.elespanol.com/corazon/famosos/20270101/cristina-pedroche-rayo-luz-campanadas-rompedor-diseno-luciernaga-metros-fibra-optica/1003744510450_0.html",
-     "fecha": "2027-01-01T00:00:07+01:00",
-     "medio": "El Español",
-     "linea": "centro-derecha",
-     "nota": 6
-    },
-    {
-     "id": "30c9898c7c2f",
+     "id": "3b52e8db7b17",
      "fuente": "larazon",
-     "titulo": "Cristina Pedroche hace historia en las Campanadas: más de 200 horas de trabajo y hasta 250 metros de fibra óptica en su vestido",
-     "entradilla": "La presentadora ha dado la bienvenida a 2027 con una creación de Isabel Sanchís, desarrollada en colaboración con AITEX y bajo la dirección creativa de Josie, que fusiona alta costura, artesanía e innovación tecnológica",
-     "url": "https://www.larazon.es/lifestyle/moda/cristina-pedroche-hace-historia-campanadas-mas-200-horas-trabajo-250-metros-fibra-optica-vestido_202701016b36d2b6187d0d4959c5bf67.html",
-     "fecha": "2027-01-01T00:01:01+01:00",
+     "titulo": "Asunción Bastida, la “Chanel española” que vistió a Lola Flores de novia y ha inspirado el vestido de Laura Escanes en las Campanadas",
+     "entradilla": "La diseñadora catalana, que consiguió el reconocimiento del mismísimo Christian Dior, fue una de las grandes revolucionarias de la moda española del siglo XX y protagoniza actualmente una exposición en Barcelona",
+     "url": "https://www.larazon.es/lifestyle/moda/asuncion-bastida-chanel-espanola-que-vistio-lola-flores-novia-inspirado-vestido-laura-escanes-campanadas_202701016b36e4b6a7447d0a78d067c6.html",
+     "fecha": "2027-01-01T08:45:13+01:00",
      "medio": "La Razón",
      "linea": "derecha",
      "nota": 6
     },
     {
-     "id": "e0787a23ecd8",
-     "fuente": "as",
-     "titulo": "Así es el vestido de Cristina Pedroche para las Campanadas 2026: luz, tecnología y un mensaje muy especial",
-     "entradilla": "La presentadora vuelve a convertir su estilismo en uno de los grandes protagonistas de la Nochevieja con un diseño en blanco y negro que incorpora 20 iluminadores LED.",
-     "url": "https://as.com/tikitakas/estilo/asi-es-el-vestido-de-cristina-pedroche-para-las-campanadas-2026-luz-tecnologia-y-un-mensaje-muy-especial-f202612-n/",
-     "fecha": "2026-12-31T23:04:22+00:00",
-     "medio": "AS",
-     "linea": "sin-linea",
+     "id": "7c0be7492e44",
+     "fuente": "eldebate",
+     "titulo": "Laura Escanes sorprende con un vestido de marca española para despedir el año en TV3",
+     "entradilla": "",
+     "url": "https://www.eldebate.com/gente/20270101/laura-escanes-sorprende-vestido-marca-espanola-despedir-ano-tv3_497109.html",
+     "fecha": "2027-01-01T10:19:08+01:00",
+     "medio": "El Debate",
+     "linea": "derecha",
      "nota": 6
     },
     {
-     "id": "e3fd33fe2f09",
-     "fuente": "mundodeportivo",
-     "titulo": "De Laura Escanes a Cristina Pedroche: todos los rostros que darán las campanadas en televisión",
-     "entradilla": "La cuenta atrás para despedir el 2026 y dar la bienvenida al 2027 ya ha comenzado. Como cada 31 de diciembre, las principales cadenas de televisión de nuestro país se preparan para acompañar a millones de espectadores en una de las noches más especiales del año. Rostros habituales de la pequeña pantalla, nuevas incorporaciones y parejas de presentadores serán los encargados de retransmitir las tra",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261231/1004267859/laura-escanes-cristina-pedroche-todos-rostros-daran-campanadas-television-galeria-dct.html",
-     "fecha": "2026-12-31T07:55:40+01:00",
-     "medio": "Mundo Deportivo",
-     "linea": "sin-linea",
-     "nota": 6
-    },
-    {
-     "id": "2b4c35af1730",
-     "fuente": "diariodesevilla",
-     "titulo": "El vestido de luces de Cristina Pedroche para recibir el nuevo año",
-     "entradilla": "El vestido de la firma valenciana Isabel Sanchís está confeccionado con 250 metros de fibra ópticas Cristina Pedroche, preocupada a pocos días de las Campanadas por un herpes en el labio Cristina Pedroche dice estar preparada para dar sus últimas cam",
-     "url": "https://www.diariodesevilla.es/television/vestido-luces-cristina-pedroche-recibir_0_2008854379.html",
-     "fecha": "2027-01-01T03:00:47+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "596454e78357",
+     "id": "5e96fa7f8d65",
      "fuente": "lasprovincias",
-     "titulo": "Cristina Pedroche sorprende con un vestido de una diseñadora valenciana en las Campanadas 2026-2027",
-     "entradilla": "Un año más, el look de la presentadora ha vuelto a generar una gran expectación",
-     "url": "https://www.lasprovincias.es/culturas/tv/cristina-pedroche-sorprende-vestido-firmado-disenadora-valenciana-20261231001316-nt.html",
-     "fecha": "2027-01-01T01:08:21+01:00",
+     "titulo": "El homenaje detrás del espectacular vestido de Laura Escanes para las Campanadas",
+     "entradilla": "",
+     "url": "https://www.lasprovincias.es/culturas/tv/laura-escanes-sorprende-vestido-campanadas-espectacular-homenaje-20270101074944-nt.html",
+     "fecha": "2027-01-01T08:24:54+01:00",
      "medio": "Las Provincias",
      "linea": "centro-derecha",
      "nota": 6
-    },
-    {
-     "id": "8b783bda4a11",
-     "fuente": "libertaddigital",
-     "titulo": "Los secretos del vestido de Pedroche: luces LED, 250 metros de fibra óptica y un emotivo mensaje",
-     "entradilla": "La presentadora ha sorprendido en las Campanadas 2026 con un corpiño de luces LED y fibra óptica para dar visibilidad a la lucha contra el cáncer.",
-     "url": "https://www.libertaddigital.com/chic/entretenimiento/2027-01-01/los-secretos-del-vestido-de-pedroche-luces-led-250-metros-de-fibra-optica-y-un-emotivo-mensaje-7511679/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2027-01-01T00:12:40+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
     }
    ],
    "boe": []
   },
   {
-   "id": "784a7562da",
+   "id": "25142ccff9",
    "articulos": [
     {
-     "id": "7ca4f5804f68",
-     "fuente": "elmundo",
-     "titulo": "Ayuso reivindica el papel de Madrid en el \"cambio que llega a España\": \"El 2026 nos abre las puertas hacia una nueva etapa de reconstrucción nacional\"",
-     "entradilla": "Díaz Ayuso anima a recibir 2027 \"sin miedo\" tras las elecciones generales y ensalza a su Comunidad: \"Un lugar lleno de alegría, de vida, de futuro. Una región abierta, de integración y de oportunidades para todo el que quiere prosperar y vivir en libertad\". Leer",
-     "url": "https://www.elmundo.es/madrid/2026/12/31/6b363eef21efa07e6c8b45b0.html",
-     "fecha": "2026-12-31T21:23:33+01:00",
-     "medio": "El Mundo",
-     "linea": "centro-derecha",
-     "nota": 7
-    },
-    {
-     "id": "5d8a52854b27",
-     "fuente": "abc",
-     "titulo": "Ayuso reivindica el papel de Madrid en el cambio que llega a España en 2027 y pide un futuro sin bandos",
-     "entradilla": "Isabel Díaz Ayuso ha cerrado su tradicional mensaje de Año Nuevo citando al «maestro Joaquín Sabina»: «Que ser valiente no salga tan caro. Que ser cobarde no valga la pena». En un discurso en el que mira al futuro sin mencionar siquiera al sanchismo que quedó atrás , la presidenta de la Comunidad de Madrid ha animado a recibir este 2027 «sin miedo» y ha reivindicado el papel determinante que ha te",
-     "url": "https://www.abc.es/espana/madrid/ayuso-reivindica-papel-madrid-cambio-llega-espana-20261231210437-nt.html",
-     "fecha": "2027-01-01T02:42:39+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "0ca325d6ec52",
-     "fuente": "heraldo",
-     "titulo": "Ayuso llama a encarar 2027 \"sin miedo\" y con \"aires de cambio\" en España, Venezuela y Cuba",
-     "entradilla": "La presidenta de la Comunidad de Madrid despidió 2026 como \"un año de grandes cambios que nos abre las puertas hacia una nueva etapa de reconstrucción nacional\".",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/mensaje-ayuso-presidenta-madrid-fin-ano-2027-2081119.html",
-     "fecha": "2026-12-31T21:31:58+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "2488598a42d8",
-     "fuente": "eldebate",
-     "titulo": "Ayuso celebra la nueva etapa de «reconstrucción nacional» que se abre con Feijóo y cita a Sabina en su mensaje de fin de año",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/madrid/20261231/ayuso-celebra-nueva-etapa-reconstruccion-nacional-abre-feijoo-cita-sabina-mensaje-fin-ano_496919.html",
-     "fecha": "2026-12-31T21:15:00+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "13677cced34c",
-     "fuente": "libertaddigital",
-     "titulo": "Ayuso anima a despedir la era Sánchez \"sin miedo\" y reivindica a Madrid como pieza clave del \"cambio que llega a España\"",
-     "entradilla": "La presidenta regional avanza sus principales proyectos para 2027, con nuevas inversiones en vivienda, transporte, sanidad y seguridad.",
-     "url": "https://www.libertaddigital.com/madrid/2026-12-31/ayuso-anima-a-despedir-la-era-sanchez-sin-miedo-y-reivindica-a-madrid-como-pieza-clave-del-cambio-que-llega-a-espana-7511584/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-31T21:00:08+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "ea30f6846b",
-   "articulos": [
-    {
-     "id": "5095e11cd928",
-     "fuente": "abc",
-     "titulo": "Juanma Moreno pide derribar los muros en su mensaje de Nochevieja: «2027 debe ser de reconciliación social y política»",
-     "entradilla": "Desde que llegó al Palacio de San Telmo en enero de 2019, el presidente andaluz, Juanma Moreno, ha escogido distintos escenarios y provincias para dirigirse a los andaluces en su mensaje institucional de Navidad. Pero hay palabras que nunca faltan en su declaración, cualesquiera que sean las localizaciones, y son diálogo, estabilidad y moderación. Esta Nochevieja se ha mantenido fiel a esa costumb",
-     "url": "https://www.abc.es/espana/andalucia/juanma-moreno-pide-batir-muros-mensaje-nochevieja-20261231210230-nts.html",
-     "fecha": "2027-01-01T02:42:05+01:00",
-     "medio": "ABC",
-     "linea": "derecha",
-     "nota": 7
-    },
-    {
-     "id": "6e64c7b9ceae",
-     "fuente": "larazon",
-     "titulo": "Juanma Moreno, desde el pueblo de Federico García Lorca, pide \"reconciliación social y política\"",
-     "entradilla": "El presidente de la Junta de Andalucía apela al \"diálogo\" y reclama al nuevo Gobierno que viajar en tren \"vuelva a ser seguro\"",
-     "url": "https://www.larazon.es/andalucia/juanma-moreno-pueblo-federico-garcia-lorca-pide-reconciliacion-social-politica_202612316b36b719182d56027dbe8afd.html",
-     "fecha": "2026-12-31T21:12:09+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "3a449d623df7",
-     "fuente": "eldebate",
-     "titulo": "Moreno pide a Feijóo que aplique la «vía andaluza» para recuperar «la reconciliación social y política»",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/espana/andalucia/20261231/moreno-le-pide-feijoo-aplique-via-andaluza-recuperar-reconciliacion-social-politica_496910.html",
-     "fecha": "2026-12-31T21:12:11+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "9d6db9cb24c8",
-     "fuente": "diariodesevilla",
-     "titulo": "Juanma Moreno pide “reconciliación social y política” para 2027",
-     "entradilla": "Juanma Moreno defendió la estabilidad en Andalucía, recordó a las víctimas de Adamuz y Urda y pidió que el debate político recuperara la serenidad en 2027 Así ha sido el mensaje de Navidad de Juanma Moreno",
-     "url": "https://www.diariodesevilla.es/andalucia/juanma-moreno-pide-reconciliacion-social_0_2008853704.html",
-     "fecha": "2026-12-31T21:16:03+01:00",
-     "medio": "Diario de Sevilla",
-     "linea": "centro",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "c73cf0584c",
-   "articulos": [
-    {
-     "id": "287f9c16df13",
-     "fuente": "heraldo",
-     "titulo": "Evacuada la catedral de Estrasburgo por un hombre que gritó \"Alá es el más grande\"",
-     "entradilla": "El individuo comenzó a dar gritos al entrar en la catedral francesa, lo que a su vez provocó que mucha de la gente que estaba delante del edificio echara a correr.",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/31/evacuada-catedral-estrasburgo-francia-hombre-grito-ala-grande-2081105.html",
-     "fecha": "2026-12-31T18:16:20+01:00",
-     "medio": "Heraldo de Aragón",
-     "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "a71d3d5a95af",
-     "fuente": "20minutos",
-     "titulo": "Evacuada la catedral de Estrasburgo por un hombre que gritó en medio del templo \"Alá es grande\"",
-     "entradilla": "El arrestado no iba armado, cuenta con antecedentes policiales y tiene problemas psiquiátricos.",
-     "url": "https://www.20minutos.es/internacional/una-alerta-bomba-obliga-evacuar-catedral-estrasburgo-detienen-un-hombre-que-grito-ala-es-mas-grande_7079557_0.html",
-     "fecha": "2026-12-31T17:29:24+01:00",
-     "medio": "20minutos",
-     "linea": "centro",
-     "nota": 6
-    },
-    {
-     "id": "7e6396052ada",
-     "fuente": "eldebate",
-     "titulo": "Evacuan la catedral de Estrasburgo por la irrupción de un hombre que gritó 'Alá es el más grande'",
-     "entradilla": "",
-     "url": "https://www.eldebate.com/internacional/20261231/evacuan-catedral-estrasburgo-irrupcion-hombre-grito-ala-grande_497069.html",
-     "fecha": "2026-12-31T17:53:25+01:00",
-     "medio": "El Debate",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "92394a0520c7",
-     "fuente": "libertaddigital",
-     "titulo": "Evacuada la catedral de Estrasburgo por un hombre que gritó 'Alá es el más grande'",
-     "entradilla": "Un aviso de bomba y la actitud del hombre detenido obligaron a desalojar del templo a todos los presentes.",
-     "url": "https://www.libertaddigital.com/sucesos/2026-12-31/evacuada-la-catedral-de-estrasburgo-por-un-hombre-que-grito-ala-es-el-mas-grande-7511653/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "fecha": "2026-12-31T16:12:16+01:00",
-     "medio": "Libertad Digital",
-     "linea": "derecha",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "d89ab94234",
-   "articulos": [
-    {
-     "id": "fa0503b4cc09",
-     "fuente": "europapress",
-     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Cerdán al juicio de Begoña Gómez con jurado popular",
-     "entradilla": "La Audiencia Nacional monopolizará los casos más mediáticos, mientras el Supremo se centrará en 'Alvise' y en resolver la 'ley de nietos'",
-     "url": "https://www.europapress.es/nacional/noticia-tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular-20261231110000.html",
-     "fecha": "2026-12-31T10:00:00+00:00",
-     "medio": "Europa Press",
-     "linea": "sin-linea",
+     "id": "56a4b7376417",
+     "fuente": "elpais",
+     "titulo": "‘La bola negra’ llega este 1 de enero a Movistar Plus tras batir récord de taquilla en España",
+     "entradilla": "Se ha colocado como el segundo título más taquillero en la historia del cine español, solo por detrás de la comedia ‘Ocho apellidos vascos’ y destaca en la temporada de premios internacionales",
+     "url": "https://elpais.com/television/2026-12-31/la-bola-negra-llega-este-1-de-enero-a-movistar-plus-tras-batir-record-de-taquilla-en-espana.html",
+     "fecha": "2026-12-31T04:30:01+00:00",
+     "medio": "El País",
+     "linea": "centro-izquierda",
      "nota": 8
     },
     {
-     "id": "2f5cdd585a22",
-     "fuente": "heraldo",
-     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Santos Cerdán al juicio de Begoña Gómez con jurado popular",
-     "entradilla": "La Audiencia Nacional monopolizará los casos más mediáticos, mientras el Supremo se centrará en 'Alvise' y en resolver la 'ley de nietos'.",
-     "url": "https://www.heraldo.es/noticias/nacional/2027/01/01/los-tribunales-2027-las-declaraciones-zapatero-santos-cerdan-juicio-begona-gomez-con-jurado-popular-2081127.html",
-     "fecha": "2027-01-01T05:00:00+01:00",
-     "medio": "Heraldo de Aragón",
+     "id": "7f1dee2f3236",
+     "fuente": "lavanguardia",
+     "titulo": "Lo mejor de Movistar Plus en enero: Liga, Champions, 'La bola negra' y más",
+     "entradilla": "Por solo 9,99 euros al mes (la mitad si compartes la cuenta) tendrás disponibles los contenidos de deportes y ficción que quieres ver este mes",
+     "url": "https://www.lavanguardia.com/comprar/cultura-ocio/20270101/11713743/mejor-movistar-plus-enero-dos-partidos-fc-barcelona-liga-champions-bola-negra-mkt-movi.html",
+     "fecha": "2027-01-01T05:50:00+01:00",
+     "medio": "La Vanguardia",
      "linea": "centro",
-     "nota": 7
-    },
-    {
-     "id": "f8c90408ad55",
-     "fuente": "larazon",
-     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Cerdán al juicio de Begoña Gómez con jurado popular",
-     "entradilla": "La Audiencia Nacional monopolizará los casos más mediáticos, mientras el Supremo se centrará en 'Alvise' y en resolver la 'ley de nietos'",
-     "url": "https://www.larazon.es/espana/tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular_202612316b366e03e379b114e4e9f141.html",
-     "fecha": "2026-12-31T16:00:19+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "521430af43",
-   "articulos": [
-    {
-     "id": "37842e04be73",
-     "fuente": "europapress",
-     "titulo": "Los peajes de autopistas estatales subirán entre un 4,54% y un 5,67% en 2027 tras eliminarse las subvenciones",
-     "entradilla": "Las tarifas de las vías gestionadas por SEITT aumentarán un 2% y mantendrán la gratuidad nocturna entre las 00.00 y las 6.00 horas",
-     "url": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html",
-     "fecha": "2026-12-31T11:00:41+00:00",
-     "medio": "Europa Press",
-     "linea": "sin-linea",
      "nota": 8
     },
     {
-     "id": "7c94e98fc5c5",
-     "fuente": "larazon",
-     "titulo": "Los peajes de las autopistas estatales suben entre un 4,54% y un 5,67% en 2027",
-     "entradilla": "Las antiguas radiales de Madrid seguirán siendo gratuitas por las noches entre las 0:00 y las 6:00",
-     "url": "https://www.larazon.es/economia/los-peajes-de-las-autopistas-estatales-suben-entre-un-4-54-y-un-5-67-en-2027_202612316b366fc5187d0d4959c571db.html",
-     "fecha": "2026-12-31T16:07:51+01:00",
-     "medio": "La Razón",
-     "linea": "derecha",
-     "nota": 6
-    },
-    {
-     "id": "6904302f7a6a",
+     "id": "cec707daf62b",
      "fuente": "mundodeportivo",
-     "titulo": "Sube el precio de los peajes de estas autopistas en España a partir del 1 de enero de 2027",
-     "entradilla": "El Ministerio de Transportes y Movilidad Sostenible ha resuelto la actualización de los peajes de las autopistas de titularidad estatal bajo concesión administrativa para 2027. Así, a partir del 1 de enero del año que viene, las tarifas subirán entre un 4,54% y el 5,67%, en función de las condiciones específicas de cada concesión.",
-     "url": "https://www.mundodeportivo.com/actualidad/20261231/1004268742/oficial-gobierno-sube-precio-peajes-autopistas-espana-partir-1-enero-2027-dct.html",
-     "fecha": "2026-12-31T17:51:02+01:00",
+     "titulo": "Llega hoy, 1 de enero de 2027, a Movistar Plus el estreno español más esperado",
+     "entradilla": "'La bola negra', la película Original Movistar Plus de Javier Calvo y Javier Ambrossi, estará disponible en exclusiva para España en Movistar Plus desde hoy, 1 de enero de 2027 . Seleccionada por la Academia de Cine para representar a España en la próxima edición de los Premios Oscar®, la película llega a la plataforma tras su paso por salas, donde se ha convertido en la película más taquillera de",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20270101/1004268861/llega-hoy-1-enero-2027-movistar-plus-estreno-espanol-esperado-perfecta-ver-sola-tarde-tvp-dct.html",
+     "fecha": "2027-01-01T13:01:24+01:00",
      "medio": "Mundo Deportivo",
      "linea": "sin-linea",
      "nota": 6
@@ -828,26 +1139,26 @@
    "boe": []
   },
   {
-   "id": "b17786d95a",
+   "id": "31fab98154",
    "articulos": [
     {
-     "id": "c9f64b544f1e",
+     "id": "412c69a38f4e",
      "fuente": "as",
-     "titulo": "Grandes jugadores que acaban contrato en 2027",
-     "entradilla": "De Cristiano Ronaldo a De Bruyne, pasando por Van Dijk y João Félix, el mercado de 2027 promete grandes oportunidades a coste cero.",
-     "url": "https://as.com/futbol/fotorrelato/grandes-jugadores-que-acaban-contrato-en-2027-f202612-f/",
-     "fecha": "2026-12-31T19:05:27+00:00",
+     "titulo": "“A Márquez no le interesaba el dinero”",
+     "entradilla": "El jefe del equipo oficial de Ducati reconoce que entendieron a la perfección el retiro del campeón y que sufrió mucho en las últimas carreras: “Tras Indonesia estaba agotado”.",
+     "url": "https://as.com/motor/motociclismo/a-marquez-no-le-interesaba-el-dinero-f202701-n/",
+     "fecha": "2027-01-01T08:03:27+00:00",
      "medio": "AS",
      "linea": "sin-linea",
      "nota": 6
     },
     {
-     "id": "8ffcd150b0a8",
+     "id": "5c484c5a59e0",
      "fuente": "mundodeportivo",
-     "titulo": "Los 10 mejores futbolistas que acaban contrato en junio de 2027",
-     "entradilla": "El cambio de año trae buenos deseos y propósitos para todo el mundo. Y en el caso de los futbolistas que acaban contrato el próximo mes de junio, también trae la posibilidad de empezar a hablar con equipos diferentes a aquellos en los que se encuentran. Así está estipulado por normativa: cuando restan menos de seis meses para que llegue el 30 de junio cualquier futbolista que finalice su contrato ",
-     "url": "https://www.mundodeportivo.com/futbol/fichajes/20270101/1004268685/10-mejores-futbolistas-acaban-contrato-junio-2027.html",
-     "fecha": "2027-01-01T07:00:00+01:00",
+     "titulo": "\"Márquez podía haberse embolsado muchos millones, pero el dinero no le interesaba\"",
+     "entradilla": "El GP de Valencia de 2026 s ignificó un antes y un después en el Mundial de MotoGP. Para sorpresa de casi todos, Marc Márquez anunciaba que el fin de semana en Cheste pasaba a ser el punto y final a una trayectoria de leyenda en el motociclismo. El de Cervera, después de cosechar su 10º título de campeón tras una remontada histórica, colgaba el mono por culpa de las lesiones y la diplopia. Ya no v",
+     "url": "https://www.mundodeportivo.com/motor/motogp/20261231/1004268592/davide-tardozzi-capo-ducati-oficial-marc-marquez-dijo-haber-seguido-compitiendo-otros-dos-anos-haberse-embolsado-millones-dinero-no-le-interesaba.html",
+     "fecha": "2026-12-31T11:40:23+01:00",
      "medio": "Mundo Deportivo",
      "linea": "sin-linea",
      "nota": 6
@@ -856,33 +1167,16 @@
    "boe": []
   },
   {
-   "id": "57219c7177",
+   "id": "56d30aeaad",
    "articulos": [
     {
-     "id": "57219c7177ed",
-     "fuente": "marca",
-     "titulo": "Se acaba un 2026 de oro...",
-     "entradilla": "Así vienen los periódicos deportivos del último día del año, el 31 de diciembre de 2026.",
-     "url": "https://www.marca.com/futbol/album/2026/12/31/portadas-dia.html",
-     "fecha": "2026-12-31T01:20:07+01:00",
-     "medio": "Marca",
-     "linea": "sin-linea",
-     "nota": 6
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "0017e04a5a",
-   "articulos": [
-    {
-     "id": "0017e04a5a9e",
-     "fuente": "marca",
-     "titulo": "\"Esto es algo inigualable\"",
-     "entradilla": "Fabián se sincera con MARCA. Un largo y duro camino hasta la cima, el impacto de Luis Enrique y De la Fuente en su crecimiento, su trabajo en la sombra, el papel de su madre y su familia...",
-     "url": "https://www.marca.com/futbol/seleccion/2026/12/31/fabian-ruiz-oro-futbol-espanol-miro-copas-aun-me-creo.html",
-     "fecha": "2026-12-31T00:16:25+01:00",
-     "medio": "Marca",
+     "id": "56d30aeaadd1",
+     "fuente": "as",
+     "titulo": "Al futbolista le cambia la vida desde hoy",
+     "entradilla": "El nuevo reglamento de traspasos de FIFA nace con la intención de mirar más hacia los jugadores. Clave García Silvero y la sentencia Lass Diarra.",
+     "url": "https://as.com/futbol/internacional/al-futbolista-le-cambia-la-vida-desde-hoy-f202701-n/",
+     "fecha": "2027-01-01T11:01:11+00:00",
+     "medio": "AS",
      "linea": "sin-linea",
      "nota": 6
     }
@@ -899,40 +1193,6 @@
      "entradilla": "Kaia Gerber and Quinn Hughes' rumored romance gets attention after the hockey player's teammates' wives mention the model on a podcast.",
      "url": "https://www.hola.com/us/celebrities/20261231943925/kaia-gerber-quinn-hughes-romance-podcast-comments/",
      "fecha": "2026-12-31T22:22:01+00:00",
-     "medio": "¡Hola!",
-     "linea": "sin-linea",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "641f548ce4",
-   "articulos": [
-    {
-     "id": "641f548ce4fc",
-     "fuente": "hola",
-     "titulo": "Arnold Schwarzenegger reunites with ex-wife Maria Shriver and kids with Joseph Baena is absent",
-     "entradilla": "Arnold Schwarzenegger and ex-wife Maria Shriver reunited for Christmas with their children, but son Joseph Baena was missing from the family photos.",
-     "url": "https://www.hola.com/us/celebrities/20261231943924/arnold-schwarzenegger-maria-shriver-christmas-joseph-baena/",
-     "fecha": "2026-12-31T21:30:21+00:00",
-     "medio": "¡Hola!",
-     "linea": "sin-linea",
-     "nota": 5
-    }
-   ],
-   "boe": []
-  },
-  {
-   "id": "f0095501b8",
-   "articulos": [
-    {
-     "id": "f0095501b8bf",
-     "fuente": "hola",
-     "titulo": "Bella Hadid shares what made her 30th birthday so special",
-     "entradilla": "Bella Hadid opens up about turning 30, shares a heartfelt tribute to her closest friends and reveals who helped her through some of the toughest moments of 2026",
-     "url": "https://www.hola.com/us/celebrities/20261231943923/bella-hadid-30th-birthday/",
-     "fecha": "2026-12-31T21:06:05+00:00",
      "medio": "¡Hola!",
      "linea": "sin-linea",
      "nota": 5

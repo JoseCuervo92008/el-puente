@@ -1,1947 +1,6 @@
 {
- "actualizado": "2027-01-01T06:56:15+00:00",
+ "actualizado": "2027-01-01T13:02:38+00:00",
  "noticias": [
-  {
-   "titular": "Prisión provisional para el joven de 21 años detenido por el ciberataque a la DGT",
-   "entradilla": "Un juzgado de guardia de Barcelona ha ordenado prisión provisional, comunicada y sin fianza, para el detenido el martes como presunto autor del ataque informático a la Dirección General de Tráfico.",
-   "que_ha_pasado": [
-    "La Guardia Civil detuvo el martes 29 de diciembre en Barcelona a un joven de 21 años, en la operación «Gridlock».",
-    "En el registro de su domicilio se hallaron una herramienta de inteligencia artificial que habría usado en el ataque e información de las bases de datos de la DGT, según elDiario.es.",
-    "Se le investiga por acceso ilícito a sistemas informáticos y revelación de secretos.",
-    "La investigación la han llevado la Guardia Civil y el Centro Criptológico Nacional, con la Fiscalía de Madrid.",
-    "La Guardia Civil no descarta relacionarlo con otros ciberataques a la Administración y a grandes empresas."
-   ],
-   "por_que_importa": "El ataque dejó paralizados durante más de una semana trámites como la matriculación de vehículos en toda España. Falta por saber qué datos personales se llevaron.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "dgt",
-    "ciberataque",
-    "guardia civil",
-    "inteligencia artificial",
-    "prisión provisional",
-    "barcelona"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "El ataque ha afectado a un servicio público que usan millones de conductores y a sus datos.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La detención muestra que los cuerpos públicos de investigación funcionan, y el ataque prueba que hay que invertir más en la ciberseguridad de la Administración. También refuerza la necesidad de regular las herramientas de IA capaces de atacar sistemas.",
-    "centro": "La detención es un resultado policial relevante y rápido, pero el investigado conserva la presunción de inocencia. Queda por aclarar el alcance de la filtración y qué fallos de protección tenía la DGT.",
-    "derecha": "La actuación de la Guardia Civil merece reconocimiento y la prisión provisional es proporcionada al daño causado. Que una sola persona pudiera paralizar Tráfico obliga a pedir cuentas a los responsables de proteger esos sistemas."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Respaldaría la actuación policial y judicial y pediría explicaciones sobre la protección de los sistemas de la DGT."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Destacaría la eficacia de la Guardia Civil y del Centro Criptológico Nacional en la identificación del sospechoso."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Apoyaría la prisión y pediría penas más duras, además de señalar al Gobierno por la vulnerabilidad del sistema."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Apoyaría la investigación y pondría el acento en la inversión pública en ciberseguridad y la regulación de la IA."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Pediría aclarar qué datos se han filtrado y reforzar los sistemas públicos con medios propios."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Decisión de la plaza 3 del Tribunal de Instancia de Barcelona, en funciones de guardia, recogida por Europa Press.",
-     "url": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de El Mundo sobre los organismos que han participado en la investigación.",
-     "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Ciberataque a la DGT de diciembre de 2026",
-    "motivo": "Causa penal por un ataque que paralizó un servicio público en toda España; conviene seguir su resultado y el alcance de los datos filtrados."
-   },
-   "busqueda_imagen": "Guardia Civil Barcelona",
-   "aviso": "El detenido es un investigado: no hay condena y se presume su inocencia.",
-   "id": "584fc6dd77",
-   "fecha": "2026-12-30T12:56:35+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
-     "url": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Detenido en Barcelona un veinteañero como presunto autor del ciberataque que afectó a la DGT",
-     "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenido un hacker chino en Barcelona como sospechoso del ciberataque contra la DGT",
-     "url": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
-     "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Con una IA ofensiva y múltiples operaciones simultáneas: así operaba el detenido en Barcelona por el ciberataque a la DGT",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-ciberataque-dgt-inteligencia-artificial-1tna-1tps_4496010/"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
-     "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El autor del ciberataque a la DGT detenido en Barcelona usó herramientas de IA para maximizar el daño",
-     "url": "https://www.abc.es/economia/guardia-civil-detiene-barcelona-autor-ciberataque-dgt-20261230081018-nt.html"
-    },
-    {
-     "fuente": "xataka",
-     "nombre": "Xataka",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La DGT lleva más de una semana en jaque. El presunto responsable es un joven de 21 años con una herramienta de IA",
-     "url": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenido en Barcelona el presunto autor del ciberataque que ha afectado a los servicios de la DGT",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/detenido-barcelona-presunto-autor-ciberataque-que-ha-afectado-los-servicios-dgt-2080834.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenido en Barcelona un 'hacker' chino de 21 años por el ciberataque a la DGT, que paralizó las matriculaciones",
-     "url": "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
-     "url": "https://www.larazon.es/sociedad/guardia-civil-detiene-barcelona-presunto-autor-ciberataque-dgt_202612306b34b033182d56027dbcc706.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Detenido en Barcelona el presunto autor del ciberataque a la DGT",
-     "url": "https://www.eldebate.com/motor/20261230/detenido-barcelona-presunto-autor-ciberataque-dgt_496521.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Detienen a un hacker chino de 21 años en Barcelona como responsable del ciberataque a la DGT",
-     "url": "https://www.mundodeportivo.com/actualidad/20261230/1004268220/detienen-hacker-chino-21-anos-barcelona-responsable-ciberataque-dgt-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenido en Barcelona por el ciberataque a la DGT con IA ofensiva",
-     "url": "https://www.diariodesevilla.es/sociedad/detenido-barcelona-ciberataque-dgt-ia_0_2008844090.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Guardia Civil arresta en Barcelona a un sospechoso del ciberataque a la DGT y halla indicios de IA ofensiva",
-     "url": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-30/la-guardia-civil-arresta-en-barcelona-a-un-sospechoso-del-ciberataque-a-trafico-y-halla-indicios-de-ia-ofensiva-7511025/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 8,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La DGT vuelve a matricular vehículos tras el ciberataque y da prioridad a los expedientes completos",
-   "entradilla": "La Dirección General de Tráfico ha empezado este miércoles a recuperar las matriculaciones, interrumpidas por el ataque del 18 de diciembre. El resto de servicios volverá por fases.",
-   "que_ha_pasado": [
-    "La DGT tramita primero las matriculaciones que ya tienen toda la documentación y ampliará el servicio al resto «en los días sucesivos».",
-    "Hay unas 60.000 matriculaciones pendientes, según El Mundo.",
-    "Los servicios telemáticos se reabrirán en tres fases, cuando se garantice la seguridad de la plataforma.",
-    "Los exámenes se mantienen y los plazos de los trámites se han ampliado.",
-    "Tráfico explica que cortó los servicios como medida preventiva para contener el ataque y proteger los datos de los ciudadanos."
-   ],
-   "por_que_importa": "Afecta a quienes han comprado un coche y no pueden circular con él, a concesionarios y gestorías, y a cualquiera con un trámite pendiente en Tráfico.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "dgt",
-    "matriculaciones",
-    "ciberataque",
-    "trámites",
-    "automóvil"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Decenas de miles de vehículos esperan matrícula y la DGT gestiona más de 5 millones de operaciones diarias.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Cortar los servicios protegió los datos de la ciudadanía, y la ampliación de plazos evita que nadie salga perjudicado. La lección es que los servicios públicos digitales necesitan más inversión y personal propio.",
-    "centro": "La recuperación por fases es prudente y ampliar plazos era necesario. Falta un calendario concreto, saber cuándo se absorberá el atasco y conocer el alcance de la filtración.",
-    "derecha": "Que las matriculaciones vuelvan es una buena noticia, pero más de una semana de parón ha tenido un coste para compradores y empresas. La Administración debe tener planes de contingencia y responder por los perjuicios."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Valoraría la reactivación y reclamaría explicaciones por el tiempo de parada y sus efectos en el sector."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Defendería que el corte fue preventivo y que la vuelta gradual protege los datos de los ciudadanos."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Vería positivo recuperar el servicio y criticaría la gestión del Gobierno en funciones."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Apoyaría la vuelta por fases y pediría más recursos públicos para la seguridad digital."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Apoyaría la reactivación y pediría transparencia sobre los datos expuestos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Comunicado de la DGT sobre la recuperación de la matriculación, recogido por La Vanguardia.",
-     "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de El Mundo sobre las 60.000 matriculaciones pendientes.",
-     "url": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Dirección General de Tráfico",
-   "aviso": null,
-   "id": "01818b91d0",
-   "fecha": "2026-12-30T12:56:35+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La DGT recupera la matriculación de vehículos tras la detención del hacker detrás del ciberataque",
-     "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La DGT anuncia que ha reanudado la matriculación de vehículos tras el ciberataque",
-     "url": "https://www.eldiario.es/motor/tecnologia/dgt-anuncia-reanudado-matriculacion-vehiculos-ciberataque_1_13765784.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
-     "url": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La DGT comienza a retomar la matriculación de vehículos y otros servicios tras el ciberataque",
-     "url": "https://www.elcorreo.com/sociedad/dgt-comienza-retomar-matriculacion-vehiculos-servicios-tras-20261230103537-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La DGT retoma la matriculación de vehículos tras el ciberataque",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/30/dgt-retoma-matriculacion-vehiculos-tras-ciberataque-2080865.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La DGT comienza a recuperar parte de la matriculación de vehículos tras el ciberataque, pero limita algunos servicios",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La DGT retoma la matriculación de vehículos tras el ciberataque",
-     "url": "https://www.elespanol.com/motor/20261230/dgt-retoma-matriculacion-vehiculos-ciberataque/1003744511024_0.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "A partir de hoy, la DGT recupera la matriculación de vehículos tras la detención del hacker chino",
-     "url": "https://www.mundodeportivo.com/actualidad/20261230/1004268258/confirmado-partir-hoy-dgt-recupera-matriculacion-vehiculos-detencion-hacker-chino-hizo-caer-sistema-cmt-dct.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La DGT vuelve a matricular vehículos tras el ciberataque y reabrirá sus servicios telemáticos en tres fases",
-     "url": "https://www.libertaddigital.com/libremercado/2026-12-30/la-dgt-vuelve-a-matricular-vehiculos-tras-el-ciberataque-y-reabrira-sus-servicios-telematicos-en-tres-fases-7511117/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El ciberataque a la DGT bloquea la entrega de vehículos y agrava las esperas en las ITV de la Comunitat",
-     "url": "https://www.lasprovincias.es/economia/ciberataque-dgt-bloquea-entrega-vehiculos-agrava-esperas-20261231161638-nt.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Los afectados por el ciberataque a la DGT no pagarán el impuesto de circulación de 2027 por las bajas pendientes",
-     "url": "https://www.abc.es/motor/economia/afectados-ciberataque-dgt-pagaran-impuesto-circulacion-2027-20261231115734-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 6
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_4.JPG/1280px-Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Zarateman",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_4.JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Pedro Sánchez hace una ofrenda floral en la tumba de Manuel Azaña en Montauban, Francia",
-   "entradilla": "El presidente del Gobierno en funciones ha viajado este miércoles al sur de Francia con el ministro Ángel Víctor Torres para rendir homenaje al presidente de la Segunda República.",
-   "que_ha_pasado": [
-    "Sánchez ha acudido al cementerio de Montauban con el ministro de Política Territorial y Memoria Democrática en funciones.",
-    "Es la tercera vez que visita la tumba: ya lo hizo en 2019 y en 2021.",
-    "El viaje no se había anunciado. Lo adelantó el diario francés La Dépêche.",
-    "elDiario.es lo describe como una «visita privada» dentro de un acto organizado por el ministerio.",
-    "Será previsiblemente uno de sus últimos viajes como presidente: la investidura de Alberto Núñez Feijóo se debate el 12 y 13 de enero."
-   ],
-   "por_que_importa": "Es un acto simbólico sobre la memoria del exilio republicano, sin efectos prácticos, en el final del mandato de Sánchez.",
-   "categoria": "politica",
-   "etiquetas": [
-    "pedro sánchez",
-    "manuel azaña",
-    "memoria democrática",
-    "segunda república",
-    "francia"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Acto simbólico sin consecuencias directas para los ciudadanos.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Honrar al presidente de la República, que murió en el exilio, es un deber democrático y de reparación. Cerrar el mandato con este gesto es coherente con la política de memoria de estos años.",
-    "centro": "Rendir homenaje a un jefe del Estado enterrado en el exilio es legítimo y no es la primera vez que se hace. También es razonable pedir que los viajes de un presidente en funciones se anuncien con antelación.",
-    "derecha": "Azaña es una figura histórica respetable, pero el momento elegido puede leerse como un mensaje político tras la derrota electoral. Un viaje no anunciado y con medios oficiales debería explicarse con transparencia."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Respetaría la figura de Azaña y cuestionaría la falta de anuncio previo y la oportunidad del viaje."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Lo defendería como reconocimiento al exilio republicano y parte de su política de memoria."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Rechaza las políticas de memoria democrática y criticaría el uso de recursos públicos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Apoya los actos de reconocimiento a las víctimas y al exilio republicano."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Reivindica la memoria republicana, aunque suele pedir medidas de más alcance que los gestos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de La Vanguardia sobre el viaje y la ofrenda floral.",
-     "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de La Razón sobre las visitas anteriores de 2019 y 2021.",
-     "url": "https://www.larazon.es/espana/pedro-sanchez-cierra-ano-francia-homenaje-manuel-azana_202612306b34f3cde379b114e4e8bbeb.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Tumba Manuel Azaña Montauban",
-   "aviso": null,
-   "id": "9f535cc319",
-   "fecha": "2026-12-30T12:56:36+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña",
-     "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
-     "url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
-     "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez despide el año con un homenaje en la tumba de Manuel Azaña en Francia",
-     "url": "https://www.abc.es/espana/sanchez-despide-ano-homenaje-tumba-manuel-azana-20261230114703-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sánchez visita la tumba de Azaña en Francia a dos semanas de abandonar la Moncloa",
-     "url": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez viaja en el Falcon a la tumba de Azaña: se despide del poder estimulando el paralelismo entre la caída de la República y su derrota electoral",
-     "url": "https://www.elespanol.com/espana/politica/20261230/sanchez-viaja-francia-despide-moncloa-tumba-azana-dia-despues-encargo-rey-feijoo/1003744511165_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez visita la tumba de Azaña como broche simbólico a sus ocho años de Gobierno",
-     "url": "https://theobjective.com/espana/politica/2026-12-30/sanchez-visita-tumba-azana/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Pedro Sánchez cierra el año en Francia con un homenaje a Manuel Azaña",
-     "url": "https://www.larazon.es/espana/pedro-sanchez-cierra-ano-francia-homenaje-manuel-azana_202612306b34f3cde379b114e4e8bbeb.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez viaja a Francia para visitar la tumba de Azaña antes de abandonar la Moncloa",
-     "url": "https://www.eldebate.com/espana/20261230/sanchez-viaja-francia-visitar-tumba-azana-antes-abandonar-moncloa_496579.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sánchez participa en un acto de homenaje a Manuel Azaña en Montauban (Francia)",
-     "url": "https://www.diariodesevilla.es/videos/video-sanchez-participa-acto-homenaje-manuel_8_2008846088.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Sánchez reaparece viajando en Falcon a Francia para poner flores en la tumba de Azaña",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/sanchez-reaparece-viajando-en-falcon-a-francia-para-poner-flores-en-la-tumba-de-azana-7511175/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Pedro Sánchez participa en Montauban (Francia) en un homenaje a Manuel Azaña, en el último viaje como presidente de Gobierno",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/sanchez-participa-montauban-francia-homenaje-manuel-azana-2080919.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Sánchez regresa a la tumba de Azaña en uno de sus últimos actos como presidente",
-     "url": "https://www.infolibre.es/politica/sanchez-regresa-tumba-azana-ultimos-actos-presidente_1_2243735.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
-    "derecha": 7
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere a los 46 años el actor Carlos Robles al caer de un tejado en un accidente laboral en Toledo",
-   "entradilla": "El intérprete y especialista de acción, conocido por series como «Águila Roja» o «El Internado», falleció el lunes 28 de diciembre mientras trabajaba en una nave industrial de Pepino.",
-   "que_ha_pasado": [
-    "Robles cayó desde unos 10 metros de altura al precipitarse desde el tejado de la nave.",
-    "Los servicios de emergencias solo pudieron confirmar su fallecimiento.",
-    "Trabajó en series como «Águila Roja», «El Internado», «Mar de plástico», «Entrevías» y «El Ministerio del Tiempo».",
-    "En cine participó en películas como «La infiltrada» y «Un funeral de locos»."
-   ],
-   "por_que_importa": "Su muerte recuerda el riesgo de las caídas en altura en el trabajo. Era también conocido por el público de varias series populares.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "carlos robles",
-    "obituario",
-    "accidente laboral",
-    "televisión",
-    "toledo"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Fallecimiento de una persona conocida en un accidente de trabajo.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de elDiario.es sobre el accidente laboral y la identidad del fallecido.",
-     "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/trabajador-murio-caer-tejado-nave-toledo-actor-carlos-robles_1_13766165.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Obituario de El Mundo con su trayectoria.",
-     "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Talavera de la Reina",
-   "aviso": null,
-   "id": "7cfb3aca09",
-   "fecha": "2026-12-30T12:56:36+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
-     "url": "https://elpais.com/cultura/2026-12-30/muere-carlos-robles-actor-de-aguila-roja-o-el-internado-tras-caer-desde-un-tejado-en-un-accidente-laboral.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Carlos Robles, actor en 'Aguila Roja', tras precipitarse desde el tejado de una nave industrial en Pepino (Toledo)",
-     "url": "https://www.lavanguardia.com/gente/20261230/11719278/muere-actor-carlos-robles-precipitarse-tejado-nave-industrial-pepino-toledo.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El trabajador que murió al caer desde el tejado de una nave en Toledo era el actor Carlos Robles",
-     "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/trabajador-murio-caer-tejado-nave-toledo-actor-carlos-robles_1_13766165.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere a los 46 años el actor Carlos Robles tras precipitarse del tejado de una nave en Pepino (Toledo)",
-     "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere Carlos Robles, actor de Águila Roja, tras caer desde un tejado en Toledo: \"La causa más previsible y evitable\"",
-     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/30/muere-carlos-robles-actor-aguila-roja-caer-tejado-toledo-causa-previsible-evitable-2080841.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere el actor Carlos Robles ('Águila Roja') tras caer desde un tejado mientras trabajaba",
-     "url": "https://www.20minutos.es/gente/muere-actor-carlos-robles-aguila-roja-tras-caer-desde-un-tejado-mientras-trabajaba_7078948_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere el actor Carlos Robles a los 46 años en un trágico accidente laboral",
-     "url": "https://www.larazon.es/gente/famosos/muere-actor-carlos-robles-46-anos-tragico-accidente-laboral_202612306b34c36eca3ee244ee0fdd5c.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere el actor Carlos Robles a los 46 años tras precipitarse desde un tejado a 10 metros de altura",
-     "url": "https://www.eldebate.com/cine-tv-series/20261230/muere-actor-carlos-robles-46-anos-precipitarse-desde-tejado-10-metros-altura_496578.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Muere el actor Carlos Robles (‘Águila Roja’) a los 46 años",
-     "url": "https://as.com/meristation/cine/muere-el-actor-carlos-robles-aguila-roja-a-los-46-anos-f202612-n/"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Muere el actor Carlos Robles, de 'Águila Roja' o 'El ministerio del tiempo', tras caer de un tejado",
-     "url": "https://www.libertaddigital.com/cultura/cine/2026-12-30/muere-el-actor-carlos-robles-de-aguila-roja-o-el-ministerio-del-tiempo-tras-caer-de-un-tejado-7511019/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Muere el actor Carlos Robles ('Águila Roja') a los 46 años tras caer desde un tejado",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261230/1004268320/muere-actor-carlos-robles-aguila-roja-entrevias-46-anos-caer-tejado-dct.html"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Muere Carlos Robles, actor de series como ‘Águila Roja’ o ‘El Internado’, a los 46 años",
-     "url": "https://www.marca.com/tiramillas/series/2026/12/30/muere-carlos-robles-actor-series-aguila-roja-internado-46-anos.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 6,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "España propone Móra la Nova, en Tarragona, como sede de una gigafactoría europea de IA",
-   "entradilla": "Un consorcio público-privado ha presentado la candidatura ante la Unión Europea. La posible ampliación a la Comunidad de Madrid queda en conversaciones.",
-   "que_ha_pasado": [
-    "La candidatura se ha registrado ante EuroHPC, el organismo europeo de supercomputación.",
-    "El consorcio lo lidera la SETT, la sociedad pública de inversión tecnológica, con empresas como ACS, Telefónica, Banco Santander y Multiverse Computing. Participa también la Generalitat.",
-    "La SETT aporta 719 millones de euros, según Diario de Sevilla.",
-    "El plan inicial contemplaba una sede compartida entre Cataluña y Madrid.",
-    "La UE quiere instalar hasta siete gigafactorías de IA en Europa."
-   ],
-   "por_que_importa": "Si sale elegida, España alojaría miles de procesadores para entrenar grandes modelos de IA. Supondría inversión y actividad en una comarca de Tarragona, y también un gran consumo de recursos.",
-   "categoria": "tecnologia",
-   "etiquetas": [
-    "inteligencia artificial",
-    "gigafactoría",
-    "móra la nova",
-    "unión europea",
-    "sett",
-    "inversión"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Inversión tecnológica de cientos de millones con efectos en Cataluña y en la industria española, aún sin adjudicar.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La inversión pública permite que Europa y España no dependan de las grandes tecnológicas de Estados Unidos. Llevarla a una comarca del interior ayuda al equilibrio territorial, siempre que se vigile el consumo de agua y energía.",
-    "centro": "Competir por esta infraestructura es una apuesta razonable y une a administraciones y empresas. Falta que la UE decida, conocer el coste total y aclarar qué pasa con la parte de Madrid.",
-    "derecha": "Atraer capacidad de computación y grandes empresas es bueno para la competitividad del país. Conviene exigir que el dinero público esté justificado y que la sede se elija por criterios técnicos, sin apartar a Madrid por motivos políticos."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Apoyaría atraer la inversión y pediría explicaciones por dejar en el aire la sede de Madrid."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "La presentaría como resultado de su apuesta por la soberanía tecnológica europea y la colaboración público-privada."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Podría ver positiva la inversión industrial y criticaría el reparto territorial y el papel de la UE."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Apoyaría la soberanía digital con control público y garantías ambientales y laborales."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Cuestionaría el peso de las grandes empresas en un proyecto con dinero público y su consumo de energía."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de La Vanguardia sobre la candidatura y los socios del consorcio.",
-     "url": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de Diario de Sevilla sobre el registro ante EuroHPC y la aportación de la SETT.",
-     "url": "https://www.diariodesevilla.es/tecnologia/mora-nova-aspira-convertirse-gran_0_2008845932.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "medida",
-    "titulo": "Gigafactoría europea de IA en Móra la Nova",
-    "motivo": "Compromete cientos de millones públicos y depende de una decisión de la UE; conviene seguir si se concede y se construye."
-   },
-   "busqueda_imagen": "Móra la Nova",
-   "aviso": null,
-   "id": "a103e2c68c",
-   "fecha": "2026-12-30T12:56:37+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "España presenta ante la UE la candidatura para la gigafactoría de IA en Móra la Nova",
-     "url": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
-     "url": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "España propone Móra la Nova en Tarragona para acoger la gigafactoría de IA de la Unión Europea",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/30/espana-presenta-tarragona-candidatura-gigafactoria-europea-inteligencia-artificial-ia-2080869.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
-     "url": "https://www.20minutos.es/cataluna/espana-presenta-formalmente-ante-ue-su-candidatura-para-albergar-gigafactoria-ia-mora-nova_7078997_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "España propone Móra la Nova (Tarragona) como sede de la gigafactoría de IA de la UE y deja en el aire la sede compartida con Madrid",
-     "url": "https://www.larazon.es/economia/espana-presenta-mora-la-nova-tarragona-como-sede-de-su-gran-centro-europeo-de-inteligencia-artificial_202612306b34e1b9ca3ee244ee100103.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "España presenta la candidatura de Móra la Nova (Tarragona) para acoger la gigafactoría de IA de la UE",
-     "url": "https://www.eldebate.com/espana/cataluna/20261230/espana-presenta-candidatura-mora-nova-tarragona-acoger-gigafactoria-ia-ue_496593.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Móra la Nova aspira a convertirse en el gran centro de IA de España",
-     "url": "https://www.diariodesevilla.es/tecnologia/mora-nova-aspira-convertirse-gran_0_2008845932.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
-     "url": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 5,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Municipio_de_M%C3%B3ra_la_Nova%2C_Tarragona.jpg/1280px-Municipio_de_M%C3%B3ra_la_Nova%2C_Tarragona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Juan Emilio Prades Bel",
-    "licencia": "CC BY 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Municipio_de_M%C3%B3ra_la_Nova,_Tarragona.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Gobierno en funciones acusa a PP y Vox de negociar sin transparencia la investidura de Feijóo",
-   "entradilla": "La portavoz, Elma Saiz, dice que las negociaciones son «clandestinas» y que las críticas del PP al traspaso de poderes buscan desviar la atención. Vox no ha decidido si entrará en el Gobierno.",
-   "que_ha_pasado": [
-    "Saiz afirma que el Gobierno no sabe «ni de qué están hablando» PP y Vox y que los derechos de los ciudadanos «están en peligro».",
-    "También niega que haya «quejas en privado» sobre el traspaso de poderes, que el PP ha criticado.",
-    "Feijóo da a Vox unos 15 días para decidir si entra en el Gobierno, según El Mundo, y defiende un Ejecutivo «estable».",
-    "Santiago Abascal ha confirmado al Rey su apoyo a la investidura, pero rebaja la expectativa de entrar en el Gobierno: pide «un cambio más profundo».",
-    "El debate de investidura es el 12 y 13 de enero."
-   ],
-   "por_que_importa": "De esta negociación dependen la composición del próximo Gobierno y su programa. El traspaso de poderes afecta a la continuidad de los servicios del Estado.",
-   "categoria": "politica",
-   "etiquetas": [
-    "investidura",
-    "elma saiz",
-    "alberto núñez feijóo",
-    "santiago abascal",
-    "traspaso de poderes"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Está en juego la formación y el programa del próximo Gobierno de España.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Los ciudadanos tienen derecho a saber qué se pacta antes de la investidura, sobre todo si afecta a derechos. Negociar sin informar impide el control público de un acuerdo que marcará la legislatura.",
-    "centro": "Las negociaciones de investidura suelen ser discretas, con cualquier partido, y lo exigible es que el acuerdo final se publique completo antes de votar. Las quejas sobre el traspaso de poderes deberían concretarse por ambas partes.",
-    "derecha": "Negociar con discreción es normal y las urnas han dado una mayoría que PP y Vox deben gestionar. Un Gobierno en funciones debería centrarse en facilitar un relevo ordenado."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Defendería que negocia con normalidad y que el Gobierno en funciones debe facilitar el traspaso."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Es la posición que expresa la portavoz del Gobierno: reclama transparencia sobre los acuerdos con Vox."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Rechazaría la acusación y diría que negocia para que se aplique su programa electoral de mínimos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Compartiría la crítica a la falta de información y el temor a recortes de derechos."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Compartiría la crítica al acuerdo entre PP y Vox, aunque también reprocharía al PSOE su gestión."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Declaraciones de Elma Saiz recogidas por Europa Press.",
-     "url": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de El Mundo sobre el plazo de Feijóo a Vox.",
-     "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Declaraciones de Santiago Abascal recogidas por Libertad Digital.",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/abascal-rebaja-la-expectativa-de-que-vox-entre-en-el-gobierno-por-las-dudas-sobre-el-alcance-del-cambio-con-feijoo-7510792/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palacio de la Moncloa",
-   "aviso": null,
-   "id": "ed618dc18e",
-   "fecha": "2026-12-30T12:56:37+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El Gobierno cree que Feijóo desvía la atención con el traspaso de poderes ante la negociación \"clandestina\" con Vox",
-     "url": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Gobierno en funciones acusa a PP y Vox de negociar de forma “clandestina”",
-     "url": "https://www.lavanguardia.com/politica/20261230/11719329/gobierno-funciones-acusa-pp-vox-negociar-forma-clandestina.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-     "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El primer examen exterior de Feijóo: el pulso con Marruecos y las exigencias de Vox ponen a prueba al nuevo Gobierno",
-     "url": "https://www.elespanol.com/espana/20261230/primer-examen-exterior-feijoo-pulso-marruecos-exigencias-vox-ponen-prueba-nuevo-gobierno/1003744510079_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Gobierno reprocha a PP y Vox que estén negociando de forma \"clandestina\": \"No sabemos ni de qué están hablando\"",
-     "url": "https://www.larazon.es/espana/gobierno-reprocha-vox-que-esten-negociando-forma-clandestina-sabemos-que-estan-hablando_202612306b34da90e379b114e4e89cb8.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Actualidad política, en directo: traspaso de poderes, acuerdos PP-Vox, investidura de Feijóo…",
-     "url": "https://as.com/actualidad/politica/actualidad-politica-en-directo-traspaso-de-poderes-acuerdos-pp-vox-investidura-de-feijoo-f202612-d/"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Saiz acusa al PP y Vox de negociar el nuevo Gobierno \"de manera clandestina\"",
-     "url": "https://www.diariodesevilla.es/espana/saiz-acusa-pp-vox-negociar_0_2008845975.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Abascal rebaja la expectativa de que Vox entre en el Gobierno por las dudas sobre \"el alcance del cambio\" con Feijóo",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-30/abascal-rebaja-la-expectativa-de-que-vox-entre-en-el-gobierno-por-las-dudas-sobre-el-alcance-del-cambio-con-feijoo-7510792/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 4,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Air Europa amplía hasta el 4 de enero la cancelación de sus vuelos entre Madrid y La Habana",
-   "entradilla": "La aerolínea, la única española que vuela a Cuba, mantiene la suspensión iniciada el lunes tras el ataque de Estados Unidos. Los afectados pueden cambiar el billete o pedir la devolución.",
-   "que_ha_pasado": [
-    "Air Europa ya había anulado los vuelos desde el lunes 28 de diciembre.",
-    "La compañía sigue la recomendación de la agencia europea de seguridad aérea de evitar el espacio aéreo de la isla.",
-    "Los pasajeros pueden cambiar la fecha gratis hasta el 28 de febrero.",
-    "También se ofrecen bonos o la devolución del importe."
-   ],
-   "por_que_importa": "Afecta a los viajeros con billete en plenas fiestas y a las familias con lazos entre España y Cuba.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "air europa",
-    "cuba",
-    "la habana",
-    "vuelos",
-    "estados unidos"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a los pasajeros de una ruta concreta durante una semana, dentro de una crisis internacional mayor.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de El Confidencial sobre las alternativas a los pasajeros y la recomendación europea.",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/air-europa-cancela-vuelos-cuba-1tps_4496331/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de elDiario.es sobre la cancelación y los cambios de billete.",
-     "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Air Europa Boeing 787",
-   "aviso": null,
-   "id": "e76f3b0587",
-   "fecha": "2026-12-30T12:56:37+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Air Europa alarga la cancelación de vuelos a Cuba hasta el 4 de enero",
-     "url": "https://www.lavanguardia.com/economia/20261230/11719476/air-europa-vuelos-cuba-madrid-habana-cancelados-cancela-enero.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-     "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Air Europa extiende la cancelación de vuelos entre Madrid y La Habana hasta el 4 de enero",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/air-europa-cancela-vuelos-cuba-1tps_4496331/"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/air-europa-cancela-todos-sus-vuelos-entre-madrid-habana-hasta-4-enero-2080902.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Ataque de EEUU a Cuba, en directo | Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-     "url": "https://www.20minutos.es/internacional/directo-ultimas-noticias-eeuu-ataca-cuba-trump-habana_7078959_6.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Air Europa cancela sus vuelos entre Madrid y Cuba hasta el 4 de enero por el riesgo aéreo",
-     "url": "https://theobjective.com/economia/transporte/2026-12-30/air-europa-vuelos-madrid-cuba/"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El jefe de IA de Meta se disculpa por insultar a los humanos en una charla privada grabada",
-   "entradilla": "Alexandr Wang dijo ante un grupo de fundadores de empresas que los humanos son «estúpidos» y que la inteligencia artificial será mejor creando negocios. La grabación la ha publicado The New York Times.",
-   "que_ha_pasado": [
-    "Wang, de 29 años, dirige la inteligencia artificial de Meta, la empresa de Facebook, Instagram y WhatsApp.",
-    "La charla fue el pasado verano, ante fundadores de empresas emergentes, según Xataka.",
-    "Afirmó que la IA será «sin duda, mejor que los humanos» a la hora de crear negocios.",
-    "También previó que la IA dejará sin empleo a millones de personas y que los gigantes tecnológicos dominarán la economía, según elDiario.es.",
-    "Wang ha pedido disculpas por sus palabras."
-   ],
-   "por_que_importa": "Muestra cómo ve en privado el futuro del empleo uno de los directivos con más peso en el desarrollo de la IA.",
-   "categoria": "tecnologia",
-   "etiquetas": [
-    "meta",
-    "alexandr wang",
-    "inteligencia artificial",
-    "empleo",
-    "silicon valley"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Son declaraciones sin efecto directo, pero de un directivo influyente sobre un asunto que afecta al empleo.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Las palabras muestran el riesgo de dejar una tecnología que afecta a millones de empleos en manos de unas pocas empresas. Refuerzan la necesidad de regular la IA y repartir sus beneficios.",
-    "centro": "Los insultos son desafortunados y Wang se ha disculpado. Lo relevante es su previsión sobre el empleo, que es una opinión y no un hecho probado, y que merece un debate con datos.",
-    "derecha": "Es una charla privada y no debería servir para frenar la innovación. La IA puede crear empresas y riqueza, aunque quienes la dirigen deben ser responsables y respetar a las personas."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de Xataka que recoge lo publicado por The New York Times.",
-     "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de elDiario.es sobre la grabación y las disculpas.",
-     "url": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Meta headquarters Menlo Park",
-   "aviso": "Los medios españoles traducen de forma distinta los insultos del original en inglés.",
-   "id": "996318d8bb",
-   "fecha": "2026-12-30T12:56:37+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-     "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El jefe de IA de Meta llama \"retrasados\" a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
-     "url": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El máximo responsable de IA en Meta llama «retrasados» y «estúpidos» a los humanos",
-     "url": "https://www.abc.es/tecnologia/maximo-responsable-ia-meta-llama-retrasados-estupidos-20261230103157-nt.html"
-    },
-    {
-     "fuente": "xataka",
-     "nombre": "Xataka",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
-     "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El jefe de IA de Meta llama \"imbéciles\" a los humanos y opina que la tecnología los acabará sustituyendo",
-     "url": "https://www.elespanol.com/omicrono/20261230/jefe-ia-meta-llama-imbeciles-humanos-opina-tecnologia-acabara-sustituyendo/1003744510925_0.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Alexandr Wang, jefe de IA de Meta a los 29 años, llama \"retrasados\" a los humanos",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos",
-     "url": "https://www.heraldo.es/noticias/comunicacion/2026/12/30/jefe-ia-meta-disculpa-llamar-retrasados-humanos-2080982.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El jefe de IA de Meta se disculpa tras hablar de un futuro en el que la IA nos sustituirá en el trabajo",
-     "url": "https://www.20minutos.es/tecnologia/inteligencia-artificial/alexandr-wang-jefe-ia-meta-disculpa-llamar-estupidos-humanos_7079057_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Se filtra un audio del jefe de IA de Meta llamando «estúpidos» y «retrasados» a los humanos",
-     "url": "https://www.eldebate.com/tecnologia/20261230/filtra-audio-jefe-ia-meta-llamando-estupidos-retrasados-humanos_496744.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El jefe de inteligencia artificial de Meta pide disculpas por llamar \"retrasados\" a los humanos",
-     "url": "https://www.diariodesevilla.es/tecnologia/jefe-ia-meta-disculpas-humanos-retrasados_0_2008848599.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Lara Álvarez y Francisco Cacho ponen fin a su relación, según su entorno",
-   "entradilla": "La presentadora y el meteorólogo de laSexta habrían roto unas tres semanas después de que se conociera su relación.",
-   "que_ha_pasado": [
-    "La revista ¡Hola! publicó la relación el 9 de diciembre, con fotografías de ambos.",
-    "La ruptura la adelantó Javi Hoyos, presentador de «D Corazón», que cita al entorno de la pareja.",
-    "Los artículos recibidos no recogen declaraciones de ninguno de los dos."
-   ],
-   "por_que_importa": "Es una noticia de crónica social, sin efectos fuera de la vida privada de los protagonistas.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "lara álvarez",
-    "francisco cacho",
-    "lasexta",
-    "televisión"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Curiosidad sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de 20minutos que cita al presentador Javi Hoyos.",
-     "url": "https://www.20minutos.es/gente/lara-alvarez-francisco-cacho-presentador-lasexta-rompen-por-sorpresa-tras-hacerse-publica-su-relacion-no-han-terminado-bien_7078955_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Atresmedia San Sebastián de los Reyes",
-   "aviso": "La información procede del entorno de la pareja; no consta confirmación de los protagonistas.",
-   "id": "b12dd8feef",
-   "fecha": "2026-12-30T12:56:37+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lara Álvarez y Francisco Cacho, presentador del tiempo de La Sexta, ponen fin a su relación tres semanas después de hacerse pública",
-     "url": "https://www.lavanguardia.com/gente/20261230/11719325/lara-alvarez-francisco-cacho-presentador-sexta-ponen-relacion-tres-semanas-hacerse-publica.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lara Álvarez y Francisco Cacho rompen por sorpresa tras conocerse su relación: \"No han terminado bien\"",
-     "url": "https://www.20minutos.es/gente/lara-alvarez-francisco-cacho-presentador-lasexta-rompen-por-sorpresa-tras-hacerse-publica-su-relacion-no-han-terminado-bien_7078955_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lara Álvarez y Francisco Cacho rompen su inesperado romance",
-     "url": "https://www.larazon.es/gente/famosos/lara-alvarez-francisco-cacho-rompen-inesperado-romance_202612306b34e444182d56027dbcfddf.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lara Álvarez y Francisco Cacho rompen por sorpresa su incipiente relación",
-     "url": "https://www.eldebate.com/gente/20261230/lara-alvarez-francisco-cacho-rompen-sorpresa-incipiente-relacion_496636.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Sale a la luz la ruptura de Lara Álvarez y Francisco Cacho, solo 20 días después de hacerse pública su relación",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261229/1004268167/sale-luz-ruptura-lara-alvarez-francisco-cacho-20-dias-hacerse-publica-relacion-no-habria-terminado-historia-dct.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lara Álvarez y Francisco Cacho, una relación exprés que tampoco cuaja y ya son muchas",
-     "url": "https://www.diariodesevilla.es/gente/lara-alvarez-francisco-cacho-relacion_0_2008844915.html"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Lara Álvarez y Francisco Cacho rompen tras tres semanas de hacerse pública su relación",
-     "url": "https://www.marca.com/tiramillas/sociedad/2026/12/30/lara-alvarez-francisco-cacho-rompen-tres-semanas-despues-hacerse-publica-relacion-habria-terminado-bien.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Lara Álvarez y Francisco Cacho rompen tres semanas después de que se hiciera pública su relación",
-     "url": "https://www.libertaddigital.com/chic/corazon/2026-12-30/lara-alvarez-y-francisco-cacho-rompen-tres-semanas-despues-de-que-se-hiciera-publica-su-relacion-7511185/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 5,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La inflación baja al 3,5 % en diciembre, cinco décimas menos, por los carburantes",
-   "entradilla": "El dato adelantado por el INE es el más bajo en seis meses. La inflación subyacente se mantiene en el 2,6 %.",
-   "que_ha_pasado": [
-    "El IPC interanual cierra el año en el 3,5 %, según el avance publicado este miércoles por el Instituto Nacional de Estadística.",
-    "La bajada se debe sobre todo al precio de los carburantes.",
-    "La inflación subyacente se queda en el 2,6 %.",
-    "La inflación seguirá siendo elevada durante buena parte de 2027, según El País."
-   ],
-   "por_que_importa": "Los precios siguen subiendo, pero más despacio. Afecta al poder de compra de todos los hogares y sirve de referencia para revisar salarios y contratos.",
-   "categoria": "economia",
-   "etiquetas": [
-    "inflación",
-    "ipc",
-    "ine",
-    "carburantes",
-    "precios"
-   ],
-   "impacto": 8,
-   "impacto_motivo": "La evolución de los precios afecta a todos los hogares.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La moderación es una buena noticia, pero un 3,5 % sigue castigando a las rentas bajas. Conviene mantener la protección social y subir los salarios para que no se pierda poder de compra.",
-    "centro": "El dato mejora y la subyacente está contenida, lo que apunta a que la presión viene de la energía. Aun así, la inflación sigue alta y depende de unos carburantes que pueden volver a subir.",
-    "derecha": "La bajada alivia a familias y empresas, pero se debe a los carburantes y no a reformas. Con los precios aún subiendo un 3,5 %, bajar impuestos ayudaría a recuperar poder adquisitivo."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Reconocería la moderación y defendería bajar el IVA de alimentos básicos mientras dure la inflación."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Destacaría la mejora del dato y la contención de la inflación subyacente."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Señalaría que los precios siguen altos y pediría rebajas de impuestos y de costes energéticos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Valoraría la bajada y pediría subidas salariales y control de los márgenes empresariales."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Pediría intervenir precios básicos, porque la bajada no compensa lo acumulado."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "datos",
-     "descripcion": "Avance del IPC de diciembre de 2026 del Instituto Nacional de Estadística (INE), consultable en su web.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de Heraldo de Aragón sobre el dato avanzado por el INE.",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/30/datos-ipc-diciembre-carburantes-gasolina-ine-2026-2080846.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de La Razón sobre la inflación subyacente.",
-     "url": "https://www.larazon.es/economia/la-subida-de-los-precios-se-modera-gracias-a-la-bajada-de-los-carburantes-en-el-cierre-del-ano_202612306b34b950e379b114e4e87b37.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Instituto Nacional de Estadística Madrid",
-   "aviso": "Es un dato adelantado: el INE publica después el definitivo.",
-   "id": "d68366bbb9",
-   "fecha": "2026-12-30T12:56:38+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-     "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-     "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/30/datos-ipc-diciembre-carburantes-gasolina-ine-2026-2080846.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La subida de los precios se modera al 3,5% gracias a la bajada de los carburantes en el cierre del año",
-     "url": "https://www.larazon.es/economia/la-subida-de-los-precios-se-modera-gracias-a-la-bajada-de-los-carburantes-en-el-cierre-del-ano_202612306b34b950e379b114e4e87b37.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Instituciones Penitenciarias traslada a Sito Miñanco de la cárcel de A Lama a la de Córdoba",
-   "entradilla": "José Ramón Prado Bugallo, en prisión provisional por la operación Nemiña contra el tráfico de cocaína, deja la prisión de Pontevedra y se aleja de Galicia.",
-   "que_ha_pasado": [
-    "Fue detenido el 6 de diciembre en la primera parte de la operación Nemiña.",
-    "La operación investiga a un grupo dedicado presuntamente a introducir y distribuir cocaína desde Galicia.",
-    "La Razón vincula el caso con la incautación de 5,5 toneladas de cocaína en el Miño.",
-    "Está clasificado como interno de «especial seguimiento».",
-    "En Córdoba ingresará en el módulo 15, el de los primeros grados, según La Vanguardia."
-   ],
-   "por_que_importa": "El traslado lo aleja de su entorno mientras avanza la investigación por narcotráfico en Galicia.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "sito miñanco",
-    "narcotráfico",
-    "prisiones",
-    "galicia",
-    "córdoba",
-    "operación nemiña"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Medida penitenciaria individual dentro de una causa relevante contra el narcotráfico.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de El País sobre el traslado y la clasificación del interno.",
-     "url": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de El Confidencial sobre la operación Nemiña.",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Centro penitenciario A Lama",
-   "aviso": "Está en prisión provisional por esta causa: no hay condena y se presume su inocencia en estos hechos.",
-   "id": "e4e3843a09",
-   "fecha": "2026-12-30T12:56:38+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Interior traslada a Sito Miñanco desde la cárcel pontevedresa de A Lama a la de Córdoba",
-     "url": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Sito Miñanco, trasladado desde A Lama en Pontevedra a la cárcel de Córdoba",
-     "url": "https://www.lavanguardia.com/sucesos/20261230/11719253/sito-minanco-trasladado-lama-pontevedra-carcel-cordoba.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Prisiones envía a Sito Miñanco lejos de Galicia: a qué cárcel lo trasladan y por qué lo alejan de su tierra",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Traslado de máxima seguridad para Sito Miñanco: abandona la cárcel de A Lama rumbo a Córdoba tras la incautación de 5,5 toneladas de cocaína en el Miño",
-     "url": "https://www.larazon.es/sociedad/traslado-maxima-seguridad-sito-minanco-abandona-carcel-lama-rumbo-cordoba-incautacion-55-toneladas-cocaina-mino_202612306b34ebd1187d0d4959c41a82.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La Fiscalía pide cuatro años de cárcel para José Elías por construir su casa en suelo protegido",
-   "entradilla": "La Fiscalía de Barcelona acusa de un delito urbanístico al presidente de Audax Renovables y dueño de La Sirena por su vivienda de Tiana. Pide también derribarla.",
-   "que_ha_pasado": [
-    "La vivienda tiene 2.782 metros cuadrados y se construyó sin licencia municipal, según la acusación.",
-    "El terreno está en un espacio natural protegido.",
-    "La fiscal de Medio Ambiente de Barcelona, Laura Ricart, pide demoler la casa y las construcciones auxiliares y restituir los terrenos si hay condena.",
-    "La petición la adelantó El Periódico."
-   ],
-   "por_que_importa": "El caso pone a prueba si las normas urbanísticas y ambientales se aplican igual a todos. La decisión corresponde ahora a los tribunales.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "josé elías",
-    "fiscalía",
-    "delito urbanístico",
-    "tiana",
-    "audax renovables",
-    "medio ambiente"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a una persona y a un espacio protegido concreto, con valor de ejemplo sobre la disciplina urbanística.",
-   "ambito": "autonomico",
-   "visiones": {
-    "izquierda": "La ley ambiental debe aplicarse igual a quien tiene más dinero. Pedir la demolición es lo que evita que construir en suelo protegido salga rentable.",
-    "centro": "La Fiscalía cumple su función al acusar y la defensa podrá responder en el juicio. Conviene esperar a la sentencia y saber también cómo actuó el ayuntamiento durante la obra.",
-    "derecha": "La propiedad privada exige también cumplir las normas, y serán los jueces quienes digan si hubo delito. Cabe debatir si cuatro años de cárcel y el derribo son proporcionados frente a una sanción administrativa."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "sin posición clara",
-     "argumento": "Es un caso individual en manos de los tribunales; respetaría la decisión judicial."
-    },
-    {
-     "partido": "psoe",
-     "postura": "sin posición clara",
-     "argumento": "Es un caso individual en manos de los tribunales; defendería que se cumpla la norma urbanística."
-    },
-    {
-     "partido": "vox",
-     "postura": "sin posición clara",
-     "argumento": "No consta una posición sobre este caso."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Defendería aplicar la ley ambiental y restaurar el espacio protegido."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Defendería la acusación como muestra de que la ley debe alcanzar también a las grandes fortunas."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Escrito de acusación de la Fiscalía de Barcelona, citado por ABC.",
-     "url": "https://www.abc.es/espana/cataluna/fiscalia-pide-cuatro-anos-carcel-empresario-jose-20261230120255-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de elDiario.es sobre la petición fiscal.",
-     "url": "https://www.eldiario.es/catalunya/fiscalia-pide-cuatro-anos-prision-empresario-jose-elias-construir-casa-espacio-protegido_1_13766004.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Tiana Barcelona",
-   "aviso": "Es una petición de la Fiscalía: no hay sentencia y se presume la inocencia del acusado.",
-   "id": "dc020a95f5",
-   "fecha": "2026-12-30T12:56:38+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La Fiscalía pide cuatro años de prisión para José Elías por la construcción ilegal de su casa en Tiana",
-     "url": "https://www.lavanguardia.com/vida/20261230/11719485/fiscalia-pide-cuatro-anos-prision-jose-elias-construccion-ilegal-vivienda-tiana.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Fiscalía pide cuatro años de prisión para el empresario José Elías por construir su casa en un espacio protegido",
-     "url": "https://www.eldiario.es/catalunya/fiscalia-pide-cuatro-anos-prision-empresario-jose-elias-construir-casa-espacio-protegido_1_13766004.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía pide cuatro años de cárcel para el empresario José Elías por la presunta construcción ilegal de su vivienda",
-     "url": "https://www.abc.es/espana/cataluna/fiscalia-pide-cuatro-anos-carcel-empresario-jose-20261230120255-nt.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "La Fiscalía solicita 4 años de cárcel para el empresario José Elías por un delito urbanístico",
-     "url": "https://www.mundodeportivo.com/actualidad/20261230/1004268269/fiscalia-solicita-cuatro-anos-carcel-millonario-jose-elias-delito-urbanistico-jst-dct.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La Fiscalía pide 4 años de prisión para el empresario José Elías por levantar su casa en suelo protegido",
-     "url": "https://elpais.com/espana/catalunya/2026-12-30/la-fiscalia-pide-4-anos-de-prision-para-el-empresario-jose-elias-por-levantar-su-casa-en-suelo-protegid.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Piden cuatro años de cárcel para José Elías, propietario de La Sirena, por levantar su mansión en suelo protegido",
-     "url": "https://www.20minutos.es/cataluna/barcelona/piden-cuatro-anos-carcel-para-empresario-jose-elias-dueno-sirena-por-levantar-su-mansion-suelo-protegido_7079238_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Fiscalía pide 4 años para el empresario José Elías por construir su casa en espacio protegido",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-30/fiscalia-empresario-jose-elias-contruir-casa/"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Fiscalía pide 4 años de cárcel para José Elías, el propietario de La Sirena, por levantar su casa en suelo protegido",
-     "url": "https://www.eldebate.com/espana/20261230/fiscalia-pide-4-anos-carcel-jose-elias-propietario-sirena-levantar-casa-suelo-protegido_496770.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 3,
-    "derecha": 3
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Supremo archiva la querella contra los jueces que rechazaron imputar a Mazón por la dana",
-   "entradilla": "El Tribunal Supremo no admite la querella por prevaricación contra los magistrados del Tribunal Superior de Justicia valenciano. Dice que su resolución estaba «fundada con arreglo a derecho».",
-   "que_ha_pasado": [
-    "La querella la presentó la Asociación Preeminencia del Derecho contra los magistrados y el fiscal.",
-    "Los magistrados habían decidido no investigar al expresidente de la Generalitat Valenciana, Carlos Mazón, por la gestión de la dana.",
-    "La Sala de lo Penal avala también la actuación del fiscal.",
-    "El auto señala que no hay «indicio alguno de responsabilidad penal», según El Español y La Razón."
-   ],
-   "por_que_importa": "Cierra la vía penal contra los jueces que tomaron la decisión sobre Mazón. La dana causó una de las mayores tragedias recientes en la Comunitat Valenciana y sus víctimas siguen pendientes de las responsabilidades.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "tribunal supremo",
-    "carlos mazón",
-    "dana",
-    "tsj valenciano",
-    "prevaricación"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta al proceso de responsabilidades por la dana, de gran relevancia en la Comunitat Valenciana.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Que los jueces no cometieran un delito no significa que la gestión de la dana fuera correcta. Las víctimas tienen derecho a que se aclaren todas las responsabilidades, también las políticas.",
-    "centro": "El Supremo resuelve si los jueces prevaricaron, y concluye que no. Es una pregunta distinta de cómo se gestionó la emergencia, que tiene dimensión política además de penal.",
-    "derecha": "El Supremo respalda que la decisión sobre Mazón se tomó conforme a derecho. Las responsabilidades penales deben basarse en indicios, y no en la presión pública ni en querellas contra jueces."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Lo presentaría como un respaldo a la decisión de no imputar a Mazón."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Acataría la resolución e insistiría en la responsabilidad política por la gestión de la dana."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Respetaría el archivo y repartiría la responsabilidad de la dana entre las distintas administraciones."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Acataría la decisión y reclamaría que se siga investigando la gestión de la emergencia."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Criticaría que no se investigue al expresidente y pediría justicia para las víctimas."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "judicial",
-     "descripcion": "Auto de la Sala de lo Penal del Tribunal Supremo que archiva la querella, citado por elDiario.es.",
-     "url": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de La Razón sobre la inadmisión de la querella por prevaricación.",
-     "url": "https://www.larazon.es/espana/supremo-avala-que-impute-mazon-dana-hay-indicios-responsabilidad-penal_202612306b34fa4aca3ee244ee101f4e.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": {
-    "tipo": "juicio",
-    "titulo": "Responsabilidades judiciales por la dana de Valencia",
-    "motivo": "Es un proceso de gran impacto social cuya evolución conviene seguir durante años."
-   },
-   "busqueda_imagen": "Tribunal Supremo Madrid",
-   "aviso": "Algunos medios titulan que el Supremo avala no imputar a Mazón. Lo que resuelve es una querella contra los jueces y el fiscal, no una causa contra él.",
-   "id": "f34617a002",
-   "fecha": "2026-12-30T12:56:38+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El Supremo archiva la querella de un abogado contra los jueces que descartaron imputar a Mazón por la dana",
-     "url": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Supremo avala la decisión del TSJ valenciano sobre Mazón por la dana: \"No hay indicio alguno de responsabilidad penal\"",
-     "url": "https://www.elespanol.com/valencia/20261230/supremo-avala-decision-tsj-valenciano-mazon-dana-no-indicio-alguno-responsabilidad-penal/1003744511272_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El Tribunal Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-avala-mazon-dana-valencia/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Supremo avala a los jueces que no imputaron a Mazón por la dana: \"No hay indicios de responsabilidad penal\"",
-     "url": "https://www.larazon.es/espana/supremo-avala-que-impute-mazon-dana-hay-indicios-responsabilidad-penal_202612306b34fa4aca3ee244ee101f4e.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/supremo-avala-no-imputar-carlos-mazon-dana-valencia_496638.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Supremo archiva una denuncia contra los jueces que rechazaron investigar a Mazón",
-     "url": "https://www.lavanguardia.com/politica/20261230/11719604/supremo-archiva-denuncia-jueces-rechazaron-investigar-mazon.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Revés en el Supremo para la querella contra los jueces que no investigaron a Carlos Mazón por la dana: qué se les reprochaba y por qué no prospera",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/supremo-archiva-denuncia-tsj-valencia-1tps_4496466/"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Supremo rechaza investigar a los jueces que no imputaron a Mazón por la dana",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/supremo-rechaza-investigar-jueces-imputaron-mazon-dana-20261230135614-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Supremo avala la decisión de no imputar a Carlos Mazón por la dana: \"No podía ser otra\"",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/30/supremo-avala-decision-imputar-carlos-mazon-dana-valencia-2080959.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 5
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Sergio Lapuente queda eliminado de «Pasapalabra» después de 20 programas",
-   "entradilla": "El concursante perdió en «La Silla Azul» del programa de Antena 3. Su rival, David Trigo, se emocionó al despedirlo.",
-   "que_ha_pasado": [
-    "Lapuente falló con la palabra «delfín» en la prueba de «La Silla Azul».",
-    "Había participado en 20 entregas del concurso.",
-    "David Trigo dijo que su compañero «ha dejado un vacío muy grande»."
-   ],
-   "por_que_importa": "Es una noticia de entretenimiento para los seguidores de uno de los concursos conocidos de la televisión.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "pasapalabra",
-    "antena 3",
-    "televisión",
-    "concursos"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Curiosidad sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Información de 20minutos sobre la eliminación.",
-     "url": "https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "plató de televisión",
-   "aviso": null,
-   "id": "133d8f1281",
-   "fecha": "2026-12-30T12:56:38+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "‘Pasapalabra’ vive uno de sus momentos más emocionantes: las lágrimas de David Trigo ante la eliminación de su rival",
-     "url": "https://elpais.com/television/2026-12-30/pasapalabra-vive-uno-de-sus-momentos-mas-emocionantes-las-lagrimas-de-david-trigo-ante-la-eliminacion-de-su-rival.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Las lágrimas de David en 'Pasapalabra': «Ha dejado un vacío muy grande»",
-     "url": "https://www.elcorreo.com/gente-estilo/lagrimas-david-pasapalabra-dejado-vacio-grande-20261230081323-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lágrimas en 'Pasapalabra' tras la eliminación de Sergio Lapuente después de 20 programas",
-     "url": "https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "El Supremo archiva la denuncia contra Sánchez por las revelaciones de Puigdemont sobre la amnistía",
    "entradilla": "El Tribunal Supremo ha rechazado investigar al presidente del Gobierno en funciones. Considera que lo contado por Carles Puigdemont en la prensa no aporta indicios de delito.",
@@ -3846,12 +1905,28 @@
      "mirada": "derecha",
      "titulo": "Concierto de Año Nuevo 2027 de la Filarmónica de Viena: Hora, programación y dónde ver por TV",
      "url": "https://www.lasprovincias.es/culturas/tv/concierto-ano-nuevo-2027-filarmonica-viena-hora-20261230010701-nt.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Filarmónica de Viena recibe 2027 con el Concierto de Año Nuevo",
+     "url": "https://www.abc.es/cultura/musica/programa-oficial-concierto-ano-nuevo-viena-2027-20270101101500-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Viena vive su concierto de Año Nuevo más polémico con llamamientos al boicot a causa de su director",
+     "url": "https://www.20minutos.es/musica/llega-concierto-ano-nuevo-mas-polemico-filarmonica-viena_7079591_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 3,
-    "centro": 3,
-    "derecha": 4
+    "centro": 4,
+    "derecha": 5
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -5997,14 +4072,44 @@
      "mirada": "derecha",
      "titulo": "Los 15 mejores libros de historia de 2026 para viajar al pasado de España y del mundo",
      "url": "https://www.eldebate.com/historia/20261231/15-mejores-libros-historia-2026-viajar-pasado-espana-mundo_494896.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Y la mejor noticia de 2026 es...",
+     "url": "https://www.elcorreo.com/bizkaia/mejor-noticia-2026-20261231003205-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La UE prohíbe desde este viernes la importación de gas ruso por barco, el tercer principal importador de España en 2026",
+     "url": "https://www.20minutos.es/nacional/ue-prohibe-desde-este-viernes-importacion-gas-ruso-por-barco-tercer-principal-importador-espana-2026_7079624_0.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "España borda la segunda estrella",
+     "url": "https://www.mundodeportivo.com/noticias-del-ano/20261231/1004268535/espana-borda-segunda-estrella.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
+    "centro": 4,
+    "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "EmDee",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -6115,7 +4220,13 @@
     "centro": 3,
     "derecha": 4
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Real_Madrid_vs._Atl%C3%A9tico_Madrid_28_September_2013_SEt_17.JPG/1280px-Real_Madrid_vs._Atl%C3%A9tico_Madrid_28_September_2013_SEt_17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "LauraHale",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Real_Madrid_vs._Atl%C3%A9tico_Madrid_28_September_2013_SEt_17.JPG"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -6202,12 +4313,28 @@
      "mirada": "derecha",
      "titulo": "Muere un hombre de 37 años en el incendio de una vivienda en Xàtiva",
      "url": "https://www.lasprovincias.es/sucesos/muere-persona-incendio-vivienda-xativa-20261231101828-nt.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un hombre de avanzada edad en el incendio de su vivienda en A Coruña",
+     "url": "https://www.elconfidencial.com/espana/galicia/2027-01-01/incendio-edificio-hombre-fallecido-coruna-1tna-1tps_4497008/"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un hombre en el incendio de su vivienda en la Ciudad Vieja de A Coruña",
+     "url": "https://www.elespanol.com/quincemil/a-coruna/20270101/muere-hombre-incendio-vivienda-ciudad-vieja-coruna/1003744512784_0.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
-    "centro": 2,
-    "derecha": 3
+    "centro": 3,
+    "derecha": 4
    },
    "imagen": null,
    "generado_por": "claude-suscripcion"
@@ -6351,7 +4478,13 @@
     "centro": 3,
     "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Salvamento_Maritimo_-_panoramio.jpg/1280px-Salvamento_Maritimo_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "hh oldman",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Salvamento_Maritimo_-_panoramio.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -6495,7 +4628,13 @@
     "centro": 3,
     "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-_Congreso_de_los_Diputados_01.jpg/1280px-Madrid_-_Congreso_de_los_Diputados_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Selbymay",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Congreso_de_los_Diputados_01.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -6707,7 +4846,13 @@
     "centro": 2,
     "derecha": 3
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Thibaut_Courtois%2C_August_2014.jpg/1280px-Thibaut_Courtois%2C_August_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "ian Minkoff-London Pixels",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Thibaut_Courtois,_August_2014.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -6838,7 +4983,13 @@
     "centro": 2,
     "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bolsa_de_Madrid.jpg/1280px-Bolsa_de_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Bolsa_de_Madrid.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -6925,14 +5076,44 @@
      "mirada": "derecha",
      "titulo": "2027: el mundo ante el abismo de un nuevo orden",
      "url": "https://www.libertaddigital.com/defensa/2026-12-31/enrique-navarro-2027-el-mundo-ante-el-abismo-de-un-nuevo-orden-7511149/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Así han sido las celebraciones de Año Nuevo en el mundo: chapuzones, bailes y muchos fuegos artificiales para empezar 2027",
+     "url": "https://www.elespanol.com/mundo/20270101/celebraciones-ano-nuevo-mundo-chapuzones-bailes-fuegos-artificiales-empezar/1003744513268_3.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El mundo da la bienvenida a 2027, en imágenes",
+     "url": "https://theobjective.com/galerias/sociedad/2027-01-01/mundo-bienvenida-2027-imagenes/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La madrugada de Año Nuevo 2027 en Sevilla, en imágenes",
+     "url": "https://www.diariodesevilla.es/sevilla/madrugada-ano-nuevo-2027-sevilla_3_2008855885.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
-    "derecha": 2
+    "centro": 3,
+    "derecha": 4
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sydney_new_year_eve_fireworks_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Ashishlohorung",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Sydney_new_year_eve_fireworks_2016.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -7036,11 +5217,19 @@
      "mirada": "derecha",
      "titulo": "Prisión provisional para la detenida por la muerte de Rosa Capilla, la pianista de 93 años de Vilassar de Mar (Barcelona) víctima de un robo violento en Navidad",
      "url": "https://www.elmundo.es/cataluna/2026/12/31/6b36a06de85ecec2698b45c5.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Prisión para la detenida por la muerte de la pianista de Vilassar Rosa Capilla tras un robo violento por parte de dos jóvenes",
+     "url": "https://www.lavanguardia.com/local/maresme/20270101/11720480/prision-detenida-muerte-pianista-rosa-capilla-vilassar-robo.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
+    "centro": 3,
     "derecha": 4
    },
    "imagen": {
@@ -7415,7 +5604,13 @@
     "centro": 1,
     "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Strait_of_Hormuz_OSM.webp/1280px-Strait_of_Hormuz_OSM.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "OpenStreetMap",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_OSM.webp"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -7558,7 +5753,13 @@
     "centro": 3,
     "derecha": 3
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ministerio_de_Igualdad_de_Espa%C3%B1a_en_Madrid.jpg/1280px-Ministerio_de_Igualdad_de_Espa%C3%B1a_en_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Laoficina24",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ministerio_de_Igualdad_de_Espa%C3%B1a_en_Madrid.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -7654,7 +5855,13 @@
     "centro": 3,
     "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Broadway_Theatre_W_53_St_May_2025_19.jpg/1280px-Broadway_Theatre_W_53_St_May_2025_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Epicgenius",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Broadway_Theatre_W_53_St_May_2025_19.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -7797,7 +6004,13 @@
     "centro": 1,
     "derecha": 4
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Centro_del_Lobo_Ib%C3%A9rico_de_Castilla_y_Le%C3%B3n.jpg/1280px-Centro_del_Lobo_Ib%C3%A9rico_de_Castilla_y_Le%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Rastrojo",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Centro_del_Lobo_Ib%C3%A9rico_de_Castilla_y_Le%C3%B3n.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -7896,14 +6109,92 @@
      "mirada": "centro",
      "titulo": "Sube el precio de los peajes de estas autopistas en España a partir del 1 de enero de 2027",
      "url": "https://www.mundodeportivo.com/actualidad/20261231/1004268742/oficial-gobierno-sube-precio-peajes-autopistas-espana-partir-1-enero-2027-dct.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+     "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+     "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El calendario laboral de 2027: nueve festivos para todas las comunidades y cuatro puentes en toda España",
+     "url": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cuándo y dónde es el próximo festivo en España de 2027 tras este 1 de enero",
+     "url": "https://www.elconfidencial.com/espana/2027-01-01/proximo-festivo-tras-1-de-enero_4496706/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El calendario laboral de 2027 recoge 9 festivos comunes en toda España, con varios fines de semana largos",
+     "url": "https://www.elmundo.es/economia/2027/01/01/6b377929e85ece8b2d8b4582.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Zaragoza tendrá más puentes festivos que el año pasado: el calendario laboral de 2027",
+     "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2027/01/01/zaragoza-tendra-mas-puentes-festivos-ano-pasado-calendario-laboral-2027-2080876.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El calendario laboral de 2027 recoge 14 días festivos y nueve de ellos son comunes en todo el territorio nacional",
+     "url": "https://www.elespanol.com/invertia/economia/empleo/20270101/calendario-laboral-recoge-dias-festivos-comunes-pais/1003744513380_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El calendario laboral de 2027 recoge 9 festivos comunes en toda España, con varios fines de semana largos",
+     "url": "https://www.eldebate.com/economia/20270101/calendario-laboral-2027-recoge-9-festivos-comunes-toda-espana-varios-fines-semana-largos_497147.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Así quedan las pensiones en España desde el 1 de enero: cuánto cobrarán los jubilados en 2027",
+     "url": "https://www.diariodesevilla.es/economia/quedan-pensiones-espana-1-enero_0_2008855533.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
+    "izquierda": 2,
+    "centro": 6,
+    "derecha": 4
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Autopista_-_AP-41.jpg/1280px-Autopista_-_AP-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Miguel Angel Masegosa Martínez",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Autopista_-_AP-41.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -8013,7 +6304,13 @@
     "centro": 2,
     "derecha": 1
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audiencia-Nacional-141115.jpg/1280px-Audiencia-Nacional-141115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "FDV",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Audiencia-Nacional-141115.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -8346,7 +6643,13 @@
     "centro": 2,
     "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/1280px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diliff",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -8502,12 +6805,20 @@
      "mirada": "derecha",
      "titulo": "Los secretos del vestido de Pedroche: luces LED, 250 metros de fibra óptica y un emotivo mensaje",
      "url": "https://www.libertaddigital.com/chic/entretenimiento/2027-01-01/los-secretos-del-vestido-de-pedroche-luces-led-250-metros-de-fibra-optica-y-un-emotivo-mensaje-7511679/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Así se hizo el vestido de Cristina Pedroche: más de 200 horas de trabajo, 250 metros de fibra óptica y 20 iluminadores LED",
+     "url": "https://www.eldebate.com/gente/20270101/asi-hizo-vestido-cristina-pedroche-200-horas-trabajo-250-metros-fibra-optica-20-iluminadores-led_497116.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 6,
-    "derecha": 7
+    "derecha": 8
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/V%C3%ADspera_Nochevieja_Sol.jpg/1280px-V%C3%ADspera_Nochevieja_Sol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8581,7 +6892,13 @@
     "centro": 2,
     "derecha": 0
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Santiagobernabeupanoramav45.JPG/1280px-Santiagobernabeupanoramav45.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "لا روسا",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Santiagobernabeupanoramav45.JPG"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -8633,7 +6950,13 @@
     "centro": 1,
     "derecha": 0
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Arnold_Schwarzenegger_%28Paseo_de_la_Fama_de_Almer%C3%ADa%29.jpg/1280px-Arnold_Schwarzenegger_%28Paseo_de_la_Fama_de_Almer%C3%ADa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "CarlosVdeHabsburgo",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_(Paseo_de_la_Fama_de_Almer%C3%ADa).jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -8685,7 +7008,1235 @@
     "centro": 1,
     "derecha": 0
    },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bella_Hadid_at_the_2026_Cannes_Film_Festival_02.jpg/1280px-Bella_Hadid_at_the_2026_Cannes_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Gabriel Hutchinson",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Bella_Hadid_at_the_2026_Cannes_Film_Festival_02.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump dice que «todas las opciones están abiertas» en Cuba y Raúl Castro publica un mensaje en Granma",
+   "entradilla": "El presidente de Estados Unidos no quiso dar detalles sobre posibles nuevas acciones militares en la isla. Raúl Castro difundió un mensaje por el aniversario de la Revolución sin citar directamente al Gobierno estadounidense.",
+   "que_ha_pasado": [
+    "Donald Trump afirmó que «todas las opciones están abiertas» respecto a Cuba y que cree que los Castro «se acabarán yendo».",
+    "No dio detalles sobre posibles próximos ataques militares.",
+    "Las declaraciones llegan después del bombardeo del 28 de diciembre en La Habana.",
+    "Raúl Castro rompió su silencio con un mensaje de fin de año publicado en Granma.",
+    "Según información del Miami Herald que recoge El Mundo, hay contactos directos que parecen avanzar, aunque siguen los problemas que han dificultado un acuerdo."
+   ],
+   "por_que_importa": "De los próximos pasos depende que el conflicto entre los dos países se agrave o pase a una negociación. Afecta sobre todo a la población cubana.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "cuba",
+    "estados unidos",
+    "donald trump",
+    "raúl castro",
+    "conflicto"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Son declaraciones dentro de una crisis internacional grave, sin una acción militar nueva ni un acuerdo confirmado.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Amenazar con más acciones militares vulnera la soberanía de Cuba y el derecho internacional. El futuro de la isla deben decidirlo los cubanos, y quien paga la presión exterior es la población civil.",
+    "centro": "Se puede pedir una apertura democrática en Cuba y, a la vez, exigir que se respete el derecho internacional. Falta saber si los contactos directos avanzan de verdad y qué condiciones plantea cada parte.",
+    "derecha": "El sistema cubano lleva décadas sin elecciones libres y la presión exterior puede abrir la puerta a un cambio. Mantener todas las opciones refuerza la posición de Washington en una negociación."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Defiende la democratización de Cuba y es crítico con su Gobierno, pero suele dar peso a los aliados europeos y a la vía diplomática."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Acostumbra a defender el diálogo, el derecho internacional y los intereses españoles en la isla."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es muy crítico con el Gobierno cubano y cercano a Trump, por lo que tendería a respaldar la presión para un cambio."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechaza las intervenciones militares y las sanciones sobre Cuba."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Se opone a la política de Estados Unidos hacia Cuba y a cualquier acción militar."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: declaraciones de Trump y mensaje de Raúl Castro",
+     "url": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: mensaje en Granma y contactos citados por el Miami Herald",
+     "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: contexto del bombardeo del 28 de diciembre en La Habana",
+     "url": "https://www.diariodesevilla.es/mundo/trump-dice-cuba-opciones-abiertas_0_2008855621.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "La Habana Malecón",
+   "aviso": "Los contactos directos entre las partes proceden de una información del Miami Herald citada por otros medios y no están confirmados oficialmente en el material consultado.",
+   "id": "a37935c6cd",
+   "fecha": "2027-01-01T12:56:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump asegura que en Cuba “todas las opciones están abiertas” y Raúl Castro rompe su silencio",
+     "url": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump asegura que los Castro se irán de Cuba y Raúl reaparece en el Granma",
+     "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump lanza una amenaza al clan de los Castro: \"Creo que se acabarán yendo de Cuba\"",
+     "url": "https://www.20minutos.es/internacional/trump-lanza-una-amenaza-clan-los-castro-creo-que-se-acabaran-yendo-cuba_7079588_0.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump dice que en Cuba \"todas las opciones están abiertas\" y los Castro se irán",
+     "url": "https://www.diariodesevilla.es/mundo/trump-dice-cuba-opciones-abiertas_0_2008855621.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Raúl Castro rompe su silencio con el típico mensaje triunfalista mientras Trump asegura que \"se acabarán yendo\"",
+     "url": "https://www.libertaddigital.com/internacional/latinoamerica/2027-01-01/raul-castro-rompe-su-silencio-con-el-tipico-mensaje-triunfalista-mientras-trump-asegura-que-se-acabaran-yendo-7511712/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AvMalecon-LaHabanaCuba-04735.jpg/1280px-AvMalecon-LaHabanaCuba-04735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ezarate This is a retouched picture , which means that it has been digitally altered from its original version. Modifica",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Guardia Civil detiene a cinco jóvenes, cuatro de ellos menores, por una agresión sexual en Mallorca",
+   "entradilla": "Los cinco están detenidos como presuntos autores de una agresión sexual a una menor en Sineu. Los hechos ocurrieron en la noche del 26 al 27 de diciembre, según la Guardia Civil.",
+   "que_ha_pasado": [
+    "Los detenidos tienen 23 años, 17 (dos de ellos) y 15 (otros dos).",
+    "La agresión ocurrió presuntamente en un domicilio de Sineu.",
+    "La víctima, también menor, estaba en situación de vulnerabilidad por el consumo de alcohol y drogas, según varios medios.",
+    "Fue atendida en el hospital Son Espases.",
+    "También se investigan cargos no autorizados hechos con su teléfono móvil."
+   ],
+   "por_que_importa": "Es un presunto delito grave contra una menor y la mayoría de los detenidos también son menores, a quienes se aplica una ley penal específica.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "mallorca",
+    "sineu",
+    "guardia civil",
+    "agresión sexual",
+    "menores"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta directamente a pocas personas, pero se trata de un presunto delito grave entre menores.",
+   "ambito": "local",
+   "visiones": {
+    "izquierda": "Casos así muestran la necesidad de reforzar la educación afectivo-sexual y la idea de consentimiento desde edades tempranas. La prioridad es proteger y acompañar a la víctima.",
+    "centro": "La prevención y una respuesta penal eficaz son compatibles. Falta que la investigación aclare qué hizo cada detenido, y hasta entonces rige la presunción de inocencia.",
+    "derecha": "Los delitos sexuales graves exigen una respuesta penal firme, también cuando los autores son menores. Conviene revisar si la ley actual protege lo suficiente a las víctimas y reforzar el papel de las familias."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: comunicado de la Guardia Civil, con edades, fecha y lugar",
+     "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: atención a la víctima e investigación de los cargos del móvil",
+     "url": "https://www.elconfidencial.com/espana/2027-01-01/agresion-sexual-sineu-menores-1tna-1tps_4496974/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Guardia Civil vehículo",
+   "aviso": "Los detenidos son presuntos autores. La investigación sigue abierta y no hay condena.",
+   "id": "b766a8d115",
+   "fecha": "2027-01-01T12:56:06+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenidos cinco jóvenes en Mallorca por una agresión sexual grupal a una menor",
+     "url": "https://www.lavanguardia.com/sucesos/20270101/11720487/detenidos-cinco-jovenes-mallorca-agresion-sexual-grupal-menor.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
+     "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html"
+    },
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cuatro menores y un adulto, detenidos por agredir sexualmente a una menor ebria y drogada en Sineu (Mallorca)",
+     "url": "https://www.elconfidencial.com/espana/2027-01-01/agresion-sexual-sineu-menores-1tna-1tps_4496974/"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una menor ebria y drogada",
+     "url": "https://www.elmundo.es/baleares/2027/01/01/6b37664721efa0e0738b4571.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenidos cinco jóvenes por una presunta agresión sexual a una menor en Mallorca",
+     "url": "https://theobjective.com/sociedad/suceso/2027-01-01/detenidos-jovenes-agresion-sexual-mallorca/"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Cinco detenidos en Mallorca por agredir sexualmente a una menor borracha y drogada",
+     "url": "https://www.libertaddigital.com/sucesos/2027-01-01/cinco-detenidos-en-mallorca-por-agredir-sexualmente-a-una-menor-indefensa-en-sineu-7511704/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg/1280px-Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "AdelfunsCastellae",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Nochevieja deja un muerto en carretera en Madrid y 113 incidentes sanitarios en la Comunitat Valenciana",
+   "entradilla": "Un hombre de 39 años murió en un accidente de tráfico en Braojos (Madrid). El 112 madrileño atendió un 10,9 % menos de llamadas que el año anterior.",
+   "que_ha_pasado": [
+    "El 112 de la Comunidad de Madrid atendió 2.737 llamadas hasta las 9:00, un 10,9 % menos que el año pasado.",
+    "En la región hubo 37 accidentes de tráfico, 180 agresiones y 158 intoxicados por alcohol, según 20minutos.",
+    "En Madrid capital se contaron 21 agresiones, 45 intoxicaciones etílicas y 14 accidentes, según El País.",
+    "En la Comunitat Valenciana hubo 113 incidentes: 85 intoxicaciones etílicas, 17 agresiones o peleas y 10 accidentes de tráfico, entre otros.",
+    "Por provincias, 56 fueron en Valencia, 48 en Alicante y 9 en Castellón."
+   ],
+   "por_que_importa": "Los datos miden la carga de los servicios de emergencia en una de las noches con más actividad del año.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "nochevieja",
+    "emergencias",
+    "madrid",
+    "comunitat valenciana",
+    "tráfico"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Es un balance de incidentes de una noche en dos comunidades, sin cambios de alcance general.",
+   "ambito": "autonomico",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: balance del 112 de la Comunidad de Madrid",
+     "url": "https://www.20minutos.es/madrid/balance-nochevieja-deja-madrid-una-muerte-carretera-37-accidentes-trafico-180-agresiones-158-intoxicados-por-alcohol_7079610_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: balance de Madrid capital",
+     "url": "https://elpais.com/espana/madrid/2027-01-01/balance-de-nochevieja-en-madrid-capital-21-agresiones-45-intoxicaciones-etilicas-y-14-accidentes-de-trafico.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: balance sanitario de la Comunitat Valenciana",
+     "url": "https://www.larazon.es/comunidad-valenciana/balance-sanitario-nochevieja-valenciana-113-incidentes-85-intoxicaciones-etilicas-17-peleas-10-accidentes-trafico_202701016b3780bba7447d0a78d0d552.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: accidente mortal en Braojos",
+     "url": "https://theobjective.com/sociedad/suceso/2027-01-01/muere-accidente-trafico-nochevieja/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "ambulancia SUMMA 112",
+   "aviso": "Las cifras de Madrid capital y las de la región proceden de balances distintos y no deben sumarse ni compararse directamente.",
+   "id": "415021307f",
+   "fecha": "2027-01-01T12:56:08+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Balance de Nochevieja en Madrid capital: 21 agresiones, 45 intoxicaciones etílicas y 14 accidentes de tráfico",
+     "url": "https://elpais.com/espana/madrid/2027-01-01/balance-de-nochevieja-en-madrid-capital-21-agresiones-45-intoxicaciones-etilicas-y-14-accidentes-de-trafico.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El balance de Nochevieja deja en Madrid una muerte en carretera, 37 accidentes de tráfico, 180 agresiones y 158 intoxicados por alcohol",
+     "url": "https://www.20minutos.es/madrid/balance-nochevieja-deja-madrid-una-muerte-carretera-37-accidentes-trafico-180-agresiones-158-intoxicados-por-alcohol_7079610_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Un hombre muere en un accidente de tráfico durante la Nochevieja en Braojos (Madrid)",
+     "url": "https://theobjective.com/sociedad/suceso/2027-01-01/muere-accidente-trafico-nochevieja/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El balance sanitario la Nochevieja valenciana: 113 incidentes con 85 intoxicaciones etílicas, 17 peleas y 10 accidentes de tráfico",
+     "url": "https://www.larazon.es/comunidad-valenciana/balance-sanitario-nochevieja-valenciana-113-incidentes-85-intoxicaciones-etilicas-17-peleas-10-accidentes-trafico_202701016b3780bba7447d0a78d0d552.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Balance de Nochevieja: 17 agresiones y 85 intoxicaciones etílicas movilizan a los servicios de emergencia",
+     "url": "https://www.lasprovincias.es/sucesos/nueve-reyertas-seis-agresiones-tres-detenidos-nochevieja-20270101095125-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 3
+   },
    "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Casa Real felicita el Año Nuevo con un mensaje a favor de la convivencia y el respeto",
+   "entradilla": "La Casa del Rey ha felicitado 2027 con una llamada a construir un «futuro compartido». También desea que los españoles sigan «avanzando juntos».",
+   "que_ha_pasado": [
+    "La Casa Real difundió su felicitación de Año Nuevo este 1 de enero.",
+    "El mensaje reivindica «la convivencia» y «el respeto» entre ciudadanos.",
+    "Aboga por la construcción de un «futuro compartido».",
+    "Desea que los próximos doce meses se vivan con «esperanza, confianza e ilusión»."
+   ],
+   "por_que_importa": "Es un mensaje institucional de la Jefatura del Estado, sin efectos prácticos inmediatos.",
+   "categoria": "politica",
+   "etiquetas": [
+    "casa real",
+    "año nuevo",
+    "convivencia",
+    "jefatura del estado"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Es una felicitación institucional sin decisiones ni medidas.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "La convivencia es un objetivo compartido, pero necesita derechos y políticas sociales, no solo mensajes. Una parte de la izquierda añade que la Jefatura del Estado debería ser elegida por los ciudadanos.",
+    "centro": "El mensaje encaja con el papel moderador que la Constitución asigna al Rey. Su efecto depende de que los partidos lo trasladen a su forma de actuar.",
+    "derecha": "La Corona cumple su función de símbolo de unidad y permanencia del Estado. Recordar lo que une a los españoles es útil en un momento de división política."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Respalda a la Corona y sus llamadas a la convivencia dentro de la Constitución."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Apoya el papel institucional de la Corona y suele compartir los mensajes de convivencia."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Defiende la monarquía y la unidad nacional, aunque puede pedir mensajes más firmes sobre esta."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Comparte la idea de convivencia, pero es un espacio de tradición republicana."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Defiende la república y cuestiona el papel político de la Corona."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: contenido de la felicitación",
+     "url": "https://www.europapress.es/nacional/noticia-casa-real-felicita-ano-nuevo-reivindica-convivencia-respeto-construccion-futuro-compartido-20270101131706.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: citas del mensaje de la Casa del Rey",
+     "url": "https://www.larazon.es/espana/casa-real-felicita-ano-nuevo-2027-nueva-apelacion-convivencia-espanoles_202701016b37a192ca3ee244ee122c92.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Palacio de la Zarzuela",
+   "aviso": null,
+   "id": "91894e4ee7",
+   "fecha": "2027-01-01T12:56:20+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Casa Real felicita el año nuevo y reivindica la convivencia, el respeto y la construcción de un \"futuro compartido\"",
+     "url": "https://www.europapress.es/nacional/noticia-casa-real-felicita-ano-nuevo-reivindica-convivencia-respeto-construccion-futuro-compartido-20270101131706.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "La Casa Real apela a la convivencia y el respeto para recibir 2027",
+     "url": "https://theobjective.com/espana/2027-01-01/casa-real-convivencia-2027/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Casa Real felicita el Año Nuevo 2027 con una nueva apelación a la convivencia entre españoles",
+     "url": "https://www.larazon.es/espana/casa-real-felicita-ano-nuevo-2027-nueva-apelacion-convivencia-espanoles_202701016b37a192ca3ee244ee122c92.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La Casa Real felicita el Año Nuevo y reivindica la convivencia y la construcción de un «futuro compartido»",
+     "url": "https://www.eldebate.com/espana/casa-real/20270101/casa-realfelicita-ano-nuevo-reivindica-convivencia-construccion-futuro-compartido_497179.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palacio_de_la_Zarzuela_%28An%C3%B3nimo_madrile%C3%B1o%2C_s._XVII%29.jpg/1280px-Palacio_de_la_Zarzuela_%28An%C3%B3nimo_madrile%C3%B1o%2C_s._XVII%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Juan Gómez de Mora",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Zarzuela_(An%C3%B3nimo_madrile%C3%B1o,_s._XVII).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Cinco heridos por inhalación de humo, dos de ellos bebés, en un incendio en Benetússer (Valencia)",
+   "entradilla": "Un incendio en una vivienda de Benetússer ha dejado cinco heridos por inhalación de humo. Todos fueron trasladados al Hospital Doctor Peset de Valencia.",
+   "que_ha_pasado": [
+    "El fuego se produjo en una vivienda de la localidad.",
+    "Los heridos son una mujer de 33 años, una niña de un año y tres varones de 35, 14 y un año.",
+    "Los cinco fueron atendidos por inhalación de humo.",
+    "Todos fueron trasladados al Hospital Universitario Doctor Peset."
+   ],
+   "por_que_importa": "Afecta a las cinco personas heridas. Las fuentes consultadas no indican la causa del fuego ni la gravedad de los heridos.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "benetússer",
+    "valencia",
+    "incendio",
+    "emergencias"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Suceso local con cinco heridos y sin fallecidos.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: edades de los heridos",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: traslado al Hospital Doctor Peset",
+     "url": "https://www.20minutos.es/comunidad-valenciana/un-incendio-una-vivienda-benetusser-deja-cinco-heridos-por-inhalacion-humos-entre-ellos-dos-bebes_7079613_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "bomberos Valencia camión",
+   "aviso": null,
+   "id": "f212550b0d",
+   "fecha": "2027-01-01T12:56:29+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Dos bebés, entre los cinco heridos por inhalación de humo en un incendio en la localidad valenciana de Benetússer",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2027-01-01/dos-bebes-entre-los-cinco-heridos-por-inhalacion-de-humo-en-un-incendio-en-la-localidad-valenciana-de-benetusser.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer (Valencia)",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un incendio en una vivienda en Benetússer deja cinco heridos por inhalación de humos, entre ellos dos bebés",
+     "url": "https://www.20minutos.es/comunidad-valenciana/un-incendio-una-vivienda-benetusser-deja-cinco-heridos-por-inhalacion-humos-entre-ellos-dos-bebes_7079613_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Cinco personas, entre ellas dos bebés de un año, heridas por inhalación de humo tras un incendio en Benetússer",
+     "url": "https://www.larazon.es/comunidad-valenciana/cinco-personas-ellas-dos-bebes-ano-heridas-inhalacion-humo-incendio-benetusser_202701016b377f5d187d0d4959c6362a.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Cami%C3%B3n_de_bomberos_de_Valencia.jpg/1280px-Cami%C3%B3n_de_bomberos_de_Valencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Dorieo",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Cami%C3%B3n_de_bomberos_de_Valencia.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere un niño de 18 meses tras caer a una piscina privada en Crevillent (Alicante)",
+   "entradilla": "El accidente ocurrió el jueves 31 de diciembre en un domicilio particular. Los sanitarios intentaron reanimarlo sin éxito.",
+   "que_ha_pasado": [
+    "El centro de urgencias (CICU) recibió el aviso hacia las 14:30.",
+    "Se movilizó una unidad del SAMU.",
+    "Cuando llegaron los sanitarios, el menor ya estaba fuera del agua.",
+    "Se le practicaron maniobras avanzadas de reanimación, pero falleció.",
+    "La autopsia deberá aclarar las circunstancias."
+   ],
+   "por_que_importa": "Es una muerte infantil en un entorno doméstico. Las circunstancias están pendientes de la autopsia.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "crevillent",
+    "alicante",
+    "piscinas",
+    "seguridad infantil"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Suceso local con una víctima, sin efectos generales.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: aviso al CICU y actuación del SAMU",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/muere-nino-meses-caer-piscina-privada-alicante-20270101121628-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Confidencial: maniobras de reanimación y autopsia",
+     "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2027-01-01/bebe-fallece-piscina-crevillent-1tna-1tps_4497012/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Crevillent",
+   "aviso": null,
+   "id": "db5d959596",
+   "fecha": "2027-01-01T12:56:32+00:00",
+   "fuentes": [
+    {
+     "fuente": "elconfidencial",
+     "nombre": "El Confidencial",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina en Crevillent (Alicante)",
+     "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2027-01-01/bebe-fallece-piscina-crevillent-1tna-1tps_4497012/"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere un niño de 18 meses al caer a una piscina privada en Alicante",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/muere-nino-meses-caer-piscina-privada-alicante-20270101121628-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina en Crevillent (Alicante)",
+     "url": "https://www.heraldo.es/noticias/nacional/2027/01/01/muere-un-bebe-18-meses-tras-caer-una-piscina-crevillent-alicante-2081170.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent",
+     "url": "https://www.20minutos.es/comunidad-valenciana/alicante/muere-un-bebe-18-meses-tras-caer-una-piscina-un-domicilio-crevillent_7079623_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/20240214101938_Crevillente_cmt_NS_Los_Dolores.jpg/1280px-20240214101938_Crevillente_cmt_NS_Los_Dolores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "BrunoFresno",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:20240214101938_Crevillente_cmt_NS_Los_Dolores.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El 98577, primer premio del Cupón Extra de Navidad de la ONCE, con 90 premios de 600.000 euros",
+   "entradilla": "La ONCE ha celebrado este 1 de enero su primer sorteo extraordinario de 2027. Reparte 86 millones de euros en premios.",
+   "que_ha_pasado": [
+    "El primer premio es el 98577: 600.000 euros para cada uno de los 90 cupones, uno por serie.",
+    "El 29117 obtiene el primer premio adicional, de 60.000 euros al cupón.",
+    "El 10453 obtiene el segundo premio adicional, de 30.000 euros al cupón.",
+    "El sorteo reparte en total unos 86 millones de euros."
+   ],
+   "por_que_importa": "Interesa a quienes compraron un cupón para este sorteo.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "once",
+    "cupón extra de navidad",
+    "sorteos",
+    "loterías"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Solo tiene efectos para las personas premiadas.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: números premiados",
+     "url": "https://www.abc.es/loterias/once/sorteo-cupon-extra-navidad-once-hoy-directo-20270101093000-di.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: reparto del primer premio por series",
+     "url": "https://www.larazon.es/sociedad/98577-primer-premio-cupon-extra-navidad-once_202701016b377cd4e379b114e4ea9f80.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español: importe total repartido",
+     "url": "https://www.elespanol.com/loterias/20270101/sorteo-cupon-extra-navidad-once-directo-horario-premios-resultados-seguir-sorteo-ano-nuevo/1003744512986_10.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "cupón ONCE quiosco",
+   "aviso": "Los números proceden de la prensa. Comprueba tu cupón en los canales oficiales de la ONCE antes de tirarlo o cobrarlo.",
+   "id": "8816729ef6",
+   "fecha": "2027-01-01T12:56:41+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Cupón Extra de Navidad de la ONCE 2027: comprobar los números premiados del 1 de enero",
+     "url": "https://elpais.com/sorteos/2027-01-01/sorteo-extra-de-navidad-de-la-once.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "ONCE, en directo | Sorteo del cupón Extra de Navidad 2027 de hoy, viernes 1 de enero de 2027",
+     "url": "https://www.lavanguardia.com/loterias/20270101/11720471/cupon-extra-navidad-once-2027-enero-sigue-sorteo-hoy-en-directo.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El 98577, primer premio del Cupón Extra de Navidad de la ONCE",
+     "url": "https://www.abc.es/loterias/once/sorteo-cupon-extra-navidad-once-hoy-directo-20270101093000-di.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dónde ha tocado el Cupón Extra de Navidad 2027 de la ONCE: las ciudades afortunadas",
+     "url": "https://www.heraldo.es/noticias/nacional/2027/01/01/donde-tocado-cupon-extra-navidad-once-ciudad-2027-2081160.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Consulta tu horóscopo diario del viernes 1 de enero de 2027",
+     "url": "https://www.20minutos.es/gente/tu-horoscopo-diario-viernes-1-enero-2027_7079576_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Comprobar Cupón Extra de Navidad ONCE 2027 | Resultados y números premiados del sorteo del 1 de enero, en directo",
+     "url": "https://www.elespanol.com/loterias/20270101/sorteo-cupon-extra-navidad-once-directo-horario-premios-resultados-seguir-sorteo-ano-nuevo/1003744512986_10.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "98577, primer premio del Cupón Extra de Navidad de la ONCE",
+     "url": "https://www.larazon.es/sociedad/98577-primer-premio-cupon-extra-navidad-once_202701016b377cd4e379b114e4ea9f80.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Cupón Diario de la ONCE: Resultado del sorteo celebrado este jueves, 31 de diciembre",
+     "url": "https://www.lasprovincias.es/sorteos/la-once/cupon-diario-once-resultado-sorteo-celebrado-hoy-20261231213747-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Antigos_kioskos_ONCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Estevoaei",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Antigos_kioskos_ONCE.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Vera, nacida a las 00:00 en Majadahonda, es la primera bebé de 2027 en España",
+   "entradilla": "La niña nació en el Hospital Puerta de Hierro de Majadahonda (Madrid) y pesó 2,980 kilos. En la Comunitat Valenciana, Aitana Alejandra también nació con las campanadas.",
+   "que_ha_pasado": [
+    "Vera nació a las 00:00 del 1 de enero en un hospital público madrileño.",
+    "Pesó 2,980 kilos.",
+    "20minutos incluye también entre los primeros bebés del año a Aitana Alejandra, nacida en Valencia.",
+    "Un minuto después de las campanadas nació otro bebé en Almería."
+   ],
+   "por_que_importa": "Es una noticia de celebración, sin efectos prácticos para el resto de la población.",
+   "categoria": "sociedad",
+   "etiquetas": [
+    "nacimientos",
+    "año nuevo",
+    "majadahonda",
+    "hospital puerta de hierro"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad de Año Nuevo sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: hora, hospital y peso",
+     "url": "https://www.europapress.es/sociedad/noticia-vera-nina-nacida-madrid-primera-bebe-espanola-2025-20270101121102.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: nacimientos de Madrid y Valencia",
+     "url": "https://www.20minutos.es/nacional/vera-primera-bebe-nacida-2027-espana_7079595_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: nacimiento en Almería un minuto después",
+     "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Hospital Puerta de Hierro Majadahonda",
+   "aviso": null,
+   "id": "568cce49ec",
+   "fecha": "2027-01-01T12:56:44+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+     "url": "https://www.europapress.es/sociedad/noticia-vera-nina-nacida-madrid-primera-bebe-espanola-2025-20270101121102.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+     "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Vera y Aitana Alejandra, dos niñas nacidas en Madrid y Valencia, se convierten en las primeras bebés de 2027",
+     "url": "https://www.20minutos.es/nacional/vera-primera-bebe-nacida-2027-espana_7079595_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Vera, la primera bebé nacida de España en 2027, llegó al mundo justo a las 00.00 horas en un hospital público madrileño",
+     "url": "https://www.elespanol.com/madrid/sociedad/20270101/vera-primera-bebe-nacida-madrid-llego-mundo-justo-horas-hospital-publico/1003744513403_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2025",
+     "url": "https://www.larazon.es/sociedad/vera-nina-nacida-madrid-primera-bebe-espanola-2025_202701016b379142182d56027dbf1988.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Aitana Alejandra, la bebé que nace con las Campanadas",
+     "url": "https://www.lasprovincias.es/comunitat/aitana-alejandra-primer-bebe-ano-comunitat-20270101113911-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 4
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Puerta_de_Hierro_Hospital.jpg/1280px-Puerta_de_Hierro_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Antonio Rubio from madrid, España",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Puerta_de_Hierro_Hospital.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "«La bola negra» llega a Movistar Plus tras ser la segunda película española más taquillera, según El País",
+   "entradilla": "La película de Javier Calvo y Javier Ambrossi está disponible en la plataforma desde el 1 de enero. Representa a España en la carrera por los Óscar.",
+   "que_ha_pasado": [
+    "La película, producción original de Movistar Plus, se estrena en la plataforma en exclusiva para España.",
+    "Según El País, es el segundo título más taquillero del cine español, por detrás de «Ocho apellidos vascos».",
+    "La Academia de Cine la seleccionó para representar a España en los próximos Óscar.",
+    "También destaca en la temporada de premios internacionales."
+   ],
+   "por_que_importa": "Una de las películas españolas con más público en salas pasa a poder verse en casa, mediante suscripción.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "cine español",
+    "la bola negra",
+    "javier calvo",
+    "javier ambrossi",
+    "movistar plus"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Interesa al público del cine, sin efectos sociales generales.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: llegada a la plataforma y datos de taquilla",
+     "url": "https://elpais.com/television/2026-12-31/la-bola-negra-llega-este-1-de-enero-a-movistar-plus-tras-batir-record-de-taquilla-en-espana.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: estreno y selección para los Óscar",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20270101/1004268861/llega-hoy-1-enero-2027-movistar-plus-estreno-espanol-esperado-perfecta-ver-sola-tarde-tvp-dct.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "sala de cine butacas",
+   "aviso": null,
+   "id": "25142ccff9",
+   "fecha": "2027-01-01T12:56:55+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "‘La bola negra’ llega este 1 de enero a Movistar Plus tras batir récord de taquilla en España",
+     "url": "https://elpais.com/television/2026-12-31/la-bola-negra-llega-este-1-de-enero-a-movistar-plus-tras-batir-record-de-taquilla-en-espana.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Lo mejor de Movistar Plus en enero: Liga, Champions, 'La bola negra' y más",
+     "url": "https://www.lavanguardia.com/comprar/cultura-ocio/20270101/11713743/mejor-movistar-plus-enero-dos-partidos-fc-barcelona-liga-champions-bola-negra-mkt-movi.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Llega hoy, 1 de enero de 2027, a Movistar Plus el estreno español más esperado",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20270101/1004268861/llega-hoy-1-enero-2027-movistar-plus-estreno-espanol-esperado-perfecta-ver-sola-tarde-tvp-dct.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sala_de_cine_lido_en_perspectiva_diagonal.jpg/1280px-Sala_de_cine_lido_en_perspectiva_diagonal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Xanyssel",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Sala_de_cine_lido_en_perspectiva_diagonal.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El jefe de Ducati dice que Marc Márquez renunció a seguir compitiendo pese al dinero que podía ganar",
+   "entradilla": "Davide Tardozzi afirma que el equipo entendió la retirada del piloto y que «no le interesaba» el dinero. Márquez anunció su adiós en el Gran Premio de Valencia de 2026.",
+   "que_ha_pasado": [
+    "Marc Márquez se retiró tras ganar su décimo título mundial.",
+    "Las lesiones y la diplopia, un problema de visión doble, motivaron su decisión, según Mundo Deportivo.",
+    "Tardozzi cuenta que el piloto sufrió mucho en las últimas carreras y que tras Indonesia «estaba agotado».",
+    "El responsable de Ducati sostiene que habría podido ganar muchos millones si hubiera continuado."
+   ],
+   "por_que_importa": "Aporta la versión de su equipo sobre la retirada de uno de los pilotos con más títulos del motociclismo.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "marc márquez",
+    "ducati",
+    "motogp",
+    "davide tardozzi",
+    "motociclismo"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Son declaraciones deportivas sin efectos fuera del motociclismo.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: entrevista al jefe del equipo oficial de Ducati",
+     "url": "https://as.com/motor/motociclismo/a-marquez-no-le-interesaba-el-dinero-f202701-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: declaraciones de Tardozzi y contexto de la retirada",
+     "url": "https://www.mundodeportivo.com/motor/motogp/20261231/1004268592/davide-tardozzi-capo-ducati-oficial-marc-marquez-dijo-haber-seguido-compitiendo-otros-dos-anos-haberse-embolsado-millones-dinero-no-le-interesaba.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Marc Márquez Ducati",
+   "aviso": "Es la versión del jefe del equipo; las fuentes consultadas no recogen nuevas declaraciones del piloto.",
+   "id": "31fab98154",
+   "fecha": "2027-01-01T12:56:58+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "“A Márquez no le interesaba el dinero”",
+     "url": "https://as.com/motor/motociclismo/a-marquez-no-le-interesaba-el-dinero-f202701-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "\"Márquez podía haberse embolsado muchos millones, pero el dinero no le interesaba\"",
+     "url": "https://www.mundodeportivo.com/motor/motogp/20261231/1004268592/davide-tardozzi-capo-ducati-oficial-marc-marquez-dijo-haber-seguido-compitiendo-otros-dos-anos-haberse-embolsado-millones-dinero-no-le-interesaba.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Prabowo_Subianto_talking_with_Marc_M%C3%A1rquez_and_Ducati_Lenovo_representative_%282025-09-30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Bureau of Press, Media, and Information of the President's Secretariat/Laily Rachev",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Prabowo_Subianto_talking_with_Marc_M%C3%A1rquez_and_Ducati_Lenovo_representative_(2025-09-30).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Antena 3 tarda más de 40 minutos en entregar por teléfono 100.000 euros en las Campanadas",
+   "entradilla": "Cristina Pedroche y Alberto Chicote hicieron más de 50 llamadas sin respuesta durante el programa. El premio fue para un hombre de Extremadura.",
+   "que_ha_pasado": [
+    "El concurso telefónico «Campanadas a lo grande» repartía 100.000 euros a una persona.",
+    "Los presentadores tardaron más de 40 minutos en lograr que alguien respondiera, según varios medios.",
+    "Hubo más de 50 intentos fallidos, según Diario de Sevilla.",
+    "El ganador fue un hombre de Extremadura."
+   ],
+   "por_que_importa": "Es una anécdota televisiva de la Nochevieja, sin efectos prácticos salvo para el ganador.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "campanadas",
+    "cristina pedroche",
+    "alberto chicote",
+    "atresmedia",
+    "televisión"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad televisiva sin efectos sociales.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla: número de intentos, duración y ganador",
+     "url": "https://www.diariodesevilla.es/television/cristina-pedroche-alberto-chicote-regalan_0_2008855215.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: desarrollo del concurso de Atresmedia",
+     "url": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Puerta del Sol reloj Nochevieja",
+   "aviso": null,
+   "id": "dd91e954d8",
+   "fecha": "2027-01-01T12:57:00+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
+     "url": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El drama de la Nochevieja: nadie cogía el teléfono a Pedroche y Chicote",
+     "url": "https://www.20minutos.es/television/drama-nochevieja-nadie-cogia-telefono-pedroche-chicote_7079582_3.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Alberto Chicote aclara cuánto gana por las Campanadas y qué cobra Cristina Pedroche",
+     "url": "https://as.com/tikitakas/television/alberto-chicote-aclara-cuanto-gana-por-las-campanadas-y-que-cobra-cristina-pedroche-f202612-n-2/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Los mejores memes de la interminable llamada de los 100.000 euros de Cristina Pedroche y Alberto Chicote en las campanadas de Atresmedia",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20270101/1004268821/mejores-memes-interminable-llamada-100-000-euros-cristina-pedroche-alberto-chicote-campanadas-atresmedia-galeria-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Cristina Pedroche y Alberto Chicote regalan 100.000 euros tras una odisea telefónica de 40 minutos en las Campanadas: \"¿Y cómo los voy a cobrar?\"",
+     "url": "https://www.diariodesevilla.es/television/cristina-pedroche-alberto-chicote-regalan_0_2008855215.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Cristina Pedroche y Alberto Chicote, descolocados e incómodos en el momento más tenso de todas sus Campanadas: «Ridículo épico»",
+     "url": "https://www.lasprovincias.es/culturas/tv/cristina-pedroche-alberto-chicote-descolocados-incomodos-momento-20270101080636-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_%21%21%21.jpg/1280px-Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_%21%21%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_!!!.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Laura Escanes presenta las Campanadas de TV3 con un vestido inspirado en la modista Asunción Bastida",
+   "entradilla": "El diseño, de Ze García, toma como referencia la alta costura de los años 50. Eran las cuartas Campanadas de Escanes.",
+   "que_ha_pasado": [
+    "Laura Escanes despidió el año en TV3.",
+    "El vestido es de Ze García, con quien repite por segunda vez.",
+    "Se inspira en la alta costura de los años 50 y en la diseñadora catalana Asunción Bastida.",
+    "Bastida es protagonista de una exposición en Barcelona, según La Razón."
+   ],
+   "por_que_importa": "Recupera la figura de una creadora de la moda española del siglo XX. No tiene efectos prácticos.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "laura escanes",
+    "campanadas",
+    "tv3",
+    "moda",
+    "asunción bastida"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad de moda y televisión sin efectos sociales.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: diseñador e inspiración del vestido",
+     "url": "https://www.20minutos.es/mujer/moda/laura-escanes-glamour-alta-costura-espanola-campanadas-2026-vestido-inspirado-50_7079148_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: trayectoria de Asunción Bastida y exposición",
+     "url": "https://www.larazon.es/lifestyle/moda/asuncion-bastida-chanel-espanola-que-vistio-lola-flores-novia-inspirado-vestido-laura-escanes-campanadas_202701016b36e4b6a7447d0a78d067c6.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "alta costura años 50 vestido",
+   "aviso": null,
+   "id": "4240760724",
+   "fecha": "2027-01-01T12:57:03+00:00",
+   "fuentes": [
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Laura Escanes recupera el glamour de la alta costura española con un vestido inspirado en los años 50",
+     "url": "https://www.20minutos.es/mujer/moda/laura-escanes-glamour-alta-costura-espanola-campanadas-2026-vestido-inspirado-50_7079148_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Asunción Bastida, la “Chanel española” que vistió a Lola Flores de novia y ha inspirado el vestido de Laura Escanes en las Campanadas",
+     "url": "https://www.larazon.es/lifestyle/moda/asuncion-bastida-chanel-espanola-que-vistio-lola-flores-novia-inspirado-vestido-laura-escanes-campanadas_202701016b36e4b6a7447d0a78d067c6.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Laura Escanes sorprende con un vestido de marca española para despedir el año en TV3",
+     "url": "https://www.eldebate.com/gente/20270101/laura-escanes-sorprende-vestido-marca-espanola-despedir-ano-tv3_497109.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El homenaje detrás del espectacular vestido de Laura Escanes para las Campanadas",
+     "url": "https://www.lasprovincias.es/culturas/tv/laura-escanes-sorprende-vestido-campanadas-espectacular-homenaje-20270101074944-nt.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Museu_Nacional_do_Traje_-_Lisboa_-_Portugal_%2852340699274%29.jpg/1280px-Museu_Nacional_do_Traje_-_Lisboa_-_Portugal_%2852340699274%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Museu_Nacional_do_Traje_-_Lisboa_-_Portugal_(52340699274).jpg"
+   },
    "generado_por": "claude-suscripcion"
   }
  ]
