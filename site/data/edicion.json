@@ -1,2030 +1,6 @@
 {
- "actualizado": "2027-01-02T12:53:34+00:00",
+ "actualizado": "2027-01-02T12:59:59+00:00",
  "noticias": [
-  {
-   "titular": "Feijóo iniciará el 7 de enero los contactos con los partidos para su investidura, sin EH Bildu",
-   "entradilla": "El candidato del PP ha enviado este jueves una carta a los grupos del Congreso para reunirse con ellos antes del debate del 12 y 13 de enero.",
-   "que_ha_pasado": [
-    "La carta se ha enviado a todos los grupos parlamentarios menos a EH Bildu (ABC).",
-    "El PP explica la exclusión «por no condenar los años de sufrimiento» causados por el terrorismo (El Mundo).",
-    "Feijóo dice que quiere «escuchar sus planteamientos» y explicarles su «proyecto político» (El País).",
-    "Los votos para la investidura ya están garantizados, según Libertad Digital.",
-    "EH Bildu ha respondido con ironía a su exclusión (El Confidencial)."
-   ],
-   "por_que_importa": "Son las últimas reuniones previstas antes de que el Congreso vote al próximo presidente del Gobierno.",
-   "categoria": "politica",
-   "etiquetas": [
-    "alberto núñez feijóo",
-    "investidura",
-    "congreso",
-    "pp",
-    "eh bildu"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Es un paso previo a elegir Gobierno, aunque la mayoría necesaria ya está anunciada.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Un candidato a presidir el país debería hablar con todas las fuerzas elegidas en las urnas. Dejar fuera a una excluye también a sus votantes, y la ronda aporta poco si el acuerdo con Vox no se conoce.",
-    "centro": "Reunirse con los grupos antes de la votación es una práctica útil, aunque la mayoría esté asegurada. Falta saber si de las citas saldrá algún acuerdo concreto y cuándo se publicará el programa pactado.",
-    "derecha": "Feijóo ofrece diálogo a casi toda la Cámara pese a tener los votos. No reunirse con quien no condena el terrorismo es una posición de principios y de respeto a las víctimas."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Defiende escuchar a los grupos y explorar puntos de encuentro, salvo con EH Bildu por no condenar el terrorismo."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Acudirá a la cita, pero pide conocer lo que el PP negocia con Vox."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Estimación: compartiría la exclusión de EH Bildu y daría prioridad a cerrar su propio acuerdo con el PP."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Estimación: criticaría la exclusión de un grupo con representación parlamentaria."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Estimación: rechazaría la exclusión y vería la ronda como un trámite sin contenido."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Europa Press: anuncio de la ronda de contactos",
-     "url": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: contenido de la carta",
-     "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: motivo de la exclusión de EH Bildu",
-     "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Confidencial: fechas del debate y reacción de EH Bildu",
-     "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/"
-    }
-   ],
-   "registro": [
-    {
-     "id": "hito-elecciones-29n-2026",
-     "actualizacion": "Feijóo convoca a los grupos, salvo EH Bildu, a reuniones desde el 7 de enero, antes del debate de investidura."
-    }
-   ],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palacio Congreso Diputados Madrid",
-   "aviso": null,
-   "id": "33fb9e7e3f",
-   "fecha": "2026-12-31T12:56:45+00:00",
-   "fuentes": [
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-     "url": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Feijóo convoca a todos los partidos, salvo Bildu, a una ronda de contactos desde el 7 enero",
-     "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-     "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
-     "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
-     "url": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/feijoo-iniciara-ronda-contactos-con-los-grupos-parlamentarios-cara-investidura-7-enero-2081067.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
-     "url": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "ERC y BNG boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Ningún partido debería acudir\"",
-     "url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rufián avanza que ERC no acudirá a los contactos con Feijóo por su veto a Bildu",
-     "url": "https://theobjective.com/espana/politica/2026-12-31/rufian-erc-contactos-feijoo-bildu/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo abrirá el 7 de enero la ronda de contactos para su investidura, de la que excluye a Bildu",
-     "url": "https://www.larazon.es/espana/feijoo-abrira-7-enero-ronda-contactos-investidura-que-excluye-bildu_202612316b3621d1ca3ee244ee111288.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo manda una carta a los grupos para iniciar a partir del 7 la ronda de contactos para su investidura",
-     "url": "https://www.eldebate.com/espana/20261231/feijoo-pide-grupos-iniciar-partir-dia-7-contactos-investidura_496855.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo arranca el 7 de enero la ronda para su investidura y cierra la puerta a Bildu por no condenar a ETA",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-31/feijoo-arranca-el-7-de-enero-la-ronda-para-su-investidura-y-cierra-la-puerta-a-bildu-por-no-condenar-a-eta-7511456/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La ronda de Feijóo para su investidura, de la que excluye a Bildu, divide a los partidos",
-     "url": "https://www.elcorreo.com/politica/feijoo-cita-grupos-parlamentarios-bildu-investidura-20261231093052-ntrc.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La ronda de Feijóo para su investidura, de la que excluye a Bildu, divide a los partidos",
-     "url": "https://www.lasprovincias.es/politica/feijoo-cita-grupos-parlamentarios-bildu-investidura-20261231093052-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 9
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg/1280px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Luis García ( Zaqarbal )",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El PSOE irá a la ronda de contactos de Feijóo; ERC, BNG y Compromís la rechazan",
-   "entradilla": "Los socialistas aceptan la invitación del candidato y le piden que publique lo que negocia con Vox. Los otros tres partidos anunciaron este jueves que no asistirán.",
-   "que_ha_pasado": [
-    "Arcadi España confirmó que el PSOE acudirá por respeto institucional (La Razón).",
-    "El dirigente ve «increíble» que Feijóo vaya a la investidura sin hacer público su pacto con Vox (20minutos).",
-    "ERC, Compromís y BNG no irán por la exclusión de EH Bildu y por considerar la cita una «escenificación propagandística» (El País)."
-   ],
-   "por_que_importa": "Muestra qué partidos mantienen abierta la conversación con el candidato y cuáles no, a menos de dos semanas de la votación.",
-   "categoria": "politica",
-   "etiquetas": [
-    "psoe",
-    "erc",
-    "bng",
-    "compromís",
-    "investidura",
-    "alberto núñez feijóo"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Define la relación entre el futuro Gobierno y la oposición, sin cambiar el resultado previsto.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Ir a la reunión y exigir transparencia son compatibles. Los ciudadanos tienen derecho a conocer un pacto de gobierno antes de que se vote, y vetar a un grupo resta valor a la ronda.",
-    "centro": "Asistir facilita el diálogo y pedir el acuerdo por escrito es razonable. También es habitual que una negociación abierta no se publique hasta cerrarse. Falta saber si se conocerá antes del 12 de enero.",
-    "derecha": "El candidato invita al diálogo y varios partidos lo rechazan antes de escucharle. Un acuerdo se presenta cuando está cerrado, y el debate de investidura es el lugar para explicarlo."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Convoca la ronda y sostiene que sirve para escuchar a los grupos y buscar puntos de encuentro."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Acude por respeto institucional y reclama que se publique el pacto con Vox."
-    },
-    {
-     "partido": "vox",
-     "postura": "sin posición clara",
-     "argumento": "El material recibido no recoge su reacción a las respuestas de los demás partidos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Estimación: coincidiría en pedir que se conozca el acuerdo entre PP y Vox."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Estimación: pediría una oposición firme y daría poco valor a la reunión."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: respuesta del PSOE, ERC, Compromís y BNG",
-     "url": "https://elpais.com/espana/2026-12-31/el-psoe-acudira-a-la-ronda-de-contactos-de-feijoo-pero-critica-la-opacidad-de-sus-negociaciones-con-vox-de-que-quiere-hablar.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: motivos del PSOE para asistir",
-     "url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: declaraciones de Arcadi España",
-     "url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Congreso de los Diputados hemiciclo",
-   "aviso": null,
-   "id": "d7eb6348c0",
-   "fecha": "2026-12-31T12:56:45+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo, pero critica la opacidad de sus negociaciones con Vox: “¿De qué quiere hablar?”",
-     "url": "https://elpais.com/espana/2026-12-31/el-psoe-acudira-a-la-ronda-de-contactos-de-feijoo-pero-critica-la-opacidad-de-sus-negociaciones-con-vox-de-que-quiere-hablar.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
-     "url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo, pero exige conocer su pacto con Vox",
-     "url": "https://theobjective.com/espana/politica/2026-12-31/psoe-ronda-contactos-feijoo-vox/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo y le exige que haga público su pacto con Vox",
-     "url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html"
-    },
-    {
-     "fuente": "europapress",
-     "nombre": "Europa Press",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
-     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "ERC, Junts, BNG y Compromís no acudirán a la cita con Feijóo antes de la investidura",
-     "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
-     "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "PSOE, PNV y UPN acudirán a la ronda de contactos convocada por Feijóo, mientras ERC, Junts, BNG y Compromís le plantan",
-     "url": "https://www.heraldo.es/noticias/nacional/2026/12/31/psoe-pnv-upn-acudiran-ronda-contactos-convocada-por-feijoo-mientras-erc-bng-compromis-le-plantan-2081106.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Feijóo choca con el muro de la izquierda radical que arropa a Bildu: Compromís, BNG y ERC le plantarán y Colau lo piensa",
-     "url": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Rufián plantará a Feijóo en defensa de Bildu y el BNG y Compromís se suman al boicot",
-     "url": "https://www.libertaddigital.com/espana/politica/2026-12-31/rufian-plantara-a-feijoo-en-defensa-de-bildu-y-el-bng-se-suma-al-boicot-7511599/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
-    "derecha": 4
-   },
-   "imagen": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "autor": "Hpa654",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Adif limita a 120 km/h unos 20 kilómetros de la línea de alta velocidad Madrid-Sevilla",
-   "entradilla": "La restricción temporal afecta al tramo entre Malagón y Calatrava, en Ciudad Real, por el estado de la vía.",
-   "que_ha_pasado": [
-    "La limitación se fijó el lunes en 25 kilómetros y se ha acortado a 20 con los trabajos de mantenimiento (20minutos).",
-    "La línea suma ocho limitaciones de velocidad hacia Sevilla y cinco hacia Madrid (La Vanguardia).",
-    "La línea reabrió hace dos semanas, tras casi dos meses cerrada por el accidente de Urda, en el que murieron 69 personas (ABC).",
-    "Adif ha pedido permiso al juzgado para hacer tres obras de mantenimiento en el tramo de Adamuz (El País)."
-   ],
-   "por_que_importa": "Los viajeros entre Madrid y Andalucía pueden tardar más. La limitación es una medida de seguridad mientras se repara la vía.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "adif",
-    "alta velocidad",
-    "madrid-sevilla",
-    "ciudad real",
-    "seguridad ferroviaria"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a los viajeros de una de las principales líneas del país, con un accidente grave reciente.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Reducir la velocidad cuando la vía lo requiere es poner la seguridad por delante. La respuesta de fondo es más inversión pública en mantenimiento y más personal.",
-    "centro": "Limitar la velocidad es una precaución correcta y el tramo afectado ya se ha reducido. Aun así, trece limitaciones en una línea recién reabierta exigen explicaciones y un calendario de obras.",
-    "derecha": "Que una línea reabierta hace dos semanas necesite restricciones cuestiona cómo se ha mantenido. Los viajeros merecen saber quién responde y cuándo se recuperará el servicio normal."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Estimación: pediría explicaciones al Gobierno en funciones por el estado de la red."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Estimación: defendería la limitación como medida de prudencia mientras se hacen las obras."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Estimación: lo atribuiría a una mala gestión de la infraestructura."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Estimación: apoyaría la precaución y pediría más inversión en mantenimiento."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Estimación: pediría reforzar Adif con más medios y personal propio."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Documento de Adif sobre la limitación temporal de velocidad, citado por ABC",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: evolución del tramo afectado",
-     "url": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: número de limitaciones en la línea",
-     "url": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: antecedentes de la línea",
-     "url": "https://www.abc.es/espana/andalucia/adif-limita-velocidad-kilometros-linea-madrid-sevilla-20261231094109-nts.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: obras pendientes en Adamuz",
-     "url": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "AVE high speed railway Spain",
-   "aviso": "Los medios no coinciden en la longitud: unos hablan de 20 kilómetros y otros de 23. Las posturas se refieren a la gestión de la red.",
-   "id": "1aa0ef0e63",
-   "fecha": "2026-12-31T12:56:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
-     "url": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Adif limita la velocidad en un tramo de la línea Madrid-Sevilla por el “estado de la vía”",
-     "url": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-     "url": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Adif limita la velocidad en 23 kilómetros de la línea Madrid - Sevilla por «el estado de la vía»",
-     "url": "https://www.abc.es/espana/andalucia/adif-limita-velocidad-kilometros-linea-madrid-sevilla-20261231094109-nts.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Adif limita a 120 km/h la velocidad de los trenes de Alta Velocidad en un tramo de 20 kilómetros de la línea Madrid-Sevilla",
-     "url": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-     "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261231/adif-limita-velocidad-kmh-kilometros-linea-alta-madrid-andalucia/1003744512575_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "ADIF limita a 120 km/h la velocidad en 20 kilómetros de la línea Madrid-Andalucía",
-     "url": "https://theobjective.com/economia/transporte/2026-12-31/adif-velocidad-linea-madrid-andalucia/"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Adif limita a 120 km/h la vía Madrid-Sevilla entre Malagón y Calatrava",
-     "url": "https://www.diariodesevilla.es/sevilla/adif-limita-120-km-h_0_2008851382.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Adif limita la velocidad en 23 kilómetros de la línea Madrid - Sevilla por \"el estado de la vía\"",
-     "url": "https://www.libertaddigital.com/espana/2026-12-31/adif-limita-la-velocidad-en-23-kilometros-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-7511490/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-     "url": "https://www.elcorreo.com/economia/adif-limita-velocidad-120-kmh-kilometros-linea-20261231131152-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Adif baja temporalmente la velocidad máxima de circulación en la línea de alta velocidad Madrid-Sevilla",
-     "url": "https://www.heraldo.es/noticias/economia/2026/12/31/adif-baja-velocidad-circulacion-linea-alta-velocidad-madrid-sevilla-2081107.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Nuevo contratiempo en la línea de alta velocidad Madrid-Andalucía: velocidad limitada a 120 km/h",
-     "url": "https://www.larazon.es/economia/nuevo-contratiempo-en-la-linea-de-alta-velocidad-madrid-andalucia-velocidad-limitada-a-120-km-h_202612316b368c47ca3ee244ee11703e.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-     "url": "https://www.lasprovincias.es/economia/adif-limita-velocidad-120-kmh-kilometros-linea-20261231131152-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 4,
-    "derecha": 7
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AVE_in_spain.jpg/1280px-AVE_in_spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Mikel Ortega from Errenteria, Spain",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:AVE_in_spain.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Trump firma la ley que prohíbe vender coches chinos en Estados Unidos durante 15 años",
-   "entradilla": "La norma, aprobada en diciembre por las dos cámaras del Congreso estadounidense, estará en vigor al menos hasta 2042 y se podrá prorrogar.",
-   "que_ha_pasado": [
-    "La Ley de Seguridad de Vehículos Conectados impide también importar y fabricar marcas con más de un 25 % de capital chino (20minutos).",
-    "Incluye restricciones a determinados programas informáticos y componentes (El Mundo).",
-    "La prohibición podrá prorrogarse indefinidamente (El País).",
-    "Sus impulsores la justifican por la seguridad y la defensa de la industria (La Vanguardia)."
-   ],
-   "por_que_importa": "Cierra uno de los mayores mercados del mundo a los fabricantes chinos y puede aumentar la tensión comercial con Pekín.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "estados unidos",
-    "china",
-    "donald trump",
-    "automóvil",
-    "comercio"
-   ],
-   "impacto": 10,
-   "impacto_motivo": "Es una medida económica de gran calado: cierra durante 15 años uno de los mayores mercados del automóvil a los fabricantes chinos.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Proteger el empleo industrial y los datos de los conductores es legítimo. El riesgo es encarecer el coche eléctrico y frenar la reducción de emisiones.",
-    "centro": "Un coche conectado recoge datos y plantea dudas de seguridad reales, pero la ley también protege a los fabricantes locales. Falta saber cómo responderá China y qué efecto tendrá en los precios.",
-    "derecha": "Un país tiene derecho a proteger su tecnología y su industria ante un competidor que recibe ayudas de su Estado. La objeción liberal es que cerrar el mercado reduce la competencia y la elección del consumidor."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Estimación: defendería reglas de comercio justas y una respuesta europea común."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Estimación: preferiría resolver las disputas comerciales mediante negociación europea."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Estimación: vería con buenos ojos proteger la industria nacional frente a China."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Estimación: apoyaría proteger el empleo industrial, sin frenar el coche eléctrico asequible."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Estimación: lo leería como una medida de confrontación con China."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Ley de Seguridad de Vehículos Conectados de Estados Unidos, citada por 20minutos",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: límite del 25 % de capital chino",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: tramitación y alcance de la ley",
-     "url": "https://www.elmundo.es/economia/2026/12/31/6b3627e3e9cf4ac7388b4589.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: duración y posible prórroga",
-     "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Chinese electric car BYD",
-   "aviso": null,
-   "id": "8fefcb9b41",
-   "fecha": "2026-12-31T12:56:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-     "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
-     "url": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-     "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump firma la ley que prohíbe la venta de vehículos chinos en EEUU durante 15 años",
-     "url": "https://www.elmundo.es/economia/2026/12/31/6b3627e3e9cf4ac7388b4589.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Trump veta la compra de coches chinos en EEUU por los próximos 15 años",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Trump impone un bloqueo de 15 años a los vehículos chinos en EEUU con una ley que apela a la \"seguridad nacional\"",
-     "url": "https://www.elespanol.com/mundo/america/eeuu/20261231/trump-impone-bloqueo-anos-vehiculos-chinos-eeuu-nueva-ley-frenar-expansion/1003744512183_0.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Trump prohíbe los coches chinos en EEUU hasta 2042",
-     "url": "https://www.libertaddigital.com/libremercado/2026-12-31/trump-prohibe-los-coches-chinos-en-eeuu-hasta-2042-7511569/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Trump prohíbe los coches chinos en los EE.UU. durante los próximos 15 años",
-     "url": "https://www.eldebate.com/motor/20261231/trump-prohibe-coches-chinos-eeuu-durante-proximos-15-anos_496881.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 4
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Picture_of_BYD%27s_first_electric_car%2C_BYD-001.png/1280px-Picture_of_BYD%27s_first_electric_car%2C_BYD-001.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "iMoD Official",
-    "licencia": "CC BY 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Picture_of_BYD%27s_first_electric_car,_BYD-001.png"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Rusia y Ucrania canjean otros 700 prisioneros y Moscú acusa a Kiev de violar la tregua",
-   "entradilla": "Cada país entregó este jueves a 350 prisioneros de guerra. Es el segundo canje en dos días y coincide con el alto el fuego de Año Nuevo.",
-   "que_ha_pasado": [
-    "El intercambio contó con el apoyo de Estados Unidos y Emiratos Árabes Unidos (20minutos).",
-    "Rusia denuncia más de 400 violaciones ucranianas de la tregua, con drones y artillería (El Debate, ABC).",
-    "Moscú reconoce que hay menos combates (La Vanguardia).",
-    "La tregua es la segunda de las tres acordadas con mediación de Estados Unidos (elDiario.es)."
-   ],
-   "por_que_importa": "Setecientas personas vuelven a casa. El cumplimiento de la tregua mide si hay margen para negociar el final de la guerra.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "rusia",
-    "ucrania",
-    "prisioneros de guerra",
-    "tregua",
-    "estados unidos"
-   ],
-   "impacto": 9,
-   "impacto_motivo": "Es un hecho relevante de una guerra que condiciona la seguridad y la economía de toda Europa.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Cada canje y cada día con menos combates salva vidas y da la razón a la diplomacia. Hay que apoyar la negociación sin olvidar que Rusia es el país que invadió.",
-    "centro": "El canje es un resultado comprobable y positivo. Las acusaciones sobre la tregua proceden solo de Rusia en el material recibido y no están verificadas de forma independiente.",
-    "derecha": "La mediación de Estados Unidos da resultados concretos. Conviene mantener la firmeza y el apoyo a Ucrania, porque las acusaciones de Moscú pueden servir para justificar nuevos ataques."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Estimación: valoraría el canje y mantendría el apoyo a Ucrania."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Estimación: respaldaría la tregua y una paz acordada con Ucrania y la Unión Europea."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Estimación: apoyaría una salida negociada con mediación de Estados Unidos."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Estimación: defendería ampliar el alto el fuego y la vía diplomática."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Estimación: pediría una negociación de paz y el fin del envío de armas."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Comunicado del Ministerio de Defensa ruso sobre la tregua, citado por ABC",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: canje y mediadores",
-     "url": "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: descenso de los combates",
-     "url": "https://www.lavanguardia.com/internacional/20261231/11720168/rusia-acusa-ucrania-violar-tregua-ano-nuevo-moscu-y-kyiv-completan-mayor-canje-de-prisioneros-de-la-guerra.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: calendario de treguas",
-     "url": "https://www.eldiario.es/internacional/entra-vigor-tregua-ano-nuevo-rusia-ucrania_1_13767597.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Ukraine prisoner exchange",
-   "aviso": "Las violaciones de la tregua son una acusación de Rusia sin verificación independiente. El material recibido no incluye la versión de Ucrania. Los medios difieren sobre si habrá más canjes en enero.",
-   "id": "7c0f694d0f",
-   "fecha": "2026-12-31T12:56:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rusia acusa a Ucrania de violar la tregua de Año Nuevo, pero reconoce menos combates",
-     "url": "https://www.lavanguardia.com/internacional/20261231/11720168/rusia-acusa-ucrania-violar-tregua-ano-nuevo-moscu-y-kyiv-completan-mayor-canje-de-prisioneros-de-la-guerra.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Entra en vigor la tregua por Año Nuevo entre Rusia y Ucrania",
-     "url": "https://www.eldiario.es/internacional/entra-vigor-tregua-ano-nuevo-rusia-ucrania_1_13767597.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Rusia acusa a Ucrania de violar la tregua con ataques de drones y artillería",
-     "url": "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Rusia y Ucrania intercambian otros 700 prisioneros y Moscú acusa a Kiev de violar la tregua de Año Nuevo más de 400 veces",
-     "url": "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Rusia y Ucrania intercambian 350 prisioneros de guerra por cada bando",
-     "url": "https://theobjective.com/internacional/2026-12-31/rusia-ucrania-prisioneros-guerra-bando/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Rusia y Ucrania efectúan el segundo canje de 350 prisioneros de guerra de cada bando",
-     "url": "https://www.larazon.es/internacional/rusia-ucrania-efectuan-segundo-canje-350-prisioneros-guerra-cada-bando_202612316b36396cca3ee244ee112802.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Rusia denuncia más de 400 violaciones ucranianas tras el inicio de la tregua por Año Nuevo",
-     "url": "https://www.eldebate.com/internacional/20261231/rusia-denuncia-400-violaciones-ucranianas-durante-tregua-ano-nuevo_496915.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 4
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine%2C_23_May_2025_%28cropped%29.jpg/1280px-Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine%2C_23_May_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "President Of Ukraine",
-    "licencia": "CC0",
-    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "origen": "https://commons.wikimedia.org/wiki/File:Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine,_23_May_2025_(cropped).jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Al menos 65 muertos por una avalancha de nieve en la Cachemira administrada por India",
-   "entradilla": "El alud alcanzó una aldea remota del valle de Gurez, cerca de la frontera con Pakistán. Hay decenas de desaparecidos.",
-   "que_ha_pasado": [
-    "El balance más alto es de 65 muertos (El País, El Mundo); otros medios lo sitúan en al menos 60 (ABC, La Razón).",
-    "Varias decenas de personas están desaparecidas, según el vicejefe del Gobierno regional (ABC).",
-    "Las nevadas dificultan el rescate (La Vanguardia) y han dejado aisladas a miles de personas (El País).",
-    "El temporal ya había causado antes entre 25 y 30 muertes en la región (El Mundo, La Razón)."
-   ],
-   "por_que_importa": "Es una de las peores consecuencias de un temporal que mantiene incomunicadas a miles de personas en el Himalaya.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "cachemira",
-    "india",
-    "avalancha",
-    "temporal",
-    "himalaya"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Tragedia con muchas víctimas, sin efectos directos en España.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Balance del Gobierno regional de Jammu y Cachemira, citado por ABC",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: víctimas y población aislada",
-     "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: lugar del alud y desaparecidos",
-     "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Mundo: víctimas anteriores del temporal",
-     "url": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Gurez valley Kashmir",
-   "aviso": "El número de víctimas es provisional y puede cambiar.",
-   "id": "55b8ae4be0",
-   "fecha": "2026-12-31T12:56:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-     "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Al menos 65 muertos en una avalancha en Cachemira",
-     "url": "https://www.lavanguardia.com/internacional/20261231/11720081/avalancha-cachemira-entierra-personas-mueren.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Decenas de muertos por un alud de nieve en la Cachemira india",
-     "url": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
-     "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Las autoridades indias informan de al menos 60 muertos en una avalancha en Cachemira",
-     "url": "https://www.larazon.es/internacional/autoridades-indias-temen-60-muertos-avalancha-cachemira_202612316b362583a7447d0a78cfc982.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Autoridades indias temen unos 65 muertos tras una avalancha de nieve en Cachemira",
-     "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261231/autoridades-indias-temen-65-muertos-avalancha-nieve-cachemira_496931.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Al menos 65 muertos en una avalancha en la región india de Cachemira",
-     "url": "https://www.elcorreo.com/internacional/asia/decenas-muertos-avalancha-region-india-cachemira-20261231122948-ntrc.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud de nieve",
-     "url": "https://www.heraldo.es/noticias/sociedad/2026/12/31/alud-nieve-aldea-cachemira-arrasada-muertos-2081099.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud",
-     "url": "https://www.20minutos.es/internacional/menos-40-muertos-por-un-alud-cachemira-administrada-por-india_7079454_0.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Al menos 65 muertos en una avalancha en la región india de Cachemira",
-     "url": "https://www.lasprovincias.es/internacional/asia/decenas-muertos-avalancha-region-india-cachemira-20261231122948-ntrc.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Tragedia en la India: más de 65 muertos en una aldea de la Cachemira arrasada por un alud de nieve",
-     "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-31/tragedia-en-la-india-mas-de-65-muertos-en-una-aldea-de-la-cachemira-arrasada-por-un-alud-de-nieve-7511660/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 3,
-    "derecha": 7
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gurez_Valley_03.jpg/1280px-Gurez_Valley_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Journo Mohsin",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_03.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Detenido un hombre de 41 años en Zuera, Zaragoza, por el presunto acoso a 33 niñas",
-   "entradilla": "La Guardia Civil le atribuye haber seguido y grabado a menores de entre 9 y 12 años y haber amenazado de muerte a sus padres.",
-   "que_ha_pasado": [
-    "La investigación empezó con una denuncia colectiva (20minutos).",
-    "El detenido presuntamente seguía y grababa a las niñas junto a instalaciones deportivas (Heraldo de Aragón).",
-    "Los agentes intervinieron en su domicilio 21 discos duros y memorias USB (elDiario.es).",
-    "También usaba gafas inteligentes, según 20minutos."
-   ],
-   "por_que_importa": "Afecta a 33 menores de una misma localidad y a sus familias, y muestra que la denuncia conjunta puso en marcha la investigación.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "zuera",
-    "zaragoza",
-    "guardia civil",
-    "acoso",
-    "menores"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Hecho grave que afecta a un grupo de familias de un municipio.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Información de la Guardia Civil sobre la detención, citada por elDiario.es",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: material intervenido",
-     "url": "https://www.eldiario.es/aragon/politica/detenido-hombre-zuera-acosar-presuntamente-33-ninas-amenazar-muerte-progenitores_1_13767759.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón: lugar de los hechos",
-     "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/31/detenido-acosar-33-ninas-entre-9-12-anos-pueblo-zaragoza-amenazar-muerte-sus-padres-2081065.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: origen de la investigación",
-     "url": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Guardia Civil vehículo",
-   "aviso": "El hombre está detenido y no ha sido juzgado: se presume su inocencia.",
-   "id": "72998422af",
-   "fecha": "2026-12-31T12:56:46+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Detenido un hombre por acoso continuado a 33 niñas en Zuera (Zaragoza)",
-     "url": "https://elpais.com/sociedad/2026-12-31/detenido-un-hombre-por-acoso-continuado-a-33-ninas-en-zuera-zaragoza.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenido por grabar y acosar a 33 niñas y amenazar a sus padres en Zuera, Zaragoza",
-     "url": "https://www.lavanguardia.com/sucesos/20261231/11720090/detenido-grabar-acosar-menores-zuera-zaragoza-padres.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Detenido un hombre en Zuera por acosar presuntamente a 33 niñas y amenazar de muerte a sus progenitores",
-     "url": "https://www.eldiario.es/aragon/politica/detenido-hombre-zuera-acosar-presuntamente-33-ninas-amenazar-muerte-progenitores_1_13767759.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenido por acosar a 33 niñas de entre 9 y 12 años en un pueblo de Zaragoza y amenazar de muerte a sus padres",
-     "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/31/detenido-acosar-33-ninas-entre-9-12-anos-pueblo-zaragoza-amenazar-muerte-sus-padres-2081065.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
-     "url": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Detenido en Zuera (Zaragoza) un hombre por acosar y grabar en la calle a 33 niñas y amenazar de muerte a sus padres",
-     "url": "https://www.eldebate.com/espana/20261231/detenido-zuera-hombre-acosar-grabar-calle-33-ninas-amenazar-muerte-padres_496921.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Detenido en Zaragoza por acosar a 33 niñas de entre 9 y 12 años y amenazar de muerte a sus padres",
-     "url": "https://www.elcorreo.com/sociedad/detenido-zaragoza-acosar-ninas-anos-amenazar-muerte-20261231104703-ntrc.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Detenido en Zaragoza por acosar a 33 niñas de entre 9 y 12 años y amenazar de muerte a sus padres",
-     "url": "https://www.lasprovincias.es/sociedad/detenido-zaragoza-acosar-ninas-anos-amenazar-muerte-20261231104703-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 3,
-    "derecha": 3
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg/1280px-Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "AdelfunsCastellae",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Veh%C3%ADculo_patrulla_de_la_Guardia_Civil.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Santiago abre la Puerta Santa y comienza el Año Santo Compostelano 2027",
-   "entradilla": "El arzobispo Francisco José Prieto proclamó este jueves la apertura. El papa León XIV envió un mensaje a los peregrinos.",
-   "que_ha_pasado": [
-    "El Papa animó a acoger a quienes lleguen a Santiago «con fe y sin ella» (elDiario.es).",
-    "El mensaje no anunció una visita papal, que se esperaba (elDiario.es).",
-    "El Año Santo se celebra cuando el 25 de julio cae en domingo; el próximo será en 2032 (20minutos)."
-   ],
-   "por_que_importa": "Abre un año de gran llegada de peregrinos y visitantes, con efecto en el turismo y los servicios de Galicia.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "santiago de compostela",
-    "xacobeo 2027",
-    "camino de santiago",
-    "león xiv",
-    "galicia"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Tiene efecto económico y social en toda Galicia durante un año.",
-   "ambito": "autonomico",
-   "visiones": {
-    "izquierda": "Es una oportunidad cultural y económica que debe repartirse bien. Hace falta planificar para que el turismo no encarezca la vivienda ni sature la ciudad.",
-    "centro": "El Año Santo une tradición religiosa, cultura y economía. Falta conocer en detalle el programa de la Xunta y cómo se gestionará la llegada de visitantes.",
-    "derecha": "El Camino es parte de la identidad cristiana e histórica de España y de Europa. El Xacobeo da proyección a Galicia y actividad a sus negocios."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: ceremonia y mensaje del Papa",
-     "url": "https://www.eldiario.es/galicia/arranca-santiago-ano-santo-2027-puerta-santa-abierta_1_13762589.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: calendario de los años santos",
-     "url": "https://www.20minutos.es/galicia/coruna/apertura-puerta-perdon-catedral-santiago-compostela-marca-despegue-ano-santo-2027_7079471_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: homilía del arzobispo",
-     "url": "https://www.larazon.es/sociedad/arranca-ano-santo-compostelano-2027-puerta-santa-esta-abierta_202612316b364b44a7447d0a78cfef88.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Puerta Santa Catedral Santiago",
-   "aviso": null,
-   "id": "9f261d9fde",
-   "fecha": "2026-12-31T12:56:47+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Arranca en Santiago el Año Santo 2027: \"¡La Puerta Santa está abierta!\"",
-     "url": "https://www.eldiario.es/galicia/arranca-santiago-ano-santo-2027-puerta-santa-abierta_1_13762589.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Santiago abre su Puerta Santa y da comienzo al Xacobeo 2027, el gran año de Galicia",
-     "url": "https://www.elmundo.es/galicia/2026/12/31/6b36294efc6c8305428b4573.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La apertura de la Puerta del Perdón en Santiago de Compostela marca el despegue del Año Santo 2027",
-     "url": "https://www.20minutos.es/galicia/coruna/apertura-puerta-perdon-catedral-santiago-compostela-marca-despegue-ano-santo-2027_7079471_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "León XIV anima a acoger a los peregrinos del Año Santo 2027 en Santiago",
-     "url": "https://theobjective.com/sociedad/2026-12-31/leon-peregrinos-ano-santo/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Arranca el Año Santo Compostelano 2027: \"¡La Puerta Santa está abierta!\"",
-     "url": "https://www.larazon.es/sociedad/arranca-ano-santo-compostelano-2027-puerta-santa-esta-abierta_202612316b364b44a7447d0a78cfef88.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El Papa pide acoger en Santiago a los peregrinos «con fe y sin ella» durante el Año Santo 2027",
-     "url": "https://www.eldebate.com/espana/galicia/20261231/papa-pide-acoger-santiago-peregrinos-fe-ella-durante-ano-santo-2027_496964.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 4
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Puerta_Santa_de_la_Catedral_de_Santiago_de_Compostela.jpg/1280px-Puerta_Santa_de_la_Catedral_de_Santiago_de_Compostela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Jl FilpoC",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Puerta_Santa_de_la_Catedral_de_Santiago_de_Compostela.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La CIA concluye que los drones cubanos no podían llegar a Estados Unidos, según CNN y CBS",
-   "entradilla": "El análisis contradice uno de los argumentos con los que Donald Trump justificó el bombardeo del lunes en La Habana.",
-   "que_ha_pasado": [
-    "Los aparatos no tenían autonomía suficiente para llegar al territorio continental de EE. UU. (elDiario.es, infoLibre).",
-    "Trump había presentado el programa militar cubano como una amenaza grave para su país (20minutos).",
-    "También alegó un riesgo para los buques mercantes de la región (La Razón).",
-    "Estados Unidos recomienda a sus ciudadanos abandonar Cuba (El Mundo)."
-   ],
-   "por_que_importa": "Afecta a la justificación de un ataque militar y a la información con la que se tomó la decisión.",
-   "categoria": "internacional",
-   "etiquetas": [
-    "cia",
-    "cuba",
-    "estados unidos",
-    "donald trump",
-    "drones"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Cuestiona la base de una acción militar con consecuencias internacionales.",
-   "ambito": "internacional",
-   "visiones": {
-    "izquierda": "Si los servicios de inteligencia no veían esa amenaza, el ataque pierde su principal justificación. Un bombardeo sin peligro inminente vulnera el derecho internacional.",
-    "centro": "La conclusión de la CIA rebate un argumento concreto, el del alcance, no todos los que dio la Casa Blanca. El informe se conoce por filtraciones y falta su texto completo.",
-    "derecha": "Que los drones no llegaran al continente no elimina el riesgo para los barcos de la zona. Un programa militar de un régimen hostil a poca distancia es una preocupación legítima."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Estimación: criticaría al régimen cubano y pediría respeto a la legalidad internacional."
-    },
-    {
-     "partido": "psoe",
-     "postura": "en contra",
-     "argumento": "Estimación: vería reforzado su rechazo a una acción militar unilateral."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Estimación: daría más peso a la amenaza del régimen cubano que al alcance de los drones."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Estimación: condenaría el ataque y pediría explicaciones a Estados Unidos."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Estimación: lo consideraría una prueba de que el ataque no tenía justificación."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "infoLibre: conclusiones de la CIA según CBS News y CNN",
-     "url": "https://www.infolibre.es/internacional/cia-concluye-drones-cubanos-no-podian-alcanzar-territorio-eeuu_1_2243764.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es: autonomía de los drones",
-     "url": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: justificación de Trump",
-     "url": "https://www.20minutos.es/internacional/cia-contradice-trump-concluye-que-los-drones-cubanos-no-podian-alcanzar-territorio-estadounidense_7079351_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón: riesgo alegado para los buques",
-     "url": "https://www.larazon.es/internacional/cia-concluye-que-drones-cubanos-podian-alcanzar-territorio_202612316b363264a7447d0a78cfd5ec.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "CIA headquarters Langley",
-   "aviso": "El informe se conoce por las cadenas CNN y CBS. El material recibido no incluye el documento original.",
-   "id": "cdbf948362",
-   "fecha": "2026-12-31T12:56:48+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La CIA contradice a Trump y niega que los drones cubanos pudieran alcanzar EEUU",
-     "url": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html"
-    },
-    {
-     "fuente": "elmundo",
-     "nombre": "El Mundo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La CIA rebate a Trump y concluye que los drones cubanos no podían alcanzar el territorio estadounidense",
-     "url": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "La CIA concluye que los drones cubanos no podían alcanzar territorio de EEUU",
-     "url": "https://www.infolibre.es/internacional/cia-concluye-drones-cubanos-no-podian-alcanzar-territorio-eeuu_1_2243764.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La CIA contradice a Trump y concluye que los drones cubanos no podían alcanzar territorio estadounidense",
-     "url": "https://www.20minutos.es/internacional/cia-contradice-trump-concluye-que-los-drones-cubanos-no-podian-alcanzar-territorio-estadounidense_7079351_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La CIA concluye que los drones cubanos no podían alcanzar territorio de EE UU",
-     "url": "https://www.larazon.es/internacional/cia-concluye-que-drones-cubanos-podian-alcanzar-territorio_202612316b363264a7447d0a78cfd5ec.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La CIA cree que los drones cubanos, cuyas fotos filtraron funcionarios del régimen, no alcanzarían EEUU",
-     "url": "https://www.libertaddigital.com/internacional/europa/2026-12-31/la-cia-creia-que-los-drones-cubanos-no-alcanzarian-eeuu-segun-cnn-y-cbs-7511410/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La CIA contradice a Trump y concluye que drones cubanos no podían alcanzar territorio de Estados Unidos",
-     "url": "https://www.heraldo.es/noticias/internacional/2026/12/31/cia-contradice-trump-concluye-que-drones-cubanos-no-podian-alcanzar-territorio-estados-unidos-2081112.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
-     "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "La CIA desmiente a Trump al negar que los drones cubanos tuvieran capacidad para alcanzar EE UU",
-     "url": "https://www.lasprovincias.es/internacional/eeuu/cia-desmiente-trump-negar-drones-cubanos-supusieran-20261231104528-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 3,
-    "centro": 2,
-    "derecha": 4
-   },
-   "imagen": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Aerial_view_of_CIA_headquarters%2C_Langley%2C_Virginia_14271v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "autor": "Carol M. Highsmith",
-    "licencia": "Public domain",
-    "licencia_url": null,
-    "origen": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_CIA_headquarters,_Langley,_Virginia_14271v.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Un ciberataque resta unos 600 millones de euros en ventas a los supermercados Woolworths de Australia",
-   "entradilla": "Los sistemas de distribución y gestión de la cadena llevan más de dos semanas afectados.",
-   "que_ha_pasado": [
-    "La empresa cerró la venta por internet y tuvo problemas de suministro (Cinco Días).",
-    "La compañía sigue trabajando para recuperar la normalidad (La Vanguardia).",
-    "La cifra varía: Cinco Días habla de 650 millones y La Vanguardia y Libertad Digital, de casi 600."
-   ],
-   "por_que_importa": "Muestra que un fallo informático provocado puede afectar al suministro de alimentos de un país.",
-   "categoria": "tecnologia",
-   "etiquetas": [
-    "ciberataque",
-    "woolworths",
-    "australia",
-    "supermercados",
-    "ciberseguridad"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a consumidores australianos; en España sirve como aviso para empresas de distribución.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Cinco Días: impacto en ingresos y operaciones",
-     "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: situación de la compañía",
-     "url": "https://www.lavanguardia.com/dinero/20261231/11720100/woolworths-ciberataque-ventas-600-millones-ia.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Libertad Digital: coste en euros",
-     "url": "https://www.libertaddigital.com/libremercado/negocios/2026-12-31/los-ciberataques-costaron-casi-600-millones-de-euros-a-la-cadena-de-supermercados-australiana-woolworths-7511553/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Woolworths supermarket Australia",
-   "aviso": "Los medios dan cifras distintas y el material recibido no aclara si se debe a la moneda o al cálculo.",
-   "id": "6211018a74",
-   "fecha": "2026-12-31T12:56:48+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
-     "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Agujero de casi 600 millones en el gigante australiano Woolworths por el ciberataque",
-     "url": "https://www.lavanguardia.com/dinero/20261231/11720100/woolworths-ciberataque-ventas-600-millones-ia.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
-     "url": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Los ciberataques costaron casi 600 millones de euros a la cadena de supermercados Woolworths",
-     "url": "https://www.libertaddigital.com/libremercado/negocios/2026-12-31/los-ciberataques-costaron-casi-600-millones-de-euros-a-la-cadena-de-supermercados-australiana-woolworths-7511553/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Entrance_to_the_Woolworths_supermarket_at_Erindale_December_2026.jpg/1280px-Entrance_to_the_Woolworths_supermarket_at_Erindale_December_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Nick-D",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Woolworths_supermarket_at_Erindale_December_2026.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Verificadores desmienten dos bulos sobre el padre de Cayetana Álvarez de Toledo y la dictadura argentina",
-   "entradilla": "Maldita.es y Newtral no hallan pruebas de que el padre de la presidenta del Congreso tuviera relación con el régimen de Videla.",
-   "que_ha_pasado": [
-    "Su nombre no aparece entre los imputados en los juicios de la ESMA, el centro de detención de la dictadura (Maldita.es).",
-    "Tampoco hay rastro de que se encargara de los «vuelos de la muerte», como afirman mensajes difundidos (Maldita.es).",
-    "El hombre que aparece junto a Videla en una foto difundida es otra persona, Patricio Peralta Ramos (Newtral).",
-    "Peralta Ramos era primo segundo de la madre de la presidenta del Congreso (Newtral)."
-   ],
-   "por_que_importa": "Ayuda a separar la crítica política legítima de acusaciones falsas sobre la familia de un cargo público.",
-   "categoria": "politica",
-   "etiquetas": [
-    "verificación",
-    "bulos",
-    "cayetana álvarez de toledo",
-    "congreso",
-    "argentina"
-   ],
-   "impacto": 4,
-   "impacto_motivo": "Afecta a la reputación de una autoridad del Estado y a la calidad del debate público.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La memoria de las víctimas de la dictadura argentina exige rigor. A un cargo público se le critica por sus decisiones, no con datos falsos sobre su familia.",
-    "centro": "Dos verificadores independientes llegan a conclusiones compatibles. No encontrar rastro no equivale a una prueba absoluta, pero quien acusa es quien debe aportar pruebas.",
-    "derecha": "Es una acusación muy grave difundida sin pruebas contra la familia de una dirigente. Los bulos deben desmentirse con la misma firmeza sea quien sea el afectado."
-   },
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Maldita.es: comprobación sobre los juicios de la ESMA",
-     "url": "https://maldita.es/desinfo/20261231/el-padre-de-cayetana-alvarez-de-toledo-fue-el-encargado-de-los-aviones-de-la-muerte-durante-el-gobierno-de-videla/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Newtral: identificación del hombre de la fotografía",
-     "url": "https://www.newtral.es/foto-padre-cayetana-alvarez-de-toledo-dictador-videla/20261230/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Palacio de las Cortes Madrid",
-   "aviso": "La noticia se basa en las dos verificaciones. Los otros artículos enlazados tratan de la presidenta del Congreso, pero no de este desmentido.",
-   "id": "1fcdb6dc4f",
-   "fecha": "2026-12-31T12:56:49+00:00",
-   "fuentes": [
-    {
-     "fuente": "maldita",
-     "nombre": "Maldita.es",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "No hay rastro de que el padre de Cayetana Álvarez de Toledo fuese el encargado de los “vuelos de la muerte” de la dictadura argentina de Videla",
-     "url": "https://maldita.es/desinfo/20261231/el-padre-de-cayetana-alvarez-de-toledo-fue-el-encargado-de-los-aviones-de-la-muerte-durante-el-gobierno-de-videla/"
-    },
-    {
-     "fuente": "newtral",
-     "nombre": "Newtral",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "En esta fotografía no aparece el padre de Cayetana Álvarez de Toledo junto al dictador argentino Videla",
-     "url": "https://www.newtral.es/foto-padre-cayetana-alvarez-de-toledo-dictador-videla/20261230/"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Cayetana Álvarez de Toledo y los Santos Inocentes",
-     "url": "https://www.infolibre.es/club-infolibre/librepensadores/cayetana-alvarez-toledo-santos-inocentes_129_2243304.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Francina Armengol anuncia una ofensiva política y jurídica para frenar los planes de Cayetana Álvarez de Toledo sobre las lenguas cooficiales",
-     "url": "https://www.larazon.es/espana/francina-armengol-anuncia-ofensiva-politica-juridica-frenar-planes-cayetana-alvarez-toledo-lenguas-cooficiales_202612316b360abb187d0d4959c514ee.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Palacio_de_las_Cortes%2C_Madrid_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg/1280px-Palacio_de_las_Cortes%2C_Madrid_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Ank Kumar",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_las_Cortes,_Madrid_(Ank_Kumar,_Infosys_Limited)_01.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "España cierra 2026 como el país de la UE con más directivas pendientes de aplicar, con 84",
-   "entradilla": "Son normas europeas que todavía no se han incorporado a la legislación española, según un análisis de Newtral.",
-   "que_ha_pasado": [
-    "España tiene 84 directivas europeas pendientes de trasladar a su legislación (Newtral).",
-    "Es la cifra más alta entre los países de la Unión Europea (Newtral).",
-    "Una directiva obliga a cada Estado a adaptar sus leyes dentro de un plazo."
-   ],
-   "por_que_importa": "El retraso puede privar a ciudadanos y empresas de derechos o reglas ya aprobados en Europa, y exponer a España a sanciones.",
-   "categoria": "politica",
-   "etiquetas": [
-    "unión europea",
-    "directivas",
-    "legislación",
-    "congreso"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a normas de muchos sectores y al cumplimiento de España con la UE.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Muchas directivas amplían derechos laborales, ambientales y de consumo. Retrasarlas perjudica a quienes más los necesitan, y hace falta una mayoría que las apruebe.",
-    "centro": "El dato señala un problema de funcionamiento que implica a Gobierno y Parlamento. Falta saber cuántas están fuera de plazo y qué parte del retraso se debe a la falta de acuerdos.",
-    "derecha": "Un Gobierno debe cumplir sus obligaciones con Europa y evitar multas que pagan los contribuyentes. También conviene trasladar las normas sin añadir más burocracia de la exigida."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "en contra",
-     "argumento": "Estimación: atribuiría el retraso a la falta de actividad legislativa del Gobierno saliente."
-    },
-    {
-     "partido": "psoe",
-     "postura": "con matices",
-     "argumento": "Estimación: admitiría el retraso y lo vincularía a la falta de mayorías en el Congreso."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Estimación: cuestionaría que la UE imponga tantas normas a los Estados."
-    },
-    {
-     "partido": "sumar",
-     "postura": "en contra",
-     "argumento": "Estimación: pediría acelerar las directivas sociales y ambientales."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Estimación: daría prioridad a las que amplían derechos y revisaría las demás."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "datos",
-     "descripcion": "Newtral: recuento de directivas pendientes por país",
-     "url": "https://www.newtral.es/directivas-pendientes-ue-espana-union-europea/20261231/"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "European Commission Berlaymont building",
-   "aviso": "Información de una sola fuente. Los otros artículos enlazados son balances de 2026 sobre otros temas. Las posturas se refieren al retraso.",
-   "id": "df2133cc38",
-   "fecha": "2026-12-31T12:56:49+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "España cierra 2026 como el quinto mejor país del mundo en el deporte de élite",
-     "url": "https://www.eldiario.es/spin/deportes/espana-cierra-2026-quinto-mejor-pais-mundo-deporte-elite-pm_1_13766692.html"
-    },
-    {
-     "fuente": "newtral",
-     "nombre": "Newtral",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "España cierra 2026 como el país de la UE con más directivas pendientes de transponer",
-     "url": "https://www.newtral.es/directivas-pendientes-ue-espana-union-europea/20261231/"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Las mejores fotos de las principales noticias de 2026 en España y el Mundo",
-     "url": "https://www.heraldo.es/nacional/las-mejores-fotos-las-principales-noticias-2026-espana-mundo-2080421-1.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Los 15 mejores libros de historia de 2026 para viajar al pasado de España y del mundo",
-     "url": "https://www.eldebate.com/historia/20261231/15-mejores-libros-historia-2026-viajar-pasado-espana-mundo_494896.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Y la mejor noticia de 2026 es...",
-     "url": "https://www.elcorreo.com/bizkaia/mejor-noticia-2026-20261231003205-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "La UE prohíbe desde este viernes la importación de gas ruso por barco, el tercer principal importador de España en 2026",
-     "url": "https://www.20minutos.es/nacional/ue-prohibe-desde-este-viernes-importacion-gas-ruso-por-barco-tercer-principal-importador-espana-2026_7079624_0.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "España borda la segunda estrella",
-     "url": "https://www.mundodeportivo.com/noticias-del-ano/20261231/1004268535/espana-borda-segunda-estrella.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 4,
-    "derecha": 2
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "EmDee",
-    "licencia": "CC BY-SA 4.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Courtois se retira lesionado del último entrenamiento del año del Real Madrid",
-   "entradilla": "El portero belga sintió dolor en el tobillo derecho durante la sesión abierta al público de este jueves en el estadio Alfredo Di Stéfano.",
-   "que_ha_pasado": [
-    "Dejó el entrenamiento cuando habían pasado unos 15 minutos (Mundo Deportivo).",
-    "Fue atendido por los servicios médicos y no pudo continuar (ABC).",
-    "Salió del campo cojeando (La Vanguardia).",
-    "El equipo prepara el partido de Liga contra el Getafe (20minutos)."
-   ],
-   "por_que_importa": "El Real Madrid puede perder a su portero titular para el próximo partido de Liga.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "real madrid",
-    "thibaut courtois",
-    "fútbol",
-    "laliga"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Interesa a los aficionados, sin efectos prácticos para el resto.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC: lesión y atención médica",
-     "url": "https://www.abc.es/deportes/futbol/courtois-lesiona-entrenamiento-puerta-abierta-real-madrid-20261231113452-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo: momento de la retirada",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268594/courtois-retira-entrenamiento-navideno-real-madrid-molestias.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: próximo partido",
-     "url": "https://www.20minutos.es/deportes/futbol/entrenamiento-real-madrid-puertas-abiertas-directo-sigue-ultima-hora-ultima-sesion-2026-los-mourinho_7079396_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Thibaut Courtois Real Madrid",
-   "aviso": "El material recibido no incluye un parte médico: no se conoce el alcance de la lesión.",
-   "id": "32b7f1c15c",
-   "fecha": "2026-12-31T12:56:49+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Courtois se lesiona en el entrenamiento de puertas abiertas",
-     "url": "https://www.lavanguardia.com/deportes/real-madrid/20261231/11720147/courtois-lesiona-entrenamiento-puertas-abiertas.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Courtois se lesiona en el entrenamiento a puerta abierta del Real Madrid",
-     "url": "https://www.abc.es/deportes/futbol/courtois-lesiona-entrenamiento-puerta-abierta-real-madrid-20261231113452-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El Real Madrid despide 2026 con su afición y con máxima preocupación por Courtois: el belga abandonó lesionado el entrenamiento",
-     "url": "https://www.20minutos.es/deportes/futbol/entrenamiento-real-madrid-puertas-abiertas-directo-sigue-ultima-hora-ultima-sesion-2026-los-mourinho_7079396_0.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Alarma en el Real Madrid: Courtois abandona el último entrenamiento del año con molestias en el tobillo derecho",
-     "url": "https://www.eldebate.com/deportes/futbol/la-liga/20261231/alarma-real-madrid-courtois-abandona-ultimo-entrenamiento-ano-molestias-tobillo-derecho_496913.html"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Courtois se retira del entrenamiento navideño del Real Madrid con molestias",
-     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268594/courtois-retira-entrenamiento-navideno-real-madrid-molestias.html"
-    },
-    {
-     "fuente": "elcorreo",
-     "nombre": "El Correo",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Courtois cae lesionado durante el entrenamiento de puertas abiertas del Real Madrid",
-     "url": "https://www.elcorreo.com/deportes/futbol/liga-primera/courtois-cae-lesionado-entrenamiento-puertas-abiertas-real-20261231110308-ntrc.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Courtois cae lesionado durante el entrenamiento de puertas abiertas del Real Madrid",
-     "url": "https://www.lasprovincias.es/deportes/futbol/liga-primera/courtois-cae-lesionado-entrenamiento-puertas-abiertas-real-20261231110308-ntrc.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 4
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Real_Madrid_vs._Atl%C3%A9tico_Madrid_28_September_2013_SEt_17.JPG/1280px-Real_Madrid_vs._Atl%C3%A9tico_Madrid_28_September_2013_SEt_17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "LauraHale",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Real_Madrid_vs._Atl%C3%A9tico_Madrid_28_September_2013_SEt_17.JPG"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere un hombre de 37 años en el incendio de una vivienda en Xàtiva, Valencia",
-   "entradilla": "El fuego se declaró hacia las 21:54 del miércoles en la calle de la Reina.",
-   "que_ha_pasado": [
-    "La muerte la confirmó el Consorcio Provincial de Bomberos (The Objective).",
-    "Acudieron tres dotaciones de bomberos de Alzira y Xàtiva (20minutos).",
-    "También se movilizaron una unidad del SAMU y otra de Soporte Vital Básico (20minutos)."
-   ],
-   "por_que_importa": "Es una muerte en un incendio doméstico. Los medios consultados no indican la causa del fuego.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "xàtiva",
-    "valencia",
-    "incendio",
-    "bomberos"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Suceso con una víctima mortal y alcance local.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Información del Consorcio Provincial de Bomberos de Valencia, citada por The Objective",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: hora y lugar del incendio",
-     "url": "https://www.lavanguardia.com/local/valencia/20261231/11720138/fallece-hombre-37-anos-incendio-vivienda-xativa.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos: servicios de emergencia movilizados",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Xàtiva Valencia",
-   "aviso": "Uno de los artículos enlazados, sobre una condena por construir sin licencia, trata de otro caso.",
-   "id": "bc52338873",
-   "fecha": "2026-12-31T12:56:49+00:00",
-   "fuentes": [
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Fallece un hombre de 37 años en el incendio de una vivienda en Xàtiva",
-     "url": "https://www.lavanguardia.com/local/valencia/20261231/11720138/fallece-hombre-37-anos-incendio-vivienda-xativa.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere un hombre en el incendio de una vivienda en la localidad de Xàtiva",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-un-hombre-incendio-una-vivienda-localidad-valenciana-xativa_7079429_0.html"
-    },
-    {
-     "fuente": "theobjective",
-     "nombre": "The Objective",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere un hombre de 37 años en el incendio de una vivienda en Valencia",
-     "url": "https://theobjective.com/sociedad/suceso/2026-12-31/muere-hombre-incendio-vivienda-valencia/"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Condenan a un hombre a casi dos años de prisión y 3.840 euros de multa tras levantar sin licencia una vivienda, un porche y un almacén en una finca rústica protegida: demolerá todo con su dinero",
-     "url": "https://www.larazon.es/sociedad/condenan-hombre-dos-anos-prision-3840-euros-multa-levantar-licencia-vivienda-porche-almacen-finca-rustica-protegida-demolera-dinero-b50m_202612316b362c5da7447d0a78cfd001.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere un hombre de 37 años en el incendio de una vivienda en Xàtiva",
-     "url": "https://www.lasprovincias.es/sucesos/muere-persona-incendio-vivienda-xativa-20261231101828-nt.html"
-    },
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Muere un hombre de avanzada edad en el incendio de su vivienda en A Coruña",
-     "url": "https://www.elconfidencial.com/espana/galicia/2027-01-01/incendio-edificio-hombre-fallecido-coruna-1tna-1tps_4497008/"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Muere un hombre en el incendio de su vivienda en la Ciudad Vieja de A Coruña",
-     "url": "https://www.elespanol.com/quincemil/a-coruna/20270101/muere-hombre-incendio-vivienda-ciudad-vieja-coruna/1003744512784_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Rescatadas 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro",
    "entradilla": "Salvamento Marítimo rescató este jueves a las 155 personas que viajaban en un cayuco localizado a unas 12 millas al sur de La Restinga. Entre ellas hay cuatro menores.",
@@ -7244,7 +5220,13 @@
     "centro": 2,
     "derecha": 3
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bas%C3%ADlica_de_San_Pedro%2C_Ciudad_del_Vaticano_low_light.jpg/1280px-Bas%C3%ADlica_de_San_Pedro%2C_Ciudad_del_Vaticano_low_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Wilfredo Rodríguez (Wilfredor)",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "origen": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Pedro,_Ciudad_del_Vaticano_low_light.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -8695,6 +6677,1451 @@
     "licencia": "CC BY-SA 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_de_noche.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere el actor y humorista Raúl Cimas a los 50 años",
+   "entradilla": "El cómico albaceteño falleció de un infarto en la madrugada del 2 de enero en su casa de Albalate de Zorita (Guadalajara).",
+   "que_ha_pasado": [
+    "Movistar Plus+ y el Ayuntamiento de Albalate de Zorita han confirmado el fallecimiento.",
+    "Nació en Albacete el 5 de noviembre de 1976 y empezó Bellas Artes en Cuenca, estudios que dejó para dedicarse al teatro y la comedia.",
+    "Se dio a conocer con «La hora chanante» y «Muchachada Nui».",
+    "En los últimos años protagonizó la serie «Poquita fe» y formó parte del equipo de «Ilustres ignorantes»."
+   ],
+   "por_que_importa": "Fue una de las figuras del humor absurdo en la televisión española durante más de dos décadas.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "raúl cimas",
+    "humor",
+    "televisión",
+    "poquita fe",
+    "obituario"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Pérdida destacada para la cultura y la comedia, sin efectos prácticos para la mayoría de ciudadanos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "infoLibre: confirmación del Ayuntamiento de Albalate de Zorita a la agencia EFE y datos biográficos.",
+     "url": "https://www.infolibre.es/cultura/raul-cimas-actor-humorista-muere-50-anos_1_2243787.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: comunicado de Movistar Plus+ sobre el fallecimiento.",
+     "url": "https://www.abc.es/play/series/noticias/muere-raul-cimas-actor-poquita-anos-20270102120906-nt.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Albalate de Zorita",
+   "aviso": null,
+   "id": "472e152481",
+   "fecha": "2027-01-02T12:55:44+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere Raúl Cimas, cómico y actor, repentinamente a los 50 años",
+     "url": "https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere el actor y humorista Raúl Cimas a los 50 años",
+     "url": "https://www.lavanguardia.com/gente/20270102/11720908/muere-50-anos-actor-humorista-raul-cimas.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere el actor y cómico Raúl Cimas a los 50 años",
+     "url": "https://www.eldiario.es/cultura/muere-actor-raul-cimas-50-anos_1_13770061.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Raúl Cimas a los 50 años, el genio que cambió la forma de reír de un país",
+     "url": "https://www.elmundo.es/cultura/2027/01/02/6b38d9cbe4d4d8fd698b459a.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere de un infarto Raúl Cimas, actor de 'Poquita fe', a los 50 años",
+     "url": "https://www.abc.es/play/series/noticias/muere-raul-cimas-actor-poquita-anos-20270102120906-nt.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Raúl Cimas a los 50 años de forma repentina",
+     "url": "https://www.elcorreo.com/culturas/muere-raul-cimas-anos-forma-repentina-20270102120455-nt.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere el actor y humorista Raúl Cimas a los 50 años",
+     "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/02/muere-actor-humorista-raul-cimasraul-cimas-2081317.html"
+    },
+    {
+     "fuente": "infolibre",
+     "nombre": "infoLibre",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Muere a los 50 años Raúl Cimas, actor y humorista protagonista de la serie 'Poquita fe'",
+     "url": "https://www.infolibre.es/cultura/raul-cimas-actor-humorista-muere-50-anos_1_2243787.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Raúl Cimas a los 50 años de manera repentina",
+     "url": "https://www.20minutos.es/gente/muere-raul-cimas-anos-manera-repentina_7079753_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere el actor y humorista 'chanante' Raúl Cimas a los 50 años, uno de los maestros del humor manchego",
+     "url": "https://www.elespanol.com/el-cultural/cine/20270102/muere-humorista-raul-cimas-anos/1003744513839_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Muere Raúl Cimas, uno de los pioneros del ‘stand-up comedy’ español, a los 50 años",
+     "url": "https://theobjective.com/cultura/cine/2027-01-02/muere-actor-humorista-raul-cimas/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Raúl Cimas, el chanante que nos robó el corazón en \"Poquita fe\"",
+     "url": "https://www.larazon.es/television/raul-cimas-chanante-que-nos-robo-corazon-poquita_202701026b38dec2e379b114e4ebb24f.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 50 años el humorista Raúl Cimas, uno de los fundadores de Muchachada Nui",
+     "url": "https://www.eldebate.com/cultura/20270102/muere-50-anos-humorista-raul-cimas-fundadores-muchachada-nui_497354.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere Raúl Cimas, cómico y actor de ‘Muchachada Nui’, a los 50 años",
+     "url": "https://as.com/tikitakas/famosos/muere-raul-cimas-comico-y-actor-de-muchachada-nui-a-los-50-anos-f202701-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Muere de forma repentina Raúl Cimas, actor y humorista, a los 50 años",
+     "url": "https://www.mundodeportivo.com/elotromundo/gente/20270102/1004269108/muere-forma-repentina-raul-cimas-actor-humorista-50-anos-domicilio-dct.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Muere Raúl Cimas, cómico y actor, a los 50 años",
+     "url": "https://www.diariodesevilla.es/television/muere-raul-cimas-comico-actor_0_2008860113.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Muere a los 50 años el actor Raúl Cimas",
+     "url": "https://www.libertaddigital.com/cultura/cine/2027-01-02/muere-a-los-50-anos-el-actor-raul-cimas-en-su-casa-de-guadalajara-7511767/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 3,
+    "centro": 6,
+    "derecha": 8
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/001258_-_Albalate_de_Zorita_%284019881075%29.jpg/1280px-001258_-_Albalate_de_Zorita_%284019881075%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "M.Peinado from Alcalá de Henares, España",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:001258_-_Albalate_de_Zorita_(4019881075).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Mourinho atribuye las derrotas del Madrid en la Liga a errores arbitrales y retira lo de «mano negra»",
+   "entradilla": "El entrenador del Real Madrid dijo este sábado que no le gustó su expresión «mano negra», pero mantuvo que su equipo ha perdido por fallos del árbitro o del VAR.",
+   "que_ha_pasado": [
+    "Mourinho habló en la rueda de prensa previa al partido de Liga contra el Getafe, que se juega este domingo.",
+    "Dijo que los partidos perdidos por su equipo se deben a «errores del árbitro o del VAR». Son tres derrotas en la Liga, según El País.",
+    "El Real Madrid está a ocho puntos del Barcelona, según La Vanguardia.",
+    "El técnico contó que Endrick está «tristísimo» tras lesionarse."
+   ],
+   "por_que_importa": "Mantiene abierto el debate sobre el arbitraje en la Liga, ahora sin la acusación de una intención oculta.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "real madrid",
+    "mourinho",
+    "arbitraje",
+    "var",
+    "liga"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Declaraciones deportivas sin efectos prácticos fuera de la competición.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: declaraciones de Mourinho en rueda de prensa.",
+     "url": "https://elpais.com/deportes/futbol/2027-01-02/mourinho-los-partidos-que-hemos-perdido-los-hemos-perdido-por-errores-del-arbitro-o-del-var.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: matización del técnico sobre la expresión «mano negra».",
+     "url": "https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Santiago Bernabéu",
+   "aviso": "Es la opinión del entrenador. Las informaciones recibidas no incluyen la respuesta de los árbitros.",
+   "id": "6f78c43f97",
+   "fecha": "2027-01-02T12:55:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Mourinho: “Los partidos que hemos perdido los hemos perdido por errores del árbitro o del VAR”",
+     "url": "https://elpais.com/deportes/futbol/2027-01-02/mourinho-los-partidos-que-hemos-perdido-los-hemos-perdido-por-errores-del-arbitro-o-del-var.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mourinho: “Los partidos que hemos perdido han sido por errores del árbitro o del VAR”",
+     "url": "https://www.lavanguardia.com/deportes/20270102/11720884/mourinho-partidos-hemos-perdido-han-sido-errores-arbitro-var.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Mourinho: \"No me gustó lo que dije sobre la mano negra. Los partidos que hemos perdido han sido por fallos del árbitro o del VAR\"",
+     "url": "https://www.elmundo.es/deportes/futbol/primera-division/2027/01/02/6b38cface9cf4a651c8b457b.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Mourinho vuelve a cargar contra el arbitraje: \"Los partidos que hemos perdido han sido por errores del colegiado o del VAR\"",
+     "url": "https://www.20minutos.es/deportes/futbol/mourinho-vuelve-cargar-contra-arbitraje-los-partidos-que-hemos-perdido-han-sido-por-errores-colegiado-var_7079747_0.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Mourinho: “Lo de ‘mano negra’ no me gustó”",
+     "url": "https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Mourinho: \"No me gustó mi expresión de la mano negra, fueron errores decisivos del árbitro\"",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20270102/1004269058/mourinho-no-me-gusto-mi-expresion-mano-negra-errores-decisivos-arbitro.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 4,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Estadio_Santiago_Bernab%C3%A9u_-_01.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Ipswich Town, último de la Premier League, ficha a Rafa Benítez como entrenador hasta 2029",
+   "entradilla": "El club inglés anunció este sábado la contratación del técnico español, de 66 años, que sustituye al destituido Gary O'Neil.",
+   "que_ha_pasado": [
+    "Benítez firma hasta el final de la temporada 2028-29.",
+    "El Ipswich es último de la Premier League, con 13 puntos.",
+    "El técnico estaba sin equipo y se estrenará la próxima semana, según AS.",
+    "Antes dirigió en Inglaterra al Liverpool, el Chelsea, el Newcastle y el Everton."
+   ],
+   "por_que_importa": "Un entrenador español vuelve a la liga inglesa con el objetivo inmediato de evitar el descenso.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "rafa benítez",
+    "ipswich town",
+    "premier league",
+    "fútbol"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Noticia deportiva sin efectos prácticos para la mayoría.",
+   "ambito": "internacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: anuncio del club y duración del contrato.",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20270102/1004269114/anunciado-fichaje-rafa-benitez-arsenal-ipswich-town.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: clasificación del equipo y fecha prevista del estreno.",
+     "url": "https://as.com/futbol/internacional/sorpreson-en-la-premier-benitez-al-ipswich-f202701-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Portman Road Ipswich",
+   "aviso": null,
+   "id": "7e68175faa",
+   "fecha": "2027-01-02T12:55:54+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Rafa Benítez regresa a la Premier y ficha por el colista Ipswich",
+     "url": "https://elpais.com/deportes/futbol/2027-01-02/rafa-benitez-regresa-a-la-premier-y-ficha-por-el-colista-ipswich.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Rafa Benítez regresa a la Premier League: ocupará el banquillo del Ipswich Town FC hasta 2029",
+     "url": "https://www.20minutos.es/deportes/futbol/rafa-benitez-regresa-premier-league-ocupara-banquillo-ipswich-town-fc-hasta-2029_7079759_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Rafa Benítez tiene nuevo equipo en la Premier League",
+     "url": "https://www.larazon.es/deportes/laotraliga/rafa-benitez-tiene-nuevo-equipo-premier-league_202701026b38e307182d56027dc02476.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Sorpresón en la Premier: ¡Benítez, al Ipswich!",
+     "url": "https://as.com/futbol/internacional/sorpreson-en-la-premier-benitez-al-ipswich-f202701-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Anunciado el fichaje de Rafa Benítez antes del Arsenal-Ipswich Town",
+     "url": "https://www.mundodeportivo.com/futbol/premier-league/20270102/1004269114/anunciado-fichaje-rafa-benitez-arsenal-ipswich-town.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2002-07-16_Portman_Road.jpg/1280px-2002-07-16_Portman_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ian Hunneybell",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "origen": "https://commons.wikimedia.org/wiki/File:2002-07-16_Portman_Road.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Feijóo pide «contención» tras los ataques a Irán y una negociación para que no tenga armas nucleares",
+   "entradilla": "El presidente del PP y candidato a la investidura reclamó este sábado evitar una nueva escalada regional tras los ataques de Estados Unidos e Israel contra Irán.",
+   "que_ha_pasado": [
+    "Feijóo pidió una «negociación real» para que Irán no posea armas nucleares.",
+    "También reclamó que se normalice el tráfico marítimo en la zona; El Español precisa que se refiere al estrecho de Ormuz.",
+    "Dijo estar en contacto con el Gobierno en funciones sobre los españoles en la región, incluidos los militares destinados en Líbano.",
+    "El PSOE ha cuestionado los ataques de Estados Unidos, según La Vanguardia."
+   ],
+   "por_que_importa": "Adelanta la posición exterior de quien aspira a presidir el Gobierno, con ciudadanos y militares españoles en la región.",
+   "categoria": "politica",
+   "etiquetas": [
+    "feijóo",
+    "pp",
+    "irán",
+    "política exterior",
+    "estrecho de ormuz"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Es una declaración, no una decisión, pero procede del candidato a presidir el Gobierno sobre una crisis internacional grave.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Pedir contención es positivo, pero resulta insuficiente si no se dice con claridad si los ataques respetan el derecho internacional. España debería condenar el uso unilateral de la fuerza y apoyar una respuesta multilateral.",
+    "centro": "La petición de contención coincide en parte con la del PSOE y abre espacio a una posición de Estado. Falta saber cómo valora el candidato la legalidad de los ataques y qué haría España si la escalada continúa.",
+    "derecha": "Pide frenar la escalada sin olvidar el problema de fondo: un Irán con armas nucleares sería una amenaza para la región y para Europa. La prudencia protege a los españoles en la zona y la relación con los aliados."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "a favor",
+     "argumento": "Es la posición de su presidente: contención, negociación sobre el programa nuclear y tráfico marítimo normalizado."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Comparte la petición de frenar la escalada, pero probablemente pediría una crítica expresa a los ataques por el derecho internacional."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Suele situar la amenaza en el régimen iraní y defender la alianza con Israel, por lo que pondría el acento en la firmeza frente a Teherán."
+    },
+    {
+     "partido": "sumar",
+     "postura": "con matices",
+     "argumento": "Apoyaría evitar la escalada, pero reclamaría una condena clara de los bombardeos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Consideraría insuficiente pedir contención sin condenar a Estados Unidos e Israel y sin revisar la cooperación militar con ellos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: declaraciones de Feijóo.",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-ataques-iran-negociacion-real-pais-no-posea-armas-nucleares-20270102120131.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: contacto con el Gobierno en funciones sobre los españoles en la región.",
+     "url": "https://www.20minutos.es/nacional/feijoo-pide-contencion-tras-los-ataques-iran-una-negociacion-real-para-frenar-su-programa-nuclear_7079757_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Strait of Hormuz",
+   "aviso": null,
+   "id": "0a0541e4b3",
+   "fecha": "2027-01-02T12:56:06+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para que el país no posea armas nucleares",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-ataques-iran-negociacion-real-pais-no-posea-armas-nucleares-20270102120131.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Feijóo pide “contención” ante la escalada bélica en Irán",
+     "url": "https://www.lavanguardia.com/politica/20270102/11720888/psoe-cuestiona-escalada-belica-iran-pp-guarda-silencio.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo pide «contención» para «evitar una nueva escalada regional»",
+     "url": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para frenar su programa nuclear",
+     "url": "https://www.20minutos.es/nacional/feijoo-pide-contencion-tras-los-ataques-iran-una-negociacion-real-para-frenar-su-programa-nuclear_7079757_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo pide \"contención\" y una \"negociación\" para que Irán no desarrolle armas nucleares y reabra el estrecho de Ormuz",
+     "url": "https://www.elespanol.com/espana/politica/20270102/feijoo-pide-contencion-negociacion-iran-no-desarrolle-armas-nucleares-abra-estrecho-ormuz/1003744513841_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Feijóo pide «contención» y que se evite una nueva escalada y cree que se debe lograr «que Irán no posea armas nucleares»",
+     "url": "https://www.eldebate.com/espana/20270102/feijoo-pide-contencion-evite-nueva-escalada-cree-debe-lograr-iran-no-posea-armas-nucleares_497346.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/CG_56_transits_the_Strait_of_Hormuz_%2828465394986%29.jpg/1280px-CG_56_transits_the_Strait_of_Hormuz_%2828465394986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Official U.S. Navy Page from United States of America Mass Communicatin Specialist 3rd/U.S. Navy Photo",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:CG_56_transits_the_Strait_of_Hormuz_(28465394986).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Congreso de EE. UU. con mayoría demócrata se constituye tras los ataques de Trump a Cuba e Irán",
+   "entradilla": "El cambio de control en el Congreso de Estados Unidos coincide con dos operaciones militares ordenadas por Donald Trump en una semana.",
+   "que_ha_pasado": [
+    "La mayoría de los nuevos legisladores es demócrata, el partido contrario al del presidente.",
+    "Trump ordenó un ataque con misiles contra Cuba y, días después, la reanudación de los bombardeos contra Irán.",
+    "El presidente ha dicho sobre Irán: «No estamos buscando un acuerdo», según El País.",
+    "El País y The Guardian, publicado por elDiario.es, interpretan que los ataques llegan cuando el poder interno de Trump se debilita. Es un análisis, no un hecho probado."
+   ],
+   "por_que_importa": "El Congreso puede influir en la financiación y el control de las operaciones militares de la primera potencia mundial.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "estados unidos",
+    "trump",
+    "congreso",
+    "irán",
+    "cuba"
+   ],
+   "impacto": 8,
+   "impacto_motivo": "El control del Congreso cambia en una gran potencia en plena escalada militar.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Bombardear dos países en una semana exige explicaciones y control parlamentario. Un Congreso de signo distinto puede frenar decisiones militares tomadas por una sola persona.",
+    "centro": "El relevo en el Congreso y los ataques coinciden en el tiempo, pero eso no demuestra que uno explique al otro. Lo relevante será ver si el nuevo Congreso vota límites o fondos para las operaciones.",
+    "derecha": "El presidente es el comandante en jefe y debe responder a las amenazas sin esperar al calendario político. Atribuir los ataques a un cálculo interno es una interpretación de sus críticos que deja de lado el riesgo que supone Irán."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "sin posición clara",
+     "argumento": "Ha pedido contención en Irán, pero no consta una valoración sobre la política interna de Estados Unidos."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Ha cuestionado los ataques y defendería el control parlamentario y el derecho internacional."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es cercano a Trump en muchas materias y tendería a respaldar su autoridad para actuar frente a Irán y Cuba."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Rechazaría los ataques a ambos países y apoyaría que el Congreso los limite."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Ha mantenido una oposición constante a las intervenciones militares de Estados Unidos."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: cambio de mayoría en el Congreso y declaraciones de Trump.",
+     "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es / The Guardian: análisis sobre los ataques y el nuevo Congreso.",
+     "url": "https://www.eldiario.es/internacional/theguardian/trump-arremete-iran-fuego-justificaciones-incoherentes-debilita-casa_129_13769885.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "United States Capitol",
+   "aviso": "Las fuentes de esta noticia son sobre todo análisis y opinión. Hemos separado los hechos de las interpretaciones.",
+   "id": "2ad08b8080",
+   "fecha": "2027-01-02T12:56:16+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "“No estamos buscando un acuerdo”: un Trump desatado reaviva el conflicto de Irán en vísperas de perder el control del Congreso:",
+     "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump lucha en Irán para no perder poder",
+     "url": "https://www.lavanguardia.com/internacional/20270102/11720867/trump-lucha-iran-perder.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "Trump arremete contra Irán con fuego y justificaciones incoherentes mientras su poder se debilita en casa",
+     "url": "https://www.eldiario.es/internacional/theguardian/trump-arremete-iran-fuego-justificaciones-incoherentes-debilita-casa_129_13769885.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Duele perder el poder",
+     "url": "https://www.eldebate.com/opinion/20270102/duele-perder-poder_497209.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 1,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/HINTON%281834%29_1.355_Capitol_of_the_United_States%2C_Washington.jpg/1280px-HINTON%281834%29_1.355_Capitol_of_the_United_States%2C_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Autor desconocido",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:HINTON(1834)_1.355_Capitol_of_the_United_States,_Washington.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump justifica el ataque a Irán por un supuesto plan con armas químicas y no aporta pruebas",
+   "entradilla": "El presidente de Estados Unidos afirmó en Truth Social que Teherán planeaba dispersar fentanilo en aerosol sobre grandes ciudades. Irán lo niega.",
+   "que_ha_pasado": [
+    "Trump publicó la acusación en un mensaje extenso en su red social, sin mostrar pruebas, según El País.",
+    "El secretario de Defensa, Pete Hegseth, dijo que los servicios de inteligencia indicaban planes para usar «armas químicas en ciudades estadounidenses».",
+    "La Guardia Revolucionaria iraní habla de «nuevas mentiras» y avisa de que su respuesta será «histórica».",
+    "Las informaciones recibidas no recogen ninguna verificación independiente de la acusación."
+   ],
+   "por_que_importa": "La acusación es el argumento con el que Washington defiende la reanudación de los ataques, y de su veracidad depende en parte su legitimidad.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "trump",
+    "irán",
+    "armas químicas",
+    "fentanilo",
+    "estados unidos"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Es la justificación oficial de una operación militar de gran alcance, aunque no es un hecho bélico nuevo y está sin verificar.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Una acusación tan grave debe ir acompañada de pruebas antes de bombardear, no después. El precedente de las armas de destrucción masiva de Irak obliga a pedir una verificación internacional.",
+    "centro": "La acusación puede ser cierta o no: hoy solo consta la palabra de una parte y el desmentido de la otra. Publicar los informes de inteligencia, aunque sea en parte, permitiría juzgarla.",
+    "derecha": "Un Gobierno no siempre puede revelar sus fuentes de inteligencia sin ponerlas en peligro. Si había un plan contra ciudades estadounidenses, actuar antes del ataque es una obligación de defensa."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Ha pedido contención y negociación real, y comparte la preocupación por el armamento iraní."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Ha cuestionado los ataques y pediría pruebas y respeto al derecho internacional."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Tendería a dar crédito a la amenaza del régimen iraní, aunque no consta una declaración sobre esta acusación."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Reclamaría pruebas y vería la acusación como un pretexto para la escalada."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Probablemente la compararía con los argumentos usados para la guerra de Irak."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: mensaje de Trump en Truth Social y ausencia de pruebas.",
+     "url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo: declaraciones de Pete Hegseth.",
+     "url": "https://www.elmundo.es/internacional/2027/01/02/6b38c8b5fdddff532d8b4579.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: respuesta de la Guardia Revolucionaria.",
+     "url": "https://www.20minutos.es/internacional/trump-justifica-ataque-iran-acusa-teheran-planear-atentados-con-fentanilo-aerosol-contra-grandes-ciudades_7079751_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "The Pentagon building",
+   "aviso": "Acusación sin verificar: Estados Unidos no ha mostrado pruebas e Irán la niega.",
+   "id": "195e8ba23a",
+   "fecha": "2027-01-02T12:56:26+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+     "url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Las justificaciones de Trump para la 'nueva' guerra con Irán: la amenaza de armas químicas y fentanilo aerosolizado",
+     "url": "https://www.elmundo.es/internacional/2027/01/02/6b38c8b5fdddff532d8b4579.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Trump justifica el ataque y acusa a Irán de planear atentados con fentanilo en aerosol contra grandes ciudades",
+     "url": "https://www.20minutos.es/internacional/trump-justifica-ataque-iran-acusa-teheran-planear-atentados-con-fentanilo-aerosol-contra-grandes-ciudades_7079751_0.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Trump dice que Irán quería rociar con fentanilo grandes ciudades",
+     "url": "https://www.libertaddigital.com/internacional/oriente-medio/2027-01-02/trump-dice-que-iran-queria-rociar-con-fentanilo-grandes-ciudades-7511770/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Pentagon_January_2008.jpg/1280px-The_Pentagon_January_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "David B. Gleason from Chicago, IL",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Centro Dramático Nacional y Teatros del Canal suspenden la venta de entradas por un ciberincidente",
+   "entradilla": "Las dos instituciones han parado temporalmente la venta por un incidente de ciberseguridad. El Centro Dramático Nacional lo sitúa en su empresa proveedora.",
+   "que_ha_pasado": [
+    "El Centro Dramático Nacional informó el viernes por la tarde de un incidente en «la empresa proveedora del servicio de ticketing».",
+    "Teatros del Canal, en Madrid, también ha suspendido la venta por un incidente de ciberseguridad.",
+    "Teatros del Canal asegura que sus equipos técnicos y de seguridad trabajan para restablecer los servicios.",
+    "Las informaciones recibidas no aclaran si ambos casos tienen el mismo origen ni si hay datos de clientes afectados."
+   ],
+   "por_que_importa": "Afecta a quienes quieran comprar entradas en estos teatros y muestra la dependencia de proveedores externos en servicios públicos.",
+   "categoria": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "teatro",
+    "centro dramático nacional",
+    "teatros del canal",
+    "entradas"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a los compradores de entradas de dos instituciones culturales y es temporal.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Los servicios públicos necesitan más inversión propia en ciberseguridad y menos dependencia de empresas externas. Cuando falla un proveedor, la Administración debe seguir garantizando el servicio.",
+    "centro": "Parar la venta mientras se investiga es una medida prudente. Falta saber qué ha fallado, si hay datos personales expuestos y qué exigían los contratos en materia de seguridad.",
+    "derecha": "Los incidentes afectan a instituciones de distintas administraciones, así que el problema es de gestión y de control. Hay que exigir responsabilidades al proveedor y resultados al gasto público en protección digital."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es: comunicado del Centro Dramático Nacional.",
+     "url": "https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: suspensión de la venta en Teatros del Canal.",
+     "url": "https://www.larazon.es/madrid/teatros-canal-suspende-venta-entradas-incidente-ciberseguridad_202701026b38e2aba7447d0a78d1ff9c.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Teatro María Guerrero Madrid",
+   "aviso": "No se ha confirmado si los dos incidentes están relacionados.",
+   "id": "14d69c8bce",
+   "fecha": "2027-01-02T12:56:28+00:00",
+   "fuentes": [
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "El Centro Dramático Nacional suspende la venta de entradas por un \"incidente de ciberseguridad\"",
+     "url": "https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "El Centro Dramático Nacional suspende la venta de entradas por un incidente de ciberseguridad",
+     "url": "https://www.20minutos.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-por-un-incidente-ciberseguridad_7079702_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Teatros del Canal suspende su venta de entradas por un incidente de ciberseguridad",
+     "url": "https://www.larazon.es/madrid/teatros-canal-suspende-venta-entradas-incidente-ciberseguridad_202701026b38e2aba7447d0a78d1ff9c.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Suspenden temporalmente la venta de entradas de Teatros del Canal por un incidente de ciberseguridad",
+     "url": "https://www.eldebate.com/cultura/20270102/suspenden-temporalmente-venta-entradas-teatros-canal-incidente-ciberseguridad_497377.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Madrid%2C_Teatro_Mar%C3%ADa_Guerrero_%28interior%29.jpg/1280px-Madrid%2C_Teatro_Mar%C3%ADa_Guerrero_%28interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Macarrones",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid,_Teatro_Mar%C3%ADa_Guerrero_(interior).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Un activista arroja pintura roja sobre «La noche estrellada» de Van Gogh en el MoMA de Nueva York",
+   "entradilla": "Ocurrió el viernes a las 15.30, hora local. La primera evaluación no detecta daños en el lienzo y el autor está bajo custodia policial.",
+   "que_ha_pasado": [
+    "El personal de seguridad del museo y la policía de Nueva York intervinieron de inmediato, según un portavoz del MoMA.",
+    "El cuadro, pintado en 1889, se ha retirado temporalmente de la exposición.",
+    "La acción era una protesta contra Israel, según El Debate.",
+    "La evaluación inicial no aprecia alteraciones en el estado del lienzo."
+   ],
+   "por_que_importa": "Afecta a una de las pinturas más conocidas del mundo y reabre el debate sobre las protestas en museos.",
+   "categoria": "cultura",
+   "etiquetas": [
+    "van gogh",
+    "moma",
+    "la noche estrellada",
+    "protesta",
+    "nueva york"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Gran repercusión simbólica, pero sin daños apreciados en la obra.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "La causa que motiva una protesta puede ser legítima y merecer atención aunque se discuta el método. Incluso entre quienes la comparten, muchos creen que poner en riesgo una obra de todos resta apoyos.",
+    "centro": "Se puede defender el derecho a protestar y rechazar que se haga sobre patrimonio común. Habrá que esperar a la evaluación completa del cuadro y a los cargos que se presenten.",
+    "derecha": "Atacar una obra de arte es vandalismo, sea cual sea la causa. El patrimonio debe protegerse con sanciones que disuadan de repetirlo y con más seguridad en los museos."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC: comunicado del MoMA sobre la intervención y la detención.",
+     "url": "https://www.abc.es/cultura/arte/vandalizan-moma-tesoros-noche-estrellada-van-gogh-20270102131609-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: evaluación inicial del lienzo.",
+     "url": "https://www.lavanguardia.com/cultura/20270102/11720854/activista-arroja-pintura-roja-sobre-noche-estrellada-gogh-moma.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Museum of Modern Art New York",
+   "aviso": null,
+   "id": "d88ff72350",
+   "fecha": "2027-01-02T12:56:40+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un activista arroja pintura roja sobre 'La noche estrellada' de Van Gogh en el MoMA",
+     "url": "https://www.lavanguardia.com/cultura/20270102/11720854/activista-arroja-pintura-roja-sobre-noche-estrellada-gogh-moma.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Vandalizan en el MoMA uno de sus tesoros, 'La noche estrellada' de Van Gogh",
+     "url": "https://www.abc.es/cultura/arte/vandalizan-moma-tesoros-noche-estrellada-van-gogh-20270102131609-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Un activista echa pintura roja sobre 'La noche estrellada' de Van Gogh en el MoMA de Nueva York",
+     "url": "https://www.20minutos.es/internacional/un-activista-echa-pintura-roja-sobre-noche-estrellada-van-gogh-moma-nueva-york-protesta-por-gaza_7079735_0.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Un activista arroja pintura roja contra 'La noche estrellada' de Van Gogh en el MoMA para protestar contra Israel",
+     "url": "https://www.eldebate.com/cultura/20270102/activista-arroja-pintura-roja-contra-noche-estrellada-gogh-moma-protestar-contra-israel_497281.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/The_staff_of_the_Museum_of_Modern_Art_in_1937_in_front_of_the_museum_on_West_53rd_Street.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Creator:Soichi Sunami",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:The_staff_of_the_Museum_of_Modern_Art_in_1937_in_front_of_the_museum_on_West_53rd_Street.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "María Jesús Montero dice que prefiere que una mujer suceda a Pedro Sánchez al frente del PSOE",
+   "entradilla": "La líder del PSOE andaluz cree que Sánchez, que dejó la Secretaría General tras la derrota del 29 de noviembre, seguirá «en segundo plano».",
+   "que_ha_pasado": [
+    "Sánchez dimitió como secretario general del PSOE tras perder las elecciones generales y sigue como presidente del Gobierno en funciones.",
+    "Montero expresó su preferencia por que la próxima Secretaría General la ocupe una mujer.",
+    "Dijo que lo fundamental es hacer «desde el primer momento» una oposición «firme, contundente» al Gobierno que pudieran formar PP y Vox.",
+    "Una comisión gestora presidida por Francina Armengol dirige ahora el partido."
+   ],
+   "por_que_importa": "El próximo liderazgo del PSOE marcará la estrategia de uno de los dos grandes partidos del país.",
+   "categoria": "politica",
+   "etiquetas": [
+    "psoe",
+    "maría jesús montero",
+    "pedro sánchez",
+    "sucesión",
+    "liderazgo"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Es una opinión sobre un proceso interno de partido, con posible efecto en la política nacional.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Que una mujer dirija el PSOE por primera vez sería coherente con su defensa de la igualdad. Lo urgente es reorganizarse para ofrecer una oposición útil y una alternativa de gobierno.",
+    "centro": "Expresar una preferencia es legítimo, pero decidirán los procedimientos del partido. Falta conocer a las personas candidatas, el calendario y qué balance hace el PSOE de su derrota.",
+    "derecha": "La persona que lidere el partido debería elegirse por su mérito y su proyecto, no por su sexo. Antes que el relevo, el PSOE debería asumir responsabilidades por los años de Gobierno y por el resultado electoral."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "sin posición clara",
+     "argumento": "Es un asunto interno de otro partido; probablemente pediría que el relevo suponga un cambio respecto a la etapa de Sánchez."
+    },
+    {
+     "partido": "psoe",
+     "postura": "con matices",
+     "argumento": "Es la opinión de una dirigente; el partido tiene que decidir su liderazgo por sus propios cauces."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Suele rechazar que el sexo sea un criterio para elegir cargos."
+    },
+    {
+     "partido": "sumar",
+     "postura": "sin posición clara",
+     "argumento": "Comparte el objetivo de más mujeres en puestos de liderazgo, pero no le corresponde decidir en otro partido."
+    },
+    {
+     "partido": "podemos",
+     "postura": "sin posición clara",
+     "argumento": "Defiende liderazgos de mujeres, aunque pondría el foco en el cambio de políticas del PSOE."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: declaraciones de María Jesús Montero.",
+     "url": "https://www.europapress.es/andalucia/noticia-montero-cree-sanchez-seguira-segundo-plano-dimision-desea-le-suceda-mujer-lider-psoe-20270102102951.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: declaraciones sobre la tarea de oposición.",
+     "url": "https://www.larazon.es/andalucia/montero-cree-que-sanchez-seguira-segundo-plano-dimision-desea-que-suceda-mujer-como-lider-psoe_202701026b38c742a7447d0a78d1f0db.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "hito",
+    "titulo": "Relevo de Pedro Sánchez en la Secretaría General del PSOE",
+    "motivo": "Permite seguir quién le sucede, con qué proyecto y en qué plazos tras la derrota del 29 de noviembre."
+   },
+   "busqueda_imagen": "Sede PSOE Ferraz",
+   "aviso": null,
+   "id": "1a73edab3f",
+   "fecha": "2027-01-02T12:56:52+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Montero cree que Sánchez seguirá \"en segundo plano\" tras su dimisión y desea que le suceda una mujer como líder del PSOE",
+     "url": "https://www.europapress.es/andalucia/noticia-montero-cree-sanchez-seguira-segundo-plano-dimision-desea-le-suceda-mujer-lider-psoe-20270102102951.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Montero ve a Sánchez «en segundo plano» y afirma que prefiere una mujer al frente del PSOE",
+     "url": "https://theobjective.com/espana/politica/2027-01-02/montero-sanchez-mujer-psoe/"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Montero cree que Sánchez seguirá \"en segundo plano\" tras su dimisión y desea que le suceda una mujer como líder del PSOE",
+     "url": "https://www.larazon.es/andalucia/montero-cree-que-sanchez-seguira-segundo-plano-dimision-desea-que-suceda-mujer-como-lider-psoe_202701026b38c742a7447d0a78d1f0db.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Montero pide que una mujer suceda a Sánchez al frente del PSOE",
+     "url": "https://www.eldebate.com/espana/andalucia/20270102/montero-pide-mujer-suceda-pedro-sanchez-frente-psoe_497343.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sede_PSOE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Petronas",
+    "licencia": "CC BY-SA 1.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/1.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Sede_PSOE.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La Guardia Civil detiene a 31 personas por títulos falsos para trabajar en el puerto de Algeciras",
+   "entradilla": "La operación School investiga la presunta falsificación de documentos para acceder a empleos de estibador.",
+   "que_ha_pasado": [
+    "Entre los documentos hay títulos de la ESO que sus supuestos titulares no habían obtenido, según La Vanguardia.",
+    "También se investigan expedientes académicos y certificados de antecedentes penales presuntamente falsificados o manipulados.",
+    "La investigación empezó a partir de una operación contra el narcotráfico.",
+    "Las 31 personas están detenidas por su presunta implicación en la falsificación o el uso de los documentos."
+   ],
+   "por_que_importa": "Afecta a la igualdad entre aspirantes a un empleo y a la seguridad en el puerto de Algeciras.",
+   "categoria": "sucesos",
+   "etiquetas": [
+    "algeciras",
+    "guardia civil",
+    "puerto",
+    "falsificación",
+    "estibadores"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Afecta a un colectivo y a un territorio concretos, con relevancia para la seguridad portuaria.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "The Objective: operación «School» de la Guardia Civil.",
+     "url": "https://theobjective.com/sociedad/suceso/2027-01-02/detenidas-personas-falsificar-titulos/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Sur / Diario de Sevilla: tipos de documentos investigados.",
+     "url": "https://www.europasur.es/algeciras/guardia-civil-fraude-trabajo-estibador-algeciras_0_2008859283.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos: origen de la investigación en una operación contra el narcotráfico.",
+     "url": "https://www.20minutos.es/andalucia/cadiz/detenidas-31-personas-que-falsificaron-titulos-para-trabajar-puerto-algeciras_7079746_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Puerto de Algeciras",
+   "aviso": "Las personas detenidas son presuntas responsables; no hay sentencia.",
+   "id": "7ce4c84351",
+   "fecha": "2027-01-02T12:57:04+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "31 detenidos por falsificar títulos para trabajar en el puerto de Algeciras",
+     "url": "https://www.lavanguardia.com/sucesos/20270102/11720850/31-detenidos-falsificar-titulos-trabajar-puerto-algeciras.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Detenidas 31 personas que falsificaron títulos para trabajar en el puerto de Algeciras",
+     "url": "https://www.20minutos.es/andalucia/cadiz/detenidas-31-personas-que-falsificaron-titulos-para-trabajar-puerto-algeciras_7079746_0.html"
+    },
+    {
+     "fuente": "theobjective",
+     "nombre": "The Objective",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Detenidas 31 personas por falsificar títulos para trabajar como estibadores en Algeciras",
+     "url": "https://theobjective.com/sociedad/suceso/2027-01-02/detenidas-personas-falsificar-titulos/"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La Guardia Civil destapa con 31 detenidos un fraude masivo para conseguir trabajo como estibador en Algeciras",
+     "url": "https://www.europasur.es/algeciras/guardia-civil-fraude-trabajo-estibador-algeciras_0_2008859283.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Puerto_de_la_bahia_de_Algeciras.jpg/1280px-Puerto_de_la_bahia_de_Algeciras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Adam Cli",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Puerto_de_la_bahia_de_Algeciras.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Muere el economista Julio Segura, expresidente de la CNMV",
+   "entradilla": "Segura presidió la Comisión Nacional del Mercado de Valores y fue vocal del Banco de España. La noticia se conoció el 1 de enero.",
+   "que_ha_pasado": [
+    "Presidió la CNMV, el organismo que supervisa los mercados de valores en España.",
+    "También fue vocal del Banco de España.",
+    "La Vanguardia le atribuye la modernización de la CNMV.",
+    "El País destaca en un artículo de opinión su influencia en distintos ámbitos durante medio siglo."
+   ],
+   "por_que_importa": "Ocupó puestos clave en la supervisión financiera, que protege a inversores y ahorradores.",
+   "categoria": "economia",
+   "etiquetas": [
+    "julio segura",
+    "cnmv",
+    "banco de españa",
+    "economistas",
+    "obituario"
+   ],
+   "impacto": 3,
+   "impacto_motivo": "Pérdida destacada en el ámbito económico, sin efectos prácticos directos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia: fallecimiento y cargos de Julio Segura.",
+     "url": "https://www.lavanguardia.com/economia/20270101/11720607/fallece-julio-seguro-expresidente-cnmv.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País: artículo de opinión sobre su trayectoria.",
+     "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Banco de España Madrid",
+   "aviso": null,
+   "id": "b6d91cdbbe",
+   "fecha": "2027-01-02T12:57:16+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Julio Segura, el “economista total”",
+     "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Fallece Julio Segura, el economista que modernizó la CNMV",
+     "url": "https://www.lavanguardia.com/economia/20270101/11720607/fallece-julio-seguro-expresidente-cnmv.html"
+    },
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Julio Segura, el “economista total”",
+     "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Banco_de_Espa%C3%B1a_%2801-01-1878%29_Miguel_de_Cervantes%2C_billete_de_1.000_pesetas%2C_anverso.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "autor": "Grabador: Federico Navarrete y Fos",
+    "licencia": "Public domain",
+    "licencia_url": null,
+    "origen": "https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(01-01-1878)_Miguel_de_Cervantes,_billete_de_1.000_pesetas,_anverso.png"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Armengol ve «urgente» frenar la escalada en Oriente Próximo y pide proteger a los españoles en Irán",
+   "entradilla": "La presidenta de la gestora del PSOE se pronunció este sábado tras los ataques entre Estados Unidos e Israel, por un lado, e Irán, por otro.",
+   "que_ha_pasado": [
+    "Armengol mostró su «preocupación» por los españoles que están en Irán y pidió darles «toda la asistencia, información y protección necesarias».",
+    "Afirmó: «No podemos aceptar que la fuerza sustituya al derecho internacional».",
+    "Antonio Maíllo, de Izquierda Unida, denunció los bombardeos de Estados Unidos e Israel y pidió una respuesta de la comunidad internacional.",
+    "El presidente del PP, Alberto Núñez Feijóo, también ha pedido «contención» este sábado."
+   ],
+   "por_que_importa": "Fija la posición del partido del Gobierno en funciones ante una crisis que afecta a los españoles en la zona.",
+   "categoria": "politica",
+   "etiquetas": [
+    "armengol",
+    "psoe",
+    "irán",
+    "derecho internacional",
+    "oriente próximo"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Es una declaración, no una decisión, pero procede del partido del Gobierno en funciones sobre una crisis internacional grave.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "El derecho internacional debe aplicarse a todos, también a los aliados. Frenar los ataques y proteger a la población civil es la prioridad, y España puede impulsar una respuesta europea.",
+    "centro": "La petición de desescalada coincide en lo esencial con la de Feijóo, y eso facilita una posición común. Falta concretar qué medidas se toman para los españoles en Irán y qué se propone sobre el programa nuclear.",
+    "derecha": "Proteger a los españoles es prioritario, pero la condena no puede ser solo hacia un lado. Hay que recordar la responsabilidad del régimen iraní y mantener la confianza de los aliados."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Coincide en evitar la escalada, pero subraya que Irán no debe tener armas nucleares."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Es la posición de la presidenta de su gestora: desescalada, derecho internacional y protección de los españoles."
+    },
+    {
+     "partido": "vox",
+     "postura": "en contra",
+     "argumento": "Probablemente criticaría que no se ponga el foco en la amenaza del régimen iraní."
+    },
+    {
+     "partido": "sumar",
+     "postura": "a favor",
+     "argumento": "Comparte la apelación al derecho internacional y pediría una condena más explícita de los bombardeos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "con matices",
+     "argumento": "Apoyaría frenar la escalada, pero exigiría medidas concretas frente a Estados Unidos e Israel."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press: declaraciones de Francina Armengol.",
+     "url": "https://www.europapress.es/nacional/noticia-armengol-ve-urgente-frenar-escalada-militar-oriente-proximo-muestra-preocupacion-espanoles-iran-20270102103115.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón: declaraciones de Armengol y de Maíllo.",
+     "url": "https://www.larazon.es/espana/armengol-urgente-frenar-escalada-militar-oriente-proximo-muestra-preocupacion-espanoles-iran_202701026b38d348182d56027dc01cb2.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Debate: declaración sobre el derecho internacional.",
+     "url": "https://www.eldebate.com/espana/20270102/armengol-urge-frenar-escalada-militar-oriente-proximo-no-podemos-aceptar-fuerza-sustituya-derecho-internacional_497317.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Congreso de los Diputados",
+   "aviso": null,
+   "id": "850c760d73",
+   "fecha": "2027-01-02T12:57:28+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Armengol ve \"urgente\" frenar la escalada militar en Oriente Próximo y muestra su preocupación por los españoles en Irán",
+     "url": "https://www.europapress.es/nacional/noticia-armengol-ve-urgente-frenar-escalada-militar-oriente-proximo-muestra-preocupacion-espanoles-iran-20270102103115.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Armengol ve \"urgente\" frenar la escalada militar en Oriente Próximo y muestra su preocupación por los españoles en Irán",
+     "url": "https://www.larazon.es/espana/armengol-urgente-frenar-escalada-militar-oriente-proximo-muestra-preocupacion-espanoles-iran_202701026b38d348182d56027dc01cb2.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Armengol urge a frenar la escalada militar en Oriente Próximo: «No podemos aceptar que la fuerza sustituya al derecho internacional»",
+     "url": "https://www.eldebate.com/espana/20270102/armengol-urge-frenar-escalada-militar-oriente-proximo-no-podemos-aceptar-fuerza-sustituya-derecho-internacional_497317.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-_Congreso_de_los_Diputados_01.jpg/1280px-Madrid_-_Congreso_de_los_Diputados_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Selbymay",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Congreso_de_los_Diputados_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Dos canales autonómicos registran un 0,0 % de audiencia en las campanadas y Antena 3 lidera",
+   "entradilla": "Los datos corresponden al minuto de las uvas de Nochevieja. Antena 3 recupera el primer puesto con Cristina Pedroche y Alberto Chicote.",
+   "que_ha_pasado": [
+    "Dos canales autonómicos marcaron un 0,0 % de cuota de pantalla y cero espectadores en el momento de las uvas.",
+    "Antena 3 fue la cadena más vista de la Nochevieja.",
+    "Las cifras entre las principales cadenas fueron muy ajustadas, según AS.",
+    "Los resúmenes recibidos no indican el nombre de los dos canales."
+   ],
+   "por_que_importa": "Muestra cómo se repartió la audiencia en una de las noches con más público del año.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "campanadas",
+    "audiencias",
+    "antena 3",
+    "televisión",
+    "nochevieja"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad televisiva sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo: audiencias de las campanadas.",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20270102/1004269059/dos-cadenas-television-hicieron-0-0-audiencia-campanadas-2027-espectador-dct.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "AS: datos de los canales autonómicos.",
+     "url": "https://as.com/tikitakas/television/las-campanadas-dejan-un-dato-insolito-dos-cadenas-con-0-espectadores-y-un-00-de-audiencia-f202701-n/"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Puerta del Sol reloj",
+   "aviso": "Un 0,0 % es una estimación de audiencia por muestra: no prueba que nadie viera esos canales.",
+   "id": "601c99f8a4",
+   "fecha": "2027-01-02T12:57:30+00:00",
+   "fuentes": [
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Las Campanadas dejan un dato insólito: dos cadenas con 0 espectadores y un 0,0% de audiencia",
+     "url": "https://as.com/tikitakas/television/las-campanadas-dejan-un-dato-insolito-dos-cadenas-con-0-espectadores-y-un-00-de-audiencia-f202701-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Dos cadenas de televisión hicieron un 0,0% de audiencia en las campanadas 2027: ni un solo espectador",
+     "url": "https://www.mundodeportivo.com/elotromundo/television/20270102/1004269059/dos-cadenas-television-hicieron-0-0-audiencia-campanadas-2027-espectador-dct.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 0
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/113_Casa_Goya-Mariategui%2C_Carrera_de_San_Jer%C3%B3nimo_2_%28Madrid%29%2C_des_de_la_Puerta_del_Sol.jpg/1280px-113_Casa_Goya-Mariategui%2C_Carrera_de_San_Jer%C3%B3nimo_2_%28Madrid%29%2C_des_de_la_Puerta_del_Sol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Enric",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:113_Casa_Goya-Mariategui,_Carrera_de_San_Jer%C3%B3nimo_2_(Madrid),_des_de_la_Puerta_del_Sol.jpg"
    },
    "generado_por": "claude-suscripcion"
   }
