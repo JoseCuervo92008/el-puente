@@ -1,1190 +1,6 @@
 {
- "actualizado": "2027-01-01T20:34:58+00:00",
+ "actualizado": "2027-01-02T07:04:49+00:00",
  "noticias": [
-  {
-   "titular": "Una explosión en una vivienda de Carabanchel, en Madrid, deja nueve heridos, cuatro de ellos policías",
-   "entradilla": "La explosión ocurrió hacia las 20:00 del miércoles 30 de diciembre en la calle Mercedes Arteaga. Una mujer fue trasladada al hospital y el resto recibió atención en el lugar.",
-   "que_ha_pasado": [
-    "La explosión y el incendio posterior afectaron a tres viviendas (El Debate).",
-    "Entre los nueve heridos hay cuatro policías (La Vanguardia, La Razón) y dos menores (El Debate).",
-    "Una mujer con un traumatismo craneoencefálico moderado y quemaduras leves fue llevada al Hospital de Getafe (La Razón, Libertad Digital).",
-    "Los bomberos rescataron a cinco vecinos: cuatro del piso afectado y uno de la quinta planta (El País)."
-   ],
-   "por_que_importa": "Afecta a los vecinos del edificio y a los agentes que intervinieron. Las informaciones consultadas no indican la causa de la explosión.",
-   "categoria": "sucesos",
-   "etiquetas": [
-    "madrid",
-    "carabanchel",
-    "explosión",
-    "bomberos",
-    "policía"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Suceso con nueve heridos, limitado a un edificio.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, 30-12-2026: rescate de cinco vecinos y personas intoxicadas por humo.",
-     "url": "https://elpais.com/espana/madrid/2026-12-30/una-explosion-en-una-vivienda-de-madrid-deja-nueve-intoxicados-por-humo-y-una-mujer-hospitalizada.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia, 30-12-2026: hora, lugar y número de heridos.",
-     "url": "https://www.lavanguardia.com/local/madrid/20261230/11719855/nueve-heridos-cuatro-policias-explosion-vivienda-madrid.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El Debate, 30-12-2026: tres viviendas afectadas y dos menores entre los heridos.",
-     "url": "https://www.eldebate.com/espana/madrid/20261230/explosion-e-incendio-carabanchel-deja-nueve-heridos-entre-ellos-cuatro-policias-dos-menores-afecta-tres-viviendas_496834.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Libertad Digital, 31-12-2026: traslado de una mujer al Hospital de Getafe.",
-     "url": "https://www.libertaddigital.com/madrid/2026-12-31/nueve-heridos-entre-ellos-cuatro-policias-en-una-explosion-en-una-vivienda-de-carabanchel-7511386/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Bomberos Madrid camión",
-   "aviso": "Los medios describen el balance de forma distinta: El País habla de nueve intoxicados por humo y una mujer hospitalizada; los demás, de nueve heridos en total.",
-   "id": "f8d7b34323",
-   "fecha": "2026-12-31T06:55:56+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Una explosión en una vivienda de Madrid deja nueve intoxicados por humo y una mujer hospitalizada",
-     "url": "https://elpais.com/espana/madrid/2026-12-30/una-explosion-en-una-vivienda-de-madrid-deja-nueve-intoxicados-por-humo-y-una-mujer-hospitalizada.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Nueve heridos, cuatro de ellos policías, en una explosión en una vivienda en Madrid",
-     "url": "https://www.lavanguardia.com/local/madrid/20261230/11719855/nueve-heridos-cuatro-policias-explosion-vivienda-madrid.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Nueve heridos, cuatro de ellos policías, en una explosión en Madrid",
-     "url": "https://www.larazon.es/madrid/nueve-heridos-cuatro-ellos-policias-explosion-madrid_202612306b358373e379b114e4e94601.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Una explosión e incendio en Carabanchel deja nueve heridos, entre ellos cuatro policías y dos menores, y afecta a tres viviendas",
-     "url": "https://www.eldebate.com/espana/madrid/20261230/explosion-e-incendio-carabanchel-deja-nueve-heridos-entre-ellos-cuatro-policias-dos-menores-afecta-tres-viviendas_496834.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Nueve heridos, entre ellos cuatro policías, en una explosión en una vivienda de Carabanchel",
-     "url": "https://www.libertaddigital.com/madrid/2026-12-31/nueve-heridos-entre-ellos-cuatro-policias-en-una-explosion-en-una-vivienda-de-carabanchel-7511386/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 3
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Museo_de_los_Bomberos_de_Madrid_%284487381660%29.jpg/1280px-Museo_de_los_Bomberos_de_Madrid_%284487381660%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Contando Estrelas from Vigo, España / Spain",
-    "licencia": "CC BY-SA 2.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Museo_de_los_Bomberos_de_Madrid_(4487381660).jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La San Silvestre Vallecana reúne hoy a 42.000 corredores en Madrid, con cortes de tráfico",
-   "entradilla": "La carrera popular de 10 kilómetros se celebra este jueves 31 de diciembre entre el Bernabéu y Vallecas. Es la primera edición sin su creador, Sabugueiro.",
-   "que_ha_pasado": [
-    "Participan 42.000 atletas entre la prueba popular y la de élite (Marca).",
-    "El recorrido popular tiene 10 kilómetros y une dos estadios de fútbol de la capital (ABC).",
-    "En la élite figuran, entre otros, Jimmy Gressier, Klara Luka, Marta García, Jesús Ramos y Laura Luengo (Marca).",
-    "Hay calles cortadas al tráfico durante el día; las primeras restricciones empezaron el miércoles (El Confidencial).",
-    "Decenas de localidades de Aragón celebran también su propia San Silvestre (Heraldo de Aragón)."
-   ],
-   "por_que_importa": "Quien se mueva hoy por Madrid debe contar con calles cortadas. Es una de las carreras populares más multitudinarias de España.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "san silvestre vallecana",
-    "atletismo",
-    "madrid",
-    "tráfico",
-    "nochevieja"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Moviliza a 42.000 corredores y altera el tráfico de Madrid durante un día.",
-   "ambito": "local",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El Confidencial, 31-12-2026: horarios, zonas y calles cortadas.",
-     "url": "https://www.elconfidencial.com/espana/madrid/2026-12-31/1qrt-cortes-trafico-madrid-hoy-nochevieja-san-silvestre-calles-horarios_4494756/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "ABC, 31-12-2026: recorrido de la prueba popular.",
-     "url": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Marca, 30-12-2026: participantes y recuerdo a su creador.",
-     "url": "https://www.marca.com/atletismo/san-silvestre-vallecana/2026/12/30/san-silvestre-2026-memoria-sabugueiro.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Heraldo de Aragón, 30-12-2026: guía de las San Silvestre aragonesas.",
-     "url": "https://www.heraldo.es/noticias/deportes/2026/12/30/guia-todas-las-san-silvestre-aragonesas-horarios-recorridos-localidades-2080845.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "San Silvestre Vallecana",
-   "aviso": null,
-   "id": "5d6d372efb",
-   "fecha": "2026-12-31T06:55:57+00:00",
-   "fuentes": [
-    {
-     "fuente": "elconfidencial",
-     "nombre": "El Confidencial",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Cortes de tráfico en Madrid, hoy 31 de diciembre, por la San Silvestre Vallecana en Nochevieja: horarios, zonas y calles afectadas",
-     "url": "https://www.elconfidencial.com/espana/madrid/2026-12-31/1qrt-cortes-trafico-madrid-hoy-nochevieja-san-silvestre-calles-horarios_4494756/"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Recorrido de la San Silvestre Vallecana",
-     "url": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Guía de todas las San Silvestre aragonesas: horarios, recorridos y localidades",
-     "url": "https://www.heraldo.es/noticias/deportes/2026/12/30/guia-todas-las-san-silvestre-aragonesas-horarios-recorridos-localidades-2080845.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Recorrido de la San Silvestre Vallecana 2026 en 3D: del Bernabéu a Vallecas kilómetro a kilómetro",
-     "url": "https://www.elespanol.com/deportes/otros-deportes/20261230/recorrido-san-silvestre-vallecana-bernabeu-vallecas-kilometro/1003744491455_32.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "San Silvestre Vallecana: adiós a 2026 a zancadas, la tradición que une deporte y ocio",
-     "url": "https://www.larazon.es/madrid/san-silvestre-vallecana-adios-2026-zancadas-tradicion-que-une-deporte-ocio_202612316b35a91dca3ee244ee10c006.html"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "San Silvestre 2026: por la memoria de Sabugueiro",
-     "url": "https://www.marca.com/atletismo/san-silvestre-vallecana/2026/12/30/san-silvestre-2026-memoria-sabugueiro.html"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "2026: el año histórico para el cine español",
-     "url": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Madrid despide el año con 42.000 corredores en la San Silvestre Vallecana, que incorpora una novedad histórica en su edición de 2026",
-     "url": "https://www.eldiario.es/spin/deportes/madrid-despide-ano-42-000-corredores-san-silvestre-vallecana-incorpora-novedad-historica-edicion-2026-pm_1_13767632.html"
-    },
-    {
-     "fuente": "xataka",
-     "nombre": "Xataka",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "En 1913, un periodista inglés desató una de las \"adicciones\" más raras de la historia. En 2026, Xataka se suma a ella para celebrar el fin de año",
-     "url": "https://www.xataka.com/otros/1913-periodista-ingles-desato-adicciones-raras-historia-2026-xataka-se-suma-a-ella-para-celebrar-fin-ano"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El 2026, un año para la historia del deporte español: la segunda estrella, el décimo de Márquez, Alcaraz completa el Grand Slam...",
-     "url": "https://www.20minutos.es/deportes/2026-un-ano-para-historia-deporte-espanol-segunda-estrella-decimo-marquez-alcaraz-completa-grand-slam_7076664_0.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "El extraterrestre y la emperatriz conquistan Vallecas",
-     "url": "https://as.com/masdeporte/atletismo/el-extraterrestre-y-la-emperatriz-conquistan-vallecas-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Marta García logra el triplete de victorias en la San Silvestre Vallecana 2026",
-     "url": "https://www.mundodeportivo.com/running/20261231/1004268773/marta-garcia-logra-triplete-victorias-san-silvestre-vallecana-2026.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Miles de corredores toman las calles de Valencia en la San Silvestre",
-     "url": "https://www.lasprovincias.es/sociedad/a-la-carrera/miles-corredores-toman-calles-valencia-san-silvestre-20261230211752-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 2,
-    "centro": 7,
-    "derecha": 4
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El empleo público sube en casi 70.000 personas en un año y llega a 3,7 millones de trabajadores",
-   "entradilla": "El dato es del tercer trimestre de 2026 y procede de una nueva estadística de Hacienda. Es la primera que cuenta de forma homogénea a quienes trabajan en administraciones y empresas públicas.",
-   "que_ha_pasado": [
-    "Las administraciones y empresas públicas sumaban 3,7 millones de trabajadores en el tercer trimestre (El País).",
-    "Son casi 70.000 más que un año antes (El País).",
-    "Hacienda estrena con estos datos una estadística que permite comparar todas las administraciones con el mismo criterio (El País).",
-    "En Castilla y León hay 226.542 empleados públicos, un 1,39 % más que hace un año (La Razón).",
-    "La administración autonómica concentra el 54,8 % de los trabajadores públicos en esa comunidad (La Razón)."
-   ],
-   "por_que_importa": "El empleo público sostiene servicios como la sanidad y la educación, y se paga con impuestos. Una estadística homogénea permite debatir su tamaño con datos comparables.",
-   "categoria": "economia",
-   "etiquetas": [
-    "empleo público",
-    "ministerio de hacienda",
-    "administraciones públicas",
-    "castilla y león",
-    "estadística"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta a 3,7 millones de trabajadores y al gasto público, aunque el dato no cambia ninguna norma.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Más plantilla pública puede significar más médicos, profesores y cuidadores, y menos listas de espera. El dato debe leerse junto a las necesidades de una población que crece y envejece.",
-    "centro": "La cifra total no dice si el aumento está justificado: falta saber en qué servicios se ha contratado y con qué resultados. Disponer de una estadística homogénea es un avance para poder evaluarlo.",
-    "derecha": "Cada puesto público es un gasto estable que pagan familias y empresas. Antes de ampliar plantillas conviene medir la productividad, eliminar duplicidades y reforzar solo los servicios esenciales."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Probablemente pedirá revisar la eficiencia del gasto y dar prioridad a servicios como la sanidad; también gobierna comunidades que contratan personal público."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Previsiblemente presentará el aumento como un refuerzo de los servicios públicos y destacará la transparencia de la nueva estadística."
-    },
-    {
-     "partido": "vox",
-     "postura": "en contra",
-     "argumento": "Suele defender una administración más pequeña y criticar las duplicidades del Estado autonómico."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Defiende ampliar las plantillas públicas y reducir la temporalidad."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Defiende reforzar los servicios públicos con más personal y gestión directa."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "datos",
-     "descripcion": "Nueva estadística de empleo público del Ministerio de Hacienda, tercer trimestre de 2026. No hemos tenido acceso al documento; se conoce por la prensa.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, 30-12-2026: total de empleados públicos y aumento anual.",
-     "url": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 30-12-2026: datos de Castilla y León.",
-     "url": "https://www.larazon.es/castilla-y-leon/castilla-leon-alcanza-tercer-trimestre-ano-226542-empleados-publicos-139-mas-que-hace-ano_202612306b355139187d0d4959c48d6b.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Ministerio de Hacienda Madrid",
-   "aviso": null,
-   "id": "f0509ba809",
-   "fecha": "2026-12-31T06:55:57+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-     "url": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-     "url": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Castilla y León alcanza en el tercer trimestre del año los 226.542 empleados públicos, un 1,39% más que hace un año",
-     "url": "https://www.larazon.es/castilla-y-leon/castilla-leon-alcanza-tercer-trimestre-ano-226542-empleados-publicos-139-mas-que-hace-ano_202612306b355139187d0d4959c48d6b.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Al menos 52 mujeres han sido asesinadas por sus parejas o exparejas en España en 2026",
-   "entradilla": "El balance del año suma también tres menores asesinados en crímenes vicarios. Más de la mitad de las mujeres murieron a manos de su expareja o de una pareja en fase de ruptura.",
-   "que_ha_pasado": [
-    "Al menos 52 mujeres han sido asesinadas este año por sus parejas o exparejas (elDiario.es, 20minutos, La Razón).",
-    "Tres menores, de 3, 10 y 12 años, fueron víctimas de crímenes vicarios (elDiario.es).",
-    "El 55,8 % de las mujeres fueron asesinadas por su expareja o pareja en fase de ruptura (La Razón).",
-    "La primera víctima del año fue Pilar, de 38 años, asesinada el 4 de enero en Quesada, Jaén (elDiario.es).",
-    "2026 cierra como uno de los años con más víctimas de la última década (20minutos)."
-   ],
-   "por_que_importa": "Equivale a una mujer asesinada por semana. El dato de las rupturas señala un momento de especial riesgo en el que centrar la protección.",
-   "categoria": "sociedad",
-   "etiquetas": [
-    "violencia de género",
-    "violencia vicaria",
-    "balance 2026",
-    "protección a las víctimas"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "Es un problema social grave y persistente que afecta a la seguridad de las mujeres y de sus hijos en todo el país.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Estos asesinatos tienen una raíz común en la desigualdad y el control sobre las mujeres. Piden más recursos especializados, educación en igualdad y una respuesta firme frente a quienes niegan el problema.",
-    "centro": "La cifra obliga a revisar qué falla en la protección, sobre todo durante las rupturas. Falta saber cuántas víctimas habían denunciado y qué medidas tenían para decidir qué corregir.",
-    "derecha": "La prioridad es proteger a las víctimas y castigar con dureza a los agresores. Tras años de leyes y presupuesto, toca evaluar qué medidas funcionan y corregir las que no evitan muertes."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Apoya la lucha contra la violencia de género y probablemente pedirá evaluar la eficacia de los sistemas de protección."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Previsiblemente defenderá mantener y reforzar las leyes y los recursos específicos contra la violencia de género."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Condena los asesinatos, pero rechaza la legislación específica de género y suele pedir penas más duras para cualquier agresor."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Defiende más recursos de prevención, atención y educación en igualdad."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Pide más recursos y cambios en la justicia para proteger a las mujeres y a sus hijos."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "elDiario.es, 30-12-2026: número de víctimas, menores asesinados y nombres.",
-     "url": "https://www.eldiario.es/sociedad/son-nombres-victimas-violencia-machista-2026_1_13766547.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos, 31-12-2026: comparación con la última década.",
-     "url": "https://www.20minutos.es/nacional/una-mujer-asesinada-cada-semana-2026-violencia-machista-persiste-mientras-crece-su-normalizacion-entre-los-jovenes_7078273_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 30-12-2026: porcentaje de casos en fase de ruptura.",
-     "url": "https://www.larazon.es/sociedad/balance-violencia-machista-2026-menos-52-mujeres-asesinadas_202612306b351c13a7447d0a78cef5fa.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "minuto silencio violencia género",
-   "aviso": "Son cifras de prensa a 30 y 31 de diciembre, dadas como «al menos». El balance oficial puede variar. La postura de cada partido se refiere a mantener políticas específicas contra la violencia de género.",
-   "id": "46473c52e3",
-   "fecha": "2026-12-31T06:55:57+00:00",
-   "fuentes": [
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Estos son los nombres de las víctimas de violencia machista de 2026",
-     "url": "https://www.eldiario.es/sociedad/son-nombres-victimas-violencia-machista-2026_1_13766547.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Una mujer asesinada cada semana en 2026: la violencia machista persiste y crece su normalización entre jóvenes",
-     "url": "https://www.20minutos.es/nacional/una-mujer-asesinada-cada-semana-2026-violencia-machista-persiste-mientras-crece-su-normalizacion-entre-los-jovenes_7078273_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El balance de la violencia machista en 2026: al menos 52 mujeres asesinadas",
-     "url": "https://www.larazon.es/sociedad/balance-violencia-machista-2026-menos-52-mujeres-asesinadas_202612306b351c13a7447d0a78cef5fa.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Telecinco cancela «Vamos a ver», el programa de Patricia Pardo, después de Navidad",
-   "entradilla": "La cadena dejará de emitir el programa cuando terminen las fiestas. Lo sustituirá «Forum: La vida a juicio».",
-   "que_ha_pasado": [
-    "«Vamos a ver» dejará de emitirse después de Navidad (20minutos, AS).",
-    "Su lugar lo ocupará «Forum: La vida a juicio» (20minutos, AS).",
-    "Patricia Pardo dijo: «No estoy en mi mejor momento, igual que este programa» (Las Provincias).",
-    "Telecinco cierra 2026 con su mínimo histórico anual de audiencia y sin ningún mes por encima del 10 % de cuota (Mundo Deportivo)."
-   ],
-   "por_que_importa": "Afecta a la audiencia y al equipo del programa. Forma parte de los cambios de Telecinco para recuperar espectadores.",
-   "categoria": "corazon",
-   "etiquetas": [
-    "telecinco",
-    "patricia pardo",
-    "mediaset",
-    "televisión",
-    "audiencias"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Cambio de programación sin efectos prácticos fuera de la cadena y su equipo.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos, 30-12-2026: cancelación y programa sustituto.",
-     "url": "https://www.20minutos.es/television/telecinco-cancela-vamos-ver-programa-patricia-pardo-no-estoy-mi-mejor-momento-me-refugio-mi-marido-fe_7079270_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "AS, 30-12-2026: fecha de cierre y sustituto.",
-     "url": "https://as.com/tikitakas/television/telecinco-fulmina-vamos-a-ver-el-programa-de-patricia-pardo-f202612-n/"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Mundo Deportivo, 30-12-2026: datos de audiencia de la cadena.",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261230/1004268419/confirmado-pleno-directo-telecinco-fulmina-definitivamente-programas-diarios-anos-emision-dct.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Las Provincias, 30-12-2026: declaraciones de la presentadora.",
-     "url": "https://www.lasprovincias.es/culturas/tv/telecinco-fulmina-vamos-ver-patricia-pardo-rompe-20261230231928-nt.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Mediaset España Fuencarral",
-   "aviso": null,
-   "id": "4679b4bf86",
-   "fecha": "2026-12-31T06:55:57+00:00",
-   "fuentes": [
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Telecinco cancela 'Vamos a ver', de Patricia Pardo: \"No estoy en mi mejor momento. Me refugio en mi marido\"",
-     "url": "https://www.20minutos.es/television/telecinco-cancela-vamos-ver-programa-patricia-pardo-no-estoy-mi-mejor-momento-me-refugio-mi-marido-fe_7079270_0.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Telecinco fulmina ‘Vamos a ver’, el programa de Patricia Pardo",
-     "url": "https://as.com/tikitakas/television/telecinco-fulmina-vamos-a-ver-el-programa-de-patricia-pardo-f202612-n/"
-    },
-    {
-     "fuente": "mundodeportivo",
-     "nombre": "Mundo Deportivo",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Telecinco fulmina definitivamente uno de sus programas diarios",
-     "url": "https://www.mundodeportivo.com/elotromundo/television/20261230/1004268419/confirmado-pleno-directo-telecinco-fulmina-definitivamente-programas-diarios-anos-emision-dct.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Telecinco fulmina 'Vamos a ver' y Patricia Pardo rompe su silencio: «No estoy en mi mejor momento, igual que este programa»",
-     "url": "https://www.lasprovincias.es/culturas/tv/telecinco-fulmina-vamos-ver-patricia-pardo-rompe-20261230231928-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 3,
-    "derecha": 1
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sede_de_Mediaset_Espa%C3%B1a_%28Madrid%29_01.jpg/1280px-Sede_de_Mediaset_Espa%C3%B1a_%28Madrid%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "Luis García ( Zaqarbal )",
-    "licencia": "CC BY-SA 3.0 es",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
-    "origen": "https://commons.wikimedia.org/wiki/File:Sede_de_Mediaset_Espa%C3%B1a_(Madrid)_01.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Tugan Sokhiev dirige por primera vez el Concierto de Año Nuevo de Viena",
-   "entradilla": "La Filarmónica de Viena ofrece su concierto el 1 de enero en la Sala Dorada del Musikverein. Trece de sus músicos actuarán después en Madrid.",
-   "que_ha_pasado": [
-    "Es la primera vez que Tugan Sokhiev dirige este concierto (Libertad Digital).",
-    "La cita es el 1 de enero de 2027 en la Sala Dorada del Musikverein de Viena (La Razón).",
-    "Trece músicos de la orquesta tocarán este fin de semana en el Auditorio Nacional de Madrid (La Razón).",
-    "La Real Orquesta Sinfónica de Sevilla dará su propio concierto de Año Nuevo los días 3 y 4 de enero en el Teatro de la Maestranza (Diario de Sevilla)."
-   ],
-   "por_que_importa": "Es una de las citas de música clásica más seguidas del mundo, y este año hay opciones para escuchar conciertos similares en Madrid y Sevilla.",
-   "categoria": "cultura",
-   "etiquetas": [
-    "concierto de año nuevo",
-    "filarmónica de viena",
-    "tugan sokhiev",
-    "música clásica"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Acontecimiento cultural de gran audiencia, sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Libertad Digital, 30-12-2026: debut de Tugan Sokhiev.",
-     "url": "https://www.libertaddigital.com/cultura/musica/2026-12-30/tugan-sokhiev-dirigira-por-primera-vez-el-concierto-de-ano-nuevo-de-viena-asi-sera-la-cita-musical-de-2027-7510669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 31-12-2026: actuación de trece músicos en Madrid.",
-     "url": "https://www.larazon.es/madrid/como-disfrutar-madrid-concierto-ano-nuevo-propios-musicos-filarmonica-viena_202612316b35e182e379b114e4e9815e.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Diario de Sevilla, 30-12-2026: fechas del concierto de Sevilla.",
-     "url": "https://www.diariodesevilla.es/ocio/concierto-ano-nuevo-real-orquesta-sinfonica-sevilla_0_2008844860.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Musikverein Goldener Saal",
-   "aviso": null,
-   "id": "c0eeed2ee1",
-   "fecha": "2026-12-31T06:55:58+00:00",
-   "fuentes": [
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Cómo disfrutar en Madrid del Concierto de Año Nuevo con los propios músicos de la Filarmónica de Viena",
-     "url": "https://www.larazon.es/madrid/como-disfrutar-madrid-concierto-ano-nuevo-propios-musicos-filarmonica-viena_202612316b35e182e379b114e4e9815e.html"
-    },
-    {
-     "fuente": "eldebate",
-     "nombre": "El Debate",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "A qué hora es y dónde ver en directo el Concierto de Año Nuevo 2027 de Viena",
-     "url": "https://www.eldebate.com/cultura/20261231/hora-donde-ver-directo-concierto-ano-nuevo-2027-viena-cnsm_495861.html"
-    },
-    {
-     "fuente": "diariodesevilla",
-     "nombre": "Diario de Sevilla",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Concierto de Año Nuevo de la Real Orquesta Sinfónica de Sevilla con doble fecha: Venta de localidades y repertorio",
-     "url": "https://www.diariodesevilla.es/ocio/concierto-ano-nuevo-real-orquesta-sinfonica-sevilla_0_2008844860.html"
-    },
-    {
-     "fuente": "libertaddigital",
-     "nombre": "Libertad Digital",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Tugan Sokhiev dirigirá por primera vez el Concierto de Año Nuevo de Viena: así será la cita musical de 2027",
-     "url": "https://www.libertaddigital.com/cultura/musica/2026-12-30/tugan-sokhiev-dirigira-por-primera-vez-el-concierto-de-ano-nuevo-de-viena-asi-sera-la-cita-musical-de-2027-7510669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    },
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Guía para seguir por televisión el Concierto de Año Nuevo 2027, pregunta a pregunta",
-     "url": "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html"
-    },
-    {
-     "fuente": "eldiario",
-     "nombre": "elDiario.es",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "Guía para seguir el concierto de Año Nuevo aunque no entiendas la música clásica",
-     "url": "https://www.eldiario.es/cultura/musica/guia-seguir-concierto-ano-nuevo-no-entiendas-musica-clasica_1_13765117.html"
-    },
-    {
-     "fuente": "as",
-     "nombre": "AS",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "¿A qué hora es el Concierto de Año Nuevo 2027 en Viena? Horarios, TV programa, director y cómo ver en directo",
-     "url": "https://as.com/tikitakas/television/a-que-hora-es-el-concierto-de-ano-nuevo-2027-en-viena-horarios-tv-programa-director-y-como-ver-en-directo-f202612-n/"
-    },
-    {
-     "fuente": "heraldo",
-     "nombre": "Heraldo de Aragón",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Horóscopo de 2027: así será el nuevo año según tu signo del zodiaco",
-     "url": "https://www.heraldo.es/noticias/sociedad/2027/01/01/horoscopo-asi-sera-nuevo-ano-signo-zodiaco-2027-2080844.html"
-    },
-    {
-     "fuente": "infolibre",
-     "nombre": "infoLibre",
-     "ideologia": "izquierda",
-     "mirada": "izquierda",
-     "titulo": "¿Quién fue Cécile Chaminade, la compositora que sonará en el Concierto de Año Nuevo de 2027?",
-     "url": "https://www.infolibre.es/cultura/cecile-chaminade-compositora-sonara-concierto-ano-nuevo-2027_1_2243734.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Concierto de Año Nuevo 2027 de la Filarmónica de Viena: Hora, programación y dónde ver por TV",
-     "url": "https://www.lasprovincias.es/culturas/tv/concierto-ano-nuevo-2027-filarmonica-viena-hora-20261230010701-nt.html"
-    },
-    {
-     "fuente": "abc",
-     "nombre": "ABC",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "La Filarmónica de Viena recibe 2027 con el Concierto de Año Nuevo",
-     "url": "https://www.abc.es/cultura/musica/programa-oficial-concierto-ano-nuevo-viena-2027-20270101101500-nt.html"
-    },
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Viena vive su concierto de Año Nuevo más polémico con llamamientos al boicot a causa de su director",
-     "url": "https://www.20minutos.es/musica/llega-concierto-ano-nuevo-mas-polemico-filarmonica-viena_7079591_0.html"
-    },
-    {
-     "fuente": "elespanol",
-     "nombre": "El Español",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "Felipe VI y Letizia arrancan 2027 con un mensaje de Año Nuevo que apela a la \"convivencia\" y al \"respeto\"",
-     "url": "https://www.elespanol.com/corazon/casas-reales/20270101/felipe-vi-letizia-arrancan-mensaje-ano-nuevo-apela-respeto-cita-oficial-junto-leonor/1003744513405_0.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 3,
-    "centro": 4,
-    "derecha": 6
-   },
-   "imagen": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Musikverein_Goldener_Saal.jpg/1280px-Musikverein_Goldener_Saal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autor": "de:user:Hieke",
-    "licencia": "CC BY-SA 3.0",
-    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Musikverein_Goldener_Saal.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Las gasolineras deberán mostrar desde el 1 de enero un cartel con los descuentos al combustible",
-   "entradilla": "La Agencia Tributaria ha publicado el modelo de cartel. La ayuda es de 20 céntimos por litro de diésel y 15 por litro de gasolina, y se mantiene durante enero.",
-   "que_ha_pasado": [
-    "Desde el 1 de enero de 2027 las estaciones de servicio deben colocar el cartel en un lugar visible (La Razón).",
-    "El modelo lo ha publicado la Agencia Tributaria (La Razón).",
-    "El descuento es de 20 céntimos por litro de diésel y de 15 céntimos por litro de gasolina (Xataka, La Razón).",
-    "La prórroga de las ayudas hasta finales de enero se confirmó el 21 de diciembre (Xataka).",
-    "La medida se aplica desde que empezaron las tensiones en el estrecho de Ormuz, a principios de 2026 (Xataka)."
-   ],
-   "por_que_importa": "Los conductores podrán comprobar en la gasolinera qué rebaja les corresponde. La ayuda abarata el depósito, pero su final está previsto para dentro de un mes.",
-   "categoria": "economia",
-   "etiquetas": [
-    "gasolina",
-    "diésel",
-    "agencia tributaria",
-    "ayudas al combustible",
-    "estrecho de ormuz"
-   ],
-   "impacto": 6,
-   "impacto_motivo": "Afecta al gasto de millones de conductores, aunque la novedad es informativa y la ayuda es temporal.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "La ayuda protege a quienes dependen del coche para trabajar, y el cartel permite vigilar que el descuento llega al cliente. A medio plazo, el dinero debería concentrarse en las rentas bajas y en el transporte público.",
-    "centro": "Informar del descuento con un cartel común facilita que el consumidor lo compruebe. Queda por saber cuánto cuesta la ayuda, si llega más a quien más la necesita y qué pasará cuando acabe enero.",
-    "derecha": "Aliviar el coste del combustible es positivo para familias, autónomos y transportistas. Una rebaja estable de impuestos sería más sencilla que prórrogas mes a mes y nuevas obligaciones para las gasolineras."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Probablemente apoyará el alivio a los conductores, pero preferirá rebajas de impuestos más estables."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Previsiblemente defenderá la prórroga como protección frente a la subida causada por la crisis de Ormuz."
-    },
-    {
-     "partido": "vox",
-     "postura": "con matices",
-     "argumento": "Suele pedir una bajada general de los impuestos a los carburantes en lugar de ayudas temporales."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Apoya proteger a los hogares, aunque suele pedir que las ayudas se dirijan a las rentas bajas y al transporte público."
-    },
-    {
-     "partido": "podemos",
-     "postura": "con matices",
-     "argumento": "Apoya aliviar a las familias y suele reclamar control de precios y más impuestos a las energéticas."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "oficial",
-     "descripcion": "Modelo de cartel publicado por la Agencia Tributaria y citado en el BOE según La Razón. No hemos tenido acceso al texto.",
-     "url": null
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 31-12-2026: obligación del cartel y modelo de la Agencia Tributaria.",
-     "url": "https://www.larazon.es/economia/boe-confirma-1-enero-2027-gasolineras-colocar-cartel-rebajas-gasolina-diesel_202612316b354943e379b114e4e9179e.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Xataka, 30-12-2026: prórroga de la ayuda e importes.",
-     "url": "https://www.xataka.com/movilidad/oficial-cartel-que-veras-gasolineras-a-partir-1-enero-para-informar-descuentos-diesel-gasolina"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "gasolinera España surtidor",
-   "aviso": null,
-   "id": "b0e7ebd872",
-   "fecha": "2026-12-31T06:55:58+00:00",
-   "fuentes": [
-    {
-     "fuente": "xataka",
-     "nombre": "Xataka",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Es oficial: el cartel que verás en las gasolineras a partir del 1 de enero para informar de los descuentos del diésel y la gasolina",
-     "url": "https://www.xataka.com/movilidad/oficial-cartel-que-veras-gasolineras-a-partir-1-enero-para-informar-descuentos-diesel-gasolina"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "El BOE lo confirma: a partir de mañana, 1 de enero de 2027, las gasolineras deberán colocar en un lugar visible un cartel con las rebajas de la gasolina y el diésel",
-     "url": "https://www.larazon.es/economia/boe-confirma-1-enero-2027-gasolineras-colocar-cartel-rebajas-gasolina-diesel_202612316b354943e379b114e4e9179e.html"
-    },
-    {
-     "fuente": "lasprovincias",
-     "nombre": "Las Provincias",
-     "ideologia": "centro-derecha",
-     "mirada": "derecha",
-     "titulo": "El nuevo precio de la gasolina a partir del 1 de enero de 2027",
-     "url": "https://www.lasprovincias.es/economia/precio-gasolina-diesel-enero-2027-20261230171450-nt.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 2
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Musetti gana a Djokovic la final del Six Kings Slam y se lleva seis millones de dólares",
-   "entradilla": "El tenista italiano venció al serbio por 6-2, 5-7 y 7-6 (7/4) en Riad. Había entrado en el torneo de exhibición como sustituto de última hora.",
-   "que_ha_pasado": [
-    "Lorenzo Musetti ganó la final a Novak Djokovic por 6-2, 5-7 y 7-6 (7/4) (La Razón).",
-    "El ganador recibe seis millones de dólares, el mayor premio económico del tenis (Marca).",
-    "Musetti participó como sustituto de última hora (20minutos).",
-    "El torneo es una exhibición que se juega en Riad, Arabia Saudí (La Razón)."
-   ],
-   "por_que_importa": "Es un torneo amistoso. Su premio muestra el peso económico de Arabia Saudí en el tenis.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "tenis",
-    "lorenzo musetti",
-    "novak djokovic",
-    "six kings slam",
-    "arabia saudí"
-   ],
-   "impacto": 2,
-   "impacto_motivo": "Resultado deportivo de exhibición, sin efectos prácticos.",
-   "ambito": "internacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Razón, 30-12-2026: resultado de la final.",
-     "url": "https://www.larazon.es/deportes/musetti-lleva-premio-gordo-six-kings-slam-djokovic_202612306b357ac5187d0d4959c4b09f.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "20minutos, 30-12-2026: entrada como sustituto.",
-     "url": "https://www.20minutos.es/deportes/tenis/lorenzo-musetti-se-lleva-los-seis-millones-dolares-six-kings-slam-tras-imponerse-final-novak-djokovic_7079332_0.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "Marca, 30-12-2026: cuantía del premio.",
-     "url": "https://www.marca.com/tenis/2026/12/30/musetti-traza-camino-perfecto-riad-le-quita-raqueta-dorada-djokovic.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Lorenzo Musetti tennis",
-   "aviso": null,
-   "id": "132f2d477a",
-   "fecha": "2026-12-31T06:55:58+00:00",
-   "fuentes": [
-    {
-     "fuente": "20minutos",
-     "nombre": "20minutos",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Lorenzo Musetti se lleva los seis millones de dólares del Six Kings Slam tras imponerse en la final a Novak Djokovic",
-     "url": "https://www.20minutos.es/deportes/tenis/lorenzo-musetti-se-lleva-los-seis-millones-dolares-six-kings-slam-tras-imponerse-final-novak-djokovic_7079332_0.html"
-    },
-    {
-     "fuente": "larazon",
-     "nombre": "La Razón",
-     "ideologia": "derecha",
-     "mirada": "derecha",
-     "titulo": "Musetti se lleva el premio gordo del Six Kings Slam ante Djokovic",
-     "url": "https://www.larazon.es/deportes/musetti-lleva-premio-gordo-six-kings-slam-djokovic_202612306b357ac5187d0d4959c4b09f.html"
-    },
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Musetti se lleva el mayor premio económico del tenis",
-     "url": "https://www.marca.com/tenis/2026/12/30/musetti-traza-camino-perfecto-riad-le-quita-raqueta-dorada-djokovic.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
-    "derecha": 1
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "La edad de jubilación de 66 años y diez meses deja de aplicarse en 2027",
-   "entradilla": "La edad legal ordinaria cambia con el nuevo año. Quienes hayan cotizado más de 38 años y medio podrán seguir jubilándose a los 65.",
-   "que_ha_pasado": [
-    "La edad de 66 años y diez meses, vigente en 2026, llega a su fin (El País).",
-    "La edad legal se mantiene en los 65 años para quienes superan los 38 años y medio cotizados (El País).",
-    "El cambio se aplica a las jubilaciones de 2027 (El País)."
-   ],
-   "por_que_importa": "Afecta a quienes planean jubilarse en 2027: los años cotizados determinan a qué edad pueden hacerlo. Conviene comprobar la vida laboral antes de decidir la fecha.",
-   "categoria": "economia",
-   "etiquetas": [
-    "jubilación",
-    "pensiones",
-    "seguridad social",
-    "cotización"
-   ],
-   "impacto": 7,
-   "impacto_motivo": "La edad de jubilación afecta a la mayoría de los trabajadores a lo largo de su vida.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Quien empezó a trabajar joven conserva la jubilación a los 65, y eso es justo. Pero retrasar la edad pesa más sobre los empleos duros y las carreras con interrupciones, que son más frecuentes entre las mujeres.",
-    "centro": "Adaptar la edad a una vida más larga ayuda a pagar las pensiones, y mantener los 65 años para carreras largas lo compensa en parte. Falta valorar si basta para sostener el sistema y cómo tratar los trabajos más exigentes.",
-    "derecha": "Con más pensionistas y menos nacimientos, trabajar algo más es necesario para que el sistema sea sostenible. También conviene premiar el esfuerzo de cotizar y facilitar que quien quiera siga trabajando."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "con matices",
-     "argumento": "Probablemente respetará el calendario y pedirá más medidas para garantizar la sostenibilidad del sistema."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Previsiblemente defenderá el calendario junto con la revalorización de las pensiones."
-    },
-    {
-     "partido": "vox",
-     "postura": "sin posición clara",
-     "argumento": "No hay base suficiente en el material recibido para estimar su postura sobre este cambio."
-    },
-    {
-     "partido": "sumar",
-     "postura": "con matices",
-     "argumento": "Suele pedir más protección para carreras largas y trabajos penosos."
-    },
-    {
-     "partido": "podemos",
-     "postura": "en contra",
-     "argumento": "Ha defendido rebajar la edad de jubilación a los 65 años."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, 31-12-2026: cambio de la edad legal de jubilación en 2027.",
-     "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Seguridad Social oficina España",
-   "aviso": "Información de una sola fuente: El País y Cinco Días publican el mismo artículo. El resumen recibido no detalla la nueva edad exacta; consúltela en la Seguridad Social.",
-   "id": "082f871933",
-   "fecha": "2026-12-31T06:55:58+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-     "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-     "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Estado ha confiscado más de 1.500 inmuebles por narcotráfico y blanqueo en dos décadas",
-   "entradilla": "Algunos de esos inmuebles tienen ahora un uso social. Otros llevan años pendientes de desalojo, según un reportaje de El País.",
-   "que_ha_pasado": [
-    "El Estado ha confiscado más de 1.500 inmuebles por tráfico de drogas y blanqueo en veinte años (El País).",
-    "Una parte se dedica a fines sociales (El País).",
-    "Otros llevan años a la espera de desalojo, como el chalé de Marcial Dorado en A Illa de Arousa, Pontevedra (El País).",
-    "El reportaje repasa también el pazo de los Charlines (El País)."
-   ],
-   "por_que_importa": "Convertir bienes del narcotráfico en recursos públicos devuelve parte del daño a la sociedad. Los retrasos reducen ese beneficio.",
-   "categoria": "justicia",
-   "etiquetas": [
-    "narcotráfico",
-    "blanqueo",
-    "bienes decomisados",
-    "galicia",
-    "uso social"
-   ],
-   "impacto": 5,
-   "impacto_motivo": "Afecta a la lucha contra el narcotráfico y a las entidades que pueden usar estos inmuebles.",
-   "ambito": "nacional",
-   "visiones": {
-    "izquierda": "Dar uso social a estas casas repara a los barrios y familias que sufrieron la droga. Hacen falta más medios para que los inmuebles no pasen años vacíos u ocupados por los condenados.",
-    "centro": "El decomiso funciona como castigo y como fuente de recursos, y los casos con uso social lo demuestran. Falta saber cuántos de los 1.500 inmuebles siguen sin destino y por qué se retrasan los desalojos.",
-    "derecha": "Quitar el patrimonio a los narcotraficantes es una de las formas más eficaces de combatirlos. La ley pierde fuerza si las sentencias tardan años en ejecutarse, por lo que urge agilizar los desalojos."
-   },
-   "posturas": [
-    {
-     "partido": "pp",
-     "postura": "a favor",
-     "argumento": "Defiende la mano firme contra el narcotráfico y probablemente pedirá más agilidad en los decomisos."
-    },
-    {
-     "partido": "psoe",
-     "postura": "a favor",
-     "argumento": "Previsiblemente destacará el uso social de los bienes decomisados."
-    },
-    {
-     "partido": "vox",
-     "postura": "a favor",
-     "argumento": "Defiende endurecer la lucha contra el narcotráfico y ejecutar las condenas sin demora."
-    },
-    {
-     "partido": "sumar",
-     "postura": "a favor",
-     "argumento": "Es probable que apoye destinar más inmuebles a vivienda y servicios sociales."
-    },
-    {
-     "partido": "podemos",
-     "postura": "a favor",
-     "argumento": "Es probable que apoye el uso social de los inmuebles confiscados."
-    }
-   ],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "El País, 31-12-2026: número de inmuebles confiscados, usos y casos pendientes.",
-     "url": "https://elpais.com/eps/2026-12-31/narcopatrimonio-al-servicio-de-todos-del-pazo-de-los-charlines-a-la-mansion-del-narco-que-se-cambio-las-huellas-dactilares.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Pazo Baión Vilanova de Arousa",
-   "aviso": "Información de una sola fuente: El País y Cinco Días publican el mismo reportaje.",
-   "id": "13a376a726",
-   "fecha": "2026-12-31T06:55:58+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Narcopatrimonio al servicio de todos: del pazo de los Charlines a la mansión del narco que se cambió las huellas dactilares",
-     "url": "https://elpais.com/eps/2026-12-31/narcopatrimonio-al-servicio-de-todos-del-pazo-de-los-charlines-a-la-mansion-del-narco-que-se-cambio-las-huellas-dactilares.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Narcopatrimonio al servicio de todos: del pazo de los Charlines a la mansión del narco que se cambió las huellas dactilares",
-     "url": "https://elpais.com/eps/2026-12-31/narcopatrimonio-al-servicio-de-todos-del-pazo-de-los-charlines-a-la-mansion-del-narco-que-se-cambio-las-huellas-dactilares.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "El Quesos El Hidalgo Manzanares se clasifica para la Copa de España de fútbol sala",
-   "entradilla": "El equipo ganó a Gvtarra Magna Xota con un gol de Leandrinho a 1,7 segundos del final. Es el sexto clasificado para el torneo.",
-   "que_ha_pasado": [
-    "Leandrinho marcó el gol de la victoria a 1,7 segundos del final (Marca).",
-    "Manzanares consigue la sexta plaza para la Copa de España (Marca).",
-    "El resultado deja fuera a O Parrulo Ferrol, que perdió 5-2 en Murcia (Marca).",
-    "O Parrulo se habría clasificado, pese a su derrota, si Manzanares no hubiera ganado (Marca)."
-   ],
-   "por_que_importa": "Decide una de las plazas del torneo de copa del fútbol sala español.",
-   "categoria": "deportes",
-   "etiquetas": [
-    "fútbol sala",
-    "manzanares",
-    "copa de españa",
-    "o parrulo ferrol"
-   ],
-   "impacto": 1,
-   "impacto_motivo": "Resultado deportivo sin efectos prácticos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "Marca, 30-12-2026: resultado y clasificación.",
-     "url": "https://www.marca.com/futbol/futbol-sala/primera-division/2026/12/30/quesos-hidalgo-manzanares-saca-sexto-billete-copa-espana-s-m-rey.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "fútbol sala pabellón",
-   "aviso": "Información de una sola fuente (Marca).",
-   "id": "0e3412f058",
-   "fecha": "2026-12-31T06:55:58+00:00",
-   "fuentes": [
-    {
-     "fuente": "marca",
-     "nombre": "Marca",
-     "ideologia": "sin-linea",
-     "mirada": "centro",
-     "titulo": "Quesos El Hidalgo Manzanares saca el sexto billete para la Copa de España de S. M. El Rey",
-     "url": "https://www.marca.com/futbol/futbol-sala/primera-division/2026/12/30/quesos-hidalgo-manzanares-saca-sexto-billete-copa-espana-s-m-rey.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 0,
-    "centro": 1,
-    "derecha": 0
-   },
-   "imagen": null,
-   "generado_por": "claude-suscripcion"
-  },
   {
    "titular": "Feijóo iniciará el 7 de enero los contactos con los partidos para su investidura, sin EH Bildu",
    "entradilla": "El candidato del PP ha enviado este jueves una carta a los grupos del Congreso para reunirse con ellos antes del debate del 12 y 13 de enero.",
@@ -1769,7 +585,13 @@
     "centro": 4,
     "derecha": 7
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AVE_in_spain.jpg/1280px-AVE_in_spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Mikel Ortega from Errenteria, Spain",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:AVE_in_spain.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -1924,7 +746,13 @@
     "centro": 3,
     "derecha": 4
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Picture_of_BYD%27s_first_electric_car%2C_BYD-001.png/1280px-Picture_of_BYD%27s_first_electric_car%2C_BYD-001.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "iMoD Official",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Picture_of_BYD%27s_first_electric_car,_BYD-001.png"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -2226,7 +1054,13 @@
     "centro": 3,
     "derecha": 7
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gurez_Valley_03.jpg/1280px-Gurez_Valley_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Journo Mohsin",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_03.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -7365,12 +6199,20 @@
      "mirada": "derecha",
      "titulo": "El régimen de Cuba reconoce que fabricaba drones «defensivos» en el edificio bombardeado por EE.UU.",
      "url": "https://www.eldebate.com/internacional/20270101/regimen-cuba-reconoce-fabricaba-drones-defensivos-edificio-bombardeado-eeuu_497235.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "El régimen cubano cambia su versión y asegura ahora que Estados Unidos atacó una fábrica de drones defensivos",
+     "url": "https://www.elmundo.es/internacional/2027/01/01/6b37e015e4d4d86d178b4570.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
     "centro": 2,
-    "derecha": 5
+    "derecha": 6
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Habana_-_Vista_desde_Casablana.jpg/1280px-Habana_-_Vista_desde_Casablana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7527,11 +6369,19 @@
      "mirada": "centro",
      "titulo": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano de De la Espriella",
      "url": "https://www.diariodesevilla.es/mundo/paramilitares-muertos-bombardeo-colombia_0_2008857250.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+     "url": "https://www.lavanguardia.com/internacional/20270101/11720619/29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano.html"
     }
    ],
    "cobertura": {
     "izquierda": 1,
-    "centro": 2,
+    "centro": 3,
     "derecha": 5
    },
    "imagen": {
@@ -7991,7 +6841,13 @@
     "centro": 1,
     "derecha": 2
    },
-   "imagen": null,
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/En_invierno._V%C3%A9rtice_geod%C3%A9sico_de_la_cima_de_Pe%C3%B1alara._Espa%C3%B1a._Foto_Carlos_Teixidor_Cadenas.jpg/1280px-En_invierno._V%C3%A9rtice_geod%C3%A9sico_de_la_cima_de_Pe%C3%B1alara._Espa%C3%B1a._Foto_Carlos_Teixidor_Cadenas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "CARLOS TEIXIDOR CADENAS",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:En_invierno._V%C3%A9rtice_geod%C3%A9sico_de_la_cima_de_Pe%C3%B1alara._Espa%C3%B1a._Foto_Carlos_Teixidor_Cadenas.jpg"
+   },
    "generado_por": "claude-suscripcion"
   },
   {
@@ -8089,12 +6945,20 @@
      "mirada": "derecha",
      "titulo": "La polémica por el director ruso elegido no empaña el éxito del Concierto de Año Nuevo en Viena",
      "url": "https://www.eldebate.com/cultura/20270101/polemica-director-ruso-elegido-no-empana-exito-concierto-ano-nuevo-viena_497210.html"
+    },
+    {
+     "fuente": "lasprovincias",
+     "nombre": "Las Provincias",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Otro hito del Roig Arena convierte Valencia en Viena para festejar el Año Nuevo",
+     "url": "https://www.lasprovincias.es/valencia-ciudad/hito-roig-arena-convierte-valencia-viena-festejar-20270101223247-nt.html"
     }
    ],
    "cobertura": {
     "izquierda": 0,
     "centro": 2,
-    "derecha": 3
+    "derecha": 4
    },
    "imagen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Musikverein%2C_Viena%2C_Austria%2C_2020-01-31%2C_DD_170-172_HDR.jpg/1280px-Musikverein%2C_Viena%2C_Austria%2C_2020-01-31%2C_DD_170-172_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8696,6 +7560,925 @@
     "licencia": "CC BY-SA 3.0",
     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Estados Unidos e Israel reanudan los bombardeos a gran escala contra Irán, que responde con misiles",
+   "entradilla": "Estados Unidos e Israel han lanzado este sábado una oleada de ataques con misiles, cazas y drones contra Irán. Teherán ha respondido disparando misiles contra Israel, que ha cerrado su espacio aéreo.",
+   "que_ha_pasado": [
+    "Los medios iraníes informan de numerosas explosiones en Teherán y en otras ciudades del país (20minutos).",
+    "Es la reanudación de los ataques iniciados el 28 de febrero, con el objetivo declarado de destruir la capacidad militar iraní y, en particular, su programa nuclear (Europa Press).",
+    "Israel ha declarado el estado de emergencia en todo el país y ha activado sus defensas aéreas (La Vanguardia).",
+    "Irán ha respondido con bombardeos sobre ciudades israelíes, como Tel Aviv (elDiario.es).",
+    "La operación podría durar varios días. Trump amenaza con «aniquilar» la economía iraní si Irán responde (El Español)."
+   ],
+   "por_que_importa": "Reabre a gran escala una guerra entre Estados y pone en riesgo a la población civil de Irán e Israel. También puede afectar a la estabilidad de toda la región.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "irán",
+    "israel",
+    "estados unidos",
+    "donald trump",
+    "guerra"
+   ],
+   "impacto": 9,
+   "impacto_motivo": "Nuevo episodio bélico a gran escala en una guerra ya en curso entre Estados.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Atacar a otro Estado agrava una guerra costosa y debilita el derecho internacional. La vía para frenar un programa nuclear es la negociación con inspecciones, y quien más paga los bombardeos es la población civil.",
+    "centro": "Preocupa el programa nuclear iraní y preocupa también una escalada sin final claro. Falta saber el número de víctimas, el daño real causado y qué respaldo legal tiene la operación.",
+    "derecha": "Un Irán con armas nucleares sería una amenaza para Israel y para Occidente. Si la presión y la diplomacia no han bastado, debilitar su capacidad militar puede evitar un peligro mayor."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente apoyará que Irán no tenga armas nucleares y pedirá coordinación con los aliados y contención."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Es probable que reclame el fin de los ataques, el respeto al derecho internacional y la vuelta a la negociación."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Suele alinearse con Israel y considerar al régimen iraní una amenaza, por lo que probablemente respaldará la operación."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Probablemente condenará los bombardeos y pedirá una salida diplomática y medidas ante Israel."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Suele rechazar las intervenciones de Estados Unidos e Israel y es probable que pida que España no colabore."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, 1-1-2027: inicio de los ataques y objetivo declarado.",
+     "url": "https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 2-1-2027: respuesta iraní y cierre del espacio aéreo israelí.",
+     "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia, 2-1-2027: estado de emergencia en Israel.",
+     "url": "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "elDiario.es, 1-1-2027: bombardeos iraníes sobre ciudades israelíes.",
+     "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Español, 2-1-2027: duración prevista y comunicado de Trump.",
+     "url": "https://www.elespanol.com/mundo/oriente-proximo/20270102/unidos-israel-lanzan-nuevos-ataques-iran-suenan-sirenas-antiaereas-jerusalen/1003744513716_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Tehran skyline",
+   "aviso": "La situación cambia con rapidez. El material consultado no incluye un balance de víctimas ni una evaluación independiente de los daños.",
+   "id": "8c9c6b02a2",
+   "fecha": "2027-01-02T06:55:33+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán",
+     "url": "https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+     "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Estados Unidos e Israel vuelven a atacar Irán",
+     "url": "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html"
+    },
+    {
+     "fuente": "eldiario",
+     "nombre": "elDiario.es",
+     "ideologia": "izquierda",
+     "mirada": "izquierda",
+     "titulo": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán",
+     "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Israel y Estados Unidos lanzan una operación contra Irán \"rara vez vista en la era militar moderna\"",
+     "url": "https://www.heraldo.es/noticias/internacional/2027/01/02/trump-confirma-ataques-con-drones-cazas-misiles-contra-iran-urge-congreso-actuar-2081288.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "EEUU e Israel lanzan una nueva ofensiva a gran escala contra Irán",
+     "url": "https://www.20minutos.es/internacional/eeuu-israel-lanzan-nuevos-ataques-gran-escala-contra-iran_7079705_0.html"
+    },
+    {
+     "fuente": "elespanol",
+     "nombre": "El Español",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "EEUU e Israel lanzan un ataque \"sin precedentes\" contra Irán con misiles y drones: Trump desvela un plan para asesinarle",
+     "url": "https://www.elespanol.com/mundo/oriente-proximo/20270102/unidos-israel-lanzan-nuevos-ataques-iran-suenan-sirenas-antiaereas-jerusalen/1003744513716_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "EE UU utiliza la GBU-43, la \"madre de todas las bombas\" en los nuevos ataques contra Irán",
+     "url": "https://www.larazon.es/internacional/utiliza-gbu43-madre-todas-bombas-nuevos-ataques-iran_202701026b387cc4e379b114e4eb9034.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "EE.UU. e Israel lanzan una ofensiva conjunta contra Irán y abren una nueva fase de la guerra",
+     "url": "https://www.eldebate.com/internacional/20270102/estados-unidos-e-israel-lanzan-ofensiva-conjunta-contra-iran-mientras-trump-sopesa-ampliar-ataques_497271.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "EEUU e Israel lanzan nuevos ataques a gran escala contra Irán",
+     "url": "https://www.diariodesevilla.es/mundo/eeuu-israel-nuevos-ataques-iram_0_2008857965.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 2,
+    "centro": 5,
+    "derecha": 3
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tehran_in_a_clean_day.jpg/1280px-Tehran_in_a_clean_day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Amir Pashaei",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Tehran_in_a_clean_day.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Trump dice que el ataque contra Irán tenía como objetivo una reunión del líder supremo, Mojtaba Jameneí",
+   "entradilla": "El presidente de Estados Unidos afirma que los bombardeos buscaban un encuentro de Jameneí con el comandante de la Guardia Revolucionaria. Se desconoce el paradero del líder iraní.",
+   "que_ha_pasado": [
+    "Trump sostiene que el objetivo era una reunión entre Jameneí y el comandante de la Guardia Revolucionaria (El Mundo).",
+    "Los bombardeos han matado a Sayed Jalili, uno de los negociadores del programa nuclear iraní, según ha confirmado Trump (El País).",
+    "Sería el segundo intento en menos de un año de acabar con el líder supremo iraní. Heraldo de Aragón lo atribuye a Israel.",
+    "Trump acusa a Irán de desarrollar armas químicas para usarlas sobre «grandes centros de población» (El Mundo)."
+   ],
+   "por_que_importa": "La muerte o supervivencia del líder supremo puede decidir el rumbo de la guerra y quién gobierna Irán. La muerte de un negociador nuclear también complica una salida pactada.",
+   "categoria": "internacional",
+   "etiquetas": [
+    "irán",
+    "mojtaba jameneí",
+    "donald trump",
+    "guardia revolucionaria",
+    "programa nuclear"
+   ],
+   "impacto": 9,
+   "impacto_motivo": "Ataque dirigido contra el máximo dirigente de un Estado, dentro de una guerra en curso.",
+   "ambito": "internacional",
+   "visiones": {
+    "izquierda": "Intentar matar al dirigente de otro Estado sienta un precedente peligroso, sea cual sea su régimen. La muerte de un negociador aleja el acuerdo nuclear y puede reforzar a los sectores más duros.",
+    "centro": "Que el régimen iraní sea autoritario no resuelve si el ataque es legal ni si será eficaz. Falta confirmar qué ha sido de Jameneí y conocer pruebas de la acusación sobre armas químicas.",
+    "derecha": "El líder supremo dirige el aparato militar iraní, así que es un objetivo relevante en una guerra. Descabezar el régimen puede acortar el conflicto y abrir una oportunidad para los iraníes."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente será crítico con el régimen iraní, pero prudente ante un ataque contra un jefe de Estado."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Es probable que considere el ataque contrario al derecho internacional y un obstáculo para negociar."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Por su cercanía a Israel y su rechazo al régimen iraní, probablemente verá justificado el objetivo."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Probablemente lo calificará de ejecución extrajudicial y pedirá una condena europea."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Suele denunciar este tipo de operaciones como agresiones y es probable que pida romper la colaboración militar."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 2-1-2027: muerte de Jalili y paradero desconocido de Jameneí.",
+     "url": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Mundo, 2-1-2027: declaraciones de Trump sobre el objetivo y las armas químicas.",
+     "url": "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 2-1-2027: segundo intento en menos de un año.",
+     "url": "https://www.heraldo.es/noticias/internacional/2027/01/02/israel-intento-asesinar-lider-supremo-iran-mojtaba-jamenei-2081289.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Azadi Tower Tehran",
+   "aviso": "El objetivo del ataque, la muerte de Jalili y la acusación sobre armas químicas proceden de Trump. No consta una verificación independiente en el material consultado.",
+   "id": "6571c269f1",
+   "fecha": "2027-01-02T06:55:38+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo del nuevo ataque de EE UU contra Irán",
+     "url": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html"
+    },
+    {
+     "fuente": "elmundo",
+     "nombre": "El Mundo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Trump afirma que el ataque contra Irán ha tenido como objetivo una reunión del líder supremo con el comandante de la Guardia Revolucionaria",
+     "url": "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html"
+    },
+    {
+     "fuente": "heraldo",
+     "nombre": "Heraldo de Aragón",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Israel intentó asesinar al líder supremo de Irán, Mojtaba Jameneí",
+     "url": "https://www.heraldo.es/noticias/internacional/2027/01/02/israel-intento-asesinar-lider-supremo-iran-mojtaba-jamenei-2081289.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Mojtaba Jamenei, líder supremo de Irán, objetivo de la operación para descabezar el régimen",
+     "url": "https://www.eldebate.com/internacional/20270102/mojtaba-jamenei-lider-supremo-iran-objetivo-operacion-estados-unidos-e-israel-ofensiva-descabezar-regimen_497279.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Azadi_Tower_-_Tehran%2C_Iran%281%29.jpg/1280px-Azadi_Tower_-_Tehran%2C_Iran%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Stefano Vigorelli",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Azadi_Tower_-_Tehran,_Iran(1).jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La edad legal de jubilación llega a los 67 años y completa la reforma de pensiones de 2011",
+   "entradilla": "Desde este 1 de enero, la edad ordinaria de jubilación en España es de 67 años. Quien tenga 38 años y medio cotizados puede seguir retirándose a los 65.",
+   "que_ha_pasado": [
+    "La subida ha sido gradual durante unos 15 años y no hay nuevos aumentos previstos (Diario de Sevilla).",
+    "Para cobrar el 100 % de la base reguladora hacen falta ahora 37 años cotizados (Heraldo de Aragón).",
+    "La edad efectiva de retiro ya es, en promedio, de 65,4 años (Cinco Días).",
+    "Valeriano Gómez, ministro de Trabajo que acordó la reforma, dice que se cumple «el último hito» del pacto de 2011 (Cinco Días).",
+    "En 2027 también suben las cotizaciones por el MEI y la cuota de solidaridad, además de la base y la pensión máximas (20minutos)."
+   ],
+   "por_que_importa": "Afecta a todos los trabajadores que se jubilen a partir de ahora. Quienes tengan carreras de cotización más cortas deberán esperar hasta los 67 años o aceptar una pensión menor.",
+   "categoria": "economia",
+   "etiquetas": [
+    "pensiones",
+    "jubilación",
+    "seguridad social",
+    "reforma de 2011",
+    "cotizaciones"
+   ],
+   "impacto": 7,
+   "impacto_motivo": "Cambia las condiciones de retiro de la mayoría de los trabajadores, en una reforma ya conocida y gradual.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Retrasar el retiro pesa más sobre quienes tienen trabajos duros o carreras interrumpidas, a menudo mujeres. La sostenibilidad debe venir también de más ingresos y de mejores salarios.",
+    "centro": "La reforma se ha cumplido según lo pactado y con tiempo para adaptarse. Queda por ver si basta para sostener el sistema y si protege a quienes no pueden trabajar hasta los 67.",
+    "derecha": "Con una población que envejece, trabajar más años es una medida responsable para que haya pensiones en el futuro. Subir las cotizaciones, en cambio, encarece el empleo y puede no ser suficiente."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente defenderá la sostenibilidad del sistema y criticará la subida de las cotizaciones."
+    },
+    {
+     "partido": "psoe",
+     "postura": "a favor",
+     "argumento": "Aprobó la reforma de 2011 desde el Gobierno y probablemente destacará que garantiza el sistema y respeta las carreras largas."
+    },
+    {
+     "partido": "vox",
+     "postura": "con matices",
+     "argumento": "Es probable que pida proteger las pensiones y recortar otros gastos públicos antes de exigir más a los trabajadores."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Suele defender reforzar los ingresos del sistema y facilitar el retiro anticipado en los trabajos penosos."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Ha defendido volver a la jubilación a los 65 años y financiar las pensiones con más aportación de las rentas altas."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Cinco Días, 1-1-2027: fin del calendario de la reforma y edad efectiva de retiro.",
+     "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "ABC, 2-1-2027: periodo transitorio desde 2011.",
+     "url": "https://www.abc.es/economia/edad-jubilacion-sube-anos-cierra-etapa-reformas-20270102015937-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Diario de Sevilla, 2-1-2027: retiro a los 65 años con 38 años y medio cotizados.",
+     "url": "https://www.elconciso.es/coyuntura/edad-legal-jubilacion-67-anos_0_2008856878.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Heraldo de Aragón, 2-1-2027: 37 años cotizados para cobrar el 100 %.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 1-1-2027: subidas de cotizaciones y de la pensión máxima.",
+     "url": null
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": {
+    "tipo": "medida",
+    "titulo": "Jubilación a los 67 años (reforma de pensiones de 2011)",
+    "motivo": "Termina el calendario aprobado en 2011 y conviene seguir su efecto en la edad real de retiro y en las cuentas de la Seguridad Social."
+   },
+   "busqueda_imagen": "Seguridad Social Madrid",
+   "aviso": null,
+   "id": "26096e79b9",
+   "fecha": "2027-01-02T06:55:49+00:00",
+   "fuentes": [
+    {
+     "fuente": "cincodias",
+     "nombre": "Cinco Días",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+     "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html"
+    },
+    {
+     "fuente": "abc",
+     "nombre": "ABC",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La edad de jubilación sube a 67 años y cierra la etapa de reformas de Zapatero",
+     "url": "https://www.abc.es/economia/edad-jubilacion-sube-anos-cierra-etapa-reformas-20270102015937-nt.html"
+    },
+    {
+     "fuente": "diariodesevilla",
+     "nombre": "Diario de Sevilla",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La edad legal de jubilación llega a los 67 años y (por ahora) no subirá más",
+     "url": "https://www.elconciso.es/coyuntura/edad-legal-jubilacion-67-anos_0_2008856878.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/INSS%2C_calle_L%C3%B3pez_de_Hoyos%2C_169-171%2C_Madrid.jpg/1280px-INSS%2C_calle_L%C3%B3pez_de_Hoyos%2C_169-171%2C_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Asqueladd",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:INSS,_calle_L%C3%B3pez_de_Hoyos,_169-171,_Madrid.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "La borrasca Eric activa avisos en 15 comunidades y Melilla por viento, oleaje, lluvia y nieve",
+   "entradilla": "Casi toda España está este sábado, 2 de enero, en situación de riesgo por el temporal. Se esperan olas de hasta siete metros y vientos de 100 kilómetros por hora.",
+   "que_ha_pasado": [
+    "Hay avisos en 15 comunidades autónomas y en Melilla (Europa Press).",
+    "Las precipitaciones pueden llegar a 120 litros por metro cuadrado (Europa Press).",
+    "Se prevén olas de hasta siete metros y rachas de viento de 100 kilómetros por hora (Libertad Digital).",
+    "En Bizkaia, el temporal durará varios días (El Correo)."
+   ],
+   "por_que_importa": "Puede complicar los viajes de un fin de semana de vacaciones y aumenta el riesgo en la costa y en las carreteras de montaña.",
+   "categoria": "medioambiente",
+   "etiquetas": [
+    "borrasca eric",
+    "temporal",
+    "viento",
+    "nieve",
+    "oleaje"
+   ],
+   "impacto": 5,
+   "impacto_motivo": "Afecta a un territorio muy amplio, aunque se trata de un episodio meteorológico breve y sin daños graves conocidos.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, 1-1-2027: comunidades con avisos y previsión de lluvia, olas y viento.",
+     "url": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Correo, 1-1-2027: duración del temporal en Bizkaia.",
+     "url": "https://www.elcorreo.com/bizkaia/lluvia-viento-nieve-olas-metros-borrasca-eric-20270101173349-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Libertad Digital, 1-1-2027: rachas de viento y altura de las olas.",
+     "url": "https://www.libertaddigital.com/servicios/eltiempo/2027-01-01/la-borrasca-eric-pone-en-alerta-a-quince-comunidades-autonomas-por-viento-oleaje-y-nieve-7511725/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "temporal olas Cantábrico",
+   "aviso": "Los avisos pueden cambiar a lo largo del día. Conviene consultar la previsión oficial de la Aemet antes de viajar.",
+   "id": "801a05278b",
+   "fecha": "2027-01-02T06:56:01+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+     "url": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Lluvia, viento, nieve, olas de hasta 7 metros... La borrasca Eric azotará Bizkaia durante varios días",
+     "url": "https://www.elcorreo.com/bizkaia/lluvia-viento-nieve-olas-metros-borrasca-eric-20270101173349-nt.html"
+    },
+    {
+     "fuente": "libertaddigital",
+     "nombre": "Libertad Digital",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "La borrasca Eric pone en alerta a quince comunidades autónomas por viento, oleaje y nieve",
+     "url": "https://www.libertaddigital.com/servicios/eltiempo/2027-01-01/la-borrasca-eric-pone-en-alerta-a-quince-comunidades-autonomas-por-viento-oleaje-y-nieve-7511725/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 1,
+    "derecha": 2
+   },
+   "imagen": null,
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Abascal pide «recuperar» Ceuta y dice que Sánchez la ha «abandonado»",
+   "entradilla": "El presidente de Vox reaccionó así este viernes a un vídeo del colectivo Mujeres Caballas, que denuncia robos y reyertas en la ciudad en Nochevieja.",
+   "que_ha_pasado": [
+    "Abascal atribuye el abandono al presidente del Gobierno en funciones, Pedro Sánchez, tras la entrada de más de 80.000 personas desde Marruecos a finales de julio (Europa Press).",
+    "El colectivo Mujeres Caballas denunció en un vídeo «robos» y «reyertas» durante la fiesta de fin de año (20minutos y La Razón).",
+    "El material consultado no recoge datos policiales sobre esa noche ni una respuesta del Gobierno."
+   ],
+   "por_que_importa": "La seguridad y la frontera de Ceuta afectan a sus vecinos y forman parte del debate nacional sobre inmigración.",
+   "categoria": "politica",
+   "etiquetas": [
+    "ceuta",
+    "santiago abascal",
+    "vox",
+    "pedro sánchez",
+    "inmigración"
+   ],
+   "impacto": 4,
+   "impacto_motivo": "Es una declaración política sobre un problema que afecta sobre todo a una ciudad autónoma.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Los problemas de convivencia se resuelven con medios, servicios públicos y cooperación, no señalando a los inmigrantes. Una denuncia en un vídeo debe contrastarse antes de sacar conclusiones generales.",
+    "centro": "Una entrada de esa magnitud exige una respuesta del Estado y los vecinos merecen ser escuchados. También hacen falta datos oficiales para saber qué ocurrió en Nochevieja.",
+    "derecha": "Ceuta soporta una presión migratoria extraordinaria y sus vecinos piden seguridad. Proteger la frontera y reforzar la presencia del Estado es una obligación básica de cualquier Gobierno."
+   },
+   "posturas": [
+    {
+     "partido": "pp",
+     "postura": "con matices",
+     "argumento": "Previsiblemente compartirá la crítica a la gestión de la frontera, con un tono más institucional y más apoyo a la ciudad."
+    },
+    {
+     "partido": "psoe",
+     "postura": "en contra",
+     "argumento": "Es probable que rechace la acusación de abandono y defienda los medios enviados y la cooperación con Marruecos."
+    },
+    {
+     "partido": "vox",
+     "postura": "a favor",
+     "argumento": "Es la posición de su presidente: más control de la frontera y rechazo a la inmigración irregular."
+    },
+    {
+     "partido": "sumar",
+     "postura": "en contra",
+     "argumento": "Probablemente criticará que se vincule inmigración y delincuencia y pedirá recursos para la acogida."
+    },
+    {
+     "partido": "podemos",
+     "postura": "en contra",
+     "argumento": "Suele considerar este discurso xenófobo y defender vías legales de entrada y los derechos de los migrantes."
+    }
+   ],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "Europa Press, 1-1-2027: declaraciones de Abascal y cifra de entradas de julio.",
+     "url": "https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 1-1-2027: vídeo de Mujeres Caballas.",
+     "url": "https://www.20minutos.es/nacional/santiago-abascal-llama-recuperar-ceuta-tras-haber-sido-abandonada-por-sanchez_7079674_0.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón, 1-1-2027: denuncia de robos y reyertas.",
+     "url": "https://www.larazon.es/espana/abascal-ceuta-hay-que-recuperar-esa-ciudad-abandonada-sanchez_202701016b37dba3a7447d0a78d1495b.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Ceuta vista ciudad",
+   "aviso": "Los incidentes de Nochevieja proceden de la denuncia de un colectivo. No constan datos oficiales en el material consultado.",
+   "id": "b169517be8",
+   "fecha": "2027-01-02T06:56:12+00:00",
+   "fuentes": [
+    {
+     "fuente": "europapress",
+     "nombre": "Europa Press",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
+     "url": "https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
+     "url": "https://www.20minutos.es/nacional/santiago-abascal-llama-recuperar-ceuta-tras-haber-sido-abandonada-por-sanchez_7079674_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Abascal, sobre Ceuta: \"Hay que recuperar esa ciudad abandonada por Sánchez\"",
+     "url": "https://www.larazon.es/espana/abascal-ceuta-hay-que-recuperar-esa-ciudad-abandonada-sanchez_202701016b37dba3a7447d0a78d1495b.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Iglesia_de_Nuestra_Se%C3%B1ora_de_%C3%81frica%2C_Ceuta%2C_Espa%C3%B1a%2C_2015-12-10%2C_DD_75-77_HDR.JPG/1280px-Iglesia_de_Nuestra_Se%C3%B1ora_de_%C3%81frica%2C_Ceuta%2C_Espa%C3%B1a%2C_2015-12-10%2C_DD_75-77_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_%C3%81frica,_Ceuta,_Espa%C3%B1a,_2015-12-10,_DD_75-77_HDR.JPG"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "El Barcelona visita al Espanyol con 12 victorias seguidas y el regreso de Lamine Yamal",
+   "entradilla": "Los dos equipos abren 2027 este sábado con el derbi de la jornada 18 de Liga, en el RCDE Stadium. El Barcelona llega como líder y el Espanyol suma siete partidos sin perder.",
+   "que_ha_pasado": [
+    "El equipo de Hansi Flick encadena 12 victorias y el Espanyol lleva siete partidos sin perder (El País).",
+    "Flick confirma que el portero Joan Garcia jugará con máscara y que Eric Garcia está disponible (Mundo Deportivo).",
+    "Lamine Yamal vuelve a estar listo para jugar (La Vanguardia).",
+    "El Barcelona ya es campeón de invierno (Mundo Deportivo)."
+   ],
+   "por_que_importa": "Interesa a los aficionados de ambos clubes y puede ampliar o recortar la ventaja del líder en la Liga.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "fútbol",
+    "fc barcelona",
+    "espanyol",
+    "laliga",
+    "lamine yamal"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Partido de Liga con mucho seguimiento y sin efectos sociales amplios.",
+   "ambito": "nacional",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "El País, 2-1-2027: racha de los dos equipos.",
+     "url": "https://elpais.com/deportes/futbol/2027-01-02/espanyol-barcelona-un-derbi-con-dos-rivales-en-forma.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia, 1-1-2027: declaraciones de Flick y regreso de Lamine Yamal.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo, 1-1-2027: disponibilidad de Joan Garcia y Eric Garcia.",
+     "url": null
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo, 1-1-2027: jornada y situación en la Liga.",
+     "url": "https://www.mundodeportivo.com/horarios/futbol/20261231/1004268765/horario-canal-ver-tv-rcd-espanyol-fc-barcelona-laliga-ea-sports-primera-division-futbol.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "RCDE Stadium",
+   "aviso": "Previa escrita antes del partido.",
+   "id": "ff77a8e5d1",
+   "fecha": "2027-01-02T06:56:24+00:00",
+   "fuentes": [
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Espanyol - Barcelona: Un derbi con dos rivales en forma",
+     "url": "https://elpais.com/deportes/futbol/2027-01-02/espanyol-barcelona-un-derbi-con-dos-rivales-en-forma.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Dónde ver el Espanyol - FC Barcelona: día y hora del derbi catalán de LaLiga EA Sports",
+     "url": "https://www.lavanguardia.com/comprar/cultura-ocio/20270102/11718263/donde-ver-espanyol-fc-barcelona-dia-hora-derbi-catalan-laliga-mkt-dasp.html"
+    },
+    {
+     "fuente": "eldebate",
+     "nombre": "El Debate",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "El difícil arranque de 2027 para el Barcelona: un derbi ante el Espanyol marcado por la tensión",
+     "url": "https://www.eldebate.com/deportes/futbol/la-liga/20270102/dificil-arranque-2027-barcelona-derbi-ante-espanyol-marcado-tension_497161.html"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Horario y dónde ver por TV el Espanyol - FC Barcelona de LaLiga EA Sports",
+     "url": "https://www.mundodeportivo.com/horarios/futbol/20261231/1004268765/horario-canal-ver-tv-rcd-espanyol-fc-barcelona-laliga-ea-sports-primera-division-futbol.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 1,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Stage_Front_Stadium.jpg/1280px-Stage_Front_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "RCD Espanyol de Barcelona",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Stage_Front_Stadium.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Marcos Alonso cambia «Arriba España» por «Viva España» en su felicitación de Año Nuevo tras las críticas",
+   "entradilla": "El defensa del Celta publicó en Instagram un mensaje que terminaba con «Hala Celta y Arriba España». Después lo modificó y negó cualquier intención política.",
+   "que_ha_pasado": [
+    "El mensaje recibió críticas en redes sociales, también de aficionados del Celta (20minutos y Mundo Deportivo).",
+    "AS señala que el lema está vinculado al franquismo.",
+    "El jugador asegura que no quiso darle «ninguna connotación política» (La Razón).",
+    "Este domingo llevará el brazalete de capitán, con la bandera gallega, en el derbi contra el Deportivo (AS)."
+   ],
+   "por_que_importa": "Muestra la carga histórica que conservan algunos lemas en España, aunque su alcance práctico es limitado.",
+   "categoria": "deportes",
+   "etiquetas": [
+    "marcos alonso",
+    "celta",
+    "fútbol",
+    "redes sociales"
+   ],
+   "impacto": 2,
+   "impacto_motivo": "Debate en redes sobre el mensaje de un deportista, sin efectos prácticos.",
+   "ambito": "nacional",
+   "visiones": {
+    "izquierda": "Es un lema asociado a la dictadura y un capitán tiene una responsabilidad pública. Rectificar era lo adecuado por respeto a quienes sufrieron el franquismo.",
+    "centro": "La frase tiene una carga histórica conocida y el jugador la ha corregido y explicado. Solo él conoce su intención, y la rectificación permite cerrar el asunto.",
+    "derecha": "Expresar cariño por España no debería motivar una campaña contra un futbolista. Ha aclarado que no había intención política y merece que se le crea."
+   },
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "AS, 1-1-2027: cambio del mensaje y significado del lema.",
+     "url": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "La Razón, 1-1-2027: explicación del jugador.",
+     "url": "https://www.larazon.es/deportes/marcos-alonso-rectifica-felicitacion-ano-nuevo-que-incluia-arriba-espana_202701016b380f84187d0d4959c6ee61.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "Mundo Deportivo, 1-1-2027: texto original del mensaje.",
+     "url": "https://www.mundodeportivo.com/futbol/celta-vigo/20270101/1004268913/polemica-marcos-alonso-derbi-deportivo-espana.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 1-1-2027: críticas en redes sociales.",
+     "url": "https://www.20minutos.es/deportes/futbol/lluvia-criticas-marcos-alonso-por-felicitar-2027-con-un-arriba-espana-quiero-fuera-celta_7079652_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Estadio Balaídos Vigo",
+   "aviso": null,
+   "id": "52e783deb6",
+   "fecha": "2027-01-02T06:56:26+00:00",
+   "fuentes": [
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Lluvia de críticas a Marcos Alonso por felicitar el 2027 con un \"Arriba España\": \"Lo quiero fuera del Celta\"",
+     "url": "https://www.20minutos.es/deportes/futbol/lluvia-criticas-marcos-alonso-por-felicitar-2027-con-un-arriba-espana-quiero-fuera-celta_7079652_0.html"
+    },
+    {
+     "fuente": "larazon",
+     "nombre": "La Razón",
+     "ideologia": "derecha",
+     "mirada": "derecha",
+     "titulo": "Marcos Alonso rectifica su felicitación de Año Nuevo que incluía un \"Arriba España\"",
+     "url": "https://www.larazon.es/deportes/marcos-alonso-rectifica-felicitacion-ano-nuevo-que-incluia-arriba-espana_202701016b380f84187d0d4959c6ee61.html"
+    },
+    {
+     "fuente": "as",
+     "nombre": "AS",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Marcos Alonso rectifica: “Viva España” por “Arriba”",
+     "url": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/"
+    },
+    {
+     "fuente": "mundodeportivo",
+     "nombre": "Mundo Deportivo",
+     "ideologia": "sin-linea",
+     "mirada": "centro",
+     "titulo": "Polémica con Marcos Alonso ante del derbi contra el Deportivo: \"Arriba España\"",
+     "url": "https://www.mundodeportivo.com/futbol/celta-vigo/20270101/1004268913/polemica-marcos-alonso-derbi-deportivo-espana.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 3,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Estadio_de_Bala%C3%ADdos%2C_Vigo.jpg/1280px-Estadio_de_Bala%C3%ADdos%2C_Vigo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Rion Tools",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Estadio_de_Bala%C3%ADdos,_Vigo.jpg"
+   },
+   "generado_por": "claude-suscripcion"
+  },
+  {
+   "titular": "Massiel, Blanca Romero y Úrsula Corberó acuden a la fiesta de Nochevieja de Los Javis en Madrid",
+   "entradilla": "Los directores Javier Calvo y Javier Ambrossi despidieron 2026 con amigos en un local del centro de Madrid.",
+   "que_ha_pasado": [
+    "Entre los asistentes estaban Massiel, Blanca Romero y Úrsula Corberó (El Correo).",
+    "Hubo mariachis y actuaciones musicales improvisadas (La Vanguardia).",
+    "20minutos atribuye la organización de la reunión a Javier Calvo."
+   ],
+   "por_que_importa": "Es una noticia de sociedad, sin efectos prácticos para el lector.",
+   "categoria": "corazon",
+   "etiquetas": [
+    "los javis",
+    "massiel",
+    "blanca romero",
+    "úrsula corberó",
+    "nochevieja"
+   ],
+   "impacto": 1,
+   "impacto_motivo": "Curiosidad social sin consecuencias.",
+   "ambito": "local",
+   "visiones": null,
+   "posturas": [],
+   "pruebas": [
+    {
+     "tipo": "prensa",
+     "descripcion": "La Vanguardia, 1-1-2027: lugar y actuaciones.",
+     "url": "https://www.lavanguardia.com/gente/20270101/11720587/massiel-blanca-romero-suman-tradicional-fiesta-nochevieja-javis.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "El Correo, 1-1-2027: asistentes.",
+     "url": "https://www.elcorreo.com/gente-estilo/blanca-romero-ursula-corbero-massiel-tradicional-fiesta-20270101192133-nt.html"
+    },
+    {
+     "tipo": "prensa",
+     "descripcion": "20minutos, 1-1-2027: organización de la reunión.",
+     "url": "https://www.20minutos.es/gente/curiosa-nochevieja-que-ha-reunido-blanca-romero-con-ursula-corbero-javier-calvo-massiel_7079651_0.html"
+    }
+   ],
+   "registro": [],
+   "sugerencia_registro": null,
+   "busqueda_imagen": "Madrid Gran Vía noche",
+   "aviso": null,
+   "id": "833eb789d3",
+   "fecha": "2027-01-02T06:56:37+00:00",
+   "fuentes": [
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Massiel y Blanca Romero se suman a la tradicional fiesta de Nochevieja de los Javis",
+     "url": "https://www.lavanguardia.com/gente/20270101/11720587/massiel-blanca-romero-suman-tradicional-fiesta-nochevieja-javis.html"
+    },
+    {
+     "fuente": "elcorreo",
+     "nombre": "El Correo",
+     "ideologia": "centro-derecha",
+     "mirada": "derecha",
+     "titulo": "Blanca Romero, Úrsula Corberó, Massiel... Así ha sido la tradicional fiesta de Nochevieja de Los Javis",
+     "url": "https://www.elcorreo.com/gente-estilo/blanca-romero-ursula-corbero-massiel-tradicional-fiesta-20270101192133-nt.html"
+    },
+    {
+     "fuente": "20minutos",
+     "nombre": "20minutos",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "La curiosa Nochevieja que ha reunido a Blanca Romero con Úrsula Corberó, Javier Calvo y Massiel",
+     "url": "https://www.20minutos.es/gente/curiosa-nochevieja-que-ha-reunido-blanca-romero-con-ursula-corbero-javier-calvo-massiel_7079651_0.html"
+    }
+   ],
+   "cobertura": {
+    "izquierda": 0,
+    "centro": 2,
+    "derecha": 1
+   },
+   "imagen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gran_V%C3%ADa_de_noche.jpg/1280px-Gran_V%C3%ADa_de_noche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autor": "Ruben Ortega",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_de_noche.jpg"
    },
    "generado_por": "claude-suscripcion"
   }

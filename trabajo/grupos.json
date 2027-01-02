@@ -1,527 +1,171 @@
 [
  {
-  "id": "dbad37b9f0",
+  "id": "8c9c6b02a2",
   "articulos": [
    {
-    "id": "aedac74f36ce",
+    "id": "112ec58e0728",
+    "fuente": "europapress",
+    "titulo": "EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán",
+    "entradilla": "Estados Unidos e Israel han lanzado este sábado una oleada de bombardeos contra objetivos \"terroristas\" en Irán, reanudando así los ataques iniciados el 28 de febrero con el objetivo declarado de destruir la capacidad militar iraní y en particular su programa nuclear.",
+    "url": "https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html",
+    "fecha": "2027-01-01T23:37:42+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "9928712bf7a2",
     "fuente": "elpais",
-    "titulo": "El Barça de baloncesto despide a Aleksander Sekulic y contrata a Paolo Galbiati hasta 2029",
-    "entradilla": "El esloveno paga una crisis de resultados inaudita con 12 derrotas en los últimos 15 partidos y deja paso al técnico italiano, cesado por el Baskonia en octubre y que ahora aterriza en un Barcelona que suma tres temporadas sin grandes títulos",
-    "url": "https://elpais.com/deportes/baloncesto/2027-01-01/el-barca-de-baloncesto-despide-a-aleksander-sekulic-y-contrata-a-paolo-galbiati-hasta-2029.html",
-    "fecha": "2027-01-01T17:45:21+00:00",
+    "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+    "entradilla": "Trump apunta sus bombardeos al líder supremo iraní, Mojtaba Jameiní y a otros altos cargos. Teherán responde disparando misiles contra Israel, que cierra su espacio aéreo",
+    "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+    "fecha": "2027-01-02T02:41:36+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "aa551b250638",
+    "id": "5010cc3d8fcd",
     "fuente": "lavanguardia",
-    "titulo": "El Barça despide a Sekulic y ficha a Galbiati",
-    "entradilla": "El técnico italiano, el elegido para reflotar al conjunto azulgrana",
-    "url": "https://www.lavanguardia.com/deportes/baloncesto/20270101/11720517/barca-despide-sekulic-ficha-galbiati.html",
-    "fecha": "2027-01-01T12:25:35+01:00",
+    "titulo": "Estados Unidos e Israel vuelven a atacar Irán",
+    "entradilla": "Tel Aviv declara el estado de emergencia en todo el país y activa sus defensas aéreas ante los misiles de represalia de Teherán",
+    "url": "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html",
+    "fecha": "2027-01-02T00:00:20+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "5dc73a61e9da",
-    "fuente": "elmundo",
-    "titulo": "Paolo Galbiati, carisma italiano para resucitar al Barça",
-    "entradilla": "Tras el despido de Sekulic, el equipo azulgrana ficha al ex del Baskonia, al que ya pretendió en verano. Es el sexto entrenador en cinco años. Su primera misión, clasificar al equipo para la Copa Leer",
-    "url": "https://www.elmundo.es/deportes/baloncesto/2027/01/01/6b37d0a4fdddff844c8b4597.html",
-    "fecha": "2027-01-01T17:29:58+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "ee0ae2e1c7ce",
-    "fuente": "heraldo",
-    "titulo": "El Barça fulmina al entrenador de su equipo de baloncesto Aleksander Sekulic y ficha a Galbiati",
-    "entradilla": "El técnico esloveno es destituido en medio de una profunda crisis tras 36 partidos y el italiano será su recambio al frente del baloncesto azulgrana.",
-    "url": "https://www.heraldo.es/noticias/deportes/2027/01/01/barca-destituye-entrenador-equipo-baloncesto-aleksander-sekulic-2081177.html",
-    "fecha": "2027-01-01T14:09:54+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "e2832bfbd9d5",
-    "fuente": "theobjective",
-    "titulo": "El Barça sustituye a Sekulic por Galbiati como entrenador del equipo de baloncesto",
-    "entradilla": "El FC Barcelona anunció este viernes la destitución de Aleksander Sekulic como entrenador del primer equipo de baloncesto y, poco después, el nombramiento del técnico italiano […]",
-    "url": "https://theobjective.com/deportes/2027-01-01/barca-sustituye-sekulic-galbiati-entrenador-equipo-baloncesto/",
-    "fecha": "2027-01-01T17:01:09+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "6c325fe3b62b",
-    "fuente": "as",
-    "titulo": "Galbiati, nuevo entrenador del Barça",
-    "entradilla": "El devenir del equipo azulgrana provoca el adiós de Sekulic. El italiano es su sustituto y firma hasta 2029.",
-    "url": "https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/",
-    "fecha": "2027-01-01T10:32:11+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "20949c840251",
-    "fuente": "mundodeportivo",
-    "titulo": "Oficial: Paolo Galbiati toma las riendas del Barça",
-    "entradilla": "Primer día del 2027 movido en las oficinas del Barça. Tras concretarse primero el despido de Aleksander Sekulic este viernes por la mañana, el equipo azulgrana ha hecho oficial horas después la contratación del que será su sustituto al frente del banquillo del Palau.",
-    "url": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268890/oficial-paolo-galbiati-toma-riendas-barca.html",
-    "fecha": "2027-01-01T14:48:20+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "a7189013dcde",
-    "fuente": "libertaddigital",
-    "titulo": "El Barça despide a Aleksander Sekulic tras una profunda crisis deportiva",
-    "entradilla": "La entidad catalana cesa al técnico esloveno de su equipo de baloncesto tras caer ante Anadolu Efes y marchar decimocuarto en la Euroliga.",
-    "url": "https://www.libertaddigital.com/deportes/baloncesto/2027-01-01/el-barca-despide-a-aleksander-sekulic-tras-una-profunda-crisis-deportiva-7511722/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "fecha": "2027-01-01T13:53:37+01:00",
-    "medio": "Libertad Digital",
-    "linea": "derecha",
-    "nota": 5
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 4,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 12.32
- },
- {
-  "id": "f08b83dad0",
-  "articulos": [
-   {
-    "id": "abf3182d40ce",
+    "id": "fbd9a6bce0cf",
     "fuente": "eldiario",
-    "titulo": "Cuba reconoce que fabricaba drones \"defensivos\" en la instalación militar atacada por EEUU",
-    "entradilla": "\"Ustedes pueden ver los motorcitos eléctricos que tienen. Son puramente defensivos. Incluso se contemplaba usarlos en artillería terrestre... Eso nunca puede ser ofensivo, bajo ningún concepto\", ha declarado el director de la empresa Granma Díaz-Canel advierte que la Revolución cubana está “bajo las peores amenazas” en su 68 aniversario Las autoridades cubanas permitieron este viernes el acceso a ",
-    "url": "https://www.eldiario.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-militar-atacada-eeuu_1_13769649.html",
-    "fecha": "2027-01-01T19:01:52+00:00",
+    "titulo": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán",
+    "entradilla": "Los ataques, ordenados por el presidente de EEUU, Donald Trump, suponen la reanudación de los ataques a gran escala y reavivan una guerra costosa e impopular, y están siendo respondidos por Irán con bombardeos de ciudades israelíes, como Tel Aviv ANÁLISIS - De EEUU a Israel: la ley del más fuerte se apodera de la esfera internacional, por Jesús Núñez Estados Unidos e Israel han lanzado este sábado",
+    "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
+    "fecha": "2027-01-01T23:27:20+00:00",
     "medio": "elDiario.es",
     "linea": "izquierda",
     "nota": 7
    },
    {
-    "id": "353e90be707c",
-    "fuente": "abc",
-    "titulo": "Cuba reconoce que fabricaba drones «defensivos» en la instalación bombardeada",
-    "entradilla": "Un militar cubano ha reconocido este viernes que Cuba fabricaba drones «aéreos» y «navales» defensivos en la instalación bombardeada el lunes por Estados Unidos, el primer ataque estadounidense contra la isla desde 1961.La agencia AFP ha participado en una visita para la prensa en la Empresa Militar Industrial Granma, situada en el barrio Casablanca de La Habana, cuatro días después del ataque.En ",
-    "url": "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html",
-    "fecha": "2027-01-01T20:32:28+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "1df546b6f313",
+    "id": "d867d31c0e83",
     "fuente": "heraldo",
-    "titulo": "Cuba reconoce fabricar drones en la instalación atacada por Estados Unidos, pero asegura que son \"defensivos\"",
-    "entradilla": "La Agencia Central de Inteligencia (CIA) evaluó que los drones de fabricación cubana no tenían la capacidad para alcanzar el territorio continental de EE. UU.",
-    "url": "https://www.heraldo.es/noticias/internacional/2027/01/01/cuba-reconoce-fabricar-drones-instalacion-atacada-estados-unidos-2081244.html",
-    "fecha": "2027-01-01T19:38:26+01:00",
+    "titulo": "Israel y Estados Unidos lanzan una operación contra Irán \"rara vez vista en la era militar moderna\"",
+    "entradilla": "Como respuesta, el presidente de la comisión de Seguridad Nacional del Parlamento iraní, Ebrahim Azizi, ha advertido de una respuesta \"inmediata y devastadora\".",
+    "url": "https://www.heraldo.es/noticias/internacional/2027/01/02/trump-confirma-ataques-con-drones-cazas-misiles-contra-iran-urge-congreso-actuar-2081288.html",
+    "fecha": "2027-01-02T00:47:54+01:00",
     "medio": "Heraldo de Aragón",
     "linea": "centro",
     "nota": 7
    },
    {
-    "id": "84c6697325a7",
+    "id": "1b6944b8b490",
     "fuente": "20minutos",
-    "titulo": "Cuba reconoce que fabricaba drones en la instalación militar atacada por EEUU pero dice que son defensivos",
-    "entradilla": "El Capitán de Flotilla Lázaro Hernández Gómez ha asegurado que las aeronaves no tripuladas tienen \"un alcance de unos 10 kilómetros\" y que sus capacidades son muy limitadas.",
-    "url": "https://www.20minutos.es/internacional/cuba-reconoce-que-fabricaba-drones-instalacion-militar-atacada-por-eeuu-pero-asegura-que-son-defensivos_7079684_0.html",
-    "fecha": "2027-01-01T19:22:32+01:00",
+    "titulo": "EEUU e Israel lanzan una nueva ofensiva a gran escala contra Irán",
+    "entradilla": "Los medios iraníes han informado de numerosas explosiones en Teherán y en otras ciudades del país. Entre los objetivos del ataque estaría el líder supremo iraní, Mojtaba Jamenei.",
+    "url": "https://www.20minutos.es/internacional/eeuu-israel-lanzan-nuevos-ataques-gran-escala-contra-iran_7079705_0.html",
+    "fecha": "2027-01-02T00:16:07+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "213999aa0b7d",
+    "id": "1187e35369b7",
     "fuente": "elespanol",
-    "titulo": "Cuba reconoce que fabricaba drones \"defensivos\" en la base bombardeada: EEUU apunta al respaldo de China y Rusia",
-    "entradilla": "Un informe afirma que Cuba y Nicaragua también recurren a otros socios, como Rusia, para obtener componentes especializados y asistencia técnica. Más información: Abrir la economía de la isla a EEUU o esperar que Trump no vaya a más: los cálculos del castrismo para evitar el colapso",
-    "url": "https://www.elespanol.com/mundo/america/20270101/cuba-reconoce-fabricaba-drones-defensivos-base-bombardeada-eeuu-apunta-respaldo-china-rusia/1003744513607_0.html",
-    "fecha": "2027-01-01T19:00:50+01:00",
+    "titulo": "EEUU e Israel lanzan un ataque \"sin precedentes\" contra Irán con misiles y drones: Trump desvela un plan para asesinarle",
+    "entradilla": "La operación 'Verdadera Alianza' -que podría durar varios días- busca asesinar a Mojtaba Jameneí y altos cargos militares, así como debilitar al país persa. El presidente estadounidense justifica la agresión en un extenso comunicado y amenaza con \"aniquilar\" la economía iraní si la República Islámica responde. Más información: Trump ya piensa en reanudar la ofensiva en Irán tras el informe de la C",
+    "url": "https://www.elespanol.com/mundo/oriente-proximo/20270102/unidos-israel-lanzan-nuevos-ataques-iran-suenan-sirenas-antiaereas-jerusalen/1003744513716_0.html",
+    "fecha": "2027-01-02T00:08:31+01:00",
     "medio": "El Español",
     "linea": "centro-derecha",
     "nota": 6
    },
    {
-    "id": "b0fd6a16e09e",
-    "fuente": "theobjective",
-    "titulo": "Cuba reconoce fabricar drones en la instalación atacada, pero «son solo defensivos»",
-    "entradilla": "Las autoridades de Cuba reconocen lo que apuntaba hace solo unos días la Agencia Central de Inteligencia (CIA) de EEUU, que la instalación militar bombardeada el […]",
-    "url": "https://theobjective.com/internacional/2027-01-01/cuba-reconoce-fabricar-drones/",
-    "fecha": "2027-01-01T18:27:34+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "7e2f1ed7f31a",
+    "id": "cd2c2fb9fe81",
     "fuente": "larazon",
-    "titulo": "Cuba reconoce la fabricación de drones con fines defensivos",
-    "entradilla": "El capitán Lázaro Hernández Gómez, director de la Empresa Militar Industrial Granma, confirmó la autenticidad de las imágenes difundidas por la Administración estadounidense",
-    "url": "https://www.larazon.es/internacional/cuba-reconoce-fabricacion-drones-fines-defensivos_202701016b37e830a7447d0a78d15c5e.html",
-    "fecha": "2027-01-01T18:53:52+01:00",
+    "titulo": "EE UU utiliza la GBU-43, la \"madre de todas las bombas\" en los nuevos ataques contra Irán",
+    "entradilla": "Equivalente a once toneladas de TNT, habría sido lanzada desde un avión Super Hércules contra un complejo subterráneo de la Guardia Revolucionaria Iraní",
+    "url": "https://www.larazon.es/internacional/utiliza-gbu43-madre-todas-bombas-nuevos-ataques-iran_202701026b387cc4e379b114e4eb9034.html",
+    "fecha": "2027-01-02T05:27:48+01:00",
     "medio": "La Razón",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "8fbdd267369a",
+    "id": "e0e69a3ddae5",
     "fuente": "eldebate",
-    "titulo": "El régimen de Cuba reconoce que fabricaba drones «defensivos» en el edificio bombardeado por EE.UU.",
+    "titulo": "EE.UU. e Israel lanzan una ofensiva conjunta contra Irán y abren una nueva fase de la guerra",
     "entradilla": "",
-    "url": "https://www.eldebate.com/internacional/20270101/regimen-cuba-reconoce-fabricaba-drones-defensivos-edificio-bombardeado-eeuu_497235.html",
-    "fecha": "2027-01-01T17:25:08+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 5
-  },
-  "vertical": null,
-  "relevancia": 12.28
- },
- {
-  "id": "c12efd3e83",
-  "articulos": [
-   {
-    "id": "5f52fead68fe",
-    "fuente": "eldiario",
-    "titulo": "El Gobierno de De la Espriella bombardea a un grupo de paramilitares y mata al menos a 29 personas en Colombia",
-    "entradilla": "La acción del Ejército colombiano se ha producido en las primeras horas de este nuevo año 2027 y ha tenido como objetivo posiciones del grupo paramilitar Autodefensas Conquistadoras de la Sierra Nevada El aumento de los ataques en Colombia pone contra las cuerdas la estrategia de “guerra total” de De la Espriella Un bombardeo del Gobierno colombiano contra el grupo paramilitar Autodefensas Conquis",
-    "url": "https://www.eldiario.es/internacional/gobierno-espriella-bombardea-grupo-paramilitares-deja-29-muertos_1_13769627.html",
-    "fecha": "2027-01-01T18:26:47+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "2fe35989448b",
-    "fuente": "elmundo",
-    "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
-    "entradilla": "Desde que De la Espriella asumió el cargo el pasado 7 de agosto, este es el bombardeo ejecutado por las Fuerzas Militares que más muertos ha causado Leer",
-    "url": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html",
-    "fecha": "2027-01-01T20:28:10+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "d31d980c8423",
-    "fuente": "20minutos",
-    "titulo": "Mueren al menos 29 paramilitares en un bombardeo del Gobierno colombiano",
-    "entradilla": "Se trata del bombardeo llevado a cabo por el Ejército que más muertos ha causado desde que Abelardo de la Espriella asumió la presidencia.",
-    "url": "https://www.20minutos.es/internacional/mueren-menos-29-paramilitares-un-bombardeo-gobierno-colombiano_7079685_0.html",
-    "fecha": "2027-01-01T19:51:34+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "fb201ddbb371",
-    "fuente": "elespanol",
-    "titulo": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Ejército colombiano en La Guajira",
-    "entradilla": "Desde que De la Espriella asumió el cargo el pasado 7 de agosto, este es el bombardeo que más muertos ha causado. Más información: De la Espriella rompe relaciones con Cuba y Nicaragua y exige a todo su personal diplomático que abandone Colombia",
-    "url": "https://www.elespanol.com/mundo/america/20270101/presuntos-paramilitares-muertos-bombardeo-ejercito-colombiano-guajira/1003744513653_0.html",
-    "fecha": "2027-01-01T19:36:17+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "202e4844ac9d",
-    "fuente": "theobjective",
-    "titulo": "De la Espriella autoriza un bombardeo contra paramilitares que deja al menos 29 muertos",
-    "entradilla": "Un bombardeo del Gobierno colombiano contra paramilitares de las Autodefensas Conquistadoras de la Sierra Nevada (ACSN) en la primeras horas del 2027 dejó al menos 29 […]",
-    "url": "https://theobjective.com/internacional/2027-01-01/espriella-bombardeo-paramilitares-muertos/",
-    "fecha": "2027-01-01T19:41:07+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "a419214892d6",
-    "fuente": "larazon",
-    "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
-    "entradilla": "El presidente colombiano Abelardo de la Espriella asegura que el ataque se produjo \"contra objetivos narcoterroristas de alto valor estratégico\"",
-    "url": "https://www.larazon.es/internacional/menos-29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano_202701016b37f87aa7447d0a78d171b7.html",
-    "fecha": "2027-01-01T20:03:22+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "ae03a0743c05",
-    "fuente": "eldebate",
-    "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/internacional/20270101/menos-29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano_497259.html",
-    "fecha": "2027-01-01T20:13:58+01:00",
+    "url": "https://www.eldebate.com/internacional/20270102/estados-unidos-e-israel-lanzan-ofensiva-conjunta-contra-iran-mientras-trump-sopesa-ampliar-ataques_497271.html",
+    "fecha": "2027-01-02T00:11:34+01:00",
     "medio": "El Debate",
     "linea": "derecha",
     "nota": 6
    },
    {
-    "id": "dce729e4a8f7",
+    "id": "1a294d35e286",
     "fuente": "diariodesevilla",
-    "titulo": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano de De la Espriella",
-    "entradilla": "El presidente pidió \"tranquilidad a los habitantes y turistas\" que llegaron para pasar las fiesta de fin de año hasta las zonas turísticas del municipio caribeño de Santa Marta, en el departamento del Magdalena, colindante con La Guajira. Al menos do",
-    "url": "https://www.diariodesevilla.es/mundo/paramilitares-muertos-bombardeo-colombia_0_2008857250.html",
-    "fecha": "2027-01-01T20:04:22+01:00",
+    "titulo": "EEUU e Israel lanzan nuevos ataques a gran escala contra Irán",
+    "entradilla": "Trump confirma ataques \"con misiles, aéreos y con drones\" y el gobierno israelí habla una operación conjunta para frenar su programa nuclear.",
+    "url": "https://www.diariodesevilla.es/mundo/eeuu-israel-nuevos-ataques-iram_0_2008857965.html",
+    "fecha": "2027-01-02T00:57:48+01:00",
     "medio": "Diario de Sevilla",
     "linea": "centro",
     "nota": 6
    }
   ],
   "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 5
-  },
-  "vertical": null,
-  "relevancia": 12.25
- },
- {
-  "id": "9426a69bbb",
-  "articulos": [
-   {
-    "id": "b76a5fc785e6",
-    "fuente": "lavanguardia",
-    "titulo": "Muere Louie Pérez, cofundador de Los Lobos, que versionaron 'La bamba' de Ritchie Valens",
-    "entradilla": "El grupo del este de Los Angeles se hizo mundialmente conocido gracias a su exitosa versión del clásico a finales de los años ochenta",
-    "url": "https://www.lavanguardia.com/cultura/musica/20270101/11720549/muere-louie-perez-cofundador-lobos-versionaron-bamba-ritchie-valens.html",
-    "fecha": "2027-01-01T14:34:38+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "6a6b50991562",
-    "fuente": "eldiario",
-    "titulo": "Muere a los 73 años Louie Pérez, uno de los fundadores de Los Lobos, la mítica banda que triunfó con 'La Bamba'",
-    "entradilla": "En un mensaje en su web y sus redes sociales, la banda de rock mexicano-estadounidense explicó que el fallecimiento se produjo en la tarde del jueves, si bien no ofrecieron detalles acerca de las causas ni del lugar donde se produjo el deceso Entrevista - César Rosas, cantante y guitarrista de Los Lobos, banda chicana de rock: “Trump es un nazi. No anda bien ese cabrón” Louie Pérez, cofundador y l",
-    "url": "https://www.eldiario.es/cultura/muere-73-anos-louie-perez-fundadores-lobos-mitica-banda-triunfo-bamba_1_13769103.html",
-    "fecha": "2027-01-01T09:55:50+00:00",
-    "medio": "elDiario.es",
-    "linea": "izquierda",
-    "nota": 7
-   },
-   {
-    "id": "acd8cad85295",
-    "fuente": "elmundo",
-    "titulo": "Muere Louie Pérez, cofundador de la banda Los Lobos, autora de la popular versión de La Bamba",
-    "entradilla": "La banda, mexicano-estadounidense, ha ganado cuatro premios Grammy Leer",
-    "url": "https://www.elmundo.es/cultura/musica/2027/01/01/6b37dc63e85eceaf248b4579.html",
-    "fecha": "2027-01-01T18:12:41+01:00",
-    "medio": "El Mundo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "d2584b0dfce6",
-    "fuente": "elcorreo",
-    "titulo": "Muere Louie Pérez, cofundador de 'Los Lobos', la banda que triunfó con «La bamba»",
-    "entradilla": "",
-    "url": "https://www.elcorreo.com/culturas/musica/muere-louie-perez-cofundador-lobos-autor-bamba-20270101104657-nt.html",
-    "fecha": "2027-01-01T13:20:45+01:00",
-    "medio": "El Correo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "27e4d27d60d8",
-    "fuente": "heraldo",
-    "titulo": "Muere Louie Pérez, cofundador de la mítica banda Los Lobos que triunfó con La bamba",
-    "entradilla": "En un mensaje en su web y sus redes sociales, la banda de rock mexicano-estadounidense explicó que el fallecimiento se produjo en la tarde del jueves, si bien no ofrecieron detalles acerca de las causas ni del lugar donde se produjo el deceso.",
-    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/01/muere-louie-perez-cofundador-mitica-banda-los-lobos-2081186.html",
-    "fecha": "2027-01-01T14:59:00+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "657161c2c1c2",
-    "fuente": "elespanol",
-    "titulo": "Muere a los 73 años Louie Pérez, miembro de Los Lobos, la banda de rock chicano que triunfó con 'La Bamba'",
-    "entradilla": "El guitarrista y letrista fue autor de los mayores éxitos del grupo de Los Ángeles, ganador de cuatro premios Grammy. Más información: Muere Frankie Valli, voz legendaria de Four Seasons y de éxitos como 'Can't Take My Eyes Off You'",
-    "url": "https://www.elespanol.com/el-cultural/escenarios/musica/20270101/muere-anos-louie-perez-miembro-lobos-banda-rock-chicano-triunfo-bamba/1003744513374_0.html",
-    "fecha": "2027-01-01T12:13:05+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "b19c654829dd",
-    "fuente": "eldebate",
-    "titulo": "Muere a los 73 años Louie Pérez, cofundador de la banda que inmortalizó 'La Bamba'",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/cultura/musica/20270101/muere-73-anos-louie-perez-cofundador-banda-inmortalizo-bamba_497245.html",
-    "fecha": "2027-01-01T18:15:59+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 1,
-   "centro": 2,
-   "derecha": 4
-  },
-  "vertical": null,
-  "relevancia": 11.37
- },
- {
-  "id": "46021d8e29",
-  "articulos": [
-   {
-    "id": "b8bea37508c8",
-    "fuente": "lavanguardia",
-    "titulo": "Muere el brasileño Arthur Sales tras golpearse la cabeza en un entreno y quedar en coma",
-    "entradilla": "Sales disputó su último partido en diciembre, contra el Paris Saint-Germain, tres días antes del accidente",
-    "url": "https://www.lavanguardia.com/deportes/futbol/20270101/11720582/muere-brasileno-arthur-sales-golpearse-cabeza-entrenamiento-quedar-coma.html",
-    "fecha": "2027-01-01T18:01:54+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "a1fac337a7d3",
-    "fuente": "abc",
-    "titulo": "Muere a los 24 años Arthur Sales, delantero brasileño del Sundowns",
-    "entradilla": "El fútbol brasileño y sudafricano de luto tras confirmarse la muerte de Arthur Sales , jugador del Mamelodi Sundowns , con solo 24 años. Aunque el club no ha señalado de forma oficial las causas del fallecimiento, sí que se sabe que el futbolista había sufrido una grave lesión en la cabeza tras chocar con un compañero durante un entrenamiento el pasado 19 de diciembre. El golpe le produjo lesiones",
-    "url": "https://www.abc.es/deportes/futbol/muere-anos-arthur-sales-delantero-brasileno-sundowns-20270101180519-nt.html",
-    "fecha": "2027-01-01T18:06:22+01:00",
-    "medio": "ABC",
-    "linea": "derecha",
-    "nota": 7
-   },
-   {
-    "id": "0648045a76aa",
-    "fuente": "heraldo",
-    "titulo": "Muere a los 24 años el jugador brasileño Arthur Sales, del club Mamelodi Sundowns",
-    "entradilla": "El futbolista había sido hospitalizado de urgencia después de sufrir una grave lesión en la cabeza durante un entrenamiento en Ciudad del Cabo el pasado 19 de diciembre",
-    "url": "https://www.heraldo.es/noticias/deportes/2027/01/01/muere-los-24-anos-jugador-brasileno-arthur-sales-club-mamelodi-sundowns-2081255.html",
-    "fecha": "2027-01-01T20:46:12+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "20140afcbde4",
-    "fuente": "20minutos",
-    "titulo": "Tragedia en el mundo del fútbol: muere Arthur Sales a los 24 años por un golpe",
-    "entradilla": "Su equipo, el Mamelodi Sundowns de Sudáfrica, notificó el fallecimiento este viernes 1 de enero.",
-    "url": "https://www.20minutos.es/deportes/futbol/tragedia-mundo-futbol-muere-arthur-sales-24-anos-tras-sufrir-un-grave-golpe-cabeza_7079668_0.html",
-    "fecha": "2027-01-01T17:33:20+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "9a77f486cf49",
-    "fuente": "larazon",
-    "titulo": "Muere con 24 años Arthur Sales, delantero brasileño del Mamelodi Sundowns",
-    "entradilla": "Su último partido fue la final de la Intercontinental ante el PSG. Llevaba casi dos semanas hospitalizado por una lesión en la cabeza. Otro jugador del mismo equipo falleció el pasado 11 de julio",
-    "url": "https://www.larazon.es/deportes/muere-24-anos-arthur-sales-delantero-brasileno-mamelodi-sundowns_202701016b37f2f4a7447d0a78d16a01.html",
-    "fecha": "2027-01-01T19:39:48+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "862b8c57b653",
-    "fuente": "as",
-    "titulo": "Otra tragedia en Brasil: muere Arthur a los 24 años",
-    "entradilla": "El delantero, que militaba en Mamelodi Sundowns sudafricano, falleció este viernes a los 12 días de sufrir un golpe en la cabeza en un entrenamiento.",
-    "url": "https://as.com/futbol/internacional/otra-tragedia-en-brasil-muere-arthur-a-los-24-anos-f202701-n/",
-    "fecha": "2027-01-01T16:58:31+00:00",
-    "medio": "AS",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "ff27d738bbcb",
-    "fuente": "mundodeportivo",
-    "titulo": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
-    "entradilla": "El fútbol está de luto por la muerte de Arthur Sales . El delantero brasileño del Mamelodi Sundowns ha fallecido a los 24 años después de permanecer ingresado durante casi dos semanas en un hospital de Ciudad del Cabo .",
-    "url": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268925/tragedia-futbol-muere-arthur-sales-24-anos-cuyo-ultimo-partido-psg.html",
-    "fecha": "2027-01-01T17:28:03+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
+   "izquierda": 2,
    "centro": 5,
-   "derecha": 2
+   "derecha": 3
   },
   "vertical": null,
-  "relevancia": 9.81
+  "relevancia": 14.36
  },
  {
-  "id": "527e1704ba",
+  "id": "6571c269f1",
   "articulos": [
    {
-    "id": "5bdc36870eeb",
+    "id": "e63db793e02a",
     "fuente": "elpais",
-    "titulo": "Rescatados dos jóvenes atrapados en una zona escarpada del pico Peñalara en Nochevieja",
-    "entradilla": "El 112 advierte de que este es el quinto rescate en pocos días en la zona y llama a la prevención",
-    "url": "https://elpais.com/espana/madrid/2027-01-01/rescatados-dos-jovenes-atrapados-en-una-zona-escarpada-del-pico-penalara-en-nochevieja.html",
-    "fecha": "2027-01-01T15:15:17+00:00",
+    "titulo": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo del nuevo ataque de EE UU contra Irán",
+    "entradilla": "Los bombardeos matan a uno de los negociadores del programa nuclear iraní, Sayed Jalili, según ha confirmado Trump, mientras se desconoce el paradero del número uno del régimen",
+    "url": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html",
+    "fecha": "2027-01-02T03:58:26+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "3194d9a84705",
+    "id": "e44cf81627de",
     "fuente": "elmundo",
-    "titulo": "Rescatados dos jóvenes atrapados en una zona escarpada del pico Peñalara (Madrid) en Nochevieja",
-    "entradilla": "El varón había conseguido frenar su caída gracias a una seta de nieve, mientras que la joven permanecía en una zona elevada, muy escarpada y abrupta, sin posibilidad de moverse por el riesgo de precipitarse Leer",
-    "url": "https://www.elmundo.es/madrid/2027/01/01/6b378a0b21efa0a6408b456f.html",
-    "fecha": "2027-01-01T12:33:17+01:00",
+    "titulo": "Trump afirma que el ataque contra Irán ha tenido como objetivo una reunión del líder supremo con el comandante de la Guardia Revolucionaria",
+    "entradilla": "El presidente estadounidense acusa al régimen iraní de desarrollar armas químicas para usar sobre \"grandes centros de población\" Leer",
+    "url": "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html",
+    "fecha": "2027-01-02T06:26:46+01:00",
     "medio": "El Mundo",
     "linea": "centro-derecha",
     "nota": 7
    },
    {
-    "id": "bd9856fd1c09",
-    "fuente": "20minutos",
-    "titulo": "Rescatan a dos jóvenes atrapados en uno de los picos de la sierra de Guadarrama en Nochevieja",
-    "entradilla": "La evacuación finalizó a las 22.00 horas cuando se pudo trasladar al chico y la chica de 19 años que habían sufrido un accidente en la zona de Claveres.",
-    "url": "https://www.20minutos.es/madrid/rescatan-dos-jovenes-atrapados-una-zona-escarpada-un-los-picos-sierra-guadarrama-durante-nochevieja_7079625_0.html",
-    "fecha": "2027-01-01T12:50:20+01:00",
-    "medio": "20minutos",
+    "id": "73b18c82013e",
+    "fuente": "heraldo",
+    "titulo": "Israel intentó asesinar al líder supremo de Irán, Mojtaba Jameneí",
+    "entradilla": "Se trataría del segundo intento en menos de un año de acabar con el líder supremo iraní.",
+    "url": "https://www.heraldo.es/noticias/internacional/2027/01/02/israel-intento-asesinar-lider-supremo-iran-mojtaba-jamenei-2081289.html",
+    "fecha": "2027-01-02T01:17:15+01:00",
+    "medio": "Heraldo de Aragón",
     "linea": "centro",
-    "nota": 6
+    "nota": 7
    },
    {
-    "id": "1abc739a20be",
-    "fuente": "theobjective",
-    "titulo": "Rescatados dos jóvenes de 19 años tras sufrir un accidente en la sierra de Guadarrama",
-    "entradilla": "La Guardia Civil, a través del Grupo Especial de Rescate e Intervención en Montaña (GREIM), rescató anoche a dos jóvenes de 19 años, un chico y […]",
-    "url": "https://theobjective.com/sociedad/suceso/2027-01-01/rescatados-jovenes-accidente-sierra-guadarrama/",
-    "fecha": "2027-01-01T11:33:21+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
+    "id": "6e73aa57c8a2",
+    "fuente": "eldebate",
+    "titulo": "Mojtaba Jamenei, líder supremo de Irán, objetivo de la operación para descabezar el régimen",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/internacional/20270102/mojtaba-jamenei-lider-supremo-iran-objetivo-operacion-estados-unidos-e-israel-ofensiva-descabezar-regimen_497279.html",
+    "fecha": "2027-01-02T02:10:52+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
     "nota": 6
    }
   ],
@@ -531,299 +175,109 @@
    "derecha": 2
   },
   "vertical": null,
-  "relevancia": 8.35
+  "relevancia": 8.4
  },
  {
-  "id": "73c1e010cf",
+  "id": "ff77a8e5d1",
   "articulos": [
    {
-    "id": "fab184e0a498",
-    "fuente": "lavanguardia",
-    "titulo": "Amanerado, superficial y tedioso (★★✩✩✩) Año Nuevo en Viena",
-    "entradilla": "Un programa insulso, relamido y lleno de lugares comunes, con un director falto de profundidad",
-    "url": "https://www.lavanguardia.com/cultura/20270101/11720576/amanerado-superficial-tedioso-ano-nuevo-viena.html",
-    "fecha": "2027-01-01T17:19:13+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "b5fcf6c9d098",
-    "fuente": "heraldo",
-    "titulo": "Concierto de Año Nuevo: Viena recibe 2027 al compás de los Strauss, entre esplendor musical y polémica política",
-    "entradilla": "El concierto, dedicado al compositor Josef Strauss -hermano del 'rey del vals'-, ha estado envuelto en una polémica por la actuación del director ruso Tugán Sójiev, que ha desatado el boicot de Ucrania.",
-    "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/01/concierto-ano-nuevo-viena-director-tugan-sojiev-polemica-2027-2081178.html",
-    "fecha": "2027-01-01T14:26:38+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "8de9e63554e5",
-    "fuente": "elespanol",
-    "titulo": "El brillo de Sójiev y el Coro de Niñas de Viena coronan un Concierto de Año Nuevo entre la tradición y la sorpresa",
-    "entradilla": "El maestro ruso debuta con éxito al frente de la Filarmónica de Viena, siempre sonriente y con un gran manejo del tiempo. Más información: Tugán Sójiev le dará compás al Año Nuevo en Viena con algunas sorpresas y estrenos de varias obras",
-    "url": "https://www.elespanol.com/el-cultural/escenarios/musica/20270101/brillo-sojiev-coro-ninas-viena-coronan-concierto-ano-nuevo-tradicion-sorpresa/1003744513530_0.html",
-    "fecha": "2027-01-01T16:08:11+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "f0c26482c6f5",
-    "fuente": "larazon",
-    "titulo": "Crítica del Concierto de Año Nuevo de Viena: Homenaje al hermano melancólico",
-    "entradilla": "Concierto de Año Nuevo 2027. Obras de Cécile Chaminade, Piotr Ilich Chaikovski, Philipp Fahrbach hijo, Josef Hellmesberger hijo y la familia Strauss. Niñas Cantoras de Viena. Orquesta Filarmónica de Viena. Director: Tugan Sokhiev. Musikverein de Viena. 1-I-2027",
-    "url": "https://www.larazon.es/cultura/musica/critica-del-concierto-de-ano-nuevo-de-viena-homenaje-al-hermano-melancolico_202701016b37cbe0ca3ee244ee1268d7.html",
-    "fecha": "2027-01-01T16:53:37+01:00",
-    "medio": "La Razón",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "a61b056b0694",
-    "fuente": "eldebate",
-    "titulo": "La polémica por el director ruso elegido no empaña el éxito del Concierto de Año Nuevo en Viena",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/cultura/20270101/polemica-director-ruso-elegido-no-empana-exito-concierto-ano-nuevo-viena_497210.html",
-    "fecha": "2027-01-01T16:07:23+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 7.82
- },
- {
-  "id": "a33e32cf32",
-  "articulos": [
-   {
-    "id": "845ec7e95330",
-    "fuente": "lavanguardia",
-    "titulo": "Lucas se convierte en el primer bebé nacido en el 2027 en Catalunya",
-    "entradilla": "El pequeño llegó al mundo en el hospital Germans Trias i Pujol de Badalona a las 00.15h",
-    "url": "https://www.lavanguardia.com/vida/20270101/11720490/lucas-convierte-primer-bebe-nacido-2027-catalunya.html",
-    "fecha": "2027-01-01T10:41:57+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "88f9169a69b4",
-    "fuente": "20minutos",
-    "titulo": "Lucas, primer bebé catalán de 2027: nació poco después de las 00.00h en Badalona",
-    "entradilla": "El pequeño ha llegado al mundo a las 0.15 horas en el Hospital Germans Trias i Pujol de Badalona, en Barcelona.",
-    "url": "https://www.20minutos.es/cataluna/nace-lucas-primer-bebe-catalan-2027_7079598_0.html",
-    "fecha": "2027-01-01T10:35:51+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "9d6c8de483f8",
-    "fuente": "eldebate",
-    "titulo": "Suihuan Jiang Jiang, primer bebé nacido en Baleares en 2027",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/baleares/20270101/suihuan-jiang-jiang-primer-bebe-nacido-baleares-2027_497149.html",
-    "fecha": "2027-01-01T11:56:40+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "d75ff6a7d403",
-    "fuente": "mundodeportivo",
-    "titulo": "Así se llama el primer niño que ha nacido en Catalunya este 2027",
-    "entradilla": "Como cada vez que empieza un nuevo año, una de las noticias más especiales es la que da la bienvenida a los primeros bebés que nacen poco después de las campanadas. En el caso de Catalunya , pasadas las 10 horas de este 1 de enero el Departament de Salut de la Generalitat hacía público el nombre del primer niño catalán del 2027 .",
-    "url": "https://www.mundodeportivo.com/actualidad/20270101/1004268826/departament-salut-generalitat-oficial-asi-llama-primer-nino-nacido-catalunya-2027-dct.html",
-    "fecha": "2027-01-01T10:37:09+01:00",
-    "medio": "Mundo Deportivo",
-    "linea": "sin-linea",
-    "nota": 6
-   },
-   {
-    "id": "7807060ebc4a",
-    "fuente": "diariodesevilla",
-    "titulo": "Jaime, el primer bebé nacido en Sevilla en 2027, llega al mundo en el Hospital de Osuna",
-    "entradilla": "El pequeño, primer hijo de Ana y David, ha nacido a las 00.10 horas en el Hospital Universitario de La Merced de Osuna y ha pesado 2.900 gramos",
-    "url": "https://www.diariodesevilla.es/sevilla/jaime-primer-bebe-nacido-sevilla_0_2008855893.html",
-    "fecha": "2027-01-01T12:41:35+01:00",
-    "medio": "Diario de Sevilla",
-    "linea": "centro",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 4,
-   "derecha": 1
-  },
-  "vertical": null,
-  "relevancia": 7.78
- },
- {
-  "id": "1865647b9d",
-  "articulos": [
-   {
-    "id": "4eb9b9946a63",
-    "fuente": "elcorreo",
-    "titulo": "El Papa advierte en su primera misa del año acerca del peligro del «culto al poder y la aceleración tecnológica»",
-    "entradilla": "",
-    "url": "https://www.elcorreo.com/sociedad/papa-advierte-primera-misa-ano-acerca-peligro-20270101131815-ntrc.html",
-    "fecha": "2027-01-01T13:18:15+01:00",
-    "medio": "El Correo",
-    "linea": "centro-derecha",
-    "nota": 7
-   },
-   {
-    "id": "89febbba9bde",
-    "fuente": "heraldo",
-    "titulo": "El papa León XIV afirma que \"el culto al poder y la aceleración tecnológica\" no dan la salvación",
-    "entradilla": "El pontífice aprovecha la primera misa del año para recordar que cada 1 de enero \"es una llamada a comenzar de nuevo desde la esperanza\".",
-    "url": "https://www.heraldo.es/noticias/internacional/2027/01/01/papa-leon-xiv-afirma-que-culto-poder-aceleracion-tecnologica-no-dan-salvacion-2081142.html",
-    "fecha": "2027-01-01T11:05:35+01:00",
-    "medio": "Heraldo de Aragón",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "c8ea322167fb",
-    "fuente": "20minutos",
-    "titulo": "El papa afirma en la primera homilía de 2027 que \"el culto a la aceleración tecnológica\" no da la salvación",
-    "entradilla": "\"Subir, sobresalir, imponernos sobre los demás\" alejan al hombre \"de la salvación, de la paz y de la justicia\", ha dicho desde la basílica de San Pedro en la primera misa del año en que se celebrará la Jornada Mundial de la Paz.",
-    "url": "https://www.20minutos.es/internacional/papa-afirma-primera-homilia-2027-que-culto-poder-aceleracion-tecnologica-no-da-salvacion_7079614_0.html",
-    "fecha": "2027-01-01T12:12:07+01:00",
-    "medio": "20minutos",
-    "linea": "centro",
-    "nota": 6
-   },
-   {
-    "id": "5d7c26e29d04",
-    "fuente": "elespanol",
-    "titulo": "León XIV advierte contra el culto al poder y la \"aceleración tecnológica\": \"De ningún modo pueden garantizar la salvación\"",
-    "entradilla": "El Papa insta en la primera misa del año a superar las divisiones y los conflictos para colmar \"la sed de paz y de libertad\". Más información: El papa León XIV acepta la renuncia del arzobispo español de Rabat, investigado por abusos sexuales a 5 feligresas",
-    "url": "https://www.elespanol.com/mundo/europa/20270101/leon-xiv-advierte-culto-poder-aceleracion-tecnologica-ningun-modo-pueden-garantizar-salvacion/1003744513504_0.html",
-    "fecha": "2027-01-01T14:35:57+01:00",
-    "medio": "El Español",
-    "linea": "centro-derecha",
-    "nota": 6
-   },
-   {
-    "id": "2891cfff4091",
-    "fuente": "theobjective",
-    "titulo": "León XIV advierte de que «el poder y la tecnología» no pueden garantizar la salvación",
-    "entradilla": "El papa León XIV ha advertido este viernes, 1 de enero, de que «el culto al poder y la aceleración tecnológica» no pueden garantizar la salvación […]",
-    "url": "https://theobjective.com/sociedad/2027-01-01/leon-xiv-poder-tecnologia/",
-    "fecha": "2027-01-01T13:30:06+00:00",
-    "medio": "The Objective",
-    "linea": "centro-derecha",
-    "nota": 6
-   }
-  ],
-  "cobertura": {
-   "izquierda": 0,
-   "centro": 2,
-   "derecha": 3
-  },
-  "vertical": null,
-  "relevancia": 7.78
- },
- {
-  "id": "535c2cf4b2",
-  "articulos": [
-   {
-    "id": "c485a91ffd0a",
+    "id": "85dffeb50a13",
     "fuente": "elpais",
-    "titulo": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años",
-    "entradilla": "El investigador, autor de ‘El error de Descartes’, destacó por sus estudios sobre el papel de las emociones en la toma de decisiones de los humanos",
-    "url": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html",
-    "fecha": "2027-01-01T17:11:30+00:00",
+    "titulo": "Espanyol - Barcelona: Un derbi con dos rivales en forma",
+    "entradilla": "El conjunto de Sarabia suma siete partidos sin perder y el de Flick encadena 12 victorias",
+    "url": "https://elpais.com/deportes/futbol/2027-01-02/espanyol-barcelona-un-derbi-con-dos-rivales-en-forma.html",
+    "fecha": "2027-01-02T04:30:01+00:00",
     "medio": "El País",
     "linea": "centro-izquierda",
     "nota": 8
    },
    {
-    "id": "9bb1633ccf29",
+    "id": "d07f713fa498",
     "fuente": "lavanguardia",
-    "titulo": "Muere el neurocientífico portugués António Damásio, premio Príncipe de Asturias",
-    "entradilla": "El investigador, autor del célebre libro 'El error de Descartes', murió en Los Ángeles por complicaciones derivadas de la gripe A",
-    "url": "https://www.lavanguardia.com/vida/20270101/11720562/muere-neurocientifico-portugues-antonio-damasio-premio-principe-asturias.html",
-    "fecha": "2027-01-01T16:08:33+01:00",
+    "titulo": "Dónde ver el Espanyol - FC Barcelona: día y hora del derbi catalán de LaLiga EA Sports",
+    "entradilla": "El Barça de Flick llega lanzado, con Lamine Yamal de vuelta, a un RCDE Stadium que quiere estrenar 2027 con sorpresa",
+    "url": "https://www.lavanguardia.com/comprar/cultura-ocio/20270102/11718263/donde-ver-espanyol-fc-barcelona-dia-hora-derbi-catalan-laliga-mkt-dasp.html",
+    "fecha": "2027-01-02T05:50:00+01:00",
     "medio": "La Vanguardia",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "9e3992414953",
-    "fuente": "abc",
-    "titulo": "Muere António Damásio, el neurocientífico portugués que unió la razón y las emociones",
-    "entradilla": "António Damásio , uno de los neurocientíficos más influyentes del mundo , falleció en Nochevieja en Los Ángeles, a los 82 años, por complicaciones de una gripe A. El portugués deja un sólido legado de investigación y varias obras con las que acercó al gran público conocimientos hasta entonces reservados a los especialistas.El reconocimiento internacional le llegó en 1994 con ' El error de Descarte",
-    "url": "https://www.abc.es/sociedad/muere-antonio-damasio-neurocientifico-portugues-unio-razon-20270101201812-nt.html",
-    "fecha": "2027-01-01T20:49:02+01:00",
-    "medio": "ABC",
+    "id": "a98c879e8daa",
+    "fuente": "eldebate",
+    "titulo": "El difícil arranque de 2027 para el Barcelona: un derbi ante el Espanyol marcado por la tensión",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/deportes/futbol/la-liga/20270102/dificil-arranque-2027-barcelona-derbi-ante-espanyol-marcado-tension_497161.html",
+    "fecha": "2027-01-02T04:30:00+01:00",
+    "medio": "El Debate",
     "linea": "derecha",
-    "nota": 7
+    "nota": 6
+   },
+   {
+    "id": "e9898dd3a6ec",
+    "fuente": "mundodeportivo",
+    "titulo": "Horario y dónde ver por TV el Espanyol - FC Barcelona de LaLiga EA Sports",
+    "entradilla": "El FC Barcelona quiere seguir adelante con su sólido liderato de LaLiga EA Sports, en este derbi barcelonés contra un Espanyol al alza. Ambos equipos arrancan el año 2027 con este derbi barcelonés que forma parte de la jornada 18 de LaLiga , que encara la recta final de la primera vuelta del campeonato.",
+    "url": "https://www.mundodeportivo.com/horarios/futbol/20261231/1004268765/horario-canal-ver-tv-rcd-espanyol-fc-barcelona-laliga-ea-sports-primera-division-futbol.html",
+    "fecha": "2027-01-01T22:54:14+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
    }
   ],
   "cobertura": {
    "izquierda": 1,
-   "centro": 1,
+   "centro": 2,
    "derecha": 1
   },
   "vertical": null,
-  "relevancia": 7.53
+  "relevancia": 8.4
  },
  {
-  "id": "98db2c6266",
+  "id": "52e783deb6",
   "articulos": [
    {
-    "id": "a1511235015f",
-    "fuente": "lavanguardia",
-    "titulo": "Los Mossos vigilan los accesos a una 'rave' sin autorización en la Granja d'Escarp",
-    "entradilla": "No se ha registrado ningún altercado ni activado ningún requerimiento vinculado a la seguridad ciudadana",
-    "url": "https://www.lavanguardia.com/local/lleida/20270101/11720570/mossos-vigilan-accesos-rave-autorizacion-granja-d-escarp.html",
-    "fecha": "2027-01-01T17:05:47+01:00",
-    "medio": "La Vanguardia",
-    "linea": "centro",
-    "nota": 8
-   },
-   {
-    "id": "2b4d8cc04773",
-    "fuente": "elconfidencial",
-    "titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lleida)",
-    "entradilla": "La policía catalana busca a los responsables mientras supervisa una concentración de vehículos y asistentes en un paraje apartado, sin incidentes registrados",
-    "url": "https://www.elconfidencial.com/espana/cataluna/2027-01-01/rave-no-autorizada-lleida-mossos-1tna-1tps_4497088/",
-    "fecha": "2027-01-01T16:57:00+01:00",
-    "medio": "El Confidencial",
-    "linea": "centro",
-    "nota": 7
-   },
-   {
-    "id": "c8d4944f46da",
+    "id": "94a8a0eb5861",
     "fuente": "20minutos",
-    "titulo": "Los Mossos acordonan todos los accesos a una 'rave' ilegal en Lleida para evitar que acudan más personas",
-    "entradilla": "La policía autonómica catalana trabaja para identificar a los organizadores.",
-    "url": "https://www.20minutos.es/cataluna/lleida/los-mossos-d-esquadra-acordonan-todos-los-accesos-una-rave-ilegal-lleida-para-evitar-que-acudan-mas-personas_7079666_0.html",
-    "fecha": "2027-01-01T17:20:03+01:00",
+    "titulo": "Lluvia de críticas a Marcos Alonso por felicitar el 2027 con un \"Arriba España\": \"Lo quiero fuera del Celta\"",
+    "entradilla": "El defensor español felicitó el año nuevo con un mensaje polémico en 'Instagram'.",
+    "url": "https://www.20minutos.es/deportes/futbol/lluvia-criticas-marcos-alonso-por-felicitar-2027-con-un-arriba-espana-quiero-fuera-celta_7079652_0.html",
+    "fecha": "2027-01-01T16:16:04+01:00",
     "medio": "20minutos",
     "linea": "centro",
     "nota": 6
    },
    {
-    "id": "f5379b9a1c53",
-    "fuente": "eldebate",
-    "titulo": "Los Mossos vigilan una 'rave' ilegal con cientos de asistentes españoles y extranjeros en La Granja d'Escarp (Lérida)",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/espana/cataluna/20270101/mossos-vigilan-rave-ilegal-cientos-asistentes-espanoles-extranjeros-granja-descarp-lerida_497261.html",
-    "fecha": "2027-01-01T20:23:01+01:00",
-    "medio": "El Debate",
+    "id": "bbfd186b5b8b",
+    "fuente": "larazon",
+    "titulo": "Marcos Alonso rectifica su felicitación de Año Nuevo que incluía un \"Arriba España\"",
+    "entradilla": "Las redes sociales ardieron ante el mensaje del defensa del Celta. El futbolista asegura que no quiso tener \"ninguna connotación política\"",
+    "url": "https://www.larazon.es/deportes/marcos-alonso-rectifica-felicitacion-ano-nuevo-que-incluia-arriba-espana_202701016b380f84187d0d4959c6ee61.html",
+    "fecha": "2027-01-01T21:41:40+01:00",
+    "medio": "La Razón",
     "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "ced10f74ae9a",
+    "fuente": "as",
+    "titulo": "Marcos Alonso rectifica: “Viva España” por “Arriba”",
+    "entradilla": "El central recibe el 2027 en Instagram con un lema vinculado al franquismo y después lo cambia. Este domingo lucirá el brazalete de capitán con la bandera gallega en el derbi frente al Deportivo.",
+    "url": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/",
+    "fecha": "2027-01-01T13:17:09+00:00",
+    "medio": "AS",
+    "linea": "sin-linea",
+    "nota": 6
+   },
+   {
+    "id": "cfcc6735f080",
+    "fuente": "mundodeportivo",
+    "titulo": "Polémica con Marcos Alonso ante del derbi contra el Deportivo: \"Arriba España\"",
+    "entradilla": "Marcos Alonso ha empezado 2027 envuelto en la polémica. El defensa del Celta publicó un mensaje en Instagram para despedir el año y dar la bienvenida al nuevo, pero sus últimas palabras provocaron un aluvión de reacciones: \"Hala Celta y Arriba España\". Una expresión que está siendo muy comentado, incluso por aficionados celestes.",
+    "url": "https://www.mundodeportivo.com/futbol/celta-vigo/20270101/1004268913/polemica-marcos-alonso-derbi-deportivo-espana.html",
+    "fecha": "2027-01-01T16:54:27+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
     "nota": 6
    }
   ],
@@ -833,51 +287,130 @@
    "derecha": 1
   },
   "vertical": null,
-  "relevancia": 6.85
+  "relevancia": 6.7
  },
  {
-  "id": "deab615b4c",
+  "id": "b6d91cdbbe",
   "articulos": [
    {
-    "id": "7ef0830d9c4d",
+    "id": "ad82c6dd3adc",
+    "fuente": "elpais",
+    "titulo": "Julio Segura, el “economista total”",
+    "entradilla": "La hondura de su huella profesional ha sido excepcional en diversos ámbitos durante medio siglo",
+    "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html",
+    "fecha": "2027-01-02T04:45:01+00:00",
+    "medio": "El País",
+    "linea": "centro-izquierda",
+    "nota": 8
+   },
+   {
+    "id": "28bc69d40f7d",
+    "fuente": "lavanguardia",
+    "titulo": "Fallece Julio Segura, el economista que modernizó la CNMV",
+    "entradilla": "Segura presidió la Comisión Nacional del Mercado de Valores y fue vocal del Banco de España",
+    "url": "https://www.lavanguardia.com/economia/20270101/11720607/fallece-julio-seguro-expresidente-cnmv.html",
+    "fecha": "2027-01-01T18:44:32+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "ad82c6dd3adc",
     "fuente": "cincodias",
-    "titulo": "Muere Julio Segura, expresidente de la CNMV, a los 83 años",
-    "entradilla": "El economista dirigió el supervisor de los mercados entre 2007 y 2012 y fue consejero del Banco de España durante 16 años",
-    "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-01/muere-julio-segura-expresidente-de-la-cnmv-a-los-83-anos.html",
-    "fecha": "2027-01-01T15:55:30+00:00",
+    "titulo": "Julio Segura, el “economista total”",
+    "entradilla": "La hondura de su huella profesional ha sido excepcional en diversos ámbitos durante medio siglo",
+    "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html",
+    "fecha": "2027-01-02T04:45:01+00:00",
+    "medio": "Cinco Días",
+    "linea": "centro",
+    "nota": 8
+   }
+  ],
+  "cobertura": {
+   "izquierda": 1,
+   "centro": 2,
+   "derecha": 0
+  },
+  "vertical": null,
+  "relevancia": 6.1
+ },
+ {
+  "id": "833eb789d3",
+  "articulos": [
+   {
+    "id": "22f43a4764d6",
+    "fuente": "lavanguardia",
+    "titulo": "Massiel y Blanca Romero se suman a la tradicional fiesta de Nochevieja de los Javis",
+    "entradilla": "Los directores despidieron el 2026 rodeados de amigos en una velada amenizada por mariachis y actuaciones musicales improvisadas en un local del centro de Madrid",
+    "url": "https://www.lavanguardia.com/gente/20270101/11720587/massiel-blanca-romero-suman-tradicional-fiesta-nochevieja-javis.html",
+    "fecha": "2027-01-01T18:22:28+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "6b91ae51ccfe",
+    "fuente": "elcorreo",
+    "titulo": "Blanca Romero, Úrsula Corberó, Massiel... Así ha sido la tradicional fiesta de Nochevieja de Los Javis",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/gente-estilo/blanca-romero-ursula-corbero-massiel-tradicional-fiesta-20270101192133-nt.html",
+    "fecha": "2027-01-01T19:21:33+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "d1f84bd2e5e3",
+    "fuente": "20minutos",
+    "titulo": "La curiosa Nochevieja que ha reunido a Blanca Romero con Úrsula Corberó, Javier Calvo y Massiel",
+    "entradilla": "Javier Calvo organizó una grata reunión en un local de Madrid con muchos amigos.",
+    "url": "https://www.20minutos.es/gente/curiosa-nochevieja-que-ha-reunido-blanca-romero-con-ursula-corbero-javier-calvo-massiel_7079651_0.html",
+    "fecha": "2027-01-01T15:48:34+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.9
+ },
+ {
+  "id": "26096e79b9",
+  "articulos": [
+   {
+    "id": "fbc266d6a2a7",
+    "fuente": "cincodias",
+    "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+    "entradilla": "El ministro de Trabajo que acordó la reforma, Valeriano Gómez, subraya que ahora se cumple “el último hito” del pacto alcanzado en 2011. La edad efectiva de retiro ya es en promedio de 65,4 años",
+    "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+    "fecha": "2027-01-01T04:45:01+00:00",
     "medio": "Cinco Días",
     "linea": "centro",
     "nota": 8
    },
    {
-    "id": "c5412f7e88e6",
+    "id": "754a1266a0f8",
     "fuente": "abc",
-    "titulo": "Muere Julio Segura, expresidente de la CNMV, a los 83 años",
-    "entradilla": "Julio Segura, expresidente de la Comisión Nacional del Mercado de Valores (CNMV) en el estallido de la gran crisis de 2008, ha fallecido a los 83 años, según ha hecho público el supervisor bursátil en un mensaje en redes. Estuvo en el cargo entre 2007 y 2012, adonde llegó un año antes como consejero. «La CNMV lamenta el fallecimiento de Julio Segura, que fue consejero y presidente de la institució",
-    "url": "https://www.abc.es/economia/muere-julio-segura-expresidente-cnmv-anos-20270101175529-nt.html",
-    "fecha": "2027-01-01T18:34:41+01:00",
+    "titulo": "La edad de jubilación sube a 67 años y cierra la etapa de reformas de Zapatero",
+    "entradilla": "El año que ha comenzado viene marcado en rojo en el calendario desde hace 15 años cuando la reforma de pensiones de 2011 desplegó un periodo transitorio hasta este 2027 de subida gradual de la edad de jubilación y del periodo exigido para percibir la pensión completa, un periodo en el que poco a poco se han ido endureciendo los requisitos exigidos para cobrar una pensión pública, que combinó desde",
+    "url": "https://www.abc.es/economia/edad-jubilacion-sube-anos-cierra-etapa-reformas-20270102015937-nt.html",
+    "fecha": "2027-01-02T03:23:15+01:00",
     "medio": "ABC",
     "linea": "derecha",
     "nota": 7
    },
    {
-    "id": "1e8cc996a1ec",
-    "fuente": "eldebate",
-    "titulo": "Muere Julio Segura, el expresidente de la CNMV que modernizó el organismo",
-    "entradilla": "",
-    "url": "https://www.eldebate.com/economia/20270101/muere-julio-segura-expresidente-cnmv-modernizo-organismo_497252.html",
-    "fecha": "2027-01-01T18:27:08+01:00",
-    "medio": "El Debate",
-    "linea": "derecha",
-    "nota": 6
-   },
-   {
-    "id": "6b837beac295",
+    "id": "0ae2c3d20e97",
     "fuente": "diariodesevilla",
-    "titulo": "Muere Julio Segura, un economista total",
-    "entradilla": "Expresidente de la CNMV, exconsejero del Banco de España y exdirigente del PCE, fue una referencia de la Transición Así cambia la economía de bolsillo en 2027: más nómina, recibos dispares y la gasolina un poco más cara",
-    "url": "https://www.elconciso.es/finanzas/muere-julio-segura-economista-total_0_2008856629.html",
-    "fecha": "2027-01-01T16:18:17+01:00",
+    "titulo": "La edad legal de jubilación llega a los 67 años y (por ahora) no subirá más",
+    "entradilla": "La reforma de 2011 completa su calendario sin nuevos aumentos previstos, aunque se mantiene la opción de retirarse a los 65 con 38 años y medio cotizados Las nuevas exigencias de transparencia laboral ponen a prueba a las empresas en 2027",
+    "url": "https://www.elconciso.es/coyuntura/edad-legal-jubilacion-67-anos_0_2008856878.html",
+    "fecha": "2027-01-02T06:30:41+01:00",
     "medio": "Diario de Sevilla",
     "linea": "centro",
     "nota": 6
@@ -886,21 +419,246 @@
   "cobertura": {
    "izquierda": 0,
    "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.9
+ },
+ {
+  "id": "b169517be8",
+  "articulos": [
+   {
+    "id": "3a2f9d61eb12",
+    "fuente": "europapress",
+    "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
+    "entradilla": "El presidente de Vox, Santiago Abascal, ha llamado a \"recuperar\" la Ciudad Autónoma de Ceuta porque, en su opinión, ha sido \"abandonada\" por el presidente del Gobierno en funciones, Pedro Sánchez tras la entrada de más de 80.000 personas desde Marruecos a finales de julio.",
+    "url": "https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html",
+    "fecha": "2027-01-01T16:33:26+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "e14ab01b317d",
+    "fuente": "20minutos",
+    "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
+    "entradilla": "Así ha reaccionado el líder de Vox a un vídeo en el que el colectivo 'Mujeres Caballas' han denunciado que esta Nochevieja hubo \"robos\" y \"reyertas\" en la Ciudad Autónoma.",
+    "url": "https://www.20minutos.es/nacional/santiago-abascal-llama-recuperar-ceuta-tras-haber-sido-abandonada-por-sanchez_7079674_0.html",
+    "fecha": "2027-01-01T18:08:43+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "ca9e38e69186",
+    "fuente": "larazon",
+    "titulo": "Abascal, sobre Ceuta: \"Hay que recuperar esa ciudad abandonada por Sánchez\"",
+    "entradilla": "El colectivo Mujeres Caballas denuncia que se produjeron \"robos\" y \"reyertas\" durante la fiesta de fin de año",
+    "url": "https://www.larazon.es/espana/abascal-ceuta-hay-que-recuperar-esa-ciudad-abandonada-sanchez_202701016b37dba3a7447d0a78d1495b.html",
+    "fecha": "2027-01-01T18:00:45+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.83
+ },
+ {
+  "id": "801a05278b",
+  "articulos": [
+   {
+    "id": "cb64d934e6f9",
+    "fuente": "europapress",
+    "titulo": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+    "entradilla": "La borrasca Eric ha activado avisos en casi toda España por viento, oleaje, lluvia y nieve para este sábado, 2 de enero. Un total de 15 comunidades autónomas y Melilla estarán en situación de riesgo debido a precipitaciones de hasta 120 litros/metro cuadrado, olas de hasta siete metros y vientos de 100 km/hora.",
+    "url": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
+    "fecha": "2027-01-01T15:29:48+00:00",
+    "medio": "Europa Press",
+    "linea": "sin-linea",
+    "nota": 8
+   },
+   {
+    "id": "c9e5dd72ce31",
+    "fuente": "elcorreo",
+    "titulo": "Lluvia, viento, nieve, olas de hasta 7 metros... La borrasca Eric azotará Bizkaia durante varios días",
+    "entradilla": "",
+    "url": "https://www.elcorreo.com/bizkaia/lluvia-viento-nieve-olas-metros-borrasca-eric-20270101173349-nt.html",
+    "fecha": "2027-01-01T17:38:47+01:00",
+    "medio": "El Correo",
+    "linea": "centro-derecha",
+    "nota": 7
+   },
+   {
+    "id": "f7d4993c56fc",
+    "fuente": "libertaddigital",
+    "titulo": "La borrasca Eric pone en alerta a quince comunidades autónomas por viento, oleaje y nieve",
+    "entradilla": "El temporal dejará hasta 120 litros por metro cuadrado, embates de siete metros y rachas de 100 kilómetros por hora que alcanzarán también a Melilla.",
+    "url": "https://www.libertaddigital.com/servicios/eltiempo/2027-01-01/la-borrasca-eric-pone-en-alerta-a-quince-comunidades-autonomas-por-viento-oleaje-y-nieve-7511725/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "fecha": "2027-01-01T17:14:26+01:00",
+    "medio": "Libertad Digital",
+    "linea": "derecha",
+    "nota": 5
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
    "derecha": 2
   },
   "vertical": null,
-  "relevancia": 6.85
+  "relevancia": 5.83
  },
  {
-  "id": "5a222c615c",
+  "id": "a035377fa2",
   "articulos": [
    {
-    "id": "5a222c615cf9",
+    "id": "30057610c61c",
+    "fuente": "lavanguardia",
+    "titulo": "Flick sobre Joan Garcia: “Las sensaciones con la máscara son buenas”",
+    "entradilla": "El entrenador del Barcelona confirma la disponibilidad del portero de Sallent y el regreso de Lamine Yamal",
+    "url": "https://www.lavanguardia.com/deportes/futbol/20270101/11720567/flick-sobre-joan-garcia-sensaciones-mascara-son-buenas.html",
+    "fecha": "2027-01-01T16:48:41+01:00",
+    "medio": "La Vanguardia",
+    "linea": "centro",
+    "nota": 8
+   },
+   {
+    "id": "54cb054bbf3c",
+    "fuente": "larazon",
+    "titulo": "Joan García con máscara, Lamine Yamal listo y Sarabia, el único que le \"robó\" la posesión al Barça de Flick en Liga",
+    "entradilla": "El Barcelona y el Espanyol comienza la temporada con un derbi en Cornellà",
+    "url": "https://www.larazon.es/deportes/futbol/joan-garcia-mascara-lamine-yamal-listo-sarabia-unico-que-robo-posesion-barca-flick-liga_202701026b37fbbbca3ee244ee12a57f.html",
+    "fecha": "2027-01-02T03:07:54+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "2e542b6f8ab2",
+    "fuente": "mundodeportivo",
+    "titulo": "Flick confirma que Joan Garcia jugará con máscara y que Eric Garcia está disponible",
+    "entradilla": "El Barça estrenó el año 2027 con un entrenamiento en el Camp Tito Vilanova iniciado una hora después de lo habitual: de las 11 a las 12 h. Nada de pasar la sesión a la tarde. Fue la única concesión de Hansi Flick tras la fiesta de Fin de Año antes de un derbi que debe confirmar este sábado la grandísima primera vuelta que está a punto de cerrar el ya campeón de invierno. Lo hará con Joan Garcia co",
+    "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268853/barca-abre-ano-2027-sesion-matinal-incognita-joan-garcia.html",
+    "fecha": "2027-01-01T12:34:54+01:00",
+    "medio": "Mundo Deportivo",
+    "linea": "sin-linea",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.83
+ },
+ {
+  "id": "19edb6b36b",
+  "articulos": [
+   {
+    "id": "505f9e5ca1d2",
+    "fuente": "heraldo",
+    "titulo": "Cuánto toca con el primer premio de la Lotería del Niño",
+    "entradilla": "El Sorteo Extraordinario de la Lotería del Niño se celebra el miércoles 6 de enero de 2027 a partir de las 12.00 en el Salón de Sorteos de Loterías y Apuestas del Estado.",
+    "url": "https://www.heraldo.es/noticias/nacional/2027/01/02/cuanto-toca-primer-premio-loteria-nino-2080652.html",
+    "fecha": "2027-01-02T05:00:00+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "685f3e474fef",
+    "fuente": "eldebate",
+    "titulo": "Las cinco ciudades donde más veces ha tocado el primer premio de la Lotería del Niño",
+    "entradilla": "",
+    "url": "https://www.eldebate.com/loteria-del-nino/20270102/cinco-ciudades-donde-veces-tocado-primer-premio-loteria-nino-cnsm_494520.html",
+    "fecha": "2027-01-02T04:30:00+01:00",
+    "medio": "El Debate",
+    "linea": "derecha",
+    "nota": 6
+   },
+   {
+    "id": "073af4e3f6e9",
+    "fuente": "lasprovincias",
+    "titulo": "Lotería Nacional de este jueves reparte el primer premio en 11 municipios y el segundo cae en Valencia capital",
+    "entradilla": "",
+    "url": "https://www.lasprovincias.es/sorteos/loteria-nacional/resultados-loteria-nacional-hoy-jueves-diciembre-20261231184033-nt.html",
+    "fecha": "2026-12-31T22:09:21+01:00",
+    "medio": "Las Provincias",
+    "linea": "centro-derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 1,
+   "derecha": 2
+  },
+  "vertical": null,
+  "relevancia": 5.77
+ },
+ {
+  "id": "e070dfd5ef",
+  "articulos": [
+   {
+    "id": "5669366c6575",
+    "fuente": "heraldo",
+    "titulo": "La jubilación llegará a los 67 años en 2027 y requerirá 37 años cotizados para cobrar el 100 % de la pensión",
+    "entradilla": "El periodo de cotización exigido para cobrar el 100 % de la base reguladora subirá a los 37 años y la edad de jubilación ordinaria alcanza los 67 años.",
+    "url": "https://www.heraldo.es/noticias/economia/2027/01/02/jubilacion-llegara-67anos-requerira-37anos-cotizados-cobrar-100-pension-2027-2076028.html",
+    "fecha": "2027-01-02T05:00:00+01:00",
+    "medio": "Heraldo de Aragón",
+    "linea": "centro",
+    "nota": 7
+   },
+   {
+    "id": "ab0a6b7b30e8",
+    "fuente": "20minutos",
+    "titulo": "La edad de jubilación sube a 67 años en 2027 y será necesario cotizar 37 para cobrar toda la pensión",
+    "entradilla": "Los trabajadores pagarán más a la Seguridad Social por las subidas del MEI y la cuota de solidaridad. También se incrementan la base y la pensión máxima, mientras las cuotas de los autónomos siguen congeladas.",
+    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-sube-67-anos-2027-sera-necesario-cotizar-37-para-cobrar-toda-pension_7079481_0.html",
+    "fecha": "2027-01-01T05:00:00+01:00",
+    "medio": "20minutos",
+    "linea": "centro",
+    "nota": 6
+   },
+   {
+    "id": "d62a20611b53",
+    "fuente": "larazon",
+    "titulo": "Los cambios que trae 2027 para las pensiones, con la edad de jubilación en 67 años",
+    "entradilla": "pensiones",
+    "url": "https://www.larazon.es/economia/pensiones_202701026b2a9732ca3ee244ee09e0dc.html",
+    "fecha": "2027-01-02T06:30:18+01:00",
+    "medio": "La Razón",
+    "linea": "derecha",
+    "nota": 6
+   }
+  ],
+  "cobertura": {
+   "izquierda": 0,
+   "centro": 2,
+   "derecha": 1
+  },
+  "vertical": null,
+  "relevancia": 5.77
+ },
+ {
+  "id": "1b6ca29dd6",
+  "articulos": [
+   {
+    "id": "1b6ca29dd6c9",
     "fuente": "as",
-    "titulo": "Mal día para Cristiano",
-    "entradilla": "El futbolista portugués no marcó ni terminó el partido contra Al Hilal (por decisión técnica). La derrota aleja a Al Nassr del título y le deja en 992 goles.",
-    "url": "https://as.com/futbol/internacional/cristiano-doble-ko-f202701-n/",
-    "fecha": "2027-01-01T19:31:19+00:00",
+    "titulo": "“Quiero ser una referente para las niñas como Alexia para mí”",
+    "entradilla": "Claudia Pina recibe a AS en un hotel de Barcelona en plenas fechas navideñas después de un 2026 que ha sido especialmente bueno para la pichichi del Barça y de la Selección y que ya mira al Mundial de Brasil.",
+    "url": "https://as.com/futbol/femenino/quiero-ser-una-referente-para-las-ninas-como-alexia-para-mi-f202701-n/",
+    "fecha": "2027-01-02T06:42:36+00:00",
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
@@ -915,15 +673,15 @@
   "relevancia": 2.2
  },
  {
-  "id": "ef4ac83e7d",
+  "id": "c96ef20eae",
   "articulos": [
    {
-    "id": "ef4ac83e7db1",
+    "id": "c96ef20eae13",
     "fuente": "as",
-    "titulo": "Donato: “Cristiano quería retirarse con 32-33 años y le dije que siguiera”",
-    "entradilla": "Gurpegui y Donato analizan la decisión de colgar las botas y el duelo que viene después, mientras el psicólogo deportivo David Peris-Delcampo explica en AS cómo prepararse para una nueva vida.",
-    "url": "https://as.com/futbol/primera/donato-cristiano-queria-retirarse-con-32-33-anos-y-le-dije-que-siguiera-f202701-n/",
-    "fecha": "2027-01-01T15:56:12+00:00",
+    "titulo": "Se busca ‘9’ hasta debajo de las piedras",
+    "entradilla": "La plataforma de empleo FutbolJobs ha publicado una oferta inédita: se requiere un delantero centro para la Primera División española.",
+    "url": "https://as.com/futbol/se-busca-9-hasta-debajo-de-las-piedras-f202701-n/",
+    "fecha": "2027-01-01T22:31:21+00:00",
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
@@ -938,15 +696,15 @@
   "relevancia": 2.2
  },
  {
-  "id": "acf72decfc",
+  "id": "fb246e5a02",
   "articulos": [
    {
-    "id": "acf72decfc0f",
+    "id": "fb246e5a02ab",
     "fuente": "as",
-    "titulo": "Sin Trent ante el Getafe",
-    "entradilla": "El inglés, con una sobrecarga en la pierna derecha, tiene escasísimas opciones de llegar al encuentro. Tampoco Huijsen, en recta final de su recuperación.",
-    "url": "https://as.com/futbol/primera/sin-trent-ante-el-getafe-f202701-n/",
-    "fecha": "2027-01-01T17:11:45+00:00",
+    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+    "entradilla": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 2 de enero de 2027: bajas, altas...",
+    "url": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d-2/",
+    "fecha": "2027-01-02T05:49:14+00:00",
     "medio": "AS",
     "linea": "sin-linea",
     "nota": 6
