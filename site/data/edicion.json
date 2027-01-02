@@ -5490,11 +5490,27 @@
      "mirada": "centro",
      "titulo": "Muere Julio Segura, un economista total",
      "url": "https://www.elconciso.es/finanzas/muere-julio-segura-economista-total_0_2008856629.html"
+    },
+    {
+     "fuente": "elpais",
+     "nombre": "El País",
+     "ideologia": "centro-izquierda",
+     "mirada": "izquierda",
+     "titulo": "Julio Segura, el “economista total”",
+     "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html"
+    },
+    {
+     "fuente": "lavanguardia",
+     "nombre": "La Vanguardia",
+     "ideologia": "centro",
+     "mirada": "centro",
+     "titulo": "Fallece Julio Segura, el economista que modernizó la CNMV",
+     "url": "https://www.lavanguardia.com/economia/20270101/11720607/fallece-julio-seguro-expresidente-cnmv.html"
     }
    ],
    "cobertura": {
-    "izquierda": 0,
-    "centro": 2,
+    "izquierda": 1,
+    "centro": 3,
     "derecha": 2
    },
    "imagen": {
@@ -7852,87 +7868,6 @@
     "licencia": "CC BY-SA 4.0",
     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Puerto_de_la_bahia_de_Algeciras.jpg"
-   },
-   "generado_por": "claude-suscripcion"
-  },
-  {
-   "titular": "Muere el economista Julio Segura, expresidente de la CNMV",
-   "entradilla": "Segura presidió la Comisión Nacional del Mercado de Valores y fue vocal del Banco de España. La noticia se conoció el 1 de enero.",
-   "que_ha_pasado": [
-    "Presidió la CNMV, el organismo que supervisa los mercados de valores en España.",
-    "También fue vocal del Banco de España.",
-    "La Vanguardia le atribuye la modernización de la CNMV.",
-    "El País destaca en un artículo de opinión su influencia en distintos ámbitos durante medio siglo."
-   ],
-   "por_que_importa": "Ocupó puestos clave en la supervisión financiera, que protege a inversores y ahorradores.",
-   "categoria": "economia",
-   "etiquetas": [
-    "julio segura",
-    "cnmv",
-    "banco de españa",
-    "economistas",
-    "obituario"
-   ],
-   "impacto": 3,
-   "impacto_motivo": "Pérdida destacada en el ámbito económico, sin efectos prácticos directos.",
-   "ambito": "nacional",
-   "visiones": null,
-   "posturas": [],
-   "pruebas": [
-    {
-     "tipo": "prensa",
-     "descripcion": "La Vanguardia: fallecimiento y cargos de Julio Segura.",
-     "url": "https://www.lavanguardia.com/economia/20270101/11720607/fallece-julio-seguro-expresidente-cnmv.html"
-    },
-    {
-     "tipo": "prensa",
-     "descripcion": "El País: artículo de opinión sobre su trayectoria.",
-     "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html"
-    }
-   ],
-   "registro": [],
-   "sugerencia_registro": null,
-   "busqueda_imagen": "Banco de España Madrid",
-   "aviso": null,
-   "id": "b6d91cdbbe",
-   "fecha": "2027-01-02T12:57:16+00:00",
-   "fuentes": [
-    {
-     "fuente": "elpais",
-     "nombre": "El País",
-     "ideologia": "centro-izquierda",
-     "mirada": "izquierda",
-     "titulo": "Julio Segura, el “economista total”",
-     "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html"
-    },
-    {
-     "fuente": "lavanguardia",
-     "nombre": "La Vanguardia",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Fallece Julio Segura, el economista que modernizó la CNMV",
-     "url": "https://www.lavanguardia.com/economia/20270101/11720607/fallece-julio-seguro-expresidente-cnmv.html"
-    },
-    {
-     "fuente": "cincodias",
-     "nombre": "Cinco Días",
-     "ideologia": "centro",
-     "mirada": "centro",
-     "titulo": "Julio Segura, el “economista total”",
-     "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html"
-    }
-   ],
-   "cobertura": {
-    "izquierda": 1,
-    "centro": 2,
-    "derecha": 0
-   },
-   "imagen": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Banco_de_Espa%C3%B1a_%2801-01-1878%29_Miguel_de_Cervantes%2C_billete_de_1.000_pesetas%2C_anverso.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "autor": "Grabador: Federico Navarrete y Fos",
-    "licencia": "Public domain",
-    "licencia_url": null,
-    "origen": "https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(01-01-1878)_Miguel_de_Cervantes,_billete_de_1.000_pesetas,_anverso.png"
    },
    "generado_por": "claude-suscripcion"
   },
